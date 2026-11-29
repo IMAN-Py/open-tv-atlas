@@ -4,7 +4,7 @@
 
 Find free Polish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**154 channels · 188 stream entries**
+**162 channels · 197 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/pol/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 188 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/all.m3u` |
-| HD | 105 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/hd.m3u` |
-| SD / unknown | 83 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/sd.m3u` |
+| All channels | 197 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/all.m3u` |
+| HD | 112 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/hd.m3u` |
+| SD / unknown | 85 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -28,13 +28,13 @@ Each list combines this language with a source category. Counts are stream entri
 | Sports | 9 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/sports.m3u` |
 | Movies | 11 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/movies.m3u` |
 | News | 8 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/news.m3u` |
-| Music | 10 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/music.m3u` |
+| Music | 10 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/music.m3u` |
 | Kids | 12 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/kids.m3u` |
 | Documentary | 7 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/documentary.m3u` |
 | Series | 7 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/series.m3u` |
-| Entertainment | 10 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/entertainment.m3u` |
+| Entertainment | 12 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/entertainment.m3u` |
 | Animation | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/animation.m3u` |
-| Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/auto.m3u` |
+| Auto | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/auto.m3u` |
 | Business | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/business.m3u` |
 | Cooking | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/cooking.m3u` |
 | Culture | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/culture.m3u` |
@@ -79,6 +79,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Crime + Investigation Polsat | CrimePlusInvestigationPolsat.pl | 1080p, 576i | 2 |
 | CTV Dla Ciebie TV | CTVDlaCiebieTV.ee | 576i | 1 |
 | Disco Polo Music | DiscoPoloMusic.pl | 1080p | 2 |
+| Discovery Channel | DiscoveryChannel.pl | 576i | 1 |
 | Discovery History | DiscoveryHistory.uk | 576i | 1 |
 | Disney Channel | DisneyChannel.pl | 1080p | 1 |
 | Disney Junior | DisneyJunior.pl | 576p | 1 |
@@ -89,7 +90,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | EbS | EbS.be | 1080p | 1 |
 | EbS+ | EbSPlus.be | 1080p | 1 |
 | Echo24 | Echo24.pl | 720p | 1 |
-| Eska Rock TV | EskaRockTV.pl | 1080p | 1 |
+| Eska Rock TV | EskaRockTV.pl | 1080p | 2 |
 | Eska TV | EskaTV.pl | 1080p | 1 |
 | Eska TV Extra | EskaTVExtra.pl | 1080p | 1 |
 | Euronews | Euronews.pl | 720p | 2 |
@@ -111,6 +112,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Home TV | HomeTV.pl | 576i | 1 |
 | Mango | Mango.pl | 1080p | 1 |
 | Moconomy | Moconomy.pl | 720p | 1 |
+| MTV | MTV.pl | 576i | 1 |
 | Nat Geo People | NatGeoPeople.pl | 576i | 1 |
 | National Geographic Wild | NationalGeographicWild.pl | 576i | 1 |
 | Newsmax Polska | NewsmaxPolska.pl | 576i | 2 |
@@ -168,6 +170,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Telewizja Regionalna Zary | TelewizjaRegionalnaZary.pl | 576i | 1 |
 | Telewizja Relax | TelewizjaRelax.pl | 1080p | 1 |
 | Top Movies Polska | TopMoviesPolska.pl | 1080p | 1 |
+| TTV | TTV.pl | 720p | 1 |
 | TV ASTA | TVASTA.pl | 720p | 1 |
 | TV Kujawy | TVKujawy.pl | 576p | 1 |
 | TV Okazje | TVOkazje.pl | 1080p, 576i | 2 |
@@ -183,6 +186,11 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TVK SMNT | TVKSMNT.pl | 1080p | 1 |
 | TVK Stella | TVKStella.pl | 576p | 1 |
 | TVN | TVN.pl | 576i, 720p | 2 |
+| TVN 7 | TVN7.pl | 720p | 1 |
+| TVN Fabula | TVNFabula.pl | 720p | 1 |
+| TVN Style | TVNStyle.pl | 720p | 1 |
+| TVN Turbo | TVNTurbo.pl | 720p | 1 |
+| TVN24 | TVN24.pl | 720p | 1 |
 | TVP Info | TVPInfo.pl | 576i | 1 |
 | TVP Polonia | TVPPolonia.pl | 576i, 576p | 2 |
 | TVP Rozrywka | TVPRozrywka.pl | 576p | 1 |

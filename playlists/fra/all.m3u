@@ -498,6 +498,9 @@ https://jmp2.uk/plu-5f8edad922b10b000753bc37.m3u8
 #EXTINF:-1 tvg-id="DouniaTV.ne" tvg-name="Dounia TV" group-title="General" tvg-language="fra;hau" tvg-quality="576i",Dounia TV
 https://live20.bozztv.com/dvrfl06/astv/astv-douniatv/index.m3u8
 
+#EXTINF:-1 tvg-id="DreamChannel.cm" tvg-name="Dream Channel" group-title="Culture" tvg-language="fra" tvg-quality="1080p",Dream Channel
+https://webtv.dreamtv.cm/memfs/e4f1dd84-8a47-4164-add4-d024efd9a1fa.m3u8
+
 #EXTINF:-1 tvg-id="DRTVInternational.cg" tvg-name="DRTV International" group-title="General" tvg-language="fra" tvg-quality="576i",DRTV International
 https://vps122407.serveur-vps.net/hls/drtv.m3u8
 
@@ -1051,6 +1054,9 @@ https://a-cdn.klowdtv.com/live2/nautical_720p/playlist.m3u8
 
 #EXTINF:-1 tvg-id="NauticalChannel.it" tvg-name="Nautical Channel" group-title="Sports" tvg-language="eng;fra;ita" tvg-quality="576p",Nautical Channel
 https://cdn78-at.azotosolutions.com/cdnedge39/Canale2/master.m3u8
+
+#EXTINF:-1 tvg-id="NauticalChannel.it" tvg-name="Nautical Channel" group-title="Sports" tvg-language="eng;fra;ita" tvg-quality="576p",Nautical Channel
+https://squirrel.cdn.plenitas.pro/nautical-es/hls/master.m3u8
 
 #EXTINF:-1 tvg-id="NauticalChannel.it" tvg-name="Nautical Channel" group-title="Sports" tvg-language="eng;fra;ita" tvg-quality="720p",Nautical Channel
 https://streams2.sofast.tv/vglive-sk-231198/index.m3u8

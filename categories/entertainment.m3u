@@ -209,7 +209,7 @@ https://d3c7vdfq3tyeyw.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b9
 https://video.hostingcaaguazu.com:19360/altmedia/altmedia.m3u8
 
 #EXTINF:-1 tvg-id="AlternaTV.ar" tvg-name="AlternaTV" group-title="Culture;Documentary;Entertainment;General;Movies;Music" tvg-language="spa" tvg-quality="720p",AlternaTV
-https://tv.alterna.ar/stream/hls/live.m3u8
+https://tv.alterna.ar/web/live.m3u8
 
 #EXTINF:-1 tvg-id="AmarinTV.th" tvg-name="Amarin TV" group-title="Entertainment" tvg-language="tha" tvg-quality="576i",Amarin TV
 https://lb1-live-mv.v2h-cdn.com/hls/ffad/vibomi/vibomi.m3u8
@@ -803,6 +803,9 @@ https://circle-xumo.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Circle.us" tvg-name="Circle" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Circle
 https://vizioaaaa-circle-vizio-ydmfg.amagi.tv/playlist/vizioAAAA-circle-vizio/playlist.m3u8
 
+#EXTINF:-1 tvg-id="CitiChannelOnline.in" tvg-name="Citi Channel Online" group-title="Entertainment" tvg-language="und" tvg-quality="720p",Citi Channel Online
+http://cloud.logichost.in:1935/live/citi/playlist.m3u8
+
 #EXTINF:-1 tvg-id="CityChannelHD.in" tvg-name="City Channel HD" group-title="Entertainment" tvg-language="mal" tvg-quality="1080p",City Channel HD
 https://live.skystream.in/live/citytv2924/index.m3u8
 
@@ -1004,6 +1007,9 @@ https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out
 #EXTINF:-1 tvg-id="DiscoveryChannel.nl" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="nld" tvg-quality="360p",Discovery Channel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 https://lb.iptvnetwork.net/ls28/10015/playlist.m3u8
+
+#EXTINF:-1 tvg-id="DiscoveryChannel.pl" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="pol" tvg-quality="576i",Discovery Channel
+http://46.149.222.219:18002/discoverychannel
 
 #EXTINF:-1 tvg-id="DiscoveryChannel.ro" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="ron" tvg-quality="576i",Discovery Channel
 https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/disco/usergenrxljmx9su.m3u8
@@ -2361,6 +2367,9 @@ http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun
 
 #EXTINF:-1 tvg-id="MTV.nl" tvg-name="MTV" group-title="Entertainment" tvg-language="eng" tvg-quality="576i",MTV
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F8342374230cdd9e7b7646
+
+#EXTINF:-1 tvg-id="MTV.pl" tvg-name="MTV" group-title="Entertainment" tvg-language="pol" tvg-quality="576i",MTV
+http://46.149.222.219:18002/mtvpolskahd
 
 #EXTINF:-1 tvg-id="MTV.us" tvg-name="MTV" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",MTV
 http://23.237.104.106:8080/USA_MTV/index.m3u8

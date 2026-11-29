@@ -17,6 +17,9 @@ https://a-cdn.klowdtv.com/live2/horsetv_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="HorseTV.it" tvg-name="Horse TV" group-title="Sports" tvg-language="ita" tvg-quality="576p",Horse TV
 https://cdn78-at.azotosolutions.com/cdnedge39/Canale4/master.m3u8
 
+#EXTINF:-1 tvg-id="HorseTV.it" tvg-name="Horse TV" group-title="Sports" tvg-language="ita" tvg-quality="576p",Horse TV
+https://squirrel.cdn.plenitas.pro/hprse-es/hls/master.m3u8
+
 #EXTINF:-1 tvg-id="HorseTV.it" tvg-name="Horse TV" group-title="Sports" tvg-language="ita" tvg-quality="720p",Horse TV
 https://streams2.sofast.tv/vglive-sk-469239/index.m3u8
 
@@ -37,6 +40,9 @@ https://a-cdn.klowdtv.com/live2/nautical_720p/playlist.m3u8
 
 #EXTINF:-1 tvg-id="NauticalChannel.it" tvg-name="Nautical Channel" group-title="Sports" tvg-language="eng;fra;ita" tvg-quality="576p",Nautical Channel
 https://cdn78-at.azotosolutions.com/cdnedge39/Canale2/master.m3u8
+
+#EXTINF:-1 tvg-id="NauticalChannel.it" tvg-name="Nautical Channel" group-title="Sports" tvg-language="eng;fra;ita" tvg-quality="576p",Nautical Channel
+https://squirrel.cdn.plenitas.pro/nautical-es/hls/master.m3u8
 
 #EXTINF:-1 tvg-id="NauticalChannel.it" tvg-name="Nautical Channel" group-title="Sports" tvg-language="eng;fra;ita" tvg-quality="720p",Nautical Channel
 https://streams2.sofast.tv/vglive-sk-231198/index.m3u8

@@ -344,7 +344,7 @@ https://stream.haislin.com/ls_j3BOKxBbUJ/index.m3u8
 https://live20.bozztv.com/giatv/giatv-alternativatv/alternativatv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AlternaTV.ar" tvg-name="AlternaTV" group-title="Culture;Documentary;Entertainment;General;Movies;Music" tvg-language="spa" tvg-quality="720p",AlternaTV
-https://tv.alterna.ar/stream/hls/live.m3u8
+https://tv.alterna.ar/web/live.m3u8
 
 #EXTINF:-1 tvg-id="AlturaTV.pe" tvg-name="Altura TV" group-title="General" tvg-language="spa" tvg-quality="720p",Altura TV
 https://live-evg10.tv360.bitel.com.pe/bitel/urbanatv/playlist.m3u8
@@ -957,6 +957,9 @@ http://190.181.61.93:8000/play/a00j/index.m3u8
 #EXTINF:-1 tvg-id="BomCine.es" tvg-name="Bom Cine" group-title="Movies" tvg-language="spa" tvg-quality="576p",Bom Cine
 https://cdn78-at.azotosolutions.com/cdnedge39/Canale3/master.m3u8
 
+#EXTINF:-1 tvg-id="BomCine.es" tvg-name="Bom Cine" group-title="Movies" tvg-language="spa" tvg-quality="576p",Bom Cine
+https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
+
 #EXTINF:-1 tvg-id="BonaoTV.do" tvg-name="Bonao TV" group-title="General" tvg-language="spa" tvg-quality="720p",Bonao TV
 https://tele-stream.telecasa.net/live/st2/bonaotv-hd/index.m3u8
 
@@ -1211,9 +1214,6 @@ https://stream-207963.castr.net/65313d270e749722b6474684/live_55784330f36711ee97
 
 #EXTINF:-1 tvg-id="Canal13Chiquimula.gt" tvg-name="Canal 13 Chiquimula" group-title="General" tvg-language="spa" tvg-quality="720p",Canal 13 Chiquimula
 https://vs20.live.opencaster.com/canal13tlcom_bef56183/index.m3u8
-
-#EXTINF:-1 tvg-id="Canal13Chiquimula.gt" tvg-name="Canal 13 Chiquimula" group-title="General" tvg-language="spa" tvg-quality="1080p",Canal 13 Chiquimula
-https://www.tl.com.gt/live.php?file=0.m3u8
 
 #EXTINF:-1 tvg-id="Canal13Esquipulas.gt" tvg-name="Canal 13 Esquipulas" group-title="General" tvg-language="spa" tvg-quality="720p",Canal 13 Esquipulas
 https://tv91.hostingnuclear.com:19360/intercable/intercable.m3u8
@@ -2648,6 +2648,9 @@ https://cdn.oktvus.com/ConectadoConDios/tracks-v2a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="ConexionPositivaTelevision.cr" tvg-name="Conexion Positiva Television" group-title="Religious" tvg-language="spa" tvg-quality="1080p",Conexion Positiva Television
 https://tvstream.conexionpositivaradio.com/memfs/69239c4d-4116-4f4f-b065-bf17e81b1411.m3u8
 
+#EXTINF:-1 tvg-id="ConexionTV.ve" tvg-name="Conexion TV" group-title="Uncategorized" tvg-language="spa" tvg-quality="1080p",Conexion TV
+https://stream.conexion.com.ve:3468/hybrid/play.m3u8
+
 #EXTINF:-1 tvg-id="CongresodelosDiputados1.es" tvg-name="Congreso de los Diputados 1" group-title="Legislative" tvg-language="spa" tvg-quality="360p",Congreso de los Diputados 1
 https://congresodirecto.akamaized.net/hls/live/2038274/canal1/master.m3u8
 
@@ -3434,18 +3437,9 @@ http://38.211.118.56:50002/play/a0fa/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn2-mux/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ESPN2LatinAmerica.us" tvg-name="ESPN 2 Latin America" group-title="Sports" tvg-language="spa" tvg-quality="1080p",ESPN 2 Latin America
-https://barinaslive1.boldmss.com/ESPN_2/ESPN_2.isml/ESPN_2.m3u8
-
 #EXTINF:-1 tvg-id="ESPN3LatinAmerica.us" tvg-name="ESPN 3 Latin America" group-title="Sports" tvg-language="spa" tvg-quality="576i",ESPN 3 Latin America
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn3-mux/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ESPN3LatinAmerica.us" tvg-name="ESPN 3 Latin America" group-title="Sports" tvg-language="spa" tvg-quality="1080p",ESPN 3 Latin America
-https://barinaslive1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3.m3u8
-
-#EXTINF:-1 tvg-id="ESPN4LatinAmerica.us" tvg-name="ESPN 4 Latin America" group-title="Sports" tvg-language="spa" tvg-quality="1080p",ESPN 4 Latin America
-https://barinaslive1.boldmss.com/ESPN_4/ESPN_4.isml/ESPN_4.m3u8
 
 #EXTINF:-1 tvg-id="ESPN5LatinAmerica.us" tvg-name="ESPN 5 Latin America" group-title="Sports" tvg-language="spa" tvg-quality="1080p",ESPN 5 Latin America
 http://181.78.12.119:16123/play/ch19/index.m3u8
@@ -3453,16 +3447,6 @@ http://181.78.12.119:16123/play/ch19/index.m3u8
 #EXTINF:-1 tvg-id="ESPN5LatinAmerica.us" tvg-name="ESPN 5 Latin America" group-title="Sports" tvg-language="spa" tvg-quality="720p",ESPN 5 Latin America
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn5-mux/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ESPN5LatinAmerica.us" tvg-name="ESPN 5 Latin America" group-title="Sports" tvg-language="spa" tvg-quality="1080p",ESPN 5 Latin America
-https://barinaslive1.boldmss.com/ESPN_5/ESPN_5.isml/ESPN_5.m3u8
-
-#EXTINF:-1 tvg-id="ESPN6LatinAmerica.us" tvg-name="ESPN 6 Latin America" group-title="Sports" tvg-language="spa" tvg-quality="720p",ESPN 6 Latin America
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
-https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn6-mux/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ESPN6LatinAmerica.us" tvg-name="ESPN 6 Latin America" group-title="Sports" tvg-language="spa" tvg-quality="1080p",ESPN 6 Latin America
-https://barinaslive1.boldmss.com/ESPN_6/ESPN_6.isml/ESPN_6.m3u8
 
 #EXTINF:-1 tvg-id="ESPN7LatinAmerica.us" tvg-name="ESPN 7 Latin America" group-title="Sports" tvg-language="spa" tvg-quality="1080p",ESPN 7 Latin America
 https://barinaslive1.boldmss.com/ESPN_7/ESPN_7.isml/ESPN_7.m3u8
@@ -4462,6 +4446,9 @@ https://hdbox.chunklistv.com/live?stream=jbn39
 
 #EXTINF:-1 tvg-id="JBNTV.hn" tvg-name="JBN TV" group-title="Religious" tvg-language="spa" tvg-quality="1080p",JBN TV
 https://tv.webmedialive.com/jbn_live/enlace/playlist.m3u8
+
+#EXTINF:-1 tvg-id="JBNTV.hn" tvg-name="JBN TV" group-title="Religious" tvg-language="spa" tvg-quality="1080p",JBN TV
+https://us-mia1-p-e-ml19.cdn.vcstrm.com/jbn_live/enlace/playlist.m3u8
 
 #EXTINF:-1 tvg-id="JBNTV.hn" tvg-name="JBN TV" group-title="Religious" tvg-language="spa" tvg-quality="1080p",JBN TV
 https://viewhn.com/jbn_live/enlace/playlist.m3u8
@@ -5882,6 +5869,9 @@ https://live20.bozztv.com/giatv/giatv-onzatv1234/onzatv1234/chunks.m3u8
 
 #EXTINF:-1 tvg-id="OnzaTV.ve" tvg-name="Onza TV" group-title="General" tvg-language="spa" tvg-quality="720p",Onza TV
 https://stmv1.srvstm.com/gproducciones/gproducciones/playlist.m3u8
+
+#EXTINF:-1 tvg-id="OnzaTV.ve" tvg-name="Onza TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Onza TV
+https://streaming.hostpannel.lat/hls/video_156/index.m3u8
 
 #EXTINF:-1 tvg-id="Opinionsur.cl" tvg-name="Opinionsur" group-title="News" tvg-language="spa" tvg-quality="720p",Opinionsur
 https://183.bozztv.com/giatv/giatv-opinionsurc/opinionsurc/playlist.m3u8
@@ -7481,10 +7471,6 @@ https://59ef525c24caa.streamlock.net/vmtv/soyplancha/playlist.m3u8
 #EXTINF:-1 tvg-id="Space.ar" tvg-name="Space" group-title="Uncategorized" tvg-language="spa" tvg-quality="1080p",Space
 http://45.171.64.30:6060/play/a04n/index.m3u8
 
-#EXTINF:-1 tvg-id="Space.ar" tvg-name="Space" group-title="Uncategorized" tvg-language="spa" tvg-quality="720p",Space
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
-https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/space.stream/playlist.m3u8
-
 #EXTINF:-1 tvg-id="SPCCanal15.bo" tvg-name="SPC Canal 15" group-title="General" tvg-language="spa" tvg-quality="1080p",SPC Canal 15
 https://183.giatvcdn.com/giatv/giatv-1762252013SPC/1762252013SPC/playlist.m3u8
 
@@ -7505,6 +7491,12 @@ https://video0.rogohosting.com:19360/4982/4982.m3u8
 
 #EXTINF:-1 tvg-id="Squirrel.es" tvg-name="Squirrel" group-title="Movies;Series" tvg-language="spa" tvg-quality="576p",Squirrel
 https://cdn78-at.azotosolutions.com/cdnedge39/Canale1/master.m3u8
+
+#EXTINF:-1 tvg-id="Squirrel.es" tvg-name="Squirrel" group-title="Movies;Series" tvg-language="spa" tvg-quality="576p",Squirrel
+https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8
+
+#EXTINF:-1 tvg-id="Squirrel2.es" tvg-name="Squirrel 2" group-title="Series" tvg-language="spa" tvg-quality="576p",Squirrel 2
+https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8
 
 #EXTINF:-1 tvg-id="StarChannel.cl" tvg-name="Star Channel" group-title="Movies;Series" tvg-language="spa" tvg-quality="720p",Star Channel
 http://138.121.15.230:9002/STAR-CHANNEL/index.m3u8
@@ -7728,6 +7720,9 @@ https://cloudvideo.servers10.com:8081/8230/index.m3u8
 
 #EXTINF:-1 tvg-id="TDVTV.hn" tvg-name="TDV TV" group-title="Religious" tvg-language="spa" tvg-quality="240p",TDV TV
 https://stream.oursnetworktv.com/latin/TierraDeValientes/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TEF.es" tvg-name="TEF" group-title="Uncategorized" tvg-language="cat;spa" tvg-quality="576i",TEF
+https://tef.servertv.online:3268/live/teflive.m3u8
 
 #EXTINF:-1 tvg-id="Telavision.hn" tvg-name="Telavision" group-title="General" tvg-language="spa" tvg-quality="720p",Telavision
 https://stream.oursnetworktv.com/latin/telaVision/playlist.m3u8
@@ -9538,6 +9533,9 @@ https://micanal.ovh/livestreams/515.AUTOOAAZ721F.m3u8
 #EXTINF:-1 tvg-id="VintageMusic.cr" tvg-name="Vintage Music" group-title="Music" tvg-language="spa" tvg-quality="720p",Vintage Music
 https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8
 
+#EXTINF:-1 tvg-id="VinxTV.es" tvg-name="Vinx TV" group-title="Sports" tvg-language="spa" tvg-quality="1080p",Vinx TV
+https://live.enfoque.media:5443/live/streams/vinxtv.m3u8
+
 #EXTINF:-1 tvg-id="Vision.pe" tvg-name="Vision" group-title="Religious" tvg-language="spa" tvg-quality="480p",Vision
 https://lbgo.bozztv.com/ssh101/ssh101/visiononline/playlist.m3u8
 
@@ -9681,6 +9679,9 @@ http://38.134.250.110:8000/play/a029/index.m3u8
 
 #EXTINF:-1 tvg-id="WarnerChannel.us" tvg-name="Warner Channel" group-title="Movies" tvg-language="spa" tvg-quality="480i",Warner Channel
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/68.m3u8
+
+#EXTINF:-1 tvg-id="WataVision.ve" tvg-name="Wata Vision" group-title="General" tvg-language="spa" tvg-quality="1080p",Wata Vision
+https://183.giatvcdn.com/giatv/giatv-watavision/watavision/chunks.m3u8
 
 #EXTINF:-1 tvg-id="WataVision.ve" tvg-name="Wata Vision" group-title="General" tvg-language="spa" tvg-quality="576i",Wata Vision
 https://live20.bozztv.com/giatv/giatv-watavision/watavision/chunks.m3u8

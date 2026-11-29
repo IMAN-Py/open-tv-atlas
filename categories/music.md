@@ -4,7 +4,7 @@
 
 Browse live music channels from the iptv-org collection. Use the worldwide M3U playlist or choose a language below. English appears first, followed by Farsi, then the other available languages.
 
-**761 channels · 1083 stream entries**
+**761 channels · 1084 stream entries**
 
 ## All languages
 
@@ -67,7 +67,7 @@ https://iman-py.github.io/open-tv-atlas/categories/music.m3u
 | [Panjabi](../playlists/pan/README.md) | 10 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/pan/music.m3u` |
 | [Papiamento](../playlists/pap/README.md) | 8 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/pap/music.m3u` |
 | [Pashto](../playlists/pus/README.md) | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/pus/music.m3u` |
-| [Polish](../playlists/pol/README.md) | 10 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/music.m3u` |
+| [Polish](../playlists/pol/README.md) | 10 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/music.m3u` |
 | [Portuguese](../playlists/por/README.md) | 19 | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/por/music.m3u` |
 | [Romanian](../playlists/ron/README.md) | 40 | 43 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/music.m3u` |
 | [Russian](../playlists/rus/README.md) | 48 | 93 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/music.m3u` |

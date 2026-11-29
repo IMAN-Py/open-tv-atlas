@@ -4,7 +4,7 @@
 
 Find free French live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**460 channels · 618 stream entries**
+**461 channels · 620 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 618 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u` |
-| HD | 420 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/hd.m3u` |
-| SD / unknown | 198 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sd.m3u` |
+| All channels | 620 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u` |
+| HD | 421 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/hd.m3u` |
+| SD / unknown | 199 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,7 +25,7 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 13 | 22 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sports.m3u` |
+| Sports | 13 | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sports.m3u` |
 | Movies | 25 | 30 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/movies.m3u` |
 | News | 55 | 87 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/news.m3u` |
 | Music | 42 | 63 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/music.m3u` |
@@ -38,7 +38,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Business | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/business.m3u` |
 | Comedy | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/comedy.m3u` |
 | Cooking | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/cooking.m3u` |
-| Culture | 14 | 18 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/culture.m3u` |
+| Culture | 15 | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/culture.m3u` |
 | Education | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/education.m3u` |
 | Family | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/family.m3u` |
 | General | 105 | 129 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/general.m3u` |
@@ -187,6 +187,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Disney Jr. | DisneyJr.fr | 1080p, 576p | 2 |
 | Dossiers FBI | DossiersFBI.us | 576i | 1 |
 | Dounia TV | DouniaTV.ne | 576i | 1 |
+| Dream Channel | DreamChannel.cm | 1080p | 1 |
 | DRTV International | DRTVInternational.cg | 576i | 1 |
 | Dynamic Gospel TV | DynamicGospelTV.tg | 480p | 1 |
 | EbS | EbS.be | 1080p | 1 |
@@ -315,7 +316,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | MyZen TV | MyZenTV.fr | 1080p, 720p | 2 |
 | Natural TV | NaturalTV.tr | 720p | 2 |
 | NatureTime | NatureTime.ca | 1080p, 720p | 2 |
-| Nautical Channel | NauticalChannel.it | 576p, 720p | 3 |
+| Nautical Channel | NauticalChannel.it | 576p, 720p | 4 |
 | Netalkole TV | NetalkoleTV.ht | 720p | 1 |
 | Nickelodeon | Nickelodeon.fr | 720p | 1 |
 | Nickelodeon Junior | NickelodeonJunior.fr | 720p | 1 |

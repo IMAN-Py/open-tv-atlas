@@ -237,6 +237,9 @@ http://190.181.61.93:8000/play/a00u/index.m3u8
 #EXTINF:-1 tvg-id="BomCine.es" tvg-name="Bom Cine" group-title="Movies" tvg-language="spa" tvg-quality="576p",Bom Cine
 https://cdn78-at.azotosolutions.com/cdnedge39/Canale3/master.m3u8
 
+#EXTINF:-1 tvg-id="BomCine.es" tvg-name="Bom Cine" group-title="Movies" tvg-language="spa" tvg-quality="576p",Bom Cine
+https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
+
 #EXTINF:-1 tvg-id="BragadoTV.ar" tvg-name="Bragado TV" group-title="General" tvg-language="spa" tvg-quality="576i",Bragado TV
 https://mp.panelchs.com:1936/8028/ngrp:8028_all/playlist.m3u8
 
@@ -1634,6 +1637,12 @@ https://vs20.live.opencaster.com/soonatv_a1a564a9/index.m3u8
 #EXTINF:-1 tvg-id="Squirrel.es" tvg-name="Squirrel" group-title="Movies;Series" tvg-language="spa" tvg-quality="576p",Squirrel
 https://cdn78-at.azotosolutions.com/cdnedge39/Canale1/master.m3u8
 
+#EXTINF:-1 tvg-id="Squirrel.es" tvg-name="Squirrel" group-title="Movies;Series" tvg-language="spa" tvg-quality="576p",Squirrel
+https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8
+
+#EXTINF:-1 tvg-id="Squirrel2.es" tvg-name="Squirrel 2" group-title="Series" tvg-language="spa" tvg-quality="576p",Squirrel 2
+https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8
+
 #EXTINF:-1 tvg-id="StarChannelLatinAmerica.us" tvg-name="Star Channel Latin America" group-title="Movies;Series" tvg-language="spa" tvg-quality="480i",Star Channel Latin America
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8
 
@@ -1686,6 +1695,9 @@ http://177.234.218.66:8084/play/a089/index.m3u8
 
 #EXTINF:-1 tvg-id="TDVTV.hn" tvg-name="TDV TV" group-title="Religious" tvg-language="spa" tvg-quality="240p",TDV TV
 https://stream.oursnetworktv.com/latin/TierraDeValientes/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TEF.es" tvg-name="TEF" group-title="Uncategorized" tvg-language="cat;spa" tvg-quality="576i",TEF
+https://tef.servertv.online:3268/live/teflive.m3u8
 
 #EXTINF:-1 tvg-id="TeleAmiga.co" tvg-name="Tele Amiga" group-title="Culture" tvg-language="spa" tvg-quality="480p",Tele Amiga
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160

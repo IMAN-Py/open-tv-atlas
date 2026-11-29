@@ -72,6 +72,9 @@ https://streams.prd.commavservices.eu/live/ebsplus/index.m3u8
 https://echo24new.pl/LiveAppStreamECHO24/streams/GL0VksiIgQUS1672825288490.m3u8
 
 #EXTINF:-1 tvg-id="EskaRockTV.pl" tvg-name="Eska Rock TV" group-title="Music" tvg-language="pol" tvg-quality="1080p",Eska Rock TV
+http://46.149.222.219:18002/eskarocktv
+
+#EXTINF:-1 tvg-id="EskaRockTV.pl" tvg-name="Eska Rock TV" group-title="Music" tvg-language="pol" tvg-quality="1080p",Eska Rock TV
 http://92.114.85.87:8016/play/a005/index.m3u8
 
 #EXTINF:-1 tvg-id="EskaTV.pl" tvg-name="Eska TV" group-title="Music" tvg-language="pol" tvg-quality="1080p",Eska TV
@@ -251,6 +254,9 @@ https://srv1.streamingo.pl/memfs/be50f17e-6579-4bdf-86b1-31207aec85b8.m3u8
 #EXTINF:-1 tvg-id="TopMoviesPolska.pl" tvg-name="Top Movies Polska" group-title="Uncategorized" tvg-language="pol" tvg-quality="1080p",Top Movies Polska
 https://top-movies-rakuten-tv-pl.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6059/master.m3u8
 
+#EXTINF:-1 tvg-id="TTV.pl" tvg-name="TTV" group-title="Uncategorized" tvg-language="pol" tvg-quality="720p",TTV
+http://91.226.96.110:5555/TTV/index.m3u8
+
 #EXTINF:-1 tvg-id="TVASTA.pl" tvg-name="TV ASTA" group-title="General" tvg-language="pol" tvg-quality="720p",TV ASTA
 https://5cce8c6f0e84c.streamlock.net/LiveCast/smil:PlayStream9.smil/playlist.m3u8
 
@@ -283,6 +289,21 @@ https://tvk.smnt.pl/memfs/cf3a66ef-133a-4579-86da-5995ab23ae2a.m3u8
 
 #EXTINF:-1 tvg-id="TVN.pl" tvg-name="TVN" group-title="Uncategorized" tvg-language="pol" tvg-quality="720p",TVN
 http://91.226.96.110:5555/tvn/index.m3u8
+
+#EXTINF:-1 tvg-id="TVN7.pl" tvg-name="TVN 7" group-title="Uncategorized" tvg-language="pol" tvg-quality="720p",TVN 7
+http://91.226.96.110:5555/tvn7/index.m3u8
+
+#EXTINF:-1 tvg-id="TVNFabula.pl" tvg-name="TVN Fabula" group-title="Uncategorized" tvg-language="pol" tvg-quality="720p",TVN Fabula
+http://91.226.96.110:5555/tvnfabula/index.m3u8
+
+#EXTINF:-1 tvg-id="TVNStyle.pl" tvg-name="TVN Style" group-title="Uncategorized" tvg-language="pol" tvg-quality="720p",TVN Style
+http://91.226.96.110:5555/tvnstyle/index.m3u8
+
+#EXTINF:-1 tvg-id="TVNTurbo.pl" tvg-name="TVN Turbo" group-title="Auto" tvg-language="pol" tvg-quality="720p",TVN Turbo
+http://91.226.96.110:5555/tvnturbo/index.m3u8
+
+#EXTINF:-1 tvg-id="TVN24.pl" tvg-name="TVN24" group-title="Uncategorized" tvg-language="pol" tvg-quality="720p",TVN24
+http://91.226.96.110:5555/tvn24/index.m3u8
 
 #EXTINF:-1 tvg-id="TVPSport.pl" tvg-name="TVP Sport" group-title="Sports" tvg-language="pol" tvg-quality="720p",TVP Sport
 http://91.226.96.110:5555/tvpsport/index.m3u8

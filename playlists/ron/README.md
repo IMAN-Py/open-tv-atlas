@@ -4,7 +4,7 @@
 
 Find free Romanian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**235 channels · 274 stream entries**
+**235 channels · 275 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/ron/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 274 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/all.m3u` |
+| All channels | 275 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/all.m3u` |
 | HD | 105 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/hd.m3u` |
-| SD / unknown | 169 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/sd.m3u` |
+| SD / unknown | 170 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,8 +25,8 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 22 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/sports.m3u` |
-| Movies | 19 | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/movies.m3u` |
+| Sports | 22 | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/sports.m3u` |
+| Movies | 18 | 22 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/movies.m3u` |
 | News | 18 | 20 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/news.m3u` |
 | Music | 40 | 43 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/music.m3u` |
 | Kids | 11 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/kids.m3u` |
@@ -40,7 +40,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Cooking | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/cooking.m3u` |
 | Culture | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/culture.m3u` |
 | Education | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/education.m3u` |
-| General | 58 | 65 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/general.m3u` |
+| General | 59 | 66 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/general.m3u` |
 | Legislative | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/legislative.m3u` |
 | Lifestyle | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/lifestyle.m3u` |
 | Outdoor | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/outdoor.m3u` |
@@ -114,9 +114,9 @@ Availability is not verified. Use your browser’s Find command to search this t
 | EMI TV | EMITV.ro | 576i | 2 |
 | Etno TV | EtnoTV.ro | 576i | 1 |
 | Euronews Romania | EuronewsRomania.ro | 576p | 1 |
+| Exploris | Exploris.ro | 576i | 1 |
 | Favorit TV | FavoritTV.ro | 576p | 1 |
 | Favorit TV2 | FavoritTV2.ro | 1080i | 1 |
-| Film Mania | FilmMania.hu | 576i | 1 |
 | Film Now | FilmNow.ro | 576i | 1 |
 | FILMBOX+ Emotion | FILMBOXPlusEmotion.pl | 576i | 1 |
 | FILMBOX+ Hits | FILMBOXPlusHits.pl | 576i, 576p | 2 |
@@ -285,7 +285,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Viasat Kino | ViasatKino.ua | 576i | 1 |
 | Viasat Nature | ViasatNature.ro | 576i | 1 |
 | Vocea Basarabiei TV | VoceaBasarabieiTV.md | 576i, 720p | 2 |
-| Voyo Events | VoyoEvents.ro | 576i | 1 |
+| Voyo Events | VoyoEvents.ro | 576i | 2 |
 | Voyo Sport 1 | VoyoSport1.ro | 1080i, 1080p | 2 |
 | Warner TV | WarnerTV.ro | 576i | 1 |
 | Zece TV | ZeceTV.ro | 576i | 1 |

@@ -4,7 +4,7 @@
 
 Browse live news channels from the iptv-org collection. Use the worldwide M3U playlist or choose a language below. English appears first, followed by Farsi, then the other available languages.
 
-**1024 channels · 2184 stream entries**
+**1025 channels · 2185 stream entries**
 
 ## All languages
 
@@ -96,6 +96,7 @@ https://iman-py.github.io/open-tv-atlas/categories/news.m3u
 | [Tsonga](../playlists/tso/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tso/news.m3u` |
 | [Turkish](../playlists/tur/README.md) | 20 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/news.m3u` |
 | [Ukrainian](../playlists/ukr/README.md) | 20 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/news.m3u` |
+| [Undetermined](../playlists/und/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/und/news.m3u` |
 | [Urdu](../playlists/urd/README.md) | 31 | 48 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/news.m3u` |
 | [Uzbek](../playlists/uzb/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/uzb/news.m3u` |
 | [Venda](../playlists/ven/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ven/news.m3u` |

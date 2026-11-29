@@ -4,7 +4,7 @@
 
 Find free Portuguese live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**480 channels · 648 stream entries**
+**482 channels · 650 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 648 | `https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u` |
-| HD | 507 | `https://iman-py.github.io/open-tv-atlas/playlists/por/hd.m3u` |
+| All channels | 650 | `https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u` |
+| HD | 509 | `https://iman-py.github.io/open-tv-atlas/playlists/por/hd.m3u` |
 | SD / unknown | 141 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sd.m3u` |
 
 <a id="categories"></a>
@@ -42,12 +42,12 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 8 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/por/culture.m3u` |
 | Education | 24 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/por/education.m3u` |
 | Family | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/por/family.m3u` |
-| General | 112 | 134 | `https://iman-py.github.io/open-tv-atlas/playlists/por/general.m3u` |
+| General | 113 | 135 | `https://iman-py.github.io/open-tv-atlas/playlists/por/general.m3u` |
 | Legislative | 9 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/por/legislative.m3u` |
 | Lifestyle | 7 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/por/lifestyle.m3u` |
 | Outdoor | 7 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/por/outdoor.m3u` |
 | Public | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/por/public.m3u` |
-| Religious | 31 | 50 | `https://iman-py.github.io/open-tv-atlas/playlists/por/religious.m3u` |
+| Religious | 32 | 51 | `https://iman-py.github.io/open-tv-atlas/playlists/por/religious.m3u` |
 | Shop | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/por/shop.m3u` |
 | Travel | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/por/travel.m3u` |
 
@@ -437,6 +437,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TV Camara 2 | TVCamara2.br | 1080p | 1 |
 | TV Camara Salvador | TVCamaraSalvador.br | 288p | 1 |
 | TV Cancao Nova | TVCancaoNova.br | 720p | 2 |
+| TV Caravelas | TVCaravelas.br | 1080p | 1 |
 | TV Carioca | TVCarioca.br | 720p | 1 |
 | TV Cidade | TVCidade.cv | 576i | 1 |
 | TV Cidade de Petropolis | TVCidadedePetropolis.br | 1080p | 1 |
@@ -536,4 +537,5 @@ Availability is not verified. Use your browser’s Find command to search this t
 | V+ TVI | VPlusTVI.pt | 720p | 1 |
 | VEJA+ TV | VEJAPlusTV.br | 1080p | 2 |
 | VRT Channel | VRTChannel.br | 720p | 1 |
+| Way TV | WayTV.pt | 1080p | 1 |
 | WooHoo | WooHoo.br | 720p | 2 |

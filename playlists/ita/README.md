@@ -4,7 +4,7 @@
 
 Find free Italian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**343 channels · 432 stream entries**
+**343 channels · 434 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/ita/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 432 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/all.m3u` |
+| All channels | 434 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/all.m3u` |
 | HD | 293 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/hd.m3u` |
-| SD / unknown | 139 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/sd.m3u` |
+| SD / unknown | 141 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,7 +25,7 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 20 | 30 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/sports.m3u` |
+| Sports | 20 | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/sports.m3u` |
 | Movies | 32 | 33 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/movies.m3u` |
 | News | 17 | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/news.m3u` |
 | Music | 24 | 29 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/music.m3u` |
@@ -140,7 +140,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Gold TV Sat | GoldTVSat.it | 576p | 1 |
 | GRP VERATV | GRPVERATV.it | 576p | 1 |
 | HGTV | HGTV.it | 1080p | 1 |
-| Horse TV | HorseTV.it | 576p, 720p | 3 |
+| Horse TV | HorseTV.it | 576p, 720p | 4 |
 | Icaro TV | IcaroTV.it | 720p | 1 |
 | Il Banco dei Pugni | IlBancodeiPugni.us | 576i | 1 |
 | Il Testimone | IlTestimone.de | 720p | 1 |
@@ -180,7 +180,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Milan TV | MilanTV.it | 720p | 1 |
 | Minformo TV | MinformoTV.it | 720p | 1 |
 | Mr Bean Animated | MrBeanAnimated.uk | 1080p | 1 |
-| Nautical Channel | NauticalChannel.it | 576p, 720p | 3 |
+| Nautical Channel | NauticalChannel.it | 576p, 720p | 4 |
 | Nick Jr. | NickJr.it | 576i, 720p | 2 |
 | Nickelodeon | Nickelodeon.it | 576i | 2 |
 | Nove | Nove.it | 1080p | 1 |

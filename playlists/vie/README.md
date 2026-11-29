@@ -4,7 +4,7 @@
 
 Find free Vietnamese live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**111 channels · 138 stream entries**
+**112 channels · 140 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/vie/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 138 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/all.m3u` |
-| HD | 128 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/hd.m3u` |
-| SD / unknown | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/sd.m3u` |
+| All channels | 140 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/all.m3u` |
+| HD | 129 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/hd.m3u` |
+| SD / unknown | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,7 +25,7 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 6 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/sports.m3u` |
+| Sports | 7 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/sports.m3u` |
 | Movies | 8 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/movies.m3u` |
 | News | 5 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/news.m3u` |
 | Music | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/music.m3u` |
@@ -107,6 +107,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | ON BiBi | ONBiBi.vn | 1080p | 1 |
 | ON Cine | ONCine.vn | 576i | 1 |
 | ON E Channel | ONEChannel.vn | 1080p | 1 |
+| ON Golf | ONGolf.vn | 1080p | 1 |
 | ON Info TV | ONInfoTV.vn | 1080p | 1 |
 | ON Kids | ONKids.vn | 720p | 1 |
 | ON Life | ONLife.vn | 720p | 1 |
@@ -154,7 +155,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | VTV1 | VTV1.vn | 1080p, 720p | 3 |
 | VTV10 | VTV10.vn | 720p | 1 |
 | VTV2 | VTV2.vn | 1080p, 720p | 2 |
-| VTV3 | VTV3.vn | 720p | 1 |
+| VTV3 | VTV3.vn | 576p, 720p | 2 |
 | VTV4 | VTV4.vn | 720p | 2 |
 | VTV5 | VTV5.vn | 720p | 1 |
 | VTV5 Tay Nam Bo | VTV5TayNamBo.vn | 1080p | 1 |

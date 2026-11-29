@@ -417,6 +417,9 @@ https://d1gldweznovt26.cloudfront.net/Accuweather.m3u8
 #EXTINF:-1 tvg-id="AceTV.us" tvg-name="Ace TV" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",Ace TV
 https://2-fss-1.streamhoster.com/pl_154/amlst:205432-2055980/playlist.m3u8
 
+#EXTINF:-1 tvg-id="ACLCornholeTV.us" tvg-name="ACL Cornhole TV" group-title="Sports" tvg-language="eng" tvg-quality="1080p",ACL Cornhole TV
+https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8
+
 #EXTINF:-1 tvg-id="ACNTV.cm" tvg-name="ACN TV" group-title="News" tvg-language="eng" tvg-quality="1080p",ACN TV
 https://cdn.acnlive.net/LiveApp/streams/hold_the_line.m3u8
 
@@ -8372,6 +8375,9 @@ http://stream.mcquack.net/461/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://stream.mcquack.net/212/index.m3u8
 
+#EXTINF:-1 tvg-id="SportsFirstTV.us" tvg-name="Sports First TV" group-title="Sports" tvg-language="eng" tvg-quality="1080p",Sports First TV
+https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8
+
 #EXTINF:-1 tvg-id="SportsGrid.us" tvg-name="SportsGrid" group-title="Sports" tvg-language="eng" tvg-quality="1080p",SportsGrid
 https://amg00315-sportsgrid-firetv.amagi.tv/playlist.m3u8
 
@@ -9623,6 +9629,9 @@ http://185.9.2.18/chid_347/index.m3u8
 #EXTINF:-1 tvg-id="TV2.my" tvg-name="TV2" group-title="General" tvg-language="eng;hin;msa;tam;zho" tvg-quality="1080p",TV2
 #EXTVLCOPT:http-referrer=https://rtm-player.glueapi.io/
 https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/playlist.m3u8?id=2
+
+#EXTINF:-1 tvg-id="TV3.gh" tvg-name="TV3" group-title="Uncategorized" tvg-language="eng" tvg-quality="1080p",TV3
+https://cdn.adesaplus.com/TV3/index.m3u8
 
 #EXTINF:-1 tvg-id="TV3.ws" tvg-name="TV3" group-title="General" tvg-language="eng;smo" tvg-quality="720p",TV3
 https://customer-ezarl905qqr949qs.cloudflarestream.com/856e914abd09e036ce9ce4fa649278b2/manifest/video.m3u8

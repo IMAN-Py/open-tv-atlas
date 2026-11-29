@@ -4,7 +4,7 @@
 
 Find free Catalan live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**41 channels · 56 stream entries**
+**43 channels · 58 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/cat/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 56 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/all.m3u` |
-| HD | 51 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/hd.m3u` |
-| SD / unknown | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/sd.m3u` |
+| All channels | 58 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/all.m3u` |
+| HD | 52 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/hd.m3u` |
+| SD / unknown | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -34,7 +34,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Classic | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/classic.m3u` |
 | Comedy | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/comedy.m3u` |
 | Culture | 1 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/culture.m3u` |
-| General | 18 | 20 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/general.m3u` |
+| General | 19 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/general.m3u` |
 | Legislative | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/legislative.m3u` |
 | Public | 14 | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/public.m3u` |
 | Weather | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/weather.m3u` |
@@ -56,6 +56,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Andorra TV | AndorraTV.ad | 1080p | 1 |
 | BDN | BDN.es | 1080p | 1 |
 | Bon Dia TV | BonDiaTV.es | 1080p | 2 |
+| BurrianaTeVe | BurrianaTeVe.es | 1080p | 1 |
 | Canal 10 Emporda | Canal10Emporda.es | 360p | 1 |
 | Canal 3 TV Biar | Canal3TVBiar.es | 480p | 1 |
 | Canal 7 TeleValencia | Canal7TeleValencia.es | 576p | 1 |
@@ -78,6 +79,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Ribera TV | RiberaTV.es | 576p | 1 |
 | RTVC Cardedeu | RTVCCardedeu.es | 1080p | 1 |
 | SX3 | SX3.es | 1080p | 2 |
+| TEF | TEF.es | 576i | 1 |
 | TV Costa Brava | TVCostaBrava.es | 1080p | 1 |
 | TV Girona | TVGirona.es | 1080p | 1 |
 | TV L&#x27;Hospitalet | TVLHospitalet.es | 1080p | 1 |

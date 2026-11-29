@@ -14,6 +14,9 @@ https://goccn.cloud/hls/amanitv/index.m3u8
 #EXTINF:-1 tvg-id="BAMTV.be" tvg-name="BAM-TV" group-title="Culture" tvg-language="fra" tvg-quality="576i",BAM-TV
 https://belafrikamediatv.vedge.infomaniak.com/livecast/ik:belafrikamediatv/manifest.m3u8
 
+#EXTINF:-1 tvg-id="DreamChannel.cm" tvg-name="Dream Channel" group-title="Culture" tvg-language="fra" tvg-quality="1080p",Dream Channel
+https://webtv.dreamtv.cm/memfs/e4f1dd84-8a47-4164-add4-d024efd9a1fa.m3u8
+
 #EXTINF:-1 tvg-id="Evtele.cg" tvg-name="Ev-tele" group-title="Culture" tvg-language="fra" tvg-quality="720p",Ev-tele
 https://playtv4k.live/live/EVTELE/index.m3u8
 

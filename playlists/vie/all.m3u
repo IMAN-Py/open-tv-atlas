@@ -206,6 +206,9 @@ https://freem3u.xyz/api/live/play.m3u8?vid=176
 #EXTINF:-1 tvg-id="ONEChannel.vn" tvg-name="ON E Channel" group-title="Entertainment" tvg-language="vie" tvg-quality="1080p",ON E Channel
 https://freem3u.xyz/api/live/play.m3u8?vid=182
 
+#EXTINF:-1 tvg-id="ONGolf.vn" tvg-name="ON Golf" group-title="Sports" tvg-language="vie" tvg-quality="1080p",ON Golf
+https://vmttv.dpdns.org/tv360/?id=vtvcab-23-golf-channel
+
 #EXTINF:-1 tvg-id="ONInfoTV.vn" tvg-name="ON Info TV" group-title="Business;Entertainment" tvg-language="vie" tvg-quality="1080p",ON Info TV
 https://freem3u.xyz/api/live/play.m3u8?vid=189
 
@@ -373,6 +376,9 @@ http://125hvt.ddns.net:21585/vtv2/playlist.m3u8
 
 #EXTINF:-1 tvg-id="VTV2.vn" tvg-name="VTV2" group-title="Uncategorized" tvg-language="vie" tvg-quality="720p",VTV2
 https://dethich.pw/vtv2/index.m3u8
+
+#EXTINF:-1 tvg-id="VTV3.vn" tvg-name="VTV3" group-title="Uncategorized" tvg-language="vie" tvg-quality="576p",VTV3
+http://125hvt.ddns.net:21585/vtv3/playlist.m3u8
 
 #EXTINF:-1 tvg-id="VTV3.vn" tvg-name="VTV3" group-title="Uncategorized" tvg-language="vie" tvg-quality="720p",VTV3
 https://dethich.pw/vtv3/index.m3u8

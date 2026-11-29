@@ -1261,6 +1261,9 @@ http://170.83.16.50/CANCAO_NOVA/index.m3u8
 #EXTINF:-1 tvg-id="TVCancaoNova.br" tvg-name="TV Cancao Nova" group-title="Uncategorized" tvg-language="por" tvg-quality="720p",TV Cancao Nova
 http://186.219.52.187/cancao_nova/index.m3u8
 
+#EXTINF:-1 tvg-id="TVCaravelas.br" tvg-name="TV Caravelas" group-title="General" tvg-language="por" tvg-quality="1080p",TV Caravelas
+https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8
+
 #EXTINF:-1 tvg-id="TVCarioca.br" tvg-name="TV Carioca" group-title="General" tvg-language="por" tvg-quality="720p",TV Carioca
 https://cdn-tiva-video03-logicahost-com-br.smartbit.co/cariocainternacional1/cariocainternacional1/playlist.m3u8
 
@@ -1538,6 +1541,9 @@ https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
 
 #EXTINF:-1 tvg-id="VRTChannel.br" tvg-name="VRT Channel" group-title="Entertainment" tvg-language="por" tvg-quality="720p",VRT Channel
 https://sistemavrt.vrtchannel.tv.br:3473/stream/play.m3u8
+
+#EXTINF:-1 tvg-id="WayTV.pt" tvg-name="Way TV" group-title="Religious" tvg-language="por" tvg-quality="1080p",Way TV
+https://wayonecloud.b-cdn.net/waytv/waytv1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="WooHoo.br" tvg-name="WooHoo" group-title="Uncategorized" tvg-language="por" tvg-quality="720p",WooHoo
 http://170.83.16.50/WOOHOO/index.m3u8

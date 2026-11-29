@@ -4,7 +4,7 @@
 
 Find free Turkish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**183 channels · 233 stream entries**
+**183 channels · 234 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 233 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u` |
-| HD | 200 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/hd.m3u` |
+| All channels | 234 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u` |
+| HD | 201 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/hd.m3u` |
 | SD / unknown | 33 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/sd.m3u` |
 
 <a id="categories"></a>
@@ -223,7 +223,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TV 264 | TV264.tr | 1080p | 1 |
 | TV 4 | TV4.tr | 720p | 1 |
 | TV 41 | TV41.tr | 720p | 3 |
-| TV 42 | TV42.tr | 576i | 1 |
+| TV 42 | TV42.tr | 1080p, 576i | 2 |
 | TV 52 | TV52.tr | 720p | 1 |
 | TV Den | TVDen.tr | 576p | 1 |
 | TV8 | TV8.tr | 1080p | 2 |

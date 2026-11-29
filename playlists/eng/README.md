@@ -4,7 +4,7 @@
 
 Find free English live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**2505 channels · 4518 stream entries**
+**2507 channels · 4523 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/eng/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 4518 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/all.m3u` |
-| HD | 3458 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/hd.m3u` |
-| SD / unknown | 1060 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/sd.m3u` |
+| All channels | 4523 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/all.m3u` |
+| HD | 3461 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/hd.m3u` |
+| SD / unknown | 1062 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,7 +25,7 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 160 | 336 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/sports.m3u` |
+| Sports | 162 | 340 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/sports.m3u` |
 | Movies | 173 | 273 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/movies.m3u` |
 | News | 197 | 493 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/news.m3u` |
 | Music | 159 | 253 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/music.m3u` |
@@ -148,6 +148,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | ACE Country Radio | ACECountryRadio.us | 480p | 1 |
 | Ace TV | AceTV.us | 480p, 720p | 2 |
 | Acheloos TV | AcheloosTV.gr | 576p | 1 |
+| ACL Cornhole TV | ACLCornholeTV.us | 1080p | 1 |
 | ACN TV | ACNTV.cm | 1080p | 1 |
 | ACNN | ACNN.ng | 480p | 1 |
 | ACTV | ACTV.us | 720p | 1 |
@@ -1475,7 +1476,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | National Geographic | NationalGeographic.us | 720p | 1 |
 | Natural TV | NaturalTV.tr | 720p | 2 |
 | NatureTime | NatureTime.ca | 1080p | 3 |
-| Nautical Channel | NauticalChannel.it | 576p, 720p | 3 |
+| Nautical Channel | NauticalChannel.it | 576p, 720p | 4 |
 | NBA TV | NBATV.us | 1080p, 720p | 4 |
 | NBC | NBC.us | 1080i, 1080p, 720p | 34 |
 | NBC 1 | NBC1.na | 576i | 1 |
@@ -2059,6 +2060,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Sport | Sport.kg | 480p | 1 |
 | Sport 1 Baltic | Sport1Baltic.ua | 1080p | 1 |
 | Sport 5 | Sport5.ua | 1080p | 1 |
+| Sports First TV | SportsFirstTV.us | 1080p | 1 |
 | SportsGrid | SportsGrid.us | 1080p, 720p | 6 |
 | SPTV | SPTV.us | 360p | 1 |
 | SRF info | SRFinfo.ch | 720p | 1 |
@@ -2349,7 +2351,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TV10 | TV10.rw | 720p | 1 |
 | TV2 | TV2.dz | 1080p, 576i | 2 |
 | TV2 | TV2.my | 1080p | 1 |
-| TV3 | TV3.gh | 540p, 576i | 2 |
+| TV3 | TV3.gh | 1080p, 540p, 576i | 3 |
 | TV3 | TV3.ws | 720p | 1 |
 | TV4 | TV4.us | 360p | 1 |
 | TV5Monde Pacific | TV5MondePacific.fr | 1080p, 576i | 3 |
@@ -2461,7 +2463,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Vietnam Today | VietnamToday.vn | 1080p | 2 |
 | VIP TV | VIPTV.aw | 480i, 720p | 2 |
 | VoA TV | VoATV.us | 1080p | 1 |
-| Voyo Events | VoyoEvents.ro | 576i | 1 |
+| Voyo Events | VoyoEvents.ro | 576i | 2 |
 | VSCTV | VSCTV.us | 1080p | 1 |
 | VSH News | VSHNews.pk | 576p | 1 |
 | VSiN | VSiN.us | 720p | 1 |

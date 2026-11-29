@@ -134,7 +134,7 @@ https://s.emisoras.tv:8081/atv/index.m3u8
 https://stream.haislin.com/ls_j3BOKxBbUJ/index.m3u8
 
 #EXTINF:-1 tvg-id="AlternaTV.ar" tvg-name="AlternaTV" group-title="Culture;Documentary;Entertainment;General;Movies;Music" tvg-language="spa" tvg-quality="720p",AlternaTV
-https://tv.alterna.ar/stream/hls/live.m3u8
+https://tv.alterna.ar/web/live.m3u8
 
 #EXTINF:-1 tvg-id="AlturaTV.pe" tvg-name="Altura TV" group-title="General" tvg-language="spa" tvg-quality="720p",Altura TV
 https://live-evg10.tv360.bitel.com.pe/bitel/urbanatv/playlist.m3u8
@@ -550,9 +550,6 @@ https://stream-207963.castr.net/65313d270e749722b6474684/live_55784330f36711ee97
 
 #EXTINF:-1 tvg-id="Canal13Chiquimula.gt" tvg-name="Canal 13 Chiquimula" group-title="General" tvg-language="spa" tvg-quality="720p",Canal 13 Chiquimula
 https://vs20.live.opencaster.com/canal13tlcom_bef56183/index.m3u8
-
-#EXTINF:-1 tvg-id="Canal13Chiquimula.gt" tvg-name="Canal 13 Chiquimula" group-title="General" tvg-language="spa" tvg-quality="1080p",Canal 13 Chiquimula
-https://www.tl.com.gt/live.php?file=0.m3u8
 
 #EXTINF:-1 tvg-id="Canal13Esquipulas.gt" tvg-name="Canal 13 Esquipulas" group-title="General" tvg-language="spa" tvg-quality="720p",Canal 13 Esquipulas
 https://tv91.hostingnuclear.com:19360/intercable/intercable.m3u8
@@ -2314,6 +2311,9 @@ https://live20.bozztv.com/giatv/giatv-onzatv1234/onzatv1234/chunks.m3u8
 #EXTINF:-1 tvg-id="OnzaTV.ve" tvg-name="Onza TV" group-title="General" tvg-language="spa" tvg-quality="720p",Onza TV
 https://stmv1.srvstm.com/gproducciones/gproducciones/playlist.m3u8
 
+#EXTINF:-1 tvg-id="OnzaTV.ve" tvg-name="Onza TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Onza TV
+https://streaming.hostpannel.lat/hls/video_156/index.m3u8
+
 #EXTINF:-1 tvg-id="ORBITTV.do" tvg-name="ORBIT TV" group-title="General" tvg-language="spa" tvg-quality="1080p",ORBIT TV
 https://cnn.hostlagarto.com/orbittv/tracks-v1a1/mono.m3u8
 
@@ -3737,6 +3737,9 @@ https://media.streambrothers.com:19360/8308/8308.m3u8
 
 #EXTINF:-1 tvg-id="WAPATV41.pr" tvg-name="WAPA-TV 4.1" group-title="General" tvg-language="spa" tvg-quality="1080p",WAPA-TV 4.1
 https://wapa.hostless.app/WAPA-TV-4-1.m3u8
+
+#EXTINF:-1 tvg-id="WataVision.ve" tvg-name="Wata Vision" group-title="General" tvg-language="spa" tvg-quality="1080p",Wata Vision
+https://183.giatvcdn.com/giatv/giatv-watavision/watavision/chunks.m3u8
 
 #EXTINF:-1 tvg-id="WataVision.ve" tvg-name="Wata Vision" group-title="General" tvg-language="spa" tvg-quality="576i",Wata Vision
 https://live20.bozztv.com/giatv/giatv-watavision/watavision/chunks.m3u8

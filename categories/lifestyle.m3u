@@ -334,6 +334,9 @@ https://srv.webtvmanager.fr:3697/stream/play.m3u8
 #EXTINF:-1 tvg-id="HangulatTV.hu" tvg-name="Hangulat TV" group-title="Lifestyle" tvg-language="hun" tvg-quality="720p",Hangulat TV
 https://iptv01.eurocable.co.hu/EC-HANGULATTV/index.m3u8
 
+#EXTINF:-1 tvg-id="HGTV.de" tvg-name="HGTV" group-title="Lifestyle" tvg-language="deu" tvg-quality="576i",HGTV
+http://46.244.99.71:8181/stream/18/index.m3u8
+
 #EXTINF:-1 tvg-id="HGTV.hu" tvg-name="HGTV" group-title="Lifestyle" tvg-language="hun" tvg-quality="576i",HGTV
 http://88.212.7.14/live/hgtv_hun/index.m3u8
 

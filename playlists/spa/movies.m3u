@@ -169,12 +169,6 @@ http://200.115.120.1:8000/play/ca030/index.m3u8
 #EXTINF:-1 tvg-id="DePeliculaUS.us" tvg-name="De Pelicula US" group-title="Movies" tvg-language="spa" tvg-quality="720p",De Pelicula US
 http://138.121.15.230:9002/DEPELICULA/index.m3u8
 
-#EXTINF:-1 tvg-id="DHE.us" tvg-name="DHE" group-title="Movies" tvg-language="spa" tvg-quality="1080p",DHE
-http://15.204.246.24:8080/DHEHD/index.m3u8
-
-#EXTINF:-1 tvg-id="DHE.us" tvg-name="DHE" group-title="Movies" tvg-language="spa" tvg-quality="1080p",DHE
-https://cablered.iptvperu.tv:1936/cablered/dhe_new/playlist.m3u8
-
 #EXTINF:-1 tvg-id="FilmArts.ar" tvg-name="Film & Arts" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Film & Arts
 http://15.204.246.24:8080/FilmArtsHD/index.m3u8
 
@@ -359,6 +353,9 @@ https://jmp2.uk/plu-65786888b228b7000843ad9a.m3u8
 
 #EXTINF:-1 tvg-id="PopcornCentral.mx" tvg-name="Popcorn Central" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Popcorn Central
 https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8
+
+#EXTINF:-1 tvg-id="Primired.ar" tvg-name="Primired" group-title="Entertainment;Movies;Series" tvg-language="spa" tvg-quality="1080p",Primired
+https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8
 
 #EXTINF:-1 tvg-id="RakutenTVActionMovies.es" tvg-name="Rakuten TV Action Movies" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Rakuten TV Action Movies
 https://a9c57ec7ec5e4b7daeacc6316a0bb404.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6069/master.m3u8

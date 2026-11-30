@@ -622,12 +622,6 @@ https://live.atlanticotelevision.com/hls/hi/index.m3u8
 #EXTINF:-1 tvg-id="AtlantisRadioTV.pe" tvg-name="Atlantis Radio TV" group-title="General" tvg-language="spa" tvg-quality="720p",Atlantis Radio TV
 https://live-evg8.tv360.bitel.com.pe/bitel/atlantisSRT/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Atreseries.es" tvg-name="Atreseries" group-title="Series" tvg-language="spa" tvg-quality="480p",Atreseries
-https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/a3s.mpd
-
-#EXTINF:-1 tvg-id="Atreseries.es" tvg-name="Atreseries" group-title="Series" tvg-language="spa" tvg-quality="1080p",Atreseries
-https://ignac16.github.io/voxel-tv-streams/a3s.mpd
-
 #EXTINF:-1 tvg-id="ATV.pe" tvg-name="ATV" group-title="General" tvg-language="spa" tvg-quality="720p",ATV
 http://187.102.210.46/ATV/index.m3u8
 
@@ -2789,6 +2783,9 @@ https://streaming.ctvbolivia.com/hlsweb/ctv.m3u8
 #EXTINF:-1 tvg-id="CTV.us" tvg-name="CTV" group-title="Uncategorized" tvg-language="eng;spa" tvg-quality="480p",CTV
 https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/calabasas/G0009_003/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Cubavision.cu" tvg-name="Cubavision" group-title="General" tvg-language="spa" tvg-quality="1080p",Cubavision
+http://103.165.207.108:8000/play/a01q/index.m3u8
+
 #EXTINF:-1 tvg-id="Cubavision.cu" tvg-name="Cubavision" group-title="General" tvg-language="spa" tvg-quality="720p",Cubavision
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://teveo.cu/
@@ -2911,12 +2908,6 @@ https://video2.lhdserver.es/despiertatv/live.m3u8
 
 #EXTINF:-1 tvg-id="DetectiveConan.us" tvg-name="Detective Conan" group-title="Animation;Kids" tvg-language="spa" tvg-quality="720p",Detective Conan
 https://jmp2.uk/plu-629a066860ef810008267b70.m3u8
-
-#EXTINF:-1 tvg-id="DHE.us" tvg-name="DHE" group-title="Movies" tvg-language="spa" tvg-quality="1080p",DHE
-http://15.204.246.24:8080/DHEHD/index.m3u8
-
-#EXTINF:-1 tvg-id="DHE.us" tvg-name="DHE" group-title="Movies" tvg-language="spa" tvg-quality="1080p",DHE
-https://cablered.iptvperu.tv:1936/cablered/dhe_new/playlist.m3u8
 
 #EXTINF:-1 tvg-id="DiasporaTV.pe" tvg-name="Diaspora TV" group-title="Culture" tvg-language="spa" tvg-quality="480i",Diaspora TV
 https://s1.tvdatta.com:3978/live/diasporatvlive.m3u8
@@ -3437,16 +3428,36 @@ http://38.211.118.56:50002/play/a0fa/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn2-mux/playlist.m3u8
 
+#EXTINF:-1 tvg-id="ESPN3LatinAmerica.us" tvg-name="ESPN 3 Latin America" group-title="Sports" tvg-language="spa" tvg-quality="1080p",ESPN 3 Latin America
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://360tv-live1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3.m3u8
+
 #EXTINF:-1 tvg-id="ESPN3LatinAmerica.us" tvg-name="ESPN 3 Latin America" group-title="Sports" tvg-language="spa" tvg-quality="576i",ESPN 3 Latin America
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn3-mux/playlist.m3u8
 
+#EXTINF:-1 tvg-id="ESPN4LatinAmerica.us" tvg-name="ESPN 4 Latin America" group-title="Sports" tvg-language="spa" tvg-quality="1080p",ESPN 4 Latin America
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://360tv-live1.boldmss.com/ESPN_4/ESPN_4.isml/ESPN_4.m3u8
+
 #EXTINF:-1 tvg-id="ESPN5LatinAmerica.us" tvg-name="ESPN 5 Latin America" group-title="Sports" tvg-language="spa" tvg-quality="1080p",ESPN 5 Latin America
 http://181.78.12.119:16123/play/ch19/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPN5LatinAmerica.us" tvg-name="ESPN 5 Latin America" group-title="Sports" tvg-language="spa" tvg-quality="1080p",ESPN 5 Latin America
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://360tv-live1.boldmss.com/ESPN_5/ESPN_5.isml/ESPN_5.m3u8
 
 #EXTINF:-1 tvg-id="ESPN5LatinAmerica.us" tvg-name="ESPN 5 Latin America" group-title="Sports" tvg-language="spa" tvg-quality="720p",ESPN 5 Latin America
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn5-mux/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ESPN6LatinAmerica.us" tvg-name="ESPN 6 Latin America" group-title="Sports" tvg-language="spa" tvg-quality="1080p",ESPN 6 Latin America
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://360tv-live1.boldmss.com/ESPN_6/ESPN_6.isml/ESPN_6.m3u8
+
+#EXTINF:-1 tvg-id="ESPN7LatinAmerica.us" tvg-name="ESPN 7 Latin America" group-title="Sports" tvg-language="spa" tvg-quality="1080p",ESPN 7 Latin America
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://360tv-live1.boldmss.com/ESPN_7/ESPN_7.isml/ESPN_7.m3u8
 
 #EXTINF:-1 tvg-id="ESPN7LatinAmerica.us" tvg-name="ESPN 7 Latin America" group-title="Sports" tvg-language="spa" tvg-quality="1080p",ESPN 7 Latin America
 https://barinaslive1.boldmss.com/ESPN_7/ESPN_7.isml/ESPN_7.m3u8
@@ -3460,12 +3471,13 @@ http://181.78.211.244:8005/play/a08q/index.m3u8
 #EXTINF:-1 tvg-id="ESPNLatinAmerica.us" tvg-name="ESPN Latin America" group-title="Sports" tvg-language="spa" tvg-quality="1080p",ESPN Latin America
 http://190.61.47.54:8000/play/a004/index.m3u8
 
+#EXTINF:-1 tvg-id="ESPNLatinAmerica.us" tvg-name="ESPN Latin America" group-title="Sports" tvg-language="spa" tvg-quality="1080p",ESPN Latin America
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://360tv-live1.boldmss.com/ESPN/ESPN.isml/ESPN.m3u8
+
 #EXTINF:-1 tvg-id="ESPNLatinAmerica.us" tvg-name="ESPN Latin America" group-title="Sports" tvg-language="spa" tvg-quality="576i",ESPN Latin America
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn-mux/chunks.m3u8
-
-#EXTINF:-1 tvg-id="ESPNLatinAmerica.us" tvg-name="ESPN Latin America" group-title="Sports" tvg-language="spa" tvg-quality="1080p",ESPN Latin America
-https://barinaslive1.boldmss.com/ESPN/ESPN.isml/ESPN.m3u8
 
 #EXTINF:-1 tvg-id="ESPNLatinAmerica.us" tvg-name="ESPN Latin America" group-title="Sports" tvg-language="spa" tvg-quality="480i",ESPN Latin America
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
@@ -6405,6 +6417,9 @@ https://60417ddeaf0d9.streamlock.net/telemetrika/smil:telemetrika.smil/playlist.
 
 #EXTINF:-1 tvg-id="Primavera15.pe" tvg-name="Primavera 15" group-title="General" tvg-language="spa" tvg-quality="480i",Primavera 15
 https://mc.servidor.stream:19360/8244/8244.m3u8
+
+#EXTINF:-1 tvg-id="Primired.ar" tvg-name="Primired" group-title="Entertainment;Movies;Series" tvg-language="spa" tvg-quality="1080p",Primired
+https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8
 
 #EXTINF:-1 tvg-id="PrimitivosTV.cl" tvg-name="Primitivos TV" group-title="General" tvg-language="spa" tvg-quality="720p",Primitivos TV
 https://5eaccbab48461.streamlock.net:1936/heqhvtgebg/heqhvtgebg/playlist.m3u8
@@ -9757,7 +9772,7 @@ https://cdn-edge1.cef-technology.com/wow/wow_tv/playlist.m3u8
 https://service.cdn-stream.com/wow/wow_tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="WOXTV.us" tvg-name="WOX TV" group-title="Music" tvg-language="spa" tvg-quality="1080p",WOX TV
-https://tuvideoonline.com.ar:3332/live/xlevelmedialive.m3u8
+https://www.woxtv.net/senal/woxtv.m3u8
 
 #EXTINF:-1 tvg-id="Wtv.pe" tvg-name="Wtv" group-title="General" tvg-language="spa" tvg-quality="720p",Wtv
 https://live-evg7.tv360.bitel.com.pe/bitel/ncanalSRT/playlist.m3u8

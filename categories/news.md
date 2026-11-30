@@ -4,7 +4,7 @@
 
 Browse live news channels from the iptv-org collection. Use the worldwide M3U playlist or choose a language below. English appears first, followed by Farsi, then the other available languages.
 
-**1025 channels · 2185 stream entries**
+**1026 channels · 2186 stream entries**
 
 ## All languages
 
@@ -53,7 +53,7 @@ https://iman-py.github.io/open-tv-atlas/categories/news.m3u
 | [Haitian](../playlists/hat/README.md) | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/hat/news.m3u` |
 | [Hebrew](../playlists/heb/README.md) | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/news.m3u` |
 | [Hindi](../playlists/hin/README.md) | 118 | 307 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/news.m3u` |
-| [Hungarian](../playlists/hun/README.md) | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/news.m3u` |
+| [Hungarian](../playlists/hun/README.md) | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/news.m3u` |
 | [Icelandic](../playlists/isl/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/isl/news.m3u` |
 | [Indonesian](../playlists/ind/README.md) | 10 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/news.m3u` |
 | [Italian](../playlists/ita/README.md) | 17 | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/news.m3u` |

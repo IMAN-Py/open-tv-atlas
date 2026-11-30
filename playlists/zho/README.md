@@ -4,7 +4,7 @@
 
 Find free Chinese live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**216 channels · 378 stream entries**
+**217 channels · 379 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/zho/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 378 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/all.m3u` |
+| All channels | 379 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/all.m3u` |
 | HD | 198 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/hd.m3u` |
-| SD / unknown | 180 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/sd.m3u` |
+| SD / unknown | 181 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -38,7 +38,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 7 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/culture.m3u` |
 | Education | 9 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/education.m3u` |
 | Family | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/family.m3u` |
-| General | 53 | 92 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/general.m3u` |
+| General | 54 | 93 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/general.m3u` |
 | Legislative | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/legislative.m3u` |
 | Lifestyle | 10 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/lifestyle.m3u` |
 | Outdoor | 2 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/outdoor.m3u` |
@@ -263,6 +263,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Xinjiang TV 1 | XinjiangTV1.cn | 576i | 1 |
 | Xizang TV Chinese | XizangTVChinese.cn | 576i | 1 |
 | Xuzhou Economic Life Channel | XuzhouEconomicLifeChannel.cn | 1080p | 1 |
+| Yanbian Cinese Comprehensive Channel | YanbianCineseComprehensiveChannel.cn | 576i | 1 |
 | Yanbian Satellite TV | YanbianSatelliteTV.cn | 576p, 720p | 4 |
 | Yichang Sanxia General Channel | YichangSanxiaGeneralChannel.cn | 576i | 1 |
 | Yichang Sanxia Travel &amp; Life Channel | YichangSanxiaTravelLifeChannel.cn | 576i | 1 |

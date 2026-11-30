@@ -2,21 +2,45 @@
 #EXTINF:-1 tvg-id="CharanaTV.lk" tvg-name="Charana TV" group-title="Education;Entertainment" tvg-language="sin" tvg-quality="360p",Charana TV
 https://edge3-moblive.yuppcdn.net/transhd2/smil:chtv05.smil/index.m3u8
 
+#EXTINF:-1 tvg-id="HiruTV.lk" tvg-name="Hiru TV" group-title="Entertainment" tvg-language="sin" tvg-quality="576p",Hiru TV
+https://str001.peotv.lk/ndrm/live/hiru/stream_0/index.m3u8
+
 #EXTINF:-1 tvg-id="HiruTV.lk" tvg-name="Hiru TV" group-title="Entertainment" tvg-language="sin" tvg-quality="360p",Hiru TV
 https://tv.hiruhost.com:1936/8012/8012/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ITN.lk" tvg-name="ITN" group-title="Entertainment" tvg-language="sin" tvg-quality="576p",ITN
+https://str001.peotv.lk/ndrm/live/itn/master.m3u8
 
 #EXTINF:-1 tvg-id="JayaTV.lk" tvg-name="Jaya TV" group-title="Religious" tvg-language="sin" tvg-quality="480p",Jaya TV
 https://edge3-moblive.yuppcdn.net/drm/smil:jayamagatvdrm.smil/index.m3u8
 
+#EXTINF:-1 tvg-id="Rupavahini.lk" tvg-name="Rupavahini" group-title="Uncategorized" tvg-language="sin" tvg-quality="576p",Rupavahini
+https://str001.peotv.lk/ndrm/live/rupavahini/master.m3u8
+
 #EXTINF:-1 tvg-id="ShraddhaTV.lk" tvg-name="Shraddha TV" group-title="Uncategorized" tvg-language="sin" tvg-quality="480p",Shraddha TV
 https://edge3-moblive.yuppcdn.net/drm1/smil:shraddhatvdrm.smil/index.m3u8
 
+#EXTINF:-1 tvg-id="SirasaTV.lk" tvg-name="Sirasa TV" group-title="Uncategorized" tvg-language="sin" tvg-quality="576p",Sirasa TV
+https://str001.peotv.lk/ndrm/live/sirasa/master.m3u8
+
 #EXTINF:-1 tvg-id="SiyathaTV.lk" tvg-name="Siyatha TV" group-title="Uncategorized" tvg-language="sin" tvg-quality="576p",Siyatha TV
 https://rtmp01.voaplus.com/hls/6x6ik312qk4grfxocfcv.m3u8
+
+#EXTINF:-1 tvg-id="SiyathaTV.lk" tvg-name="Siyatha TV" group-title="Uncategorized" tvg-language="sin" tvg-quality="576p",Siyatha TV
+https://str001.peotv.lk/ndrm/live/siyatha/master.m3u8
+
+#EXTINF:-1 tvg-id="Swarnavahini.lk" tvg-name="Swarnavahini" group-title="Uncategorized" tvg-language="sin" tvg-quality="576p",Swarnavahini
+https://str001.peotv.lk/ndrm/live/swarnawahini/master.m3u8
 
 #EXTINF:-1 tvg-id="Swarnavahini.lk" tvg-name="Swarnavahini" group-title="Uncategorized" tvg-language="sin" tvg-quality="480p",Swarnavahini
 https://teledrama.ebc.lk/TTT/proxy.php
 
 #EXTINF:-1 tvg-id="TheBuddhist.lk" tvg-name="The Buddhist" group-title="Uncategorized" tvg-language="sin" tvg-quality="480p",The Buddhist
 https://edge3-moblive.yuppcdn.net/drm1/smil:thebuddhistdrm.smil/index.m3u8
+
+#EXTINF:-1 tvg-id="TNLTV.lk" tvg-name="TNL TV" group-title="General" tvg-language="eng;sin" tvg-quality="576p",TNL TV
+https://str001.peotv.lk/ndrm/live/tv-supreme/master.m3u8
+
+#EXTINF:-1 tvg-id="TVDerana.lk" tvg-name="TV Derana" group-title="Uncategorized" tvg-language="sin" tvg-quality="576p",TV Derana
+https://str001.peotv.lk/ndrm/live/derana/master.m3u8
 

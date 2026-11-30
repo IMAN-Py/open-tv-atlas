@@ -957,6 +957,9 @@ http://200.32.231.178/USA_NETWORK/index.m3u8
 http://89.45.22.101:8011/play/a001/index.m3u8
 
 #EXTINF:-1 tvg-id="VoyoEvents.ro" tvg-name="Voyo Events" group-title="Sports" tvg-language="eng;ron" tvg-quality="576i",Voyo Events
+http://89.45.22.101:8011/play/a002/index.m3u8
+
+#EXTINF:-1 tvg-id="VoyoEvents.ro" tvg-name="Voyo Events" group-title="Sports" tvg-language="eng;ron" tvg-quality="576i",Voyo Events
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv-plus5/live_fullhd?offsetSeconds=0
 
 #EXTINF:-1 tvg-id="Willow.us" tvg-name="Willow" group-title="Sports" tvg-language="eng" tvg-quality="720p",Willow

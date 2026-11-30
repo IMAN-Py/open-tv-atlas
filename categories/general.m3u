@@ -3297,6 +3297,9 @@ https://ip.pdtvhd.com/Khmer/streams/CTV8HD.m3u8
 #EXTINF:-1 tvg-id="CTV8HD.kh" tvg-name="CTV8 HD" group-title="General" tvg-language="khm" tvg-quality="576i",CTV8 HD
 https://server.dtvhd.com/memfs/92d5968d-1b58-486d-a1ba-7b5a3f21c16c.m3u8
 
+#EXTINF:-1 tvg-id="Cubavision.cu" tvg-name="Cubavision" group-title="General" tvg-language="spa" tvg-quality="1080p",Cubavision
+http://103.165.207.108:8000/play/a01q/index.m3u8
+
 #EXTINF:-1 tvg-id="Cubavision.cu" tvg-name="Cubavision" group-title="General" tvg-language="spa" tvg-quality="720p",Cubavision
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://teveo.cu/
@@ -3348,6 +3351,9 @@ https://live.mediatech.vn/live/285b59a111d76974225a8e3004bfc31a509/chunklist.m3u
 
 #EXTINF:-1 tvg-id="DaNangTV2.vn" tvg-name="Da Nang TV2" group-title="General" tvg-language="vie" tvg-quality="1080p",Da Nang TV2
 https://live.mediatech.vn/live/2859145290d0d7947ef88b6240123b62474/chunklist.m3u8
+
+#EXTINF:-1 tvg-id="DaabaaruTV.bj" tvg-name="Daabaaru TV" group-title="General" tvg-language="fra" tvg-quality="1080p",Daabaaru TV
+https://tv.daabaaru.bj/hls/live.m3u8
 
 #EXTINF:-1 tvg-id="DaAi1.tw" tvg-name="DaAi 1" group-title="General" tvg-language="zho" tvg-quality="720p",DaAi 1
 https://pulltv1.wanfudaluye.com/live/tv1.m3u8
@@ -5363,6 +5369,9 @@ https://live.artidijitalmedya.com/artidijital_kaytv/kaytv/playlist.m3u8
 #EXTINF:-1 tvg-id="Kay2HD.pk" tvg-name="Kay2 HD" group-title="General" tvg-language="urd" tvg-quality="1080p",Kay2 HD
 http://103.250.28.74:8000/play/a027/index.m3u8
 
+#EXTINF:-1 tvg-id="KayiTV.tr" tvg-name="Kayi TV" group-title="General" tvg-language="tur" tvg-quality="1080p",Kayi TV
+https://mediaserver1.castpin.com/hls/kayitv/index.m3u8
+
 #EXTINF:-1 tvg-id="KBSWorld.kr" tvg-name="KBS World" group-title="General" tvg-language="eng;kor" tvg-quality="576p",KBS World
 http://31.148.48.15/KBS_World/index.m3u8
 
@@ -6397,6 +6406,9 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-wfld-lgus/playlist
 
 #EXTINF:-1 tvg-id="MNT.us" tvg-name="MNT" group-title="General" tvg-language="eng" tvg-quality="720p",MNT
 https://live-streaming-mcdn.api.graylive.quickplay.com/woio-xos1-input-1/woio-xos1-input-1.isml/woio-xos1-input-1-audio_eng=96000-video=388000.m3u8
+
+#EXTINF:-1 tvg-id="MojTV.tr" tvg-name="Moj TV" group-title="General" tvg-language="ara" tvg-quality="1080p",Moj TV
+https://mojhls.wns.live/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="Moji.id" tvg-name="Moji" group-title="General" tvg-language="eng;ind" tvg-quality="480p",Moji
 https://op-flashcon-digdayahd-1.dens.tv/h/h207/01.m3u8
@@ -7708,6 +7720,9 @@ https://panel.host-live.com:19360/20004/20004.m3u8
 
 #EXTINF:-1 tvg-id="PancheTelevision.co" tvg-name="Panche Television" group-title="General" tvg-language="spa" tvg-quality="576i",Panche Television
 https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8
+
+#EXTINF:-1 tvg-id="PanerexTV.pl" tvg-name="PanerexTV" group-title="General" tvg-language="pol" tvg-quality="1080p",PanerexTV
+https://owncast.rudd-adhara.ts.net/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="PannonTV.rs" tvg-name="Pannon TV" group-title="General" tvg-language="srp" tvg-quality="648p",Pannon TV
 https://stream.nmih.hu:4102/live.m3u8
@@ -10362,6 +10377,9 @@ https://streamingcws30.com/tn8/videotn8/playlist.m3u8
 #EXTINF:-1 tvg-id="TNH.ht" tvg-name="TNH" group-title="General" tvg-language="fra;hat" tvg-quality="720p",TNH
 https://bozztv.com/dvrfl03/hdirect/hdirect-telecaraibes/index.m3u8
 
+#EXTINF:-1 tvg-id="TNLTV.lk" tvg-name="TNL TV" group-title="General" tvg-language="eng;sin" tvg-quality="576p",TNL TV
+https://str001.peotv.lk/ndrm/live/tv-supreme/master.m3u8
+
 #EXTINF:-1 tvg-id="TNORadio.ve" tvg-name="TNO Radio" group-title="General" tvg-language="spa" tvg-quality="720p",TNO Radio
 https://stmv1.srvstm.com/tnovideo1/tnovideo1/playlist.m3u8
 
@@ -11734,9 +11752,6 @@ https://wdrlokalzeit.akamaized.net/hls/live/2018028-b/wdrlz_wuppertal/master.m3u
 #EXTINF:-1 tvg-id="WDRFernsehen.de" tvg-name="WDR Fernsehen" group-title="General" tvg-language="deu" tvg-quality="720p",WDR Fernsehen
 https://wdrlokalzeit.akamaized.net/hls/live/2023550-b/wdrlz_koeln/master.m3u8
 
-#EXTINF:-1 tvg-id="WedoTVAmor.ch" tvg-name="Wedo TV Amor" group-title="General" tvg-language="eng" tvg-quality="1080p",Wedo TV Amor
-https://amg00735-videosolutions-amg00735c15-wedotv-eu-1915.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedoamor-wedotveu/playlist.m3u8
-
 #EXTINF:-1 tvg-id="WeertFMTV.nl" tvg-name="WeertFM TV" group-title="General" tvg-language="nld" tvg-quality="720p",WeertFM TV
 https://ms2.mx-cd.net/tv/151-573495/WeertFM_TV.smil/playlist.m3u8
 
@@ -11814,6 +11829,9 @@ https://ss2.tvrdomi.com:1936/xtremochannel/xtremochannel/playlist.m3u8
 
 #EXTINF:-1 tvg-id="XVTV.hu" tvg-name="XV TV" group-title="General" tvg-language="hun" tvg-quality="480p",XV TV
 https://cloudfront44.lexanetwork.com:1344/relay01/HDE051.sdp/playlist.m3u8
+
+#EXTINF:-1 tvg-id="YanbianCineseComprehensiveChannel.cn" tvg-name="Yanbian Cinese Comprehensive Channel" group-title="General" tvg-language="zho" tvg-quality="576i",Yanbian Cinese Comprehensive Channel
+https://srs.iybtv.cn/video/YBTV11/index.m3u8
 
 #EXTINF:-1 tvg-id="YaPervyy.ru" tvg-name="YaPervyy" group-title="General" tvg-language="rus" tvg-quality="1080p",YaPervyy
 https://yaroslavl.mediacdn.ru/cdn/pervyaroslavsk/playlist.m3u8

@@ -4,7 +4,7 @@
 
 Find free Spanish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**2335 channels · 3244 stream entries**
+**2336 channels · 3247 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/spa/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 3244 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/all.m3u` |
-| HD | 2541 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/hd.m3u` |
-| SD / unknown | 703 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/sd.m3u` |
+| All channels | 3247 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/all.m3u` |
+| HD | 2545 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/hd.m3u` |
+| SD / unknown | 702 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,14 +25,14 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 70 | 109 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/sports.m3u` |
-| Movies | 102 | 143 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/movies.m3u` |
+| Sports | 72 | 114 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/sports.m3u` |
+| Movies | 102 | 142 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/movies.m3u` |
 | News | 129 | 216 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/news.m3u` |
 | Music | 199 | 232 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/music.m3u` |
 | Kids | 54 | 102 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/kids.m3u` |
 | Documentary | 21 | 46 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/documentary.m3u` |
-| Series | 73 | 108 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/series.m3u` |
-| Entertainment | 174 | 256 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/entertainment.m3u` |
+| Series | 73 | 107 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/series.m3u` |
+| Entertainment | 175 | 257 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/entertainment.m3u` |
 | Animation | 36 | 61 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/animation.m3u` |
 | Auto | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/auto.m3u` |
 | Business | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/business.m3u` |
@@ -42,7 +42,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 42 | 50 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/culture.m3u` |
 | Education | 37 | 43 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/education.m3u` |
 | Family | 12 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/family.m3u` |
-| General | 890 | 1249 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/general.m3u` |
+| General | 890 | 1250 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/general.m3u` |
 | Legislative | 32 | 36 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/legislative.m3u` |
 | Lifestyle | 18 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/lifestyle.m3u` |
 | Outdoor | 12 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/outdoor.m3u` |
@@ -206,7 +206,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | ATL 26 | ATL26.us | 480i | 1 |
 | Atlantico Television | AtlanticoTelevision.es | 1080p | 1 |
 | Atlantis Radio TV | AtlantisRadioTV.pe | 720p | 1 |
-| Atreseries | Atreseries.es | 1080p, 480p | 2 |
 | ATV | ATV.pe | 1080p, 480i, 720p | 4 |
 | ATV Sur | ATVSur.pe | 1080p, 720p | 4 |
 | ATV+ | ATVPlus.pe | 1080p, 480i, 720p | 5 |
@@ -688,7 +687,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | CTT Canal 49 | CTTCanal49.do | 1080p | 1 |
 | CTV | CTV.bo | 1080p, 480i, 720p | 5 |
 | CTV | CTV.us | 480p | 1 |
-| Cubavision | Cubavision.cu | 720p | 1 |
+| Cubavision | Cubavision.cu | 1080p, 720p | 2 |
 | Cubavision Internacional | CubavisionInternacional.cu | 1080p, 720p | 2 |
 | Cultura 24 | Cultura24.pe | 720p | 1 |
 | Cumbia Mix | CumbiaMix.ar | 720p | 1 |
@@ -719,7 +718,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Desde El Sur TV | DesdeElSurTV.uy | 576i | 1 |
 | Despierta TV | DespiertaTV.mx | 1080p | 1 |
 | Detective Conan | DetectiveConan.us | 720p | 1 |
-| DHE | DHE.us | 1080p | 2 |
 | Diaspora TV | DiasporaTV.pe | 480i | 1 |
 | Diez TV Las Villas | DiezTVLasVillas.es | 1080p | 1 |
 | Diez TV Ubeda | DiezTVUbeda.es | 1080p | 1 |
@@ -829,9 +827,11 @@ Availability is not verified. Use your browser’s Find command to search this t
 | ESNE TV | ESNETV.us | 720p | 1 |
 | Espiritu Santo Y Fuego TV | EspirituSantoYFuegoTV.gt | 480p | 1 |
 | ESPN 2 Latin America | ESPN2LatinAmerica.us | 1080p, 576i | 3 |
-| ESPN 3 Latin America | ESPN3LatinAmerica.us | 576i | 1 |
-| ESPN 5 Latin America | ESPN5LatinAmerica.us | 1080p, 720p | 2 |
-| ESPN 7 Latin America | ESPN7LatinAmerica.us | 1080p | 1 |
+| ESPN 3 Latin America | ESPN3LatinAmerica.us | 1080p, 576i | 2 |
+| ESPN 4 Latin America | ESPN4LatinAmerica.us | 1080p | 1 |
+| ESPN 5 Latin America | ESPN5LatinAmerica.us | 1080p, 720p | 3 |
+| ESPN 6 Latin America | ESPN6LatinAmerica.us | 1080p | 1 |
+| ESPN 7 Latin America | ESPN7LatinAmerica.us | 1080p | 2 |
 | ESPN Deportes | ESPNDeportes.us | 720p | 1 |
 | ESPN Latin America | ESPNLatinAmerica.us | 1080p, 480i, 576i | 5 |
 | ESPN Premium | ESPNPremium.ar | 1080i, 1080p, 576i | 3 |
@@ -1539,6 +1539,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Presencia Television | PresenciaTelevision.gt | 720p | 2 |
 | Presumiendo Mexico | PresumiendoMexico.mx | 720p | 1 |
 | Primavera 15 | Primavera15.pe | 480i | 1 |
+| Primired | Primired.ar | 1080p | 1 |
 | Primitivos TV | PrimitivosTV.cl | 720p | 1 |
 | Proclamacion TV | ProclamacionTV.ve | 480i | 1 |
 | Productiva TV | ProductivaTV.py | 1080p, 720p | 2 |

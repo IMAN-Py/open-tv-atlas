@@ -645,8 +645,8 @@ https://liveingesta118.cdnmedia.tv/canaltro2live/smil:troplus.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalWomtv.co" tvg-name="Canal Womtv" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",Canal Womtv
 https://live.amelbatv.co:81/womtvlive/index.m3u8
 
-#EXTINF:-1 tvg-id="CanalPlus.fr" tvg-name="Canal+" group-title="Entertainment" tvg-language="fra" tvg-quality="576i",Canal+
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4177424223ffc540a587de
+#EXTINF:-1 tvg-id="CanalPlus.fr" tvg-name="Canal+" group-title="Entertainment" tvg-language="fra" tvg-quality="1080p",Canal+
+https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/4177424223ffc540a587de
 
 #EXTINF:-1 tvg-id="Canale5.it" tvg-name="Canale 5" group-title="Entertainment" tvg-language="ita" tvg-quality="1080i",Canale 5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -1614,6 +1614,9 @@ https://linear-59.frequency.stream/dist/plex/59/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="HiYAH.us" tvg-name="Hi-YAH!" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Hi-YAH!
 https://linear-59.frequency.stream/dist/xumo/59/hls/master/playlist.m3u8
 
+#EXTINF:-1 tvg-id="HiruTV.lk" tvg-name="Hiru TV" group-title="Entertainment" tvg-language="sin" tvg-quality="576p",Hiru TV
+https://str001.peotv.lk/ndrm/live/hiru/stream_0/index.m3u8
+
 #EXTINF:-1 tvg-id="HiruTV.lk" tvg-name="Hiru TV" group-title="Entertainment" tvg-language="sin" tvg-quality="360p",Hiru TV
 https://tv.hiruhost.com:1936/8012/8012/playlist.m3u8
 
@@ -1742,6 +1745,9 @@ https://59d7d6f47d7fc.streamlock.net/italia2/italia2/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Italia2.it" tvg-name="Italia 2" group-title="Entertainment" tvg-language="ita" tvg-quality="576i",Italia 2
 https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(i2)/index.m3u8
+
+#EXTINF:-1 tvg-id="ITN.lk" tvg-name="ITN" group-title="Entertainment" tvg-language="sin" tvg-quality="576p",ITN
+https://str001.peotv.lk/ndrm/live/itn/master.m3u8
 
 #EXTINF:-1 tvg-id="ITVDeportes.mx" tvg-name="ITV Deportes" group-title="Entertainment;Sports" tvg-language="spa" tvg-quality="720p",ITV Deportes
 https://jmp2.uk/plu-63f7e3f9dff38e00082a57af.m3u8
@@ -2104,6 +2110,9 @@ http://iptv.makrodigitaltv.makrodigital.com:8081/makrodigitaltelevision/iptv/pla
 #EXTINF:-1 tvg-id="MakroDigitalTelevision.ec" tvg-name="MakroDigital Television" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",MakroDigital Television
 #EXTVLCOPT:http-referrer=https://makrodigitaltelevision.com
 https://makrodigitaltv.makrodigital.com/makrodigitaltelevision/iptv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MalabarChannelLive.in" tvg-name="Malabar Channel Live" group-title="Entertainment" tvg-language="mal" tvg-quality="720p",Malabar Channel Live
+http://cloud.logichost.in:1935/live/malabarnews/index.m3u8
 
 #EXTINF:-1 tvg-id="MalabarPlus.in" tvg-name="Malabar Plus" group-title="Entertainment" tvg-language="mal" tvg-quality="720p",Malabar Plus
 http://cloud.logichost.in:1935/live/mplus/index.m3u8
@@ -2519,6 +2528,9 @@ https://stream.ottlive.co.in/nammatv/index.m3u8
 #EXTINF:-1 tvg-id="Nasim.ir" tvg-name="Nasim" group-title="Entertainment" tvg-language="fas" tvg-quality="1080p",Nasim
 https://ncdn.telewebion.ir/nasim/live/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Nattuvartha.in" tvg-name="Nattuvartha" group-title="Entertainment" tvg-language="mal" tvg-quality="1080p",Nattuvartha
+https://live.skystream.in/live/nattuvartha5945/tracks-v1a1/mono.m3u8
+
 #EXTINF:-1 tvg-id="NBCLXHome.us" tvg-name="NBC LX Home" group-title="Entertainment;Lifestyle" tvg-language="eng" tvg-quality="720p",NBC LX Home
 https://dn7vkzd5khpp3.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-jnz0hbnuaajo2/b3d9d2ee-94c1-4de2-bb46-b1ed009f4f30/4.m3u8
 
@@ -2922,6 +2934,9 @@ https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8
 
 #EXTINF:-1 tvg-id="PrimeCanadaTV.ca" tvg-name="Prime Canada TV" group-title="Entertainment" tvg-language="pan" tvg-quality="720p",Prime Canada TV
 http://cdn27.live247stream.com/primecanada/247/primecanada/stream1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Primired.ar" tvg-name="Primired" group-title="Entertainment;Movies;Series" tvg-language="spa" tvg-quality="1080p",Primired
+https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8
 
 #EXTINF:-1 tvg-id="PronemsTV.do" tvg-name="Pronems TV" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Pronems TV
 https://fox.hostlagarto.com:8081/pronemstv/playlist.m3u8

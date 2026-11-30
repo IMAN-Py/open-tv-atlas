@@ -15,8 +15,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/eng/all.m3u
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
 | All channels | 4523 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/all.m3u` |
-| HD | 3461 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/hd.m3u` |
-| SD / unknown | 1062 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/sd.m3u` |
+| HD | 3459 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/hd.m3u` |
+| SD / unknown | 1064 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,12 +25,12 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 162 | 340 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/sports.m3u` |
+| Sports | 162 | 341 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/sports.m3u` |
 | Movies | 173 | 273 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/movies.m3u` |
 | News | 197 | 493 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/news.m3u` |
 | Music | 159 | 253 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/music.m3u` |
-| Kids | 140 | 243 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/kids.m3u` |
-| Documentary | 85 | 178 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/documentary.m3u` |
+| Kids | 140 | 242 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/kids.m3u` |
+| Documentary | 84 | 177 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/documentary.m3u` |
 | Series | 194 | 463 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/series.m3u` |
 | Entertainment | 226 | 354 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/entertainment.m3u` |
 | Animation | 48 | 83 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/animation.m3u` |
@@ -47,7 +47,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Lifestyle | 57 | 91 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/lifestyle.m3u` |
 | Outdoor | 27 | 79 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/outdoor.m3u` |
 | Relax | 9 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/relax.m3u` |
-| Religious | 218 | 276 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/religious.m3u` |
+| Religious | 219 | 277 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/religious.m3u` |
 | Science | 7 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/science.m3u` |
 | Shop | 27 | 42 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/shop.m3u` |
 | Travel | 30 | 54 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/travel.m3u` |
@@ -195,6 +195,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | AMC | AMC.us | 1080p | 1 |
 | AMC Europe | AMCEurope.uk | 576i | 3 |
 | AMC Thrillers | AMCThrillers.us | 1080p | 1 |
+| Amenuveve TV | AmenuveveTV.gh | 1080p | 1 |
 | America&#x27;s Next Top Model | AmericasNextTopModel.us | 720p | 2 |
 | America&#x27;s Test Kitchen | AmericasTestKitchen.us | 1080p, 720p | 5 |
 | America&#x27;s Voice | AmericasVoice.us | 720p | 1 |
@@ -1542,7 +1543,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Nick Jr. | NickJr.de | 576i | 1 |
 | Nick Jr. | NickJr.it | 576i, 720p | 2 |
 | Nick Jr. | NickJr.ro | 576i | 1 |
-| Nick Jr. | NickJr.us | 720p | 3 |
+| Nick Jr. | NickJr.us | 720p | 2 |
 | Nick Jr. Pluto TV | NickJrPlutoTV.us | 720p | 2 |
 | Nick/Comedy Central +1 | NickComedyCentralPlus1.de | 576i | 1 |
 | Nickelodeon | Nickelodeon.au | 576i | 1 |
@@ -2271,6 +2272,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TLN Media San Francisco | TLNMediaSanFrancisco.us | 720p | 1 |
 | TMZ | TMZ.us | 1080p | 1 |
 | TNA Wrestling Channel | TNAWrestlingChannel.pl | 720p | 2 |
+| TNL TV | TNLTV.lk | 576p | 1 |
 | TNN16 | TNN16.th | 576p, 720p | 2 |
 | TNT | TNT.us | 720p | 3 |
 | TNT Latin America | TNTLatinAmerica.us | 1080p | 1 |
@@ -2463,7 +2465,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Vietnam Today | VietnamToday.vn | 1080p | 2 |
 | VIP TV | VIPTV.aw | 480i, 720p | 2 |
 | VoA TV | VoATV.us | 1080p | 1 |
-| Voyo Events | VoyoEvents.ro | 576i | 2 |
+| Voyo Events | VoyoEvents.ro | 576i | 3 |
 | VSCTV | VSCTV.us | 1080p | 1 |
 | VSH News | VSHNews.pk | 576p | 1 |
 | VSiN | VSiN.us | 720p | 1 |
@@ -2491,8 +2493,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | WeatherNation | WeatherNation.us | 1080p, 720p | 5 |
 | WeatherSpy | WeatherSpy.au | 720p | 1 |
 | WeatherSpy | WeatherSpy.us | 720p | 1 |
-| Wedo Big Stories | WedoBigStories.ch | 1080p | 1 |
-| Wedo TV Amor | WedoTVAmor.ch | 1080p | 1 |
 | Weeds &amp; Nurse Jackie | WeedsNurseJackie.us | 1080p, 720p | 2 |
 | WeHoTV | WeHoTV.us | 360p | 1 |
 | Western TV | WesternTV.us | 480i | 1 |

@@ -77,6 +77,9 @@ https://folxsloapp.b-cdn.net/1080p/index.m3u8
 #EXTINF:-1 tvg-id="Handystar.de" tvg-name="Handystar" group-title="Shop" tvg-language="deu" tvg-quality="404p",Handystar
 https://sparhandytv.cdn.ses-ps.com/live/channel01/hls/index.m3u8
 
+#EXTINF:-1 tvg-id="HGTV.de" tvg-name="HGTV" group-title="Lifestyle" tvg-language="deu" tvg-quality="576i",HGTV
+http://46.244.99.71:8181/stream/18/index.m3u8
+
 #EXTINF:-1 tvg-id="HSETrend.de" tvg-name="HSE Trend" group-title="Shop" tvg-language="deu" tvg-quality="576p",HSE Trend
 https://hse24trend.akamaized.net/hls/live/2006597/hse24trend/playlist.m3u8
 

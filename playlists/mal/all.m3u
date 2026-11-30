@@ -252,6 +252,9 @@ https://932y4x26ljv8-hls-live.5centscdn.com/victers/tv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="MagnavisionTV.uk" tvg-name="Magnavision TV" group-title="Entertainment" tvg-language="mal" tvg-quality="720p",Magnavision TV
 https://manatv.akamaized.net/120723/smil:magnavision.smil/playlist.m3u8
 
+#EXTINF:-1 tvg-id="MalabarChannelLive.in" tvg-name="Malabar Channel Live" group-title="Entertainment" tvg-language="mal" tvg-quality="720p",Malabar Channel Live
+http://cloud.logichost.in:1935/live/malabarnews/index.m3u8
+
 #EXTINF:-1 tvg-id="MalabarPlus.in" tvg-name="Malabar Plus" group-title="Entertainment" tvg-language="mal" tvg-quality="720p",Malabar Plus
 http://cloud.logichost.in:1935/live/mplus/index.m3u8
 
@@ -338,6 +341,9 @@ https://livemtaasia.akamaized.net/hls/live/2039224/mtaasia2/playlist.m3u8
 
 #EXTINF:-1 tvg-id="NVision.in" tvg-name="N Vision" group-title="Entertainment" tvg-language="mal" tvg-quality="1080p",N Vision
 https://ipcloud.live/nvision/nvisionhd/index.m3u8
+
+#EXTINF:-1 tvg-id="Nattuvartha.in" tvg-name="Nattuvartha" group-title="Entertainment" tvg-language="mal" tvg-quality="1080p",Nattuvartha
+https://live.skystream.in/live/nattuvartha5945/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="NewVisionHD.in" tvg-name="New Vision HD" group-title="Entertainment" tvg-language="mal" tvg-quality="576p",New Vision HD
 https://live.skystream.in/live/newvision2924/index.m3u8

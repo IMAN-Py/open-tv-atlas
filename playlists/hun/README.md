@@ -4,7 +4,7 @@
 
 Find free Hungarian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**165 channels · 188 stream entries**
+**166 channels · 189 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/hun/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 188 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/all.m3u` |
+| All channels | 189 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/all.m3u` |
 | HD | 59 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/hd.m3u` |
-| SD / unknown | 129 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/sd.m3u` |
+| SD / unknown | 130 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -27,7 +27,7 @@ Each list combines this language with a source category. Counts are stream entri
 | --- | ---: | ---: | --- |
 | Sports | 10 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/sports.m3u` |
 | Movies | 14 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/movies.m3u` |
-| News | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/news.m3u` |
+| News | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/news.m3u` |
 | Music | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/music.m3u` |
 | Kids | 13 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/kids.m3u` |
 | Documentary | 9 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/documentary.m3u` |
@@ -110,6 +110,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Hegyvidek TV | HegyvidekTV.hu | 576i, 576p | 2 |
 | Hevizi TV | HeviziTV.hu | 1080p | 1 |
 | HGTV | HGTV.hu | 576i | 1 |
+| Hir TV | HirTV.hu | 576i | 1 |
 | History | History.hu | 576i | 1 |
 | Investigation Discovery | InvestigationDiscovery.hu | 576i | 1 |
 | Izaura TV | IzauraTV.hu | 1080p | 1 |

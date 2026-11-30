@@ -62,6 +62,9 @@ https://932y4x26ljv8-hls-live.5centscdn.com/victers/tv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="MagnavisionTV.uk" tvg-name="Magnavision TV" group-title="Entertainment" tvg-language="mal" tvg-quality="720p",Magnavision TV
 https://manatv.akamaized.net/120723/smil:magnavision.smil/playlist.m3u8
 
+#EXTINF:-1 tvg-id="MalabarChannelLive.in" tvg-name="Malabar Channel Live" group-title="Entertainment" tvg-language="mal" tvg-quality="720p",Malabar Channel Live
+http://cloud.logichost.in:1935/live/malabarnews/index.m3u8
+
 #EXTINF:-1 tvg-id="MalabarPlus.in" tvg-name="Malabar Plus" group-title="Entertainment" tvg-language="mal" tvg-quality="720p",Malabar Plus
 http://cloud.logichost.in:1935/live/mplus/index.m3u8
 
@@ -95,6 +98,9 @@ https://livemtaasia.akamaized.net/hls/live/2039224/mtaasia2/playlist.m3u8
 
 #EXTINF:-1 tvg-id="NVision.in" tvg-name="N Vision" group-title="Entertainment" tvg-language="mal" tvg-quality="1080p",N Vision
 https://ipcloud.live/nvision/nvisionhd/index.m3u8
+
+#EXTINF:-1 tvg-id="Nattuvartha.in" tvg-name="Nattuvartha" group-title="Entertainment" tvg-language="mal" tvg-quality="1080p",Nattuvartha
+https://live.skystream.in/live/nattuvartha5945/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="NewsMalayalam24x7.in" tvg-name="News Malayalam 24x7" group-title="News" tvg-language="mal" tvg-quality="1080p",News Malayalam 24x7
 https://vglivessai.akamaized.net/ptnr-lg/title-News_Malayalam_LGIndia/us/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/23b1b63f-0419-4eb7-8816-d502a77d3f50/index.m3u8

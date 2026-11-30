@@ -4,7 +4,7 @@
 
 Find free Polish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**162 channels · 197 stream entries**
+**162 channels · 196 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/pol/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 197 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/all.m3u` |
-| HD | 112 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/hd.m3u` |
-| SD / unknown | 85 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/sd.m3u` |
+| All channels | 196 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/all.m3u` |
+| HD | 113 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/hd.m3u` |
+| SD / unknown | 83 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -28,18 +28,18 @@ Each list combines this language with a source category. Counts are stream entri
 | Sports | 9 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/sports.m3u` |
 | Movies | 11 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/movies.m3u` |
 | News | 8 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/news.m3u` |
-| Music | 10 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/music.m3u` |
+| Music | 10 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/music.m3u` |
 | Kids | 12 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/kids.m3u` |
 | Documentary | 7 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/documentary.m3u` |
 | Series | 7 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/series.m3u` |
 | Entertainment | 12 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/entertainment.m3u` |
 | Animation | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/animation.m3u` |
-| Auto | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/auto.m3u` |
+| Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/auto.m3u` |
 | Business | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/business.m3u` |
 | Cooking | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/cooking.m3u` |
 | Culture | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/culture.m3u` |
 | Family | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/family.m3u` |
-| General | 21 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/general.m3u` |
+| General | 22 | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/general.m3u` |
 | Legislative | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/legislative.m3u` |
 | Religious | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/religious.m3u` |
 | Shop | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/shop.m3u` |
@@ -52,7 +52,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | --- | --- | --- | ---: |
 | 4 Fun Dance | 4FunDance.pl | 576i | 1 |
 | 4 Fun Kids | 4FunKids.pl | 576i | 2 |
-| 4 Fun TV | 4FunTV.pl | 288p, 576i | 2 |
+| 4 Fun TV | 4FunTV.pl | 288p | 1 |
 | Active Family | ActiveFamily.pl | 1080i | 1 |
 | Antena HD | AntenaHD.pl | 576i | 1 |
 | ATM Rozrywka REWORK | ATMRozrywkaREWORK.pl | 1080p | 1 |
@@ -120,6 +120,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Nick Jr. | NickJr.pl | 576i | 1 |
 | Nickelodeon | Nickelodeon.pl | 1080p, 576i | 2 |
 | Nowa TV | NowaTV.pl | 1080p | 1 |
+| PanerexTV | PanerexTV.pl | 1080p | 1 |
 | Paramount Network | ParamountNetwork.pl | 1080p | 1 |
 | Polonia 1 | Polonia1.pl | 576i | 1 |
 | Polsat | Polsat.pl | 1080p | 1 |
@@ -210,5 +211,4 @@ Availability is not verified. Use your browser’s Find command to search this t
 | VOD 208 | VOD208.pl | 576p | 1 |
 | VOX Music TV | VOXMusicTV.pl | 1080p | 1 |
 | W Polsce PL | WPolscePL.pl | 720p | 1 |
-| wedotv Auta | wedotvAuta.pl | 480p | 1 |
 | WP TV | WPTV.pl | 576i | 1 |

@@ -4,7 +4,7 @@
 
 Find free Malayalam live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**84 channels · 165 stream entries**
+**86 channels · 167 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/mal/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 165 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/all.m3u` |
-| HD | 58 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/hd.m3u` |
+| All channels | 167 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/all.m3u` |
+| HD | 60 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/hd.m3u` |
 | SD / unknown | 107 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/sd.m3u` |
 
 <a id="categories"></a>
@@ -30,7 +30,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Music | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/music.m3u` |
 | Kids | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/kids.m3u` |
 | Documentary | 1 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/documentary.m3u` |
-| Entertainment | 35 | 59 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/entertainment.m3u` |
+| Entertainment | 37 | 61 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/entertainment.m3u` |
 | Animation | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/animation.m3u` |
 | Culture | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/culture.m3u` |
 | Education | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/education.m3u` |
@@ -85,6 +85,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Kerala Vision | KeralaVision.in | 576p | 3 |
 | Kite Victers | KiteVicters.in | 720p | 1 |
 | Magnavision TV | MagnavisionTV.uk | 720p | 1 |
+| Malabar Channel Live | MalabarChannelLive.in | 720p | 1 |
 | Malabar Plus | MalabarPlus.in | 720p | 1 |
 | Malappuram Cable Vision | MalappuramCableVision.in | 1080p | 1 |
 | Manorama News | ManoramaNews.in | 1080p, 576p | 7 |
@@ -94,6 +95,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | meWATCH LIVE 1 | meWATCHLIVE1.sg | 1080p | 1 |
 | MTA7 Asia | MTA7Asia.uk | 1080p | 1 |
 | N Vision | NVision.in | 1080p | 1 |
+| Nattuvartha | Nattuvartha.in | 1080p | 1 |
 | New Vision HD | NewVisionHD.in | 576p | 1 |
 | News Malayalam 24x7 | NewsMalayalam24x7.in | 1080p, 576p | 3 |
 | News18 Kerala | News18Kerala.in | 1080p | 2 |

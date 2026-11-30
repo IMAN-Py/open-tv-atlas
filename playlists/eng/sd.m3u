@@ -2831,6 +2831,9 @@ http://92.114.85.72:8000/play/a08p
 #EXTINF:-1 tvg-id="TLC.hu" tvg-name="TLC" group-title="Lifestyle" tvg-language="eng;hun" tvg-quality="576i",TLC
 http://88.212.7.14/live/tlc_hungary/index.m3u8
 
+#EXTINF:-1 tvg-id="TNLTV.lk" tvg-name="TNL TV" group-title="General" tvg-language="eng;sin" tvg-quality="576p",TNL TV
+https://str001.peotv.lk/ndrm/live/tv-supreme/master.m3u8
+
 #EXTINF:-1 tvg-id="TNN16.th" tvg-name="TNN16" group-title="Uncategorized" tvg-language="eng;tha" tvg-quality="576p",TNN16
 https://live-us1.thaimomo.com/live-as/chtnn24-2/playlist.m3u8
 
@@ -3167,6 +3170,9 @@ https://vs20.live.opencaster.com/viptvaruba_01e417ae/index.m3u8
 
 #EXTINF:-1 tvg-id="VoyoEvents.ro" tvg-name="Voyo Events" group-title="Sports" tvg-language="eng;ron" tvg-quality="576i",Voyo Events
 http://89.45.22.101:8011/play/a001/index.m3u8
+
+#EXTINF:-1 tvg-id="VoyoEvents.ro" tvg-name="Voyo Events" group-title="Sports" tvg-language="eng;ron" tvg-quality="576i",Voyo Events
+http://89.45.22.101:8011/play/a002/index.m3u8
 
 #EXTINF:-1 tvg-id="VoyoEvents.ro" tvg-name="Voyo Events" group-title="Sports" tvg-language="eng;ron" tvg-quality="576i",Voyo Events
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv-plus5/live_fullhd?offsetSeconds=0

@@ -4,7 +4,7 @@
 
 Find free Russian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**603 channels · 1456 stream entries**
+**603 channels · 1457 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 1456 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u` |
-| HD | 606 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/hd.m3u` |
+| All channels | 1457 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u` |
+| HD | 607 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/hd.m3u` |
 | SD / unknown | 850 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/sd.m3u` |
 
 <a id="categories"></a>
@@ -29,7 +29,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 94 | 176 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/movies.m3u` |
 | News | 32 | 154 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/news.m3u` |
 | Music | 48 | 93 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/music.m3u` |
-| Kids | 37 | 97 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/kids.m3u` |
+| Kids | 37 | 98 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/kids.m3u` |
 | Documentary | 22 | 48 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/documentary.m3u` |
 | Series | 31 | 48 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/series.m3u` |
 | Entertainment | 37 | 96 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/entertainment.m3u` |
@@ -141,7 +141,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | BRIDGE Vostok | BRIDGEVostok.ru | 720p | 1 |
 | BST | BST.ru | 1080p, 576p | 2 |
 | Bug-TV | BugTV.by | 1080p | 1 |
-| Carousel | Carousel.ru | 1080p, 540p, 576p, 720p | 11 |
+| Carousel | Carousel.ru | 1080p, 540p, 576p, 720p | 12 |
 | Carousel International | CarouselInternational.ru | 576p | 1 |
 | Cartoon Classics | CartoonClassics.ru | 576i | 1 |
 | Cartoon Network CEE | CartoonNetworkCEE.uk | 576p | 2 |

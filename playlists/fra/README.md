@@ -4,7 +4,7 @@
 
 Find free French live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**461 channels · 620 stream entries**
+**462 channels · 621 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 620 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u` |
-| HD | 421 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/hd.m3u` |
-| SD / unknown | 199 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sd.m3u` |
+| All channels | 621 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u` |
+| HD | 423 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/hd.m3u` |
+| SD / unknown | 198 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -41,7 +41,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 15 | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/culture.m3u` |
 | Education | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/education.m3u` |
 | Family | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/family.m3u` |
-| General | 105 | 129 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/general.m3u` |
+| General | 106 | 130 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/general.m3u` |
 | Interactive | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/interactive.m3u` |
 | Legislative | 4 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/legislative.m3u` |
 | Lifestyle | 11 | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/lifestyle.m3u` |
@@ -134,7 +134,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Canal J | CanalJ.fr | 1080p | 1 |
 | Canal Z | CanalZ.be | 1080p | 1 |
 | Canal Zoom | CanalZoom.be | 576i | 1 |
-| Canal+ | CanalPlus.fr | 576i | 1 |
+| Canal+ | CanalPlus.fr | 1080p | 1 |
 | Canal+ Sport | CanalPlusSport.fr | 1080p | 1 |
 | Cannes Lerins TV | CannesLerinsTV.fr | 1080p | 1 |
 | Carac 1 | Carac1.ch | 1080p | 1 |
@@ -176,6 +176,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | CRTV News | CRTVNews.cm | 1080p | 1 |
 | CRTV Sports and Entertainment | CRTVSportsandEntertainment.cm | 360p | 1 |
 | D3 TV | D3TV.ml | 480p, 720p | 2 |
+| Daabaaru TV | DaabaaruTV.bj | 1080p | 1 |
 | DBM TV | DBMTV.fr | 1080p | 1 |
 | Dega TV | DegaTV.us | 720p | 1 |
 | Detective Conan | DetectiveConan.us | 720p | 1 |

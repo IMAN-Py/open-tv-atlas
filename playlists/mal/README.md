@@ -4,7 +4,7 @@
 
 Find free Malayalam live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**86 channels · 167 stream entries**
+**82 channels · 161 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/mal/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 167 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/all.m3u` |
-| HD | 60 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/hd.m3u` |
-| SD / unknown | 107 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/sd.m3u` |
+| All channels | 161 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/all.m3u` |
+| HD | 56 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/hd.m3u` |
+| SD / unknown | 105 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -28,15 +28,14 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 3 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/movies.m3u` |
 | News | 16 | 46 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/news.m3u` |
 | Music | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/music.m3u` |
-| Kids | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/kids.m3u` |
+| Kids | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/kids.m3u` |
 | Documentary | 1 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/documentary.m3u` |
-| Entertainment | 37 | 61 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/entertainment.m3u` |
-| Animation | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/animation.m3u` |
+| Entertainment | 35 | 59 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/entertainment.m3u` |
 | Culture | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/culture.m3u` |
 | Education | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/education.m3u` |
-| General | 10 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/general.m3u` |
+| General | 9 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/general.m3u` |
 | Lifestyle | 1 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/lifestyle.m3u` |
-| Religious | 8 | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/religious.m3u` |
+| Religious | 8 | 18 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/religious.m3u` |
 
 ## Included channels
 
@@ -66,7 +65,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Flowers TV USA | FlowersTVUSA.us | 396p | 1 |
 | Garshom TV | GarshomTV.uk | 360p | 1 |
 | Goodness TV | GoodnessTV.in | 576p | 2 |
-| Harvest TV | HarvestTV.in | 1080p, 576p, 720p | 3 |
+| Harvest TV | HarvestTV.in | 576p, 720p | 2 |
 | Harvest TV Keralam | HarvestTVKeralam.in | 720p | 1 |
 | Jaihind TV | JaihindTV.in | 396p, 576p | 5 |
 | Janam TV | JanamTV.in | 576p | 3 |
@@ -78,8 +77,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Kalika TV | KalikaTV.in | 576p | 1 |
 | Kannur Vision | KannurVision.in | 1080p | 1 |
 | Kappa TV | KappaTV.in | 576p | 4 |
-| Kasargod Vision | KasargodVision.in | 576p | 1 |
-| KCL TV | KCLTV.in | 720p | 1 |
 | KCN Kasargod | KCNKasargod.in | 576p | 1 |
 | Kerala Today TV | KeralaTodayTV.in | 1080p | 1 |
 | Kerala Vision | KeralaVision.in | 576p | 3 |
@@ -115,10 +112,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Safari TV | SafariTV.in | 480p, 576p | 3 |
 | Shalom | Shalom.in | 1080p, 576p | 7 |
 | Shalom America | ShalomAmerica.us | 720p | 1 |
-| Shekinah TV | ShekinahTV.in | 1080p, 576p | 4 |
-| Sony Yay! | SonyYay.in | 1080p | 1 |
+| Shekinah TV | ShekinahTV.in | 576p | 3 |
 | South Vision | SouthVision.in | 1080p | 1 |
-| Starnet | Starnet.in | 480p | 1 |
 | Sun Surya | SunSurya.in | 1080p | 1 |
 | Swantham | Swantham.in | 576p | 1 |
 | Thanima | Thanima.in | 1080p | 1 |

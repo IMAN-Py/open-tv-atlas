@@ -59,9 +59,6 @@ https://jmp2.uk/plu-5f68f53eb1e5800007390bf8.m3u8
 #EXTINF:-1 tvg-id="ConcertChannel.us" tvg-name="Concert Channel" group-title="Music" tvg-language="eng;spa" tvg-quality="720p",Concert Channel
 http://45.167.1.138:8000/play/a04i
 
-#EXTINF:-1 tvg-id="ConcertChannel.us" tvg-name="Concert Channel" group-title="Music" tvg-language="eng;spa" tvg-quality="720p",Concert Channel
-https://jmp2.uk/plu-6868152657543d1f8be4ece3.m3u8
-
 #EXTINF:-1 tvg-id="CoolFM989.aw" tvg-name="Cool FM 98.9" group-title="Music" tvg-language="eng;nld;pap" tvg-quality="720p",Cool FM 98.9
 https://live2.tensila.com/cool-v-1.arubara/hls/master.m3u8
 
@@ -170,9 +167,6 @@ http://antm.dynu.net:14285/rtp/232.84.3.144:9588
 
 #EXTINF:-1 tvg-id="NEWKPOP.us" tvg-name="NEW K-POP" group-title="Music" tvg-language="eng" tvg-quality="1080p",NEW K-POP
 https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=GB17000088V&channel_id=newid_086&tp=samsung_tvplus
-
-#EXTINF:-1 tvg-id="NEWKPOP.us" tvg-name="NEW K-POP" group-title="Music" tvg-language="eng" tvg-quality="1080p",NEW K-POP
-https://newidco-newkid-1-eu.xiaomi.wurl.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Now70s.uk" tvg-name="Now 70s" group-title="Music" tvg-language="eng" tvg-quality="720p",Now 70s
 https://amg01076-amg01076c1-samsung-gb-6682.playouts.now.amagi.tv/playlist.m3u8
@@ -480,14 +474,23 @@ https://rpn.bozztv.com/gusa/gusa-tvsmusic/index.m3u8
 #EXTINF:-1 tvg-id="VAMTV.cw" tvg-name="VAM TV" group-title="Music" tvg-language="eng;nld;pap" tvg-quality="720p",VAM TV
 https://sincerecloud.stream/loadbalancer/public/J9EmQQGf.m3u8
 
+#EXTINF:-1 tvg-id="VantageBase.ee" tvg-name="Vantage Base" group-title="Music" tvg-language="eng" tvg-quality="720p",Vantage Base
+https://hls.lulzy.eu/vbase_1080/index.m3u8
+
 #EXTINF:-1 tvg-id="VantageClassic.ee" tvg-name="Vantage Classic" group-title="Music" tvg-language="eng" tvg-quality="720p",Vantage Classic
 https://cdn-backup.lulzy.eu/vclassic_stream/index.m3u8
+
+#EXTINF:-1 tvg-id="VantageClassic.ee" tvg-name="Vantage Classic" group-title="Music" tvg-language="eng" tvg-quality="720p",Vantage Classic
+https://hls.lulzy.eu/vclassic_1080/index.m3u8
 
 #EXTINF:-1 tvg-id="VantageClassic.ee" tvg-name="Vantage Classic" group-title="Music" tvg-language="eng" tvg-quality="720p",Vantage Classic
 https://hls.vantagetv.ee/vclassic_stream/index.m3u8
 
 #EXTINF:-1 tvg-id="VantageDance.ee" tvg-name="Vantage Dance" group-title="Music" tvg-language="eng" tvg-quality="720p",Vantage Dance
 https://cdn-backup.lulzy.eu/vdance_stream/index.m3u8
+
+#EXTINF:-1 tvg-id="VantageDance.ee" tvg-name="Vantage Dance" group-title="Music" tvg-language="eng" tvg-quality="720p",Vantage Dance
+https://hls.lulzy.eu/vdance_1080/index.m3u8
 
 #EXTINF:-1 tvg-id="VantageDance.ee" tvg-name="Vantage Dance" group-title="Music" tvg-language="eng" tvg-quality="720p",Vantage Dance
 https://hls.vantagetv.ee/vdance_stream/main_stream.m3u8
@@ -498,6 +501,9 @@ https://cdn-backup.lulzy.eu/vmusic_stream/index.m3u8
 #EXTINF:-1 tvg-id="VantageMusic.ee" tvg-name="Vantage Music" group-title="Music" tvg-language="eng" tvg-quality="720p",Vantage Music
 https://cdn-backup.lulzy.eu/vrock_stream/index.m3u8
 
+#EXTINF:-1 tvg-id="VantageMusic.ee" tvg-name="Vantage Music" group-title="Music" tvg-language="eng" tvg-quality="720p",Vantage Music
+https://hls.lulzy.eu/vmusic_1080/index.m3u8
+
 #EXTINF:-1 tvg-id="VantageMusic.ee" tvg-name="Vantage Music" group-title="Music" tvg-language="eng" tvg-quality="1080p",Vantage Music
 https://hls.vantagetv.co.uk/vmusicuk_stream/index.m3u8
 
@@ -505,13 +511,10 @@ https://hls.vantagetv.co.uk/vmusicuk_stream/index.m3u8
 https://hls.vantagetv.ee/vmusic_stream/main_stream.m3u8
 
 #EXTINF:-1 tvg-id="VantageRock.ee" tvg-name="Vantage Rock" group-title="Music" tvg-language="eng" tvg-quality="720p",Vantage Rock
+https://hls.lulzy.eu/vrock_1080/index.m3u8
+
+#EXTINF:-1 tvg-id="VantageRock.ee" tvg-name="Vantage Rock" group-title="Music" tvg-language="eng" tvg-quality="720p",Vantage Rock
 https://hls.vantagetv.ee/vrock_stream/index.m3u8
-
-#EXTINF:-1 tvg-id="Vevo70s.us" tvg-name="Vevo '70s" group-title="Music" tvg-language="eng" tvg-quality="1080p",Vevo '70s
-https://amg00056-vevotv-vevo70saunz-samsungau-xzszd.amagi.tv/playlist/amg00056-vevotv-vevo70saunz-samsungau/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Vevo70s.us" tvg-name="Vevo '70s" group-title="Music" tvg-language="eng" tvg-quality="1080p",Vevo '70s
-https://amg00056-vevotv-vevo70saunz-samsungnz-lmeak.amagi.tv/playlist/amg00056-vevotv-vevo70saunz-samsungnz/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Vevo70s.us" tvg-name="Vevo '70s" group-title="Music" tvg-language="eng" tvg-quality="1080p",Vevo '70s
 https://d341pfs1smb2ef.cloudfront.net/Vevo_70s.m3u8
@@ -520,43 +523,19 @@ https://d341pfs1smb2ef.cloudfront.net/Vevo_70s.m3u8
 https://amg00056-vevotv-vevo80s-vizious-qj27c.amagi.tv/playlist/amg00056-vevotv-vevo80s-vizious/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Vevo80s.us" tvg-name="Vevo '80s" group-title="Music" tvg-language="eng" tvg-quality="1080p",Vevo '80s
-https://amg00056-vevotv-vevo80saunz-samsungau-rp5e3.amagi.tv/playlist/amg00056-vevotv-vevo80saunz-samsungau/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Vevo80s.us" tvg-name="Vevo '80s" group-title="Music" tvg-language="eng" tvg-quality="1080p",Vevo '80s
-https://amg00056-vevotv-vevo80saunz-samsungnz-96vhe.amagi.tv/playlist/amg00056-vevotv-vevo80saunz-samsungnz/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Vevo80s.us" tvg-name="Vevo '80s" group-title="Music" tvg-language="eng" tvg-quality="1080p",Vevo '80s
 https://d3svsvgc81yfe1.cloudfront.net/Vevo_80s.m3u8
 
 #EXTINF:-1 tvg-id="Vevo90s.us" tvg-name="Vevo '90s" group-title="Music" tvg-language="eng" tvg-quality="1080p",Vevo '90s
 https://amg00056-vevotv-vevo90s-vizious-j79s1.amagi.tv/playlist/amg00056-vevotv-vevo90s-vizious/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Vevo90s.us" tvg-name="Vevo '90s" group-title="Music" tvg-language="eng" tvg-quality="1080p",Vevo '90s
-https://amg00056-vevotv-vevo90saunz-samsungau-n6a0d.amagi.tv/playlist/amg00056-vevotv-vevo90saunz-samsungau/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Vevo90s.us" tvg-name="Vevo '90s" group-title="Music" tvg-language="eng" tvg-quality="1080p",Vevo '90s
-https://amg00056-vevotv-vevo90saunz-samsungnz-mpus0.amagi.tv/playlist/amg00056-vevotv-vevo90saunz-samsungnz/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Vevo90s.us" tvg-name="Vevo '90s" group-title="Music" tvg-language="eng" tvg-quality="1080p",Vevo '90s
 https://d29u7uq3k6xqk0.cloudfront.net/Vevo_90s.m3u8
-
-#EXTINF:-1 tvg-id="Vevo2K.us" tvg-name="Vevo 2K" group-title="Music" tvg-language="eng" tvg-quality="1080p",Vevo 2K
-https://amg00056-vevotv-vevo2kau-samsungnz-tamaq.amagi.tv/playlist/amg00056-vevotv-vevo2kau-samsungnz/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Vevo2K.us" tvg-name="Vevo 2K" group-title="Music" tvg-language="eng" tvg-quality="1080p",Vevo 2K
-https://d1s6jz7jeei17.cloudfront.net/playlist/amg00056-vevotv-vevo2kau-samsungau/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Vevo2K.us" tvg-name="Vevo 2K" group-title="Music" tvg-language="eng" tvg-quality="1080p",Vevo 2K
 https://d3150hggbcolbo.cloudfront.net/Vevo_2K.m3u8
 
 #EXTINF:-1 tvg-id="VevoCountry.us" tvg-name="Vevo Country" group-title="Music" tvg-language="eng" tvg-quality="1080p",Vevo Country
 https://amg00056-vevotv-vevocountry-vizious-nxv37.amagi.tv/playlist/amg00056-vevotv-vevocountry-vizious/playlist.m3u8
-
-#EXTINF:-1 tvg-id="VevoCountry.us" tvg-name="Vevo Country" group-title="Music" tvg-language="eng" tvg-quality="1080p",Vevo Country
-https://amg00056-vevotv-vevocountryau-samsungau-ktmqm.amagi.tv/playlist/amg00056-vevotv-vevocountryau-samsungau/playlist.m3u8
-
-#EXTINF:-1 tvg-id="VevoCountry.us" tvg-name="Vevo Country" group-title="Music" tvg-language="eng" tvg-quality="1080p",Vevo Country
-https://amg00056-vevotv-vevocountryau-samsungnz-kcm6r.amagi.tv/playlist/amg00056-vevotv-vevocountryau-samsungnz/playlist.m3u8
 
 #EXTINF:-1 tvg-id="VevoCountry.us" tvg-name="Vevo Country" group-title="Music" tvg-language="eng" tvg-quality="1080p",Vevo Country
 https://pb-xrdbj9zdgm6ez.akamaized.net/Vevo_Country.m3u8
@@ -580,12 +559,6 @@ https://amg00056-amg00056c6-rakuten-uk-3235.playouts.now.amagi.tv/playlist.m3u8
 https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8
 
 #EXTINF:-1 tvg-id="VevoPop.us" tvg-name="Vevo Pop" group-title="Music" tvg-language="eng" tvg-quality="1080p",Vevo Pop
-https://amg00056-vevotv-vevopopau-samsungnz-wa3bw.amagi.tv/playlist/amg00056-vevotv-vevopopau-samsungnz/playlist.m3u8
-
-#EXTINF:-1 tvg-id="VevoPop.us" tvg-name="Vevo Pop" group-title="Music" tvg-language="eng" tvg-quality="1080p",Vevo Pop
-https://d128y56w6v2kax.cloudfront.net/playlist/amg00056-vevotv-vevopopau-samsungau/playlist.m3u8
-
-#EXTINF:-1 tvg-id="VevoPop.us" tvg-name="Vevo Pop" group-title="Music" tvg-language="eng" tvg-quality="1080p",Vevo Pop
 https://d2n5ee9u100agb.cloudfront.net/Vevo_Pop.m3u8
 
 #EXTINF:-1 tvg-id="VevoRB.us" tvg-name="Vevo R&B" group-title="Music" tvg-language="eng" tvg-quality="1080p",Vevo R&B
@@ -595,13 +568,7 @@ https://amg00056-vevotv-vevornb-vizious-emf6z.amagi.tv/playlist/amg00056-vevotv-
 https://d1hf773q57zx9s.cloudfront.net/Vevo_R_B.m3u8
 
 #EXTINF:-1 tvg-id="VevoRetroRock.us" tvg-name="Vevo Retro Rock" group-title="Music" tvg-language="eng" tvg-quality="1080p",Vevo Retro Rock
-https://amg00056-vevotv-vevoretrorockau-samsungnz-nog2o.amagi.tv/playlist/amg00056-vevotv-vevoretrorockau-samsungnz/playlist.m3u8
-
-#EXTINF:-1 tvg-id="VevoRetroRock.us" tvg-name="Vevo Retro Rock" group-title="Music" tvg-language="eng" tvg-quality="1080p",Vevo Retro Rock
 https://d2hdqrshyzxswl.cloudfront.net/Vevo_Retro_Rock.m3u8
-
-#EXTINF:-1 tvg-id="VevoRetroRock.us" tvg-name="Vevo Retro Rock" group-title="Music" tvg-language="eng" tvg-quality="1080p",Vevo Retro Rock
-https://d2lyea6if8kkz9.cloudfront.net/playlist/amg00056-vevotv-vevoretrorockau-samsungau/playlist.m3u8
 
 #EXTINF:-1 tvg-id="VH1.us" tvg-name="VH1" group-title="Music" tvg-language="eng" tvg-quality="1080p",VH1
 http://23.237.104.106:8080/USA_VH1/index.m3u8

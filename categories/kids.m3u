@@ -119,12 +119,6 @@ http://181.78.106.127:5000/play/a0sa/index.m3u8
 #EXTINF:-1 tvg-id="BabyFirst.us" tvg-name="BabyFirst" group-title="Kids" tvg-language="ara;deu;eng;fra;heb;hun;jpn;kor;pol;por;ron;rus;spa;tur;zho" tvg-quality="720p",BabyFirst
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
 
-#EXTINF:-1 tvg-id="BabyFirst.us" tvg-name="BabyFirst" group-title="Kids" tvg-language="ara;deu;eng;fra;heb;hun;jpn;kor;pol;por;ron;rus;spa;tur;zho" tvg-quality="480i",BabyFirst
-https://jmp2.uk/plu-5ebac49ce4dc8b00078b23bc.m3u8
-
-#EXTINF:-1 tvg-id="BabyFirst.us" tvg-name="BabyFirst" group-title="Kids" tvg-language="por" tvg-quality="480i",BabyFirst
-https://jmp2.uk/plu-5f4fb4cf605ddf000748e16f.m3u8
-
 #EXTINF:-1 tvg-id="BabyTV.uk" tvg-name="BabyTV" group-title="Kids" tvg-language="spa" tvg-quality="720p",BabyTV
 http://138.121.15.230:9002/BABY-TV/index.m3u8
 
@@ -149,9 +143,6 @@ https://live-3.otcnet.ru/Balapan/index.m3u8
 #EXTINF:-1 tvg-id="BBCFourCBeebies.uk" tvg-name="BBC Four/CBeebies" group-title="Animation;General;Kids" tvg-language="eng" tvg-quality="720p",BBC Four/CBeebies
 http://193.46.58.239:8080/CbeebiesHD/index.m3u8
 
-#EXTINF:-1 tvg-id="BBCKids.us" tvg-name="BBC Kids" group-title="Kids" tvg-language="eng" tvg-quality="720p",BBC Kids
-https://dmr1h4skdal9h.cloudfront.net/playlist.m3u8
-
 #EXTINF:-1 tvg-id="BeJoykids.it" tvg-name="BeJoy.kids" group-title="Kids" tvg-language="ita" tvg-quality="1080p",BeJoy.kids
 https://stream.paroledivita.org/bejoy.m3u8
 
@@ -175,9 +166,6 @@ https://jmp2.uk/plu-6254598f5083f800076d8563.m3u8
 
 #EXTINF:-1 tvg-id="Bobleponge.us" tvg-name="Bob l'eponge" group-title="Kids" tvg-language="fra" tvg-quality="720p",Bob l'eponge
 https://jmp2.uk/plu-66588931a3865300085ca800.m3u8
-
-#EXTINF:-1 tvg-id="Boing.es" tvg-name="Boing" group-title="Kids" tvg-language="spa" tvg-quality="1080p",Boing
-http://90.170.214.40:9700/stream/avatel/boing/master.m3u8
 
 #EXTINF:-1 tvg-id="Boing.es" tvg-name="Boing" group-title="Kids" tvg-language="spa" tvg-quality="576i",Boing
 http://digisat.ddns.net:4022/udp/239.0.5.177:8208
@@ -550,15 +538,6 @@ http://87.120.179.187:8000/play/a010
 #EXTINF:-1 tvg-id="DisneyChannel.cz" tvg-name="Disney Channel" group-title="Kids" tvg-language="ces" tvg-quality="576i",Disney Channel
 http://88.212.15.50/live/test_disney/playlist.m3u8
 
-#EXTINF:-1 tvg-id="DisneyChannel.de" tvg-name="Disney Channel" group-title="Kids" tvg-language="deu" tvg-quality="1080i",Disney Channel
-http://109.85.181.77:9981/stream/channelid/652495718?profile=pass
-
-#EXTINF:-1 tvg-id="DisneyChannel.de" tvg-name="Disney Channel" group-title="Kids" tvg-language="deu" tvg-quality="576i",Disney Channel
-http://178.27.12.3:9981/stream/channelid/269948147?profile=pass
-
-#EXTINF:-1 tvg-id="DisneyChannel.de" tvg-name="Disney Channel" group-title="Kids" tvg-language="deu" tvg-quality="576p",Disney Channel
-https://s6.hopslan.com/disneyX/index.m3u8
-
 #EXTINF:-1 tvg-id="DisneyChannel.fr" tvg-name="Disney Channel" group-title="Kids" tvg-language="eng;fra" tvg-quality="576i",Disney Channel
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F11741266772bc970bcdea5
 
@@ -681,8 +660,8 @@ http://tvsen7.aynascope.net/disneyjr/index.m3u8
 #EXTINF:-1 tvg-id="DisneyJunior.us" tvg-name="Disney Junior" group-title="Kids" tvg-language="eng;spa" tvg-quality="720p",Disney Junior
 https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NTIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTQ4Njc4ODI0MDR9
 
-#EXTINF:-1 tvg-id="DisneyJunior.us" tvg-name="Disney Junior" group-title="Kids" tvg-language="eng;spa" tvg-quality="480p",Disney Junior
-https://directv-iptv-player.vercel.app/api/stream?url=http://212.5.144.156:8080/disneyjr/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="DisneyTV.de" tvg-name="Disney TV" group-title="Kids" tvg-language="deu" tvg-quality="576p",Disney TV
+https://s6.hopslan.com/disneyX/index.m3u8
 
 #EXTINF:-1 tvg-id="DisneyXD.pl" tvg-name="Disney XD" group-title="Kids" tvg-language="pol" tvg-quality="576p",Disney XD
 http://185.227.34.179:8080/disney-xd/index.m3u8
@@ -747,6 +726,9 @@ https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
 
 #EXTINF:-1 tvg-id="EpicKids.in" tvg-name="Epic Kids" group-title="Kids" tvg-language="hin" tvg-quality="1080p",Epic Kids
 https://cc-t8lqe1o99pszu.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ERTKids.gr" tvg-name="ERT Kids" group-title="Animation;Kids" tvg-language="ell" tvg-quality="1080p",ERT Kids
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTKids/default/index.mpd
 
 #EXTINF:-1 tvg-id="ETV2.ee" tvg-name="ETV 2" group-title="Culture;Kids" tvg-language="est" tvg-quality="720p",ETV 2
 https://sb.err.ee/live/etv2.m3u8
@@ -924,9 +906,6 @@ https://lightning-fnf-samsungaus.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="KartoonChannel.us" tvg-name="Kartoon Channel!" group-title="Kids" tvg-language="eng" tvg-quality="720p",Kartoon Channel!
 https://rarelivetv8080.neocities.org/USA_KARTOON_CHANNEL/index.m3u8
-
-#EXTINF:-1 tvg-id="KetchupTV.us" tvg-name="Ketchup TV" group-title="Kids" tvg-language="eng" tvg-quality="720p",Ketchup TV
-https://d24p9tv2w5yorn.cloudfront.net/vod.m3u8
 
 #EXTINF:-1 tvg-id="KetchupTV.us" tvg-name="Ketchup TV" group-title="Kids" tvg-language="eng" tvg-quality="720p",Ketchup TV
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=13171
@@ -1245,12 +1224,6 @@ https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php
 
 #EXTINF:-1 tvg-id="Nickelodeon.de" tvg-name="Nickelodeon" group-title="Kids" tvg-language="deu;eng" tvg-quality="576i",Nickelodeon
 https://unilivemtveu-lh.akamaihd.net/i/nickde_1@448749/master.m3u8
-
-#EXTINF:-1 tvg-id="Nickelodeon.es" tvg-name="Nickelodeon" group-title="Kids" tvg-language="spa" tvg-quality="576i",Nickelodeon
-http://90.170.214.40:9700/stream/avatel/nickelodeon/master.m3u8
-
-#EXTINF:-1 tvg-id="Nickelodeon.es" tvg-name="Nickelodeon" group-title="Kids" tvg-language="spa" tvg-quality="1080p",Nickelodeon
-http://90.170.214.40:9700/stream/avatel/nickelodeonhd/master.m3u8
 
 #EXTINF:-1 tvg-id="Nickelodeon.fr" tvg-name="Nickelodeon" group-title="Kids" tvg-language="fra" tvg-quality="720p",Nickelodeon
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon/live.livx/playlist.m3u8
@@ -1730,9 +1703,6 @@ http://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY/variant.m3u8
 #EXTINF:-1 tvg-id="Solnce.ru" tvg-name="Solnce" group-title="Animation;Kids" tvg-language="rus" tvg-quality="576p",Solnce
 https://tv.mediacdn.ru/live/solntse/playlist.m3u8
 
-#EXTINF:-1 tvg-id="SonyYay.in" tvg-name="Sony Yay!" group-title="Animation;Kids" tvg-language="ben;hin;kan;mal;mar;ori;tam;tel" tvg-quality="1080p",Sony Yay!
-https://r2.amml.in/sony-yay/live.m3u8
-
 #EXTINF:-1 tvg-id="SpacetoonArabic.ae" tvg-name="Spacetoon Arabic" group-title="Animation;Kids" tvg-language="ara" tvg-quality="576p",Spacetoon Arabic
 #EXTVLCOPT:http-referrer=https://spacetoon.com
 https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
@@ -1824,9 +1794,6 @@ https://dv8lsrd8fecw9.cloudfront.net/master.m3u8
 
 #EXTINF:-1 tvg-id="Teletubbies.uk" tvg-name="Teletubbies" group-title="Kids" tvg-language="eng" tvg-quality="720p",Teletubbies
 https://dy9gbyiaxw0rb.cloudfront.net/master.m3u8
-
-#EXTINF:-1 tvg-id="Teletubbies.uk" tvg-name="Teletubbies" group-title="Kids" tvg-language="eng" tvg-quality="576i",Teletubbies
-https://jmp2.uk/plu-64e50055286f6b000838c067.m3u8
 
 #EXTINF:-1 tvg-id="Teletubbies.uk" tvg-name="Teletubbies" group-title="Kids" tvg-language="eng" tvg-quality="576i",Teletubbies
 https://jmp2.uk/plu-66a10eeb46762a0008201e85.m3u8
@@ -1930,12 +1897,6 @@ https://hls01ns.antenaplay.ro/hls/tralala-desene-animate-hd/index.m3u8
 #EXTINF:-1 tvg-id="TraLaLaTV.ro" tvg-name="TraLaLa TV" group-title="Kids" tvg-language="ron" tvg-quality="576i",TraLaLa TV
 https://hls01ns.antenaplay.ro/hls/tralala-hd/index.m3u8
 
-#EXTINF:-1 tvg-id="TransformersTV.us" tvg-name="Transformers TV" group-title="Kids" tvg-language="eng" tvg-quality="720p",Transformers TV
-https://jmp2.uk/plu-60fb053712f22a0007ff14d2.m3u8
-
-#EXTINF:-1 tvg-id="TransformersTV.us" tvg-name="Transformers TV" group-title="Kids" tvg-language="eng" tvg-quality="720p",Transformers TV
-https://jmp2.uk/plu-63da36dea995710008727d4d.m3u8
-
 #EXTINF:-1 tvg-id="TRTCocuk.tr" tvg-name="TRT Cocuk" group-title="Kids" tvg-language="tur" tvg-quality="1440p",TRT Cocuk
 https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
 
@@ -1983,9 +1944,6 @@ https://rpn.bozztv.com/gusa/gusa-TVSCartoonNetwork/index.m3u8
 http://31.148.48.15/Detskiy/index.m3u8
 
 #EXTINF:-1 tvg-id="UniqueTV.in" tvg-name="Unique TV" group-title="Entertainment;Kids" tvg-language="hin" tvg-quality="576p",Unique TV
-http://163.61.226.31:9981/stream/channelid/1687023184?profile=pass
-
-#EXTINF:-1 tvg-id="UniqueTV.in" tvg-name="Unique TV" group-title="Entertainment;Kids" tvg-language="hin" tvg-quality="576p",Unique TV
 #EXTVLCOPT:http-user-agent=#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/688/master.m3u8
 
@@ -2003,10 +1961,6 @@ https://fs.uplink.kz/v_gostyah_u_skazki/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="Vgostyakhuskazki.ru" tvg-name="V gostyakh u skazki" group-title="Kids" tvg-language="rus" tvg-quality="1080p",V gostyakh u skazki
 https://stream8.cinerama.uz/1270/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-id="VeronicaDisneyJr.nl" tvg-name="Veronica / Disney Jr." group-title="Entertainment;Kids" tvg-language="nld" tvg-quality="360p",Veronica / Disney Jr.
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-https://lb.iptvnetwork.net/ls28/10011/playlist.m3u8
 
 #EXTINF:-1 tvg-id="VTV.id" tvg-name="VTV" group-title="Kids" tvg-language="ind" tvg-quality="1080p",VTV
 http://202.150.172.59/VTVHD/index.m3u8
@@ -2033,9 +1987,6 @@ https://yuppparoriglin.akamaized.net/181224/smil:wowkidztelgu.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="XtremaCartoons.ar" tvg-name="Xtrema Cartoons" group-title="Animation;Kids" tvg-language="spa" tvg-quality="576i",Xtrema Cartoons
 #EXTVLCOPT:http-referrer=https://xtrematv.com/?p=1390
 https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
-
-#EXTINF:-1 tvg-id="YAAAS.uk" tvg-name="YAAAS!" group-title="Kids" tvg-language="eng" tvg-quality="720p",YAAAS!
-https://d3knqoaufvjug3.cloudfront.net/yas.m3u8
 
 #EXTINF:-1 tvg-id="YouManCartoonChannel.cn" tvg-name="You Man Cartoon Channel" group-title="Animation;Kids" tvg-language="zho" tvg-quality="576p",You Man Cartoon Channel
 http://183.207.249.15/PLTV/4/224/3221225933/index.m3u8

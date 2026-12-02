@@ -91,9 +91,6 @@ http://46.244.99.71:8181/stream/50/index.m3u8
 #EXTINF:-1 tvg-id="BabyFirst.us" tvg-name="BabyFirst" group-title="Kids" tvg-language="ara;deu;eng;fra;heb;hun;jpn;kor;pol;por;ron;rus;spa;tur;zho" tvg-quality="720p",BabyFirst
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
 
-#EXTINF:-1 tvg-id="BabyFirst.us" tvg-name="BabyFirst" group-title="Kids" tvg-language="ara;deu;eng;fra;heb;hun;jpn;kor;pol;por;ron;rus;spa;tur;zho" tvg-quality="480i",BabyFirst
-https://jmp2.uk/plu-5ebac49ce4dc8b00078b23bc.m3u8
-
 #EXTINF:-1 tvg-id="BadenTV.de" tvg-name="Baden TV" group-title="General" tvg-language="deu" tvg-quality="1080p",Baden TV
 http://badentv-stream2.siebnich.info/rtplive/btv.stream/live.m3u8
 
@@ -188,13 +185,7 @@ https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8
 #EXTINF:-1 tvg-id="DieNeueZeitTV.ch" tvg-name="Die Neue Zeit TV" group-title="Religious" tvg-language="deu" tvg-quality="576p",Die Neue Zeit TV
 https://bild-und-ton.stream/die-neue-zeit-tv-live/smil:dnz-de.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="DisneyChannel.de" tvg-name="Disney Channel" group-title="Kids" tvg-language="deu" tvg-quality="1080i",Disney Channel
-http://109.85.181.77:9981/stream/channelid/652495718?profile=pass
-
-#EXTINF:-1 tvg-id="DisneyChannel.de" tvg-name="Disney Channel" group-title="Kids" tvg-language="deu" tvg-quality="576i",Disney Channel
-http://178.27.12.3:9981/stream/channelid/269948147?profile=pass
-
-#EXTINF:-1 tvg-id="DisneyChannel.de" tvg-name="Disney Channel" group-title="Kids" tvg-language="deu" tvg-quality="576p",Disney Channel
+#EXTINF:-1 tvg-id="DisneyTV.de" tvg-name="Disney TV" group-title="Kids" tvg-language="deu" tvg-quality="576p",Disney TV
 https://s6.hopslan.com/disneyX/index.m3u8
 
 #EXTINF:-1 tvg-id="DMAX.de" tvg-name="DMAX" group-title="Lifestyle" tvg-language="deu" tvg-quality="576p",DMAX
@@ -263,9 +254,6 @@ https://folxsloapp.b-cdn.net/1080p/index.m3u8
 
 #EXTINF:-1 tvg-id="FrankenFernsehen.de" tvg-name="Franken Fernsehen" group-title="General" tvg-language="deu" tvg-quality="1080p",Franken Fernsehen
 https://frankentv.iptv-playoutcenter.de/frankentv/frankentv.stream_1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="FrasierBeruhmteGaste.de" tvg-name="Frasier: Beruhmte Gaste" group-title="Comedy" tvg-language="deu" tvg-quality="720p",Frasier: Beruhmte Gaste
-https://jmp2.uk/plu-6790fa9e1cfc4aa96dfadcef.m3u8
 
 #EXTINF:-1 tvg-id="FS1Salzburg.at" tvg-name="FS1 Salzburg" group-title="General" tvg-language="deu" tvg-quality="720p",FS1 Salzburg
 http://stream.fs1.tv:8080/hls/webstream.m3u8
@@ -371,9 +359,6 @@ https://1853185335.rsc.cdn77.org/K192/tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="kabeleins.de" tvg-name="kabel eins" group-title="Entertainment" tvg-language="deu" tvg-quality="576i",kabel eins
 https://dash4.antik.sk/live/test_kabel_eins_tizen/playlist.m3u8
-
-#EXTINF:-1 tvg-id="kabeleinsDoku.de" tvg-name="kabel eins Doku" group-title="Documentary" tvg-language="deu" tvg-quality="576i",kabel eins Doku
-http://178.27.12.3:9981/stream/channelid/1958526590?profile=pass
 
 #EXTINF:-1 tvg-id="kabeleinsDoku.de" tvg-name="kabel eins Doku" group-title="Documentary" tvg-language="deu" tvg-quality="720p",kabel eins Doku
 https://s6.hopslan.com/dokuX/index.m3u8
@@ -685,9 +670,6 @@ https://jmp2.uk/plu-677e5a3d7bffa6000808dbf2.m3u8
 #EXTINF:-1 tvg-id="PlutoTVBudTerence.de" tvg-name="Pluto TV Bud & Terence" group-title="Movies" tvg-language="deu" tvg-quality="720p",Pluto TV Bud & Terence
 https://jmp2.uk/plu-64be7398e4391c0008cdedfe.m3u8
 
-#EXTINF:-1 tvg-id="PlutoTVComedyTherapie.de" tvg-name="Pluto TV Comedy Therapie" group-title="Comedy" tvg-language="deu" tvg-quality="720p",Pluto TV Comedy Therapie
-https://jmp2.uk/plu-69b968ba255fecb01f602257.m3u8
-
 #EXTINF:-1 tvg-id="PlutoTVCrime.de" tvg-name="Pluto TV Crime" group-title="Series" tvg-language="deu" tvg-quality="720p",Pluto TV Crime
 https://jmp2.uk/plu-5e7b6c60fd20c50007910bf5.m3u8
 
@@ -697,20 +679,11 @@ https://jmp2.uk/plu-6672f49f61a39900089db68e.m3u8
 #EXTINF:-1 tvg-id="PlutoTVExplore.de" tvg-name="Pluto TV Explore" group-title="Documentary" tvg-language="deu" tvg-quality="720p",Pluto TV Explore
 https://jmp2.uk/plu-5ad9b8551b95267e225e59c1.m3u8
 
-#EXTINF:-1 tvg-id="PlutoTVFerneGalaxien.de" tvg-name="Pluto TV Ferne Galaxien" group-title="Movies" tvg-language="deu" tvg-quality="720p",Pluto TV Ferne Galaxien
-https://jmp2.uk/plu-68ada46d5190a45dc9c45af1.m3u8
-
 #EXTINF:-1 tvg-id="PlutoTVFood.de" tvg-name="Pluto TV Food" group-title="Cooking;Documentary" tvg-language="deu" tvg-quality="720p",Pluto TV Food
 https://jmp2.uk/plu-5dc280c9aa218c0009724b4b.m3u8
 
-#EXTINF:-1 tvg-id="PlutoTVFranBesteMamaMomente.de" tvg-name="Pluto TV Fran: Beste Mama-Momente" group-title="Comedy" tvg-language="deu" tvg-quality="720p",Pluto TV Fran: Beste Mama-Momente
-https://jmp2.uk/plu-69b968e011fc7b9e27c0d958.m3u8
-
 #EXTINF:-1 tvg-id="PlutoTVHaialarm.de" tvg-name="Pluto TV Haialarm" group-title="Movies;Series" tvg-language="deu" tvg-quality="720p",Pluto TV Haialarm
 https://jmp2.uk/plu-69b015c5d29cc97de7da4af8.m3u8
-
-#EXTINF:-1 tvg-id="PlutoTVHistorischeSerien.de" tvg-name="Pluto TV Historische Serien" group-title="Series" tvg-language="deu" tvg-quality="720p",Pluto TV Historische Serien
-https://jmp2.uk/plu-68ada3395190a45dc9c445cf.m3u8
 
 #EXTINF:-1 tvg-id="PlutoTVHorrorSerien.de" tvg-name="Pluto TV Horror-Serien" group-title="Series" tvg-language="deu" tvg-quality="720p",Pluto TV Horror-Serien
 https://jmp2.uk/plu-67ff7d9c7fc25e0e72451bc9.m3u8
@@ -721,9 +694,6 @@ https://jmp2.uk/plu-66337de656fc840008ff7a65.m3u8
 #EXTINF:-1 tvg-id="PlutoTVKultfilme.de" tvg-name="Pluto TV Kultfilme" group-title="Movies" tvg-language="deu" tvg-quality="720p",Pluto TV Kultfilme
 https://jmp2.uk/plu-5dde47b63585b500099f74ec.m3u8
 
-#EXTINF:-1 tvg-id="PlutoTVLaughsinSpanish.de" tvg-name="Pluto TV Laughs in Spanish" group-title="Comedy" tvg-language="deu" tvg-quality="720p",Pluto TV Laughs in Spanish
-https://jmp2.uk/plu-69a554179a3f3bb488c7d2be.m3u8
-
 #EXTINF:-1 tvg-id="PlutoTVMovies.de" tvg-name="Pluto TV Movies" group-title="Movies" tvg-language="deu" tvg-quality="720p",Pluto TV Movies
 https://jmp2.uk/plu-5c5c3b948002db3c3e0b262e.m3u8
 
@@ -733,14 +703,8 @@ https://jmp2.uk/plu-617aad99b68ef100072608cd.m3u8
 #EXTINF:-1 tvg-id="PlutoTVNature.de" tvg-name="Pluto TV Nature" group-title="Documentary" tvg-language="deu" tvg-quality="720p",Pluto TV Nature
 https://jmp2.uk/plu-5be1c3f9851dd5632e2c91b2.m3u8
 
-#EXTINF:-1 tvg-id="PlutoTVNordicCrime.de" tvg-name="Pluto TV Nordic Crime" group-title="Series" tvg-language="deu" tvg-quality="720p",Pluto TV Nordic Crime
-https://jmp2.uk/plu-67d984408d8dc3d7754dccf2.m3u8
-
 #EXTINF:-1 tvg-id="PlutoTVPolizeiserien.de" tvg-name="Pluto TV Polizeiserien" group-title="Series" tvg-language="deu" tvg-quality="720p",Pluto TV Polizeiserien
 https://jmp2.uk/plu-64be64445dc166000899ce75.m3u8
-
-#EXTINF:-1 tvg-id="PlutoTVReportagen.de" tvg-name="Pluto TV Reportagen" group-title="Documentary" tvg-language="deu" tvg-quality="720p",Pluto TV Reportagen
-https://jmp2.uk/plu-68ada3edf84960586ad31c7d.m3u8
 
 #EXTINF:-1 tvg-id="PlutoTVSerie.de" tvg-name="Pluto TV Serie" group-title="Series" tvg-language="deu" tvg-quality="720p",Pluto TV Serie
 https://jmp2.uk/plu-5dc190f7bfed110009d934c3.m3u8
@@ -757,27 +721,14 @@ https://jmp2.uk/plu-6152ee71bf99590007893a11.m3u8
 #EXTINF:-1 tvg-id="PlutoTVStarTrekAnimation.de" tvg-name="Pluto TV Star Trek: Animation" group-title="Animation" tvg-language="deu" tvg-quality="720p",Pluto TV Star Trek: Animation
 https://jmp2.uk/plu-69492467ae33e24d916e56cf.m3u8
 
-#EXTINF:-1 tvg-id="PlutoTVWeihnachtenimSommer.de" tvg-name="Pluto TV Weihnachten im Sommer" group-title="Movies" tvg-language="deu" tvg-quality="720p",Pluto TV Weihnachten im Sommer
-https://jmp2.uk/plu-642ad072283aa4000806148c.m3u8
-
 #EXTINF:-1 tvg-id="PlutoTVWestern.de" tvg-name="Pluto TV Western" group-title="Movies" tvg-language="deu" tvg-quality="720p",Pluto TV Western
 https://jmp2.uk/plu-630dd3b2605f140007e002f5.m3u8
 
 #EXTINF:-1 tvg-id="PlutoTVWesternSerien.de" tvg-name="Pluto TV Western Serien" group-title="Series" tvg-language="deu" tvg-quality="720p",Pluto TV Western Serien
 https://jmp2.uk/plu-682453215c646751955e1204.m3u8
 
-#EXTINF:-1 tvg-id="PlutoTVWorstofBundy.de" tvg-name="Pluto TV Worst of Bundy" group-title="Comedy" tvg-language="deu" tvg-quality="720p",Pluto TV Worst of Bundy
-https://jmp2.uk/plu-69b968ca1c36025fd0a3d92d.m3u8
-
 #EXTINF:-1 tvg-id="ProSieben.de" tvg-name="ProSieben" group-title="Uncategorized" tvg-language="deu" tvg-quality="1080p",ProSieben
 https://dash4.antik.sk/live/test_pro_sieben_tizen/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ProSiebenMaxx.de" tvg-name="ProSieben Maxx" group-title="Uncategorized" tvg-language="deu" tvg-quality="576i",ProSieben Maxx
-http://178.27.12.3:9981/stream/channelid/1567530044?profile=pass
-
-#EXTINF:-1 tvg-id="ProSiebenMaxx.de" tvg-name="ProSieben Maxx" group-title="Uncategorized" tvg-language="deu" tvg-quality="360p",ProSieben Maxx
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-https://lb.iptvnetwork.net/ls28/10828/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ProSiebenMaxx.de" tvg-name="ProSieben Maxx" group-title="Uncategorized" tvg-language="deu" tvg-quality="576p",ProSieben Maxx
 https://s6.hopslan.com/pro7maxxX/index.m3u8
@@ -819,17 +770,8 @@ https://wzstreaming.rai.it/TVlive/smil:liveStream.smil/index.m3u8
 #EXTINF:-1 tvg-id="RakutenTVActionMovies.es" tvg-name="Rakuten TV Action Movies" group-title="Movies" tvg-language="deu" tvg-quality="720p",Rakuten TV Action Movies
 https://0f846627524f4dd2995e93581379db82.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung-at_RakutenActionMovies-1/playlist.m3u8
 
-#EXTINF:-1 tvg-id="RakutenTVActionMovies.es" tvg-name="Rakuten TV Action Movies" group-title="Movies" tvg-language="deu" tvg-quality="1080p",Rakuten TV Action Movies
-https://284824cf70404fdfb6ddf9349009c710.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6066/master.m3u8
-
 #EXTINF:-1 tvg-id="RakutenTVComedyMovies.es" tvg-name="Rakuten TV Comedy Movies" group-title="Movies" tvg-language="deu" tvg-quality="720p",Rakuten TV Comedy Movies
 https://7ed752b220a441b7b22bdf697c6c4df8.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung-at_RakutenComedyMovies-1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="RakutenTVComedyMovies.es" tvg-name="Rakuten TV Comedy Movies" group-title="Movies" tvg-language="deu" tvg-quality="1080p",Rakuten TV Comedy Movies
-https://ecac08c9e2214375b907d6825aaf9a01.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6182/master.m3u8
-
-#EXTINF:-1 tvg-id="RakutenTVDramaMovies.es" tvg-name="Rakuten TV Drama Movies" group-title="Movies" tvg-language="deu" tvg-quality="1080p",Rakuten TV Drama Movies
-https://968754c2483045c1a9a7f677caec35b6.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6096/master.m3u8
 
 #EXTINF:-1 tvg-id="RakutenTVDramaMovies.es" tvg-name="Rakuten TV Drama Movies" group-title="Movies" tvg-language="deu" tvg-quality="720p",Rakuten TV Drama Movies
 https://df1aa472ff5b4780a8d91fe319778b4d.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung-at_RakutenTVShows-1/playlist.m3u8
@@ -839,12 +781,6 @@ https://9fa8baba055e4a52b0a8d1ae7d78bed8.mediatailor.us-east-1.amazonaws.com/v1/
 
 #EXTINF:-1 tvg-id="RakutenTVFamilyMovies.es" tvg-name="Rakuten TV Family Movies" group-title="Family;Movies" tvg-language="deu" tvg-quality="720p",Rakuten TV Family Movies
 https://a24daf1125344b9cab66eed2fcff8821.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung-ch_RakutenFamily-1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="RakutenTVFamilyMovies.es" tvg-name="Rakuten TV Family Movies" group-title="Family;Movies" tvg-language="deu" tvg-quality="1080p",Rakuten TV Family Movies
-https://af230031eeac45f3b78d4f8a13265105.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6209/master.m3u8
-
-#EXTINF:-1 tvg-id="RakutenTVTopMovies.es" tvg-name="Rakuten TV Top Movies" group-title="Movies" tvg-language="deu" tvg-quality="1080p",Rakuten TV Top Movies
-https://cbb622b29f5d43b598991f3fa19de291.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-5985/master.m3u8
 
 #EXTINF:-1 tvg-id="RAN1.de" tvg-name="RAN1" group-title="Uncategorized" tvg-language="deu" tvg-quality="1080p",RAN1
 http://58bd5b7a98e04.streamlock.net/medienasa-live/ran1_high/playlist.m3u8
@@ -1209,6 +1145,12 @@ https://wdrlokalzeit.akamaized.net/hls/live/2018028-b/wdrlz_wuppertal/master.m3u
 #EXTINF:-1 tvg-id="WDRFernsehen.de" tvg-name="WDR Fernsehen" group-title="General" tvg-language="deu" tvg-quality="720p",WDR Fernsehen
 https://wdrlokalzeit.akamaized.net/hls/live/2023550-b/wdrlz_koeln/master.m3u8
 
+#EXTINF:-1 tvg-id="wedotvBigStories.ch" tvg-name="wedotv Big Stories" group-title="Documentary" tvg-language="deu;eng;ita" tvg-quality="720p",wedotv Big Stories
+https://a-cdn.klowdtv.com/live3/bigstories_720p/playlist.m3u8
+
+#EXTINF:-1 tvg-id="wedotvBigStories.ch" tvg-name="wedotv Big Stories" group-title="Documentary" tvg-language="deu;eng;ita" tvg-quality="1080p",wedotv Big Stories
+https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/playlist/amg00735-videosolutionsa-wedobigdocs-ono/playlist.m3u8
+
 #EXTINF:-1 tvg-id="WELT.de" tvg-name="WELT" group-title="News" tvg-language="deu" tvg-quality="576i",WELT
 https://dash4.antik.sk/live/test_welt_tizen/playlist.m3u8
 
@@ -1235,9 +1177,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfinfo/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ZDFinfo.de" tvg-name="ZDFinfo" group-title="Uncategorized" tvg-language="deu" tvg-quality="720p",ZDFinfo
 https://zdf-hls-17.akamaized.net/hls/live/2016500/de/high/master.m3u8
-
-#EXTINF:-1 tvg-id="ZDFneo.de" tvg-name="ZDFneo" group-title="Uncategorized" tvg-language="deu" tvg-quality="576i",ZDFneo
-http://178.27.12.3:9981/stream/channelid/1351813628?profile=pass
 
 #EXTINF:-1 tvg-id="ZDFneo.de" tvg-name="ZDFneo" group-title="Uncategorized" tvg-language="deu" tvg-quality="720p",ZDFneo
 http://5.180.164.197:8080/ZDFNEO/index.m3u8

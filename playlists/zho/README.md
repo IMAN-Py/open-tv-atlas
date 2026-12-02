@@ -4,7 +4,7 @@
 
 Find free Chinese live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**217 channels · 379 stream entries**
+**220 channels · 378 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/zho/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 379 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/all.m3u` |
-| HD | 198 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/hd.m3u` |
-| SD / unknown | 181 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/sd.m3u` |
+| All channels | 378 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/all.m3u` |
+| HD | 200 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/hd.m3u` |
+| SD / unknown | 178 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -27,15 +27,15 @@ Each list combines this language with a source category. Counts are stream entri
 | --- | ---: | ---: | --- |
 | Sports | 8 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/sports.m3u` |
 | Movies | 14 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/movies.m3u` |
-| News | 28 | 44 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/news.m3u` |
+| News | 28 | 41 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/news.m3u` |
 | Music | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/music.m3u` |
-| Kids | 9 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/kids.m3u` |
-| Documentary | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/documentary.m3u` |
+| Kids | 9 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/kids.m3u` |
+| Documentary | 8 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/documentary.m3u` |
 | Entertainment | 10 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/entertainment.m3u` |
 | Animation | 3 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/animation.m3u` |
 | Business | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/business.m3u` |
 | Classic | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/classic.m3u` |
-| Culture | 7 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/culture.m3u` |
+| Culture | 10 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/culture.m3u` |
 | Education | 9 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/education.m3u` |
 | Family | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/family.m3u` |
 | General | 54 | 93 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/general.m3u` |
@@ -59,7 +59,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Angel TV | AngelTV.in | 720p | 1 |
 | Anhui TV | AnhuiTV.cn | 1080p | 1 |
 | Anshun Comprehensive News Channel | AnshunComprehensiveNewsChannel.cn | 576i | 1 |
-| BabyFirst | BabyFirst.us | 480i, 720p | 2 |
+| BabyFirst | BabyFirst.us | 720p | 1 |
 | Baicheng TV | BaichengTV.cn | 576i | 1 |
 | Beautiful Life TV | BeautifulLifeTV.tw | 720p | 1 |
 | Beijing Satellite TV | BeijingSatelliteTV.cn | 1080p, 576i | 3 |
@@ -106,19 +106,22 @@ Availability is not verified. Use your browser’s Find command to search this t
 | CETV-1 | CETV1.cn | 576p | 1 |
 | CETV-2 | CETV2.cn | 576p | 1 |
 | CGNTV Chinese | CGNTVChinese.tw | 1080p | 1 |
-| CGTN | CGTN.cn | 1080p, 576i, 576p, 720p | 9 |
+| CGTN | CGTN.cn | 1080p, 576i, 720p | 6 |
 | CGTN Global Biz | CGTNGlobalBiz.cn | 1080p | 1 |
 | Channel 8 | Channel8.sg | 720p | 1 |
 | Channel U | ChannelU.sg | 720p | 1 |
 | Chaozhou Public Channel | ChaozhouPublicChannel.cn | 576i | 1 |
 | CHC Action | CHCAction.cn | 1080p | 1 |
 | CHC Home Theater | CHCHomeTheater.cn | 1080p | 1 |
+| China en Vivo | ChinaenVivo.cn | 1080p | 1 |
 | China Travel | ChinaTravel.cn | 1080p | 1 |
 | China Weather Channel | ChinaWeatherChannel.cn | 576p | 1 |
+| Chine Merveille | ChineMerveille.cn | 1080p | 1 |
 | Chuxiong News Channel | ChuxiongNewsChannel.cn | 576i | 1 |
 | Chuzhou News Channel | ChuzhouNewsChannel.cn | 1080p | 1 |
 | Chuzhou Public Channel | ChuzhouPublicChannel.cn | 400p | 1 |
 | Chuzhou Science &amp; Education Channel | ChuzhouScienceEducationChannel.cn | 400p | 1 |
+| Close-Up China | CloseUpChina.cn | 1080p | 1 |
 | CND Film Discovery Channel | CNDFilmDiscoveryChannel.cn | 576p | 1 |
 | CND Film Middle School Channel | CNDFilmMiddleSchoolChannel.cn | 576i | 2 |
 | CreaTV Channel 15 | CreaTVChannel15.us | 720p | 1 |

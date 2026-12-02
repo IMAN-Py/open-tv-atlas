@@ -81,11 +81,17 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u
 #EXTINF:-1 tvg-id="BabyFirst.us" tvg-name="BabyFirst" group-title="Kids" tvg-language="ara;deu;eng;fra;heb;hun;jpn;kor;pol;por;ron;rus;spa;tur;zho" tvg-quality="720p",BabyFirst
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
 
+#EXTINF:-1 tvg-id="BAMTV.be" tvg-name="BAM-TV" group-title="Culture" tvg-language="fra" tvg-quality="1080p",BAM-TV
+https://bamlive.tv/hls/bamtv.m3u8
+
 #EXTINF:-1 tvg-id="BarakaTelevision.cd" tvg-name="Baraka Television" group-title="News" tvg-language="fra" tvg-quality="720p",Baraka Television
 https://stream.berosat.live:19360/baraka-hd/baraka-hd.m3u8
 
 #EXTINF:-1 tvg-id="BebTV.cg" tvg-name="Beb TV" group-title="General" tvg-language="fra" tvg-quality="720p",Beb TV
 https://live-hls-qunv.livepush.io/live_cdn/em8A-kbzIfHqu73/index.m3u8
+
+#EXTINF:-1 tvg-id="beINSports1.qa" tvg-name="beIN Sports 1" group-title="Sports" tvg-language="fra" tvg-quality="720p",beIN Sports 1
+http://92.118.39.47:8081/bein1fr/index.m3u8
 
 #EXTINF:-1 tvg-id="BelRTL.be" tvg-name="Bel RTL" group-title="Music" tvg-language="fra" tvg-quality="1080p",Bel RTL
 https://bel-live-hls.akamaized.net/hls/live/2038650/BEL-Live-HLS/master.m3u8
@@ -236,6 +242,9 @@ https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9
 #EXTINF:-1 tvg-id="ChandelTV.tg" tvg-name="Chandel TV" group-title="Entertainment" tvg-language="fra" tvg-quality="720p",Chandel TV
 https://kali.vdopanel.com:3660/live/vj6jlam1rlive.m3u8
 
+#EXTINF:-1 tvg-id="ChineMerveille.cn" tvg-name="Chine Merveille" group-title="Culture;Documentary" tvg-language="fra;zho" tvg-quality="1080p",Chine Merveille
+https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index.m3u8
+
 #EXTINF:-1 tvg-id="Cine666byPlutoTV.de" tvg-name="Cine 666 by Pluto TV" group-title="Movies" tvg-language="fra" tvg-quality="720p",Cine 666 by Pluto TV
 https://jmp2.uk/plu-6823648580b2665220d9e69a.m3u8
 
@@ -271,9 +280,6 @@ https://jmp2.uk/plu-60c3472a51a2050008dad272.m3u8
 
 #EXTINF:-1 tvg-id="CineWestern.fr" tvg-name="Cine Western" group-title="Movies" tvg-language="fra" tvg-quality="1080p",Cine Western
 https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewestern-rakutenuk/playlist.m3u8
-
-#EXTINF:-1 tvg-id="CineWestern.fr" tvg-name="Cine Western" group-title="Movies" tvg-language="fra" tvg-quality="720p",Cine Western
-https://f7ad58aa.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWl0X1dQX0hMUw/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CineWesternbyPlutoTV.de" tvg-name="Cine Western by Pluto TV" group-title="Movies" tvg-language="fra" tvg-quality="720p",Cine Western by Pluto TV
 https://jmp2.uk/plu-65cca3e2ec452d0008af3a65.m3u8
@@ -370,9 +376,6 @@ https://2f6c5bf4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheH
 https://cdn-euronews.akamaized.net/live/eds/euronews-fr/25026/index.m3u8
 
 #EXTINF:-1 tvg-id="EuronewsFrench.fr" tvg-name="Euronews French" group-title="News" tvg-language="fra" tvg-quality="720p",Euronews French
-https://euronews-live-fra-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6564/bitok/eyJzdGlkIjoiYjA1ZmVmMzAtYjhkZC00Y2E5LThkM2ItMTRkNjE1MjdmYjE0IiwibWt0IjoiZnIiLCJjaCI6NjU2NCwicHRmIjo1fQ==/26032/euronews-fr.m3u8
-
-#EXTINF:-1 tvg-id="EuronewsFrench.fr" tvg-name="Euronews French" group-title="News" tvg-language="fra" tvg-quality="720p",Euronews French
 https://jmp2.uk/plu-60d35bcaf1ff4a00078af0a6.m3u8
 
 #EXTINF:-1 tvg-id="Europe1TV.fr" tvg-name="Europe 1 TV" group-title="News" tvg-language="fra" tvg-quality="1080p",Europe 1 TV
@@ -404,9 +407,6 @@ https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HL
 
 #EXTINF:-1 tvg-id="FIFAPlus.uk" tvg-name="FIFA+" group-title="Sports" tvg-language="fra" tvg-quality="720p",FIFA+
 https://37b4c228.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWZyX0ZJRkFQbHVzRnJlbmNoX0hMUw/playlist.m3u8
-
-#EXTINF:-1 tvg-id="FilinfoTV.bf" tvg-name="Filinfo TV" group-title="News" tvg-language="fra" tvg-quality="1080p",Filinfo TV
-https://d2iqjnqfr8pv3b.cloudfront.net/out/v1/d09d2fc718404cd8bccd3eba2444dd70/index.m3u8
 
 #EXTINF:-1 tvg-id="France2.fr" tvg-name="France 2" group-title="General" tvg-language="fra" tvg-quality="1080p",France 2
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8
@@ -499,6 +499,9 @@ https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master.m3u8
 #EXTINF:-1 tvg-id="IciRDI.ca" tvg-name="Ici RDI" group-title="News" tvg-language="fra" tvg-quality="720p",Ici RDI
 https://rcavlive.akamaized.net/hls/live/704026/canrdi/master.m3u8
 
+#EXTINF:-1 tvg-id="ICONETV.bj" tvg-name="ICONE TV" group-title="News" tvg-language="fra" tvg-quality="1080p",ICONE TV
+https://lecteur.iconetv.bj/hls/live/streamafrika.m3u8
+
 #EXTINF:-1 tvg-id="ILTV.fr" tvg-name="ILTV" group-title="Uncategorized" tvg-language="fra" tvg-quality="720p",ILTV
 https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8
 
@@ -519,6 +522,9 @@ https://video1.getstreamhosting.com:1936/8244/8244/playlist.m3u8
 
 #EXTINF:-1 tvg-id="JapanimTV.be" tvg-name="JapanimTV" group-title="Animation;Kids" tvg-language="fra" tvg-quality="1080p",JapanimTV
 https://foxkidstv.be:3369/stream/play.m3u8
+
+#EXTINF:-1 tvg-id="KabackTV.gn" tvg-name="Kaback TV" group-title="General" tvg-language="fra" tvg-quality="1080p",Kaback TV
+https://broadlio.com/hls/tv/kaback-tv.m3u8
 
 #EXTINF:-1 tvg-id="KajouTV.us" tvg-name="Kajou TV" group-title="Culture" tvg-language="fra" tvg-quality="720p",Kajou TV
 https://video1.getstreamhosting.com:1936/8055/8055/playlist.m3u8
@@ -1021,9 +1027,6 @@ https://bozztv.com/dvrfl03/hdirect/hdirect-telecaraibes/index.m3u8
 
 #EXTINF:-1 tvg-id="TNTV.pf" tvg-name="TNTV" group-title="General" tvg-language="fra;tah" tvg-quality="720p",TNTV
 https://bcovlive-a.akamaihd.net/34b9e8a6345d4ee8acb351730d1dbe89/us-west-2/5816339219001/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TNTV.pf" tvg-name="TNTV" group-title="General" tvg-language="fra;tah" tvg-quality="1080p",TNTV
-https://tntv-samsung-fr.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ToutlemondedetesteChris.de" tvg-name="Tout le monde deteste Chris" group-title="Series" tvg-language="fra" tvg-quality="720p",Tout le monde deteste Chris
 https://jmp2.uk/plu-67b4b4a21a5ca760802d25fd.m3u8

@@ -4,7 +4,7 @@
 
 Find free Dutch live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**199 channels · 239 stream entries**
+**183 channels · 222 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/nld/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 239 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/all.m3u` |
-| HD | 184 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/hd.m3u` |
-| SD / unknown | 55 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/sd.m3u` |
+| All channels | 222 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/all.m3u` |
+| HD | 179 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/hd.m3u` |
+| SD / unknown | 43 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,17 +25,16 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/sports.m3u` |
 | Movies | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/movies.m3u` |
 | News | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/news.m3u` |
 | Music | 26 | 37 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/music.m3u` |
-| Kids | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/kids.m3u` |
-| Documentary | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/documentary.m3u` |
-| Entertainment | 15 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/entertainment.m3u` |
+| Kids | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/kids.m3u` |
+| Documentary | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/documentary.m3u` |
+| Entertainment | 11 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/entertainment.m3u` |
 | Business | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/business.m3u` |
 | Classic | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/classic.m3u` |
-| Culture | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/culture.m3u` |
-| General | 75 | 90 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/general.m3u` |
+| Culture | 4 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/culture.m3u` |
+| General | 73 | 86 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/general.m3u` |
 | Legislative | 13 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/legislative.m3u` |
 | Public | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/public.m3u` |
 | Religious | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/religious.m3u` |
@@ -54,19 +53,17 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Assen TV | AssenTV.nl | 720p | 1 |
 | AT5 | AT5.nl | 1080p | 1 |
 | ATV | ATV.be | 1080p | 1 |
-| Balchi TV | BalchiTV.aw | 480i | 1 |
-| BBC NL | BBCNL.nl | 360p | 1 |
+| Balchi TV | BalchiTV.aw | 1080p, 480i | 2 |
 | BEATTV | BEATTV.nl | 1080p | 1 |
 | BNR Nieuwsradio | BNRNieuwsradio.nl | 720p | 1 |
-| Bonaire.tv | Bonairetv.bq | 1080p | 1 |
+| Bonaire.tv | Bonairetv.bq | 1080p | 2 |
 | Bonce TV | BonceTV.cw | 480p | 1 |
 | BR6 TV | BR6TV.nl | 720p | 1 |
-| BVN | BVN.nl | 360p, 540p, 576p | 3 |
+| BVN | BVN.nl | 540p, 576p | 2 |
 | Cool FM 98.9 | CoolFM989.aw | 720p | 1 |
 | Dance Television | DanceTelevision.nl | 1080p | 1 |
 | Deep House District | DeepHouseDistrict.nl | 1080p | 1 |
 | Den Haag TV | DenHaagTV.nl | 1080p | 1 |
-| Discovery Channel | DiscoveryChannel.nl | 360p | 1 |
 | Dit is Helmond | DitisHelmond.nl | 480p | 2 |
 | DTV Den Bosch | DTVDenBosch.nl | 1080p | 1 |
 | DTV Maashorst | DTVMaashorst.nl | 1080p | 1 |
@@ -74,17 +71,12 @@ Availability is not verified. Use your browser’s Find command to search this t
 | EbS | EbS.be | 1080p | 1 |
 | EbS+ | EbSPlus.be | 1080p | 1 |
 | Energia TV | EnergiaTV.bq | 720p | 1 |
-| ESPN | ESPN.nl | 360p | 1 |
-| ESPN 2 | ESPN2.nl | 360p | 1 |
-| ESPN 3 | ESPN3.nl | 1080i | 1 |
-| ESPN 4 | ESPN4.nl | 1080i | 1 |
 | Feel Good TV | FeelGoodTV.nl | 720p | 1 |
 | FILMBOX+ One | FILMBOXPlusOne.pl | 576i | 1 |
 | FomixTV | FomixTV.nl | 1080p | 1 |
 | Gigant FM | GigantFM.nl | 720p | 1 |
 | Haarlem105 TV | Haarlem105TV.nl | 720p | 1 |
 | Heart Radio Aruba | HeartRadioAruba.aw | 480i | 1 |
-| History | History.nl | 360p | 1 |
 | HLN Live | HLNLive.be | 720p | 1 |
 | HTR TV | HTRTV.nl | 720p | 1 |
 | Hype Visual Radio | HypeVisualRadio.nl | 1080p | 1 |
@@ -108,7 +100,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | MerweTV | MerweTV.nl | 720p | 1 |
 | ML5 TV | ML5TV.nl | 480p | 2 |
 | MNM | MNM.be | 720p | 4 |
-| National Geographic | NationalGeographic.nl | 1080p, 360p | 2 |
+| National Geographic | NationalGeographic.nl | 1080p | 1 |
 | NH | NH.nl | 1080p | 1 |
 | Nickelodeon | Nickelodeon.nl | 1080i, 576i | 2 |
 | Nickelodeon Flanders | NickelodeonFlanders.be | 576i | 1 |
@@ -118,7 +110,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | NosTV Bonaire | NosTVBonaire.bq | 1080p | 1 |
 | NosTV Bonaire 2 | NosTVBonaire2.bq | 576i | 1 |
 | Notele | Notele.be | 576p | 1 |
-| NPO 1 | NPO1.nl | 360p, 720p | 2 |
+| NPO 1 | NPO1.nl | 720p | 1 |
 | NPO 2 | NPO2.nl | 720p | 1 |
 | NPO 3 | NPO3.nl | 720p | 1 |
 | Omroep Brabant | OmroepBrabant.nl | 1080p | 1 |
@@ -162,7 +154,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | RadioNL TV | RadioNLTV.nl | 1080p | 1 |
 | RadioToppers | RadioToppers.nl | 720p | 1 |
 | Rararadio | Rararadio.nl | 720p | 1 |
-| Regio TV De Bilt | RegioTVDeBilt.nl | 720p | 1 |
 | Regio TV Nieuws | RegioTVNieuws.nl | 1080p | 1 |
 | Regio90 TV | Regio90TV.nl | 720p | 1 |
 | RN7 | RN7.nl | 1080p | 1 |
@@ -183,9 +174,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | RTV Parkstad | RTVParkstad.nl | 1080p | 1 |
 | RTV Purmerend | RTVPurmerend.nl | 720p | 1 |
 | RTV Rijnmond | RTVRijnmond.nl | 1080p | 1 |
-| RTV Rijnmond Extra | RTVRijnmondExtra.nl | 1080p | 1 |
 | RTV Rijnstreek TV | RTVRijnstreekTV.nl | 720p | 1 |
-| RTV SLOS | RTVSLOS.nl | 720p | 1 |
 | RTV Utrecht | RTVUtrecht.nl | 1080p | 1 |
 | RTV Veluwezoom TV | RTVVeluwezoomTV.nl | 720p | 1 |
 | RTV Westerwolde | RTVWesterwolde.nl | 432p | 1 |
@@ -200,10 +189,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Shalom TV | ShalomTV.sr | 360p | 1 |
 | Siris TV | SirisTV.nl | 720p | 1 |
 | Sleutelstad TV | SleutelstadTV.nl | 720p | 1 |
-| Slotstad TV | SlotstadTV.nl | 720p | 1 |
 | SOL2 | SOL2.nl | 1080p | 1 |
 | SRC TV | SRCTV.nl | 720p | 1 |
-| STAR Channel | STARChannel.nl | 1080p | 1 |
 | Streekstad Central | StreekstadCentral.nl | 1080p | 1 |
 | StreekTV | StreekTV.nl | 720p | 2 |
 | StuBru | StuBru.be | 1080p, 720p | 4 |
@@ -232,12 +219,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | UStad | UStad.nl | 1080p | 2 |
 | VAM TV | VAMTV.cw | 720p | 1 |
 | Vechtdal TV | VechtdalTV.nl | 480p | 1 |
-| Veronica / Disney Jr. | VeronicaDisneyJr.nl | 360p | 1 |
 | VIP TV | VIPTV.aw | 480i, 720p | 2 |
 | Voz Di Bonaire TV | VozDiBonaireTV.bq | 720p | 1 |
-| VTM | VTM.be | 360p | 1 |
-| VTM 3 | VTM3.be | 360p | 1 |
-| VTM 4 | VTM4.be | 360p | 1 |
 | Wavez FM | WavezFM.aw | 576i | 1 |
 | WeertFM TV | WeertFMTV.nl | 720p | 1 |
 | WOS | WOS.nl | 1080p | 3 |

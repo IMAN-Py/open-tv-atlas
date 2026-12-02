@@ -177,6 +177,9 @@ http://213.91.179.28:8000/play/a0c0
 #EXTINF:-1 tvg-id="ID.bg" tvg-name="ID" group-title="Documentary" tvg-language="bul" tvg-quality="576i",ID
 http://213.91.179.28:8000/play/a0cf
 
+#EXTINF:-1 tvg-id="Kanal0.bg" tvg-name="Kanal 0" group-title="General" tvg-language="bul" tvg-quality="576i",Kanal 0
+https://old.rn-tv.com/k0/stream.m3u8
+
 #EXTINF:-1 tvg-id="KinoNova.bg" tvg-name="Kino Nova" group-title="Movies" tvg-language="bul" tvg-quality="576i",Kino Nova
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a041
@@ -249,6 +252,9 @@ https://streamer103.neterra.tv/tiankov-orient/live.m3u8
 
 #EXTINF:-1 tvg-id="TravelTV.bg" tvg-name="Travel TV" group-title="Travel" tvg-language="bul" tvg-quality="576p",Travel TV
 https://streamer103.neterra.tv/travel/live.m3u8
+
+#EXTINF:-1 tvg-id="TVShumen.bg" tvg-name="TV Shumen" group-title="General" tvg-language="bul" tvg-quality="576i",TV Shumen
+http://109.104.223.124/hls/stream1.m3u8
 
 #EXTINF:-1 tvg-id="TVSpravedlivaBulgariya.bg" tvg-name="TV Spravedliva Bulgariya" group-title="General" tvg-language="bul" tvg-quality="576i",TV Spravedliva Bulgariya
 https://tv.tvsb.bg/112.m3u8

@@ -130,6 +130,9 @@ https://acasmedia6.acangroup.org/gmstv/gmstv_output/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://liveghanatv.com/
 https://g2qd3exjy7an-hls-live.5centscdn.com/gtvghana/ghanaweb.stream/playlist.m3u8
 
+#EXTINF:-1 tvg-id="KabackTV.gn" tvg-name="Kaback TV" group-title="General" tvg-language="fra" tvg-quality="1080p",Kaback TV
+https://broadlio.com/hls/tv/kaback-tv.m3u8
+
 #EXTINF:-1 tvg-id="KalacTV.gn" tvg-name="Kalac TV" group-title="General" tvg-language="fra" tvg-quality="1080p",Kalac TV
 https://edge13.vedge.infomaniak.com/livecast/ik:kalactv/chunklist_w280736538.m3u8
 
@@ -310,9 +313,6 @@ https://bozztv.com/dvrfl03/hdirect/hdirect-telecaraibes/index.m3u8
 
 #EXTINF:-1 tvg-id="TNTV.pf" tvg-name="TNTV" group-title="General" tvg-language="fra;tah" tvg-quality="720p",TNTV
 https://bcovlive-a.akamaihd.net/34b9e8a6345d4ee8acb351730d1dbe89/us-west-2/5816339219001/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TNTV.pf" tvg-name="TNTV" group-title="General" tvg-language="fra;tah" tvg-quality="1080p",TNTV
-https://tntv-samsung-fr.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Turkmenistan.tm" tvg-name="Turkmenistan" group-title="General" tvg-language="ara;cmn;eng;fra;rus;tuk" tvg-quality="406p",Turkmenistan
 https://alpha.tv.online.tm/hls/ch007.m3u8

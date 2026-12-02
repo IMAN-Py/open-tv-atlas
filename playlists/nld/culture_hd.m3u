@@ -1,6 +1,12 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="BalchiTV.aw" tvg-name="Balchi TV" group-title="Culture" tvg-language="nld;pap" tvg-quality="1080p",Balchi TV
+https://rtmpcontrol.com:1936/balchitv-1/ngrp:balchitv-1_all/playlist.m3u8
+
 #EXTINF:-1 tvg-id="Bonairetv.bq" tvg-name="Bonaire.tv" group-title="Culture" tvg-language="nld;pap" tvg-quality="1080p",Bonaire.tv
 https://media.streambrothers.com:1936/8506/8506/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Bonairetv.bq" tvg-name="Bonaire.tv" group-title="Culture" tvg-language="nld;pap" tvg-quality="1080p",Bonaire.tv
+https://play.video.streambrothers.com/p/mediasb/8506/8506/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Salto2.nl" tvg-name="Salto 2" group-title="Culture" tvg-language="nld" tvg-quality="720p",Salto 2
 https://d11lnfpmek70tc.cloudfront.net/nlpo/clr-nlpo/bad78523/index.m3u8

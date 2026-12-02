@@ -4,7 +4,7 @@
 
 Find free Japanese live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**21 channels · 31 stream entries**
+**21 channels · 30 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/jpn/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/jpn/all.m3u` |
+| All channels | 30 | `https://iman-py.github.io/open-tv-atlas/playlists/jpn/all.m3u` |
 | HD | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/jpn/hd.m3u` |
-| SD / unknown | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/jpn/sd.m3u` |
+| SD / unknown | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/jpn/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -26,7 +26,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | News | 1 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/jpn/news.m3u` |
-| Kids | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/jpn/kids.m3u` |
+| Kids | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/jpn/kids.m3u` |
 | Entertainment | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/jpn/entertainment.m3u` |
 | Animation | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/jpn/animation.m3u` |
 | Culture | 1 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/jpn/culture.m3u` |
@@ -42,7 +42,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Channel | Channel ID | Reported quality | Streams |
 | --- | --- | --- | ---: |
 | Animax Asia | AnimaxAsia.sg | 1080p, 480i | 2 |
-| BabyFirst | BabyFirst.us | 480i, 720p | 2 |
+| BabyFirst | BabyFirst.us | 720p | 1 |
 | Cartoon Network | CartoonNetwork.jp | 1080i | 1 |
 | CGNTV Japan | CGNTVJapan.jp | 1080p | 1 |
 | DellaTV | DellaTV.it | 720p | 1 |

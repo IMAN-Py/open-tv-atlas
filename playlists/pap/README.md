@@ -4,7 +4,7 @@
 
 Find free Papiamento live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**20 channels · 24 stream entries**
+**20 channels · 26 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/pap/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/pap/all.m3u` |
-| HD | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/pap/hd.m3u` |
+| All channels | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/pap/all.m3u` |
+| HD | 18 | `https://iman-py.github.io/open-tv-atlas/playlists/pap/hd.m3u` |
 | SD / unknown | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/pap/sd.m3u` |
 
 <a id="categories"></a>
@@ -27,7 +27,7 @@ Each list combines this language with a source category. Counts are stream entri
 | --- | ---: | ---: | --- |
 | Music | 8 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/pap/music.m3u` |
 | Entertainment | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/pap/entertainment.m3u` |
-| Culture | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/pap/culture.m3u` |
+| Culture | 2 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/pap/culture.m3u` |
 | General | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/pap/general.m3u` |
 
 ## Included channels
@@ -37,8 +37,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Channel | Channel ID | Reported quality | Streams |
 | --- | --- | --- | ---: |
 | ArubaTV + | ArubaTVPlus.aw | 480i | 1 |
-| Balchi TV | BalchiTV.aw | 480i | 1 |
-| Bonaire.tv | Bonairetv.bq | 1080p | 1 |
+| Balchi TV | BalchiTV.aw | 1080p, 480i | 2 |
+| Bonaire.tv | Bonairetv.bq | 1080p | 2 |
 | Bonce TV | BonceTV.cw | 480p | 1 |
 | Cool FM 98.9 | CoolFM989.aw | 720p | 1 |
 | Energia TV | EnergiaTV.bq | 720p | 1 |

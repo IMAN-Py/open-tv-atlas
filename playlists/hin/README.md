@@ -4,7 +4,7 @@
 
 Find free Hindi live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**338 channels · 825 stream entries**
+**324 channels · 793 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/hin/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 825 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/all.m3u` |
-| HD | 309 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/hd.m3u` |
-| SD / unknown | 516 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/sd.m3u` |
+| All channels | 793 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/all.m3u` |
+| HD | 296 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/hd.m3u` |
+| SD / unknown | 497 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -26,24 +26,24 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 4 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/sports.m3u` |
-| Movies | 34 | 78 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/movies.m3u` |
-| News | 118 | 307 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/news.m3u` |
-| Music | 20 | 56 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/music.m3u` |
-| Kids | 9 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/kids.m3u` |
+| Movies | 30 | 71 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/movies.m3u` |
+| News | 117 | 302 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/news.m3u` |
+| Music | 20 | 55 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/music.m3u` |
+| Kids | 8 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/kids.m3u` |
 | Documentary | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/documentary.m3u` |
-| Entertainment | 31 | 74 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/entertainment.m3u` |
-| Animation | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/animation.m3u` |
+| Entertainment | 29 | 68 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/entertainment.m3u` |
+| Animation | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/animation.m3u` |
 | Business | 3 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/business.m3u` |
 | Classic | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/classic.m3u` |
 | Comedy | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/comedy.m3u` |
 | Cooking | 2 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/cooking.m3u` |
 | Culture | 7 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/culture.m3u` |
 | Education | 3 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/education.m3u` |
-| General | 25 | 70 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/general.m3u` |
-| Legislative | 2 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/legislative.m3u` |
+| General | 24 | 68 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/general.m3u` |
+| Legislative | 2 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/legislative.m3u` |
 | Lifestyle | 3 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/lifestyle.m3u` |
 | Outdoor | 1 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/outdoor.m3u` |
-| Religious | 56 | 129 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/religious.m3u` |
+| Religious | 52 | 121 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/religious.m3u` |
 | Travel | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/travel.m3u` |
 | Weather | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/weather.m3u` |
 
@@ -60,7 +60,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Aadinath TV | AadinathTV.in | 576p | 4 |
 | Aaj Ki Khabar | AajKiKhabar.in | 1080p, 576p | 4 |
 | Aaj Tak | AajTak.in | 1080p, 404p, 720p | 6 |
-| Aastha | Aastha.in | 576p, 720p | 10 |
+| Aastha | Aastha.in | 576p, 720p | 9 |
 | Aastha Bhajan | AasthaBhajan.in | 480p, 576p, 720p | 5 |
 | Aastha International | AasthaInternational.in | 576p | 1 |
 | Aastha Prime 1 | AasthaPrime1.in | 720p | 1 |
@@ -80,11 +80,10 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Anmol Cinema 2 | AnmolCinema2.in | 576p | 1 |
 | APN | APN.in | 576p | 4 |
 | Apna Punjab TV | ApnaPunjabTV.ca | 720p | 1 |
-| Aradana TV | AradanaTV.in | 576p | 3 |
+| Aradana TV | AradanaTV.in | 576p | 2 |
 | Argus News | ArgusNews.in | 576p | 3 |
 | Asian News | AsianNews.in | 1080p, 576p | 2 |
 | Astroscience | Astroscience.in | 576p | 1 |
-| ATN Samachar | ATNSamachar.in | 1080p | 1 |
 | Awaaz India TV | AwaazIndiaTV.in | 720p | 1 |
 | Awakening TV | AwakeningTV.in | 576p | 3 |
 | Ayush Next Communication Network | AyushNextCommunicationNetwork.in | 576p | 1 |
@@ -113,10 +112,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Cnews Bharat | CnewsBharat.in | 720p | 1 |
 | Colors | Colors.in | 576p | 1 |
 | Colors Cineplex | ColorsCineplex.in | 576p | 1 |
-| Colors Cineplex Bollywood | ColorsCineplexBollywood.in | 576p | 1 |
-| Colors Cineplex Superhits | ColorsCineplexSuperhits.in | 576p | 1 |
 | Colors MENA | ColorsMENA.in | 720p | 1 |
-| Colors Rishtey | ColorsRishtey.in | 576p | 1 |
 | Colors Rishtey Americas | ColorsRishteyAmericas.in | 396p | 1 |
 | Dangal 2 | Dangal2.in | 576p, 720p | 7 |
 | Dangal TV | DangalTV.in | 576p, 720p | 7 |
@@ -131,8 +127,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | DD Kashir | DDKashir.in | 504p, 576p | 3 |
 | DD Kisan | DDKisan.in | 1080p, 504p, 576p, 720p | 5 |
 | DD Madhya Pradesh | DDMadhyaPradesh.in | 504p, 576p, 720p | 4 |
-| DD Manipur | DDManipur.in | 504p, 576p | 2 |
-| DD National | DDNational.in | 1080p, 576p | 6 |
+| DD Manipur | DDManipur.in | 504p | 1 |
+| DD National | DDNational.in | 1080p, 576p | 5 |
 | DD News | DDNews.in | 1080p, 576p | 5 |
 | DD Rajasthan | DDRajasthan.in | 504p, 576p, 720p | 3 |
 | DD Sports | DDSports.in | 1080p, 576p, 720p | 8 |
@@ -159,11 +155,11 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Gangaur TV | GangaurTV.in | 1080p, 576p | 4 |
 | Global India | GlobalIndia.in | 720p | 1 |
 | God Stands TV | GodStandsTV.pk | 480i | 1 |
-| Goldmines | Goldmines.in | 576p | 5 |
+| Goldmines | Goldmines.in | 576p | 4 |
 | Goldmines 2 | Goldmines2.in | 576p | 2 |
 | Goldmines Action | GoldminesAction.in | 576p | 3 |
-| Goldmines Bollywood | GoldminesBollywood.in | 576i, 576p | 5 |
-| Goldmines Movies | GoldminesMovies.in | 576p | 5 |
+| Goldmines Bollywood | GoldminesBollywood.in | 576i, 576p | 4 |
+| Goldmines Movies | GoldminesMovies.in | 576p | 4 |
 | Good News Today | GoodNewsToday.in | 1080p, 576p, 720p | 5 |
 | Green Gold TV | GreenGoldTV.in | 1080p | 1 |
 | GurSikh Sabha TV | GurSikhSabhaTV.ca | 720p | 1 |
@@ -176,7 +172,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Hindi Khabar | HindiKhabar.in | 1080p, 396p, 576p | 7 |
 | History TV18 | HistoryTV18.in | 1080p | 2 |
 | HNN 24x7 | HNN24x7.in | 576p | 2 |
-| Hosanna TV | HosannaTV.in | 1080i, 720p | 2 |
+| Hosanna TV | HosannaTV.in | 1080i | 1 |
 | HSTV | HSTV.in | 720p | 1 |
 | Hyder TV | HyderTV.ca | 720p | 1 |
 | IBC 24 | IBC24.in | 1080p, 576p | 5 |
@@ -193,9 +189,9 @@ Availability is not verified. Use your browser’s Find command to search this t
 | India Voice | IndiaVoice.in | 576p | 3 |
 | INH 24x7 | INH24x7.in | 360p, 396p, 576p | 4 |
 | Insync | Insync.in | 576p | 3 |
-| Ishwar Bhakti TV | IshwarBhaktiTV.in | 576p, 720p | 2 |
+| Ishwar Bhakti TV | IshwarBhaktiTV.in | 576p | 1 |
 | Jan TV | JanTV.in | 576p | 3 |
-| Janta TV | JantaTV.in | 1080p, 576p | 2 |
+| Janta TV | JantaTV.in | 576p | 1 |
 | Jantantra TV | JantantraTV.in | 576p | 2 |
 | Jinvani Channel | JinvaniChannel.in | 576p, 720p | 4 |
 | JK 24x7 News | JK24x7News.in | 576p | 1 |
@@ -205,7 +201,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Kabaddi 24x7 | Kabaddi24x7.in | 720p | 1 |
 | Kadak | Kadak.in | 1080p | 1 |
 | Kanshi TV | KanshiTV.uk | 720p | 1 |
-| Kashish News | KashishNews.in | 576p | 3 |
+| Kashish News | KashishNews.in | 576p | 2 |
 | Kaumudy TV | KaumudyTV.in | 576p, 720p | 2 |
 | KBC News | KBCNews.in | 1080p | 1 |
 | KBP Times | KBPTimes.in | 1080p | 1 |
@@ -230,7 +226,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | MH One Shraddha | MHOneShraddha.in | 576p | 3 |
 | MTA2 Europe | MTA2Europe.uk | 720p | 1 |
 | MTA7 Asia | MTA7Asia.uk | 1080p | 1 |
-| MTV | MTV.in | 396p | 2 |
+| MTV | MTV.in | 396p | 1 |
 | Music India | MusicIndia.in | 576p, 720p | 5 |
 | Nation News | NationNews.in | 720p | 1 |
 | Naxatra News Hindi | NaxatraNewsHindi.in | 576p | 1 |
@@ -280,28 +276,26 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Prime News | PrimeNews.in | 1080p, 576p | 4 |
 | Public First | PublicFirst.in | 576p | 2 |
 | Pulse 24 | Pulse24.in | 1080p | 1 |
-| Q TV | QTV.in | 576p | 5 |
+| Q TV | QTV.in | 576p | 4 |
 | Raftaar Media | RaftaarMedia.in | 240p, 576p | 3 |
-| Republic Bharat | RepublicBharat.in | 1080p, 576p | 7 |
+| Republic Bharat | RepublicBharat.in | 1080p, 576p | 6 |
 | Rongeen TV | RongeenTV.in | 576p, 720p | 5 |
 | Saam TV | SaamTV.in | 576p | 3 |
 | Sach Bedhadak | SachBedhadak.in | 576p | 1 |
 | Sadhna | Sadhna.in | 576p, 720p | 3 |
 | Sadhna News Madhya Pradesh/Chhattisgarh | SadhnaNewsMadhyaPradeshChhattisgarh.in | 576p | 1 |
-| Sadhna Plus News | SadhnaPlusNews.in | 576p, 720p | 2 |
+| Sadhna Plus News | SadhnaPlusNews.in | 576p | 1 |
 | Sadhna TV | SadhnaTV.in | 576p | 1 |
 | Sahana News | SahanaNews.in | 576p | 1 |
 | Samachar Plus 24x7 | SamacharPlus24x7.in | 576p | 2 |
-| Sansad TV 1 | SansadTV1.in | 1080p | 4 |
+| Sansad TV 1 | SansadTV1.in | 1080p | 3 |
 | Sansad TV 2 | SansadTV2.in | 1080p, 576p | 4 |
 | Sanskar TV | SanskarTV.in | 1080p, 576p | 3 |
 | Sanskar UK | SanskarUK.in | 1080p | 1 |
 | Sanskar USA | SanskarUSA.in | 1080p | 1 |
-| Sanskar Web TV | SanskarWebTV.in | 1080p | 1 |
 | Santvani Channel | SantvaniChannel.in | 576p, 720p | 4 |
 | Sarv Dharm Sangam | SarvDharmSangam.in | 576p | 3 |
 | Satsang TV | SatsangTV.in | 1080p, 576p | 3 |
-| Satsang Web TV | SatsangWebTV.in | 1080p | 1 |
 | Sharnam TV | SharnamTV.in | 576p | 2 |
 | Shemaroo Filmi Gaane | ShemarooFilmiGaane.in | 1080p | 1 |
 | Shemaroo Josh | ShemarooJosh.in | 576p | 3 |
@@ -311,23 +305,17 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Shubh Cinema TV | ShubhCinemaTV.in | 576p, 720p | 4 |
 | Shubh TV | ShubhTV.in | 1080p, 576p | 4 |
 | Shubhsandesh TV | ShubhsandeshTV.in | 576p, 720p | 4 |
-| Sikh Ratnavali | SikhRatnavali.in | 1080p | 1 |
 | Sindh TV | SindhTV.in | 720p | 1 |
 | Soham TV | SohamTV.in | 576p | 1 |
 | Songdew TV | SongdewTV.in | 396p | 1 |
 | Sony Entertainment Television | SonyEntertainmentTelevision.in | 1080p | 1 |
 | Sony KAL Hindi | SonyKALHindi.us | 1080p | 1 |
 | Sony Max | SonyMax.in | 720p | 1 |
-| Sony Pal | SonyPal.in | 576p | 1 |
 | Sony Sports Ten 3 Hindi | SonySportsTen3Hindi.in | 1080p | 1 |
-| Sony Wah | SonyWah.in | 576p | 1 |
-| Sony Yay! | SonyYay.in | 1080p | 1 |
 | South Station | SouthStation.in | 1080p | 1 |
 | SRK TV | SRKTV.in | 1080p | 1 |
 | Star Bharat | StarBharat.uk | 576p | 1 |
 | Star Sports Khel | StarSportsKhel.in | 1080p | 1 |
-| Star Utsav | StarUtsav.in | 576p | 1 |
-| Star Utsav Movies | StarUtsavMovies.in | 576p | 1 |
 | StarPlus | StarPlus.uk | 576p | 1 |
 | Steelbird Music | SteelbirdMusic.in | 720p | 1 |
 | STV Haryana News | STVHaryanaNews.in | 576p | 1 |
@@ -337,7 +325,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Swadesh News | SwadeshNews.in | 576p, 720p | 3 |
 | Swaraj Express SMBC | SwarajExpressSMBC.in | 576p, 720p | 2 |
 | Swastik Stories | SwastikStories.in | 1080p | 1 |
-| Swastik TV | SwastikTV.in | 720p | 1 |
 | Taaza TV | TaazaTV.in | 576p, 720p | 4 |
 | TAG TV | TAGTV.ca | 1080p | 1 |
 | Tehzeeb TV | TehzeebTV.in | 576p, 720p | 3 |
@@ -362,7 +349,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TV7 National | TV7National.in | 1080p | 2 |
 | TV9 Bharatvarsh | TV9Bharatvarsh.in | 1080p, 576p, 720p | 7 |
 | TVN News | TVNNews.in | 576p | 1 |
-| Unique TV | UniqueTV.in | 576p | 3 |
+| Unique TV | UniqueTV.in | 576p | 2 |
 | UP NOW | UPNOW.in | 720p | 1 |
 | Utsav Bharat | UtsavBharat.uk | 720p | 1 |
 | Utsav Plus | UtsavPlus.uk | 720p | 1 |
@@ -371,10 +358,9 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Vii MEDIA | ViiMEDIA.in | 1080p, 720p | 2 |
 | Vision Beats | VisionBeats.in | 720p | 1 |
 | Vistaar News | VistaarNews.in | 1080p, 576p | 3 |
-| VTU | VTU.in | 1080p | 1 |
 | WeatherSpy | WeatherSpy.in | 720p | 1 |
 | WOW Kidz | WOWKidz.in | 720p | 1 |
-| YRF Music | YRFMusic.in | 1080p, 576i | 3 |
+| YRF Music | YRFMusic.in | 1080p, 576i | 2 |
 | Zee Action | ZeeAction.in | 576p | 1 |
 | Zee Bharat | ZeeBharat.in | 576p, 720p | 3 |
 | Zee Business | ZeeBusiness.in | 1080p, 576p, 720p | 3 |

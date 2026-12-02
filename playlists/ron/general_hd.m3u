@@ -2,6 +2,9 @@
 #EXTINF:-1 tvg-id="A7TV.ro" tvg-name="A7TV" group-title="General" tvg-language="ron" tvg-quality="1080p",A7TV
 https://a7tvlive.ro/A7TV/A7TV/playlist.m3u8
 
+#EXTINF:-1 tvg-id="AlbaCarolinaTV.ro" tvg-name="Alba Carolina TV" group-title="General" tvg-language="ron" tvg-quality="1080p",Alba Carolina TV
+https://twitch.n4ri.xyz/albacarolinatv/index.m3u8
+
 #EXTINF:-1 tvg-id="Antena1.ro" tvg-name="Antena 1" group-title="General" tvg-language="ron" tvg-quality="1440p",Antena 1
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi01/live2_aws4_sdi01_5000k.m3u8
 
@@ -10,6 +13,9 @@ https://btutzctahuf0wjoq.cdn.streamingserver.io/hls/yjvam8hlp2g3u08z02tv0yz66rq3
 
 #EXTINF:-1 tvg-id="ColumnaTV.ro" tvg-name="Columna TV" group-title="General" tvg-language="ron" tvg-quality="720p",Columna TV
 https://cdn.streamnet.pro/columnatv/live/playlist.m3u8
+
+#EXTINF:-1 tvg-id="GorjTV.ro" tvg-name="Gorj TV" group-title="General" tvg-language="ron" tvg-quality="720p",Gorj TV
+https://kick.n4ri.xyz/gorjtvlive247/index.m3u8
 
 #EXTINF:-1 tvg-id="IasiTVLife.ro" tvg-name="IasiTV Life" group-title="General" tvg-language="ron" tvg-quality="1080p",IasiTV Life
 https://tv.streambox.ro/hls/itv/index.m3u8
@@ -37,6 +43,12 @@ https://live.ro24tv.ro/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="QubTV.ro" tvg-name="Qub TV" group-title="General" tvg-language="ron" tvg-quality="720p",Qub TV
 https://live.djemba.ro/memfs/474f9942-f72b-4130-817a-435cd54b2c36.m3u8
+
+#EXTINF:-1 tvg-id="RomanTV.ro" tvg-name="Roman TV" group-title="General" tvg-language="ron" tvg-quality="720p",Roman TV
+https://twitch.n4ri.xyz/romantv__/index.m3u8
+
+#EXTINF:-1 tvg-id="SalajeanulINFO.ro" tvg-name="Salajeanul INFO" group-title="General" tvg-language="ron" tvg-quality="720p",Salajeanul INFO
+https://twitch.n4ri.xyz/salajeanulnfo1/index.m3u8
 
 #EXTINF:-1 tvg-id="SorTV.md" tvg-name="Sor TV" group-title="General" tvg-language="ron" tvg-quality="720p",Sor TV
 http://188.237.212.16:8888/live/cameraFeed.m3u8

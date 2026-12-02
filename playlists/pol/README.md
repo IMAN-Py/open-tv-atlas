@@ -4,7 +4,7 @@
 
 Find free Polish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**162 channels · 196 stream entries**
+**161 channels · 197 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/pol/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 196 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/all.m3u` |
-| HD | 113 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/hd.m3u` |
-| SD / unknown | 83 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/sd.m3u` |
+| All channels | 197 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/all.m3u` |
+| HD | 115 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/hd.m3u` |
+| SD / unknown | 82 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -26,10 +26,10 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 9 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/sports.m3u` |
-| Movies | 11 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/movies.m3u` |
-| News | 8 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/news.m3u` |
-| Music | 10 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/music.m3u` |
-| Kids | 12 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/kids.m3u` |
+| Movies | 11 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/movies.m3u` |
+| News | 8 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/news.m3u` |
+| Music | 10 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/music.m3u` |
+| Kids | 12 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/kids.m3u` |
 | Documentary | 7 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/documentary.m3u` |
 | Series | 7 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/series.m3u` |
 | Entertainment | 12 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/entertainment.m3u` |
@@ -62,7 +62,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | AXN Spin | AXNSpin.hu | 576i | 3 |
 | AXN White | AXNWhite.pl | 576i | 1 |
 | AXN White | AXNWhite.us | 576p | 1 |
-| BabyFirst | BabyFirst.us | 480i, 720p | 2 |
+| BabyFirst | BabyFirst.us | 720p | 1 |
 | Bialogardzka Telewizja Kablowa | BialogardzkaTelewizjaKablowa.pl | 1080p | 1 |
 | Bigtime | Bigtime.pl | 720p | 1 |
 | BTB | BTB.pl | 1080p, 720p | 2 |
@@ -91,9 +91,9 @@ Availability is not verified. Use your browser’s Find command to search this t
 | EbS+ | EbSPlus.be | 1080p | 1 |
 | Echo24 | Echo24.pl | 720p | 1 |
 | Eska Rock TV | EskaRockTV.pl | 1080p | 2 |
-| Eska TV | EskaTV.pl | 1080p | 1 |
-| Eska TV Extra | EskaTVExtra.pl | 1080p | 1 |
-| Euronews | Euronews.pl | 720p | 2 |
+| Eska TV | EskaTV.pl | 1080p | 2 |
+| Eska TV Extra | EskaTVExtra.pl | 1080p | 2 |
+| Euronews | Euronews.pl | 720p | 1 |
 | Eurosport 1 Polska | Eurosport1Polska.pl | 1080p | 1 |
 | Eurosport 2 Polska | Eurosport2Polska.pl | 1080p | 1 |
 | Eurosport 3 Polska | Eurosport3Polska.pl | 1080p | 1 |
@@ -103,7 +103,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | FILMBOX+ Comedy | FILMBOXPlusComedy.pl | 720p | 1 |
 | FILMBOX+ Emotion | FILMBOXPlusEmotion.pl | 720p | 1 |
 | FILMBOX+ Festival | FILMBOXPlusFestival.pl | 576i | 1 |
-| FILMBOX+ Hits | FILMBOXPlusHits.pl | 576i | 1 |
+| FILMBOX+ Hits | FILMBOXPlusHits.pl | 576i, 720p | 2 |
 | Fokus TV | FokusTV.pl | 576i | 1 |
 | Gametoon | Gametoon.nl | 576i | 1 |
 | Grjngo | Grjngo.pl | 720p | 1 |
@@ -133,7 +133,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Polsat News | PolsatNews.pl | 1080p | 2 |
 | Polsat News 2 | PolsatNews2.pl | 1080p | 1 |
 | Polsat News Polityka | PolsatNewsPolityka.pl | 1080p | 2 |
-| Polsat Rodzina | PolsatRodzina.pl | 1080i, 1080p | 2 |
+| Polsat Rodzina | PolsatRodzina.pl | 1080i, 1080p | 3 |
 | Polsat Seriale | PolsatSeriale.pl | 1080i, 1080p | 2 |
 | Polsat Sport 1 | PolsatSport1.pl | 1080p | 2 |
 | Polsat Sport 2 | PolsatSport2.pl | 1080p, 576i | 2 |
@@ -170,7 +170,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Telewizja Luban | TelewizjaLuban.pl | 720p | 1 |
 | Telewizja Regionalna Zary | TelewizjaRegionalnaZary.pl | 576i | 1 |
 | Telewizja Relax | TelewizjaRelax.pl | 1080p | 1 |
-| Top Movies Polska | TopMoviesPolska.pl | 1080p | 1 |
 | TTV | TTV.pl | 720p | 1 |
 | TV ASTA | TVASTA.pl | 720p | 1 |
 | TV Kujawy | TVKujawy.pl | 576p | 1 |

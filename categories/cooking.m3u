@@ -104,6 +104,9 @@ http://88.212.7.14/live/fn_hungary/index.m3u8
 #EXTINF:-1 tvg-id="FoodNetwork.it" tvg-name="Food Network" group-title="Cooking" tvg-language="ita" tvg-quality="1080p",Food Network
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8
 
+#EXTINF:-1 tvg-id="FoodNetwork.ro" tvg-name="Food Network" group-title="Cooking" tvg-language="eng" tvg-quality="576i",Food Network
+https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/travil/usergenjc20r4rnd.m3u8
+
 #EXTINF:-1 tvg-id="FoodNetwork.ru" tvg-name="Food Network" group-title="Cooking" tvg-language="rus" tvg-quality="576p",Food Network
 http://s7.merlive.am/FoodNetwork/index.m3u8
 

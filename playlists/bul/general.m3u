@@ -37,9 +37,18 @@ http://85.11.189.178:8080/bTV/index.m3u8
 #EXTINF:-1 tvg-id="Eurocom.bg" tvg-name="Eurocom" group-title="General" tvg-language="bul" tvg-quality="360p",Eurocom
 https://live.ecomservice.bg/hls/stream.m3u8
 
+#EXTINF:-1 tvg-id="Kanal0.bg" tvg-name="Kanal 0" group-title="General" tvg-language="bul" tvg-quality="576i",Kanal 0
+https://old.rn-tv.com/k0/stream.m3u8
+
 #EXTINF:-1 tvg-id="Nova.bg" tvg-name="Nova" group-title="General" tvg-language="bul" tvg-quality="576i",Nova
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a03l
+
+#EXTINF:-1 tvg-id="TV1.bg" tvg-name="TV 1" group-title="General" tvg-language="bul" tvg-quality="720p",TV 1
+https://tv1.cloudcdn.bg/temp/livestream.m3u8
+
+#EXTINF:-1 tvg-id="TVShumen.bg" tvg-name="TV Shumen" group-title="General" tvg-language="bul" tvg-quality="576i",TV Shumen
+http://109.104.223.124/hls/stream1.m3u8
 
 #EXTINF:-1 tvg-id="TVSpravedlivaBulgariya.bg" tvg-name="TV Spravedliva Bulgariya" group-title="General" tvg-language="bul" tvg-quality="576i",TV Spravedliva Bulgariya
 https://tv.tvsb.bg/112.m3u8

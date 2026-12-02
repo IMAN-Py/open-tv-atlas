@@ -11,9 +11,6 @@ https://fr.crystalweb.net:1936/aigaiotv/aigaiotv/playlist.m3u8
 #EXTINF:-1 tvg-id="AlphaTV.gr" tvg-name="Alpha TV" group-title="General" tvg-language="ell" tvg-quality="1080p",Alpha TV
 https://alphatvlive2.siliconweb.com/alphatvlive/live_abr/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ARTTV.gr" tvg-name="ART TV" group-title="General" tvg-language="ell" tvg-quality="576i",ART TV
-https://rtmp.win:3696/live/arttvgrlive.m3u8
-
 #EXTINF:-1 tvg-id="BlueSkyTV.gr" tvg-name="Blue Sky TV" group-title="General" tvg-language="ell" tvg-quality="720p",Blue Sky TV
 https://cdn5.smart-tv-data.com/bluesky/bluesky-live/playlist.m3u8
 
@@ -23,9 +20,6 @@ https://eu1.streams.gr:8081/centertv/index.m3u8
 #EXTINF:-1 tvg-id="DELTATV.gr" tvg-name="DELTA TV" group-title="General" tvg-language="ell" tvg-quality="720p",DELTA TV
 http://81.171.10.42:554/liveD/DStream.sdp/playlist.m3u8
 
-#EXTINF:-1 tvg-id="DionTV.gr" tvg-name="Dion TV" group-title="General" tvg-language="ell" tvg-quality="1080p",Dion TV
-https://rtmp.win:3650/live/diontvlive.m3u8
-
 #EXTINF:-1 tvg-id="ENAChannel.gr" tvg-name="ENA Channel" group-title="General" tvg-language="ell" tvg-quality="1080p",ENA Channel
 https://cdn5.smart-tv-data.com/ena/ena_channel/playlist.m3u8
 
@@ -33,16 +27,29 @@ https://cdn5.smart-tv-data.com/ena/ena_channel/playlist.m3u8
 https://gra1.crystalweb.net:1936/epilogestv/epilogestv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="EpirusTV1.gr" tvg-name="Epirus TV1" group-title="General" tvg-language="ell" tvg-quality="720p",Epirus TV1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:160.0) Gecko/20100101 Firefox/160.0
+#EXTVLCOPT:http-referrer=https://rtmp.fyi/
 https://rtmp.win:3929/live/epiruslive.m3u8
+
+#EXTINF:-1 tvg-id="EpsilonTV.gr" tvg-name="Epsilon TV" group-title="General" tvg-language="ell" tvg-quality="1080p",Epsilon TV
+https://neon.streams.gr:8081/epsilontv/index.m3u8
 
 #EXTINF:-1 tvg-id="ERTCosmos.gr" tvg-name="ERT Cosmos" group-title="General" tvg-language="ell" tvg-quality="1080p",ERT Cosmos
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.m3u8
 
+#EXTINF:-1 tvg-id="ERTCosmos.gr" tvg-name="ERT Cosmos" group-title="General" tvg-language="ell" tvg-quality="1080p",ERT Cosmos
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.mpd
+
 #EXTINF:-1 tvg-id="ERTCosmosCyprus.cy" tvg-name="ERT Cosmos Cyprus" group-title="General" tvg-language="ell" tvg-quality="1080p",ERT Cosmos Cyprus
-https://ert-live.ascdn.broadpeak.io/bpk-tv/ERTCosmos_Cyprus/default/index.m3u8
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos_Cyprus/default/index.mpd
 
 #EXTINF:-1 tvg-id="GnomiTV.gr" tvg-name="Gnomi TV" group-title="General" tvg-language="ell" tvg-quality="1080p",Gnomi TV
 https://live.streams.ovh:8081/gnomitv/index.m3u8
+
+#EXTINF:-1 tvg-id="HlektraTV.gr" tvg-name="Hlektra TV" group-title="General" tvg-language="ell" tvg-quality="1080p",Hlektra TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:160.0) Gecko/20100101 Firefox/160.0
+#EXTVLCOPT:http-referrer=https://www.hlektra.gr/
+https://183.giatvcdn.com/giatv/giatv-hlektratv/hlektratv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="IonianTV.gr" tvg-name="Ionian TV" group-title="General" tvg-language="ell" tvg-quality="1080p",Ionian TV
 http://stream.ioniantv.gr:8081/ionian/live/playlist.m3u8
@@ -63,6 +70,8 @@ https://cretetvlive.siliconweb.com/cretetv/liveabr/playlist.m3u8
 https://fr.crystalweb.net:1936/lepantotv/lepantotv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="MesogeiosTV.gr" tvg-name="Mesogeios TV" group-title="General" tvg-language="ell" tvg-quality="720p",Mesogeios TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:160.0) Gecko/20100101 Firefox/160.0
+#EXTVLCOPT:http-referrer=https://p1.dos.pm/
 https://rtmp.win:3793/live/mesogeiostvlive.m3u8
 
 #EXTINF:-1 tvg-id="NeaTV.gr" tvg-name="Nea TV" group-title="General" tvg-language="ell" tvg-quality="720p",Nea TV
@@ -80,6 +89,9 @@ https://l1.cloudskep.com/omegatv/omcy/playlist.m3u8
 #EXTINF:-1 tvg-id="OneChannel.gr" tvg-name="One Channel" group-title="General" tvg-language="ell" tvg-quality="1080p",One Channel
 https://onechannel.siliconweb.com/one/stream/chunks.m3u8
 
+#EXTINF:-1 tvg-id="OpenTV.gr" tvg-name="Open TV" group-title="General" tvg-language="ell" tvg-quality="720p",Open TV
+https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8
+
 #EXTINF:-1 tvg-id="PellaTV.gr" tvg-name="Pella TV" group-title="General" tvg-language="ell" tvg-quality="576p",Pella TV
 https://video.streams.ovh:1936/pellatv/pellatv/master.m3u8
 
@@ -96,6 +108,8 @@ https://eco.streams.ovh:1936/syrostv1/syrostv1/playlist.m3u8
 https://neon.streams.gr:8081/telekriti/index.m3u8
 
 #EXTINF:-1 tvg-id="ThrakiNetTV.gr" tvg-name="Thraki Net TV" group-title="General" tvg-language="ell" tvg-quality="1080p",Thraki Net TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:160.0) Gecko/20100101 Firefox/160.0
+#EXTVLCOPT:http-referrer=https://www.thrakinet.tv/
 https://cdn.onestreaming.com/thrakinettv/thrakinettv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TopChannel.gr" tvg-name="Top Channel" group-title="General" tvg-language="ell" tvg-quality="720p",Top Channel

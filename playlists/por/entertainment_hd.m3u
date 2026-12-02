@@ -65,14 +65,8 @@ https://jmp2.uk/plu-64b9370b409629000802d32b.m3u8
 #EXTINF:-1 tvg-id="PlutoTVRetro.us" tvg-name="Pluto TV Retro" group-title="Entertainment" tvg-language="por" tvg-quality="720p",Pluto TV Retro
 https://jmp2.uk/plu-5f1212ad1728050007a523b8.m3u8
 
-#EXTINF:-1 tvg-id="RedeNGT.br" tvg-name="Rede NGT" group-title="Entertainment" tvg-language="por" tvg-quality="720p",Rede NGT
-https://cdn-tiva-maystreaming-cloudecast-com.smartbit.co/ngt/index.m3u8
-
 #EXTINF:-1 tvg-id="RedeNGT.br" tvg-name="Rede NGT" group-title="Entertainment" tvg-language="por" tvg-quality="1080p",Rede NGT
 https://isaocorp.cloudecast.com/ngt/index.m3u8
-
-#EXTINF:-1 tvg-id="RedePremiumTV.br" tvg-name="Rede Premium TV" group-title="Entertainment" tvg-language="por" tvg-quality="720p",Rede Premium TV
-https://cdn-tiva-stmv2-samcast-com-br.smartbit.co/leonardo9878/leonardo9878/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ShowdoMilhao.br" tvg-name="Show do Milhao" group-title="Entertainment" tvg-language="por" tvg-quality="1080p",Show do Milhao
 https://d38s7rrdbnh4oy.cloudfront.net/v1/master/215c0da80606fed29372070168106400a6ca7e1a/SSAI-Saudades/index.m3u8
@@ -82,6 +76,9 @@ https://5d82644094cc0.streamlock.net/empiremagazinetv/empiremagazinetv/playlist.
 
 #EXTINF:-1 tvg-id="TVGRANDENATALHDTVBRASIL.br" tvg-name="TV GRANDE NATAL HDTV BRASIL" group-title="Entertainment" tvg-language="por" tvg-quality="1080p",TV GRANDE NATAL HDTV BRASIL
 http://tvgrandenatalhd.duckdns.org:8080/hls/live.m3u8
+
+#EXTINF:-1 tvg-id="TVMegaBrejo.br" tvg-name="TV Mega Brejo" group-title="Entertainment" tvg-language="por" tvg-quality="1080i",TV Mega Brejo
+https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TVNatal.br" tvg-name="TV Natal" group-title="Entertainment;General;News" tvg-language="por" tvg-quality="1080p",TV Natal
 http://185.228.163.146:8000/play/a01y/index.m3u8

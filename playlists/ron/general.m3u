@@ -2,11 +2,17 @@
 #EXTINF:-1 tvg-id="A7TV.ro" tvg-name="A7TV" group-title="General" tvg-language="ron" tvg-quality="1080p",A7TV
 https://a7tvlive.ro/A7TV/A7TV/playlist.m3u8
 
+#EXTINF:-1 tvg-id="AlbaCarolinaTV.ro" tvg-name="Alba Carolina TV" group-title="General" tvg-language="ron" tvg-quality="1080p",Alba Carolina TV
+https://twitch.n4ri.xyz/albacarolinatv/index.m3u8
+
 #EXTINF:-1 tvg-id="Antena1.ro" tvg-name="Antena 1" group-title="General" tvg-language="ron" tvg-quality="1440p",Antena 1
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi01/live2_aws4_sdi01_5000k.m3u8
 
 #EXTINF:-1 tvg-id="AntenaInternational.ro" tvg-name="Antena International" group-title="General" tvg-language="ron" tvg-quality="576p",Antena International
 https://live77cdn2.antenaplay.ro/live2_sdi06/live2_sdi06.m3u8
+
+#EXTINF:-1 tvg-id="ArdealTV.ro" tvg-name="Ardeal TV" group-title="General" tvg-language="ron" tvg-quality="576i",Ardeal TV
+https://kick.n4ri.xyz/ardealtv/index.m3u8
 
 #EXTINF:-1 tvg-id="ArgesTV.ro" tvg-name="Arges TV" group-title="General" tvg-language="ron" tvg-quality="720p",Arges TV
 https://btutzctahuf0wjoq.cdn.streamingserver.io/hls/yjvam8hlp2g3u08z02tv0yz66rq3cy.m3u8
@@ -31,6 +37,9 @@ http://89.38.8.130:39419
 
 #EXTINF:-1 tvg-id="FavoritTV.ro" tvg-name="Favorit TV" group-title="General" tvg-language="ron" tvg-quality="576p",Favorit TV
 https://hls02ns.antenaplay.ro/hls/favorit-sd/index.m3u8
+
+#EXTINF:-1 tvg-id="GorjTV.ro" tvg-name="Gorj TV" group-title="General" tvg-language="ron" tvg-quality="720p",Gorj TV
+https://kick.n4ri.xyz/gorjtvlive247/index.m3u8
 
 #EXTINF:-1 tvg-id="HD365TV.ro" tvg-name="HD365 TV" group-title="General" tvg-language="ron" tvg-quality="576i",HD365 TV
 https://s2.netstreaming.eu/hd365.m3u8
@@ -124,6 +133,12 @@ https://stream3.srr.ro/RadioResita/live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RadioRomaniaTarguMures.ro" tvg-name="Radio Romania Targu Mures" group-title="General;Music" tvg-language="ron" tvg-quality="576p",Radio Romania Targu Mures
 https://stream3.srr.ro/live/radio-muresr/chunklist_w1731505049.m3u8
+
+#EXTINF:-1 tvg-id="RomanTV.ro" tvg-name="Roman TV" group-title="General" tvg-language="ron" tvg-quality="720p",Roman TV
+https://twitch.n4ri.xyz/romantv__/index.m3u8
+
+#EXTINF:-1 tvg-id="SalajeanulINFO.ro" tvg-name="Salajeanul INFO" group-title="General" tvg-language="ron" tvg-quality="720p",Salajeanul INFO
+https://twitch.n4ri.xyz/salajeanulnfo1/index.m3u8
 
 #EXTINF:-1 tvg-id="SensTV.ro" tvg-name="Sens TV" group-title="General" tvg-language="ron" tvg-quality="576i",Sens TV
 https://live.senstv.ro/live/senstv_1080p/chunklist.m3u8

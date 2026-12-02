@@ -677,9 +677,6 @@ http://reflect-ccx.cablecast.tv/live-9/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-id="CerritosTV3.us" tvg-name="Cerritos TV3" group-title="General" tvg-language="eng;spa" tvg-quality="360p",Cerritos TV3
 https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/cerritos/G0010_002/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Channel4.uk" tvg-name="Channel 4" group-title="General" tvg-language="eng" tvg-quality="360p",Channel 4
-https://lb.iptvnetwork.net/ls28/10104/playlist.m3u8
-
 #EXTINF:-1 tvg-id="Channel4.uk" tvg-name="Channel 4" group-title="General" tvg-language="eng" tvg-quality="576p",Channel 4
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8
 
@@ -688,9 +685,6 @@ https://d1k6kax80wecy5.cloudfront.net/WFqZJc/index.m3u8
 
 #EXTINF:-1 tvg-id="Channel5.sg" tvg-name="Channel 5" group-title="General" tvg-language="eng" tvg-quality="720p",Channel 5
 https://cdn.qd.je/163189/ch5
-
-#EXTINF:-1 tvg-id="Channel5.uk" tvg-name="Channel 5" group-title="General" tvg-language="eng" tvg-quality="360p",Channel 5
-https://lb.iptvnetwork.net/ls28/10105/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Channel9.au" tvg-name="Channel 9" group-title="General" tvg-language="eng" tvg-quality="720p",Channel 9
 https://9now-livestreams-fhd-t.akamaized.net/u/prod/simulcast/adl/ch9/hls/r1/index.m3u8
@@ -810,10 +804,6 @@ https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/4f81bc8d13dd49b484da35988abb8729/in
 
 #EXTINF:-1 tvg-id="DDNagaland.in" tvg-name="DD Nagaland" group-title="General" tvg-language="eng" tvg-quality="504p",DD Nagaland
 https://d2lk5u59tns74c.cloudfront.net/out/v1/29c92e0bef954a6d9b0908d1be29c1f0/index.m3u8
-
-#EXTINF:-1 tvg-id="DDNagaland.in" tvg-name="DD Nagaland" group-title="General" tvg-language="eng" tvg-quality="576p",DD Nagaland
-#EXTVLCOPT:http-user-agent=#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://fta.ektv.in/live/670/master.m3u8
 
 #EXTINF:-1 tvg-id="DDUrdu.in" tvg-name="DD Urdu" group-title="General" tvg-language="eng;hin;urd" tvg-quality="720p",DD Urdu
 https://cdn.pishow.tv/ott/live/8/master.m3u8
@@ -1047,6 +1037,9 @@ https://ktvhdsg.ekantipur.com:8443/high_quality_85840165/hd/kantipurtv/hd_1080/c
 
 #EXTINF:-1 tvg-id="KassTV.ke" tvg-name="Kass TV" group-title="General" tvg-language="eng" tvg-quality="720p",Kass TV
 https://goliveafrica.media:9998/live/62f643cdca8cf/index.m3u8
+
+#EXTINF:-1 tvg-id="KBSTV.ug" tvg-name="KBS TV" group-title="General" tvg-language="eng" tvg-quality="1080p",KBS TV
+https://kbstv.co.ug/live/abr/master.m3u8
 
 #EXTINF:-1 tvg-id="KBSWorld.kr" tvg-name="KBS World" group-title="General" tvg-language="eng;kor" tvg-quality="576p",KBS World
 http://31.148.48.15/KBS_World/index.m3u8
@@ -1356,6 +1349,9 @@ https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="NVKSakha.ru" tvg-name="NVK Sakha" group-title="General" tvg-language="eng;rus;sah" tvg-quality="1080p",NVK Sakha
 https://live-saha.cdnvideo.ru/saha/saha/playlist.m3u8
+
+#EXTINF:-1 tvg-id="OgunStateTV.ng" tvg-name="Ogun State TV" group-title="General" tvg-language="eng;yor" tvg-quality="576p",Ogun State TV
+https://hls-live-media-gc.cdn01.net/mpegts/232076_1278310/gNLf8P8wQsQG5Xo6J_cBuA/1796195571/media_mpegts_0.m3u8
 
 #EXTINF:-1 tvg-id="Okey.my" tvg-name="Okey" group-title="General" tvg-language="eng;msa;pan;tam;zho" tvg-quality="1080p",Okey
 #EXTVLCOPT:http-referrer=https://rtm-player.glueapi.io/
@@ -1668,6 +1664,12 @@ https://oqgdro3xd4rm-hls-live.5centscdn.com/waffiitvstreaminglivetfmediacast/e08
 
 #EXTINF:-1 tvg-id="WCOT.us" tvg-name="WCOT" group-title="General" tvg-language="eng" tvg-quality="720p",WCOT
 https://stream.talgov.net/WCOT/smil:WCOT.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="wedotvAmor.ch" tvg-name="wedotv Amor" group-title="General" tvg-language="eng;por;spa" tvg-quality="720p",wedotv Amor
+https://a-cdn.klowdtv.com/live3/amor_720p/playlist.m3u8
+
+#EXTINF:-1 tvg-id="wedotvAmor.ch" tvg-name="wedotv Amor" group-title="General" tvg-language="eng;por;spa" tvg-quality="1080p",wedotv Amor
+https://amg00735-videosolutions-amg00735c15-wedotv-eu-1915.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedoamor-wedotveu/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Whiplash.us" tvg-name="Whiplash" group-title="General" tvg-language="eng" tvg-quality="720p",Whiplash
 https://cdn.whiplash.cc/whiplash/index.m3u8

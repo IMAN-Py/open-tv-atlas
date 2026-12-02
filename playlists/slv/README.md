@@ -4,7 +4,7 @@
 
 Find free Slovenian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**21 channels · 27 stream entries**
+**17 channels · 22 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/slv/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/slv/all.m3u` |
-| HD | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/slv/hd.m3u` |
-| SD / unknown | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/slv/sd.m3u` |
+| All channels | 22 | `https://iman-py.github.io/open-tv-atlas/playlists/slv/all.m3u` |
+| HD | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/slv/hd.m3u` |
+| SD / unknown | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/slv/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -27,7 +27,7 @@ Each list combines this language with a source category. Counts are stream entri
 | --- | ---: | ---: | --- |
 | Sports | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/slv/sports.m3u` |
 | Movies | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/slv/movies.m3u` |
-| Documentary | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/slv/documentary.m3u` |
+| Documentary | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/slv/documentary.m3u` |
 | Series | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/slv/series.m3u` |
 | General | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/slv/general.m3u` |
 | Legislative | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/slv/legislative.m3u` |
@@ -43,8 +43,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | EbS | EbS.be | 1080p | 1 |
 | EbS+ | EbSPlus.be | 1080p | 1 |
 | Exodus TV | ExodusTV.si | 720p | 2 |
-| H2 HD | H2HD.si | 576i | 1 |
-| History | History.si | 1080i, 1080p | 2 |
+| History | History.si | 1080p | 1 |
 | Kanal A | KanalA.si | 576i | 1 |
 | Rai 3 | Rai3.it | 408p | 1 |
 | Star Channel | StarChannel.si | 576i | 1 |
@@ -57,6 +56,3 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TV SLO 2 | TVSLO2.si | 1080i, 1080p, 576i | 3 |
 | TV SLO 3 | TVSLO3.si | 576i | 1 |
 | TV Veseljak Golica HD | TVVeseljakGolicaHD.si | 576i | 1 |
-| Viasat Explore | ViasatExplore.si | 1080i | 1 |
-| Viasat History | ViasatHistory.si | 1080i | 1 |
-| Viasat Nature | ViasatNature.si | 576i | 1 |

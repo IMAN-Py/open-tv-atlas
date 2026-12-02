@@ -4,7 +4,7 @@
 
 Find free Bulgarian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**88 channels · 106 stream entries**
+**93 channels · 111 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/bul/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 106 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/all.m3u` |
-| HD | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/hd.m3u` |
-| SD / unknown | 75 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/sd.m3u` |
+| All channels | 111 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/all.m3u` |
+| HD | 34 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/hd.m3u` |
+| SD / unknown | 77 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,7 +25,7 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/sports.m3u` |
+| Sports | 7 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/sports.m3u` |
 | Movies | 18 | 20 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/movies.m3u` |
 | News | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/news.m3u` |
 | Music | 9 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/music.m3u` |
@@ -38,8 +38,9 @@ Each list combines this language with a source category. Counts are stream entri
 | Business | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/business.m3u` |
 | Classic | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/classic.m3u` |
 | Comedy | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/comedy.m3u` |
+| Culture | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/culture.m3u` |
 | Family | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/family.m3u` |
-| General | 9 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/general.m3u` |
+| General | 12 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/general.m3u` |
 | Legislative | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/legislative.m3u` |
 | Lifestyle | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/lifestyle.m3u` |
 | Outdoor | 4 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/outdoor.m3u` |
@@ -84,6 +85,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Code Health TV | CodeHealthTV.bg | 1080p | 1 |
 | Diema | Diema.bg | 576i | 1 |
 | Diema Family | DiemaFamily.bg | 576i | 1 |
+| Diema Sport | DiemaSport.bg | 1080p | 1 |
 | Discovery Channel | DiscoveryChannel.bg | 576i | 1 |
 | Disney Channel | DisneyChannel.bg | 576i | 2 |
 | DSTV | DSTV.bg | 614p | 1 |
@@ -102,8 +104,10 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Hit Mix Music | HitMixMusic.bg | 576i | 1 |
 | Hope Channel Bulgaria | HopeChannelBulgaria.bg | 576i | 1 |
 | ID | ID.bg | 576i | 2 |
+| Kanal 0 | Kanal0.bg | 576i | 1 |
 | Kino Nova | KinoNova.bg | 576i | 1 |
 | Light Channel | LightChannel.bg | 480p | 1 |
+| Live 7 TV | Live7TV.bg | 720p | 1 |
 | Love Nature | LoveNature.ca | 1080p, 720p | 6 |
 | Magic TV | MagicTV.bg | 720p | 1 |
 | Max Sport 1 | MaxSport1.bg | 720p | 1 |
@@ -132,7 +136,9 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Tiankov Folk | TiankovFolk.bg | 576p | 1 |
 | Tiankov Orient Folk | TiankovOrientFolk.bg | 576p | 1 |
 | Travel TV | TravelTV.bg | 576p | 1 |
+| TV 1 | TV1.bg | 720p | 1 |
 | TV Rodina | TVRodina.bg | 1080p | 1 |
+| TV Shumen | TVShumen.bg | 576i | 1 |
 | TV Spravedliva Bulgariya | TVSpravedlivaBulgariya.bg | 576i | 1 |
 | TV Zagora | TVZagora.bg | 576p | 1 |
 | TV1000 | TV1000.bg | 576i | 1 |

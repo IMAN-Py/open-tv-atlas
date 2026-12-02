@@ -4,7 +4,7 @@
 
 Find free Hebrew live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**46 channels · 52 stream entries**
+**46 channels · 51 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/heb/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 52 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/all.m3u` |
+| All channels | 51 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/all.m3u` |
 | HD | 40 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/hd.m3u` |
-| SD / unknown | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/sd.m3u` |
+| SD / unknown | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -29,7 +29,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/movies.m3u` |
 | News | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/news.m3u` |
 | Music | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/music.m3u` |
-| Kids | 6 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/kids.m3u` |
+| Kids | 6 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/kids.m3u` |
 | Series | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/series.m3u` |
 | Entertainment | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/entertainment.m3u` |
 | Education | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/education.m3u` |
@@ -53,7 +53,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | 5Stars | 5Stars.il | 1080p | 1 |
 | Angel TV | AngelTV.in | 720p | 1 |
 | Arutz HaYeladim | ArutzHaYeladim.il | 720p | 1 |
-| BabyFirst | BabyFirst.us | 480i, 720p | 2 |
+| BabyFirst | BabyFirst.us | 720p | 1 |
 | Channel 13 | Channel13.il | 1080p, 720p | 2 |
 | Channel 16 | Channel16.il | 1080p | 2 |
 | Channel 24 | Channel24.il | 1080p | 1 |

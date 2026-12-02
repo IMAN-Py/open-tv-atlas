@@ -2,10 +2,6 @@
 #EXTINF:-1 tvg-id="BVN.nl" tvg-name="BVN" group-title="General" tvg-language="nld" tvg-quality="576p",BVN
 http://c9851ec-rbm-hilv-fsly.cdn.redbee.live/L2/c0620faf/27ea2088.isml/.mpd
 
-#EXTINF:-1 tvg-id="BVN.nl" tvg-name="BVN" group-title="General" tvg-language="nld" tvg-quality="360p",BVN
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-https://lb.iptvnetwork.net/ls28/10025/playlist.m3u8
-
 #EXTINF:-1 tvg-id="BVN.nl" tvg-name="BVN" group-title="General" tvg-language="nld" tvg-quality="540p",BVN
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bvn/live.livx/playlist.m3u8
 
@@ -41,9 +37,6 @@ https://stream2.nostvbonaire.com/hls/0/stream.m3u8
 
 #EXTINF:-1 tvg-id="Notele.be" tvg-name="Notele" group-title="General" tvg-language="nld" tvg-quality="576p",Notele
 https://streaming01.divercom.be/notele_live/direct.stream/playlist.m3u8
-
-#EXTINF:-1 tvg-id="NPO1.nl" tvg-name="NPO 1" group-title="General" tvg-language="nld" tvg-quality="360p",NPO 1
-https://lb.iptvnetwork.net/ls28/10001/playlist.m3u8
 
 #EXTINF:-1 tvg-id="OmroepCentraalTV.nl" tvg-name="Omroep Centraal TV" group-title="General" tvg-language="nld" tvg-quality="480p",Omroep Centraal TV
 https://ms2.mx-cd.net/tv/208-1258878/Omroep_Centraal_GB.smil/playlist.m3u8

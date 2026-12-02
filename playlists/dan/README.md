@@ -4,7 +4,7 @@
 
 Find free Danish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**114 channels · 115 stream entries**
+**110 channels · 111 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/dan/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 115 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/all.m3u` |
-| HD | 115 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/hd.m3u` |
+| All channels | 111 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/all.m3u` |
+| HD | 111 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/hd.m3u` |
 | SD / unknown | 0 | No matching streams |
 
 <a id="categories"></a>
@@ -30,11 +30,11 @@ Each list combines this language with a source category. Counts are stream entri
 | Kids | 7 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/kids.m3u` |
 | Documentary | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/documentary.m3u` |
 | Series | 23 | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/series.m3u` |
-| Entertainment | 25 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/entertainment.m3u` |
+| Entertainment | 22 | 22 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/entertainment.m3u` |
 | Animation | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/animation.m3u` |
 | Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/auto.m3u` |
 | Classic | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/classic.m3u` |
-| Comedy | 17 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/comedy.m3u` |
+| Comedy | 16 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/comedy.m3u` |
 | Cooking | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/cooking.m3u` |
 | Culture | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/culture.m3u` |
 | General | 7 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/general.m3u` |
@@ -60,7 +60,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Best of MTV | BestofMTV.se | 720p | 1 |
 | BET | BET.se | 720p | 1 |
 | Boligkob i blinde | Boligkobiblinde.se | 720p | 1 |
-| Breinholts | Breinholts.se | 720p | 1 |
 | Britain&#x27;s Next Top Model | BritainsNextTopModel.se | 720p | 1 |
 | Broad City | BroadCity.se | 720p | 1 |
 | Brondby TV | BrondbyTV.se | 720p | 1 |
@@ -69,12 +68,9 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Chappelle&#x27;s Show | ChappellesShow.se | 720p | 1 |
 | Comedy Central | ComedyCentral.se | 720p | 1 |
 | Comedy Central Roast | ComedyCentralRoast.se | 720p | 1 |
-| Crazy Ex-Girlfriend | CrazyExGirlfriend.se | 720p | 1 |
 | Dallas Cowboys Cheerleaders | DallasCowboysCheerleaders.se | 720p | 1 |
 | Dating Naked UK | DatingNakedUK.se | 720p | 1 |
-| De unge modre | Deungemodre.se | 720p | 1 |
 | Den gule sofa med Allan Sindberg | DengulesofamedAllanSindberg.se | 720p | 1 |
-| Det sene show med Christian Fuhlendorff | DetseneshowmedChristianFuhlendorff.se | 720p | 1 |
 | DR Ramasjang | DRRamasjang.dk | 720p | 1 |
 | DR1 | DR1.dk | 1080p | 1 |
 | DR2 | DR2.dk | 1080p | 1 |

@@ -59,6 +59,9 @@ https://cablered.iptvperu.tv:1936/cablered/bitme-srt_new/playlist.m3u8
 #EXTINF:-1 tvg-id="bitMeLatinAmerica.mx" tvg-name="bitMe Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",bitMe Latin America
 https://cablered.iptvperu.tv:1936/cablered/bitme_new/playlist.m3u8
 
+#EXTINF:-1 tvg-id="BoliviaPuntoTV.bo" tvg-name="Bolivia Punto TV" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Bolivia Punto TV
+https://183.giatvcdn.com/ssh101/ssh101/bolivia2027/chunks.m3u8
+
 #EXTINF:-1 tvg-id="BonchesLatinosTV.do" tvg-name="Bonches Latinos TV" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",Bonches Latinos TV
 https://5790d294af2dc.streamlock.net/latinostv/latinostv/playlist.m3u8
 
@@ -262,9 +265,6 @@ https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8
 #EXTINF:-1 tvg-id="Historia.es" tvg-name="Historia" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Historia
 https://d1k3vzh2ivy22k.cloudfront.net/Historia1080.m3u8
 
-#EXTINF:-1 tvg-id="HOLAPlay.es" tvg-name="HOLA! Play" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",HOLA! Play
-https://hola-play-2108fd06-86d4-44e8-9867-c35b4895a1c1-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6433/master.m3u8
-
 #EXTINF:-1 tvg-id="HolaTVLatinAmerica.us" tvg-name="Hola! TV Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Hola! TV Latin America
 http://15.204.246.24:8080/HOLATVHD/index.m3u8
 
@@ -388,9 +388,6 @@ https://jmp2.uk/plu-64510d3ad3fdde00080951f2.m3u8
 
 #EXTINF:-1 tvg-id="MTVEmbarazadaalos16.de" tvg-name="MTV Embarazada a los 16" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",MTV Embarazada a los 16
 https://jmp2.uk/plu-5f98537a5a4341000733aefe.m3u8
-
-#EXTINF:-1 tvg-id="MTVGeordies.de" tvg-name="MTV Geordies" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",MTV Geordies
-https://jmp2.uk/plu-627d3176d7dfa500077042f1.m3u8
 
 #EXTINF:-1 tvg-id="MTVJerseys.de" tvg-name="MTV Jerseys" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",MTV Jerseys
 https://jmp2.uk/plu-62ac3d7dc23b400008ae5b5a.m3u8
@@ -564,6 +561,9 @@ https://televisioncaribe.com/index.m3u8
 
 #EXTINF:-1 tvg-id="TeveColombia.co" tvg-name="TeveColombia" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",TeveColombia
 https://cloud6.livescast.com:3900/live/tevecolombialive.m3u8
+
+#EXTINF:-1 tvg-id="TLPlus.sv" tvg-name="TL+" group-title="Animation;Entertainment;Series" tvg-language="spa" tvg-quality="1080p",TL+
+https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u8
 
 #EXTINF:-1 tvg-id="TurismoHD.do" tvg-name="Turismo HD" group-title="Entertainment" tvg-language="eng;spa" tvg-quality="720p",Turismo HD
 https://183.giatvcdn.com/giatvplayout7/giatv-208343/playlist.m3u8

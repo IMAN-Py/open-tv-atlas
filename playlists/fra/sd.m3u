@@ -53,9 +53,6 @@ http://51.254.199.122:8080/antenne_a-plus/index.m3u8
 #EXTINF:-1 tvg-id="ATV.gn" tvg-name="ATV" group-title="General" tvg-language="fra" tvg-quality="400p",ATV
 https://guineetvdirect.online:3320/live/atvguineelive.m3u8
 
-#EXTINF:-1 tvg-id="BabyFirst.us" tvg-name="BabyFirst" group-title="Kids" tvg-language="ara;deu;eng;fra;heb;hun;jpn;kor;pol;por;ron;rus;spa;tur;zho" tvg-quality="480i",BabyFirst
-https://jmp2.uk/plu-5ebac49ce4dc8b00078b23bc.m3u8
-
 #EXTINF:-1 tvg-id="BalafonTV.cm" tvg-name="Balafon TV" group-title="News" tvg-language="fra" tvg-quality="576i",Balafon TV
 https://broadcasting-channels.com:9044/hls/test.m3u8
 
@@ -100,9 +97,6 @@ https://dash4.antik.sk/live/test_cgtn_fra_tizen/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CGTNFrench.cn" tvg-name="CGTN French" group-title="News" tvg-language="fra" tvg-quality="576i",CGTN French
 https://h5cul1yar48um3t.wcetv.com/hls/cgtnf.m3u8
-
-#EXTINF:-1 tvg-id="CGTNFrench.cn" tvg-name="CGTN French" group-title="News" tvg-language="fra" tvg-quality="576p",CGTN French
-https://news.cgtn.com/resource/live/french/cgtn-f.m3u8
 
 #EXTINF:-1 tvg-id="ChabibaTV.sn" tvg-name="Chabiba TV" group-title="Religious" tvg-language="fra" tvg-quality="360p",Chabiba TV
 https://endour.net/hls/RUgLAPCbPdF5oPSTX2Hvl/index.m3u8
@@ -181,9 +175,6 @@ https://kali.vdopanel.com:3788/hybrid/play.m3u8
 
 #EXTINF:-1 tvg-id="ExploitsTV.ci" tvg-name="Exploits TV" group-title="Religious" tvg-language="fra" tvg-quality="576i",Exploits TV
 https://stream.berosat.live/hls/exploits-tv/exploits-tv.m3u8
-
-#EXTINF:-1 tvg-id="FashionTV.in" tvg-name="FashionTV" group-title="Lifestyle" tvg-language="fra" tvg-quality="576p",FashionTV
-http://163.61.226.31:9981/stream/channelid/448803688?profile=pass
 
 #EXTINF:-1 tvg-id="FashionTV.in" tvg-name="FashionTV" group-title="Lifestyle" tvg-language="fra" tvg-quality="576p",FashionTV
 http://163.61.226.31:9981/stream/channelid/943090988?profile=pass

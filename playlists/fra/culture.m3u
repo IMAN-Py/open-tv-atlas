@@ -11,8 +11,14 @@ https://streamtv.cmediahosthosting.net:3836/live/myafroculturelive.m3u8
 #EXTINF:-1 tvg-id="AmaniTV.sn" tvg-name="Amani TV" group-title="Culture" tvg-language="fra" tvg-quality="1080p",Amani TV
 https://goccn.cloud/hls/amanitv/index.m3u8
 
+#EXTINF:-1 tvg-id="BAMTV.be" tvg-name="BAM-TV" group-title="Culture" tvg-language="fra" tvg-quality="1080p",BAM-TV
+https://bamlive.tv/hls/bamtv.m3u8
+
 #EXTINF:-1 tvg-id="BAMTV.be" tvg-name="BAM-TV" group-title="Culture" tvg-language="fra" tvg-quality="576i",BAM-TV
 https://belafrikamediatv.vedge.infomaniak.com/livecast/ik:belafrikamediatv/manifest.m3u8
+
+#EXTINF:-1 tvg-id="ChineMerveille.cn" tvg-name="Chine Merveille" group-title="Culture;Documentary" tvg-language="fra;zho" tvg-quality="1080p",Chine Merveille
+https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index.m3u8
 
 #EXTINF:-1 tvg-id="DreamChannel.cm" tvg-name="Dream Channel" group-title="Culture" tvg-language="fra" tvg-quality="1080p",Dream Channel
 https://webtv.dreamtv.cm/memfs/e4f1dd84-8a47-4164-add4-d024efd9a1fa.m3u8

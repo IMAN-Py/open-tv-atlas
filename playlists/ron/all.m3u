@@ -2,8 +2,14 @@
 #EXTINF:-1 tvg-id="A7TV.ro" tvg-name="A7TV" group-title="General" tvg-language="ron" tvg-quality="1080p",A7TV
 https://a7tvlive.ro/A7TV/A7TV/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Acasa.ro" tvg-name="Acasa" group-title="Entertainment" tvg-language="ron" tvg-quality="576p",Acasa
+http://91.235.165.117:8002/play/a024/index.m3u8
+
 #EXTINF:-1 tvg-id="Acasa.ro" tvg-name="Acasa" group-title="Entertainment" tvg-language="ron" tvg-quality="1080p",Acasa
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-pro2/live_fullhd?offsetSeconds=0
+
+#EXTINF:-1 tvg-id="AcasaGold.ro" tvg-name="Acasa Gold" group-title="Entertainment" tvg-language="ron" tvg-quality="576p",Acasa Gold
+http://91.235.165.117:8002/play/a026/index.m3u8
 
 #EXTINF:-1 tvg-id="AcasaGold.ro" tvg-name="Acasa Gold" group-title="Entertainment" tvg-language="ron" tvg-quality="1080p",Acasa Gold
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-progold/live_fullhd?offsetSeconds=0
@@ -13,6 +19,9 @@ https://live77cdn2.antenaplay.ro/live2_fast/ch6/stream.m3u8
 
 #EXTINF:-1 tvg-id="AgroTV.ro" tvg-name="Agro TV" group-title="Outdoor" tvg-language="ron" tvg-quality="360p",Agro TV
 https://agrotv.streamnet.ro/mobile_tv/agrotv.m3u8
+
+#EXTINF:-1 tvg-id="AlbaCarolinaTV.ro" tvg-name="Alba Carolina TV" group-title="General" tvg-language="ron" tvg-quality="1080p",Alba Carolina TV
+https://twitch.n4ri.xyz/albacarolinatv/index.m3u8
 
 #EXTINF:-1 tvg-id="AlephBusiness.ro" tvg-name="Aleph Business" group-title="Business" tvg-language="ron" tvg-quality="1280p",Aleph Business
 https://streamw.m.ro/Aleph/ngrp:Alephbiz.stream_all/playlist.m3u8
@@ -69,6 +78,9 @@ https://live77cdn2.antenaplay.ro/live2_srt9/live2_srt9_3000k.m3u8
 #EXTINF:-1 tvg-id="AntenaSport.ro" tvg-name="AntenaSport" group-title="Sports" tvg-language="ron" tvg-quality="576i",AntenaSport
 https://stream1.antenaplay.ro/as/AS.ro/chunklist.m3u8
 
+#EXTINF:-1 tvg-id="ArdealTV.ro" tvg-name="Ardeal TV" group-title="General" tvg-language="ron" tvg-quality="576i",Ardeal TV
+https://kick.n4ri.xyz/ardealtv/index.m3u8
+
 #EXTINF:-1 tvg-id="ArgesTV.ro" tvg-name="Arges TV" group-title="General" tvg-language="ron" tvg-quality="720p",Arges TV
 https://btutzctahuf0wjoq.cdn.streamingserver.io/hls/yjvam8hlp2g3u08z02tv0yz66rq3cy.m3u8
 
@@ -94,9 +106,6 @@ https://hls02ns.antenaplay.ro/hls/b1-tv-hd/index.m3u8
 
 #EXTINF:-1 tvg-id="BabyFirst.us" tvg-name="BabyFirst" group-title="Kids" tvg-language="ara;deu;eng;fra;heb;hun;jpn;kor;pol;por;ron;rus;spa;tur;zho" tvg-quality="720p",BabyFirst
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
-
-#EXTINF:-1 tvg-id="BabyFirst.us" tvg-name="BabyFirst" group-title="Kids" tvg-language="ara;deu;eng;fra;heb;hun;jpn;kor;pol;por;ron;rus;spa;tur;zho" tvg-quality="480i",BabyFirst
-https://jmp2.uk/plu-5ebac49ce4dc8b00078b23bc.m3u8
 
 #EXTINF:-1 tvg-id="BalcanMusicTV.ro" tvg-name="Balcan Music TV" group-title="Music" tvg-language="ron" tvg-quality="1080i",Balcan Music TV
 https://rundle.tv/proxy5.php?src=https://arwen1.panaka001.cfd/balkmus/usergenko4x0g.m3u8
@@ -170,11 +179,17 @@ https://5bb3298db4821.streamlock.net/ctv/livecredo/playlist.m3u8
 #EXTINF:-1 tvg-id="CredoTV.ro" tvg-name="Credo TV" group-title="Religious" tvg-language="ron" tvg-quality="1080p",Credo TV
 https://651c69fa2ff4e.streamlock.net/ctv/_definst_/livecredo/playlist.m3u8
 
+#EXTINF:-1 tvg-id="CrimePlusInvestigation.ro" tvg-name="Crime + Investigation" group-title="Documentary" tvg-language="eng;ron" tvg-quality="576i",Crime + Investigation
+https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/crymeinv2/usergen9o4n2srnd.m3u8
+
 #EXTINF:-1 tvg-id="DeParintiro.ro" tvg-name="DeParinti.ro" group-title="Education;Kids" tvg-language="ron" tvg-quality="576p",DeParinti.ro
 https://live77cdn2.antenaplay.ro/live2_fast/ch4/stream.m3u8
 
 #EXTINF:-1 tvg-id="Digi24.ro" tvg-name="Digi 24" group-title="News" tvg-language="ron" tvg-quality="720p",Digi 24
 https://edge-ar.rcs-rds.ro/digi24ar/index.m3u8
+
+#EXTINF:-1 tvg-id="Digi4K.ro" tvg-name="Digi 4K" group-title="Uncategorized" tvg-language="ron" tvg-quality="2160p",Digi 4K
+http://92.5.166.217:3000/direct/2467663593
 
 #EXTINF:-1 tvg-id="DigiSport1.ro" tvg-name="Digi Sport 1" group-title="Sports" tvg-language="ron" tvg-quality="576i",Digi Sport 1
 https://rundle.tv/proxy5.php?src=https%3A%2F%2Fkuruk1.xn--okq6e.shop%2Fkuk1%2Fusergendx419snx12kdgwqrnd.m3u8
@@ -265,6 +280,9 @@ https://nosignal1.antenaplay.ro/hls/fb-one-sd/index.m3u8
 
 #EXTINF:-1 tvg-id="Formula2AntenaPlay.ro" tvg-name="Formula 2 AntenaPlay" group-title="Sports" tvg-language="ron" tvg-quality="576p",Formula 2 AntenaPlay
 https://stream1.antenaplay.ro/promo/formula-2-qatar-27-2911/chunklist.m3u8
+
+#EXTINF:-1 tvg-id="GorjTV.ro" tvg-name="Gorj TV" group-title="General" tvg-language="ron" tvg-quality="720p",Gorj TV
+https://kick.n4ri.xyz/gorjtvlive247/index.m3u8
 
 #EXTINF:-1 tvg-id="HtMusicChannel.ro" tvg-name="H!t Music Channel" group-title="Music" tvg-language="ron" tvg-quality="576i",H!t Music Channel
 http://91.235.165.117:8001/play/a01e/index.m3u8
@@ -515,10 +533,16 @@ http://89.44.231.73:7000/primatv
 https://cachestar.privesc.eu/liniar/moldova/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ProArena.ro" tvg-name="Pro Arena" group-title="Uncategorized" tvg-language="ron" tvg-quality="1080p",Pro Arena
+http://91.235.165.117:8001/play/a082/index.m3u8
+
+#EXTINF:-1 tvg-id="ProArena.ro" tvg-name="Pro Arena" group-title="Uncategorized" tvg-language="ron" tvg-quality="1080p",Pro Arena
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-prox/live_fullhd?offsetSeconds=0
 
 #EXTINF:-1 tvg-id="ProCinema.ro" tvg-name="Pro Cinema" group-title="Movies" tvg-language="ron" tvg-quality="1080p",Pro Cinema
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-procinema/live_fullhd?offsetSeconds=0
+
+#EXTINF:-1 tvg-id="PROTV.ro" tvg-name="PRO TV" group-title="Uncategorized" tvg-language="eng;ron" tvg-quality="1080p",PRO TV
+http://91.235.165.117:8001/play/a08s/index.m3u8
 
 #EXTINF:-1 tvg-id="PROTV.ro" tvg-name="PRO TV" group-title="Uncategorized" tvg-language="eng;ron" tvg-quality="1080p",PRO TV
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv/live_fullhd?offsetSeconds=0
@@ -529,6 +553,9 @@ http://178.76.68.60:7442/15/mpegts
 #EXTINF:-1 tvg-id="PROTVChisinau.md" tvg-name="PRO TV Chisinau" group-title="General;News" tvg-language="ron" tvg-quality="480p",PRO TV Chisinau
 https://stream.protv.md/live/sursa-1/index.m3u8
 
+#EXTINF:-1 tvg-id="PROTVInternational.ro" tvg-name="PRO TV International" group-title="Uncategorized" tvg-language="eng;ron" tvg-quality="576p",PRO TV International
+http://85.14.32.26:8800/udp/239.100.10.209:5000
+
 #EXTINF:-1 tvg-id="PROTVInternational.ro" tvg-name="PRO TV International" group-title="Uncategorized" tvg-language="eng;ron" tvg-quality="576i",PRO TV International
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv-international/live_fullhd?offsetSeconds=0
 
@@ -537,6 +564,11 @@ https://live.ro24tv.ro/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="PROTVNews.ro" tvg-name="PROTV News" group-title="News" tvg-language="ron" tvg-quality="576i",PROTV News
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-voyo-news/live_fullhd?offsetSeconds=0
+
+#EXTINF:-1 tvg-id="PROTVNews.ro" tvg-name="PROTV News" group-title="News" tvg-language="ron" tvg-quality="1080p",PROTV News
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.voyo.ro
+https://cmero-ott-live.ssl.cdn.cra.cz/channels/cme-ro-voyo-news/playlist-live_fullhd.m3u8
 
 #EXTINF:-1 tvg-id="QuantumTV.ro" tvg-name="Quantum TV" group-title="General" tvg-language="ron" tvg-quality="576p",Quantum TV
 https://vs2140.vcdn.biz/0ca68e9e27bff1ff8d23519b5d9acbfe_megogo/live/hls/b/700_2490_4000/u_sid/0/o/190218421/rsid/0ad6062a-da94-4998-9598-08eece834674/u_uid/0/u_vod/0/u_device/cms_webandroid/u_devicekey/_site_mobile/lip/86.120.126.66*asn/u_srvc/109126/u_did/web_00eb8979dc50e08f4572830b5a96f2db28ddd9581263144fcb95c26c90424491/type.live/chunklist-sid9102974610344929476-b2490000.m3u8
@@ -599,6 +631,9 @@ https://realitatealive.md/tv/rlive.m3u8
 #EXTINF:-1 tvg-id="RockTV.ro" tvg-name="Rock TV" group-title="Music" tvg-language="ron" tvg-quality="720p",Rock TV
 https://tv.broadcasting.ro/rocktv/85c83a80-4f71-4f2d-a8d6-43f676896bcb.m3u8
 
+#EXTINF:-1 tvg-id="RomanTV.ro" tvg-name="Roman TV" group-title="General" tvg-language="ron" tvg-quality="720p",Roman TV
+https://twitch.n4ri.xyz/romantv__/index.m3u8
+
 #EXTINF:-1 tvg-id="RomaniaTV.ro" tvg-name="Romania TV" group-title="Uncategorized" tvg-language="ron" tvg-quality="576p",Romania TV
 https://hls01ns.antenaplay.ro/hls/romania-tv-sd/index.m3u8
 
@@ -610,6 +645,9 @@ https://rotv.romediavalencia.com:3839/live/rotvlive.m3u8
 
 #EXTINF:-1 tvg-id="RTNChicago.us" tvg-name="RTN Chicago" group-title="Religious" tvg-language="eng;ron" tvg-quality="480p",RTN Chicago
 https://651c69fa2ff4e.streamlock.net/3707/live1/chunklist.m3u8
+
+#EXTINF:-1 tvg-id="SalajeanulINFO.ro" tvg-name="Salajeanul INFO" group-title="General" tvg-language="ron" tvg-quality="720p",Salajeanul INFO
+https://twitch.n4ri.xyz/salajeanulnfo1/index.m3u8
 
 #EXTINF:-1 tvg-id="SangeorzTV.ro" tvg-name="Sangeorz TV" group-title="Uncategorized" tvg-language="ron" tvg-quality="576p",Sangeorz TV
 https://live.sangeorztv.ro:8443/live/index.m3u8?cookieCheck=1

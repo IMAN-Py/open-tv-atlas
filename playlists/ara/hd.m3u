@@ -282,7 +282,7 @@ https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Alarabiya.ae" tvg-name="Alarabiya" group-title="News" tvg-language="ara" tvg-quality="1080p",Alarabiya
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-alarabiya/7f90de73d777d04f3dada92f90d35c44/index.m3u8
 
-#EXTINF:-1 tvg-id="AlawlaTV.iq" tvg-name="Alawla TV" group-title="General" tvg-language="ara" tvg-quality="720p",Alawla TV
+#EXTINF:-1 tvg-id="AlawlaTV.iq" tvg-name="Alawla TV" group-title="General" tvg-language="ara" tvg-quality="1080p",Alawla TV
 https://live.alawla.tv/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="AlghadeerTV.iq" tvg-name="Alghadeer TV" group-title="News" tvg-language="ara" tvg-quality="1080p",Alghadeer TV
@@ -454,6 +454,9 @@ http://185.105.4.236:1935/live/ngrp:livestream_all/live.m3u8
 #EXTINF:-1 tvg-id="CharityTV.lb" tvg-name="Charity TV" group-title="Religious" tvg-language="ara" tvg-quality="1080p",Charity TV
 https://652930de05533.streamlock.net/live/ngrp:livestream_all/playlist.m3u8
 
+#EXTINF:-1 tvg-id="CloseUpChina.cn" tvg-name="Close-Up China" group-title="Culture;Documentary" tvg-language="ara;zho" tvg-quality="1080p",Close-Up China
+https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8
+
 #EXTINF:-1 tvg-id="CNBCArabiya.ae" tvg-name="CNBC Arabiya" group-title="Business" tvg-language="ara" tvg-quality="1080p",CNBC Arabiya
 https://cnbc-live.akamaized.net/cnbc/master.m3u8
 
@@ -507,9 +510,6 @@ https://shd-amg-fast.edgenextcdn.net/tx029/playlist.m3u8
 
 #EXTINF:-1 tvg-id="FajerTV1.ps" tvg-name="Fajer TV 1" group-title="General" tvg-language="ara" tvg-quality="1080p",Fajer TV 1
 https://e.siar.us/live/ozfest.m3u8
-
-#EXTINF:-1 tvg-id="FajerTV1.ps" tvg-name="Fajer TV 1" group-title="General" tvg-language="ara" tvg-quality="1080p",Fajer TV 1
-https://edge22.358598.ir.cdn.ir/hls2/lapormaswapres.m3u8
 
 #EXTINF:-1 tvg-id="FalastiniTV.ps" tvg-name="Falastini TV" group-title="Music" tvg-language="ara" tvg-quality="1080p",Falastini TV
 https://rp.tactivemedia.com/palestiniantv_source/live/playlist.m3u8

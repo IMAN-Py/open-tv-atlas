@@ -23,6 +23,9 @@ https://takeoff.jetstre.am/?account=atvijf&file=live&output=playlist.m3u8&protoc
 #EXTINF:-1 tvg-id="ATV.be" tvg-name="ATV" group-title="General" tvg-language="nld" tvg-quality="1080p",ATV
 https://live.zendzend.com/mpegts/29375_107244/media_mpegts_0.m3u8
 
+#EXTINF:-1 tvg-id="BalchiTV.aw" tvg-name="Balchi TV" group-title="Culture" tvg-language="nld;pap" tvg-quality="1080p",Balchi TV
+https://rtmpcontrol.com:1936/balchitv-1/ngrp:balchitv-1_all/playlist.m3u8
+
 #EXTINF:-1 tvg-id="BEATTV.nl" tvg-name="BEATTV" group-title="Entertainment;Music" tvg-language="nld" tvg-quality="1080p",BEATTV
 https://tv.beatfm.nl/live.m3u8
 
@@ -31,6 +34,9 @@ https://bnr-cache-cdp.triple-it.nl/studio/index.m3u8
 
 #EXTINF:-1 tvg-id="Bonairetv.bq" tvg-name="Bonaire.tv" group-title="Culture" tvg-language="nld;pap" tvg-quality="1080p",Bonaire.tv
 https://media.streambrothers.com:1936/8506/8506/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Bonairetv.bq" tvg-name="Bonaire.tv" group-title="Culture" tvg-language="nld;pap" tvg-quality="1080p",Bonaire.tv
+https://play.video.streambrothers.com/p/mediasb/8506/8506/playlist.m3u8
 
 #EXTINF:-1 tvg-id="BR6TV.nl" tvg-name="BR6 TV" group-title="Uncategorized" tvg-language="nld" tvg-quality="720p",BR6 TV
 https://58c04fb1d143f.streamlock.net/slob/slob/playlist.m3u8
@@ -64,14 +70,6 @@ https://streams.prd.commavservices.eu/live/ebsplus/index.m3u8
 
 #EXTINF:-1 tvg-id="EnergiaTV.bq" tvg-name="Energia TV" group-title="General" tvg-language="eng;nld;pap" tvg-quality="720p",Energia TV
 https://sincerecloud.stream/loadbalancer/public/actMdyoE.m3u8
-
-#EXTINF:-1 tvg-id="ESPN3.nl" tvg-name="ESPN 3" group-title="Sports" tvg-language="nld" tvg-quality="1080i",ESPN 3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-https://lb.iptvnetwork.net/ls28/10043/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ESPN4.nl" tvg-name="ESPN 4" group-title="Sports" tvg-language="nld" tvg-quality="1080i",ESPN 4
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-https://lb.iptvnetwork.net/ls28/10044/playlist.m3u8
 
 #EXTINF:-1 tvg-id="FeelGoodTV.nl" tvg-name="Feel Good TV" group-title="Uncategorized" tvg-language="nld" tvg-quality="720p",Feel Good TV
 https://58c04fb1d143f.streamlock.net/feel_good_radio_1/feel_good_radio_1/playlist.m3u8
@@ -307,9 +305,6 @@ https://server-67.stream-server.nl:1936/RadioToppers/RadioToppers/playlist.m3u8
 #EXTINF:-1 tvg-id="Rararadio.nl" tvg-name="Rararadio" group-title="Music" tvg-language="eng;nld" tvg-quality="720p",Rararadio
 https://58c04fb1d143f.streamlock.net/rararadio/rararadio/playlist.m3u8
 
-#EXTINF:-1 tvg-id="RegioTVDeBilt.nl" tvg-name="Regio TV De Bilt" group-title="General" tvg-language="nld" tvg-quality="720p",Regio TV De Bilt
-https://d3ud9qm9b5yby9.cloudfront.net/nlpo/clr-nlpo/76ecd122/index.m3u8
-
 #EXTINF:-1 tvg-id="RegioTVNieuws.nl" tvg-name="Regio TV Nieuws" group-title="Uncategorized" tvg-language="nld" tvg-quality="1080p",Regio TV Nieuws
 http://highvolume04.streampartner.nl/regiomedia/regiomedia/playlist.m3u8
 
@@ -367,14 +362,8 @@ https://ms2.mx-cd.net/dtv-10/268-2641474/RTV_Purmerend_TV.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="RTVRijnmond.nl" tvg-name="RTV Rijnmond" group-title="Uncategorized" tvg-language="nld" tvg-quality="1080p",RTV Rijnmond
 https://dcur8bjarl5c2.cloudfront.net/live/rijnmond/tv/index.m3u8
 
-#EXTINF:-1 tvg-id="RTVRijnmondExtra.nl" tvg-name="RTV Rijnmond Extra" group-title="General" tvg-language="nld" tvg-quality="1080p",RTV Rijnmond Extra
-http://dcur8bjarl5c2.cloudfront.net/live/rijnmond/tv-extra/index.m3u8
-
 #EXTINF:-1 tvg-id="RTVRijnstreekTV.nl" tvg-name="RTV Rijnstreek TV" group-title="Uncategorized" tvg-language="nld" tvg-quality="720p",RTV Rijnstreek TV
 https://ms7.mx-cd.net/tv/290-3222276/RTV_Rijnstreek.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="RTVSLOS.nl" tvg-name="RTV SLOS" group-title="Uncategorized" tvg-language="nld" tvg-quality="720p",RTV SLOS
-https://d3b6teev8t7bb2.cloudfront.net/nlpo/clr-nlpo/rtvslos/index.m3u8
 
 #EXTINF:-1 tvg-id="RTVUtrecht.nl" tvg-name="RTV Utrecht" group-title="Uncategorized" tvg-language="nld" tvg-quality="1080p",RTV Utrecht
 https://d18rwjdhpr8dcw.cloudfront.net/live/rtvutrecht/rtvutrecht/index.m3u8
@@ -409,18 +398,11 @@ https://cdn.streammy.events/siris/playout/playlist.m3u8
 #EXTINF:-1 tvg-id="SleutelstadTV.nl" tvg-name="Sleutelstad TV" group-title="General" tvg-language="nld" tvg-quality="720p",Sleutelstad TV
 https://video-eu1.streamerr.co/hls/s7fdeb27a49/live.m3u8
 
-#EXTINF:-1 tvg-id="SlotstadTV.nl" tvg-name="Slotstad TV" group-title="Uncategorized" tvg-language="nld" tvg-quality="720p",Slotstad TV
-https://d3eq9mufmyqgh4.cloudfront.net/nlpo/clr-nlpo/slotstadtv/index.m3u8
-
 #EXTINF:-1 tvg-id="SOL2.nl" tvg-name="SOL2" group-title="General" tvg-language="nld" tvg-quality="1080p",SOL2
 https://live.streamteam.eu:8443/sol2playout/sol2/live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SRCTV.nl" tvg-name="SRC TV" group-title="General" tvg-language="nld" tvg-quality="720p",SRC TV
 http://highvolume155.streampartner.nl/adminsrc/adminsrc/playlist.m3u8
-
-#EXTINF:-1 tvg-id="STARChannel.nl" tvg-name="STAR Channel" group-title="Entertainment" tvg-language="nld" tvg-quality="1080p",STAR Channel
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-https://lb.iptvnetwork.net/ls28/10012/playlist.m3u8
 
 #EXTINF:-1 tvg-id="StreekstadCentral.nl" tvg-name="Streekstad Central" group-title="General" tvg-language="nld" tvg-quality="1080p",Streekstad Central
 https://videostreams.streekstadcentraal.nl/hls/streekstad_alkmaar/streekstad_alkmaar.m3u8

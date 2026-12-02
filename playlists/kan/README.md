@@ -4,7 +4,7 @@
 
 Find free Kannada live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**33 channels · 78 stream entries**
+**30 channels · 75 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/kan/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 78 | `https://iman-py.github.io/open-tv-atlas/playlists/kan/all.m3u` |
-| HD | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/kan/hd.m3u` |
-| SD / unknown | 53 | `https://iman-py.github.io/open-tv-atlas/playlists/kan/sd.m3u` |
+| All channels | 75 | `https://iman-py.github.io/open-tv-atlas/playlists/kan/all.m3u` |
+| HD | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/kan/hd.m3u` |
+| SD / unknown | 52 | `https://iman-py.github.io/open-tv-atlas/playlists/kan/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -27,14 +27,13 @@ Each list combines this language with a source category. Counts are stream entri
 | --- | ---: | ---: | --- |
 | Sports | 1 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/kan/sports.m3u` |
 | Movies | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/kan/movies.m3u` |
-| News | 14 | 38 | `https://iman-py.github.io/open-tv-atlas/playlists/kan/news.m3u` |
+| News | 13 | 37 | `https://iman-py.github.io/open-tv-atlas/playlists/kan/news.m3u` |
 | Music | 2 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/kan/music.m3u` |
-| Kids | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/kan/kids.m3u` |
+| Kids | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/kan/kids.m3u` |
 | Entertainment | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/kan/entertainment.m3u` |
-| Animation | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/kan/animation.m3u` |
 | General | 2 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/kan/general.m3u` |
 | Lifestyle | 1 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/kan/lifestyle.m3u` |
-| Religious | 4 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/kan/religious.m3u` |
+| Religious | 3 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/kan/religious.m3u` |
 
 ## Included channels
 
@@ -43,10 +42,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Channel | Channel ID | Reported quality | Streams |
 | --- | --- | --- | ---: |
 | Aastha Kannada | AasthaKannada.in | 480p, 576p, 720p | 3 |
-| Ashwaveega News 24x7 | AshwaveegaNews24x7.in | 720p | 1 |
 | Asianet Suvarna News | AsianetSuvarnaNews.in | 1080p, 576p, 720p | 3 |
 | Ayush TV | AyushTV.in | 360p, 576p | 4 |
-| Bhakthi Siri | BhakthiSiri.in | 576p | 1 |
 | Colors Kannada | ColorsKannada.in | 1080i | 1 |
 | Colors Super | ColorsSuper.in | 396p | 1 |
 | DD Chandana | DDChandana.in | 504p, 576p | 2 |
@@ -68,7 +65,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Sankara TV | SankaraTV.in | 576p | 3 |
 | Siri Kannada | SiriKannada.in | 576p | 2 |
 | Siri Kannada All Time | SiriKannadaAllTime.in | 576p | 1 |
-| Sony Yay! | SonyYay.in | 1080p | 1 |
 | Suvarna News | SuvarnaNews.in | 576p | 3 |
 | SVBC 3 | SVBC3.in | 576p, 720p | 3 |
 | TV5 Kannada | TV5Kannada.in | 576p | 3 |

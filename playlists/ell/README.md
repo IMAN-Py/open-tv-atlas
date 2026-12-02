@@ -4,7 +4,7 @@
 
 Find free Greek live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**87 channels · 97 stream entries**
+**86 channels · 97 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -15,8 +15,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/ell/all.m3u
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
 | All channels | 97 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/all.m3u` |
-| HD | 69 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/hd.m3u` |
-| SD / unknown | 28 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/sd.m3u` |
+| HD | 71 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/hd.m3u` |
+| SD / unknown | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -29,10 +29,11 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/movies.m3u` |
 | News | 14 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/news.m3u` |
 | Music | 8 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/music.m3u` |
-| Kids | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/kids.m3u` |
-| Entertainment | 9 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/entertainment.m3u` |
+| Kids | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/kids.m3u` |
+| Entertainment | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/entertainment.m3u` |
+| Animation | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/animation.m3u` |
 | Culture | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/culture.m3u` |
-| General | 33 | 35 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/general.m3u` |
+| General | 34 | 37 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/general.m3u` |
 | Legislative | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/legislative.m3u` |
 | Religious | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/religious.m3u` |
 | Shop | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/shop.m3u` |
@@ -53,9 +54,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Alpha TV | AlphaTV.gr | 1080p | 1 |
 | ANT1 | ANT1.gr | 1080p | 1 |
 | ANT1 Cyprus | ANT1Cyprus.cy | 1080p | 1 |
-| ANT1 Satellite | ANT1Satellite.gr | 576i | 1 |
-| ART | ART.gr | 1080p | 1 |
-| ART TV | ARTTV.gr | 576i | 1 |
+| ART | ART.gr | 480p | 1 |
 | Astra TV | AstraTV.gr | 1080p | 1 |
 | Baraza TV | BarazaTV.gr | 1080p | 1 |
 | Baraza TV Deep House | BarazaTVDeepHouse.gr | 720p | 1 |
@@ -68,7 +67,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | City Channel | CityChannel.cy | 720p | 1 |
 | Corfu Channel | CorfuChannel.gr | 720p | 1 |
 | DELTA TV | DELTATV.gr | 720p | 1 |
-| Dion TV | DionTV.gr | 1080p | 1 |
 | EbS | EbS.be | 1080p | 1 |
 | EbS+ | EbSPlus.be | 1080p | 1 |
 | Ecclesia TV | EcclesiaTV.gr | 1080p | 1 |
@@ -77,11 +75,12 @@ Availability is not verified. Use your browser’s Find command to search this t
 | ENA Channel | ENAChannel.gr | 1080p | 1 |
 | Epiloges TV | EpilogesTV.gr | 480p | 1 |
 | Epirus TV1 | EpirusTV1.gr | 720p | 1 |
-| ERT Cosmos | ERTCosmos.gr | 1080p | 1 |
+| Epsilon TV | EpsilonTV.gr | 1080p | 1 |
+| ERT Cosmos | ERTCosmos.gr | 1080p | 2 |
 | ERT Cosmos Cyprus | ERTCosmosCyprus.cy | 1080p | 1 |
+| ERT Kids | ERTKids.gr | 1080p | 1 |
 | ERT News | ERTNews.gr | 1080p | 1 |
-| ERT3 | ERT3.gr | 1080p | 1 |
-| Euro TV | EuroTV.gr | 432p | 1 |
+| Euro TV | EuroTV.gr | 480p | 1 |
 | Euronews Greek | EuronewsGreek.fr | 720p | 1 |
 | Extra ProNews | ExtraProNews.gr | 576p | 1 |
 | Faros TV2 | FarosTV2.gr | 480p | 1 |
@@ -90,21 +89,23 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Hellenic Parliament TV | HellenicParliamentTV.gr | 1080p, 360p | 2 |
 | Hellenic TV | HellenicTV.uk | 720p | 1 |
 | High TV | HighTV.gr | 720p | 1 |
+| Hlektra TV | HlektraTV.gr | 1080p | 1 |
 | Ionian TV | IonianTV.gr | 1080p, 720p | 2 |
 | Kontra Channel | KontraChannel.gr | 1080p | 1 |
 | Kos TV | KosTV.gr | 720p | 1 |
 | Kriti TV | KritiTV.gr | 1080p | 1 |
 | Lepanto TV | LepantoTV.gr | 1080p | 1 |
+| Mega News | MegaNews.gr | 720p | 1 |
 | Mesogeios TV | MesogeiosTV.gr | 720p | 1 |
 | Messatida TV | MessatidaTV.gr | 720p | 1 |
 | Montreal Greek TV | MontrealGreekTV.ca | 480p | 1 |
 | Naftemporiki TV | NaftemporikiTV.gr | 1080p | 1 |
 | Nea TV | NeaTV.gr | 720p | 2 |
-| Netmax TV | NetmaxTV.gr | 720p | 1 |
 | Notioi TV | NotioiTV.gr | 1080p | 1 |
 | NRG 91 | NRG91.gr | 720p | 1 |
 | Omega Channel | OmegaChannel.cy | 576i | 1 |
 | One Channel | OneChannel.gr | 1080p | 1 |
+| Open TV | OpenTV.gr | 720p | 1 |
 | Panik TV | PanikTV.gr | 1080p | 1 |
 | Pella TV | PellaTV.gr | 576p | 1 |
 | Play TV | PlayTV.gr | 480p | 1 |
@@ -119,7 +120,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Star Channel | StarChannel.gr | 1080p | 1 |
 | Star Channel International | StarChannelInternational.gr | 1080i, 720p | 2 |
 | Star Kentrikis Elladas | StarKentrikisElladas.gr | 1080p | 1 |
-| Start TV | StartTV.gr | 480p | 1 |
 | Syros TV1 | SyrosTV1.gr | 720p | 1 |
 | Telekriti | Telekriti.gr | 720p | 1 |
 | Thraki Net TV | ThrakiNetTV.gr | 1080p | 1 |

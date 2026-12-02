@@ -4,7 +4,7 @@
 
 Find free Portuguese live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**482 channels · 650 stream entries**
+**468 channels · 629 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 650 | `https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u` |
-| HD | 509 | `https://iman-py.github.io/open-tv-atlas/playlists/por/hd.m3u` |
-| SD / unknown | 141 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sd.m3u` |
+| All channels | 629 | `https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u` |
+| HD | 490 | `https://iman-py.github.io/open-tv-atlas/playlists/por/hd.m3u` |
+| SD / unknown | 139 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -26,13 +26,13 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 23 | 30 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sports.m3u` |
-| Movies | 37 | 42 | `https://iman-py.github.io/open-tv-atlas/playlists/por/movies.m3u` |
+| Movies | 37 | 41 | `https://iman-py.github.io/open-tv-atlas/playlists/por/movies.m3u` |
 | News | 32 | 50 | `https://iman-py.github.io/open-tv-atlas/playlists/por/news.m3u` |
-| Music | 19 | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/por/music.m3u` |
-| Kids | 32 | 52 | `https://iman-py.github.io/open-tv-atlas/playlists/por/kids.m3u` |
+| Music | 18 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/por/music.m3u` |
+| Kids | 32 | 50 | `https://iman-py.github.io/open-tv-atlas/playlists/por/kids.m3u` |
 | Documentary | 10 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/por/documentary.m3u` |
-| Series | 26 | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/por/series.m3u` |
-| Entertainment | 41 | 47 | `https://iman-py.github.io/open-tv-atlas/playlists/por/entertainment.m3u` |
+| Series | 25 | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/por/series.m3u` |
+| Entertainment | 41 | 46 | `https://iman-py.github.io/open-tv-atlas/playlists/por/entertainment.m3u` |
 | Animation | 18 | 33 | `https://iman-py.github.io/open-tv-atlas/playlists/por/animation.m3u` |
 | Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/por/auto.m3u` |
 | Business | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/por/business.m3u` |
@@ -40,14 +40,14 @@ Each list combines this language with a source category. Counts are stream entri
 | Comedy | 12 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/por/comedy.m3u` |
 | Cooking | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/por/cooking.m3u` |
 | Culture | 8 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/por/culture.m3u` |
-| Education | 24 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/por/education.m3u` |
+| Education | 23 | 30 | `https://iman-py.github.io/open-tv-atlas/playlists/por/education.m3u` |
 | Family | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/por/family.m3u` |
-| General | 113 | 135 | `https://iman-py.github.io/open-tv-atlas/playlists/por/general.m3u` |
+| General | 105 | 126 | `https://iman-py.github.io/open-tv-atlas/playlists/por/general.m3u` |
 | Legislative | 9 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/por/legislative.m3u` |
 | Lifestyle | 7 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/por/lifestyle.m3u` |
 | Outdoor | 7 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/por/outdoor.m3u` |
 | Public | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/por/public.m3u` |
-| Religious | 32 | 51 | `https://iman-py.github.io/open-tv-atlas/playlists/por/religious.m3u` |
+| Religious | 32 | 50 | `https://iman-py.github.io/open-tv-atlas/playlists/por/religious.m3u` |
 | Shop | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/por/shop.m3u` |
 | Travel | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/por/travel.m3u` |
 
@@ -74,19 +74,17 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Aratu On | AratuOn.br | 1080p | 1 |
 | Arte 1 | Arte1.br | 720p | 2 |
 | ARTV | ARTV.pt | 720p | 1 |
-| Auge TV | AugeTV.br | 720p | 1 |
 | Avatar: A lenda de Aang | AvatarAlendadeAang.us | 720p | 1 |
 | AWTV | AWTV.br | 1080p | 1 |
 | AXN | AXN.br | 720p | 2 |
 | AXN | AXN.pt | 1080p, 576i | 3 |
 | AXN Movies | AXNMovies.pt | 720p | 1 |
 | AXN White | AXNWhite.us | 480p, 576i, 576p | 3 |
-| BabyFirst | BabyFirst.us | 480i, 720p | 3 |
+| BabyFirst | BabyFirst.us | 720p | 1 |
 | Band | Band.br | 576p, 720p | 2 |
 | Band Sports | BandSports.br | 1080p, 720p | 3 |
 | BandNews | BandNews.br | 1080p, 720p | 4 |
 | Bem Mais TV | BemMaisTV.br | 1080p | 1 |
-| Bem Melhor | BemMelhor.br | 720p | 1 |
 | BET Pluto TV | BETPlutoTV.us | 720p | 1 |
 | Blitstv | Blitstv.br | 480i | 1 |
 | BM&amp;C News | BMCNews.br | 720p | 1 |
@@ -95,7 +93,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Box Kids TV | BoxKidsTV.br | 720p | 1 |
 | BR8 TV | BR8TV.br | 480i | 1 |
 | Cabo Frio TV | CaboFrioTV.br | 720p | 1 |
-| Canal 25 Jundiai | Canal25Jundiai.br | 404p, 720p | 2 |
+| Canal 25 Jundiai | Canal25Jundiai.br | 404p | 1 |
 | Canal 38 | Canal38.br | 720p | 1 |
 | Canal do Boi | CanaldoBoi.br | 720p | 3 |
 | Canal do Criador | CanaldoCriador.br | 1080p | 1 |
@@ -111,7 +109,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Canal Rural | CanalRural.br | 720p | 2 |
 | Canal Saude | CanalSaude.br | 480i, 720p | 2 |
 | Canal Sete | CanalSete.br | 1080p | 1 |
-| Canal START | CanalSTART.br | 720p | 1 |
 | Canal UOL | CanalUOL.br | 1080p | 1 |
 | Cartoon Network | CartoonNetwork.us | 1080p | 1 |
 | Cartoon Network Latin America | CartoonNetworkLatinAmerica.us | 480i, 720p | 3 |
@@ -120,7 +117,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Catve Master TV | CatveMasterTV.br | 720p | 1 |
 | Catve2 | Catve2.br | 720p | 1 |
 | Chroma TV | ChromaTV.br | 480p | 1 |
-| CINDIE TV | CINDIETV.br | 1080p | 2 |
+| CINDIE TV | CINDIETV.br | 1080p | 1 |
 | Cine Terror | CineTerror.us | 720p | 1 |
 | Cinturao Verde | CinturaoVerde.br | 576i | 1 |
 | Classique TV | ClassiqueTV.br | 360p | 1 |
@@ -139,7 +136,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Cultura Para | CulturaPara.br | 480p, 720p | 2 |
 | DAZN 1 | DAZN1.uk | 576i | 1 |
 | DAZN 3 | DAZN3.uk | 720p | 1 |
-| Demais TV | DemaisTV.br | 720p | 2 |
+| Demais TV | DemaisTV.br | 720p | 1 |
 | Despertar TV | DespertarTV.br | 720p | 1 |
 | Detetives Medicos | DetetivesMedicos.us | 720p | 1 |
 | Diff&#x27;rent Strokes Arnold | DiffrentStrokesArnold.us | 480i | 1 |
@@ -200,7 +197,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | L!ke | Lke.br | 1080p | 1 |
 | Laboral TV | LaboralTV.br | 360p | 1 |
 | Lamore Rock Show WebTV | LamoreRockShowWebTV.br | 720p | 1 |
-| Lider TV | LiderTV.br | 720p | 1 |
 | Lifetime Latin America | LifetimeLatinAmerica.us | 720p | 1 |
 | Loading | Loading.br | 720p | 1 |
 | MacGyver | MacGyver.us | 720p | 1 |
@@ -275,11 +271,9 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Pluto TV Historia | PlutoTVHistoria.us | 720p | 1 |
 | Pluto TV Investigacao | PlutoTVInvestigacao.us | 720p | 1 |
 | Pluto TV Junior | PlutoTVJunior.us | 720p | 1 |
-| Pluto TV Karaoke por Stingray | PlutoTVKaraokeporStingray.us | 720p | 1 |
 | Pluto TV KFOOD | PlutoTVKFOOD.us | 720p | 1 |
 | Pluto TV Kids | PlutoTVKids.us | 720p | 1 |
 | Pluto TV Kids Club | PlutoTVKidsClub.us | 720p | 1 |
-| Pluto TV Minha Obsessao Favorita | PlutoTVMinhaObsessaoFavorita.us | 720p | 1 |
 | Pluto TV Misterios | PlutoTVMisterios.us | 720p | 1 |
 | Pluto TV Natureza | PlutoTVNatureza.us | 720p | 1 |
 | Pluto TV Negocio Fechado | PlutoTVNegocioFechado.us | 720p | 1 |
@@ -317,7 +311,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | RecordTV Rio | RecordTVRio.br | 720p | 1 |
 | RecordTV Sao Paulo | RecordTVSaoPaulo.br | 720p | 1 |
 | Red Bull TV | RedBullTV.at | 1080p, 720p | 2 |
-| Rede Brasil | RedeBrasil.br | 1080p, 720p | 3 |
+| Rede Brasil | RedeBrasil.br | 1080p, 720p | 2 |
 | Rede CNT Rio de Janeiro | RedeCNTRiodeJaneiro.br | 720p | 3 |
 | Rede CNT Salvador | RedeCNTSalvador.br | 576i | 1 |
 | Rede Familia | RedeFamilia.br | 720p | 1 |
@@ -325,10 +319,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Rede Gospel | RedeGospel.br | 1080p, 720p | 4 |
 | Rede Impacto Gospel TV | RedeImpactoGospelTV.br | 720p | 1 |
 | Rede Meio Norte | RedeMeioNorte.br | 720p | 1 |
-| Rede Metropole | RedeMetropole.br | 720p | 1 |
 | Rede Minas | RedeMinas.br | 1080p, 720p | 2 |
-| Rede NGT | RedeNGT.br | 1080p, 720p | 2 |
-| Rede Premium TV | RedePremiumTV.br | 720p | 1 |
+| Rede NGT | RedeNGT.br | 1080p | 1 |
 | Rede RC | RedeRC.br | 720p | 1 |
 | Rede Seculo 21 | RedeSeculo21.br | 720p | 1 |
 | Rede SPTV | RedeSPTV.br | 360p | 1 |
@@ -357,16 +349,13 @@ Availability is not verified. Use your browser’s Find command to search this t
 | SBT News | SBTNews.br | 720p | 1 |
 | SBT Nova Mutum | SBTNovaMutum.br | 818p | 1 |
 | SBT Rondonopolis | SBTRondonopolis.br | 720p | 1 |
-| Series Classic | SeriesClassic.br | 720p | 1 |
 | Sertao TV | SertaoTV.br | 720p | 1 |
 | SESC TV | SESCTV.br | 1080p, 720p | 3 |
 | Show do Milhao | ShowdoMilhao.br | 1080p | 1 |
 | SIC | SIC.pt | 1080p | 1 |
-| SIC Alta Definicao | SICAltaDefinicao.pt | 1080p | 1 |
 | SIC Mulher | SICMulher.pt | 576i | 1 |
 | SIC Noticias | SICNoticias.pt | 1080p | 1 |
 | SIC Radical | SICRadical.pt | 576i | 1 |
-| SIC Replay | SICReplay.pt | 1080p | 1 |
 | SIC TV | SICTV.br | 720p | 1 |
 | Smithsonian Channel Pluto TV | SmithsonianChannelPlutoTV.us | 720p | 1 |
 | Sony Channel | SonyChannel.br | 720p | 2 |
@@ -418,7 +407,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TV 3 Curitiba | TV3Curitiba.br | 720p | 1 |
 | TV A Critica | TVACritica.br | 1080p | 1 |
 | TV A Folha | TVAFolha.br | 720p | 1 |
-| TV Adorar | TVAdorar.br | 720p | 1 |
 | TV Aldeia | TVAldeia.br | 720p | 1 |
 | TV Alianca Catarinense | TVAliancaCatarinense.br | 720p | 1 |
 | TV Alternativa | TVAlternativa.br | 410p | 1 |
@@ -438,7 +426,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TV Camara Salvador | TVCamaraSalvador.br | 288p | 1 |
 | TV Cancao Nova | TVCancaoNova.br | 720p | 2 |
 | TV Caravelas | TVCaravelas.br | 1080p | 1 |
-| TV Carioca | TVCarioca.br | 720p | 1 |
 | TV Cidade | TVCidade.cv | 576i | 1 |
 | TV Cidade de Petropolis | TVCidadedePetropolis.br | 1080p | 1 |
 | TV Cidade Verde Cuiaba | TVCidadeVerdeCuiaba.br | 480i | 1 |
@@ -454,11 +441,10 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TV Digital Birigui | TVDigitalBirigui.br | 640p | 1 |
 | TV Empire | TVEmpire.br | 720p | 1 |
 | TV Encontro das Aguas | TVEncontrodasAguas.br | 480i | 1 |
-| TV Evangelizar | TVEvangelizar.br | 480p, 720p | 5 |
+| TV Evangelizar | TVEvangelizar.br | 480p, 720p | 4 |
 | TV Fronteira | TVFronteira.br | 480i | 1 |
 | TV Futuro | TVFuturo.br | 1080p | 1 |
 | TV Gazeta | TVGazeta.br | 720p | 2 |
-| TV Gazin | TVGazin.br | 720p | 1 |
 | TV Gideoes | TVGideoes.br | 1080p | 1 |
 | TV Globo Brasilia | TVGloboBrasilia.br | 1080p | 1 |
 | TV Globo Sao Paulo | TVGloboSaoPaulo.br | 720p | 2 |
@@ -479,9 +465,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TV Mana Brasil | TVManaBrasil.pt | 1080p | 1 |
 | TV Mana Mocambique | TVManaMocambique.mz | 1080p | 1 |
 | TV Marajoara | TVMarajoara.br | 720p | 1 |
-| TV Meio | TVMeio.br | 720p | 1 |
+| TV Mega Brejo | TVMegaBrejo.br | 1080i | 1 |
 | TV Metropole | TVMetropole.br | 720p | 1 |
-| TV Mon | TVMon.br | 720p | 1 |
 | TV Natal | TVNatal.br | 1080p | 1 |
 | TV Padre Cicero | TVPadreCicero.br | 720p | 1 |
 | TV Pai Eterno | TVPaiEterno.br | 720p | 2 |
@@ -538,4 +523,5 @@ Availability is not verified. Use your browser’s Find command to search this t
 | VEJA+ TV | VEJAPlusTV.br | 1080p | 2 |
 | VRT Channel | VRTChannel.br | 720p | 1 |
 | Way TV | WayTV.pt | 1080p | 1 |
+| wedotv Amor | wedotvAmor.ch | 1080p, 720p | 2 |
 | WooHoo | WooHoo.br | 720p | 2 |

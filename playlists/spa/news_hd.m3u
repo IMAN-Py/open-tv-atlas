@@ -73,11 +73,8 @@ http://45.171.108.253:8888/ATV/index.m3u8
 #EXTINF:-1 tvg-id="ATVPlus.pe" tvg-name="ATV+" group-title="News" tvg-language="spa" tvg-quality="1080p",ATV+
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/atvplus.stream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ATVPlus.pe" tvg-name="ATV+" group-title="News" tvg-language="spa" tvg-quality="720p",ATV+
-https://d26l0c7cli5gzs.cloudfront.net/ts:abr.m3u8
-
-#EXTINF:-1 tvg-id="C9N.py" tvg-name="C9N" group-title="News" tvg-language="spa" tvg-quality="720p",C9N
-https://d2b5h5wyivfnfl.cloudfront.net/live/48f53430-9014-4459-a048-6169dac14140/ts:abr.m3u8
+#EXTINF:-1 tvg-id="BuendiaTV.hn" tvg-name="Buendia TV" group-title="News" tvg-language="spa" tvg-quality="1080p",Buendia TV
+https://novacasthd.com/hls/buendiamundo/index.m3u8
 
 #EXTINF:-1 tvg-id="Cablenoticias.co" tvg-name="Cablenoticias" group-title="News" tvg-language="spa" tvg-quality="1080p",Cablenoticias
 http://181.78.211.244:8005/play/a09u/index.m3u8
@@ -199,9 +196,6 @@ https://jmp2.uk/plu-60492e6d7f3f560007ab0f62.m3u8
 https://cdn-euronews.akamaized.net/live/eds/euronews-es/25053/index.m3u8
 
 #EXTINF:-1 tvg-id="EuronewsSpanish.fr" tvg-name="Euronews Spanish" group-title="News" tvg-language="spa" tvg-quality="1080p",Euronews Spanish
-https://euronews-live-spa-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6571/bitok/eyJzdGlkIjoiMDA0YjY0NTMtYjY2MC00ZTZkLTlkNzEtMTk3YTM3ZDZhZWIxIiwibWt0IjoiZXMiLCJjaCI6NjU3MSwicHRmIjoxfQ==/26034/euronews-es.m3u8
-
-#EXTINF:-1 tvg-id="EuronewsSpanish.fr" tvg-name="Euronews Spanish" group-title="News" tvg-language="spa" tvg-quality="1080p",Euronews Spanish
 https://iptv.bitred.cl/euronews/index.m3u8
 
 #EXTINF:-1 tvg-id="EuronewsSpanish.fr" tvg-name="Euronews Spanish" group-title="News" tvg-language="spa" tvg-quality="720p",Euronews Spanish
@@ -249,12 +243,6 @@ http://200.115.120.1:8000/play/ca066/index.m3u8
 
 #EXTINF:-1 tvg-id="Guatevision.gt" tvg-name="Guatevision" group-title="News" tvg-language="spa" tvg-quality="720p",Guatevision
 https://mdstrm.com/live-stream-playlist/69f8df22a762c9b1ab3eabca.m3u8
-
-#EXTINF:-1 tvg-id="HCH.hn" tvg-name="HCH" group-title="News" tvg-language="spa" tvg-quality="720p",HCH
-http://45.228.234.9:8000/play/a06t/index.m3u8
-
-#EXTINF:-1 tvg-id="HCH.hn" tvg-name="HCH" group-title="News" tvg-language="spa" tvg-quality="720p",HCH
-https://live.streamhch.com/live/streams/hch1.m3u8
 
 #EXTINF:-1 tvg-id="HermanasMirabalTV.do" tvg-name="Hermanas Mirabal TV" group-title="News" tvg-language="spa" tvg-quality="720p",Hermanas Mirabal TV
 https://fox.hostlagarto.com:8081/hmtv/index.m3u8
@@ -460,9 +448,6 @@ https://edge.essastream.com/televisiondeleste/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="TN.ar" tvg-name="TN" group-title="News" tvg-language="spa" tvg-quality="1080p",TN
 http://158.172.155.130:8000/play/a0dp/index.m3u8
-
-#EXTINF:-1 tvg-id="TN23.gt" tvg-name="TN23" group-title="News" tvg-language="spa" tvg-quality="720p",TN23
-https://d3qt8k30mpy8xx.cloudfront.net/ts:abr.m3u8
 
 #EXTINF:-1 tvg-id="TribunaTV.sv" tvg-name="Tribuna TV" group-title="News" tvg-language="spa" tvg-quality="720p",Tribuna TV
 https://cloudflare.streamgato.us:3300/live/tribunatvlive.m3u8

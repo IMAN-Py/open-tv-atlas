@@ -4,7 +4,7 @@
 
 Find free German live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**308 channels · 413 stream entries**
+**298 channels · 393 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/deu/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 413 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/all.m3u` |
-| HD | 310 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/hd.m3u` |
-| SD / unknown | 103 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/sd.m3u` |
+| All channels | 393 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/all.m3u` |
+| HD | 296 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/hd.m3u` |
+| SD / unknown | 97 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -26,19 +26,19 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 20 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/sports.m3u` |
-| Movies | 19 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/movies.m3u` |
+| Movies | 16 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/movies.m3u` |
 | News | 5 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/news.m3u` |
 | Music | 25 | 30 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/music.m3u` |
-| Kids | 14 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/kids.m3u` |
+| Kids | 14 | 18 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/kids.m3u` |
 | Documentary | 12 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/documentary.m3u` |
-| Series | 19 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/series.m3u` |
+| Series | 17 | 22 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/series.m3u` |
 | Entertainment | 11 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/entertainment.m3u` |
 | Animation | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/animation.m3u` |
-| Comedy | 18 | 18 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/comedy.m3u` |
+| Comedy | 13 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/comedy.m3u` |
 | Cooking | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/cooking.m3u` |
 | Culture | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/culture.m3u` |
 | Education | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/education.m3u` |
-| Family | 2 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/family.m3u` |
+| Family | 2 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/family.m3u` |
 | General | 56 | 94 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/general.m3u` |
 | Legislative | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/legislative.m3u` |
 | Lifestyle | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/lifestyle.m3u` |
@@ -77,7 +77,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Awkward | Awkward.de | 720p | 1 |
 | AXN Black | AXNBlack.de | 576i | 1 |
 | AXN White | AXNWhite.de | 1080i | 1 |
-| BabyFirst | BabyFirst.us | 480i, 720p | 2 |
+| BabyFirst | BabyFirst.us | 720p | 1 |
 | Baden TV | BadenTV.de | 1080p | 3 |
 | BBC Travel | BBCTravel.us | 576i | 1 |
 | Becker | Becker.de | 720p | 1 |
@@ -103,7 +103,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Deluxe Rap | DeluxeRap.de | 1080p | 1 |
 | DHA | DHA.tr | 720p | 1 |
 | Die Neue Zeit TV | DieNeueZeitTV.ch | 576p | 1 |
-| Disney Channel | DisneyChannel.de | 1080i, 576i, 576p | 3 |
+| Disney TV | DisneyTV.de | 576p | 1 |
 | DMAX | DMAX.de | 576p | 2 |
 | DMF | DMF.de | 1080p | 1 |
 | Dokusat | Dokusat.de | 1080p | 1 |
@@ -122,7 +122,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Folx Music Television | FolxMusicTelevision.de | 576i | 1 |
 | Folx Slovenija | FolxSlovenija.si | 576i | 1 |
 | Franken Fernsehen | FrankenFernsehen.de | 1080p | 1 |
-| Frasier: Beruhmte Gaste | FrasierBeruhmteGaste.de | 720p | 1 |
 | FS1 Salzburg | FS1Salzburg.at | 720p | 2 |
 | Germany Shore | GermanyShore.de | 720p | 1 |
 | Grjngo Western Movies | GrjngoWesternMovies.de | 720p | 7 |
@@ -143,7 +142,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | K-TV | KTV.at | 720p | 1 |
 | K19 | K19.at | 576i | 1 |
 | kabel eins | kabeleins.de | 576i | 1 |
-| kabel eins Doku | kabeleinsDoku.de | 576i, 720p | 2 |
+| kabel eins Doku | kabeleinsDoku.de | 720p | 1 |
 | Kanal12 Spremberg TV | Kanal12SprembergTV.de | 404p | 1 |
 | KaufBei TV | KaufBeiTV.de | 576p, 720p | 2 |
 | KiKA | KiKA.de | 1080i, 1080p | 3 |
@@ -224,36 +223,27 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Pluto TV Animals | PlutoTVAnimals.de | 720p | 1 |
 | Pluto TV Britische Serien | PlutoTVBritischeSerien.de | 720p | 1 |
 | Pluto TV Bud &amp; Terence | PlutoTVBudTerence.de | 720p | 1 |
-| Pluto TV Comedy Therapie | PlutoTVComedyTherapie.de | 720p | 1 |
 | Pluto TV Crime | PlutoTVCrime.de | 720p | 1 |
 | Pluto TV Deutsche Comedy | PlutoTVDeutscheComedy.de | 720p | 1 |
 | Pluto TV Explore | PlutoTVExplore.de | 720p | 1 |
-| Pluto TV Ferne Galaxien | PlutoTVFerneGalaxien.de | 720p | 1 |
 | Pluto TV Food | PlutoTVFood.de | 720p | 1 |
-| Pluto TV Fran: Beste Mama-Momente | PlutoTVFranBesteMamaMomente.de | 720p | 1 |
 | Pluto TV Haialarm | PlutoTVHaialarm.de | 720p | 1 |
-| Pluto TV Historische Serien | PlutoTVHistorischeSerien.de | 720p | 1 |
 | Pluto TV Horror-Serien | PlutoTVHorrorSerien.de | 720p | 1 |
 | Pluto TV Kult Comedies | PlutoTVKultComedies.de | 720p | 1 |
 | Pluto TV Kultfilme | PlutoTVKultfilme.de | 720p | 1 |
-| Pluto TV Laughs in Spanish | PlutoTVLaughsinSpanish.de | 720p | 1 |
 | Pluto TV Movies | PlutoTVMovies.de | 720p | 1 |
 | Pluto TV Mystery | PlutoTVMystery.de | 720p | 1 |
 | Pluto TV Nature | PlutoTVNature.de | 720p | 1 |
-| Pluto TV Nordic Crime | PlutoTVNordicCrime.de | 720p | 1 |
 | Pluto TV Polizeiserien | PlutoTVPolizeiserien.de | 720p | 1 |
-| Pluto TV Reportagen | PlutoTVReportagen.de | 720p | 1 |
 | Pluto TV Serie | PlutoTVSerie.de | 720p | 1 |
 | Pluto TV Sitcoms | PlutoTVSitcoms.de | 720p | 1 |
 | Pluto TV Space | PlutoTVSpace.de | 720p | 1 |
 | Pluto TV Star Trek | PlutoTVStarTrek.de | 720p | 1 |
 | Pluto TV Star Trek: Animation | PlutoTVStarTrekAnimation.de | 720p | 1 |
-| Pluto TV Weihnachten im Sommer | PlutoTVWeihnachtenimSommer.de | 720p | 1 |
 | Pluto TV Western | PlutoTVWestern.de | 720p | 1 |
 | Pluto TV Western Serien | PlutoTVWesternSerien.de | 720p | 1 |
-| Pluto TV Worst of Bundy | PlutoTVWorstofBundy.de | 720p | 1 |
 | ProSieben | ProSieben.de | 1080p | 1 |
-| ProSieben Maxx | ProSiebenMaxx.de | 360p, 576i, 576p | 3 |
+| ProSieben Maxx | ProSiebenMaxx.de | 576p | 1 |
 | PUNKTum Fernsehen | PUNKTumFernsehen.de | 1080p | 1 |
 | QVC | QVC.de | 720p | 1 |
 | QVC Style | QVCStyle.de | 540p | 1 |
@@ -264,11 +254,10 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Radio Bremen Fernsehen | RadioBremenFernsehen.de | 1080p | 1 |
 | Radio Weser TV Bremen | RadioWeserTVBremen.de | 576p | 2 |
 | Rai Sudtirol | RaiSudtirol.it | 1080p | 1 |
-| Rakuten TV Action Movies | RakutenTVActionMovies.es | 1080p, 720p | 2 |
-| Rakuten TV Comedy Movies | RakutenTVComedyMovies.es | 1080p, 720p | 2 |
-| Rakuten TV Drama Movies | RakutenTVDramaMovies.es | 1080p, 720p | 2 |
-| Rakuten TV Family Movies | RakutenTVFamilyMovies.es | 1080p, 720p | 3 |
-| Rakuten TV Top Movies | RakutenTVTopMovies.es | 1080p | 1 |
+| Rakuten TV Action Movies | RakutenTVActionMovies.es | 720p | 1 |
+| Rakuten TV Comedy Movies | RakutenTVComedyMovies.es | 720p | 1 |
+| Rakuten TV Drama Movies | RakutenTVDramaMovies.es | 720p | 1 |
+| Rakuten TV Family Movies | RakutenTVFamilyMovies.es | 720p | 2 |
 | RAN1 | RAN1.de | 1080p | 2 |
 | rbb Fernsehen | rbbFernsehen.de | 1080p, 576i | 3 |
 | RBW | RBW.de | 1080p | 3 |
@@ -353,12 +342,13 @@ Availability is not verified. Use your browser’s Find command to search this t
 | W24 | W24.at | 720p | 1 |
 | WDR 1 Live | WDR1Live.de | 720p | 2 |
 | WDR Fernsehen | WDRFernsehen.de | 576i, 720p | 13 |
+| wedotv Big Stories | wedotvBigStories.ch | 1080p, 720p | 2 |
 | WELT | WELT.de | 576i | 1 |
 | Welt der Wunder TV | WeltderWunderTV.de | 576p | 1 |
 | World of Freesports | WorldofFreesports.de | 1080p | 1 |
 | World Poker Tour | WorldPokerTour.us | 576i | 1 |
 | ZDF | ZDF.de | 540p, 576i, 720p | 3 |
 | ZDFinfo | ZDFinfo.de | 720p | 2 |
-| ZDFneo | ZDFneo.de | 1080p, 576i, 720p | 4 |
+| ZDFneo | ZDFneo.de | 1080p, 720p | 3 |
 | Zee One | ZeeOne.uk | 720p | 1 |
 | Zwei Music Television | ZweiMusicTelevision.de | 576i | 1 |

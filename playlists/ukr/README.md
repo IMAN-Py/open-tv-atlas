@@ -4,7 +4,7 @@
 
 Find free Ukrainian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**173 channels · 203 stream entries**
+**175 channels · 205 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/ukr/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 203 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/all.m3u` |
+| All channels | 205 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/all.m3u` |
 | HD | 132 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/hd.m3u` |
-| SD / unknown | 71 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/sd.m3u` |
+| SD / unknown | 73 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -32,7 +32,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Kids | 8 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/kids.m3u` |
 | Documentary | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/documentary.m3u` |
 | Series | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/series.m3u` |
-| Entertainment | 14 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/entertainment.m3u` |
+| Entertainment | 15 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/entertainment.m3u` |
 | Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/auto.m3u` |
 | Business | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/business.m3u` |
 | Culture | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/culture.m3u` |
@@ -171,6 +171,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Pixel TV | PixelTV.ua | 1080p, 720p | 2 |
 | PLUSPLUS | PLUSPLUS.ua | 1080p | 1 |
 | PravdaTUT | PravdaTUT.ua | 720p | 1 |
+| PravdaTUT Lviv | PravdaTUTLviv.ua | 576i | 1 |
 | Prokino | Prokino.ua | 360p | 1 |
 | PTV | PTV.ua | 720p | 1 |
 | Rada TV | RadaTV.ua | 720p | 1 |
@@ -212,6 +213,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Trofei | Trofei.ua | 1080p | 1 |
 | TUSO | TUSO.ua | 720p | 1 |
 | TV-4 | TV4.ua | 720p | 1 |
+| TV7 Kharkiv | TV7Kharkiv.ua | 576p | 1 |
 | TV7+ | TV7Plus.ua | 576i | 1 |
 | TVA | TVA.ua | 576p | 4 |
 | Tviy serial | Tviyserial.ua | 1080p | 1 |

@@ -32,8 +32,9 @@ https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8
 #EXTINF:-1 tvg-id="apartTV.lu" tvg-name="apart TV" group-title="Business;Culture;Lifestyle" tvg-language="ltz" tvg-quality="1080p",apart TV
 https://2-fss-2.streamhoster.com/pl_124/206820-4338160-1/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ART.gr" tvg-name="ART" group-title="Culture" tvg-language="ell" tvg-quality="1080p",ART
-https://rumble.com/live-hls-dvr/78ixwi/playlist.m3u8
+#EXTINF:-1 tvg-id="ART.gr" tvg-name="ART" group-title="Culture" tvg-language="ell" tvg-quality="480p",ART
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:160.0) Gecko/20100101 Firefox/160.0
+https://rumble.com/live-hls-dvr/blZcqyKxIWU/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ART.ru" tvg-name="ART" group-title="Culture" tvg-language="rus" tvg-quality="576p",ART
 http://185.23.80.23:8080/ART/index.m3u8
@@ -66,8 +67,14 @@ http://190.128.214.97:64333/play/a057/index.m3u8
 #EXTINF:-1 tvg-id="AuroraArte.it" tvg-name="Aurora Arte" group-title="Culture" tvg-language="ita" tvg-quality="480p",Aurora Arte
 https://59d7d6f47d7fc.streamlock.net/auroraarte/auroraarte/playlist.m3u8
 
+#EXTINF:-1 tvg-id="BalchiTV.aw" tvg-name="Balchi TV" group-title="Culture" tvg-language="nld;pap" tvg-quality="1080p",Balchi TV
+https://rtmpcontrol.com:1936/balchitv-1/ngrp:balchitv-1_all/playlist.m3u8
+
 #EXTINF:-1 tvg-id="BalchiTV.aw" tvg-name="Balchi TV" group-title="Culture" tvg-language="nld;pap" tvg-quality="480i",Balchi TV
 https://rtmpcontrol.com:1936/balchitv/balchitv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BAMTV.be" tvg-name="BAM-TV" group-title="Culture" tvg-language="fra" tvg-quality="1080p",BAM-TV
+https://bamlive.tv/hls/bamtv.m3u8
 
 #EXTINF:-1 tvg-id="BAMTV.be" tvg-name="BAM-TV" group-title="Culture" tvg-language="fra" tvg-quality="576i",BAM-TV
 https://belafrikamediatv.vedge.infomaniak.com/livecast/ik:belafrikamediatv/manifest.m3u8
@@ -99,6 +106,9 @@ https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Bonairetv.bq" tvg-name="Bonaire.tv" group-title="Culture" tvg-language="nld;pap" tvg-quality="1080p",Bonaire.tv
 https://media.streambrothers.com:1936/8506/8506/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Bonairetv.bq" tvg-name="Bonaire.tv" group-title="Culture" tvg-language="nld;pap" tvg-quality="1080p",Bonaire.tv
+https://play.video.streambrothers.com/p/mediasb/8506/8506/playlist.m3u8
 
 #EXTINF:-1 tvg-id="BXArts.us" tvg-name="BX Arts" group-title="Culture" tvg-language="eng" tvg-quality="720p",BX Arts
 https://reflect-stream-bronxnet.cablecast.tv/live-19/live/stream-2/live.m3u8
@@ -136,8 +146,14 @@ https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxI
 #EXTINF:-1 tvg-id="ChiloeRed25.cl" tvg-name="Chiloe Red 25" group-title="Culture" tvg-language="spa" tvg-quality="720p",Chiloe Red 25
 https://v2.tustreaming.cl/chiloered/index.m3u8
 
+#EXTINF:-1 tvg-id="ChinaenVivo.cn" tvg-name="China en Vivo" group-title="Culture;Documentary" tvg-language="spa;zho" tvg-quality="1080p",China en Vivo
+https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index.m3u8
+
 #EXTINF:-1 tvg-id="ChinaTravel.cn" tvg-name="China Travel" group-title="Culture;Documentary;Travel" tvg-language="eng;zho" tvg-quality="1080p",China Travel
 https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
+
+#EXTINF:-1 tvg-id="ChineMerveille.cn" tvg-name="Chine Merveille" group-title="Culture;Documentary" tvg-language="fra;zho" tvg-quality="1080p",Chine Merveille
+https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index.m3u8
 
 #EXTINF:-1 tvg-id="CiftciTV.tr" tvg-name="Ciftci TV" group-title="Culture;Education" tvg-language="tur" tvg-quality="720p",Ciftci TV
 https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8
@@ -147,6 +163,9 @@ https://cloud37.ecuatel.com/ciracutv/live/manifest.m3u8
 
 #EXTINF:-1 tvg-id="ClassicArtsShowcase.us" tvg-name="Classic Arts Showcase" group-title="Culture;Education" tvg-language="eng" tvg-quality="720p",Classic Arts Showcase
 https://classicarts.akamaized.net/hls/live/1024257/CAS/master.m3u8
+
+#EXTINF:-1 tvg-id="CloseUpChina.cn" tvg-name="Close-Up China" group-title="Culture;Documentary" tvg-language="ara;zho" tvg-quality="1080p",Close-Up China
+https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8
 
 #EXTINF:-1 tvg-id="Condavision.es" tvg-name="Condavision" group-title="Culture" tvg-language="spa" tvg-quality="1080p",Condavision
 https://5f71743aa95e4.streamlock.net:1936/Condavision/endirecto/playlist.m3u8
@@ -173,9 +192,6 @@ https://d2lk5u59tns74c.cloudfront.net/out/v1/eea48c6b61074052a2fa8532ff795ff1/in
 #EXTINF:-1 tvg-id="DDMizoram.in" tvg-name="DD Mizoram" group-title="Culture;News" tvg-language="eng;lus" tvg-quality="576p",DD Mizoram
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/381/master.m3u8
-
-#EXTINF:-1 tvg-id="DDPunjabi.in" tvg-name="DD Punjabi" group-title="Culture" tvg-language="pan" tvg-quality="576p",DD Punjabi
-http://163.61.226.31:9981/stream/channelid/2094424586?profile=pass
 
 #EXTINF:-1 tvg-id="DDPunjabi.in" tvg-name="DD Punjabi" group-title="Culture" tvg-language="pan" tvg-quality="504p",DD Punjabi
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/da821c24a59d4e57960497aeaca8fb33/index.m3u8
@@ -256,7 +272,7 @@ https://fnx.lls.pbs.org/index.m3u8
 https://foxsoul-vizio.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="GarshomTV.uk" tvg-name="Garshom TV" group-title="Culture" tvg-language="mal" tvg-quality="360p",Garshom TV
-https://og2qd3aal7an-hls-live.5centscdn.com/garshomtv/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8
+https://j78dp856lq5r-hls-live.5centscdn.com/garshom/a3c0896531ed91d3470e8328ceeea5c9.sdp/playlist.m3u8
 
 #EXTINF:-1 tvg-id="GikTVMX.mx" tvg-name="GikTVMX" group-title="Animation;Culture;Entertainment" tvg-language="spa" tvg-quality="720p",GikTVMX
 https://pistream.ddns.net/hls/stream.m3u8
@@ -381,6 +397,9 @@ https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8
 
 #EXTINF:-1 tvg-id="LiceumTV.hu" tvg-name="Liceum TV" group-title="Culture;Education" tvg-language="hun" tvg-quality="576p",Liceum TV
 http://193.225.32.62:8890/live.m3u8
+
+#EXTINF:-1 tvg-id="Live7TV.bg" tvg-name="Live 7 TV" group-title="Culture" tvg-language="bul" tvg-quality="720p",Live 7 TV
+https://cdn-eu-west-prod-ingest-infra-dacast-com.akamaized.net/df7ffb5d-c132-47c2-9bf4-3adaa96fdf5a/index.m3u8
 
 #EXTINF:-1 tvg-id="LRTPlius.lt" tvg-name="LRT Plius" group-title="Culture;Sports" tvg-language="lit" tvg-quality="1080p",LRT Plius
 http://stream.mcquack.net/353/index.m3u8
@@ -620,15 +639,6 @@ https://stream8.cinerama.uz/1048/tracks-v1a1/mono.m3u8
 #EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
 https://streaming.televizor-24-tochka.ru/live/9.m3u8
 
-#EXTINF:-1 tvg-id="RussiaK.ru" tvg-name="Russia-K" group-title="Culture" tvg-language="rus" tvg-quality="1080p",Russia-K
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/2/kultura-hd/index.m3u8
-
-#EXTINF:-1 tvg-id="RussiaK.ru" tvg-name="Russia-K" group-title="Culture" tvg-language="rus" tvg-quality="1080p",Russia-K
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/4/kultura-hd/index.m3u8
-
-#EXTINF:-1 tvg-id="RussiaK.ru" tvg-name="Russia-K" group-title="Culture" tvg-language="rus" tvg-quality="1080p",Russia-K
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/7/kultura-hd/index.m3u8
-
 #EXTINF:-1 tvg-id="RussiaK.ru" tvg-name="Russia-K" group-title="Culture" tvg-language="rus" tvg-quality="540p",Russia-K
 #EXTVLCOPT:http-user-agent=WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK/variant.m3u8
@@ -660,9 +670,6 @@ https://live20.bozztv.com/giatv/giatv-canal30tda/canal30tda/chunks.m3u8
 
 #EXTINF:-1 tvg-id="SercemTV.tr" tvg-name="Sercem TV" group-title="Culture;General;Religious" tvg-language="kur;tur;zza" tvg-quality="1080p",Sercem TV
 https://canli.sercemtv.com.tr/hls/0/stream.m3u8
-
-#EXTINF:-1 tvg-id="ShikshaTV.in" tvg-name="Shiksha TV" group-title="Culture;Education" tvg-language="ben" tvg-quality="720p",Shiksha TV
-http://103.89.46.106:8080/hls/shikshatvhd/index.m3u8
 
 #EXTINF:-1 tvg-id="ShowVenTV.ve" tvg-name="ShowVen TV" group-title="Culture;Music" tvg-language="spa" tvg-quality="480p",ShowVen TV
 http://200.59.191.177:8000/play/a0lf/index.m3u8

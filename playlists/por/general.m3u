@@ -11,17 +11,11 @@ https://5b01a3d32b65c.streamlock.net:1936/tvalpha/tvalpha/playlist.m3u8
 #EXTINF:-1 tvg-id="ArarunaTV.br" tvg-name="Araruna TV" group-title="General" tvg-language="por" tvg-quality="614p",Araruna TV
 https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="AugeTV.br" tvg-name="Auge TV" group-title="General" tvg-language="por" tvg-quality="720p",Auge TV
-https://cdn-tiva-video01-logicahost-com-br.smartbit.co/canalaugetv/canalaugetv/playlist.m3u8
-
 #EXTINF:-1 tvg-id="Band.br" tvg-name="Band" group-title="General" tvg-language="por" tvg-quality="720p",Band
 http://170.84.165.204/BAND_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="Band.br" tvg-name="Band" group-title="General" tvg-language="por" tvg-quality="576p",Band
 https://media.cdntvms.com.br/band_sat/index.m3u8
-
-#EXTINF:-1 tvg-id="BemMelhor.br" tvg-name="Bem Melhor" group-title="General" tvg-language="por" tvg-quality="720p",Bem Melhor
-https://cdn-tiva-video01-logicahost-com-br.smartbit.co/bemmelhor/bemmelhor/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CanalFDR.br" tvg-name="Canal FDR" group-title="Education;General" tvg-language="por" tvg-quality="1080p",Canal FDR
 https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8
@@ -37,9 +31,6 @@ https://5d82644094cc0.streamlock.net/ricostv/ricostv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CanalSete.br" tvg-name="Canal Sete" group-title="General" tvg-language="por" tvg-quality="1080p",Canal Sete
 http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8
-
-#EXTINF:-1 tvg-id="CanalSTART.br" tvg-name="Canal START" group-title="General" tvg-language="por" tvg-quality="720p",Canal START
-https://cdn-tiva-srv5-zcast-com-br.smartbit.co/canalstart/canalstart/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CanalUOL.br" tvg-name="Canal UOL" group-title="General" tvg-language="por" tvg-quality="1080p",Canal UOL
 https://video24.mais.uol.com.br/live/6146.m3u8
@@ -78,9 +69,6 @@ http://170.84.165.204/CANAL_21_HD/index.m3u8
 http://www.portalcultura.com.br/playerhtml/funtelpa/tv_funtelpa/playlist.m3u8
 
 #EXTINF:-1 tvg-id="DemaisTV.br" tvg-name="Demais TV" group-title="General" tvg-language="por" tvg-quality="720p",Demais TV
-https://cdn-tiva-stmv1-samcast-com-br.smartbit.co/demaistv6503/demaistv6503/playlist.m3u8
-
-#EXTINF:-1 tvg-id="DemaisTV.br" tvg-name="Demais TV" group-title="General" tvg-language="por" tvg-quality="720p",Demais TV
 https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8
 
 #EXTINF:-1 tvg-id="EcoTV.mz" tvg-name="EcoTV" group-title="General" tvg-language="por" tvg-quality="1080i",EcoTV
@@ -99,9 +87,6 @@ https://video01.logicahost.com.br/ypetv/ypetv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="FalaLitoral.br" tvg-name="Fala Litoral" group-title="General" tvg-language="por" tvg-quality="480p",Fala Litoral
 https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="LiderTV.br" tvg-name="Lider TV" group-title="General" tvg-language="por" tvg-quality="720p",Lider TV
-https://cdn-tiva-video08-logicahost-com-br.smartbit.co/lidertvssp/lidertvssp/playlist.m3u8
 
 #EXTINF:-1 tvg-id="MBCBrasilTV.br" tvg-name="MBC Brasil TV" group-title="General" tvg-language="por" tvg-quality="576i",MBC Brasil TV
 https://play.mbcbrasil.tv.br/playlist.m3u8
@@ -166,18 +151,12 @@ https://playplusspo-lh.akamaihd.net/i/pp_sp@350176/index_720_av-p.m3u8
 #EXTINF:-1 tvg-id="RedeBrasil.br" tvg-name="Rede Brasil" group-title="General" tvg-language="por" tvg-quality="720p",Rede Brasil
 http://170.84.165.204/REDEBRASIL/index.m3u8
 
-#EXTINF:-1 tvg-id="RedeBrasil.br" tvg-name="Rede Brasil" group-title="General" tvg-language="por" tvg-quality="720p",Rede Brasil
-https://cdn-tiva-video09-logicahost-com-br.smartbit.co/redebrasiloficial/redebrasiloficial/playlist.m3u8
-
 #EXTINF:-1 tvg-id="RedeBrasil.br" tvg-name="Rede Brasil" group-title="General" tvg-language="por" tvg-quality="1080p",Rede Brasil
 https://redebrasil.nuvemplay.live/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="RedeCNTSalvador.br" tvg-name="Rede CNT Salvador" group-title="General" tvg-language="por" tvg-quality="576i",Rede CNT Salvador
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64;rv:60.0)Gecko/20100101 Firefox/67.0
 http://168.205.87.198:8555/live/1368/123456/150.m3u8
-
-#EXTINF:-1 tvg-id="RedeMetropole.br" tvg-name="Rede Metropole" group-title="General" tvg-language="por" tvg-quality="720p",Rede Metropole
-https://cdn-tiva-isaocorp-cloudecast-com.smartbit.co/metropole/index.m3u8
 
 #EXTINF:-1 tvg-id="RedeSPTV.br" tvg-name="Rede SPTV" group-title="General" tvg-language="por" tvg-quality="360p",Rede SPTV
 https://video01.logicahost.com.br/websptv/websptv/playlist.m3u8
@@ -266,9 +245,6 @@ https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_0_356
 #EXTINF:-1 tvg-id="TV3Curitiba.br" tvg-name="TV 3 Curitiba" group-title="General" tvg-language="por" tvg-quality="720p",TV 3 Curitiba
 https://stmv.webtvninjas.com.br/tv3/tv3/playlist.m3u8
 
-#EXTINF:-1 tvg-id="TVAdorar.br" tvg-name="TV Adorar" group-title="General" tvg-language="por" tvg-quality="720p",TV Adorar
-https://cdn-tiva-isaocorp-cloudecast-com.smartbit.co/tvadorar/index.m3u8
-
 #EXTINF:-1 tvg-id="TVAldeia.br" tvg-name="TV Aldeia" group-title="General" tvg-language="por" tvg-quality="720p",TV Aldeia
 https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8
 
@@ -302,9 +278,6 @@ https://cdn.live.br1.jmvstream.com/webtv/tvcajui/playlist/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCaravelas.br" tvg-name="TV Caravelas" group-title="General" tvg-language="por" tvg-quality="1080p",TV Caravelas
 https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8
 
-#EXTINF:-1 tvg-id="TVCarioca.br" tvg-name="TV Carioca" group-title="General" tvg-language="por" tvg-quality="720p",TV Carioca
-https://cdn-tiva-video03-logicahost-com-br.smartbit.co/cariocainternacional1/cariocainternacional1/playlist.m3u8
-
 #EXTINF:-1 tvg-id="TVComunitaria.br" tvg-name="TV Comunitaria" group-title="General" tvg-language="por" tvg-quality="360p",TV Comunitaria
 https://5b7f3c45ab7c2.streamlock.net/8008/smil:8008.smil/playlist.m3u8?DVR=
 
@@ -332,9 +305,6 @@ https://stmv7.samcast.com.br/sistemaencontrodasaguas/sistemaencontrodasaguas/pla
 #EXTINF:-1 tvg-id="TVFuturo.br" tvg-name="TV Futuro" group-title="General" tvg-language="por" tvg-quality="1080p",TV Futuro
 https://tv02.zas.media:1936/tvfuturo/tvfuturo/playlist.m3u8
 
-#EXTINF:-1 tvg-id="TVGazin.br" tvg-name="TV Gazin" group-title="General" tvg-language="por" tvg-quality="720p",TV Gazin
-https://cdn-tiva-video09-logicahost-com-br.smartbit.co/tvgazin/tvgazin/playlist.m3u8
-
 #EXTINF:-1 tvg-id="TVGraoPara.br" tvg-name="TV Grao Para" group-title="General" tvg-language="por" tvg-quality="720p",TV Grao Para
 https://video01.kshost.com.br:4443/moises3834/moises3834/playlist.m3u8
 
@@ -351,9 +321,6 @@ https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaismarica/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TVMarajoara.br" tvg-name="TV Marajoara" group-title="General" tvg-language="por" tvg-quality="720p",TV Marajoara
 https://tv02.zas.media:1936/tvmarajoara/tvmarajoara/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TVMeio.br" tvg-name="TV Meio" group-title="General" tvg-language="por" tvg-quality="720p",TV Meio
-https://cdn-tiva-maystreaming-cloudecast-com.smartbit.co/redemeio/index.m3u8
 
 #EXTINF:-1 tvg-id="TVMetropole.br" tvg-name="TV Metropole" group-title="General" tvg-language="por" tvg-quality="720p",TV Metropole
 https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8
@@ -421,4 +388,10 @@ https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="VPlusTVI.pt" tvg-name="V+ TVI" group-title="General" tvg-language="por" tvg-quality="720p",V+ TVI
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/vmaistvi.m3u8
+
+#EXTINF:-1 tvg-id="wedotvAmor.ch" tvg-name="wedotv Amor" group-title="General" tvg-language="eng;por;spa" tvg-quality="720p",wedotv Amor
+https://a-cdn.klowdtv.com/live3/amor_720p/playlist.m3u8
+
+#EXTINF:-1 tvg-id="wedotvAmor.ch" tvg-name="wedotv Amor" group-title="General" tvg-language="eng;por;spa" tvg-quality="1080p",wedotv Amor
+https://amg00735-videosolutions-amg00735c15-wedotv-eu-1915.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedoamor-wedotveu/playlist.m3u8
 

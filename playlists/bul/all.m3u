@@ -133,6 +133,9 @@ http://213.91.179.28:8000/play/a045
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a047
 
+#EXTINF:-1 tvg-id="DiemaSport.bg" tvg-name="Diema Sport" group-title="Sports" tvg-language="bul" tvg-quality="1080p",Diema Sport
+https://cdn.bulgariatv.workers.dev/diemasport.m3u8
+
 #EXTINF:-1 tvg-id="DiscoveryChannel.bg" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="bul" tvg-quality="576i",Discovery Channel
 http://213.91.179.28:8000/play/a044
 
@@ -201,12 +204,18 @@ http://213.91.179.28:8000/play/a0c0
 #EXTINF:-1 tvg-id="ID.bg" tvg-name="ID" group-title="Documentary" tvg-language="bul" tvg-quality="576i",ID
 http://213.91.179.28:8000/play/a0cf
 
+#EXTINF:-1 tvg-id="Kanal0.bg" tvg-name="Kanal 0" group-title="General" tvg-language="bul" tvg-quality="576i",Kanal 0
+https://old.rn-tv.com/k0/stream.m3u8
+
 #EXTINF:-1 tvg-id="KinoNova.bg" tvg-name="Kino Nova" group-title="Movies" tvg-language="bul" tvg-quality="576i",Kino Nova
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a041
 
 #EXTINF:-1 tvg-id="LightChannel.bg" tvg-name="Light Channel" group-title="Religious" tvg-language="bul" tvg-quality="480p",Light Channel
 https://streamer1.streamhost.org/salive/GMIlcbgM/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Live7TV.bg" tvg-name="Live 7 TV" group-title="Culture" tvg-language="bul" tvg-quality="720p",Live 7 TV
+https://cdn-eu-west-prod-ingest-infra-dacast-com.akamaized.net/df7ffb5d-c132-47c2-9bf4-3adaa96fdf5a/index.m3u8
 
 #EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" group-title="Outdoor" tvg-language="bul;ces;eng;hun;rus;spa;tur;zho" tvg-quality="1080p",Love Nature
 https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8
@@ -297,7 +306,7 @@ http://213.91.179.28:8000/play/a06e
 https://transcoder1.bitcare.eu/streaming/rimextv/rmtv.m3u8
 
 #EXTINF:-1 tvg-id="ShowTurk.tr" tvg-name="Show Turk" group-title="Uncategorized" tvg-language="bul;tur" tvg-quality="1080p",Show Turk
-https://raw.githubusercontent.com/bnyusuf67-crypto/streams/refs/heads/main/streams/shturk.m3u8
+https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8
 
 #EXTINF:-1 tvg-id="StarChannel.bg" tvg-name="Star Channel" group-title="Movies" tvg-language="bul;eng" tvg-quality="576i",Star Channel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
@@ -336,9 +345,15 @@ https://streamer103.neterra.tv/tiankov-orient/live.m3u8
 #EXTINF:-1 tvg-id="TravelTV.bg" tvg-name="Travel TV" group-title="Travel" tvg-language="bul" tvg-quality="576p",Travel TV
 https://streamer103.neterra.tv/travel/live.m3u8
 
+#EXTINF:-1 tvg-id="TV1.bg" tvg-name="TV 1" group-title="General" tvg-language="bul" tvg-quality="720p",TV 1
+https://tv1.cloudcdn.bg/temp/livestream.m3u8
+
 #EXTINF:-1 tvg-id="TVRodina.bg" tvg-name="TV Rodina" group-title="Music" tvg-language="bul" tvg-quality="1080p",TV Rodina
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://shift03.isp.bg/RodinaTV/index.m3u8
+
+#EXTINF:-1 tvg-id="TVShumen.bg" tvg-name="TV Shumen" group-title="General" tvg-language="bul" tvg-quality="576i",TV Shumen
+http://109.104.223.124/hls/stream1.m3u8
 
 #EXTINF:-1 tvg-id="TVSpravedlivaBulgariya.bg" tvg-name="TV Spravedliva Bulgariya" group-title="General" tvg-language="bul" tvg-quality="576i",TV Spravedliva Bulgariya
 https://tv.tvsb.bg/112.m3u8

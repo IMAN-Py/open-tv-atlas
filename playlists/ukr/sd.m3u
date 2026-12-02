@@ -161,6 +161,9 @@ https://hls.xtvmedia.pp.ua:8443/hls/trk1tv.m3u8
 #EXTINF:-1 tvg-id="PervyygorodskoyOdessa.ua" tvg-name="Pervyy gorodskoy. Odessa" group-title="General" tvg-language="rus;ukr" tvg-quality="576p",Pervyy gorodskoy. Odessa
 http://91.194.79.46:8081/stream2/channel2/playlist.m3u8
 
+#EXTINF:-1 tvg-id="PravdaTUTLviv.ua" tvg-name="PravdaTUT Lviv" group-title="Uncategorized" tvg-language="ukr" tvg-quality="576i",PravdaTUT Lviv
+http://138.201.201.47//playlist.php?id=pravda_lviv
+
 #EXTINF:-1 tvg-id="Prokino.ua" tvg-name="Prokino" group-title="Movies" tvg-language="ukr" tvg-quality="360p",Prokino
 http://dtv.vol.net.ua/ProKino/index.m3u8
 
@@ -205,6 +208,9 @@ http://stream.mcquack.net/402/index.m3u8
 
 #EXTINF:-1 tvg-id="TRKAleks.ua" tvg-name="TRK Aleks" group-title="Uncategorized" tvg-language="ukr" tvg-quality="576p",TRK Aleks
 http://46.46.112.223/live/livestream1.m3u8
+
+#EXTINF:-1 tvg-id="TV7Kharkiv.ua" tvg-name="TV7 Kharkiv" group-title="Entertainment" tvg-language="ukr" tvg-quality="576p",TV7 Kharkiv
+https://twitch.n4ri.xyz/tv7kharkov/index.m3u8
 
 #EXTINF:-1 tvg-id="TV7Plus.ua" tvg-name="TV7+" group-title="General" tvg-language="ukr" tvg-quality="576i",TV7+
 https://tv7plus.com/hls/tv7_site.m3u8

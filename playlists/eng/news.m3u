@@ -47,11 +47,20 @@ https://abcnews-streams.akamaized.net/hls/live/2023569/abcnewshudson10/master.m3
 #EXTINF:-1 tvg-id="ABCNewsLive2.us" tvg-name="ABC News Live 2" group-title="News" tvg-language="eng" tvg-quality="720p",ABC News Live 2
 https://abcnews-streams.akamaized.net/hls/live/2023561/abcnewshudson2/master.m3u8
 
+#EXTINF:-1 tvg-id="ABCNewsLive3.us" tvg-name="ABC News Live 3" group-title="News" tvg-language="eng" tvg-quality="1080p",ABC News Live 3
+https://abcnews-livestreams.akamaized.net/out/v1/db9dd7bcb4ae42a884cd9d77b3b2c672/abcn-live-03-cmaf-manifest/abcn-live-03-index.m3u8
+
 #EXTINF:-1 tvg-id="ABCNewsLive3.us" tvg-name="ABC News Live 3" group-title="News" tvg-language="eng" tvg-quality="720p",ABC News Live 3
 https://abcnews-streams.akamaized.net/hls/live/2023562/abcnewshudson3/master.m3u8
 
+#EXTINF:-1 tvg-id="ABCNewsLive4.us" tvg-name="ABC News Live 4" group-title="News" tvg-language="eng" tvg-quality="1080p",ABC News Live 4
+https://abcnews-livestreams.akamaized.net/out/v1/73789642c651477a9dda4ddf9e97cebd/abcn-live-04-cmaf-manifest/abcn-live-04-index.m3u8
+
 #EXTINF:-1 tvg-id="ABCNewsLive4.us" tvg-name="ABC News Live 4" group-title="News" tvg-language="eng" tvg-quality="720p",ABC News Live 4
 https://abcnews-streams.akamaized.net/hls/live/2023563/abcnewshudson4/master.m3u8
+
+#EXTINF:-1 tvg-id="ABCNewsLive5.us" tvg-name="ABC News Live 5" group-title="News" tvg-language="eng" tvg-quality="1080p",ABC News Live 5
+https://abcnews-livestreams.akamaized.net/out/v1/173a6e46d5c5423d9611bc7fb7899c73/abcn-live-05-cmaf-manifest/abcn-live-05-index.m3u8
 
 #EXTINF:-1 tvg-id="ABCNewsLive5.us" tvg-name="ABC News Live 5" group-title="News" tvg-language="eng" tvg-quality="720p",ABC News Live 5
 https://abcnews-streams.akamaized.net/hls/live/2023564/abcnewshudson5/master.m3u8
@@ -160,9 +169,6 @@ https://live-hls-apps-aje-v3-fa.getaj.net/AJE/index.m3u8
 
 #EXTINF:-1 tvg-id="AlJazeera.qa" tvg-name="Al Jazeera" group-title="News" tvg-language="eng" tvg-quality="1080p",Al Jazeera
 https://live-hls-web-aje-fa.thehlive.com/AJE/index.m3u8
-
-#EXTINF:-1 tvg-id="AlJazeera.qa" tvg-name="Al Jazeera" group-title="News" tvg-language="eng" tvg-quality="1080p",Al Jazeera
-https://live-hls-web-aje-gcp.thehlive.com/AJE/04.m3u8
 
 #EXTINF:-1 tvg-id="AlJazeera.qa" tvg-name="Al Jazeera" group-title="News" tvg-language="eng" tvg-quality="720p",Al Jazeera
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/al_jazeera_english/live.livx/playlist.m3u8
@@ -487,17 +493,11 @@ https://jmp2.uk/plu-60cb6df2b2ad610008cd5bea.m3u8
 #EXTINF:-1 tvg-id="CBSNewsSacramento.us" tvg-name="CBS News Sacramento" group-title="News" tvg-language="eng" tvg-quality="720p",CBS News Sacramento
 https://lineup.cbsivideo.com/playout/c1ed69db-6b71-4581-a937-a70ab4089f8a/index.m3u8
 
-#EXTINF:-1 tvg-id="CGTN.cn" tvg-name="CGTN" group-title="News" tvg-language="eng;zho" tvg-quality="576p",CGTN
-http://223.110.245.149/ott.js.chinamobile.com/PLTV/3/224/3221225917/index.m3u8
-
 #EXTINF:-1 tvg-id="CGTN.cn" tvg-name="CGTN" group-title="News" tvg-language="eng;zho" tvg-quality="720p",CGTN
 https://0472.org/hls/cgtn.m3u8
 
 #EXTINF:-1 tvg-id="CGTN.cn" tvg-name="CGTN" group-title="News" tvg-language="eng;zho" tvg-quality="1080p",CGTN
 https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
-
-#EXTINF:-1 tvg-id="CGTN.cn" tvg-name="CGTN" group-title="News" tvg-language="eng;zho" tvg-quality="720p",CGTN
-https://dai.google.com/linear/hls/event/r4sa-f6GSN2XIvzKv5jVng/master.m3u8
 
 #EXTINF:-1 tvg-id="CGTN.cn" tvg-name="CGTN" group-title="News" tvg-language="eng;zho" tvg-quality="576i",CGTN
 https://dash4.antik.sk/live/test_cgtn/playlist.m3u8
@@ -510,9 +510,6 @@ https://h5cul1yar48um3t.wcetv.com/hls/cgtn.m3u8
 
 #EXTINF:-1 tvg-id="CGTN.cn" tvg-name="CGTN" group-title="News" tvg-language="eng;zho" tvg-quality="1080p",CGTN
 https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8
-
-#EXTINF:-1 tvg-id="CGTN.cn" tvg-name="CGTN" group-title="News" tvg-language="eng;zho" tvg-quality="576p",CGTN
-https://news.cgtn.com/resource/live/english/cgtn-news.m3u8
 
 #EXTINF:-1 tvg-id="Channel8.iq" tvg-name="Channel8" group-title="News" tvg-language="ara;eng;kur" tvg-quality="720p",Channel8
 https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8
@@ -600,6 +597,9 @@ https://n18syndication.akamaized.net/bpk-tv/CNN_News18_NW18_MOB/output01/master.
 
 #EXTINF:-1 tvg-id="CNNOriginals.us" tvg-name="CNN Originals" group-title="News" tvg-language="eng" tvg-quality="1080p",CNN Originals
 https://amg01918-cnnus-amg01918c2-vizio-us-9192.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnoriginals-vizious/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CNNj.jp" tvg-name="CNNj" group-title="News" tvg-language="eng" tvg-quality="1080p",CNNj
+http://103.255.250.188:5002/cs16.m3u8?channel=zhongying&gid=cs16&token=guoziyun
 
 #EXTINF:-1 tvg-id="CP24.ca" tvg-name="CP24" group-title="News" tvg-language="eng" tvg-quality="576p",CP24
 https://tvsen6.aynaott.com/cp24/index.m3u8
@@ -1075,9 +1075,6 @@ https://jmp2.uk/plu-55b179af994403942f3061d6.m3u8
 
 #EXTINF:-1 tvg-id="Newsmax2.us" tvg-name="Newsmax 2" group-title="News" tvg-language="eng" tvg-quality="720p",Newsmax 2
 https://newsmax-klowdtv.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Newsmax2.us" tvg-name="Newsmax 2" group-title="News" tvg-language="eng" tvg-quality="1080p",Newsmax 2
-https://newsmax-samsungus.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Newsmax2.us" tvg-name="Newsmax 2" group-title="News" tvg-language="eng" tvg-quality="1080p",Newsmax 2
 https://newsmax-vizio.amagi.tv/playlist.m3u8

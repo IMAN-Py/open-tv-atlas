@@ -1,7 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="ColorsRishtey.in" tvg-name="Colors Rishtey" group-title="General" tvg-language="hin" tvg-quality="576p",Colors Rishtey
-http://163.61.226.31:9981/stream/channelid/297962113?profile=pass
-
 #EXTINF:-1 tvg-id="ColorsRishteyAmericas.in" tvg-name="Colors Rishtey Americas" group-title="General" tvg-language="hin" tvg-quality="396p",Colors Rishtey Americas
 https://manatv.akamaized.net/090823/smil:ristheyamerica.smil/playlist.m3u8
 
@@ -109,10 +106,6 @@ https://mumbai-edge.smartplaytv.in/ddmadhyapradesh/index.m3u8
 
 #EXTINF:-1 tvg-id="DDManipur.in" tvg-name="DD Manipur" group-title="General" tvg-language="hin" tvg-quality="504p",DD Manipur
 https://d2lk5u59tns74c.cloudfront.net/out/v1/8b75afc6576f450e8f554b6c877681d2/index.m3u8
-
-#EXTINF:-1 tvg-id="DDManipur.in" tvg-name="DD Manipur" group-title="General" tvg-language="hin" tvg-quality="576p",DD Manipur
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://fta.ektv.in/live/671/master.m3u8
 
 #EXTINF:-1 tvg-id="DDRajasthan.in" tvg-name="DD Rajasthan" group-title="General" tvg-language="hin" tvg-quality="720p",DD Rajasthan
 https://cdn.pishow.tv/ott/live/34/master.m3u8

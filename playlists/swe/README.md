@@ -4,7 +4,7 @@
 
 Find free Swedish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**96 channels · 97 stream entries**
+**95 channels · 96 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/swe/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 97 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/all.m3u` |
-| HD | 94 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/hd.m3u` |
+| All channels | 96 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/all.m3u` |
+| HD | 93 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/hd.m3u` |
 | SD / unknown | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/sd.m3u` |
 
 <a id="categories"></a>
@@ -35,7 +35,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Animation | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/animation.m3u` |
 | Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/auto.m3u` |
 | Classic | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/classic.m3u` |
-| Comedy | 17 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/comedy.m3u` |
+| Comedy | 16 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/comedy.m3u` |
 | Cooking | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/cooking.m3u` |
 | Education | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/education.m3u` |
 | General | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/general.m3u` |
@@ -69,7 +69,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Caroline in the City | CarolineintheCity.se | 720p | 1 |
 | Chappelle&#x27;s Show | ChappellesShow.se | 720p | 1 |
 | Comedy Central | ComedyCentral.se | 720p | 1 |
-| Crazy Ex-Girlfriend | CrazyExGirlfriend.se | 720p | 1 |
 | Dallas Cowboys Cheerleaders | DallasCowboysCheerleaders.se | 720p | 1 |
 | Dating Naked UK | DatingNakedUK.se | 720p | 1 |
 | Di TV | DiTV.se | 1080p | 1 |

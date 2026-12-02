@@ -4,7 +4,7 @@
 
 Find free Albanian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**45 channels · 54 stream entries**
+**45 channels · 55 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/sqi/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 54 | `https://iman-py.github.io/open-tv-atlas/playlists/sqi/all.m3u` |
-| HD | 37 | `https://iman-py.github.io/open-tv-atlas/playlists/sqi/hd.m3u` |
+| All channels | 55 | `https://iman-py.github.io/open-tv-atlas/playlists/sqi/all.m3u` |
+| HD | 38 | `https://iman-py.github.io/open-tv-atlas/playlists/sqi/hd.m3u` |
 | SD / unknown | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/sqi/sd.m3u` |
 
 <a id="categories"></a>
@@ -27,7 +27,7 @@ Each list combines this language with a source category. Counts are stream entri
 | --- | ---: | ---: | --- |
 | Sports | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/sqi/sports.m3u` |
 | Movies | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/sqi/movies.m3u` |
-| News | 11 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/sqi/news.m3u` |
+| News | 11 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/sqi/news.m3u` |
 | Music | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/sqi/music.m3u` |
 | Kids | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/sqi/kids.m3u` |
 | Entertainment | 2 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/sqi/entertainment.m3u` |
@@ -42,7 +42,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 
 | Channel | Channel ID | Reported quality | Streams |
 | --- | --- | --- | ---: |
-| A2 CNN | A2CNN.al | 576i | 1 |
+| A2 CNN | A2CNN.al | 1080p, 576i | 2 |
 | Alb UK TV | AlbUKTV.uk | 1080p | 1 |
 | AlbKanale Music TV | AlbKanaleMusicTV.al | 1080p | 2 |
 | Alpo TV | AlpoTV.al | 576i | 1 |

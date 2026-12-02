@@ -4,7 +4,7 @@
 
 Find free Armenian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**15 channels · 17 stream entries**
+**15 channels · 18 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/hye/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/hye/all.m3u` |
-| HD | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/hye/hd.m3u` |
+| All channels | 18 | `https://iman-py.github.io/open-tv-atlas/playlists/hye/all.m3u` |
+| HD | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/hye/hd.m3u` |
 | SD / unknown | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/hye/sd.m3u` |
 
 <a id="categories"></a>
@@ -29,7 +29,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/hye/movies.m3u` |
 | News | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/hye/news.m3u` |
 | Culture | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/hye/culture.m3u` |
-| General | 8 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/hye/general.m3u` |
+| General | 8 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/hye/general.m3u` |
 
 ## Included channels
 
@@ -51,4 +51,4 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Luys TV | LuysTV.tr | 1080p | 1 |
 | OTV | OTV.lb | 1080p | 1 |
 | Shant TV | ShantTV.am | 1080p | 1 |
-| Yerkir Media | YerkirMedia.am | 1080p | 1 |
+| Yerkir Media | YerkirMedia.am | 1080p | 2 |

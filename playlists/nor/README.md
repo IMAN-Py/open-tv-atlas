@@ -4,7 +4,7 @@
 
 Find free Norwegian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**82 channels · 93 stream entries**
+**81 channels · 92 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/nor/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 93 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/all.m3u` |
-| HD | 93 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/hd.m3u` |
+| All channels | 92 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/all.m3u` |
+| HD | 92 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/hd.m3u` |
 | SD / unknown | 0 | No matching streams |
 
 <a id="categories"></a>
@@ -34,7 +34,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Animation | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/animation.m3u` |
 | Auto | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/auto.m3u` |
 | Classic | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/classic.m3u` |
-| Comedy | 15 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/comedy.m3u` |
+| Comedy | 14 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/comedy.m3u` |
 | Cooking | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/cooking.m3u` |
 | General | 7 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/general.m3u` |
 | Lifestyle | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/lifestyle.m3u` |
@@ -62,7 +62,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Caroline in the City | CarolineintheCity.se | 720p | 1 |
 | Chappelle&#x27;s Show | ChappellesShow.se | 720p | 1 |
 | Charterfeber | Charterfeber.se | 720p | 1 |
-| Crazy Ex-Girlfriend | CrazyExGirlfriend.se | 720p | 1 |
 | Dallas Cowboys Cheerleaders | DallasCowboysCheerleaders.se | 720p | 1 |
 | Dating Naked UK | DatingNakedUK.se | 720p | 1 |
 | Eventyrlig Oppussing | EventyrligOppussing.se | 720p | 1 |

@@ -4,7 +4,7 @@
 
 Find free Italian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**343 channels · 434 stream entries**
+**336 channels · 428 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/ita/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 434 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/all.m3u` |
-| HD | 293 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/hd.m3u` |
+| All channels | 428 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/all.m3u` |
+| HD | 287 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/hd.m3u` |
 | SD / unknown | 141 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/sd.m3u` |
 
 <a id="categories"></a>
@@ -26,11 +26,11 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 20 | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/sports.m3u` |
-| Movies | 32 | 33 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/movies.m3u` |
+| Movies | 24 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/movies.m3u` |
 | News | 17 | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/news.m3u` |
 | Music | 24 | 29 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/music.m3u` |
 | Kids | 17 | 20 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/kids.m3u` |
-| Documentary | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/documentary.m3u` |
+| Documentary | 7 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/documentary.m3u` |
 | Series | 9 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/series.m3u` |
 | Entertainment | 17 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/entertainment.m3u` |
 | Animation | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/animation.m3u` |
@@ -41,7 +41,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Cooking | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/cooking.m3u` |
 | Culture | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/culture.m3u` |
 | Education | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/education.m3u` |
-| Family | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/family.m3u` |
+| Family | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/family.m3u` |
 | General | 75 | 90 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/general.m3u` |
 | Legislative | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/legislative.m3u` |
 | Lifestyle | 8 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/lifestyle.m3u` |
@@ -204,7 +204,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Pluto TV Cucina | PlutoTVCucina.de | 720p | 1 |
 | Pluto TV Documentari | PlutoTVDocumentari.de | 720p | 1 |
 | Pluto TV Film | PlutoTVFilm.de | 720p | 1 |
-| Pluto TV Film Ancora Piu Romantici | PlutoTVFilmAncoraPiuRomantici.de | 720p | 1 |
 | Pluto TV Film Azione | PlutoTVFilmAzione.de | 720p | 1 |
 | Pluto TV Film Commedia | PlutoTVFilmCommedia.de | 720p | 1 |
 | Pluto TV Film Romantici | PlutoTVFilmRomantici.de | 720p | 1 |
@@ -213,8 +212,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Pluto TV Legami Letali | PlutoTVLegamiLetali.de | 720p | 1 |
 | Pluto TV Natura | PlutoTVNatura.de | 720p | 1 |
 | Pluto TV Notti di Passione | PlutoTVNottidiPassione.de | 720p | 1 |
-| Pluto TV Notti di Sangue | PlutoTVNottidiSangue.de | 720p | 1 |
-| Pluto TV Notti di Terrore | PlutoTVNottidiTerrore.de | 720p | 1 |
 | Pluto TV Real Life | PlutoTVRealLife.de | 720p | 1 |
 | Pluto TV Scherzi e risate | PlutoTVScherzierisate.de | 720p | 1 |
 | Pluto TV Serie | PlutoTVSerie.de | 720p | 1 |
@@ -265,11 +262,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Rai Storia | RaiStoria.it | 1080p, 576p | 3 |
 | Rai World Premium | RaiWorldPremium.it | 1080p | 1 |
 | Rai Yoyo | RaiYoyo.it | 576i | 1 |
-| Rakuten TV Action Movies | RakutenTVActionMovies.es | 1080p | 1 |
-| Rakuten TV Comedy Movies | RakutenTVComedyMovies.es | 1080p | 1 |
-| Rakuten TV Drama Movies | RakutenTVDramaMovies.es | 1080p | 1 |
-| Rakuten TV Family Movies | RakutenTVFamilyMovies.es | 1080p | 1 |
-| Rakuten TV Top Movies | RakutenTVTopMovies.es | 1080p | 1 |
 | RDS Social TV | RDSSocialTV.it | 720p | 1 |
 | Real Time | RealTime.it | 1080p, 720p | 2 |
 | ReggioTV | ReggioTV.it | 480p | 1 |
@@ -399,3 +391,4 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Videolina Sardegna | VideolinaSardegna.it | 404p | 1 |
 | Visual Radio | VisualRadio.it | 576p | 1 |
 | Wedding TV | WeddingTV.it | 576i | 1 |
+| wedotv Big Stories | wedotvBigStories.ch | 1080p, 720p | 2 |

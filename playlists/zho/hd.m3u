@@ -183,9 +183,6 @@ http://23.237.10.66:16372
 #EXTINF:-1 tvg-id="DaAi1.tw" tvg-name="DaAi 1" group-title="General" tvg-language="zho" tvg-quality="720p",DaAi 1
 https://pulltv1.wanfudaluye.com/live/tv1.m3u8
 
-#EXTINF:-1 tvg-id="DaAi2.tw" tvg-name="DaAi 2" group-title="General" tvg-language="zho" tvg-quality="1080p",DaAi 2
-http://nmk.ioapk.com:5050/4gtv-live106/index.m3u8
-
 #EXTINF:-1 tvg-id="DaAi2.tw" tvg-name="DaAi 2" group-title="General" tvg-language="zho" tvg-quality="720p",DaAi 2
 https://pulltv2.wanfudaluye.com/live/tv2.m3u8
 
@@ -349,9 +346,6 @@ https://vizioaaaa-blueantmedia-usa-vizio-pghll.amagi.tv/playlist/vizioAAAA-bluea
 #EXTINF:-1 tvg-id="LuxeTV.lu" tvg-name="Luxe TV" group-title="Lifestyle" tvg-language="eng;fra;rus;zho" tvg-quality="1080p",Luxe TV
 http://103.154.3.101:5001/live/1736.m3u8
 
-#EXTINF:-1 tvg-id="LuxeTV.lu" tvg-name="Luxe TV" group-title="Lifestyle" tvg-language="eng;fra;rus;zho" tvg-quality="1080p",Luxe TV
-http://nmk.ioapk.com:5050/4gtv-live121/index.m3u8
-
 #EXTINF:-1 tvg-id="MeiAhMovieChannel.hk" tvg-name="Mei Ah Movie Channel" group-title="Movies" tvg-language="zho" tvg-quality="1080p",Mei Ah Movie Channel
 http://103.172.187.30:12000/stream/mytv/null-10/master.m3u8
 
@@ -363,9 +357,6 @@ http://103.172.187.30:12000/stream/mytv/null-9/master.m3u8
 
 #EXTINF:-1 tvg-id="meWATCHLIVE1.sg" tvg-name="meWATCH LIVE 1" group-title="Entertainment" tvg-language="eng;mal;zho" tvg-quality="1080p",meWATCH LIVE 1
 https://tglmp04.akamaized.net/out/v1/898b1cbac7c747e3b1f3deb460e9b67e/manifest.mpd
-
-#EXTINF:-1 tvg-id="MOMOTV.tw" tvg-name="MOMO TV" group-title="Shop" tvg-language="zho" tvg-quality="1080p",MOMO TV
-http://nmk.ioapk.com:5050/4gtv-live107/index.m3u8
 
 #EXTINF:-1 tvg-id="NeiMonggolTV.cn" tvg-name="Nei Monggol TV" group-title="Uncategorized" tvg-language="mon;zho" tvg-quality="1080i",Nei Monggol TV
 http://play1-qk.nmtv.cn/live/1769652018126032.m3u8

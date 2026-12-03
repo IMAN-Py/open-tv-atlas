@@ -1,10 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="Acasa.ro" tvg-name="Acasa" group-title="Entertainment" tvg-language="ron" tvg-quality="1080p",Acasa
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-pro2/live_fullhd?offsetSeconds=0
-
-#EXTINF:-1 tvg-id="AcasaGold.ro" tvg-name="Acasa Gold" group-title="Entertainment" tvg-language="ron" tvg-quality="1080p",Acasa Gold
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-progold/live_fullhd?offsetSeconds=0
-
 #EXTINF:-1 tvg-id="AntenaStars.ro" tvg-name="Antena Stars" group-title="Entertainment" tvg-language="ron" tvg-quality="1080i",Antena Stars
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi10/live2_aws4_sdi10_5000k.m3u8
 

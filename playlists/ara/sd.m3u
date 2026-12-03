@@ -114,6 +114,9 @@ https://live.creacast.com/cna/smil:cna.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="CNA.dz" tvg-name="CNA" group-title="Religious" tvg-language="ara;fra" tvg-quality="360p",CNA
 https://live.creacast.com/cna/stream/playlist.m3u8
 
+#EXTINF:-1 tvg-id="DisneyChannelEMEA.uk" tvg-name="Disney Channel EMEA" group-title="Kids" tvg-language="ara;ell;eng" tvg-quality="576p",Disney Channel EMEA
+http://5.57.74.130/Disney/index.m3u8
+
 #EXTINF:-1 tvg-id="ElRadio9090FM.eg" tvg-name="El Radio 9090 FM" group-title="Music" tvg-language="ara" tvg-quality="480p",El Radio 9090 FM
 https://9090video.mobtada.com/hls/stream.m3u8
 

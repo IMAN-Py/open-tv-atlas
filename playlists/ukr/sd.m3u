@@ -11,6 +11,10 @@ http://195.54.52.40/test/index.m3u8
 #EXTINF:-1 tvg-id="Avers.ua" tvg-name="Avers" group-title="General" tvg-language="ukr" tvg-quality="480p",Avers
 https://avers.pp.ua/hls/efir.m3u8
 
+#EXTINF:-1 tvg-id="AvtoradioUkraine.ua" tvg-name="Avtoradio Ukraine" group-title="Auto" tvg-language="ukr" tvg-quality="576i",Avtoradio Ukraine
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://138.201.201.47//playlist.php?id=avtoradio_fm
+
 #EXTINF:-1 tvg-id="BelsatTV.pl" tvg-name="Belsat TV" group-title="General" tvg-language="bel;rus;ukr" tvg-quality="576i",Belsat TV
 http://78.62.9.23:55555/Belsat
 
@@ -28,29 +32,6 @@ https://ext.cdn.nashnet.tv/228.0.0.138/index.m3u8
 
 #EXTINF:-1 tvg-id="ChPinfo.ua" tvg-name="ChP info" group-title="News" tvg-language="ukr" tvg-quality="576p",ChP info
 http://edge3.iptv.macc.com.ua/life/magnolia_3/index.m3u8
-
-#EXTINF:-1 tvg-id="CinePlus.ua" tvg-name="Cine+" group-title="Movies" tvg-language="ukr" tvg-quality="576i",Cine+
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://live.tvstitch.com/
-http://777905.live.tvstitch.com/playlist.m3u8?master=567&source=aHR0cDovLzE3Ni4xMjIuMTAzLjUxOjcwMDAvY2gzMy90cmFja3MtdjJhMS9tb25vLm0zdTg/bGl2ZT0xJmlwPTE3OC4xMzYuNDIuMjIwJmlkPTk0ODg2NSZzZWNyZXQ9bjF1N3VpMDYmc3NsPTEmMjF5bz0wJmU9MTc5MDc1MjM2MiZzdD12bmp2elZKY2JtUndKMkFzY1l0UWpR
-
-#EXTINF:-1 tvg-id="CinePlusHit.ua" tvg-name="Cine+ Hit" group-title="Movies" tvg-language="ukr" tvg-quality="576i",Cine+ Hit
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://live.tvstitch.com/
-http://777905.live.tvstitch.com/playlist.m3u8?master=539&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDAvdHJhY2tzLXYyYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTI3NDUmc3Q9cVZaQ3Vpd2l3UzEwLW1tMzEwMktDZw==
-
-#EXTINF:-1 tvg-id="CinePlusKids.ua" tvg-name="Cine+ Kids" group-title="Kids" tvg-language="ukr" tvg-quality="576i",Cine+ Kids
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://live.tvstitch.com/
-http://777905.live.tvstitch.com/playlist.m3u8?master=540&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNzUvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTI5MDYmc3Q9TUtpMWlxbmN6NGFDdjRrdmN0TkVtUQ==
-
-#EXTINF:-1 tvg-id="CinePlusKids.ua" tvg-name="Cine+ Kids" group-title="Kids" tvg-language="ukr" tvg-quality="576p",Cine+ Kids
-http://dtv.vol.net.ua/Cine_plus_Kids_HD/index.m3u8
-
-#EXTINF:-1 tvg-id="CinePlusLegend.ua" tvg-name="Cine+ Legend" group-title="Movies" tvg-language="ukr" tvg-quality="576i",Cine+ Legend
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://live.tvstitch.com/
-http://777905.live.tvstitch.com/playlist.m3u8?master=568&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoMzQvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTI2Mzgmc3Q9RHdRc3AyN2l6V3J1dllqUEZ5aS1yUQ==
 
 #EXTINF:-1 tvg-id="CTVDlaCiebieTV.ee" tvg-name="CTV Dla Ciebie TV" group-title="Series" tvg-language="pol;ukr" tvg-quality="576i",CTV Dla Ciebie TV
 http://90.183.52.46:4000/play/a065/index.m3u8
@@ -162,6 +143,7 @@ https://hls.xtvmedia.pp.ua:8443/hls/trk1tv.m3u8
 http://91.194.79.46:8081/stream2/channel2/playlist.m3u8
 
 #EXTINF:-1 tvg-id="PravdaTUTLviv.ua" tvg-name="PravdaTUT Lviv" group-title="Uncategorized" tvg-language="ukr" tvg-quality="576i",PravdaTUT Lviv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://138.201.201.47//playlist.php?id=pravda_lviv
 
 #EXTINF:-1 tvg-id="Prokino.ua" tvg-name="Prokino" group-title="Movies" tvg-language="ukr" tvg-quality="360p",Prokino
@@ -176,11 +158,6 @@ http://85.238.112.40:8810/hls_sec/online/list-renome.m3u8
 #EXTINF:-1 tvg-id="Sonce.ua" tvg-name="Sonce" group-title="Entertainment" tvg-language="ukr" tvg-quality="576i",Sonce
 #EXTVLCOPT:http-user-agent=curl/8.16.0
 https://ext.cdn.nashnet.tv/228.0.0.165/index.m3u8
-
-#EXTINF:-1 tvg-id="SoncePlus.ua" tvg-name="Sonce+" group-title="Entertainment" tvg-language="ukr" tvg-quality="576i",Sonce+
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://live.tvstitch.com/
-http://777905.live.tvstitch.com/playlist.m3u8?master=1103&source=aHR0cDovLzE3Ni4xMjIuMTI1LjIzOjcwMDAvY2g0My90cmFja3MtdjFhMS9tb25vLm0zdTg/bGl2ZT0xJmlwPTU3LjEyOC4yMzYuMjIzJmlkPTk0ODg2NSZzZWNyZXQ9bjF1N3VpMDYmc3NsPTEmMjF5bz0wJmU9MTc5MDc1NTE0NiZzdD02SC1HSlEtemw4X1NCQjMzRjVLTUpn
 
 #EXTINF:-1 tvg-id="Sport1.ua" tvg-name="Sport 1" group-title="Sports" tvg-language="ukr" tvg-quality="576p",Sport 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
@@ -227,26 +204,14 @@ http://rtsp.cdn.ua/tva.ua_live/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="TVA.ua" tvg-name="TVA" group-title="Uncategorized" tvg-language="ukr" tvg-quality="576p",TVA
 https://rtsp.cdn.ua/tva.ua_live/_definst_/livestream/playlist.m3u8
 
+#EXTINF:-1 tvg-id="UTravel.ua" tvg-name="U Travel" group-title="Travel" tvg-language="ukr" tvg-quality="576i",U Travel
+http://194.213.121.1:4321/udp/228.0.0.42:1234
+
 #EXTINF:-1 tvg-id="UPLTV.ua" tvg-name="UPL.TV" group-title="Sports" tvg-language="ukr" tvg-quality="576i",UPL.TV
 http://dtv.vol.net.ua/UPL-TV/index.m3u8
 
-#EXTINF:-1 tvg-id="ViasatExplore.ua" tvg-name="Viasat Explore" group-title="Uncategorized" tvg-language="ukr" tvg-quality="576i",Viasat Explore
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://live.tvstitch.com/
-http://777905.live.tvstitch.com/playlist.m3u8?master=79&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoODUvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTMyOTgmc3Q9eWVMNVRuX0tiUlAwVWd0UjctYTBMZw==
-
 #EXTINF:-1 tvg-id="ViasatExplore.ua" tvg-name="Viasat Explore" group-title="Uncategorized" tvg-language="ukr" tvg-quality="576p",Viasat Explore
 http://dtv.vol.net.ua/Viasat-Explore/index.m3u8
-
-#EXTINF:-1 tvg-id="ViasatHistory.ua" tvg-name="Viasat History" group-title="Documentary" tvg-language="ukr" tvg-quality="576i",Viasat History
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://live.tvstitch.com/
-http://777905.live.tvstitch.com/playlist.m3u8?master=78&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoODYvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTM0ODYmc3Q9MVprUlhpb2xfODRPc2RMR2R0VDNzQQ==
-
-#EXTINF:-1 tvg-id="ViasatNature.ua" tvg-name="Viasat Nature" group-title="Uncategorized" tvg-language="ukr" tvg-quality="576i",Viasat Nature
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://live.tvstitch.com/
-http://777905.live.tvstitch.com/playlist.m3u8?master=77&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoODQvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTMxMTAmc3Q9dTZrbUNadl9LWlpqMllkWVJRbDVBdw==
 
 #EXTINF:-1 tvg-id="ZaTV.ru" tvg-name="Za! TV" group-title="General" tvg-language="rus;ukr" tvg-quality="576p",Za! TV
 https://streaming.televizor-24-tochka.ru/live/25.m3u8

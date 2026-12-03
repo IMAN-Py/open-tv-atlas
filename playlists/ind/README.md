@@ -4,7 +4,7 @@
 
 Find free Indonesian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**133 channels · 208 stream entries**
+**131 channels · 202 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/ind/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 208 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/all.m3u` |
-| HD | 138 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/hd.m3u` |
+| All channels | 202 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/all.m3u` |
+| HD | 132 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/hd.m3u` |
 | SD / unknown | 70 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/sd.m3u` |
 
 <a id="categories"></a>
@@ -27,16 +27,16 @@ Each list combines this language with a source category. Counts are stream entri
 | --- | ---: | ---: | --- |
 | Sports | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/sports.m3u` |
 | Movies | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/movies.m3u` |
-| News | 10 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/news.m3u` |
+| News | 10 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/news.m3u` |
 | Music | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/music.m3u` |
-| Kids | 5 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/kids.m3u` |
+| Kids | 5 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/kids.m3u` |
 | Series | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/series.m3u` |
-| Entertainment | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/entertainment.m3u` |
+| Entertainment | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/entertainment.m3u` |
 | Business | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/business.m3u` |
 | Cooking | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/cooking.m3u` |
 | Culture | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/culture.m3u` |
 | Education | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/education.m3u` |
-| General | 41 | 86 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/general.m3u` |
+| General | 40 | 85 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/general.m3u` |
 | Interactive | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/interactive.m3u` |
 | Legislative | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/legislative.m3u` |
 | Lifestyle | 4 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/lifestyle.m3u` |
@@ -50,7 +50,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | --- | --- | --- | ---: |
 | AFBTV Kupang | AFBTVKupang.id | 1080p | 1 |
 | Ahsan TV | AhsanTV.id | 576i | 1 |
-| Ajwa TV | AjwaTV.id | 1080p | 1 |
 | AKTV | AKTV.id | 1080p | 1 |
 | Al Wafa Tarim | AlWafaTarim.id | 720p | 1 |
 | Al-Bahjah TV | AlBahjahTV.id | 1080p | 1 |
@@ -72,7 +71,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Biznet Kids | BiznetKids.id | 1080p | 1 |
 | Biznet Lifestyle | BiznetLifestyle.id | 1080p | 1 |
 | BMS TV | BMSTV.id | 720p | 1 |
-| BN Channel | BNChannel.id | 1080p, 576i, 720p | 3 |
+| BN Channel | BNChannel.id | 576i, 720p | 2 |
 | BRTV | BRTV.id | 720p | 1 |
 | BTV | BTV.id | 1080p, 576i | 3 |
 | Bungo TV | BungoTV.id | 480p | 1 |
@@ -115,14 +114,13 @@ Availability is not verified. Use your browser’s Find command to search this t
 | KIX | KIX.hk | 1080p | 1 |
 | Kompas TV | KompasTV.id | 576i | 2 |
 | KTV | KTV.id | 720p | 1 |
-| Lifetime Asia | LifetimeAsia.us | 1080p | 1 |
 | Lingkar TV | LingkarTV.id | 576i | 1 |
 | Madani TV | MadaniTV.id | 720p | 1 |
 | Madu TV | MaduTV.id | 1080p | 1 |
 | Magna Channel | MagnaChannel.id | 1080p, 576i | 3 |
 | Matrix TV Yogyakarta | MatrixTVYogyakarta.id | 720p | 1 |
 | MBG TV | MBGTV.id | 1080p | 1 |
-| MDTV | MDTV.id | 1080p, 720p | 3 |
+| MDTV | MDTV.id | 1080p, 720p | 2 |
 | Metro TV | MetroTV.id | 576i | 1 |
 | MGI TV | MGITV.id | 720p | 1 |
 | MGSTV | MGSTV.id | 360p | 1 |
@@ -163,7 +161,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | STV | STV.id | 720p | 1 |
 | Suara Surabaya Visual Radio | SuaraSurabayaVisualRadio.id | 720p | 1 |
 | Sultra TV | SultraTV.id | 720p | 1 |
-| Surau TV | SurauTV.id | 576i, 720p | 3 |
+| Surau TV | SurauTV.id | 576i, 720p | 2 |
 | TATV | TATV.id | 720p | 1 |
 | Tegar TV Lampung | TegarTVLampung.id | 480p | 2 |
 | Trans TV | TransTV.id | 720p | 1 |
@@ -179,5 +177,5 @@ Availability is not verified. Use your browser’s Find command to search this t
 | U Channel | UChannel.id | 576i | 1 |
 | UGTV | UGTV.id | 720p | 1 |
 | USM TV | USMTV.id | 1080p | 1 |
-| VTV | VTV.id | 1080p, 720p | 3 |
+| VTV | VTV.id | 1080p, 720p | 2 |
 | YOY International | YOYInternational.id | 576p | 1 |

@@ -4,7 +4,7 @@
 
 Find free Chinese live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**220 channels · 378 stream entries**
+**219 channels · 376 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/zho/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 378 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/all.m3u` |
-| HD | 200 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/hd.m3u` |
-| SD / unknown | 178 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/sd.m3u` |
+| All channels | 376 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/all.m3u` |
+| HD | 197 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/hd.m3u` |
+| SD / unknown | 179 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -30,7 +30,7 @@ Each list combines this language with a source category. Counts are stream entri
 | News | 28 | 41 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/news.m3u` |
 | Music | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/music.m3u` |
 | Kids | 9 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/kids.m3u` |
-| Documentary | 8 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/documentary.m3u` |
+| Documentary | 8 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/documentary.m3u` |
 | Entertainment | 10 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/entertainment.m3u` |
 | Animation | 3 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/animation.m3u` |
 | Business | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/business.m3u` |
@@ -38,13 +38,13 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 10 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/culture.m3u` |
 | Education | 9 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/education.m3u` |
 | Family | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/family.m3u` |
-| General | 54 | 93 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/general.m3u` |
+| General | 54 | 92 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/general.m3u` |
 | Legislative | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/legislative.m3u` |
-| Lifestyle | 10 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/lifestyle.m3u` |
+| Lifestyle | 10 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/lifestyle.m3u` |
 | Outdoor | 2 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/outdoor.m3u` |
 | Religious | 13 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/religious.m3u` |
 | Science | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/science.m3u` |
-| Shop | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/shop.m3u` |
+| Shop | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/shop.m3u` |
 | Travel | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/travel.m3u` |
 | Weather | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/weather.m3u` |
 
@@ -122,13 +122,13 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Chuzhou Public Channel | ChuzhouPublicChannel.cn | 400p | 1 |
 | Chuzhou Science &amp; Education Channel | ChuzhouScienceEducationChannel.cn | 400p | 1 |
 | Close-Up China | CloseUpChina.cn | 1080p | 1 |
-| CND Film Discovery Channel | CNDFilmDiscoveryChannel.cn | 576p | 1 |
+| CND Film Discovery Channel | CNDFilmDiscoveryChannel.cn | 576i, 576p | 2 |
 | CND Film Middle School Channel | CNDFilmMiddleSchoolChannel.cn | 576i | 2 |
 | CreaTV Channel 15 | CreaTVChannel15.us | 720p | 1 |
 | CTi Variety | CTiVariety.tw | 720p | 1 |
 | CTS News | CTSNews.tw | 480i | 1 |
 | DaAi 1 | DaAi1.tw | 720p | 1 |
-| DaAi 2 | DaAi2.tw | 1080p, 720p | 2 |
+| DaAi 2 | DaAi2.tw | 720p | 1 |
 | DAAI TV | DAAITV.id | 576i | 2 |
 | DHA | DHA.tr | 720p | 1 |
 | Discovering China | DiscoveringChina.cn | 1080p | 1 |
@@ -199,10 +199,9 @@ Availability is not verified. Use your browser’s Find command to search this t
 | LLBN TV Chinese | LLBNTVChinese.us | 480p | 1 |
 | Lotus TV | LotusTV.mo | 576i, 720p | 2 |
 | Love Nature | LoveNature.ca | 1080p, 720p | 6 |
-| Luxe TV | LuxeTV.lu | 1080p | 2 |
+| Luxe TV | LuxeTV.lu | 1080p | 1 |
 | Mei Ah Movie Channel | MeiAhMovieChannel.hk | 1080p | 3 |
 | meWATCH LIVE 1 | meWATCHLIVE1.sg | 1080p | 1 |
-| MOMO TV | MOMOTV.tw | 1080p | 1 |
 | Nanchang News &amp; Generalist Channel | NanchangNewsGeneralistChannel.cn | 576i | 1 |
 | Nei Monggol TV | NeiMonggolTV.cn | 1080i, 576i, 576p, 960p | 5 |
 | Nei Monggol TV 2 Mongolian Culture Channel | NeiMonggolTV2MongolianCultureChannel.cn | 1080i, 576i | 2 |

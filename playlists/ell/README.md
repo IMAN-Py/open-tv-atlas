@@ -29,10 +29,10 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/movies.m3u` |
 | News | 14 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/news.m3u` |
 | Music | 8 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/music.m3u` |
-| Kids | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/kids.m3u` |
+| Kids | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/kids.m3u` |
 | Entertainment | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/entertainment.m3u` |
 | Animation | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/animation.m3u` |
-| Culture | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/culture.m3u` |
+| Culture | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/culture.m3u` |
 | General | 34 | 37 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/general.m3u` |
 | Legislative | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/legislative.m3u` |
 | Religious | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/religious.m3u` |
@@ -54,7 +54,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Alpha TV | AlphaTV.gr | 1080p | 1 |
 | ANT1 | ANT1.gr | 1080p | 1 |
 | ANT1 Cyprus | ANT1Cyprus.cy | 1080p | 1 |
-| ART | ART.gr | 480p | 1 |
 | Astra TV | AstraTV.gr | 1080p | 1 |
 | Baraza TV | BarazaTV.gr | 1080p | 1 |
 | Baraza TV Deep House | BarazaTVDeepHouse.gr | 720p | 1 |
@@ -67,6 +66,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | City Channel | CityChannel.cy | 720p | 1 |
 | Corfu Channel | CorfuChannel.gr | 720p | 1 |
 | DELTA TV | DELTATV.gr | 720p | 1 |
+| Disney Channel EMEA | DisneyChannelEMEA.uk | 576p | 1 |
 | EbS | EbS.be | 1080p | 1 |
 | EbS+ | EbSPlus.be | 1080p | 1 |
 | Ecclesia TV | EcclesiaTV.gr | 1080p | 1 |

@@ -4,7 +4,7 @@
 
 Find free French live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**464 channels · 619 stream entries**
+**469 channels · 623 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 619 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u` |
-| HD | 424 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/hd.m3u` |
-| SD / unknown | 195 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sd.m3u` |
+| All channels | 623 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u` |
+| HD | 427 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/hd.m3u` |
+| SD / unknown | 196 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -26,13 +26,13 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 14 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sports.m3u` |
-| Movies | 25 | 29 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/movies.m3u` |
+| Movies | 26 | 30 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/movies.m3u` |
 | News | 54 | 85 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/news.m3u` |
-| Music | 42 | 63 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/music.m3u` |
+| Music | 43 | 64 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/music.m3u` |
 | Kids | 23 | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/kids.m3u` |
 | Documentary | 11 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/documentary.m3u` |
 | Series | 24 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/series.m3u` |
-| Entertainment | 40 | 50 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/entertainment.m3u` |
+| Entertainment | 41 | 51 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/entertainment.m3u` |
 | Animation | 8 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/animation.m3u` |
 | Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/auto.m3u` |
 | Business | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/business.m3u` |
@@ -41,10 +41,10 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 16 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/culture.m3u` |
 | Education | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/education.m3u` |
 | Family | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/family.m3u` |
-| General | 107 | 130 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/general.m3u` |
+| General | 109 | 132 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/general.m3u` |
 | Interactive | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/interactive.m3u` |
 | Legislative | 4 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/legislative.m3u` |
-| Lifestyle | 11 | 18 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/lifestyle.m3u` |
+| Lifestyle | 11 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/lifestyle.m3u` |
 | Outdoor | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/outdoor.m3u` |
 | Relax | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/relax.m3u` |
 | Religious | 42 | 44 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/religious.m3u` |
@@ -83,6 +83,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Afro Magic Channel | AfroMagicChannel.ci | 576i | 2 |
 | Afroculture TV | AfrocultureTV.ci | 576i | 1 |
 | Afroturk TV | AfroturkTV.tr | 1080p | 1 |
+| Air Connect TV | AirConnectTV.fr | 576p | 1 |
 | AL24 News | AL24News.dz | 576i | 1 |
 | Alerte a Malibu | AlerteaMalibu.us | 576i | 1 |
 | Alpe d&#x27;Huez TV | AlpedHuezTV.fr | 720p | 1 |
@@ -143,6 +144,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Carac 3 | Carac3.ch | 1080p | 2 |
 | Carac 4 | Carac4.ch | 1080p | 1 |
 | Carac 5 | Carac5.ch | 1080p | 1 |
+| Cavi TV | CaviTV.gn | 1080p | 1 |
 | CGTN French | CGTNFrench.cn | 1080p, 576i | 4 |
 | Chabiba TV | ChabibaTV.sn | 360p | 1 |
 | Champion TV | ChampionTV.ci | 576i | 1 |
@@ -229,11 +231,13 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Fun Vision | FunVision.be | 1080p | 1 |
 | FUSION TV | FUSIONTV.mq | 1080p | 1 |
 | Generations TV | GenerationsTV.fr | 576p | 1 |
+| GMD TV | GMDTV.gn | 1080p | 1 |
 | GMS TV | GMSTV.sn | 1080p | 1 |
 | Golf + | GolfPlus.fr | 1080p | 1 |
 | Gong | Gong.fr | 1080p | 1 |
 | GTV | GTV.gh | 540p | 1 |
 | Guide Love TV | GuideLoveTV.ci | 720p | 1 |
+| Guinee TV1 | GuineeTV1.gn | 1080p | 1 |
 | Gulli | Gulli.fr | 1080p, 720p | 2 |
 | Haiti News Channel | HaitiNewsChannel.ht | 1080p, 720p | 2 |
 | HANDICAP TV | HANDICAPTV.fr | 576i | 1 |
@@ -242,6 +246,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Histoire TV | HistoireTV.fr | 720p | 1 |
 | HMI PROMZ NEWS | HMIPROMZNEWS.us | 720p | 1 |
 | i24NEWS French | i24NEWSFrench.il | 1080p, 720p | 2 |
+| IBM Soul TV | IBMSoulTV.gn | 1080p | 1 |
 | Ici Radio-Canada Tele | IciRadioCanadaTele.ca | 1080p, 480i | 12 |
 | Ici RDI | IciRDI.ca | 720p | 1 |
 | ICONE TV | ICONETV.bj | 1080p, 576i | 2 |
@@ -287,7 +292,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Lollywood HD TV | LollywoodHDTV.cd | 576i | 1 |
 | Louga TV | LougaTV.sn | 480p | 1 |
 | Louis La Brocante | LouisLaBrocante.us | 576i | 1 |
-| Luxe TV | LuxeTV.lu | 1080p | 2 |
+| Luxe TV | LuxeTV.lu | 1080p | 1 |
 | M6 | M6.fr | 1080p | 2 |
 | M6 Music | M6Music.fr | 1080p, 576i | 2 |
 | Madras FM TV | MadrasFMTV.gp | 1080p | 1 |

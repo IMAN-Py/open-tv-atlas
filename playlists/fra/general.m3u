@@ -68,6 +68,9 @@ https://tvlocales-live.freecaster.com/live/95d2e3af-5ab8-45a9-9dc9-f544d006b5d5/
 #EXTINF:-1 tvg-id="CannesLerinsTV.fr" tvg-name="Cannes Lerins TV" group-title="General" tvg-language="fra" tvg-quality="1080p",Cannes Lerins TV
 https://vdo2.pro-fhi.net:3628/live/uppodsfqlive.m3u8
 
+#EXTINF:-1 tvg-id="CaviTV.gn" tvg-name="Cavi TV" group-title="General" tvg-language="fra" tvg-quality="1080p",Cavi TV
+https://broadlio.com/hls/tv/cavi-tv.m3u8
+
 #EXTINF:-1 tvg-id="CNMTV.sn" tvg-name="CNM TV" group-title="General" tvg-language="fra" tvg-quality="720p",CNM TV
 https://stream.sen-gt.com/cnmtv/myStream/playlist.m3u8
 
@@ -122,6 +125,9 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3_nice/live.livx/playlis
 
 #EXTINF:-1 tvg-id="France5.fr" tvg-name="France 5" group-title="General" tvg-language="fra" tvg-quality="1080p",France 5
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_5/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="GMDTV.gn" tvg-name="GMD TV" group-title="General" tvg-language="fra" tvg-quality="1080p",GMD TV
+https://srv1964792.hstgr.cloud/tv/index.m3u8
 
 #EXTINF:-1 tvg-id="GMSTV.sn" tvg-name="GMS TV" group-title="General" tvg-language="fra" tvg-quality="1080p",GMS TV
 https://acasmedia6.acangroup.org/gmstv/gmstv_output/playlist.m3u8

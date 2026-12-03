@@ -818,10 +818,10 @@ https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8
 https://fontvlive.mediacdn.ru/stream/fontv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Formula1AntenaPlay.ro" tvg-name="Formula 1 AntenaPlay" group-title="Sports" tvg-language="eng" tvg-quality="576p",Formula 1 AntenaPlay
-https://stream1.antenaplay.ro/promo/formula-1-qatar-27-2911/chunklist.m3u8
+https://stream1.antenaplay.ro/promo/formula-1-abu-dhabi-04-0612/chunklist.m3u8
 
 #EXTINF:-1 tvg-id="Formula2AntenaPlay.ro" tvg-name="Formula 2 AntenaPlay" group-title="Sports" tvg-language="ron" tvg-quality="576p",Formula 2 AntenaPlay
-https://stream1.antenaplay.ro/promo/formula-2-qatar-27-2911/chunklist.m3u8
+https://stream1.antenaplay.ro/promo/formula-2-abu-dhabi-04-0612/chunklist.m3u8
 
 #EXTINF:-1 tvg-id="FOX.mx" tvg-name="FOX" group-title="Sports" tvg-language="spa" tvg-quality="1080i",FOX
 https://lilac19.pontiscloud.com/live/gt/FOX/index.m3u8
@@ -1308,7 +1308,7 @@ https://pb-we3ltka9xobj6.akamaized.net/master.m3u8
 https://tvsen6.aynaott.com/nfl/index.m3u8
 
 #EXTINF:-1 tvg-id="NHLAntenaPlay.ro" tvg-name="NHL AntenaPlay" group-title="Sports" tvg-language="eng" tvg-quality="576p",NHL AntenaPlay
-https://stream1.antenaplay.ro/promo/nhl-2911/chunklist.m3u8
+https://stream1.antenaplay.ro/promo/nhl-05-0612/chunklist.m3u8
 
 #EXTINF:-1 tvg-id="NHLNetwork.us" tvg-name="NHL Network" group-title="Sports" tvg-language="eng" tvg-quality="1080p",NHL Network
 https://aegis-cloudfront-1.tubi.video/1f4cbb33-cb23-40ab-b54b-2965cc551b32/playlist.m3u8
@@ -1688,9 +1688,6 @@ http://178.33.11.6:8696/live/rtshsport/playlist.m3u8
 #EXTINF:-1 tvg-id="RussianExtreme.ru" tvg-name="Russian Extreme" group-title="Sports" tvg-language="rus" tvg-quality="576p",Russian Extreme
 http://31.148.48.15/Russkiy_Ekstrim/index.m3u8
 
-#EXTINF:-1 tvg-id="RussianExtremeUltra.ru" tvg-name="Russian Extreme Ultra" group-title="Sports" tvg-language="rus" tvg-quality="1440p",Russian Extreme Ultra
-http://46.53.200.153:7777/play/test_krask1/index.m3u8
-
 #EXTINF:-1 tvg-id="SSport2.tr" tvg-name="S Sport 2" group-title="Sports" tvg-language="eng;tur" tvg-quality="576i",S Sport 2
 https://bcovlive-a.akamaihd.net/29c60f23ea4840ba8726925a77fcfd0b/eu-central-1/6415845530001/profile_0/chunklist.m3u8
 
@@ -1737,27 +1734,6 @@ https://skylivetab-new.akamaized.net/hls/live/2038780/sky1/index.m3u8
 #EXTINF:-1 tvg-id="SkyRacing2.au" tvg-name="Sky Racing 2" group-title="Sports" tvg-language="eng" tvg-quality="720p",Sky Racing 2
 https://skylivetab-new.akamaized.net/hls/live/2038781/sky2/index.m3u8
 
-#EXTINF:-1 tvg-id="SkySport1.nz" tvg-name="Sky Sport 1" group-title="Sports" tvg-language="eng" tvg-quality="576i",Sky Sport 1
-http://37.49.224.5/stream/44/index.m3u8
-
-#EXTINF:-1 tvg-id="SkySport2.nz" tvg-name="Sky Sport 2" group-title="Sports" tvg-language="eng" tvg-quality="576i",Sky Sport 2
-http://37.49.224.5/stream/45/index.m3u8
-
-#EXTINF:-1 tvg-id="SkySport3.nz" tvg-name="Sky Sport 3" group-title="Sports" tvg-language="eng" tvg-quality="576i",Sky Sport 3
-http://37.49.224.5/stream/46/index.m3u8
-
-#EXTINF:-1 tvg-id="SkySport4.nz" tvg-name="Sky Sport 4" group-title="Sports" tvg-language="eng" tvg-quality="576i",Sky Sport 4
-http://37.49.224.5/stream/51/index.m3u8
-
-#EXTINF:-1 tvg-id="SkySport7.nz" tvg-name="Sky Sport 7" group-title="Sports" tvg-language="eng" tvg-quality="576i",Sky Sport 7
-http://37.49.224.5/stream/50/index.m3u8
-
-#EXTINF:-1 tvg-id="SkySport8.nz" tvg-name="Sky Sport 8" group-title="Sports" tvg-language="eng" tvg-quality="576i",Sky Sport 8
-http://37.49.224.5/stream/70/index.m3u8
-
-#EXTINF:-1 tvg-id="SkySport9.nz" tvg-name="Sky Sport 9" group-title="Sports" tvg-language="eng" tvg-quality="576i",Sky Sport 9
-http://37.49.224.5/stream/52/index.m3u8
-
 #EXTINF:-1 tvg-id="SkySportF1.de" tvg-name="Sky Sport F1" group-title="Sports" tvg-language="deu" tvg-quality="576i",Sky Sport F1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://94.130.48.67:8042/stream/51/index.m3u8
@@ -1776,9 +1752,6 @@ http://94.130.48.67:8042/stream/53/index.m3u8
 #EXTINF:-1 tvg-id="SkySportNews.de" tvg-name="Sky Sport News" group-title="Sports" tvg-language="deu" tvg-quality="576i",Sky Sport News
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://94.130.48.67:8042/stream/49/index.m3u8
-
-#EXTINF:-1 tvg-id="SkySportSelect.nz" tvg-name="Sky Sport Select" group-title="Sports" tvg-language="eng" tvg-quality="576i",Sky Sport Select
-http://37.49.224.5/stream/53/index.m3u8
 
 #EXTINF:-1 tvg-id="SkySportTennis.de" tvg-name="Sky Sport Tennis" group-title="Sports" tvg-language="deu" tvg-quality="576i",Sky Sport Tennis
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -2185,18 +2158,6 @@ http://205.235.6.29:8000/play/a0xa/index.m3u8
 #EXTINF:-1 tvg-id="TNTSports.cl" tvg-name="TNT Sports" group-title="Sports" tvg-language="spa" tvg-quality="480p",TNT Sports
 http://209.45.101.130:8040/play/a03s/index.m3u8
 
-#EXTINF:-1 tvg-id="TNTSports1.uk" tvg-name="TNT Sports 1" group-title="Sports" tvg-language="eng" tvg-quality="576i",TNT Sports 1
-http://37.49.224.5/stream/1/index.m3u8
-
-#EXTINF:-1 tvg-id="TNTSports2.uk" tvg-name="TNT Sports 2" group-title="Sports" tvg-language="eng" tvg-quality="576i",TNT Sports 2
-http://37.49.224.5/stream/2/index.m3u8
-
-#EXTINF:-1 tvg-id="TNTSports3.uk" tvg-name="TNT Sports 3" group-title="Sports" tvg-language="eng" tvg-quality="576i",TNT Sports 3
-http://37.49.224.5/stream/3/index.m3u8
-
-#EXTINF:-1 tvg-id="TNTSports4.uk" tvg-name="TNT Sports 4" group-title="Sports" tvg-language="eng" tvg-quality="576i",TNT Sports 4
-http://37.49.224.5/stream/4/index.m3u8
-
 #EXTINF:-1 tvg-id="TNTSportsPremium.cl" tvg-name="TNT Sports Premium" group-title="Sports" tvg-language="spa" tvg-quality="1080p",TNT Sports Premium
 http://181.78.79.131:8000/play/a0q9
 
@@ -2334,12 +2295,6 @@ https://ncdn.telewebion.ir/varzesh/live/playlist.m3u8
 http://31.148.5.241/Viasat_Sport/index.m3u8
 
 #EXTINF:-1 tvg-id="vijuPlusSport.ru" tvg-name="viju+ Sport" group-title="Sports" tvg-language="rus" tvg-quality="576p",viju+ Sport
-http://46.53.200.153:7777/play/Viasat_Sport/index.m3u8
-
-#EXTINF:-1 tvg-id="vijuPlusSport.ru" tvg-name="viju+ Sport" group-title="Sports" tvg-language="rus" tvg-quality="1080p",viju+ Sport
-http://46.53.200.153:7777/play/a01l/index.m3u8
-
-#EXTINF:-1 tvg-id="vijuPlusSport.ru" tvg-name="viju+ Sport" group-title="Sports" tvg-language="rus" tvg-quality="576p",viju+ Sport
 http://stream.mcquack.net/333/index.m3u8
 
 #EXTINF:-1 tvg-id="vijuPlusSport.ru" tvg-name="viju+ Sport" group-title="Sports" tvg-language="rus" tvg-quality="576p",viju+ Sport
@@ -2369,14 +2324,8 @@ http://89.45.22.101:8011/play/a001/index.m3u8
 #EXTINF:-1 tvg-id="VoyoEvents.ro" tvg-name="Voyo Events" group-title="Sports" tvg-language="eng;ron" tvg-quality="576i",Voyo Events
 http://89.45.22.101:8011/play/a002/index.m3u8
 
-#EXTINF:-1 tvg-id="VoyoEvents.ro" tvg-name="Voyo Events" group-title="Sports" tvg-language="eng;ron" tvg-quality="576i",Voyo Events
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv-plus5/live_fullhd?offsetSeconds=0
-
 #EXTINF:-1 tvg-id="VoyoSport1.ro" tvg-name="Voyo Sport 1" group-title="Sports" tvg-language="ron" tvg-quality="1080p",Voyo Sport 1
 http://89.45.22.101:8011/play/1/index.m3u8
-
-#EXTINF:-1 tvg-id="VoyoSport1.ro" tvg-name="Voyo Sport 1" group-title="Sports" tvg-language="ron" tvg-quality="1080i",Voyo Sport 1
-https://vip-acasatv.online:25463/lrZuGxAuP3/6782859900/16677.m3u8
 
 #EXTINF:-1 tvg-id="VTV6.vn" tvg-name="VTV6" group-title="Sports" tvg-language="vie" tvg-quality="720p",VTV6
 https://dethich.pw/vtv6/index.m3u8

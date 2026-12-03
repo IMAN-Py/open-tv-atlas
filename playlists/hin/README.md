@@ -4,7 +4,7 @@
 
 Find free Hindi live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**324 channels · 793 stream entries**
+**323 channels · 792 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/hin/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 793 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/all.m3u` |
-| HD | 296 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/hd.m3u` |
+| All channels | 792 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/all.m3u` |
+| HD | 295 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/hd.m3u` |
 | SD / unknown | 497 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/sd.m3u` |
 
 <a id="categories"></a>
@@ -29,10 +29,10 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 30 | 71 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/movies.m3u` |
 | News | 117 | 302 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/news.m3u` |
 | Music | 20 | 55 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/music.m3u` |
-| Kids | 8 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/kids.m3u` |
+| Kids | 7 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/kids.m3u` |
 | Documentary | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/documentary.m3u` |
 | Entertainment | 29 | 68 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/entertainment.m3u` |
-| Animation | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/animation.m3u` |
+| Animation | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/animation.m3u` |
 | Business | 3 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/business.m3u` |
 | Classic | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/classic.m3u` |
 | Comedy | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/comedy.m3u` |
@@ -140,7 +140,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Disha TV | DishaTV.in | 396p | 1 |
 | Diya TV | DiyaTV.us | 1080p | 1 |
 | DNN | DNN.in | 576p | 3 |
-| Doraemon | Doraemon.us | 720p | 1 |
 | E 24 | E24.in | 576p | 2 |
 | Epic Bharat | EpicBharat.in | 1080p, 576p | 3 |
 | Epic Crimes | EpicCrimes.in | 1080p | 1 |

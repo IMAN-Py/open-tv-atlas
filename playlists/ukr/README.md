@@ -4,7 +4,7 @@
 
 Find free Ukrainian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**175 channels · 205 stream entries**
+**169 channels · 197 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/ukr/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 205 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/all.m3u` |
-| HD | 132 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/hd.m3u` |
-| SD / unknown | 73 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/sd.m3u` |
+| All channels | 197 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/all.m3u` |
+| HD | 131 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/hd.m3u` |
+| SD / unknown | 66 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -26,14 +26,14 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 15 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/sports.m3u` |
-| Movies | 13 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/movies.m3u` |
+| Movies | 10 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/movies.m3u` |
 | News | 20 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/news.m3u` |
 | Music | 12 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/music.m3u` |
-| Kids | 8 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/kids.m3u` |
-| Documentary | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/documentary.m3u` |
+| Kids | 7 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/kids.m3u` |
+| Documentary | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/documentary.m3u` |
 | Series | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/series.m3u` |
-| Entertainment | 15 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/entertainment.m3u` |
-| Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/auto.m3u` |
+| Entertainment | 14 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/entertainment.m3u` |
+| Auto | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/auto.m3u` |
 | Business | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/business.m3u` |
 | Culture | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/culture.m3u` |
 | Education | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/education.m3u` |
@@ -44,7 +44,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Religious | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/religious.m3u` |
 | Science | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/science.m3u` |
 | Shop | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/shop.m3u` |
-| Travel | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/travel.m3u` |
+| Travel | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/travel.m3u` |
 
 ## Included channels
 
@@ -69,6 +69,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Army TV | ArmyTV.ua | 1080p, 576p | 2 |
 | ATR | ATR.ua | 1080p, 720p | 2 |
 | Avers | Avers.ua | 480p | 1 |
+| Avtoradio Ukraine | AvtoradioUkraine.ua | 576i | 1 |
 | Balta TV | BaltaTV.ua | 768p | 1 |
 | BamBarBia.TV | BamBarBiaTV.ua | 720p | 1 |
 | Belsat TV | BelsatTV.pl | 576i | 1 |
@@ -84,10 +85,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Chemodan TV | ChemodanTV.ua | 1080p | 1 |
 | Cherniveckiy promin | Cherniveckiypromin.ua | 720p | 1 |
 | ChP info | ChPinfo.ua | 576p | 1 |
-| Cine+ | CinePlus.ua | 576i | 1 |
-| Cine+ Hit | CinePlusHit.ua | 576i | 1 |
-| Cine+ Kids | CinePlusKids.ua | 576i, 576p | 2 |
-| Cine+ Legend | CinePlusLegend.ua | 576i | 1 |
 | Continent E | ContinentE.ua | 1080p | 1 |
 | CTV Dla Ciebie TV | CTVDlaCiebieTV.ee | 576i | 1 |
 | Dacha | Dacha.ua | 1080p | 1 |
@@ -175,7 +172,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Prokino | Prokino.ua | 360p | 1 |
 | PTV | PTV.ua | 720p | 1 |
 | Rada TV | RadaTV.ua | 720p | 1 |
-| RAZ 3 | RAZ3.ua | 720p | 1 |
 | RAZ 3 International | RAZ3International.ua | 576i | 1 |
 | Renome TV | RenomeTV.ua | 576p | 1 |
 | Reporter | Reporter.ua | 720p | 1 |
@@ -188,7 +184,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Simon | Simon.ua | 720p | 1 |
 | SK 1 | SK1.ua | 720p | 2 |
 | Sonce | Sonce.ua | 576i | 1 |
-| Sonce+ | SoncePlus.ua | 576i | 1 |
 | Sport 1 | Sport1.ua | 576p | 1 |
 | Sport 1 Baltic | Sport1Baltic.ua | 1080p | 1 |
 | Sport 2 | Sport2.ua | 1080p | 1 |
@@ -217,12 +212,11 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TV7+ | TV7Plus.ua | 576i | 1 |
 | TVA | TVA.ua | 576p | 4 |
 | Tviy serial | Tviyserial.ua | 1080p | 1 |
+| U Travel | UTravel.ua | 576i | 1 |
 | UA Music | UAMusic.ua | 1080p | 1 |
 | UNIAN Serial | UNIANSerial.ua | 1080p | 1 |
 | UPL.TV | UPLTV.ua | 576i | 1 |
-| Viasat Explore | ViasatExplore.ua | 576i, 576p | 2 |
-| Viasat History | ViasatHistory.ua | 576i | 1 |
-| Viasat Nature | ViasatNature.ua | 576i | 1 |
+| Viasat Explore | ViasatExplore.ua | 576p | 1 |
 | Z | Z.ua | 1080p | 1 |
 | Za! TV | ZaTV.ru | 576p | 1 |
 | Zoom | Zoom.ua | 1080p | 1 |

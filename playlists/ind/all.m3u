@@ -6,9 +6,6 @@ https://afbtv.siar.us/live/afbtv.m3u8
 #EXTINF:-1 tvg-id="AhsanTV.id" tvg-name="Ahsan TV" group-title="Religious" tvg-language="ind" tvg-quality="576i",Ahsan TV
 https://5bf7b725107e5.streamlock.net/ahsantv/ahsantv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="AjwaTV.id" tvg-name="Ajwa TV" group-title="General" tvg-language="ind" tvg-quality="1080p",Ajwa TV
-http://ikitv.sqn.at:8000/play/a00j/index.m3u8
-
 #EXTINF:-1 tvg-id="AKTV.id" tvg-name="AKTV" group-title="General" tvg-language="ind" tvg-quality="1080p",AKTV
 #EXTVLCOPT:http-referrer=https://aktvuhfdigital.tv/Livestream/aktv
 https://akativi.siar.us/live/akativi.m3u8
@@ -88,9 +85,6 @@ https://5bf7b725107e5.streamlock.net/bmstv/bmstv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="BNChannel.id" tvg-name="BN Channel" group-title="News" tvg-language="ind" tvg-quality="576i",BN Channel
 http://175.158.57.130:8888/stream/channelid/1402218159
-
-#EXTINF:-1 tvg-id="BNChannel.id" tvg-name="BN Channel" group-title="News" tvg-language="ind" tvg-quality="1080p",BN Channel
-http://ikitv.sqn.at:8000/play/a01l/index.m3u8
 
 #EXTINF:-1 tvg-id="BNChannel.id" tvg-name="BN Channel" group-title="News" tvg-language="ind" tvg-quality="720p",BN Channel
 #EXTVLCOPT:http-referrer=https://youtv.live/
@@ -295,9 +289,6 @@ https://op-group1-swiftservehd-1.dens.tv/s/s104/index.m3u8
 #EXTVLCOPT:http-referrer=https://youtv.live/
 https://flv.intechmedia.net/live/ch118.m3u8
 
-#EXTINF:-1 tvg-id="LifetimeAsia.us" tvg-name="Lifetime Asia" group-title="Entertainment" tvg-language="eng;ind;tha" tvg-quality="1080p",Lifetime Asia
-http://nmk.ioapk.com:5050/4gtv-live029/index.m3u8
-
 #EXTINF:-1 tvg-id="LingkarTV.id" tvg-name="Lingkar TV" group-title="Music;News;Religious" tvg-language="ind;jav" tvg-quality="576i",Lingkar TV
 https://lingkartv.my.id/hls/lingkartv.m3u8
 
@@ -325,9 +316,6 @@ https://stream.matrixtv.id/hls/0/stream.m3u8
 
 #EXTINF:-1 tvg-id="MBGTV.id" tvg-name="MBG TV" group-title="Legislative" tvg-language="ind" tvg-quality="1080p",MBG TV
 https://stream.convergen.co/mbg_stream/smil:mbStream.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="MDTV.id" tvg-name="MDTV" group-title="Uncategorized" tvg-language="ind" tvg-quality="720p",MDTV
-http://ikitv.sqn.at:8000/play/a044/index.m3u8
 
 #EXTINF:-1 tvg-id="MDTV.id" tvg-name="MDTV" group-title="Uncategorized" tvg-language="ind" tvg-quality="720p",MDTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36
@@ -536,9 +524,6 @@ https://ssfm.siar.us/ssfm/live/playlist.m3u8
 http://122.248.43.242:1935/SULTRATV/_definst_/myStream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SurauTV.id" tvg-name="Surau TV" group-title="Uncategorized" tvg-language="ind" tvg-quality="720p",Surau TV
-http://ikitv.sqn.at:8000/play/a00l/index.m3u8
-
-#EXTINF:-1 tvg-id="SurauTV.id" tvg-name="Surau TV" group-title="Uncategorized" tvg-language="ind" tvg-quality="720p",Surau TV
 #EXTVLCOPT:http-referrer=https://surau.tv/
 https://surau-tv-rtmp-surautv.ltjafv.easypanel.host/hls/surautv.m3u8
 
@@ -710,9 +695,6 @@ https://play.fsa-stream.my.id/hls/siaran.m3u8
 
 #EXTINF:-1 tvg-id="VTV.id" tvg-name="VTV" group-title="Kids" tvg-language="ind" tvg-quality="1080p",VTV
 http://202.150.172.59/VTVHD/index.m3u8
-
-#EXTINF:-1 tvg-id="VTV.id" tvg-name="VTV" group-title="Kids" tvg-language="ind" tvg-quality="1080p",VTV
-http://ikitv.sqn.at:8000/play/a023/index.m3u8
 
 #EXTINF:-1 tvg-id="VTV.id" tvg-name="VTV" group-title="Kids" tvg-language="ind" tvg-quality="720p",VTV
 #EXTVLCOPT:http-referrer=https://youtv.live/

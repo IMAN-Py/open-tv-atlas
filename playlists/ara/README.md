@@ -4,7 +4,7 @@
 
 Find free Arabic live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**352 channels · 472 stream entries**
+**353 channels · 473 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 472 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u` |
+| All channels | 473 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u` |
 | HD | 376 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/hd.m3u` |
-| SD / unknown | 96 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/sd.m3u` |
+| SD / unknown | 97 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -29,7 +29,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 10 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/movies.m3u` |
 | News | 76 | 134 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/news.m3u` |
 | Music | 27 | 29 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/music.m3u` |
-| Kids | 11 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/kids.m3u` |
+| Kids | 12 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/kids.m3u` |
 | Documentary | 6 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/documentary.m3u` |
 | Series | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/series.m3u` |
 | Entertainment | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/entertainment.m3u` |
@@ -183,6 +183,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Coptic TV | CopticTV.eg | 720p | 1 |
 | Dabanga TV | DabangaTV.sd | 1080p | 1 |
 | Dijlah TV | DijlahTV.iq | 1080p | 1 |
+| Disney Channel EMEA | DisneyChannelEMEA.uk | 576p | 1 |
 | Dr Pal TV | DrPalTV.sa | 720p | 1 |
 | Dubai TV International | DubaiTVInternational.ae | 1080p | 1 |
 | DW | DW.de | 1080p | 1 |

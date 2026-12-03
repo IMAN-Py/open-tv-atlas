@@ -23,6 +23,10 @@ http://stream.mcquack.net/78/index.m3u8
 #EXTINF:-1 tvg-id="Avto24.ru" tvg-name="Avto24" group-title="Auto" tvg-language="rus" tvg-quality="576p",Avto24
 https://fs.uplink.kz/avto24/mono.m3u8?token=onlinetv
 
+#EXTINF:-1 tvg-id="AvtoradioUkraine.ua" tvg-name="Avtoradio Ukraine" group-title="Auto" tvg-language="ukr" tvg-quality="576i",Avtoradio Ukraine
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://138.201.201.47//playlist.php?id=avtoradio_fm
+
 #EXTINF:-1 tvg-id="CanalMotor.no" tvg-name="Canal Motor" group-title="Auto" tvg-language="eng;nor" tvg-quality="720p",Canal Motor
 https://digicom.hls.iptvdc.com/canalmotor/index.m3u8
 
@@ -43,9 +47,6 @@ https://cityeden.catcast.tv/content/47515/index.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryTurbo.it" tvg-name="Discovery Turbo" group-title="Auto" tvg-language="ita" tvg-quality="1080p",Discovery Turbo
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8
-
-#EXTINF:-1 tvg-id="DiscoveryTurbo.uk" tvg-name="Discovery Turbo" group-title="Auto" tvg-language="eng" tvg-quality="576i",Discovery Turbo
-http://37.49.224.5/stream/13/index.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryTurbo.us" tvg-name="Discovery Turbo" group-title="Auto" tvg-language="eng" tvg-quality="720p",Discovery Turbo
 http://41.205.93.154/ESPNNEWS/index.m3u8

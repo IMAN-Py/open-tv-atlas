@@ -163,14 +163,8 @@ https://amc-absolutereality-1-us.plex.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Acasa.ro" tvg-name="Acasa" group-title="Entertainment" tvg-language="ron" tvg-quality="576p",Acasa
 http://91.235.165.117:8002/play/a024/index.m3u8
 
-#EXTINF:-1 tvg-id="Acasa.ro" tvg-name="Acasa" group-title="Entertainment" tvg-language="ron" tvg-quality="1080p",Acasa
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-pro2/live_fullhd?offsetSeconds=0
-
 #EXTINF:-1 tvg-id="AcasaGold.ro" tvg-name="Acasa Gold" group-title="Entertainment" tvg-language="ron" tvg-quality="576p",Acasa Gold
 http://91.235.165.117:8002/play/a026/index.m3u8
-
-#EXTINF:-1 tvg-id="AcasaGold.ro" tvg-name="Acasa Gold" group-title="Entertainment" tvg-language="ron" tvg-quality="1080p",Acasa Gold
-http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-progold/live_fullhd?offsetSeconds=0
 
 #EXTINF:-1 tvg-id="AccesDirect.ro" tvg-name="Acces Direct" group-title="Entertainment" tvg-language="ron" tvg-quality="576p",Acces Direct
 https://live77cdn2.antenaplay.ro/live2_fast/ch6/stream.m3u8
@@ -993,9 +987,6 @@ https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/disco/usergenrxl
 #EXTINF:-1 tvg-id="DiscoveryChannel.ru" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="rus" tvg-quality="1080p",Discovery Channel
 http://stream.mcquack.net/177/index.m3u8
 
-#EXTINF:-1 tvg-id="DiscoveryChannel.uk" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="eng" tvg-quality="576i",Discovery Channel
-http://37.49.224.5/stream/11/index.m3u8
-
 #EXTINF:-1 tvg-id="DiscoveryChannel.us" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Discovery Channel
 http://212.5.144.156:8080/discovery/index.m3u8
 
@@ -1544,6 +1535,9 @@ https://cdn.streamhispanatv.net:3126/live/genesistvlive.m3u8
 #EXTINF:-1 tvg-id="GuaroTV.ve" tvg-name="Guaro TV" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",Guaro TV
 https://stream.guarotv.net:3592/hybrid/play.m3u8
 
+#EXTINF:-1 tvg-id="GuineeTV1.gn" tvg-name="Guinee TV1" group-title="Entertainment" tvg-language="fra" tvg-quality="1080p",Guinee TV1
+https://playtv4k.live/live/gtv1/index.m3u8
+
 #EXTINF:-1 tvg-id="HappyChannel.ro" tvg-name="Happy Channel" group-title="Entertainment" tvg-language="ron" tvg-quality="1080i",Happy Channel
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi12/live2_aws4_sdi12_5000k.m3u8
 
@@ -1915,9 +1909,6 @@ http://181.78.8.199:8000/play/a0fs/index.m3u8
 #EXTINF:-1 tvg-id="LaUne.be" tvg-name="La Une" group-title="Entertainment" tvg-language="fra" tvg-quality="1080p",La Une
 http://41.205.93.154/LA-UNE/index.m3u8
 
-#EXTINF:-1 tvg-id="La5.it" tvg-name="La5" group-title="Entertainment" tvg-language="ita" tvg-quality="576i",La5
-https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(ka)/index.m3u8
-
 #EXTINF:-1 tvg-id="LAMIL35TV.ar" tvg-name="LAMIL35 TV" group-title="Animation;Classic;Entertainment" tvg-language="spa" tvg-quality="720p",LAMIL35 TV
 #EXTVLCOPT:http-referrer=https://www.lamil35.com.ar/
 https://vtm2.msinteractiva.com/lamil35/lamil35/playlist.m3u8
@@ -1949,9 +1940,6 @@ http://88.212.7.14/live/lifetv/index.m3u8
 
 #EXTINF:-1 tvg-id="Lifetime.us" tvg-name="Lifetime" group-title="Entertainment" tvg-language="eng" tvg-quality="480i",Lifetime
 https://tvsen7.aynascope.net/lifetime/index.m3u8
-
-#EXTINF:-1 tvg-id="LifetimeAsia.us" tvg-name="Lifetime Asia" group-title="Entertainment" tvg-language="eng;ind;tha" tvg-quality="1080p",Lifetime Asia
-http://nmk.ioapk.com:5050/4gtv-live029/index.m3u8
 
 #EXTINF:-1 tvg-id="LifetimeLatinAmerica.us" tvg-name="Lifetime Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Lifetime Latin America
 http://138.121.15.230:9002/LIFETIME/index.m3u8
@@ -2026,6 +2014,9 @@ https://tvsen5.aynaott.com/maasrangatv/index.m3u8
 
 #EXTINF:-1 tvg-id="MagicPowerRadio.nl" tvg-name="Magic PowerRadio" group-title="Entertainment" tvg-language="nld" tvg-quality="288p",Magic PowerRadio
 https://server-23.stream-server.nl:1936/Magic-PowerRadio/Magic-PowerRadio/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MagicaTv.ec" tvg-name="Magica Tv" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Magica Tv
+https://magicatv.4pu.com/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="MagnavisionTV.uk" tvg-name="Magnavision TV" group-title="Entertainment" tvg-language="mal" tvg-quality="720p",Magnavision TV
 https://manatv.akamaized.net/120723/smil:magnavision.smil/playlist.m3u8
@@ -2288,10 +2279,6 @@ https://udn-streamer1.cdn.3bbtv.com:8443/3bb/live/29/29.mpd
 
 #EXTINF:-1 tvg-id="MoreTVDrama.us" tvg-name="More TV Drama" group-title="Entertainment" tvg-language="eng" tvg-quality="480i",More TV Drama
 https://jmp2.uk/plu-613260e4bdb71c00070d63fa.m3u8
-
-#EXTINF:-1 tvg-id="More4.uk" tvg-name="More4" group-title="Entertainment" tvg-language="eng" tvg-quality="576p",More4
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://82.47.42.44/stream/402/index.m3u8
 
 #EXTINF:-1 tvg-id="MovistarPlus.pe" tvg-name="Movistar Plus" group-title="Entertainment" tvg-language="spa" tvg-quality="576p",Movistar Plus
 http://190.108.91.206:9050/play/a0bb/index.m3u8
@@ -3246,11 +3233,6 @@ https://stream.solmediaeg.com/soltv/soltv.m3u8
 #EXTINF:-1 tvg-id="Sonce.ua" tvg-name="Sonce" group-title="Entertainment" tvg-language="ukr" tvg-quality="576i",Sonce
 #EXTVLCOPT:http-user-agent=curl/8.16.0
 https://ext.cdn.nashnet.tv/228.0.0.165/index.m3u8
-
-#EXTINF:-1 tvg-id="SoncePlus.ua" tvg-name="Sonce+" group-title="Entertainment" tvg-language="ukr" tvg-quality="576i",Sonce+
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://live.tvstitch.com/
-http://777905.live.tvstitch.com/playlist.m3u8?master=1103&source=aHR0cDovLzE3Ni4xMjIuMTI1LjIzOjcwMDAvY2g0My90cmFja3MtdjFhMS9tb25vLm0zdTg/bGl2ZT0xJmlwPTU3LjEyOC4yMzYuMjIzJmlkPTk0ODg2NSZzZWNyZXQ9bjF1N3VpMDYmc3NsPTEmMjF5bz0wJmU9MTc5MDc1NTE0NiZzdD02SC1HSlEtemw4X1NCQjMzRjVLTUpn
 
 #EXTINF:-1 tvg-id="SonyAath.in" tvg-name="Sony Aath" group-title="Entertainment" tvg-language="ben" tvg-quality="576p",Sony Aath
 http://103.165.93.31:8095/sonyAath/index.m3u8

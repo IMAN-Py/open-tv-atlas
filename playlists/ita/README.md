@@ -4,7 +4,7 @@
 
 Find free Italian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**336 channels · 428 stream entries**
+**335 channels · 427 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/ita/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 428 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/all.m3u` |
+| All channels | 427 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/all.m3u` |
 | HD | 287 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/hd.m3u` |
-| SD / unknown | 141 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/sd.m3u` |
+| SD / unknown | 140 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -32,7 +32,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Kids | 17 | 20 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/kids.m3u` |
 | Documentary | 7 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/documentary.m3u` |
 | Series | 9 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/series.m3u` |
-| Entertainment | 17 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/entertainment.m3u` |
+| Entertainment | 16 | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/entertainment.m3u` |
 | Animation | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/animation.m3u` |
 | Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/auto.m3u` |
 | Business | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/business.m3u` |
@@ -159,7 +159,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | La C TV | LaCTV.it | 720p | 1 |
 | La Nuova TV | LaNuovaTV.it | 1080p, 720p | 2 |
 | La TR3 Marsala | LaTR3Marsala.it | 720p | 1 |
-| La5 | La5.it | 576i | 1 |
 | LA7 | LA7.it | 1080p, 720p | 2 |
 | La7 Cinema | La7Cinema.it | 720p | 1 |
 | LA7d | LA7d.it | 720p | 1 |

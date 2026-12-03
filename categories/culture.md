@@ -4,7 +4,7 @@
 
 Browse live culture channels from the iptv-org collection. Use the worldwide M3U playlist or choose a language below. English appears first, followed by Farsi, then the other available languages.
 
-**192 channels · 262 stream entries**
+**191 channels · 261 stream entries**
 
 ## All languages
 
@@ -46,7 +46,7 @@ https://iman-py.github.io/open-tv-atlas/categories/culture.m3u
 | [Fulah](../playlists/ful/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ful/culture.m3u` |
 | [German](../playlists/deu/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/culture.m3u` |
 | [Gourmanchéma](../playlists/gux/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/gux/culture.m3u` |
-| [Greek](../playlists/ell/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/culture.m3u` |
+| [Greek](../playlists/ell/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/culture.m3u` |
 | [Hindi](../playlists/hin/README.md) | 7 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/culture.m3u` |
 | [Hmong](../playlists/hmn/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/hmn/culture.m3u` |
 | [Hungarian](../playlists/hun/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/culture.m3u` |

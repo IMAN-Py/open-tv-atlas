@@ -4,7 +4,7 @@
 
 Find free Spanish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**2326 channels · 3214 stream entries**
+**2325 channels · 3213 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/spa/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 3214 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/all.m3u` |
-| HD | 2526 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/hd.m3u` |
+| All channels | 3213 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/all.m3u` |
+| HD | 2525 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/hd.m3u` |
 | SD / unknown | 688 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/sd.m3u` |
 
 <a id="categories"></a>
@@ -29,11 +29,11 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 96 | 134 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/movies.m3u` |
 | News | 126 | 210 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/news.m3u` |
 | Music | 197 | 229 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/music.m3u` |
-| Kids | 53 | 97 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/kids.m3u` |
+| Kids | 51 | 95 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/kids.m3u` |
 | Documentary | 20 | 44 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/documentary.m3u` |
 | Series | 73 | 107 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/series.m3u` |
-| Entertainment | 175 | 256 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/entertainment.m3u` |
-| Animation | 37 | 62 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/animation.m3u` |
+| Entertainment | 176 | 257 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/entertainment.m3u` |
+| Animation | 36 | 61 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/animation.m3u` |
 | Auto | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/auto.m3u` |
 | Business | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/business.m3u` |
 | Classic | 8 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/classic.m3u` |
@@ -734,14 +734,12 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Disney Channel Latin America | DisneyChannelLatinAmerica.ar | 1080p, 480i, 576p, 720p | 11 |
 | Disney Jr. Latin America | DisneyJrLatinAmerica.ar | 1080p, 576i | 5 |
 | Disney Junior | DisneyJunior.us | 480p, 576p, 720p | 5 |
-| Disney XD | DisneyXD.us | 720p | 1 |
 | Distrito Comedia | DistritoComedia.mx | 1080p | 4 |
 | Distrito TV | DistritoTV.es | 1080p | 1 |
 | DMAX | DMAX.es | 576i | 1 |
 | Dmoda Channel | DmodaChannel.bo | 1080p | 1 |
 | Doble C Television | DobleCTelevision.pe | 720p | 1 |
 | Docevision | Docevision.cl | 720p | 1 |
-| Doraemon | Doraemon.us | 720p | 1 |
 | DreamWorks Channel Latin America | DreamWorksChannelLatinAmerica.us | 1080p | 1 |
 | Dreiko TV | DreikoTV.pa | 720p | 1 |
 | DSports | DSports.us | 1080p, 576i, 720p | 3 |
@@ -1158,6 +1156,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | M95 Television Marbella | M95TelevisionMarbella.es | 1080p | 1 |
 | MacGyver | MacGyver.us | 720p | 1 |
 | Maestrat TV | MaestratTV.es | 1080p | 1 |
+| Magica Tv | MagicaTv.ec | 1080p | 1 |
 | Maimon TV Canal 3 | MaimonTVCanal3.do | 720p | 1 |
 | Majestad Television | MajestadTelevision.ec | 720p | 1 |
 | Majestad TV | MajestadTV.us | 480p | 1 |

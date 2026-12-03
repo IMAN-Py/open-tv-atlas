@@ -469,9 +469,6 @@ http://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="AjmanTV.ae" tvg-name="Ajman TV" group-title="General" tvg-language="ara;eng" tvg-quality="1080p",Ajman TV
 https://cdn1.logichost.in/ajmantv/live/playlist.m3u8
 
-#EXTINF:-1 tvg-id="AjwaTV.id" tvg-name="Ajwa TV" group-title="General" tvg-language="ind" tvg-quality="1080p",Ajwa TV
-http://ikitv.sqn.at:8000/play/a00j/index.m3u8
-
 #EXTINF:-1 tvg-id="AjyalTV.ps" tvg-name="Ajyal TV" group-title="General" tvg-language="ara" tvg-quality="720p",Ajyal TV
 http://htvajyal.mada.ps:8888/ajyal/index.m3u8
 
@@ -1714,9 +1711,6 @@ https://stream.oursnetworktv.com/latin/btvpanama/playlist.m3u8
 #EXTINF:-1 tvg-id="BudapestEuropaTelevizio.hu" tvg-name="Budapest Europa Televizio" group-title="General" tvg-language="hun" tvg-quality="576p",Budapest Europa Televizio
 https://cloudfront44.lexanetwork.com:1344/freerelay/bpetv.sdp/playlist.m3u8
 
-#EXTINF:-1 tvg-id="BugTV.by" tvg-name="Bug-TV" group-title="General" tvg-language="bel;rus" tvg-quality="1080p",Bug-TV
-http://46.53.200.153:7777/play/Bug_TV_HD/index.m3u8
-
 #EXTINF:-1 tvg-id="BukeddeTV1.ug" tvg-name="Bukedde TV 1" group-title="General" tvg-language="lug" tvg-quality="576p",Bukedde TV 1
 https://stream.hydeinnovations.com/bukedde1flussonic/index.m3u8
 
@@ -2594,6 +2588,9 @@ https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="Catve2.br" tvg-name="Catve2" group-title="General" tvg-language="por" tvg-quality="720p",Catve2
 https://5b33b873179a2.streamlock.net:1443/catve2/catve2/playlist.m3u8
 
+#EXTINF:-1 tvg-id="CaviTV.gn" tvg-name="Cavi TV" group-title="General" tvg-language="fra" tvg-quality="1080p",Cavi TV
+https://broadlio.com/hls/tv/cavi-tv.m3u8
+
 #EXTINF:-1 tvg-id="CayTV.tr" tvg-name="Cay TV" group-title="General" tvg-language="tur" tvg-quality="720p",Cay TV
 https://edge1.socialsmart.tv/caytv/bant1/playlist.m3u8
 
@@ -3299,9 +3296,6 @@ https://tv.daabaaru.bj/hls/live.m3u8
 
 #EXTINF:-1 tvg-id="DaAi1.tw" tvg-name="DaAi 1" group-title="General" tvg-language="zho" tvg-quality="720p",DaAi 1
 https://pulltv1.wanfudaluye.com/live/tv1.m3u8
-
-#EXTINF:-1 tvg-id="DaAi2.tw" tvg-name="DaAi 2" group-title="General" tvg-language="zho" tvg-quality="1080p",DaAi 2
-http://nmk.ioapk.com:5050/4gtv-live106/index.m3u8
 
 #EXTINF:-1 tvg-id="DaAi2.tw" tvg-name="DaAi 2" group-title="General" tvg-language="zho" tvg-quality="720p",DaAi 2
 https://pulltv2.wanfudaluye.com/live/tv2.m3u8
@@ -4492,6 +4486,9 @@ https://59d39900ebfb8.streamlock.net/globo-720p/globo-720p/playlist.m3u8
 
 #EXTINF:-1 tvg-id="GM7Digital.ec" tvg-name="GM7 Digital" group-title="General" tvg-language="spa" tvg-quality="720p",GM7 Digital
 https://s2.tvdatta.com:3858/live/gm7digitallive.m3u8
+
+#EXTINF:-1 tvg-id="GMDTV.gn" tvg-name="GMD TV" group-title="General" tvg-language="fra" tvg-quality="1080p",GMD TV
+https://srv1964792.hstgr.cloud/tv/index.m3u8
 
 #EXTINF:-1 tvg-id="GMM25.th" tvg-name="GMM 25" group-title="General" tvg-language="tha" tvg-quality="576i",GMM 25
 https://bcovlive-a.akamaihd.net/57d4bf695e80436d9335f4f50adbe438/ap-southeast-1/6415628290001/7e85dc4a59904e45b4fdffebd62e1d82/playlist_ssaiM.m3u8
@@ -8063,17 +8060,17 @@ https://tv.telselec.cl:3376/live/nublefmlive.m3u8
 #EXTINF:-1 tvg-id="RadioPanoramica.cl" tvg-name="Radio Panoramica" group-title="General" tvg-language="spa" tvg-quality="720p",Radio Panoramica
 https://v2.tustreaming.cl/alingeproducciones/index.m3u8
 
-#EXTINF:-1 tvg-id="RadioRomaniaIasi.ro" tvg-name="Radio Romania Iasi" group-title="General;Music" tvg-language="ron" tvg-quality="576i",Radio Romania Iasi
-https://stream3.srr.ro/live/radio-iasi/chunklist_w1565024915.m3u8
+#EXTINF:-1 tvg-id="RadioRomaniaIasi.ro" tvg-name="Radio Romania Iasi" group-title="General;Music" tvg-language="ron" tvg-quality="576p",Radio Romania Iasi
+https://stream3.srr.ro/live/radio-iasi/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RadioRomaniaOlteniaCraiova.ro" tvg-name="Radio Romania Oltenia-Craiova" group-title="General;Music" tvg-language="ron" tvg-quality="576p",Radio Romania Oltenia-Craiova
-https://stream3.srr.ro/live/Radio-Oltenia/chunklist_w1200239883.m3u8
+https://stream3.srr.ro/live/Radio-Oltenia/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RadioRomaniaResita.ro" tvg-name="Radio Romania Resita" group-title="General;Music" tvg-language="ron" tvg-quality="576p",Radio Romania Resita
 https://stream3.srr.ro/RadioResita/live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RadioRomaniaTarguMures.ro" tvg-name="Radio Romania Targu Mures" group-title="General;Music" tvg-language="ron" tvg-quality="576p",Radio Romania Targu Mures
-https://stream3.srr.ro/live/radio-muresr/chunklist_w1731505049.m3u8
+https://stream3.srr.ro/live/radio-muresr/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RadioRossii.ru" tvg-name="Radio Rossii" group-title="General" tvg-language="rus" tvg-quality="720p",Radio Rossii
 https://stream.smotrim.ru/hls2/radio_rus/playlist_4.m3u8
@@ -8128,6 +8125,9 @@ https://live.obslivestream.com/tvoriente/index.m3u8
 
 #EXTINF:-1 tvg-id="RajdhaniTV.bd" tvg-name="Rajdhani TV" group-title="General" tvg-language="ben" tvg-quality="1080p",Rajdhani TV
 https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
+
+#EXTINF:-1 tvg-id="RajdhaniTV.bd" tvg-name="Rajdhani TV" group-title="General" tvg-language="ben" tvg-quality="1080p",Rajdhani TV
+https://stream.shariarsuvo.com/hls6/rajdhaniweb.m3u8
 
 #EXTINF:-1 tvg-id="RakosmenteTV.hu" tvg-name="Rakosmente TV" group-title="General" tvg-language="hun" tvg-quality="720p",Rakosmente TV
 http://rakosmentetv.hu:8080/hls/rmtv.m3u8

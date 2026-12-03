@@ -50,6 +50,9 @@ https://lbgo.bozztv.com/ssh101/ssh101/d3tvnet/playlist.m3u8
 #EXTINF:-1 tvg-id="EVITV.cd" tvg-name="EVI TV" group-title="Entertainment" tvg-language="fra" tvg-quality="720p",EVI TV
 https://mistserver.evi-tv.com/hls/evi_tv_live/index.m3u8
 
+#EXTINF:-1 tvg-id="GuineeTV1.gn" tvg-name="Guinee TV1" group-title="Entertainment" tvg-language="fra" tvg-quality="1080p",Guinee TV1
+https://playtv4k.live/live/gtv1/index.m3u8
+
 #EXTINF:-1 tvg-id="KC2.rw" tvg-name="KC2" group-title="Entertainment" tvg-language="eng;fra;kin" tvg-quality="720p",KC2
 http://197.243.19.131:1935/kc2/kc2/chunklist.m3u8
 

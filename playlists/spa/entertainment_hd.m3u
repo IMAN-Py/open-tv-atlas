@@ -340,6 +340,9 @@ http://138.121.15.230:9002/LIFETIME/index.m3u8
 #EXTINF:-1 tvg-id="LifetimeLatinAmerica.us" tvg-name="Lifetime Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Lifetime Latin America
 https://streaming.onnethn.com/LIFETIME/index.m3u8
 
+#EXTINF:-1 tvg-id="MagicaTv.ec" tvg-name="Magica Tv" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Magica Tv
+https://magicatv.4pu.com/hls/stream.m3u8
+
 #EXTINF:-1 tvg-id="MakroDigitalTelevision.ec" tvg-name="MakroDigital Television" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",MakroDigital Television
 http://205.235.6.29:8000/play/a0wp/index.m3u8
 

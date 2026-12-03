@@ -11,9 +11,6 @@ http://103.165.207.108:8000/play/a00v/index.m3u8
 #EXTINF:-1 tvg-id="VTV.id" tvg-name="VTV" group-title="Kids" tvg-language="ind" tvg-quality="1080p",VTV
 http://202.150.172.59/VTVHD/index.m3u8
 
-#EXTINF:-1 tvg-id="VTV.id" tvg-name="VTV" group-title="Kids" tvg-language="ind" tvg-quality="1080p",VTV
-http://ikitv.sqn.at:8000/play/a023/index.m3u8
-
 #EXTINF:-1 tvg-id="VTV.id" tvg-name="VTV" group-title="Kids" tvg-language="ind" tvg-quality="720p",VTV
 #EXTVLCOPT:http-referrer=https://youtv.live/
 https://flv.intechmedia.net/live/ch107.m3u8

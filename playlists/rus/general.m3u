@@ -76,9 +76,6 @@ http://78.62.9.23:55555/Belsat
 #EXTVLCOPT:http-user-agent=curl/8.16.0
 https://ext.cdn.nashnet.tv/228.0.0.136/index.m3u8
 
-#EXTINF:-1 tvg-id="BugTV.by" tvg-name="Bug-TV" group-title="General" tvg-language="bel;rus" tvg-quality="1080p",Bug-TV
-http://46.53.200.153:7777/play/Bug_TV_HD/index.m3u8
-
 #EXTINF:-1 tvg-id="Channel10.ru" tvg-name="Channel 10" group-title="General" tvg-language="rus" tvg-quality="576i",Channel 10
 https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?e=2072611029&s=eqlTXebDP9wSWTZgre6BwQ&scheme=https
 

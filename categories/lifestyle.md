@@ -4,7 +4,7 @@
 
 Browse live lifestyle channels from the iptv-org collection. Use the worldwide M3U playlist or choose a language below. English appears first, followed by Farsi, then the other available languages.
 
-**150 channels · 228 stream entries**
+**150 channels · 231 stream entries**
 
 ## All languages
 
@@ -40,7 +40,7 @@ https://iman-py.github.io/open-tv-atlas/categories/lifestyle.m3u
 | [Portuguese](../playlists/por/README.md) | 7 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/por/lifestyle.m3u` |
 | [Romanian](../playlists/ron/README.md) | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/lifestyle.m3u` |
 | [Russian](../playlists/rus/README.md) | 11 | 22 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/lifestyle.m3u` |
-| [Spanish](../playlists/spa/README.md) | 18 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/lifestyle.m3u` |
+| [Spanish](../playlists/spa/README.md) | 18 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/lifestyle.m3u` |
 | [Swedish](../playlists/swe/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/lifestyle.m3u` |
 | [Tamil](../playlists/tam/README.md) | 1 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/lifestyle.m3u` |
 | [Telugu](../playlists/tel/README.md) | 2 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/lifestyle.m3u` |

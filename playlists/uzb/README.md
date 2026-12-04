@@ -4,7 +4,7 @@
 
 Find free Uzbek live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**34 channels · 38 stream entries**
+**34 channels · 39 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/uzb/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 38 | `https://iman-py.github.io/open-tv-atlas/playlists/uzb/all.m3u` |
+| All channels | 39 | `https://iman-py.github.io/open-tv-atlas/playlists/uzb/all.m3u` |
 | HD | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/uzb/hd.m3u` |
-| SD / unknown | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/uzb/sd.m3u` |
+| SD / unknown | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/uzb/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -26,7 +26,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/uzb/sports.m3u` |
-| Movies | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/uzb/movies.m3u` |
+| Movies | 2 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/uzb/movies.m3u` |
 | News | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/uzb/news.m3u` |
 | Music | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/uzb/music.m3u` |
 | Kids | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/uzb/kids.m3u` |
@@ -52,7 +52,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Farg&#x27;ona MTRK | FargonaMTRK.uz | 1080p | 1 |
 | FTV | FTV.uz | 576p | 1 |
 | Futbol TV | FutbolTV.uz | 1080p | 1 |
-| Kinoteatr | Kinoteatr.uz | 1080p | 1 |
+| Kinoteatr | Kinoteatr.uz | 1080p, 576p | 2 |
 | Madaniyat va ma&#x27;rifat | Madaniyatvamarifat.uz | 576p | 1 |
 | Mahalla | Mahalla.uz | 576p | 1 |
 | Makon TV | MakonTV.uz | 576i | 1 |

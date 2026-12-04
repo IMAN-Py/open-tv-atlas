@@ -2,6 +2,9 @@
 #EXTINF:-1 tvg-id="CanThoTV.vn" tvg-name="Can Tho TV" group-title="General" tvg-language="vie" tvg-quality="1080p",Can Tho TV
 https://live.canthotv.vn/live/tv/chunklist.m3u8
 
+#EXTINF:-1 tvg-id="CanThoTV.vn" tvg-name="Can Tho TV" group-title="General" tvg-language="vie" tvg-quality="1080p",Can Tho TV
+https://tldigital-lemonplay01-mrvibes-tl2848277.duckdns.org:8443/abr/ct1/v0/playlist.m3u8
+
 #EXTINF:-1 tvg-id="CaoBangTV.vn" tvg-name="Cao Bang TV" group-title="General" tvg-language="vie" tvg-quality="720p",Cao Bang TV
 https://stream.thingnet.vn/live/smil:CRTV.smil/chunklist.m3u8
 
@@ -29,8 +32,14 @@ https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/dongnai1tv/playlist.m3u8
 #EXTINF:-1 tvg-id="DongThapTV.vn" tvg-name="Dong Thap TV" group-title="General" tvg-language="vie" tvg-quality="720p",Dong Thap TV
 https://liveh34.vtvprime.vn/hls/DONGTHAPTV/index.m3u8
 
+#EXTINF:-1 tvg-id="DongThapTV.vn" tvg-name="Dong Thap TV" group-title="General" tvg-language="vie" tvg-quality="720p",Dong Thap TV
+https://tldigital-babikieumypt-22th2.duckdns.org/THDT/thdttv/chunklist.m3u8
+
 #EXTINF:-1 tvg-id="GiaLaiTV.vn" tvg-name="Gia Lai TV" group-title="General" tvg-language="vie" tvg-quality="720p",Gia Lai TV
 http://tldigital-17th06day-tl9648290.duckdns.org/tv.m3u8
+
+#EXTINF:-1 tvg-id="HaGiangTV.vn" tvg-name="Ha Giang TV" group-title="General" tvg-language="vie" tvg-quality="720p",Ha Giang TV
+https://vtvgolive-ott4.vtvdigital.vn/live/hagiangtv/chunklist_2.m3u8
 
 #EXTINF:-1 tvg-id="HaTinhTV.vn" tvg-name="Ha Tinh TV" group-title="General" tvg-language="vie" tvg-quality="720p",Ha Tinh TV
 https://cohauw9bgpvod.vcdn.cloud/httv1/index.m3u8

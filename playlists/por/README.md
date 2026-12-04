@@ -4,7 +4,7 @@
 
 Find free Portuguese live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**468 channels · 629 stream entries**
+**468 channels · 630 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 629 | `https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u` |
-| HD | 490 | `https://iman-py.github.io/open-tv-atlas/playlists/por/hd.m3u` |
+| All channels | 630 | `https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u` |
+| HD | 491 | `https://iman-py.github.io/open-tv-atlas/playlists/por/hd.m3u` |
 | SD / unknown | 139 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sd.m3u` |
 
 <a id="categories"></a>
@@ -29,11 +29,11 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 37 | 41 | `https://iman-py.github.io/open-tv-atlas/playlists/por/movies.m3u` |
 | News | 32 | 50 | `https://iman-py.github.io/open-tv-atlas/playlists/por/news.m3u` |
 | Music | 18 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/por/music.m3u` |
-| Kids | 32 | 50 | `https://iman-py.github.io/open-tv-atlas/playlists/por/kids.m3u` |
+| Kids | 32 | 51 | `https://iman-py.github.io/open-tv-atlas/playlists/por/kids.m3u` |
 | Documentary | 10 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/por/documentary.m3u` |
 | Series | 25 | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/por/series.m3u` |
 | Entertainment | 41 | 46 | `https://iman-py.github.io/open-tv-atlas/playlists/por/entertainment.m3u` |
-| Animation | 18 | 33 | `https://iman-py.github.io/open-tv-atlas/playlists/por/animation.m3u` |
+| Animation | 18 | 34 | `https://iman-py.github.io/open-tv-atlas/playlists/por/animation.m3u` |
 | Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/por/auto.m3u` |
 | Business | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/por/business.m3u` |
 | Classic | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/por/classic.m3u` |
@@ -398,7 +398,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TNT | TNT.us | 720p | 1 |
 | TNT Latin America | TNTLatinAmerica.us | 720p | 1 |
 | Tokusato | Tokusato.us | 480i | 2 |
-| Tooncast | Tooncast.us | 1080p, 480p, 720p | 4 |
+| Tooncast | Tooncast.us | 1080p, 480p, 720p | 5 |
 | Trace Brazuca | TraceBrazuca.fr | 1080p, 1090p | 4 |
 | Trace Toca | TraceToca.fr | 1080p | 1 |
 | Trace Urban | TraceUrban.fr | 1080p, 720p | 10 |

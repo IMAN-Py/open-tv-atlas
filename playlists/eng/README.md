@@ -4,7 +4,7 @@
 
 Find free English live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**2474 channels · 4428 stream entries**
+**2476 channels · 4434 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/eng/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 4428 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/all.m3u` |
-| HD | 3404 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/hd.m3u` |
-| SD / unknown | 1024 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/sd.m3u` |
+| All channels | 4434 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/all.m3u` |
+| HD | 3408 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/hd.m3u` |
+| SD / unknown | 1026 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,24 +25,24 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 150 | 325 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/sports.m3u` |
-| Movies | 164 | 255 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/movies.m3u` |
+| Sports | 151 | 326 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/sports.m3u` |
+| Movies | 166 | 258 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/movies.m3u` |
 | News | 198 | 493 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/news.m3u` |
-| Music | 161 | 243 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/music.m3u` |
+| Music | 160 | 242 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/music.m3u` |
 | Kids | 136 | 233 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/kids.m3u` |
 | Documentary | 82 | 172 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/documentary.m3u` |
 | Series | 191 | 449 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/series.m3u` |
-| Entertainment | 217 | 341 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/entertainment.m3u` |
-| Animation | 49 | 83 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/animation.m3u` |
+| Entertainment | 217 | 342 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/entertainment.m3u` |
+| Animation | 49 | 84 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/animation.m3u` |
 | Auto | 17 | 49 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/auto.m3u` |
 | Business | 26 | 65 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/business.m3u` |
-| Classic | 42 | 52 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/classic.m3u` |
-| Comedy | 78 | 166 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/comedy.m3u` |
+| Classic | 43 | 53 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/classic.m3u` |
+| Comedy | 79 | 167 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/comedy.m3u` |
 | Cooking | 30 | 47 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/cooking.m3u` |
-| Culture | 45 | 66 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/culture.m3u` |
+| Culture | 46 | 67 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/culture.m3u` |
 | Education | 71 | 91 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/education.m3u` |
 | Family | 16 | 35 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/family.m3u` |
-| General | 297 | 561 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/general.m3u` |
+| General | 296 | 561 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/general.m3u` |
 | Legislative | 113 | 122 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/legislative.m3u` |
 | Lifestyle | 57 | 90 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/lifestyle.m3u` |
 | Outdoor | 27 | 77 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/outdoor.m3u` |
@@ -109,7 +109,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | 9Go! | 9Go.au | 720p | 1 |
 | 9Life | 9Life.au | 720p | 1 |
 | A&amp;E | AE.us | 1080p | 1 |
-| A1 | A1.ru | 576p | 2 |
+| A1 | A1.ru | 576p | 3 |
 | A2i TV | A2iTV.it | 1080p | 1 |
 | Abante TV | AbanteTV.ph | 1080p | 1 |
 | ABC | ABC.us | 1080p, 480p, 720p | 34 |
@@ -487,7 +487,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | CBS Sports Golazo Network | CBSSportsGolazoNetwork.us | 720p | 2 |
 | CBS Sports HQ | CBSSportsHQ.us | 1080p, 720p | 2 |
 | CC-TV | CCTV.us | 720p | 1 |
-| CCTV-4 America | CCTV4America.cn | 576i | 1 |
+| CCTV-4 America | CCTV4America.cn | 576i, 576p | 2 |
 | CCTV-4 Asia | CCTV4Asia.cn | 720p | 1 |
 | CCTV-4 Europe | CCTV4Europe.cn | 576i | 2 |
 | CCX1 | CCX1.us | 1080p | 1 |
@@ -724,11 +724,10 @@ Availability is not verified. Use your browser’s Find command to search this t
 | DG:TV | DGTV.au | 1080p | 1 |
 | DHA | DHA.tr | 720p | 1 |
 | Dijlah TV | DijlahTV.iq | 1080p | 1 |
-| Disco Mix | DiscoMix.ro | 576i | 1 |
 | Discovering China | DiscoveringChina.cn | 1080p | 1 |
 | Discovery Asia Taiwan | DiscoveryAsiaTaiwan.tw | 1080p | 1 |
 | Discovery Channel | DiscoveryChannel.us | 1080p | 1 |
-| Discovery Channel Latin America | DiscoveryChannelLatinAmerica.us | 1080p | 1 |
+| Discovery Channel Latin America | DiscoveryChannelLatinAmerica.us | 1080p | 2 |
 | Discovery Channel Middle East &amp; Africa | DiscoveryChannelMiddleEastAfrica.us | 720p | 1 |
 | Discovery Channel Southeast Asia | DiscoveryChannelSoutheastAsia.sg | 720p | 1 |
 | Discovery Turbo | DiscoveryTurbo.us | 1080p, 720p | 2 |
@@ -1017,7 +1016,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | HBO | HBO.us | 720p | 1 |
 | HBO Asia | HBOAsia.sg | 1080p, 576p, 720p | 4 |
 | HBO Hits | HBOHits.us | 720p | 1 |
-| HBO Signature Latin America | HBOSignatureLatinAmerica.us | 480i | 1 |
+| HBO Signature Latin America | HBOSignatureLatinAmerica.us | 1080p, 480i | 2 |
 | HBTV | HBTV.us | 720p | 1 |
 | HCTV Educational Access Channel | HCTVEducationalAccessChannel.us | 480i | 1 |
 | HCTV Government Channel | HCTVGovernmentChannel.us | 480i | 1 |
@@ -1333,7 +1332,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | MERU TV | MERUTV.ke | 720p | 1 |
 | MeTV Toons | MeTVToons.us | 576i | 1 |
 | meWATCH LIVE 1 | meWATCHLIVE1.sg | 1080p | 1 |
-| Mezzo | Mezzo.fr | 576i, 576p | 2 |
+| Mezzo | Mezzo.fr | 576i | 1 |
 | Mezzo Live | MezzoLive.fr | 1080p, 576i | 3 |
 | MHZ | MHZ.ca | 720p | 1 |
 | Middle East TV | MiddleEastTV.cy | 1080p | 1 |
@@ -1345,7 +1344,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Midpen Media Center Channel 75 | MidpenMediaCenterChannel75.us | 720p | 1 |
 | Midsomer Murders | MidsomerMurders.us | 1080p, 480i, 720p | 7 |
 | Military History | MilitaryHistory.us | 720p | 1 |
-| Mindanow Network TV | MindanowNetworkTV.ph | 1080p | 1 |
 | Minika Go | MinikaGo.tr | 576p, 720p | 2 |
 | Minimax | Minimax.ro | 576i | 1 |
 | Minimax CEE | MinimaxCEE.cz | 576p | 1 |
@@ -1391,6 +1389,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Movies! | Movies.us | 480p | 2 |
 | MovieSphere | MovieSphere.us | 1080p, 720p | 8 |
 | MovieSphere Gold | MovieSphereGold.us | 1080p | 1 |
+| Mpira TV | MpiraTV.mw | 1080p | 1 |
 | Mr Bean Animated | MrBeanAnimated.uk | 1080p | 5 |
 | Mr Bean Live Action | MrBeanLiveAction.uk | 1080p | 1 |
 | MRVTV Channel 44 | MRVTVChannel44.us | 720p | 1 |
@@ -1535,7 +1534,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Nickelodeon | Nickelodeon.au | 576i | 1 |
 | Nickelodeon | Nickelodeon.de | 576i | 2 |
 | Nickelodeon | Nickelodeon.nl | 1080i, 576i | 2 |
-| Nickelodeon | Nickelodeon.ru | 576p | 2 |
+| Nickelodeon | Nickelodeon.ru | 576p | 1 |
 | Nickelodeon | Nickelodeon.us | 480i | 1 |
 | Nickelodeon Arabia | NickelodeonArabia.ae | 1080i | 1 |
 | Nickelodeon Asia | NickelodeonAsia.sg | 720p | 1 |
@@ -1633,6 +1632,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Parliament TV | ParliamentTV.nz | 1080p | 1 |
 | Party Mix | PartyMix.ro | 1080p | 1 |
 | Pasco TV | PascoTV.us | 480p | 1 |
+| Patefona TV | PatefonaTV.il | 720p | 1 |
 | Payvand TV | PayvandTV.us | 720p | 2 |
 | PBC TV Channel 20 | PBCTVChannel20.us | 720p | 1 |
 | PBR RidePass | PBRRidePass.us | 1080p, 720p | 2 |
@@ -2251,7 +2251,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Tom And Jerry | TomAndJerry.do | 720p | 1 |
 | Toon Time | ToonTime.us | 576p | 1 |
 | Toonami Aftermath | ToonamiAftermath.us | 480p | 2 |
-| Tooncast | Tooncast.us | 1080p, 480p, 720p | 3 |
+| Tooncast | Tooncast.us | 1080p, 480p, 720p | 4 |
 | ToonGoggles | ToonGoggles.us | 720p | 6 |
 | Tooro TV | TooroTV.ug | 1080p | 1 |
 | TOP Barca | TOPBarca.pl | 1080p, 576i, 720p | 5 |
@@ -2422,7 +2422,9 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Viasat 3 | Viasat3.hu | 576i | 1 |
 | Viasat 6 | Viasat6.hu | 576i | 1 |
 | Viasat Kino | ViasatKino.ro | 576i | 2 |
-| Viasat Kino | ViasatKino.ua | 1080p | 1 |
+| Viasat Kino | ViasatKino.ua | 1080p, 576i | 2 |
+| Viasat Kino Action | ViasatKinoAction.ua | 576i | 1 |
+| Viasat Kino Comedy | ViasatKinoComedy.ua | 576i | 1 |
 | Viasat2 | Viasat2.hu | 576i | 1 |
 | VICE TV | VICETV.us | 1080p | 3 |
 | Video Mix TV | VideoMixTV.us | 1080p | 1 |

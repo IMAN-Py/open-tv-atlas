@@ -133,6 +133,9 @@ http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/antenauno.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Antena1.pe" tvg-name="Antena 1" group-title="General" tvg-language="spa" tvg-quality="720p",Antena 1
 https://live-evg8.tv360.bitel.com.pe/bitel/aunoSRT/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Antena3Internacional.es" tvg-name="Antena 3 Internacional" group-title="General" tvg-language="spa" tvg-quality="1080p",Antena 3 Internacional
+http://138.59.177.78:9999/play/a08q/index.m3u8
+
 #EXTINF:-1 tvg-id="Antena7.do" tvg-name="Antena 7" group-title="General" tvg-language="spa" tvg-quality="1080p",Antena 7
 https://hls.tvabierta.net/hls/007.m3u8
 
@@ -1226,6 +1229,9 @@ https://streaming-1.eltorotv.com/lb0/eltorotv-streaming-web/index.m3u8
 #EXTINF:-1 tvg-id="ElTrece.ar" tvg-name="El Trece" group-title="General" tvg-language="spa" tvg-quality="1080p",El Trece
 #EXTVLCOPT:http-referrer=https://vodgc.net
 https://livetrx01.vodgc.net/eltrecetv/index.m3u8
+
+#EXTINF:-1 tvg-id="ElTreceInternacionalLatinAmerica.ar" tvg-name="El Trece Internacional Latin America" group-title="General" tvg-language="spa" tvg-quality="1080p",El Trece Internacional Latin America
+https://cdnbarinas.tvzamora.com/eltrece/index.m3u8
 
 #EXTINF:-1 tvg-id="EliasPinaTV.do" tvg-name="Elias Pina TV" group-title="General" tvg-language="spa" tvg-quality="720p",Elias Pina TV
 https://cloud2.streaminglivehd.com:1936/8078/8078/playlist.m3u8
@@ -2501,6 +2507,9 @@ http://181.224.255.210:8001/play/a0q5
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-name="Telefe" group-title="General" tvg-language="spa" tvg-quality="1080p",Telefe
 http://45.173.231.22:8000/play/a053/index.m3u8
 
+#EXTINF:-1 tvg-id="Telefe.ar" tvg-name="Telefe" group-title="General" tvg-language="spa" tvg-quality="720p",Telefe
+https://cdnbarinas.tvzamora.com/telefe/index.m3u8
+
 #EXTINF:-1 tvg-id="TelefeBuenosAires.ar" tvg-name="Telefe Buenos Aires" group-title="General" tvg-language="spa" tvg-quality="1080p",Telefe Buenos Aires
 http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8
 
@@ -2510,6 +2519,10 @@ http://158.172.217.18:8000/play/a0ns/index.m3u8
 #EXTINF:-1 tvg-id="Telefuturo.py" tvg-name="Telefuturo" group-title="General" tvg-language="spa" tvg-quality="1080p",Telefuturo
 #EXTVLCOPT:http-referrer=https://www.telefuturo.com.py
 https://copacotf.desdeparaguay.net/telefuturo/telefuturo_py_alta/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Teleguarico.ve" tvg-name="Teleguarico" group-title="General" tvg-language="spa" tvg-quality="1280p",Teleguarico
+#EXTVLCOPT:http-referrer=https://teleguarico.com/
+https://streaming5.globalhostla.com/rtplive/teleguarico/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Teleimpacto.do" tvg-name="Teleimpacto" group-title="General" tvg-language="spa" tvg-quality="720p",Teleimpacto
 https://vpss2003.streamprolive.com/hls/live.m3u8
@@ -2572,6 +2585,9 @@ http://45.173.231.22:8000/play/a01h/index.m3u8
 
 #EXTINF:-1 tvg-id="TelemundoInternacional.us" tvg-name="Telemundo Internacional" group-title="General" tvg-language="spa" tvg-quality="1080p",Telemundo Internacional
 http://45.173.231.22:8000/play/a097/index.m3u8
+
+#EXTINF:-1 tvg-id="TelemundoInternacional.us" tvg-name="Telemundo Internacional" group-title="General" tvg-language="spa" tvg-quality="1080p",Telemundo Internacional
+https://cdnbarinas.tvzamora.com/telemundo/index.m3u8
 
 #EXTINF:-1 tvg-id="Telenord10.do" tvg-name="Telenord 10" group-title="General" tvg-language="spa" tvg-quality="720p",Telenord 10
 https://fox.hostlagarto.com:8081/telenord10/playlist.m3u8
@@ -2685,6 +2701,9 @@ https://dlttx48mxf9m3.cloudfront.net/vod_clients/amp/live/ch3/video.m3u8
 #EXTINF:-1 tvg-id="TicaVision.cr" tvg-name="TicaVision" group-title="General" tvg-language="spa" tvg-quality="1080p",TicaVision
 https://5eac7b031d945.streamlock.net/TICAVISION/TICAVISION/playlist.m3u8
 
+#EXTINF:-1 tvg-id="TLPlusSantaAna.sv" tvg-name="TL+ Santa Ana" group-title="Animation;Entertainment;Family;General;Series" tvg-language="spa" tvg-quality="720p",TL+ Santa Ana
+https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/mono.ts.m3u8
+
 #EXTINF:-1 tvg-id="TN8.ni" tvg-name="TN8" group-title="General" tvg-language="spa" tvg-quality="1080p",TN8
 https://streamingcws30.com/tn8/videotn8/playlist.m3u8
 
@@ -2753,6 +2772,9 @@ https://video.hostingcaaguazu.com:19360/tvcanindeyu/tvcanindeyu.m3u8
 
 #EXTINF:-1 tvg-id="TVCentroHD.hn" tvg-name="TV Centro HD" group-title="General" tvg-language="spa" tvg-quality="720p",TV Centro HD
 https://cloud2.streaminglivehd.com:1936/8032/8032/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVChile.cl" tvg-name="TV Chile" group-title="General" tvg-language="spa" tvg-quality="1080p",TV Chile
+https://cdnbarinas.tvzamora.com/tvchile/index.m3u8
 
 #EXTINF:-1 tvg-id="TVCisne.ec" tvg-name="TV Cisne" group-title="General" tvg-language="spa" tvg-quality="1080p",TV Cisne
 https://video2.lhdserver.es/tvcisne/live.m3u8

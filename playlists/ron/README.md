@@ -4,7 +4,7 @@
 
 Find free Romanian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**242 channels · 280 stream entries**
+**242 channels · 278 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/ron/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 280 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/all.m3u` |
-| HD | 107 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/hd.m3u` |
-| SD / unknown | 173 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/sd.m3u` |
+| All channels | 278 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/all.m3u` |
+| HD | 109 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/hd.m3u` |
+| SD / unknown | 169 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -26,7 +26,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 22 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/sports.m3u` |
-| Movies | 16 | 20 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/movies.m3u` |
+| Movies | 15 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/movies.m3u` |
 | News | 18 | 20 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/news.m3u` |
 | Music | 42 | 45 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/music.m3u` |
 | Kids | 11 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/kids.m3u` |
@@ -43,7 +43,7 @@ Each list combines this language with a source category. Counts are stream entri
 | General | 64 | 71 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/general.m3u` |
 | Legislative | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/legislative.m3u` |
 | Lifestyle | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/lifestyle.m3u` |
-| Outdoor | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/outdoor.m3u` |
+| Outdoor | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/outdoor.m3u` |
 | Religious | 7 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/religious.m3u` |
 | Shop | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/shop.m3u` |
 | Travel | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/travel.m3u` |
@@ -59,6 +59,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Acasa Gold | AcasaGold.ro | 576p | 1 |
 | Acces Direct | AccesDirect.ro | 576p | 1 |
 | Agro TV | AgroTV.ro | 360p | 1 |
+| Agro TV Moldova | AgroTVMoldova.md | 1080p | 1 |
 | Alba Carolina TV | AlbaCarolinaTV.ro | 1080p | 1 |
 | Aleph Business | AlephBusiness.ro | 1280p | 1 |
 | Aleph News | AlephNews.ro | 720p | 1 |
@@ -88,6 +89,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Bollywood Classic | BollywoodClassic.ro | 576i, 576p | 2 |
 | Boom TV | BoomTV.ro | 1080p | 1 |
 | Bucovina TV | BucovinaTV.ro | 576i | 1 |
+| Busuioc TV | BusuiocTV.md | 1080p | 1 |
 | Cartoon Network CEE | CartoonNetworkCEE.uk | 576i | 1 |
 | Cartoonito CEE | CartoonitoCEE.uk | 576i | 2 |
 | Chefi la cutite | Chefilacutite.ro | 576p | 1 |
@@ -107,7 +109,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Digi Sport 2 | DigiSport2.ro | 576i | 1 |
 | Digi Sport 3 | DigiSport3.ro | 576i | 1 |
 | Digi Sport 4 | DigiSport4.ro | 576i | 1 |
-| Disco Mix | DiscoMix.ro | 576i | 1 |
 | Discovery Channel | DiscoveryChannel.ro | 576i | 1 |
 | Disney Channel | DisneyChannel.ro | 576i | 2 |
 | Diva | Diva.ro | 576i | 1 |
@@ -122,9 +123,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Favorit TV | FavoritTV.ro | 576p | 1 |
 | Favorit TV2 | FavoritTV2.ro | 1080i | 1 |
 | Film Now | FilmNow.ro | 576i | 1 |
-| FILMBOX+ Emotion | FILMBOXPlusEmotion.pl | 576i | 1 |
-| FILMBOX+ Hits | FILMBOXPlusHits.pl | 576i, 576p | 2 |
-| FILMBOX+ One | FILMBOXPlusOne.pl | 576i, 576p | 2 |
+| FILMBOX+ Hits | FILMBOXPlusHits.pl | 576p | 1 |
+| FILMBOX+ One | FILMBOXPlusOne.pl | 576p | 1 |
 | Formula 2 AntenaPlay | Formula2AntenaPlay.ro | 576p | 1 |
 | Gorj TV | GorjTV.ro | 720p | 1 |
 | H!t Music Channel | HtMusicChannel.ro | 576i | 1 |

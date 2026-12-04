@@ -4,7 +4,7 @@
 
 Browse live auto channels from the iptv-org collection. Use the worldwide M3U playlist or choose a language below. English appears first, followed by Farsi, then the other available languages.
 
-**32 channels · 67 stream entries**
+**32 channels · 69 stream entries**
 
 ## All languages
 
@@ -27,8 +27,8 @@ https://iman-py.github.io/open-tv-atlas/categories/auto.m3u
 | [Norwegian](../playlists/nor/README.md) | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/auto.m3u` |
 | [Polish](../playlists/pol/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/auto.m3u` |
 | [Portuguese](../playlists/por/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/por/auto.m3u` |
-| [Russian](../playlists/rus/README.md) | 4 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/auto.m3u` |
-| [Spanish](../playlists/spa/README.md) | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/auto.m3u` |
+| [Russian](../playlists/rus/README.md) | 4 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/auto.m3u` |
+| [Spanish](../playlists/spa/README.md) | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/auto.m3u` |
 | [Swedish](../playlists/swe/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/auto.m3u` |
 | [Turkish](../playlists/tur/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/auto.m3u` |
 | [Ukrainian](../playlists/ukr/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/auto.m3u` |

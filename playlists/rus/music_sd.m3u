@@ -3,6 +3,9 @@
 http://31.148.48.15/A1/index.m3u8
 
 #EXTINF:-1 tvg-id="A1.ru" tvg-name="A1" group-title="Music" tvg-language="eng;rus" tvg-quality="576p",A1
+http://58.147.140.106:8000/play/a0ji/index.m3u8
+
+#EXTINF:-1 tvg-id="A1.ru" tvg-name="A1" group-title="Music" tvg-language="eng;rus" tvg-quality="576p",A1
 http://s7.merlive.am/Amedia1/index.m3u8
 
 #EXTINF:-1 tvg-id="BabyTime.ru" tvg-name="Baby Time" group-title="Kids;Music" tvg-language="rus" tvg-quality="576p",Baby Time
@@ -19,6 +22,9 @@ http://194.143.148.28:8080/RT_DOC/index.m3u8
 
 #EXTINF:-1 tvg-id="BRIDGE.ru" tvg-name="BRIDGE" group-title="Music" tvg-language="rus" tvg-quality="576p",BRIDGE
 http://31.148.48.15/Bridge_TV/index.m3u8
+
+#EXTINF:-1 tvg-id="BRIDGE.ru" tvg-name="BRIDGE" group-title="Music" tvg-language="rus" tvg-quality="576p",BRIDGE
+http://58.147.140.106:8000/play/a0hw/index.m3u8
 
 #EXTINF:-1 tvg-id="BRIDGE.ru" tvg-name="BRIDGE" group-title="Music" tvg-language="rus" tvg-quality="576p",BRIDGE
 http://stream.mcquack.net/318/index.m3u8
@@ -84,6 +90,9 @@ https://st2.mediabay.tv/KG_KTRK-Muzika/index.m3u8
 https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8
 
 #EXTINF:-1 tvg-id="MuzTV.ru" tvg-name="Muz-TV" group-title="Music" tvg-language="rus" tvg-quality="576p",Muz-TV
+http://185.121.1.163:8083/MUZTV/index.m3u8
+
+#EXTINF:-1 tvg-id="MuzTV.ru" tvg-name="Muz-TV" group-title="Music" tvg-language="rus" tvg-quality="576p",Muz-TV
 http://185.71.81.6:8080/20/index.m3u8
 
 #EXTINF:-1 tvg-id="MuzTV.ru" tvg-name="Muz-TV" group-title="Music" tvg-language="rus" tvg-quality="576p",Muz-TV
@@ -140,9 +149,6 @@ http://s7.merlive.am/o2tv/index.m3u8
 
 #EXTINF:-1 tvg-id="RUTV.ru" tvg-name="RU.TV" group-title="Music" tvg-language="rus" tvg-quality="576p",RU.TV
 http://31.148.48.15/RU_TV/index.m3u8
-
-#EXTINF:-1 tvg-id="RUTV.ru" tvg-name="RU.TV" group-title="Music" tvg-language="rus" tvg-quality="576p",RU.TV
-http://s7.merlive.am/RUTV/index.m3u8
 
 #EXTINF:-1 tvg-id="RUTV.ru" tvg-name="RU.TV" group-title="Music" tvg-language="rus" tvg-quality="576p",RU.TV
 http://stream.mcquack.net/109/index.m3u8

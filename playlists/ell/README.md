@@ -4,7 +4,7 @@
 
 Find free Greek live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**86 channels · 97 stream entries**
+**91 channels · 102 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/ell/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 97 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/all.m3u` |
-| HD | 71 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/hd.m3u` |
+| All channels | 102 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/all.m3u` |
+| HD | 76 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/hd.m3u` |
 | SD / unknown | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/sd.m3u` |
 
 <a id="categories"></a>
@@ -26,9 +26,9 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/sports.m3u` |
-| Movies | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/movies.m3u` |
-| News | 14 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/news.m3u` |
-| Music | 8 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/music.m3u` |
+| Movies | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/movies.m3u` |
+| News | 15 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/news.m3u` |
+| Music | 9 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/music.m3u` |
 | Kids | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/kids.m3u` |
 | Entertainment | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/entertainment.m3u` |
 | Animation | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/animation.m3u` |
@@ -50,6 +50,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Aeolos TV | AeolosTV.gr | 1080p | 1 |
 | Aigaio TV | AigaioTV.gr | 720p | 1 |
 | Alert TV | AlertTV.gr | 576p | 1 |
+| Alfa Dramas | AlfaDramas.gr | 720p | 1 |
 | Alfa Sport | AlfaSport.cy | 1080p | 1 |
 | Alpha TV | AlphaTV.gr | 1080p | 1 |
 | ANT1 | ANT1.gr | 1080p | 1 |
@@ -63,6 +64,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Cartoonito CEE | CartoonitoCEE.uk | 576i | 1 |
 | Center TV | CenterTV.gr | 1080p | 1 |
 | Channel 8 | Channel8.gr | 1080p | 1 |
+| Choice | Choice.gr | 1080p | 1 |
 | City Channel | CityChannel.cy | 720p | 1 |
 | Corfu Channel | CorfuChannel.gr | 720p | 1 |
 | DELTA TV | DELTATV.gr | 720p | 1 |
@@ -109,6 +111,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Panik TV | PanikTV.gr | 1080p | 1 |
 | Pella TV | PellaTV.gr | 576p | 1 |
 | Play TV | PlayTV.gr | 480p | 1 |
+| Pronews TV | PronewsTV.gr | 720p | 1 |
+| Real Music TV | RealMusicTV.gr | 720p | 1 |
 | Reload Play | ReloadPlay.gr | 720p | 1 |
 | RIK 1 | RIK1.cy | 576i | 2 |
 | RIK 2 | RIK2.cy | 576i | 2 |
@@ -127,6 +131,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TRT | TRT.gr | 720p | 1 |
 | TV 100 | TV100.gr | 720p | 1 |
 | TV Creta | TVCreta.gr | 540p | 2 |
+| TV Rodopi | TVRodopi.gr | 1080p | 1 |
 | Vergina TV | VerginaTV.gr | 1080p | 1 |
 | Vouli TV | VouliTV.cy | 1080p | 1 |
 | Xplore | Xplore.gr | 714p | 1 |

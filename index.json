@@ -7,11 +7,11 @@
         {
           "id": "animation",
           "path": "playlists/eng/animation.m3u",
-          "streams": 83,
+          "streams": 84,
           "channels": 49,
           "hd": {
             "path": "playlists/eng/animation_hd.m3u",
-            "streams": 65,
+            "streams": 66,
             "channels": 43
           },
           "sd": {
@@ -55,12 +55,12 @@
         {
           "id": "classic",
           "path": "playlists/eng/classic.m3u",
-          "streams": 52,
-          "channels": 42,
+          "streams": 53,
+          "channels": 43,
           "hd": {
             "path": "playlists/eng/classic_hd.m3u",
-            "streams": 34,
-            "channels": 25
+            "streams": 35,
+            "channels": 26
           },
           "sd": {
             "path": "playlists/eng/classic_sd.m3u",
@@ -71,8 +71,8 @@
         {
           "id": "comedy",
           "path": "playlists/eng/comedy.m3u",
-          "streams": 166,
-          "channels": 78,
+          "streams": 167,
+          "channels": 79,
           "hd": {
             "path": "playlists/eng/comedy_hd.m3u",
             "streams": 143,
@@ -80,8 +80,8 @@
           },
           "sd": {
             "path": "playlists/eng/comedy_sd.m3u",
-            "streams": 23,
-            "channels": 15
+            "streams": 24,
+            "channels": 16
           }
         },
         {
@@ -103,12 +103,12 @@
         {
           "id": "culture",
           "path": "playlists/eng/culture.m3u",
-          "streams": 66,
-          "channels": 45,
+          "streams": 67,
+          "channels": 46,
           "hd": {
             "path": "playlists/eng/culture_hd.m3u",
-            "streams": 51,
-            "channels": 36
+            "streams": 52,
+            "channels": 37
           },
           "sd": {
             "path": "playlists/eng/culture_sd.m3u",
@@ -151,11 +151,11 @@
         {
           "id": "entertainment",
           "path": "playlists/eng/entertainment.m3u",
-          "streams": 341,
+          "streams": 342,
           "channels": 217,
           "hd": {
             "path": "playlists/eng/entertainment_hd.m3u",
-            "streams": 278,
+            "streams": 279,
             "channels": 179
           },
           "sd": {
@@ -184,15 +184,15 @@
           "id": "general",
           "path": "playlists/eng/general.m3u",
           "streams": 561,
-          "channels": 297,
+          "channels": 296,
           "hd": {
             "path": "playlists/eng/general_hd.m3u",
-            "streams": 426,
-            "channels": 213
+            "streams": 425,
+            "channels": 212
           },
           "sd": {
             "path": "playlists/eng/general_sd.m3u",
-            "streams": 135,
+            "streams": 136,
             "channels": 101
           }
         },
@@ -203,12 +203,12 @@
           "channels": 136,
           "hd": {
             "path": "playlists/eng/kids_hd.m3u",
-            "streams": 162,
+            "streams": 163,
             "channels": 98
           },
           "sd": {
             "path": "playlists/eng/kids_sd.m3u",
-            "streams": 71,
+            "streams": 70,
             "channels": 56
           }
         },
@@ -247,8 +247,8 @@
         {
           "id": "movies",
           "path": "playlists/eng/movies.m3u",
-          "streams": 255,
-          "channels": 164,
+          "streams": 258,
+          "channels": 166,
           "hd": {
             "path": "playlists/eng/movies_hd.m3u",
             "streams": 195,
@@ -256,15 +256,15 @@
           },
           "sd": {
             "path": "playlists/eng/movies_sd.m3u",
-            "streams": 60,
-            "channels": 51
+            "streams": 63,
+            "channels": 54
           }
         },
         {
           "id": "music",
           "path": "playlists/eng/music.m3u",
-          "streams": 243,
-          "channels": 161,
+          "streams": 242,
+          "channels": 160,
           "hd": {
             "path": "playlists/eng/music_hd.m3u",
             "streams": 193,
@@ -272,8 +272,8 @@
           },
           "sd": {
             "path": "playlists/eng/music_sd.m3u",
-            "streams": 50,
-            "channels": 45
+            "streams": 49,
+            "channels": 44
           }
         },
         {
@@ -391,12 +391,12 @@
         {
           "id": "sports",
           "path": "playlists/eng/sports.m3u",
-          "streams": 325,
-          "channels": 150,
+          "streams": 326,
+          "channels": 151,
           "hd": {
             "path": "playlists/eng/sports_hd.m3u",
-            "streams": 270,
-            "channels": 123
+            "streams": 271,
+            "channels": 124
           },
           "sd": {
             "path": "playlists/eng/sports_sd.m3u",
@@ -439,18 +439,18 @@
       ],
       "all": {
         "path": "playlists/eng/all.m3u",
-        "streams": 4428,
-        "channels": 2474
+        "streams": 4434,
+        "channels": 2476
       },
       "hd": {
         "path": "playlists/eng/hd.m3u",
-        "streams": 3404,
-        "channels": 1929
+        "streams": 3408,
+        "channels": 1931
       },
       "sd": {
         "path": "playlists/eng/sd.m3u",
-        "streams": 1024,
-        "channels": 779
+        "streams": 1026,
+        "channels": 781
       }
     },
     {
@@ -2511,11 +2511,11 @@
         {
           "id": "general",
           "path": "playlists/ben/general.m3u",
-          "streams": 29,
+          "streams": 28,
           "channels": 19,
           "hd": {
             "path": "playlists/ben/general_hd.m3u",
-            "streams": 16,
+            "streams": 15,
             "channels": 10
           },
           "sd": {
@@ -2655,12 +2655,12 @@
       ],
       "all": {
         "path": "playlists/ben/all.m3u",
-        "streams": 164,
+        "streams": 163,
         "channels": 94
       },
       "hd": {
         "path": "playlists/ben/hd.m3u",
-        "streams": 91,
+        "streams": 90,
         "channels": 68
       },
       "sd": {
@@ -3717,22 +3717,6 @@
       "name": "Cebuano",
       "categories": [
         {
-          "id": "general",
-          "path": "playlists/ceb/general.m3u",
-          "streams": 1,
-          "channels": 1,
-          "hd": {
-            "path": "playlists/ceb/general_hd.m3u",
-            "streams": 1,
-            "channels": 1
-          },
-          "sd": {
-            "path": "playlists/ceb/general_sd.m3u",
-            "streams": 0,
-            "channels": 0
-          }
-        },
-        {
           "id": "religious",
           "path": "playlists/ceb/religious.m3u",
           "streams": 1,
@@ -3751,13 +3735,13 @@
       ],
       "all": {
         "path": "playlists/ceb/all.m3u",
-        "streams": 2,
-        "channels": 2
+        "streams": 1,
+        "channels": 1
       },
       "hd": {
         "path": "playlists/ceb/hd.m3u",
-        "streams": 2,
-        "channels": 2
+        "streams": 1,
+        "channels": 1
       },
       "sd": {
         "path": "playlists/ceb/sd.m3u",
@@ -3855,6 +3839,43 @@
       },
       "sd": {
         "path": "playlists/cnu/sd.m3u",
+        "streams": 0,
+        "channels": 0
+      }
+    },
+    {
+      "code": "nya",
+      "name": "Chewa",
+      "categories": [
+        {
+          "id": "sports",
+          "path": "playlists/nya/sports.m3u",
+          "streams": 1,
+          "channels": 1,
+          "hd": {
+            "path": "playlists/nya/sports_hd.m3u",
+            "streams": 1,
+            "channels": 1
+          },
+          "sd": {
+            "path": "playlists/nya/sports_sd.m3u",
+            "streams": 0,
+            "channels": 0
+          }
+        }
+      ],
+      "all": {
+        "path": "playlists/nya/all.m3u",
+        "streams": 1,
+        "channels": 1
+      },
+      "hd": {
+        "path": "playlists/nya/hd.m3u",
+        "streams": 1,
+        "channels": 1
+      },
+      "sd": {
+        "path": "playlists/nya/sd.m3u",
         "streams": 0,
         "channels": 0
       }
@@ -4068,7 +4089,7 @@
         {
           "id": "general",
           "path": "playlists/zho/general.m3u",
-          "streams": 92,
+          "streams": 93,
           "channels": 54,
           "hd": {
             "path": "playlists/zho/general_hd.m3u",
@@ -4077,7 +4098,7 @@
           },
           "sd": {
             "path": "playlists/zho/general_sd.m3u",
-            "streams": 55,
+            "streams": 56,
             "channels": 39
           }
         },
@@ -4292,7 +4313,7 @@
       ],
       "all": {
         "path": "playlists/zho/all.m3u",
-        "streams": 376,
+        "streams": 377,
         "channels": 219
       },
       "hd": {
@@ -4302,7 +4323,7 @@
       },
       "sd": {
         "path": "playlists/zho/sd.m3u",
-        "streams": 179,
+        "streams": 180,
         "channels": 127
       }
     },
@@ -7610,12 +7631,12 @@
         {
           "id": "movies",
           "path": "playlists/ell/movies.m3u",
-          "streams": 2,
-          "channels": 2,
+          "streams": 3,
+          "channels": 3,
           "hd": {
             "path": "playlists/ell/movies_hd.m3u",
-            "streams": 1,
-            "channels": 1
+            "streams": 2,
+            "channels": 2
           },
           "sd": {
             "path": "playlists/ell/movies_sd.m3u",
@@ -7626,12 +7647,12 @@
         {
           "id": "music",
           "path": "playlists/ell/music.m3u",
-          "streams": 8,
-          "channels": 8,
+          "streams": 9,
+          "channels": 9,
           "hd": {
             "path": "playlists/ell/music_hd.m3u",
-            "streams": 7,
-            "channels": 7
+            "streams": 8,
+            "channels": 8
           },
           "sd": {
             "path": "playlists/ell/music_sd.m3u",
@@ -7642,12 +7663,12 @@
         {
           "id": "news",
           "path": "playlists/ell/news.m3u",
-          "streams": 14,
-          "channels": 14,
+          "streams": 15,
+          "channels": 15,
           "hd": {
             "path": "playlists/ell/news_hd.m3u",
-            "streams": 10,
-            "channels": 10
+            "streams": 11,
+            "channels": 11
           },
           "sd": {
             "path": "playlists/ell/news_sd.m3u",
@@ -7706,13 +7727,13 @@
       ],
       "all": {
         "path": "playlists/ell/all.m3u",
-        "streams": 97,
-        "channels": 86
+        "streams": 102,
+        "channels": 91
       },
       "hd": {
         "path": "playlists/ell/hd.m3u",
-        "streams": 71,
-        "channels": 65
+        "streams": 76,
+        "channels": 70
       },
       "sd": {
         "path": "playlists/ell/sd.m3u",
@@ -8546,12 +8567,12 @@
         {
           "id": "movies",
           "path": "playlists/hin/movies.m3u",
-          "streams": 71,
-          "channels": 30,
+          "streams": 70,
+          "channels": 29,
           "hd": {
             "path": "playlists/hin/movies_hd.m3u",
-            "streams": 17,
-            "channels": 15
+            "streams": 16,
+            "channels": 14
           },
           "sd": {
             "path": "playlists/hin/movies_sd.m3u",
@@ -8674,13 +8695,13 @@
       ],
       "all": {
         "path": "playlists/hin/all.m3u",
-        "streams": 792,
-        "channels": 323
+        "streams": 791,
+        "channels": 322
       },
       "hd": {
         "path": "playlists/hin/hd.m3u",
-        "streams": 295,
-        "channels": 209
+        "streams": 294,
+        "channels": 208
       },
       "sd": {
         "path": "playlists/hin/sd.m3u",
@@ -10672,7 +10693,7 @@
         {
           "id": "kids",
           "path": "playlists/kaz/kids.m3u",
-          "streams": 9,
+          "streams": 8,
           "channels": 3,
           "hd": {
             "path": "playlists/kaz/kids_hd.m3u",
@@ -10681,7 +10702,7 @@
           },
           "sd": {
             "path": "playlists/kaz/kids_sd.m3u",
-            "streams": 6,
+            "streams": 5,
             "channels": 2
           }
         },
@@ -10752,7 +10773,7 @@
       ],
       "all": {
         "path": "playlists/kaz/all.m3u",
-        "streams": 73,
+        "streams": 72,
         "channels": 45
       },
       "hd": {
@@ -10762,7 +10783,7 @@
       },
       "sd": {
         "path": "playlists/kaz/sd.m3u",
-        "streams": 47,
+        "streams": 46,
         "channels": 31
       }
     },
@@ -11913,6 +11934,59 @@
       }
     },
     {
+      "code": "lat",
+      "name": "Latin",
+      "categories": [
+        {
+          "id": "comedy",
+          "path": "playlists/lat/comedy.m3u",
+          "streams": 1,
+          "channels": 1,
+          "hd": {
+            "path": "playlists/lat/comedy_hd.m3u",
+            "streams": 0,
+            "channels": 0
+          },
+          "sd": {
+            "path": "playlists/lat/comedy_sd.m3u",
+            "streams": 1,
+            "channels": 1
+          }
+        },
+        {
+          "id": "movies",
+          "path": "playlists/lat/movies.m3u",
+          "streams": 2,
+          "channels": 2,
+          "hd": {
+            "path": "playlists/lat/movies_hd.m3u",
+            "streams": 0,
+            "channels": 0
+          },
+          "sd": {
+            "path": "playlists/lat/movies_sd.m3u",
+            "streams": 2,
+            "channels": 2
+          }
+        }
+      ],
+      "all": {
+        "path": "playlists/lat/all.m3u",
+        "streams": 2,
+        "channels": 2
+      },
+      "hd": {
+        "path": "playlists/lat/hd.m3u",
+        "streams": 0,
+        "channels": 0
+      },
+      "sd": {
+        "path": "playlists/lat/sd.m3u",
+        "streams": 2,
+        "channels": 2
+      }
+    },
+    {
       "code": "lav",
       "name": "Latvian",
       "categories": [
@@ -12923,8 +12997,8 @@
         {
           "id": "entertainment",
           "path": "playlists/mal/entertainment.m3u",
-          "streams": 59,
-          "channels": 35,
+          "streams": 60,
+          "channels": 36,
           "hd": {
             "path": "playlists/mal/entertainment_hd.m3u",
             "streams": 25,
@@ -12932,8 +13006,8 @@
           },
           "sd": {
             "path": "playlists/mal/entertainment_sd.m3u",
-            "streams": 34,
-            "channels": 14
+            "streams": 35,
+            "channels": 15
           }
         },
         {
@@ -13051,8 +13125,8 @@
       ],
       "all": {
         "path": "playlists/mal/all.m3u",
-        "streams": 161,
-        "channels": 82
+        "streams": 162,
+        "channels": 83
       },
       "hd": {
         "path": "playlists/mal/hd.m3u",
@@ -13061,8 +13135,8 @@
       },
       "sd": {
         "path": "playlists/mal/sd.m3u",
-        "streams": 105,
-        "channels": 47
+        "streams": 106,
+        "channels": 48
       }
     },
     {
@@ -15160,11 +15234,11 @@
         {
           "id": "animation",
           "path": "playlists/por/animation.m3u",
-          "streams": 33,
+          "streams": 34,
           "channels": 18,
           "hd": {
             "path": "playlists/por/animation_hd.m3u",
-            "streams": 25,
+            "streams": 26,
             "channels": 16
           },
           "sd": {
@@ -15352,11 +15426,11 @@
         {
           "id": "kids",
           "path": "playlists/por/kids.m3u",
-          "streams": 50,
+          "streams": 51,
           "channels": 32,
           "hd": {
             "path": "playlists/por/kids_hd.m3u",
-            "streams": 36,
+            "streams": 37,
             "channels": 27
           },
           "sd": {
@@ -15560,12 +15634,12 @@
       ],
       "all": {
         "path": "playlists/por/all.m3u",
-        "streams": 629,
+        "streams": 630,
         "channels": 468
       },
       "hd": {
         "path": "playlists/por/hd.m3u",
-        "streams": 490,
+        "streams": 491,
         "channels": 372
       },
       "sd": {
@@ -15863,8 +15937,8 @@
         {
           "id": "movies",
           "path": "playlists/ron/movies.m3u",
-          "streams": 20,
-          "channels": 16,
+          "streams": 17,
+          "channels": 15,
           "hd": {
             "path": "playlists/ron/movies_hd.m3u",
             "streams": 4,
@@ -15872,8 +15946,8 @@
           },
           "sd": {
             "path": "playlists/ron/movies_sd.m3u",
-            "streams": 16,
-            "channels": 12
+            "streams": 13,
+            "channels": 11
           }
         },
         {
@@ -15883,13 +15957,13 @@
           "channels": 42,
           "hd": {
             "path": "playlists/ron/music_hd.m3u",
-            "streams": 19,
-            "channels": 19
+            "streams": 20,
+            "channels": 20
           },
           "sd": {
             "path": "playlists/ron/music_sd.m3u",
-            "streams": 26,
-            "channels": 24
+            "streams": 25,
+            "channels": 23
           }
         },
         {
@@ -15911,12 +15985,12 @@
         {
           "id": "outdoor",
           "path": "playlists/ron/outdoor.m3u",
-          "streams": 4,
-          "channels": 3,
+          "streams": 5,
+          "channels": 4,
           "hd": {
             "path": "playlists/ron/outdoor_hd.m3u",
-            "streams": 2,
-            "channels": 2
+            "streams": 3,
+            "channels": 3
           },
           "sd": {
             "path": "playlists/ron/outdoor_sd.m3u",
@@ -16007,18 +16081,18 @@
       ],
       "all": {
         "path": "playlists/ron/all.m3u",
-        "streams": 280,
+        "streams": 278,
         "channels": 242
       },
       "hd": {
         "path": "playlists/ron/hd.m3u",
-        "streams": 107,
-        "channels": 98
+        "streams": 109,
+        "channels": 100
       },
       "sd": {
         "path": "playlists/ron/sd.m3u",
-        "streams": 173,
-        "channels": 155
+        "streams": 169,
+        "channels": 153
       }
     },
     {
@@ -16134,7 +16208,7 @@
         {
           "id": "animation",
           "path": "playlists/rus/animation.m3u",
-          "streams": 13,
+          "streams": 12,
           "channels": 5,
           "hd": {
             "path": "playlists/rus/animation_hd.m3u",
@@ -16143,14 +16217,14 @@
           },
           "sd": {
             "path": "playlists/rus/animation_sd.m3u",
-            "streams": 10,
+            "streams": 9,
             "channels": 3
           }
         },
         {
           "id": "auto",
           "path": "playlists/rus/auto.m3u",
-          "streams": 7,
+          "streams": 8,
           "channels": 4,
           "hd": {
             "path": "playlists/rus/auto_hd.m3u",
@@ -16159,7 +16233,7 @@
           },
           "sd": {
             "path": "playlists/rus/auto_sd.m3u",
-            "streams": 5,
+            "streams": 6,
             "channels": 3
           }
         },
@@ -16182,12 +16256,12 @@
         {
           "id": "classic",
           "path": "playlists/rus/classic.m3u",
-          "streams": 16,
-          "channels": 7,
+          "streams": 17,
+          "channels": 8,
           "hd": {
             "path": "playlists/rus/classic_hd.m3u",
-            "streams": 5,
-            "channels": 4
+            "streams": 6,
+            "channels": 5
           },
           "sd": {
             "path": "playlists/rus/classic_sd.m3u",
@@ -16198,8 +16272,8 @@
         {
           "id": "comedy",
           "path": "playlists/rus/comedy.m3u",
-          "streams": 17,
-          "channels": 10,
+          "streams": 18,
+          "channels": 11,
           "hd": {
             "path": "playlists/rus/comedy_hd.m3u",
             "streams": 6,
@@ -16207,8 +16281,8 @@
           },
           "sd": {
             "path": "playlists/rus/comedy_sd.m3u",
-            "streams": 11,
-            "channels": 4
+            "streams": 12,
+            "channels": 5
           }
         },
         {
@@ -16230,12 +16304,12 @@
         {
           "id": "culture",
           "path": "playlists/rus/culture.m3u",
-          "streams": 20,
-          "channels": 7,
+          "streams": 24,
+          "channels": 8,
           "hd": {
             "path": "playlists/rus/culture_hd.m3u",
-            "streams": 10,
-            "channels": 5
+            "streams": 14,
+            "channels": 6
           },
           "sd": {
             "path": "playlists/rus/culture_sd.m3u",
@@ -16262,7 +16336,7 @@
         {
           "id": "education",
           "path": "playlists/rus/education.m3u",
-          "streams": 11,
+          "streams": 10,
           "channels": 4,
           "hd": {
             "path": "playlists/rus/education_hd.m3u",
@@ -16271,7 +16345,7 @@
           },
           "sd": {
             "path": "playlists/rus/education_sd.m3u",
-            "streams": 9,
+            "streams": 8,
             "channels": 4
           }
         },
@@ -16310,24 +16384,24 @@
         {
           "id": "general",
           "path": "playlists/rus/general.m3u",
-          "streams": 228,
-          "channels": 111,
+          "streams": 375,
+          "channels": 118,
           "hd": {
             "path": "playlists/rus/general_hd.m3u",
-            "streams": 105,
-            "channels": 67
+            "streams": 218,
+            "channels": 74
           },
           "sd": {
             "path": "playlists/rus/general_sd.m3u",
-            "streams": 123,
-            "channels": 62
+            "streams": 157,
+            "channels": 63
           }
         },
         {
           "id": "kids",
           "path": "playlists/rus/kids.m3u",
-          "streams": 97,
-          "channels": 37,
+          "streams": 90,
+          "channels": 36,
           "hd": {
             "path": "playlists/rus/kids_hd.m3u",
             "streams": 23,
@@ -16335,8 +16409,8 @@
           },
           "sd": {
             "path": "playlists/rus/kids_sd.m3u",
-            "streams": 74,
-            "channels": 28
+            "streams": 67,
+            "channels": 27
           }
         },
         {
@@ -16374,23 +16448,23 @@
         {
           "id": "movies",
           "path": "playlists/rus/movies.m3u",
-          "streams": 161,
-          "channels": 87,
+          "streams": 176,
+          "channels": 92,
           "hd": {
             "path": "playlists/rus/movies_hd.m3u",
-            "streams": 69,
+            "streams": 70,
             "channels": 60
           },
           "sd": {
             "path": "playlists/rus/movies_sd.m3u",
-            "streams": 92,
-            "channels": 48
+            "streams": 106,
+            "channels": 55
           }
         },
         {
           "id": "music",
           "path": "playlists/rus/music.m3u",
-          "streams": 90,
+          "streams": 92,
           "channels": 47,
           "hd": {
             "path": "playlists/rus/music_hd.m3u",
@@ -16399,23 +16473,23 @@
           },
           "sd": {
             "path": "playlists/rus/music_sd.m3u",
-            "streams": 58,
+            "streams": 60,
             "channels": 27
           }
         },
         {
           "id": "news",
           "path": "playlists/rus/news.m3u",
-          "streams": 70,
+          "streams": 152,
           "channels": 32,
           "hd": {
             "path": "playlists/rus/news_hd.m3u",
-            "streams": 39,
+            "streams": 41,
             "channels": 25
           },
           "sd": {
             "path": "playlists/rus/news_sd.m3u",
-            "streams": 31,
+            "streams": 111,
             "channels": 14
           }
         },
@@ -16486,7 +16560,7 @@
         {
           "id": "series",
           "path": "playlists/rus/series.m3u",
-          "streams": 44,
+          "streams": 45,
           "channels": 29,
           "hd": {
             "path": "playlists/rus/series_hd.m3u",
@@ -16495,7 +16569,7 @@
           },
           "sd": {
             "path": "playlists/rus/series_sd.m3u",
-            "streams": 19,
+            "streams": 20,
             "channels": 13
           }
         },
@@ -16550,18 +16624,18 @@
       ],
       "all": {
         "path": "playlists/rus/all.m3u",
-        "streams": 1188,
-        "channels": 584
+        "streams": 1434,
+        "channels": 597
       },
       "hd": {
         "path": "playlists/rus/hd.m3u",
-        "streams": 473,
-        "channels": 362
+        "streams": 595,
+        "channels": 371
       },
       "sd": {
         "path": "playlists/rus/sd.m3u",
-        "streams": 715,
-        "channels": 343
+        "streams": 839,
+        "channels": 350
       }
     },
     {
@@ -17585,12 +17659,12 @@
         {
           "id": "animation",
           "path": "playlists/spa/animation.m3u",
-          "streams": 61,
-          "channels": 36,
+          "streams": 65,
+          "channels": 37,
           "hd": {
             "path": "playlists/spa/animation_hd.m3u",
-            "streams": 52,
-            "channels": 34
+            "streams": 56,
+            "channels": 35
           },
           "sd": {
             "path": "playlists/spa/animation_sd.m3u",
@@ -17601,11 +17675,11 @@
         {
           "id": "auto",
           "path": "playlists/spa/auto.m3u",
-          "streams": 4,
+          "streams": 5,
           "channels": 4,
           "hd": {
             "path": "playlists/spa/auto_hd.m3u",
-            "streams": 3,
+            "streams": 4,
             "channels": 3
           },
           "sd": {
@@ -17649,11 +17723,11 @@
         {
           "id": "comedy",
           "path": "playlists/spa/comedy.m3u",
-          "streams": 21,
+          "streams": 23,
           "channels": 18,
           "hd": {
             "path": "playlists/spa/comedy_hd.m3u",
-            "streams": 19,
+            "streams": 21,
             "channels": 16
           },
           "sd": {
@@ -17665,11 +17739,11 @@
         {
           "id": "cooking",
           "path": "playlists/spa/cooking.m3u",
-          "streams": 7,
+          "streams": 8,
           "channels": 4,
           "hd": {
             "path": "playlists/spa/cooking_hd.m3u",
-            "streams": 7,
+            "streams": 8,
             "channels": 4
           },
           "sd": {
@@ -17697,11 +17771,11 @@
         {
           "id": "documentary",
           "path": "playlists/spa/documentary.m3u",
-          "streams": 44,
+          "streams": 45,
           "channels": 20,
           "hd": {
             "path": "playlists/spa/documentary_hd.m3u",
-            "streams": 32,
+            "streams": 33,
             "channels": 17
           },
           "sd": {
@@ -17729,12 +17803,12 @@
         {
           "id": "entertainment",
           "path": "playlists/spa/entertainment.m3u",
-          "streams": 257,
-          "channels": 176,
+          "streams": 261,
+          "channels": 177,
           "hd": {
             "path": "playlists/spa/entertainment_hd.m3u",
-            "streams": 210,
-            "channels": 147
+            "streams": 214,
+            "channels": 148
           },
           "sd": {
             "path": "playlists/spa/entertainment_sd.m3u",
@@ -17745,12 +17819,12 @@
         {
           "id": "family",
           "path": "playlists/spa/family.m3u",
-          "streams": 23,
-          "channels": 11,
+          "streams": 25,
+          "channels": 12,
           "hd": {
             "path": "playlists/spa/family_hd.m3u",
-            "streams": 15,
-            "channels": 8
+            "streams": 17,
+            "channels": 9
           },
           "sd": {
             "path": "playlists/spa/family_sd.m3u",
@@ -17761,27 +17835,27 @@
         {
           "id": "general",
           "path": "playlists/spa/general.m3u",
-          "streams": 1241,
-          "channels": 892,
+          "streams": 1250,
+          "channels": 896,
           "hd": {
             "path": "playlists/spa/general_hd.m3u",
-            "streams": 1015,
-            "channels": 743
+            "streams": 1022,
+            "channels": 748
           },
           "sd": {
             "path": "playlists/spa/general_sd.m3u",
-            "streams": 226,
-            "channels": 198
+            "streams": 228,
+            "channels": 199
           }
         },
         {
           "id": "kids",
           "path": "playlists/spa/kids.m3u",
-          "streams": 95,
+          "streams": 102,
           "channels": 51,
           "hd": {
             "path": "playlists/spa/kids_hd.m3u",
-            "streams": 76,
+            "streams": 83,
             "channels": 47
           },
           "sd": {
@@ -17809,12 +17883,12 @@
         {
           "id": "lifestyle",
           "path": "playlists/spa/lifestyle.m3u",
-          "streams": 21,
+          "streams": 24,
           "channels": 18,
           "hd": {
             "path": "playlists/spa/lifestyle_hd.m3u",
-            "streams": 18,
-            "channels": 15
+            "streams": 21,
+            "channels": 16
           },
           "sd": {
             "path": "playlists/spa/lifestyle_sd.m3u",
@@ -17825,11 +17899,11 @@
         {
           "id": "movies",
           "path": "playlists/spa/movies.m3u",
-          "streams": 134,
+          "streams": 139,
           "channels": 96,
           "hd": {
             "path": "playlists/spa/movies_hd.m3u",
-            "streams": 105,
+            "streams": 110,
             "channels": 80
           },
           "sd": {
@@ -17857,16 +17931,16 @@
         {
           "id": "news",
           "path": "playlists/spa/news.m3u",
-          "streams": 210,
+          "streams": 212,
           "channels": 126,
           "hd": {
             "path": "playlists/spa/news_hd.m3u",
-            "streams": 158,
+            "streams": 159,
             "channels": 99
           },
           "sd": {
             "path": "playlists/spa/news_sd.m3u",
-            "streams": 52,
+            "streams": 53,
             "channels": 45
           }
         },
@@ -17937,11 +18011,11 @@
         {
           "id": "science",
           "path": "playlists/spa/science.m3u",
-          "streams": 5,
+          "streams": 6,
           "channels": 4,
           "hd": {
             "path": "playlists/spa/science_hd.m3u",
-            "streams": 5,
+            "streams": 6,
             "channels": 4
           },
           "sd": {
@@ -17953,12 +18027,12 @@
         {
           "id": "series",
           "path": "playlists/spa/series.m3u",
-          "streams": 107,
-          "channels": 73,
+          "streams": 112,
+          "channels": 74,
           "hd": {
             "path": "playlists/spa/series_hd.m3u",
-            "streams": 69,
-            "channels": 56
+            "streams": 74,
+            "channels": 57
           },
           "sd": {
             "path": "playlists/spa/series_sd.m3u",
@@ -17985,11 +18059,11 @@
         {
           "id": "sports",
           "path": "playlists/spa/sports.m3u",
-          "streams": 112,
+          "streams": 118,
           "channels": 71,
           "hd": {
             "path": "playlists/spa/sports_hd.m3u",
-            "streams": 91,
+            "streams": 97,
             "channels": 64
           },
           "sd": {
@@ -18033,18 +18107,18 @@
       ],
       "all": {
         "path": "playlists/spa/all.m3u",
-        "streams": 3213,
-        "channels": 2325
+        "streams": 3263,
+        "channels": 2329
       },
       "hd": {
         "path": "playlists/spa/hd.m3u",
-        "streams": 2525,
-        "channels": 1885
+        "streams": 2572,
+        "channels": 1891
       },
       "sd": {
         "path": "playlists/spa/sd.m3u",
-        "streams": 688,
-        "channels": 605
+        "streams": 691,
+        "channels": 606
       }
     },
     {
@@ -18632,12 +18706,12 @@
         {
           "id": "general",
           "path": "playlists/tgl/general.m3u",
-          "streams": 4,
-          "channels": 4,
+          "streams": 3,
+          "channels": 3,
           "hd": {
             "path": "playlists/tgl/general_hd.m3u",
-            "streams": 4,
-            "channels": 4
+            "streams": 3,
+            "channels": 3
           },
           "sd": {
             "path": "playlists/tgl/general_sd.m3u",
@@ -18680,13 +18754,13 @@
       ],
       "all": {
         "path": "playlists/tgl/all.m3u",
-        "streams": 10,
-        "channels": 10
+        "streams": 9,
+        "channels": 9
       },
       "hd": {
         "path": "playlists/tgl/hd.m3u",
-        "streams": 9,
-        "channels": 9
+        "streams": 8,
+        "channels": 8
       },
       "sd": {
         "path": "playlists/tgl/sd.m3u",
@@ -21129,7 +21203,7 @@
         {
           "id": "movies",
           "path": "playlists/uzb/movies.m3u",
-          "streams": 3,
+          "streams": 4,
           "channels": 2,
           "hd": {
             "path": "playlists/uzb/movies_hd.m3u",
@@ -21138,8 +21212,8 @@
           },
           "sd": {
             "path": "playlists/uzb/movies_sd.m3u",
-            "streams": 0,
-            "channels": 0
+            "streams": 1,
+            "channels": 1
           }
         },
         {
@@ -21193,7 +21267,7 @@
       ],
       "all": {
         "path": "playlists/uzb/all.m3u",
-        "streams": 38,
+        "streams": 39,
         "channels": 34
       },
       "hd": {
@@ -21203,8 +21277,8 @@
       },
       "sd": {
         "path": "playlists/uzb/sd.m3u",
-        "streams": 15,
-        "channels": 15
+        "streams": 16,
+        "channels": 16
       }
     },
     {
@@ -21315,11 +21389,11 @@
         {
           "id": "education",
           "path": "playlists/vie/education.m3u",
-          "streams": 5,
+          "streams": 6,
           "channels": 3,
           "hd": {
             "path": "playlists/vie/education_hd.m3u",
-            "streams": 5,
+            "streams": 6,
             "channels": 3
           },
           "sd": {
@@ -21363,12 +21437,12 @@
         {
           "id": "general",
           "path": "playlists/vie/general.m3u",
-          "streams": 34,
-          "channels": 26,
+          "streams": 37,
+          "channels": 27,
           "hd": {
             "path": "playlists/vie/general_hd.m3u",
-            "streams": 30,
-            "channels": 23
+            "streams": 33,
+            "channels": 24
           },
           "sd": {
             "path": "playlists/vie/general_sd.m3u",
@@ -21379,11 +21453,11 @@
         {
           "id": "kids",
           "path": "playlists/vie/kids.m3u",
-          "streams": 4,
+          "streams": 5,
           "channels": 4,
           "hd": {
             "path": "playlists/vie/kids_hd.m3u",
-            "streams": 4,
+            "streams": 5,
             "channels": 4
           },
           "sd": {
@@ -21491,11 +21565,11 @@
         {
           "id": "science",
           "path": "playlists/vie/science.m3u",
-          "streams": 1,
+          "streams": 2,
           "channels": 1,
           "hd": {
             "path": "playlists/vie/science_hd.m3u",
-            "streams": 1,
+            "streams": 2,
             "channels": 1
           },
           "sd": {
@@ -21571,13 +21645,13 @@
       ],
       "all": {
         "path": "playlists/vie/all.m3u",
-        "streams": 140,
-        "channels": 112
+        "streams": 147,
+        "channels": 113
       },
       "hd": {
         "path": "playlists/vie/hd.m3u",
-        "streams": 129,
-        "channels": 103
+        "streams": 136,
+        "channels": 104
       },
       "sd": {
         "path": "playlists/vie/sd.m3u",
@@ -22092,13 +22166,13 @@
     {
       "id": "animation",
       "path": "categories/animation.m3u",
-      "streams": 220,
-      "channels": 120
+      "streams": 223,
+      "channels": 121
     },
     {
       "id": "auto",
       "path": "categories/auto.m3u",
-      "streams": 67,
+      "streams": 69,
       "channels": 32
     },
     {
@@ -22110,31 +22184,31 @@
     {
       "id": "classic",
       "path": "categories/classic.m3u",
-      "streams": 101,
-      "channels": 75
+      "streams": 102,
+      "channels": 76
     },
     {
       "id": "comedy",
       "path": "categories/comedy.m3u",
-      "streams": 249,
-      "channels": 144
+      "streams": 252,
+      "channels": 145
     },
     {
       "id": "cooking",
       "path": "categories/cooking.m3u",
-      "streams": 93,
+      "streams": 94,
       "channels": 56
     },
     {
       "id": "culture",
       "path": "categories/culture.m3u",
-      "streams": 261,
-      "channels": 191
+      "streams": 265,
+      "channels": 192
     },
     {
       "id": "documentary",
       "path": "categories/documentary.m3u",
-      "streams": 380,
+      "streams": 381,
       "channels": 212
     },
     {
@@ -22146,20 +22220,20 @@
     {
       "id": "entertainment",
       "path": "categories/entertainment.m3u",
-      "streams": 1314,
-      "channels": 818
+      "streams": 1319,
+      "channels": 820
     },
     {
       "id": "family",
       "path": "categories/family.m3u",
-      "streams": 99,
-      "channels": 49
+      "streams": 101,
+      "channels": 50
     },
     {
       "id": "general",
       "path": "categories/general.m3u",
-      "streams": 3724,
-      "channels": 2548
+      "streams": 3882,
+      "channels": 2559
     },
     {
       "id": "interactive",
@@ -22170,8 +22244,8 @@
     {
       "id": "kids",
       "path": "categories/kids.m3u",
-      "streams": 648,
-      "channels": 383
+      "streams": 649,
+      "channels": 382
     },
     {
       "id": "legislative",
@@ -22182,32 +22256,32 @@
     {
       "id": "lifestyle",
       "path": "categories/lifestyle.m3u",
-      "streams": 228,
+      "streams": 231,
       "channels": 150
     },
     {
       "id": "movies",
       "path": "categories/movies.m3u",
-      "streams": 977,
-      "channels": 616
+      "streams": 995,
+      "channels": 620
     },
     {
       "id": "music",
       "path": "categories/music.m3u",
-      "streams": 1069,
-      "channels": 762
+      "streams": 1071,
+      "channels": 763
     },
     {
       "id": "news",
       "path": "categories/news.m3u",
-      "streams": 2079,
-      "channels": 1018
+      "streams": 2164,
+      "channels": 1019
     },
     {
       "id": "outdoor",
       "path": "categories/outdoor.m3u",
-      "streams": 149,
-      "channels": 67
+      "streams": 150,
+      "channels": 68
     },
     {
       "id": "public",
@@ -22230,14 +22304,14 @@
     {
       "id": "science",
       "path": "categories/science.m3u",
-      "streams": 35,
+      "streams": 37,
       "channels": 22
     },
     {
       "id": "series",
       "path": "categories/series.m3u",
-      "streams": 729,
-      "channels": 381
+      "streams": 735,
+      "channels": 382
     },
     {
       "id": "shop",
@@ -22248,8 +22322,8 @@
     {
       "id": "sports",
       "path": "categories/sports.m3u",
-      "streams": 784,
-      "channels": 445
+      "streams": 791,
+      "channels": 446
     },
     {
       "id": "travel",

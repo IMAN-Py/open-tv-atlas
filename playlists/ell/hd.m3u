@@ -14,6 +14,9 @@ https://cdn.istoikona.com/aeolostv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="AigaioTV.gr" tvg-name="Aigaio TV" group-title="General" tvg-language="ell" tvg-quality="720p",Aigaio TV
 https://fr.crystalweb.net:1936/aigaiotv/aigaiotv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="AlfaDramas.gr" tvg-name="Alfa Dramas" group-title="Movies" tvg-language="ell" tvg-quality="720p",Alfa Dramas
+https://av.hellasnet.tv/rst/alf/index.m3u8
+
 #EXTINF:-1 tvg-id="AlfaSport.cy" tvg-name="Alfa Sport" group-title="Sports" tvg-language="ell" tvg-quality="1080p",Alfa Sport
 https://dev.aftermind.xyz/edge-hls/unitrust/alfasports/index.m3u8?token=8TXWzhY3h6jrzqEqx
 
@@ -51,6 +54,9 @@ https://eu1.streams.gr:8081/centertv/index.m3u8
 
 #EXTINF:-1 tvg-id="Channel8.gr" tvg-name="Channel 8" group-title="Uncategorized" tvg-language="ell" tvg-quality="1080p",Channel 8
 https://gra1.crystalweb.net:1936/channel8/channel8/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Choice.gr" tvg-name="Choice" group-title="Uncategorized" tvg-language="ell" tvg-quality="1080p",Choice
+https://eu1.streams.gr:8081/choicetv/index.m3u8
 
 #EXTINF:-1 tvg-id="CityChannel.cy" tvg-name="City Channel" group-title="Uncategorized" tvg-language="ell" tvg-quality="720p",City Channel
 https://dev.aftermind.xyz/edge-hls/unitrust/citychannel/index.m3u8?token=8TXWzhY3h6jrzqEqx
@@ -172,6 +178,12 @@ https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8
 #EXTINF:-1 tvg-id="PanikTV.gr" tvg-name="Panik TV" group-title="Music" tvg-language="ell" tvg-quality="1080p",Panik TV
 https://livetv.streams.ovh:1936/paniktv/paniktv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="PronewsTV.gr" tvg-name="Pronews TV" group-title="News" tvg-language="ell" tvg-quality="720p",Pronews TV
+https://pro.free.hr:3887/live/pronewslive.m3u8
+
+#EXTINF:-1 tvg-id="RealMusicTV.gr" tvg-name="Real Music TV" group-title="Music" tvg-language="ell" tvg-quality="720p",Real Music TV
+https://webtv.topwebhost.gr:3302/stream/play.m3u8
+
 #EXTINF:-1 tvg-id="ReloadPlay.gr" tvg-name="Reload Play" group-title="Uncategorized" tvg-language="ell" tvg-quality="720p",Reload Play
 http://web.onair-radio.eu:1935/video/video/playlist.m3u8
 
@@ -215,6 +227,9 @@ https://av.hellasnet.tv/rst/trt/main_stream.m3u8
 
 #EXTINF:-1 tvg-id="TV100.gr" tvg-name="TV 100" group-title="General" tvg-language="ell" tvg-quality="720p",TV 100
 https://gwebstream.net/hls/master.m3u8
+
+#EXTINF:-1 tvg-id="TVRodopi.gr" tvg-name="TV Rodopi" group-title="Uncategorized" tvg-language="ell" tvg-quality="1080p",TV Rodopi
+https://fr.crystalweb.net:1936/tvrodopi/tvrodopi/playlist.m3u8
 
 #EXTINF:-1 tvg-id="VerginaTV.gr" tvg-name="Vergina TV" group-title="Entertainment;News" tvg-language="ell" tvg-quality="1080p",Vergina TV
 https://verginanews.gr:8443/hls_live/stream1.m3u8

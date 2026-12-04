@@ -4,7 +4,7 @@
 
 Find free Vietnamese live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**112 channels · 140 stream entries**
+**113 channels · 147 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/vie/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 140 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/all.m3u` |
-| HD | 129 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/hd.m3u` |
+| All channels | 147 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/all.m3u` |
+| HD | 136 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/hd.m3u` |
 | SD / unknown | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/sd.m3u` |
 
 <a id="categories"></a>
@@ -29,20 +29,20 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 8 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/movies.m3u` |
 | News | 5 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/news.m3u` |
 | Music | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/music.m3u` |
-| Kids | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/kids.m3u` |
+| Kids | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/kids.m3u` |
 | Series | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/series.m3u` |
 | Entertainment | 14 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/entertainment.m3u` |
 | Animation | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/animation.m3u` |
 | Business | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/business.m3u` |
 | Cooking | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/cooking.m3u` |
 | Culture | 6 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/culture.m3u` |
-| Education | 3 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/education.m3u` |
+| Education | 3 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/education.m3u` |
 | Family | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/family.m3u` |
-| General | 26 | 34 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/general.m3u` |
+| General | 27 | 37 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/general.m3u` |
 | Lifestyle | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/lifestyle.m3u` |
 | Outdoor | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/outdoor.m3u` |
 | Religious | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/religious.m3u` |
-| Science | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/science.m3u` |
+| Science | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/science.m3u` |
 | Shop | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/shop.m3u` |
 | Travel | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/travel.m3u` |
 
@@ -56,13 +56,13 @@ Availability is not verified. Use your browser’s Find command to search this t
 | An Ninh TV | AnNinhTV.vn | 1080p | 2 |
 | Asian Food Network | AsianFoodNetwork.sg | 1080p | 1 |
 | AXN Asia | AXNAsia.sg | 720p | 1 |
-| Binh Thuan TV | BinhThuanTV.vn | 1080p | 1 |
+| Binh Thuan TV | BinhThuanTV.vn | 1080p, 720p | 2 |
 | Box Hits | BoxHits.vn | 720p | 1 |
 | Brian TV | BrianTV.la | 720p | 1 |
 | Ca Mau TV | CaMauTV.vn | 720p | 1 |
-| Can Tho TV | CanThoTV.vn | 1080p | 1 |
-| Can Tho TV 2 | CanThoTV2.vn | 1080p | 1 |
-| Can Tho TV 3 | CanThoTV3.vn | 1080p | 1 |
+| Can Tho TV | CanThoTV.vn | 1080p | 2 |
+| Can Tho TV 2 | CanThoTV2.vn | 1080p | 2 |
+| Can Tho TV 3 | CanThoTV3.vn | 1080p | 2 |
 | Cao Bang TV | CaoBangTV.vn | 720p | 1 |
 | Cartoon Network Asia | CartoonNetworkAsia.sg | 720p | 1 |
 | CBeebies Asia | CBeebiesAsia.uk | 720p | 1 |
@@ -77,9 +77,10 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Dong Nai TV 1 | DongNaiTV1.vn | 1080p, 480p, 720p | 4 |
 | Dong Nai TV 2 | DongNaiTV2.vn | 1080p, 720p | 2 |
 | Dong Nai TV 3 | DongNaiTV3.vn | 720p | 2 |
-| Dong Thap TV | DongThapTV.vn | 720p | 1 |
+| Dong Thap TV | DongThapTV.vn | 720p | 2 |
 | GEB Network | GEBNetwork.us | 1080p | 1 |
 | Gia Lai TV | GiaLaiTV.vn | 720p | 1 |
+| Ha Giang TV | HaGiangTV.vn | 720p | 1 |
 | Ha Tinh TV | HaTinhTV.vn | 720p | 1 |
 | HanoiTV1 | HanoiTV1.vn | 720p | 1 |
 | HBO Asia | HBOAsia.sg | 720p | 1 |
@@ -104,7 +105,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Music Box | MusicBox.vn | 720p | 1 |
 | Nghe An TV | NgheAnTV.vn | 720p | 1 |
 | Oh Muang Lao TV | OhMuangLaoTV.la | 720p | 1 |
-| ON BiBi | ONBiBi.vn | 1080p | 1 |
+| ON BiBi | ONBiBi.vn | 1080p | 2 |
 | ON Cine | ONCine.vn | 576i | 1 |
 | ON E Channel | ONEChannel.vn | 1080p | 1 |
 | ON Golf | ONGolf.vn | 1080p | 1 |

@@ -17,6 +17,9 @@ https://play.agenciastreaming.com:8081/agrotv/index.m3u8
 #EXTINF:-1 tvg-id="AgroTV.ro" tvg-name="Agro TV" group-title="Outdoor" tvg-language="ron" tvg-quality="360p",Agro TV
 https://agrotv.streamnet.ro/mobile_tv/agrotv.m3u8
 
+#EXTINF:-1 tvg-id="AgroTVMoldova.md" tvg-name="Agro TV Moldova" group-title="Outdoor" tvg-language="ron" tvg-quality="1080p",Agro TV Moldova
+https://live.agrotv.md/hls/agrotv/index.m3u8
+
 #EXTINF:-1 tvg-id="AgroBrasilTV.br" tvg-name="AgroBrasil TV" group-title="Outdoor" tvg-language="por" tvg-quality="720p",AgroBrasil TV
 http://45.162.230.234:1935/agrobrasiltv/agrobrasiltv/playlist.m3u8
 

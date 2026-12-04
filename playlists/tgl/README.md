@@ -4,7 +4,7 @@
 
 Find free Tagalog live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**10 channels · 10 stream entries**
+**9 channels · 9 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/tgl/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/tgl/all.m3u` |
-| HD | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/tgl/hd.m3u` |
+| All channels | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/tgl/all.m3u` |
+| HD | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/tgl/hd.m3u` |
 | SD / unknown | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tgl/sd.m3u` |
 
 <a id="categories"></a>
@@ -25,7 +25,7 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| General | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/tgl/general.m3u` |
+| General | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/tgl/general.m3u` |
 | Religious | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/tgl/religious.m3u` |
 | Travel | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tgl/travel.m3u` |
 
@@ -42,6 +42,5 @@ Availability is not verified. Use your browser’s Find command to search this t
 | INC Radio | INCRadio.ph | 1080p | 1 |
 | INC TV | INCTV.ph | 1080p | 1 |
 | Living Asia Channel | LivingAsiaChannel.ph | 1080p | 1 |
-| Mindanow Network TV | MindanowNetworkTV.ph | 1080p | 1 |
 | SMNI | SMNI.ph | 720p | 1 |
 | Vegas Life TV | VegasLifeTV.us | 1080p | 1 |

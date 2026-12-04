@@ -18,6 +18,9 @@ http://gohoski.fvds.ru:3000/mediabay/611/index.m3u8
 #EXTINF:-1 tvg-id="CanThoTV2.vn" tvg-name="Can Tho TV 2" group-title="Education;Science" tvg-language="vie" tvg-quality="1080p",Can Tho TV 2
 https://live.canthotv.vn/cs2/live.stream/playlist.m3u8
 
+#EXTINF:-1 tvg-id="CanThoTV2.vn" tvg-name="Can Tho TV 2" group-title="Education;Science" tvg-language="vie" tvg-quality="1080p",Can Tho TV 2
+https://tldigital-lemonplay01-mrvibes-tl2848277.duckdns.org:8443/abr/ct2/v0/playlist.m3u8
+
 #EXTINF:-1 tvg-id="ChuzhouScienceEducationChannel.cn" tvg-name="Chuzhou Science & Education Channel" group-title="Education;Science" tvg-language="zho" tvg-quality="400p",Chuzhou Science & Education Channel
 http://live.cztv.cc:85/live/sjpd.m3u8
 
@@ -26,6 +29,9 @@ https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryScienceLatinAmerica.us" tvg-name="Discovery Science Latin America" group-title="Science" tvg-language="spa" tvg-quality="720p",Discovery Science Latin America
 http://45.171.64.30:6060/play/a007/index.m3u8
+
+#EXTINF:-1 tvg-id="DiscoveryScienceLatinAmerica.us" tvg-name="Discovery Science Latin America" group-title="Science" tvg-language="spa" tvg-quality="1080p",Discovery Science Latin America
+https://cdnbarinas.tvzamora.com/dscience/index.m3u8
 
 #EXTINF:-1 tvg-id="EkoTV.ua" tvg-name="Eko TV" group-title="Science" tvg-language="ukr" tvg-quality="720p",Eko TV
 #EXTVLCOPT:http-user-agent=curl/8.16.0

@@ -2,6 +2,9 @@
 #EXTINF:-1 tvg-id="A7TV.ro" tvg-name="A7TV" group-title="General" tvg-language="ron" tvg-quality="1080p",A7TV
 https://a7tvlive.ro/A7TV/A7TV/playlist.m3u8
 
+#EXTINF:-1 tvg-id="AgroTVMoldova.md" tvg-name="Agro TV Moldova" group-title="Outdoor" tvg-language="ron" tvg-quality="1080p",Agro TV Moldova
+https://live.agrotv.md/hls/agrotv/index.m3u8
+
 #EXTINF:-1 tvg-id="AlbaCarolinaTV.ro" tvg-name="Alba Carolina TV" group-title="General" tvg-language="ron" tvg-quality="1080p",Alba Carolina TV
 https://twitch.n4ri.xyz/albacarolinatv/index.m3u8
 
@@ -45,6 +48,9 @@ https://rundle.tv/proxy5.php?src=https://arwen1.panaka001.cfd/balkmus/usergenko4
 #EXTINF:-1 tvg-id="BoomTV.ro" tvg-name="Boom TV" group-title="Music" tvg-language="ron" tvg-quality="1080p",Boom TV
 #EXTVLCOPT:http-referrer=https://tvboom.ro/
 https://tvboom.ro/live-tv/live.m3u8
+
+#EXTINF:-1 tvg-id="BusuiocTV.md" tvg-name="Busuioc TV" group-title="Music" tvg-language="ron" tvg-quality="1080p",Busuioc TV
+https://live.busuioctv.md/hls/busuioctv/index.m3u8
 
 #EXTINF:-1 tvg-id="Chefiro.ro" tvg-name="Chefi.ro" group-title="Cooking" tvg-language="ron" tvg-quality="1080p",Chefi.ro
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13.m3u8

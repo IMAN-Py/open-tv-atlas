@@ -122,6 +122,9 @@ http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
 #EXTINF:-1 tvg-id="FoodNetworkLatinAmerica.us" tvg-name="Food Network Latin America" group-title="Cooking" tvg-language="spa" tvg-quality="1080p",Food Network Latin America
 http://168.196.127.137:6001/play/a09v/index.m3u8
 
+#EXTINF:-1 tvg-id="FoodNetworkLatinAmerica.us" tvg-name="Food Network Latin America" group-title="Cooking" tvg-language="spa" tvg-quality="1080p",Food Network Latin America
+https://cdnbarinas.tvzamora.com/food_network/index.m3u8
+
 #EXTINF:-1 tvg-id="Foodxp.uk" tvg-name="Foodxp" group-title="Cooking" tvg-language="hin" tvg-quality="1080p",Foodxp
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/154.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://bhoomtv.org/

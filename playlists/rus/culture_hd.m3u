@@ -16,6 +16,18 @@ https://live-minidey.cdnvideo.ru/minidey-srt/minidey/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://stream.mcquack.net/455/index.m3u8
 
+#EXTINF:-1 tvg-id="PatefonaTV.il" tvg-name="Patefona TV" group-title="Classic;Culture" tvg-language="eng;rus" tvg-quality="720p",Patefona TV
+https://tv.patefona.com/tv/live.m3u8
+
+#EXTINF:-1 tvg-id="RussiaK.ru" tvg-name="Russia-K" group-title="Culture" tvg-language="rus" tvg-quality="1080p",Russia-K
+https://live-gtrk.smotrim.ru/vgtrk/2/kultura-hd/index.m3u8
+
+#EXTINF:-1 tvg-id="RussiaK.ru" tvg-name="Russia-K" group-title="Culture" tvg-language="rus" tvg-quality="1080p",Russia-K
+https://live-gtrk.smotrim.ru/vgtrk/4/kultura-hd/index.m3u8
+
+#EXTINF:-1 tvg-id="RussiaK.ru" tvg-name="Russia-K" group-title="Culture" tvg-language="rus" tvg-quality="1080p",Russia-K
+https://live-gtrk.smotrim.ru/vgtrk/7/kultura-hd/index.m3u8
+
 #EXTINF:-1 tvg-id="RussiaK.ru" tvg-name="Russia-K" group-title="Culture" tvg-language="rus" tvg-quality="1080p",Russia-K
 https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
 

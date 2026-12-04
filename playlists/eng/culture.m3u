@@ -170,6 +170,9 @@ http://stream.pardesitv.online/pardesi/index.m3u8
 #EXTINF:-1 tvg-id="PardesiTV.ca" tvg-name="Pardesi TV" group-title="Culture" tvg-language="eng" tvg-quality="720p",Pardesi TV
 http://stream.pardesitv.online/pardesi/tracks-v1a1/mono.m3u8
 
+#EXTINF:-1 tvg-id="PatefonaTV.il" tvg-name="Patefona TV" group-title="Classic;Culture" tvg-language="eng;rus" tvg-quality="720p",Patefona TV
+https://tv.patefona.com/tv/live.m3u8
+
 #EXTINF:-1 tvg-id="QausainTV.ng" tvg-name="Qausain TV" group-title="Culture" tvg-language="eng" tvg-quality="720p",Qausain TV
 https://acasmedia3.acangroup.org/qausaintv/qausaintv_output/playlist.m3u8
 

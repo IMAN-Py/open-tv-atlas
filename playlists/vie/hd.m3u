@@ -14,6 +14,9 @@ http://antm.dynu.net:14285/rtp/232.84.1.14:8058
 #EXTINF:-1 tvg-id="BinhThuanTV.vn" tvg-name="Binh Thuan TV" group-title="Uncategorized" tvg-language="vie" tvg-quality="1080p",Binh Thuan TV
 https://1011154949.vnns.net/CDN-FPT02/BINHTHUAN-SD-720p/playlist.m3u8
 
+#EXTINF:-1 tvg-id="BinhThuanTV.vn" tvg-name="Binh Thuan TV" group-title="Uncategorized" tvg-language="vie" tvg-quality="720p",Binh Thuan TV
+https://dethich.pw/lamdong2/index.m3u8
+
 #EXTINF:-1 tvg-id="BoxHits.vn" tvg-name="Box Hits" group-title="Movies" tvg-language="eng;vie" tvg-quality="720p",Box Hits
 http://antm.dynu.net:14285/rtp/232.84.1.10:8034
 
@@ -26,11 +29,20 @@ https://tv.ctvcamau.vn/live/tv/tv.m3u8
 #EXTINF:-1 tvg-id="CanThoTV.vn" tvg-name="Can Tho TV" group-title="General" tvg-language="vie" tvg-quality="1080p",Can Tho TV
 https://live.canthotv.vn/live/tv/chunklist.m3u8
 
+#EXTINF:-1 tvg-id="CanThoTV.vn" tvg-name="Can Tho TV" group-title="General" tvg-language="vie" tvg-quality="1080p",Can Tho TV
+https://tldigital-lemonplay01-mrvibes-tl2848277.duckdns.org:8443/abr/ct1/v0/playlist.m3u8
+
 #EXTINF:-1 tvg-id="CanThoTV2.vn" tvg-name="Can Tho TV 2" group-title="Education;Science" tvg-language="vie" tvg-quality="1080p",Can Tho TV 2
 https://live.canthotv.vn/cs2/live.stream/playlist.m3u8
 
+#EXTINF:-1 tvg-id="CanThoTV2.vn" tvg-name="Can Tho TV 2" group-title="Education;Science" tvg-language="vie" tvg-quality="1080p",Can Tho TV 2
+https://tldigital-lemonplay01-mrvibes-tl2848277.duckdns.org:8443/abr/ct2/v0/playlist.m3u8
+
 #EXTINF:-1 tvg-id="CanThoTV3.vn" tvg-name="Can Tho TV 3" group-title="Uncategorized" tvg-language="vie" tvg-quality="1080p",Can Tho TV 3
 https://live.canthotv.vn/cs3/tv/chunklist.m3u8
+
+#EXTINF:-1 tvg-id="CanThoTV3.vn" tvg-name="Can Tho TV 3" group-title="Uncategorized" tvg-language="vie" tvg-quality="1080p",Can Tho TV 3
+https://tldigital-lemonplay01-mrvibes-tl2848277.duckdns.org:8443/abr/ct3/v0/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CaoBangTV.vn" tvg-name="Cao Bang TV" group-title="General" tvg-language="vie" tvg-quality="720p",Cao Bang TV
 https://stream.thingnet.vn/live/smil:CRTV.smil/chunklist.m3u8
@@ -92,11 +104,17 @@ https://tv.vietanhtv.top/vieon/vieon.php?id=dong-nai-3
 #EXTINF:-1 tvg-id="DongThapTV.vn" tvg-name="Dong Thap TV" group-title="General" tvg-language="vie" tvg-quality="720p",Dong Thap TV
 https://liveh34.vtvprime.vn/hls/DONGTHAPTV/index.m3u8
 
+#EXTINF:-1 tvg-id="DongThapTV.vn" tvg-name="Dong Thap TV" group-title="General" tvg-language="vie" tvg-quality="720p",Dong Thap TV
+https://tldigital-babikieumypt-22th2.duckdns.org/THDT/thdttv/chunklist.m3u8
+
 #EXTINF:-1 tvg-id="GEBNetwork.us" tvg-name="GEB Network" group-title="Religious" tvg-language="vie" tvg-quality="1080p",GEB Network
 https://edge1.lifestreamcdn.com/live/geb/playlist.m3u8
 
 #EXTINF:-1 tvg-id="GiaLaiTV.vn" tvg-name="Gia Lai TV" group-title="General" tvg-language="vie" tvg-quality="720p",Gia Lai TV
 http://tldigital-17th06day-tl9648290.duckdns.org/tv.m3u8
+
+#EXTINF:-1 tvg-id="HaGiangTV.vn" tvg-name="Ha Giang TV" group-title="General" tvg-language="vie" tvg-quality="720p",Ha Giang TV
+https://vtvgolive-ott4.vtvdigital.vn/live/hagiangtv/chunklist_2.m3u8
 
 #EXTINF:-1 tvg-id="HaTinhTV.vn" tvg-name="Ha Tinh TV" group-title="General" tvg-language="vie" tvg-quality="720p",Ha Tinh TV
 https://cohauw9bgpvod.vcdn.cloud/httv1/index.m3u8
@@ -181,6 +199,9 @@ https://67tz1gnwrvxic.cmccdn.net/hls/NGHEANTV/03.m3u8
 
 #EXTINF:-1 tvg-id="OhMuangLaoTV.la" tvg-name="Oh Muang Lao TV" group-title="General" tvg-language="vie" tvg-quality="720p",Oh Muang Lao TV
 https://livefta.malimarcdn.com/ftaedge00/ohmuanglao.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ONBiBi.vn" tvg-name="ON BiBi" group-title="Kids" tvg-language="vie" tvg-quality="1080p",ON BiBi
+http://tldigital-vtvcab-tl4941320.duckdns.org:18080/263.m3u8?AdaptiveType=HLS
 
 #EXTINF:-1 tvg-id="ONBiBi.vn" tvg-name="ON BiBi" group-title="Kids" tvg-language="vie" tvg-quality="1080p",ON BiBi
 https://freem3u.xyz/api/live/play.m3u8?vid=178

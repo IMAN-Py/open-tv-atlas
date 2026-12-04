@@ -659,6 +659,9 @@ https://townnews.g-mana.live/media/4efc62fa-ad0b-445c-a839-4d1e7636988e/main.m3u
 #EXTINF:-1 tvg-id="CBS.us" tvg-name="CBS" group-title="General" tvg-language="eng" tvg-quality="720p",CBS
 https://townnews.g-mana.live/media/a54a6409-5e91-46f0-9fee-06904c1fd094/main.m3u8
 
+#EXTINF:-1 tvg-id="CCTV4America.cn" tvg-name="CCTV-4 America" group-title="General" tvg-language="eng;zho" tvg-quality="576p",CCTV-4 America
+https://cdnbarinas.tvzamora.com/cctv/index.m3u8
+
 #EXTINF:-1 tvg-id="CCTV4America.cn" tvg-name="CCTV-4 America" group-title="General" tvg-language="eng;zho" tvg-quality="576i",CCTV-4 America
 https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
 
@@ -1120,9 +1123,6 @@ https://mdstrm.com/live-stream-playlist/67ed74e8af482ba71d47fd7b.m3u8
 
 #EXTINF:-1 tvg-id="MERUTV.ke" tvg-name="MERU TV" group-title="General" tvg-language="eng" tvg-quality="720p",MERU TV
 https://goliveafrica.media:9998/live/628e5c1991061/index.m3u8
-
-#EXTINF:-1 tvg-id="MindanowNetworkTV.ph" tvg-name="Mindanow Network TV" group-title="General" tvg-language="ceb;eng;tgl" tvg-quality="1080p",Mindanow Network TV
-https://cdn.vegasplus.us/vegas/mmn01/playlist.m3u8
 
 #EXTINF:-1 tvg-id="MMTV.mv" tvg-name="MMTV" group-title="General" tvg-language="div;eng" tvg-quality="1080p",MMTV
 https://sendlive.online/hls/mmtv.m3u8

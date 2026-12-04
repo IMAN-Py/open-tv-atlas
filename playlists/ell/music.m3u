@@ -23,3 +23,6 @@ https://livetv.streams.ovh:1936/paniktv/paniktv/playlist.m3u8
 #EXTINF:-1 tvg-id="PlayTV.gr" tvg-name="Play TV" group-title="Music" tvg-language="ell" tvg-quality="480p",Play TV
 http://web.onair-radio.eu:1935/Alpha-Host/Alpha-Host/playlist.m3u8
 
+#EXTINF:-1 tvg-id="RealMusicTV.gr" tvg-name="Real Music TV" group-title="Music" tvg-language="ell" tvg-quality="720p",Real Music TV
+https://webtv.topwebhost.gr:3302/stream/play.m3u8
+

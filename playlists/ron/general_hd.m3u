@@ -14,6 +14,9 @@ https://btutzctahuf0wjoq.cdn.streamingserver.io/hls/yjvam8hlp2g3u08z02tv0yz66rq3
 #EXTINF:-1 tvg-id="ColumnaTV.ro" tvg-name="Columna TV" group-title="General" tvg-language="ron" tvg-quality="720p",Columna TV
 https://cdn.streamnet.pro/columnatv/live/playlist.m3u8
 
+#EXTINF:-1 tvg-id="DrochiaTV.md" tvg-name="Drochia TV" group-title="General" tvg-language="ron" tvg-quality="1080p",Drochia TV
+http://89.41.66.141:8000/tvdrochia
+
 #EXTINF:-1 tvg-id="GorjTV.ro" tvg-name="Gorj TV" group-title="General" tvg-language="ron" tvg-quality="720p",Gorj TV
 https://kick.n4ri.xyz/gorjtvlive247/index.m3u8
 

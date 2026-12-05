@@ -5,6 +5,9 @@ https://live.cltv36.tv:5443/LiveApp/streams/cltvlive.m3u8
 #EXTINF:-1 tvg-id="FilAmTVNetwork.us" tvg-name="FilAmTV Network" group-title="General" tvg-language="eng;tgl" tvg-quality="1080p",FilAmTV Network
 https://cdn.vegasplus.us/vegas/ftv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="MindanowNetwork.ph" tvg-name="Mindanow Network" group-title="General" tvg-language="ceb;eng;tgl" tvg-quality="1080p",Mindanow Network
+https://cdn.vegasplus.us/vegas/mmn01/playlist.m3u8
+
 #EXTINF:-1 tvg-id="VegasLifeTV.us" tvg-name="Vegas Life TV" group-title="General" tvg-language="eng;tgl" tvg-quality="1080p",Vegas Life TV
 https://cdn.vegasplus.us/vegas/vltv/playlist.m3u8
 

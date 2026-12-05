@@ -441,6 +441,12 @@ https://castus-vod-dev.s3.amazonaws.com/vod_clients/athens/live/ch2/video.m3u8
 #EXTINF:-1 tvg-id="AdinkraTV.gh" tvg-name="Adinkra TV" group-title="Uncategorized" tvg-language="eng" tvg-quality="1080p",Adinkra TV
 https://59d39900ebfb8.streamlock.net/adinkratvny/adinkratvny/playlist.m3u8
 
+#EXTINF:-1 tvg-id="AdultSwim.us" tvg-name="Adult Swim" group-title="Entertainment" tvg-language="eng;spa" tvg-quality="1080p",Adult Swim
+https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8
+
+#EXTINF:-1 tvg-id="AdultSwimAquaTeenHungerForce.us" tvg-name="Adult Swim Aqua Teen Hunger Force" group-title="Animation" tvg-language="eng" tvg-quality="1080p",Adult Swim Aqua Teen Hunger Force
+https://adultswim-vodlive.cdn.turner.com/live/aqua-teen/stream.m3u8
+
 #EXTINF:-1 tvg-id="AdventureEarth.de" tvg-name="Adventure Earth" group-title="Documentary" tvg-language="eng" tvg-quality="1080p",Adventure Earth
 https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AdventureEarth/playlist.m3u8
 
@@ -591,9 +597,6 @@ https://uni01rtmp.tulix.tv/amazingdtv/amazingdtv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AmazingFactsTV.us" tvg-name="Amazing Facts TV" group-title="Religious" tvg-language="eng" tvg-quality="1080p",Amazing Facts TV
 https://hlspackager.akamaized.net/live/DB/AMAZING_FACTS/HLS/AMAZING_FACTS.m3u8
-
-#EXTINF:-1 tvg-id="AMC.us" tvg-name="AMC" group-title="Movies" tvg-language="eng" tvg-quality="1080p",AMC
-http://41.205.93.154/AMC/index.m3u8
 
 #EXTINF:-1 tvg-id="AMCThrillers.us" tvg-name="AMC Thrillers" group-title="Movies" tvg-language="eng" tvg-quality="1080p",AMC Thrillers
 https://amc-rushbyamc-1-us.vizio.wurl.tv/playlist.m3u8
@@ -2490,6 +2493,9 @@ https://jmp2.uk/plu-61c0989431084d0007eab12d.m3u8
 #EXTINF:-1 tvg-id="ComedyCentral.se" tvg-name="Comedy Central" group-title="Comedy" tvg-language="eng;swe" tvg-quality="720p",Comedy Central
 https://jmp2.uk/plu-61c0b550e0d3a700072b6a2a.m3u8
 
+#EXTINF:-1 tvg-id="ComedyCentral.us" tvg-name="Comedy Central" group-title="Comedy" tvg-language="eng" tvg-quality="1080p",Comedy Central
+http://23.237.104.27:8080/USA_COMEDY_CENTRAL/index.m3u8
+
 #EXTINF:-1 tvg-id="ComedyCentral.us" tvg-name="Comedy Central" group-title="Comedy" tvg-language="eng" tvg-quality="720p",Comedy Central
 https://jmp2.uk/plu-64f8a408bd341e000818fcda.m3u8
 
@@ -2897,6 +2903,9 @@ http://125.227.210.55:1004/VideoInput/play.ts
 #EXTINF:-1 tvg-id="DiscoveryChannel.us" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Discovery Channel
 http://212.5.144.156:8080/discovery/index.m3u8
 
+#EXTINF:-1 tvg-id="DiscoveryChannel.us" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Discovery Channel
+http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8
+
 #EXTINF:-1 tvg-id="DiscoveryChannelLatinAmerica.us" tvg-name="Discovery Channel Latin America" group-title="Entertainment" tvg-language="eng;spa" tvg-quality="1080p",Discovery Channel Latin America
 http://45.171.64.30:6060/play/a032/index.m3u8
 
@@ -2935,6 +2944,9 @@ http://190.61.47.54:8000/play/a028/index.m3u8
 
 #EXTINF:-1 tvg-id="DistritoComedia.mx" tvg-name="Distrito Comedia" group-title="Comedy" tvg-language="eng;spa" tvg-quality="1080p",Distrito Comedia
 http://45.5.57.58:8000/play/a07n/index.m3u8
+
+#EXTINF:-1 tvg-id="DistritoComedia.mx" tvg-name="Distrito Comedia" group-title="Comedy" tvg-language="eng;spa" tvg-quality="1080p",Distrito Comedia
+https://cdnbarinas.tvzamora.com/distritocomedia/index.m3u8
 
 #EXTINF:-1 tvg-id="DiyaTV.us" tvg-name="Diya TV" group-title="General" tvg-language="eng;hin;pan" tvg-quality="1080p",Diya TV
 https://stream.diyatvinc.com/diya.m3u8
@@ -5499,6 +5511,9 @@ https://pb-10d2295rjh7ki.akamaized.net/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://bhoomtv.org/
 https://frndly.keralive.workers.dev/v1/master/840a24ccd7c75076211d060179b3ad0c64fdc6ca/militaryhistory_live_nr/ab44a8245afe413db1169317ee5cda08/index.m3u8?type=ae2
 
+#EXTINF:-1 tvg-id="MindanowNetwork.ph" tvg-name="Mindanow Network" group-title="General" tvg-language="ceb;eng;tgl" tvg-quality="1080p",Mindanow Network
+https://cdn.vegasplus.us/vegas/mmn01/playlist.m3u8
+
 #EXTINF:-1 tvg-id="MinikaGo.tr" tvg-name="Minika Go" group-title="Kids" tvg-language="eng;tur" tvg-quality="720p",Minika Go
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
 
@@ -7692,6 +7707,9 @@ https://fast-channels.sinclairstoryline.com/TBD/index.m3u8
 #EXTINF:-1 tvg-id="RobinsonEkspeditionen.se" tvg-name="Robinson Ekspeditionen" group-title="Entertainment" tvg-language="dan;eng" tvg-quality="720p",Robinson Ekspeditionen
 https://jmp2.uk/plu-63a42df60cc44a0007dd47f8.m3u8
 
+#EXTINF:-1 tvg-id="RT.ru" tvg-name="RT" group-title="News" tvg-language="eng" tvg-quality="1080p",RT
+http://186.33.57.100:8000/play/a2sl/index.m3u8
+
 #EXTINF:-1 tvg-id="RT.ru" tvg-name="RT" group-title="News" tvg-language="eng" tvg-quality="720p",RT
 http://212.5.144.156:8080/rt/index.m3u8
 
@@ -8688,6 +8706,9 @@ http://186.148.196.100:8000/play/a01s
 
 #EXTINF:-1 tvg-id="TeleHit.mx" tvg-name="TeleHit" group-title="Music" tvg-language="eng;spa" tvg-quality="1080p",TeleHit
 http://190.61.47.54:8000/play/a029/index.m3u8
+
+#EXTINF:-1 tvg-id="TeleHit.mx" tvg-name="TeleHit" group-title="Music" tvg-language="eng;spa" tvg-quality="1080p",TeleHit
+https://cdnbarinas.tvzamora.com/telehit/index.m3u8
 
 #EXTINF:-1 tvg-id="Telepace2.it" tvg-name="Telepace 2" group-title="Culture;Religious" tvg-language="eng;fra;ita" tvg-quality="1080p",Telepace 2
 https://zkpywrbgdbeg-hls-live.mariatvcdn.it/teleradiopace2/254c9b5c52a73a94ef0f6169cbd05dc2.sdp/playlist.m3u8

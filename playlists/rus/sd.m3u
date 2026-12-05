@@ -568,6 +568,9 @@ http://rtmp.one.by:1200
 http://rtmp.one.by:2200
 
 #EXTINF:-1 tvg-id="FONMusic.ru" tvg-name="FON Music" group-title="Music" tvg-language="rus" tvg-quality="576p",FON Music
+http://185.121.1.163:8083/THTMusic/index.m3u8
+
+#EXTINF:-1 tvg-id="FONMusic.ru" tvg-name="FON Music" group-title="Music" tvg-language="rus" tvg-quality="576p",FON Music
 http://s7.merlive.am/TNTMusic/index.m3u8
 
 #EXTINF:-1 tvg-id="FONMusic.ru" tvg-name="FON Music" group-title="Music" tvg-language="rus" tvg-quality="576p",FON Music
@@ -657,6 +660,9 @@ http://31.148.48.15/Zee_TV_Russia/index.m3u8
 
 #EXTINF:-1 tvg-id="India.ru" tvg-name="India" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",India
 https://fs.uplink.kz/india/mono.m3u8?token=onlinetv
+
+#EXTINF:-1 tvg-id="IndiyskoyeKino.ru" tvg-name="Indiyskoye Kino" group-title="Movies" tvg-language="rus" tvg-quality="576p",Indiyskoye Kino
+http://185.121.1.163:8083/IndiyskoeKino/index.m3u8
 
 #EXTINF:-1 tvg-id="IndiyskoyeKino.ru" tvg-name="Indiyskoye Kino" group-title="Movies" tvg-language="rus" tvg-quality="576p",Indiyskoye Kino
 http://188.113.190.12/329/index.m3u8
@@ -1299,6 +1305,9 @@ http://85.238.112.40:8810/hls_sec/239.33.75.33-.m3u8
 https://stream8.cinerama.uz/1413/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="Okhotairybalka.ru" tvg-name="Okhota i rybalka" group-title="Outdoor" tvg-language="eng;rus" tvg-quality="576p",Okhota i rybalka
+http://185.121.1.163:8083/OhotaRybalka/index.m3u8
+
+#EXTINF:-1 tvg-id="Okhotairybalka.ru" tvg-name="Okhota i rybalka" group-title="Outdoor" tvg-language="eng;rus" tvg-quality="576p",Okhota i rybalka
 http://s7.merlive.am/oxotairibalka/index.m3u8
 
 #EXTINF:-1 tvg-id="Okhotairybalka.ru" tvg-name="Okhota i rybalka" group-title="Outdoor" tvg-language="eng;rus" tvg-quality="576p",Okhota i rybalka
@@ -1459,6 +1468,9 @@ https://s70378.cdn.ngenix.net/rtvi/index.m3u8
 #EXTINF:-1 tvg-id="RTVi.ru" tvg-name="RTVi" group-title="General" tvg-language="rus" tvg-quality="576p",RTVi
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://shift03.isp.bg/RTVi/index.m3u8
+
+#EXTINF:-1 tvg-id="RUTV.ru" tvg-name="RU.TV" group-title="Music" tvg-language="rus" tvg-quality="576p",RU.TV
+http://185.121.1.163:8083/RuTV/index.m3u8
 
 #EXTINF:-1 tvg-id="RUTV.ru" tvg-name="RU.TV" group-title="Music" tvg-language="rus" tvg-quality="576p",RU.TV
 http://31.148.48.15/RU_TV/index.m3u8
@@ -2341,6 +2353,9 @@ http://flussonic.linkintel.ru/tvc/index.m3u8
 https://fs.uplink.kz/tvc/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="TVCentr.ru" tvg-name="TV Centr" group-title="Uncategorized" tvg-language="rus" tvg-quality="576p",TV Centr
+https://stitch.teletarget.ru/vintera/tvcsd/index.m3u8
+
+#EXTINF:-1 tvg-id="TVCentr.ru" tvg-name="TV Centr" group-title="Uncategorized" tvg-language="rus" tvg-quality="576p",TV Centr
 https://stream8.cinerama.uz/1025/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="TVCentr.ru" tvg-name="TV Centr" group-title="Uncategorized" tvg-language="rus" tvg-quality="576p",TV Centr
@@ -2476,6 +2491,9 @@ https://fs.uplink.kz/viju_history/mono.m3u8?token=onlinetv
 https://fs.uplink.kz/viju_nature/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="vijuTV1000.ru" tvg-name="viju TV1000" group-title="Movies" tvg-language="rus" tvg-quality="576p",viju TV1000
+http://185.121.1.163:8083/TV1000/index.m3u8
+
+#EXTINF:-1 tvg-id="vijuTV1000.ru" tvg-name="viju TV1000" group-title="Movies" tvg-language="rus" tvg-quality="576p",viju TV1000
 http://stream.mcquack.net/110/index.m3u8
 
 #EXTINF:-1 tvg-id="vijuTV1000.ru" tvg-name="viju TV1000" group-title="Movies" tvg-language="rus" tvg-quality="576p",viju TV1000
@@ -2486,6 +2504,9 @@ http://stream.mcquack.net/100/index.m3u8
 
 #EXTINF:-1 tvg-id="vijuTV1000action.ru" tvg-name="viju TV1000 action" group-title="Movies" tvg-language="rus" tvg-quality="576p",viju TV1000 action
 https://fs.uplink.kz/viju_tv1000_action/mono.m3u8?token=onlinetv
+
+#EXTINF:-1 tvg-id="vijuTV1000russkoe.ru" tvg-name="viju TV1000 russkoe" group-title="Movies" tvg-language="rus" tvg-quality="576p",viju TV1000 russkoe
+http://185.121.1.163:8083/TV1000RusskoeKino/index.m3u8
 
 #EXTINF:-1 tvg-id="vijuTV1000russkoe.ru" tvg-name="viju TV1000 russkoe" group-title="Movies" tvg-language="rus" tvg-quality="576p",viju TV1000 russkoe
 http://31.148.48.15/TV1000_Russkoe_kino/index.m3u8
@@ -2532,9 +2553,6 @@ http://stream.mcquack.net/237/index.m3u8
 
 #EXTINF:-1 tvg-id="Vremya.ru" tvg-name="Vremya" group-title="Uncategorized" tvg-language="rus" tvg-quality="576p",Vremya
 https://fs.uplink.kz/vremya/mono.m3u8?token=onlinetv
-
-#EXTINF:-1 tvg-id="YaltaTV.ru" tvg-name="Yalta TV" group-title="Uncategorized" tvg-language="rus" tvg-quality="480p",Yalta TV
-http://195.26.83.96:7029/play/a006
 
 #EXTINF:-1 tvg-id="Yuvelirochka.ru" tvg-name="Yuvelirochka" group-title="Shop" tvg-language="rus" tvg-quality="576p",Yuvelirochka
 http://s7.merlive.am/uvelirochka/index.m3u8

@@ -4,7 +4,7 @@
 
 Find free Romanian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**242 channels · 278 stream entries**
+**246 channels · 282 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/ron/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 278 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/all.m3u` |
-| HD | 109 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/hd.m3u` |
-| SD / unknown | 169 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/sd.m3u` |
+| All channels | 282 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/all.m3u` |
+| HD | 110 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/hd.m3u` |
+| SD / unknown | 172 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -26,7 +26,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 22 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/sports.m3u` |
-| Movies | 15 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/movies.m3u` |
+| Movies | 16 | 18 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/movies.m3u` |
 | News | 18 | 20 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/news.m3u` |
 | Music | 42 | 45 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/music.m3u` |
 | Kids | 11 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/kids.m3u` |
@@ -40,10 +40,10 @@ Each list combines this language with a source category. Counts are stream entri
 | Cooking | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/cooking.m3u` |
 | Culture | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/culture.m3u` |
 | Education | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/education.m3u` |
-| General | 64 | 71 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/general.m3u` |
+| General | 65 | 72 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/general.m3u` |
 | Legislative | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/legislative.m3u` |
 | Lifestyle | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/lifestyle.m3u` |
-| Outdoor | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/outdoor.m3u` |
+| Outdoor | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/outdoor.m3u` |
 | Religious | 7 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/religious.m3u` |
 | Shop | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/shop.m3u` |
 | Travel | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/travel.m3u` |
@@ -94,6 +94,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Cartoonito CEE | CartoonitoCEE.uk | 576i | 2 |
 | Chefi la cutite | Chefilacutite.ro | 576p | 1 |
 | Chefi.ro | Chefiro.ro | 1080i, 1080p | 2 |
+| CineMaraton | CineMaraton.ro | 576i | 1 |
 | Cinemaraton Plus | CinemaratonPlus.ro | 1080i | 1 |
 | Cinemax | Cinemax.cz | 576i | 1 |
 | Cinemax 2 | Cinemax2.cz | 576i | 1 |
@@ -105,6 +106,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | DeParinti.ro | DeParintiro.ro | 576p | 1 |
 | Digi 24 | Digi24.ro | 720p | 1 |
 | Digi 4K | Digi4K.ro | 2160p | 1 |
+| Digi Animal World | DigiAnimalWorld.ro | 576i | 1 |
+| Digi Life | DigiLife.ro | 576i | 1 |
 | Digi Sport 1 | DigiSport1.ro | 576i | 1 |
 | Digi Sport 2 | DigiSport2.ro | 576i | 1 |
 | Digi Sport 3 | DigiSport3.ro | 576i | 1 |
@@ -113,6 +116,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Disney Channel | DisneyChannel.ro | 576i | 2 |
 | Diva | Diva.ro | 576i | 1 |
 | Dotto TV | DottoTV.ro | 1080p | 1 |
+| Drochia TV | DrochiaTV.md | 1080p | 1 |
 | Duck TV | DuckTV.ro | 576i | 1 |
 | EbS | EbS.be | 1080p | 1 |
 | EbS+ | EbSPlus.be | 1080p | 1 |

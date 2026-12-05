@@ -4,7 +4,7 @@
 
 Browse live outdoor channels from the iptv-org collection. Use the worldwide M3U playlist or choose a language below. English appears first, followed by Farsi, then the other available languages.
 
-**68 channels · 150 stream entries**
+**69 channels · 153 stream entries**
 
 ## All languages
 
@@ -18,7 +18,7 @@ https://iman-py.github.io/open-tv-atlas/categories/outdoor.m3u
 
 | Language | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| [English](../playlists/eng/README.md) | 27 | 77 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/outdoor.m3u` |
+| [English](../playlists/eng/README.md) | 27 | 78 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/outdoor.m3u` |
 | [Bulgarian](../playlists/bul/README.md) | 4 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/outdoor.m3u` |
 | [Chinese](../playlists/zho/README.md) | 2 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/outdoor.m3u` |
 | [Czech](../playlists/ces/README.md) | 2 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/outdoor.m3u` |
@@ -30,9 +30,9 @@ https://iman-py.github.io/open-tv-atlas/categories/outdoor.m3u
 | [Italian](../playlists/ita/README.md) | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/outdoor.m3u` |
 | [Khmer](../playlists/khm/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/khm/outdoor.m3u` |
 | [Portuguese](../playlists/por/README.md) | 7 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/por/outdoor.m3u` |
-| [Romanian](../playlists/ron/README.md) | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/outdoor.m3u` |
-| [Russian](../playlists/rus/README.md) | 13 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/outdoor.m3u` |
-| [Spanish](../playlists/spa/README.md) | 12 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/outdoor.m3u` |
+| [Romanian](../playlists/ron/README.md) | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/outdoor.m3u` |
+| [Russian](../playlists/rus/README.md) | 13 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/outdoor.m3u` |
+| [Spanish](../playlists/spa/README.md) | 12 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/outdoor.m3u` |
 | [Turkish](../playlists/tur/README.md) | 2 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/outdoor.m3u` |
 | [Ukrainian](../playlists/ukr/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/outdoor.m3u` |
 | [Vietnamese](../playlists/vie/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/outdoor.m3u` |

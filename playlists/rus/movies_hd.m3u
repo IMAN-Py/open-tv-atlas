@@ -14,6 +14,9 @@ http://31.148.48.15/Amedia_Premium_HD/index.m3u8
 #EXTINF:-1 tvg-id="Blokbaster.ru" tvg-name="Blokbaster" group-title="Movies" tvg-language="rus" tvg-quality="1080p",Blokbaster
 http://stream.mcquack.net/364/index.m3u8
 
+#EXTINF:-1 tvg-id="Bollywood.ru" tvg-name="Bollywood" group-title="Movies" tvg-language="rus" tvg-quality="1080p",Bollywood
+http://185.121.1.163:8083/Bollywood/index.m3u8
+
 #EXTINF:-1 tvg-id="Cinema.ru" tvg-name="Cinema" group-title="Movies" tvg-language="rus" tvg-quality="1080p",Cinema
 https://stream8.cinerama.uz/1227/tracks-v1a1/mono.m3u8
 

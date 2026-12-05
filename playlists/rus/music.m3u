@@ -135,6 +135,9 @@ http://rtmp.one.by:2200
 http://rtmp.one.by:2300
 
 #EXTINF:-1 tvg-id="FONMusic.ru" tvg-name="FON Music" group-title="Music" tvg-language="rus" tvg-quality="576p",FON Music
+http://185.121.1.163:8083/THTMusic/index.m3u8
+
+#EXTINF:-1 tvg-id="FONMusic.ru" tvg-name="FON Music" group-title="Music" tvg-language="rus" tvg-quality="576p",FON Music
 http://s7.merlive.am/TNTMusic/index.m3u8
 
 #EXTINF:-1 tvg-id="FONMusic.ru" tvg-name="FON Music" group-title="Music" tvg-language="rus" tvg-quality="576p",FON Music
@@ -224,6 +227,9 @@ http://s7.merlive.am/o2tv/index.m3u8
 
 #EXTINF:-1 tvg-id="RadioShanson.ru" tvg-name="Radio Shanson" group-title="Music" tvg-language="rus" tvg-quality="720p",Radio Shanson
 http://chanson-video.hostingradio.ru:8080/hls/chansonabr/live.m3u8
+
+#EXTINF:-1 tvg-id="RUTV.ru" tvg-name="RU.TV" group-title="Music" tvg-language="rus" tvg-quality="576p",RU.TV
+http://185.121.1.163:8083/RuTV/index.m3u8
 
 #EXTINF:-1 tvg-id="RUTV.ru" tvg-name="RU.TV" group-title="Music" tvg-language="rus" tvg-quality="576p",RU.TV
 http://31.148.48.15/RU_TV/index.m3u8

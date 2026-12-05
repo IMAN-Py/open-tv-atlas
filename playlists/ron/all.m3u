@@ -152,6 +152,10 @@ https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13.m3u8
 #EXTINF:-1 tvg-id="Chefiro.ro" tvg-name="Chefi.ro" group-title="Cooking" tvg-language="eng;ron" tvg-quality="1080i",Chefi.ro
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13_5000k.m3u8
 
+#EXTINF:-1 tvg-id="CineMaraton.ro" tvg-name="CineMaraton" group-title="Movies" tvg-language="ron" tvg-quality="576i",CineMaraton
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Mobile Safari/537.36
+https://dokagents.site/live/cinemaraton/mono.m3u8
+
 #EXTINF:-1 tvg-id="CinemaratonPlus.ro" tvg-name="Cinemaraton Plus" group-title="Movies" tvg-language="ron" tvg-quality="1080i",Cinemaraton Plus
 https://hls02ns.antenaplay.ro/hls/cinemaraton-plus-hd/index.m3u8
 
@@ -191,6 +195,14 @@ https://edge-ar.rcs-rds.ro/digi24ar/index.m3u8
 #EXTINF:-1 tvg-id="Digi4K.ro" tvg-name="Digi 4K" group-title="Uncategorized" tvg-language="ron" tvg-quality="2160p",Digi 4K
 http://92.5.166.217:3000/direct/2467663593
 
+#EXTINF:-1 tvg-id="DigiAnimalWorld.ro" tvg-name="Digi Animal World" group-title="Outdoor" tvg-language="ron" tvg-quality="576i",Digi Animal World
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Mobile Safari/537.36
+https://dokagents.site/live/digianimalw/mono.m3u8
+
+#EXTINF:-1 tvg-id="DigiLife.ro" tvg-name="Digi Life" group-title="Uncategorized" tvg-language="ron" tvg-quality="576i",Digi Life
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Mobile Safari/537.36
+https://dokagents.site/live/digilife/mono.m3u8
+
 #EXTINF:-1 tvg-id="DigiSport1.ro" tvg-name="Digi Sport 1" group-title="Sports" tvg-language="ron" tvg-quality="576i",Digi Sport 1
 https://rundle.tv/proxy5.php?src=https%3A%2F%2Fkuruk1.xn--okq6e.shop%2Fkuk1%2Fusergendx419snx12kdgwqrnd.m3u8
 
@@ -219,6 +231,9 @@ https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/diva/usergenm48Qhx
 
 #EXTINF:-1 tvg-id="DottoTV.ro" tvg-name="Dotto TV" group-title="News" tvg-language="ron" tvg-quality="1080p",Dotto TV
 https://live.dottotv.ro/index.m3u8
+
+#EXTINF:-1 tvg-id="DrochiaTV.md" tvg-name="Drochia TV" group-title="General" tvg-language="ron" tvg-quality="1080p",Drochia TV
+http://89.41.66.141:8000/tvdrochia
 
 #EXTINF:-1 tvg-id="DuckTV.ro" tvg-name="Duck TV" group-title="Kids" tvg-language="ron" tvg-quality="576i",Duck TV
 https://rundle.tv/proxy5.php?src=https://arwen1.panaka001.cfd/duk/usergenz9ak7fxt.m3u8

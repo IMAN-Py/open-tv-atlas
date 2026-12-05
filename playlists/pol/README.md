@@ -4,7 +4,7 @@
 
 Find free Polish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**160 channels · 196 stream entries**
+**160 channels · 198 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/pol/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 196 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/all.m3u` |
-| HD | 115 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/hd.m3u` |
+| All channels | 198 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/all.m3u` |
+| HD | 117 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/hd.m3u` |
 | SD / unknown | 81 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/sd.m3u` |
 
 <a id="categories"></a>
@@ -39,7 +39,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Cooking | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/cooking.m3u` |
 | Culture | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/culture.m3u` |
 | Family | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/family.m3u` |
-| General | 22 | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/general.m3u` |
+| General | 22 | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/general.m3u` |
 | Legislative | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/legislative.m3u` |
 | Religious | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/religious.m3u` |
 | Shop | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/shop.m3u` |
@@ -122,7 +122,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | PanerexTV | PanerexTV.pl | 1080p | 1 |
 | Paramount Network | ParamountNetwork.pl | 1080p | 1 |
 | Polonia 1 | Polonia1.pl | 576i | 1 |
-| Polsat | Polsat.pl | 1080p | 1 |
+| Polsat | Polsat.pl | 1080p | 2 |
 | Polsat 1 | Polsat1.pl | 576i | 2 |
 | Polsat 2 | Polsat2.pl | 1080p | 1 |
 | Polsat Film | PolsatFilm.pl | 1080i | 1 |
@@ -178,7 +178,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TV Republika | TVRepublika.pl | 576i | 1 |
 | TV Torun | TVTorun.pl | 1080p | 1 |
 | TV Trwam | TVTrwam.pl | 1080p | 1 |
-| TV4 | TV4.pl | 1080p | 1 |
+| TV4 | TV4.pl | 1080p | 2 |
 | TV6 | TV6.pl | 1080p | 1 |
 | TVC | TVC.pl | 576i | 1 |
 | TVC Super | TVCSuper.pl | 576i | 1 |

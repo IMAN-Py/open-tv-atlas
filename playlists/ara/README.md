@@ -4,7 +4,7 @@
 
 Find free Arabic live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**353 channels · 473 stream entries**
+**354 channels · 474 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 473 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u` |
-| HD | 376 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/hd.m3u` |
+| All channels | 474 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u` |
+| HD | 377 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/hd.m3u` |
 | SD / unknown | 97 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/sd.m3u` |
 
 <a id="categories"></a>
@@ -42,7 +42,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Education | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/education.m3u` |
 | Family | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/family.m3u` |
 | General | 82 | 120 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/general.m3u` |
-| Religious | 76 | 88 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/religious.m3u` |
+| Religious | 77 | 89 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/religious.m3u` |
 
 ## Included channels
 
@@ -128,6 +128,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Alarabiya | Alarabiya.ae | 1080p, 576i | 5 |
 | Alawla TV | AlawlaTV.iq | 1080p | 1 |
 | Alerth Alnabawi Channel | AlerthAlnabawiChannel.jo | 576p | 1 |
+| Alfath Sonnah TV | AlfathSonnahTV.eg | 1080p | 1 |
 | Alghadeer TV | AlghadeerTV.iq | 1080p | 1 |
 | Alhaqeqa Aldawlia | AlhaqeqaAldawlia.jo | 1080p | 1 |
 | Alikhbaria Syria | AlikhbariaSyria.sy | 1080p | 1 |

@@ -29,6 +29,9 @@ https://bihor-tv.ro/hls/bihortv.m3u8
 #EXTINF:-1 tvg-id="ColumnaTV.ro" tvg-name="Columna TV" group-title="General" tvg-language="ron" tvg-quality="720p",Columna TV
 https://cdn.streamnet.pro/columnatv/live/playlist.m3u8
 
+#EXTINF:-1 tvg-id="DrochiaTV.md" tvg-name="Drochia TV" group-title="General" tvg-language="ron" tvg-quality="1080p",Drochia TV
+http://89.41.66.141:8000/tvdrochia
+
 #EXTINF:-1 tvg-id="EtnoTV.ro" tvg-name="Etno TV" group-title="General" tvg-language="ron" tvg-quality="576i",Etno TV
 https://hls02ns.antenaplay.ro/hls/etno-tv-sd/index.m3u8
 

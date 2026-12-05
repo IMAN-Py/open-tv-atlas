@@ -859,6 +859,9 @@ https://folxsloapp.b-cdn.net/1080p/index.m3u8
 https://stream.fomixmedia.nl/FomixTV/video.m3u8
 
 #EXTINF:-1 tvg-id="FONMusic.ru" tvg-name="FON Music" group-title="Music" tvg-language="rus" tvg-quality="576p",FON Music
+http://185.121.1.163:8083/THTMusic/index.m3u8
+
+#EXTINF:-1 tvg-id="FONMusic.ru" tvg-name="FON Music" group-title="Music" tvg-language="rus" tvg-quality="576p",FON Music
 http://s7.merlive.am/TNTMusic/index.m3u8
 
 #EXTINF:-1 tvg-id="FONMusic.ru" tvg-name="FON Music" group-title="Music" tvg-language="rus" tvg-quality="576p",FON Music
@@ -1129,6 +1132,9 @@ https://cdn4.yayin.com.tr/kntv/video.m3u8
 #EXTINF:-1 tvg-id="KpopTVPlay.br" tvg-name="KpopTV Play" group-title="Music" tvg-language="kor;por" tvg-quality="576p",KpopTV Play
 https://giatv.bozztv.com/giatv/giatv-kpoptvplay/kpoptvplay/playlist.m3u8
 
+#EXTINF:-1 tvg-id="KpopTVPlay.br" tvg-name="KpopTV Play" group-title="Music" tvg-language="kor;por" tvg-quality="720p",KpopTV Play
+https://live.kpoptv.top/cdn/index.m3u8
+
 #EXTINF:-1 tvg-id="KralPopTV.tr" tvg-name="Kral Pop TV" group-title="Music" tvg-language="tur" tvg-quality="720p",Kral Pop TV
 https://dogus-live.daioncdn.net/kralpoptv/playlist.m3u8
 
@@ -1188,6 +1194,9 @@ https://stream.eleden.com/livelax/ngrp:livelax_all/playlist.m3u8
 
 #EXTINF:-1 tvg-id="LamoreRockShowWebTV.br" tvg-name="Lamore Rock Show WebTV" group-title="Music" tvg-language="por" tvg-quality="720p",Lamore Rock Show WebTV
 https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8
+
+#EXTINF:-1 tvg-id="LaPuraCremaTelevision.ve" tvg-name="LaPuraCrema Television" group-title="Music" tvg-language="spa" tvg-quality="1080p",LaPuraCrema Television
+https://streaming5.globalhostla.com/rtplive/lapuracrema/playlist.m3u8
 
 #EXTINF:-1 tvg-id="LaPuraCremaTelevision.ve" tvg-name="LaPuraCrema Television" group-title="Music" tvg-language="spa" tvg-quality="576i",LaPuraCrema Television
 https://streamlov.alsolnet.com/lapuracrema/live/playlist.m3u8
@@ -2314,6 +2323,9 @@ http://glasdrine.cutuk.net:8081/433ssdsw/GlasDrineSD/playlist.m3u8
 https://vidartv2.todostreaming.es/live/radiovida-emisiontvhd.m3u8
 
 #EXTINF:-1 tvg-id="RUTV.ru" tvg-name="RU.TV" group-title="Music" tvg-language="rus" tvg-quality="576p",RU.TV
+http://185.121.1.163:8083/RuTV/index.m3u8
+
+#EXTINF:-1 tvg-id="RUTV.ru" tvg-name="RU.TV" group-title="Music" tvg-language="rus" tvg-quality="576p",RU.TV
 http://31.148.48.15/RU_TV/index.m3u8
 
 #EXTINF:-1 tvg-id="RUTV.ru" tvg-name="RU.TV" group-title="Music" tvg-language="rus" tvg-quality="576p",RU.TV
@@ -2683,6 +2695,9 @@ http://190.61.47.54:8000/play/a029/index.m3u8
 
 #EXTINF:-1 tvg-id="TeleHit.mx" tvg-name="TeleHit" group-title="Music" tvg-language="eng;spa" tvg-quality="576p",TeleHit
 http://200.115.120.1:8000/play/ca048/index.m3u8
+
+#EXTINF:-1 tvg-id="TeleHit.mx" tvg-name="TeleHit" group-title="Music" tvg-language="eng;spa" tvg-quality="1080p",TeleHit
+https://cdnbarinas.tvzamora.com/telehit/index.m3u8
 
 #EXTINF:-1 tvg-id="TelehitMusica.mx" tvg-name="Telehit Musica" group-title="Music" tvg-language="spa" tvg-quality="480i",Telehit Musica
 http://190.61.55.34:2401/play/a06t/index.m3u8

@@ -4,7 +4,7 @@
 
 Find free Cebuano live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**1 channels · 1 stream entries**
+**2 channels · 2 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/ceb/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ceb/all.m3u` |
-| HD | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ceb/hd.m3u` |
+| All channels | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ceb/all.m3u` |
+| HD | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ceb/hd.m3u` |
 | SD / unknown | 0 | No matching streams |
 
 <a id="categories"></a>
@@ -25,6 +25,7 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
+| General | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ceb/general.m3u` |
 | Religious | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ceb/religious.m3u` |
 
 ## Included channels
@@ -34,3 +35,4 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Channel | Channel ID | Reported quality | Streams |
 | --- | --- | --- | ---: |
 | Hope Channel Philippines | HopeChannelPhilippines.ph | 1080p | 1 |
+| Mindanow Network | MindanowNetwork.ph | 1080p | 1 |

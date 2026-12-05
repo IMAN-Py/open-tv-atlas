@@ -8,9 +8,6 @@ https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
 #EXTINF:-1 tvg-id="beINSports1.qa" tvg-name="beIN Sports 1" group-title="Sports" tvg-language="fra" tvg-quality="720p",beIN Sports 1
 http://92.118.39.47:8081/bein1fr/index.m3u8
 
-#EXTINF:-1 tvg-id="CanalPlusSport.fr" tvg-name="Canal+ Sport" group-title="Sports" tvg-language="fra" tvg-quality="1080p",Canal+ Sport
-http://tv.streambox.fr/live/testlivestream/testlivestream/31.m3u8
-
 #EXTINF:-1 tvg-id="CRTVSportsandEntertainment.cm" tvg-name="CRTV Sports and Entertainment" group-title="Sports" tvg-language="fra" tvg-quality="360p",CRTV Sports and Entertainment
 #EXTVLCOPT:http-referrer=https://crtv.cm/live/crtv-sport
 https://live1.acangroup.org:1929/publiclive/crtv_sport/playlist.m3u8

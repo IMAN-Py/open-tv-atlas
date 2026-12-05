@@ -243,6 +243,9 @@ https://ss2.tvrdomi.com:1936/lavozdeltropico/lavozdeltropico/playlist.m3u8
 #EXTINF:-1 tvg-id="LaX.pr" tvg-name="La-X" group-title="Music" tvg-language="spa" tvg-quality="720p",La-X
 https://stream.eleden.com/livelax/ngrp:livelax_all/playlist.m3u8
 
+#EXTINF:-1 tvg-id="LaPuraCremaTelevision.ve" tvg-name="LaPuraCrema Television" group-title="Music" tvg-language="spa" tvg-quality="1080p",LaPuraCrema Television
+https://streaming5.globalhostla.com/rtplive/lapuracrema/playlist.m3u8
+
 #EXTINF:-1 tvg-id="LaPuraCremaTelevision.ve" tvg-name="LaPuraCrema Television" group-title="Music" tvg-language="spa" tvg-quality="576i",LaPuraCrema Television
 https://streamlov.alsolnet.com/lapuracrema/live/playlist.m3u8
 
@@ -581,6 +584,9 @@ http://190.61.47.54:8000/play/a029/index.m3u8
 
 #EXTINF:-1 tvg-id="TeleHit.mx" tvg-name="TeleHit" group-title="Music" tvg-language="eng;spa" tvg-quality="576p",TeleHit
 http://200.115.120.1:8000/play/ca048/index.m3u8
+
+#EXTINF:-1 tvg-id="TeleHit.mx" tvg-name="TeleHit" group-title="Music" tvg-language="eng;spa" tvg-quality="1080p",TeleHit
+https://cdnbarinas.tvzamora.com/telehit/index.m3u8
 
 #EXTINF:-1 tvg-id="TelehitMusica.mx" tvg-name="Telehit Musica" group-title="Music" tvg-language="spa" tvg-quality="480i",Telehit Musica
 http://190.61.55.34:2401/play/a06t/index.m3u8

@@ -427,6 +427,9 @@ http://45.170.130.224:8000/play/a032/index.m3u8?hls
 #EXTINF:-1 tvg-id="Paravision.py" tvg-name="Paravision" group-title="General" tvg-language="grn;spa" tvg-quality="576i",Paravision
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/120.m3u8
 
+#EXTINF:-1 tvg-id="PAT.bo" tvg-name="PAT" group-title="General" tvg-language="spa" tvg-quality="576p",PAT
+http://186.33.57.100:8000/play/a1vm/index.m3u8
+
 #EXTINF:-1 tvg-id="PeraviaVision.do" tvg-name="Peravia Vision" group-title="General" tvg-language="spa" tvg-quality="480p",Peravia Vision
 https://ss2.tvrdomi.com:1936/peraviavision/peraviavision/playlist.m3u8
 

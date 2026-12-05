@@ -4,7 +4,7 @@
 
 Find free Portuguese live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**468 channels · 630 stream entries**
+**467 channels · 631 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 630 | `https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u` |
-| HD | 491 | `https://iman-py.github.io/open-tv-atlas/playlists/por/hd.m3u` |
+| All channels | 631 | `https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u` |
+| HD | 492 | `https://iman-py.github.io/open-tv-atlas/playlists/por/hd.m3u` |
 | SD / unknown | 139 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sd.m3u` |
 
 <a id="categories"></a>
@@ -25,15 +25,15 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 23 | 30 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sports.m3u` |
+| Sports | 22 | 29 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sports.m3u` |
 | Movies | 37 | 41 | `https://iman-py.github.io/open-tv-atlas/playlists/por/movies.m3u` |
 | News | 32 | 50 | `https://iman-py.github.io/open-tv-atlas/playlists/por/news.m3u` |
-| Music | 18 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/por/music.m3u` |
-| Kids | 32 | 51 | `https://iman-py.github.io/open-tv-atlas/playlists/por/kids.m3u` |
+| Music | 18 | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/por/music.m3u` |
+| Kids | 32 | 52 | `https://iman-py.github.io/open-tv-atlas/playlists/por/kids.m3u` |
 | Documentary | 10 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/por/documentary.m3u` |
 | Series | 25 | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/por/series.m3u` |
 | Entertainment | 41 | 46 | `https://iman-py.github.io/open-tv-atlas/playlists/por/entertainment.m3u` |
-| Animation | 18 | 34 | `https://iman-py.github.io/open-tv-atlas/playlists/por/animation.m3u` |
+| Animation | 18 | 35 | `https://iman-py.github.io/open-tv-atlas/playlists/por/animation.m3u` |
 | Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/por/auto.m3u` |
 | Business | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/por/business.m3u` |
 | Classic | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/por/classic.m3u` |
@@ -135,7 +135,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Cultura Fast | CulturaFast.br | 720p | 1 |
 | Cultura Para | CulturaPara.br | 480p, 720p | 2 |
 | DAZN 1 | DAZN1.uk | 576i | 1 |
-| DAZN 3 | DAZN3.uk | 720p | 1 |
 | Demais TV | DemaisTV.br | 720p | 1 |
 | Despertar TV | DespertarTV.br | 720p | 1 |
 | Detetives Medicos | DetetivesMedicos.us | 720p | 1 |
@@ -143,7 +142,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Discovery Kids Latin America | DiscoveryKidsLatinAmerica.us | 720p | 1 |
 | Discovery World | DiscoveryWorld.us | 720p | 1 |
 | Disney Channel | DisneyChannel.pt | 1080p, 576i | 2 |
-| Disney Channel Latin America | DisneyChannelLatinAmerica.ar | 1080p, 720p | 8 |
+| Disney Channel Latin America | DisneyChannelLatinAmerica.ar | 1080p, 720p | 9 |
 | DumDum | DumDum.br | 720p | 1 |
 | EbS | EbS.be | 1080p | 1 |
 | EbS+ | EbSPlus.be | 1080p | 1 |
@@ -189,7 +188,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Jovem Pan News | JovemPanNews.br | 720p | 3 |
 | Kenan &amp; Kel | KenanKel.us | 720p | 1 |
 | KK TV | KKTV.ao | 1080p | 1 |
-| KpopTV Play | KpopTVPlay.br | 576p | 1 |
+| KpopTV Play | KpopTVPlay.br | 576p, 720p | 2 |
 | Kuriakos Cine | KuriakosCine.pt | 1080p | 1 |
 | Kuriakos Kids | KuriakosKids.pt | 1080p | 1 |
 | Kuriakos Music | KuriakosMusic.pt | 1080p | 1 |

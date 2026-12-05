@@ -187,6 +187,9 @@ http://213.91.179.28:8000/play/a041
 #EXTINF:-1 tvg-id="LightChannel.bg" tvg-name="Light Channel" group-title="Religious" tvg-language="bul" tvg-quality="480p",Light Channel
 https://streamer1.streamhost.org/salive/GMIlcbgM/playlist.m3u8
 
+#EXTINF:-1 tvg-id="MaxOne.bg" tvg-name="Max One" group-title="Uncategorized" tvg-language="bul" tvg-quality="576i",Max One
+http://92.247.25.42:11175/
+
 #EXTINF:-1 tvg-id="MaxSport4.bg" tvg-name="Max Sport 4" group-title="Sports" tvg-language="bul" tvg-quality="576i",Max Sport 4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a05n

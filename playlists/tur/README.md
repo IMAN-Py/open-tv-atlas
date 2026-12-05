@@ -4,7 +4,7 @@
 
 Find free Turkish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**185 channels · 233 stream entries**
+**186 channels · 234 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 233 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u` |
-| HD | 201 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/hd.m3u` |
+| All channels | 234 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u` |
+| HD | 202 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/hd.m3u` |
 | SD / unknown | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/sd.m3u` |
 
 <a id="categories"></a>
@@ -27,7 +27,7 @@ Each list combines this language with a source category. Counts are stream entri
 | --- | ---: | ---: | --- |
 | Sports | 11 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/sports.m3u` |
 | Movies | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/movies.m3u` |
-| News | 20 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/news.m3u` |
+| News | 21 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/news.m3u` |
 | Music | 14 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/music.m3u` |
 | Kids | 9 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/kids.m3u` |
 | Documentary | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/documentary.m3u` |
@@ -55,6 +55,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | 24 TV | 24TV.tr | 720p | 2 |
 | 360 | 360.tr | 720p | 1 |
 | A Haber | AHaber.tr | 1080p | 1 |
+| A Para | APara.tr | 1080p | 1 |
 | A Spor | ASpor.tr | 1080p | 1 |
 | A2TV | A2TV.tr | 1080p | 1 |
 | Ada TV | AdaTV.cy | 576i | 1 |
@@ -82,7 +83,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | BRTV | BRTV.tr | 720p | 1 |
 | Bursa TV | BursaTV.tr | 720p | 1 |
 | Cartoon Network | CartoonNetwork.tr | 576i | 1 |
-| Cay TV | CayTV.tr | 720p | 1 |
+| Cay TV | CayTV.tr | 1080i | 1 |
 | Cekmekoy TV | CekmekoyTV.tr | 1080p | 1 |
 | Chasse &amp; Peche | ChassePeche.fr | 540p | 1 |
 | Ciftci TV | CiftciTV.tr | 720p | 1 |

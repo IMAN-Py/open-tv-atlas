@@ -424,11 +424,17 @@ https://cbsn-bos.cbsnstream.cbsnews.com/out/v1/589d66ec6eb8434c96c28de0370d1326/
 #EXTINF:-1 tvg-id="CBSNewsBoston.us" tvg-name="CBS News Boston" group-title="News" tvg-language="eng" tvg-quality="720p",CBS News Boston
 https://dai.google.com/linear/hls/event/dHA193vxQ_WqZNVoC-W5MA/master.m3u8
 
+#EXTINF:-1 tvg-id="CBSNewsBoston.us" tvg-name="CBS News Boston" group-title="News" tvg-language="eng" tvg-quality="480i",CBS News Boston
+https://dai.google.com/linear/hls/pa/event/dHA193vxQ_WqZNVoC-W5MA/stream/a5c859d1-7a36-4b61-95cc-11483d47c553:DLS/variant/690e51db471925c66012ed30bccdf901/bandwidth/416086.m3u8
+
 #EXTINF:-1 tvg-id="CBSNewsBoston.us" tvg-name="CBS News Boston" group-title="News" tvg-language="eng" tvg-quality="720p",CBS News Boston
 https://jmp2.uk/plu-5eb1af2ad345340008fccd1e.m3u8
 
 #EXTINF:-1 tvg-id="CBSNewsChicago.us" tvg-name="CBS News Chicago" group-title="News" tvg-language="eng" tvg-quality="720p",CBS News Chicago
 https://cbsn-chi.cbsnstream.cbsnews.com/out/v1/b2fc0d5715d54908adf07f97d2616646/master.m3u8
+
+#EXTINF:-1 tvg-id="CBSNewsChicago.us" tvg-name="CBS News Chicago" group-title="News" tvg-language="eng" tvg-quality="480i",CBS News Chicago
+https://dai.google.com/linear/hls/pa/event/_xQBtL7ZSEClkNebaXzn8w/stream/355dbf8d-f7c8-48c1-bbdd-ef31a9556b27:DLS/variant/89482eec38cbebea5d44d9d4d9caa0eb/bandwidth/2121266.m3u8
 
 #EXTINF:-1 tvg-id="CBSNewsChicago.us" tvg-name="CBS News Chicago" group-title="News" tvg-language="eng" tvg-quality="720p",CBS News Chicago
 https://jmp2.uk/plu-5eb1aeb2fd4b8a00076c2047.m3u8
@@ -441,6 +447,9 @@ https://jmp2.uk/plu-5eb1b12146cba40007aa7e5d.m3u8
 
 #EXTINF:-1 tvg-id="CBSNewsDetroit.us" tvg-name="CBS News Detroit" group-title="News" tvg-language="eng" tvg-quality="720p",CBS News Detroit
 https://cbsn-det.cbsnstream.cbsnews.com/out/v1/169f5c001bc74fa7a179b19c20fea069/master.m3u8
+
+#EXTINF:-1 tvg-id="CBSNewsDetroit.us" tvg-name="CBS News Detroit" group-title="News" tvg-language="eng" tvg-quality="480i",CBS News Detroit
+https://dai.google.com/linear/hls/pa/event/xnyAMOsfSV2J1b-A3nROFQ/stream/4ddae584-853c-44d3-991c-8fb7016445d8:ATL/variant/4a67114449d85860f85a221caebb985a/bandwidth/416204.m3u8
 
 #EXTINF:-1 tvg-id="CBSNewsDetroit.us" tvg-name="CBS News Detroit" group-title="News" tvg-language="eng" tvg-quality="720p",CBS News Detroit
 https://jmp2.uk/plu-634f2610d5023700078f7dee.m3u8
@@ -474,6 +483,9 @@ https://jmp2.uk/plu-5eb1b0bf2240d8000732a09c.m3u8
 
 #EXTINF:-1 tvg-id="CBSNewsNewYork.us" tvg-name="CBS News New York" group-title="News" tvg-language="eng" tvg-quality="720p",CBS News New York
 https://cbsn-ny.cbsnstream.cbsnews.com/out/v1/ec3897d58a9b45129a77d67aa247d136/master.m3u8
+
+#EXTINF:-1 tvg-id="CBSNewsNewYork.us" tvg-name="CBS News New York" group-title="News" tvg-language="eng" tvg-quality="480i",CBS News New York
+https://dai.google.com/linear/hls/pa/event/jeTDC610T-OSPdiWhcl0Pg/stream/67b84198-17c3-4469-9294-92447e1ef8bf:CHS/variant/8abba06fc58700dc51d38101ab44d8fd/bandwidth/2121077.m3u8
 
 #EXTINF:-1 tvg-id="CBSNewsNewYork.us" tvg-name="CBS News New York" group-title="News" tvg-language="eng" tvg-quality="720p",CBS News New York
 https://jmp2.uk/plu-5dc48170e280c80009a861ab.m3u8
@@ -1280,6 +1292,9 @@ https://d5bxknkoxytmb.cloudfront.net/playlist/amg00453-reuters-reuters-samsunggb
 
 #EXTINF:-1 tvg-id="RozeNews.pk" tvg-name="Roze News" group-title="News" tvg-language="eng" tvg-quality="576p",Roze News
 http://103.250.28.74:8000/play/a01k/index.m3u8
+
+#EXTINF:-1 tvg-id="RT.ru" tvg-name="RT" group-title="News" tvg-language="eng" tvg-quality="1080p",RT
+http://186.33.57.100:8000/play/a2sl/index.m3u8
 
 #EXTINF:-1 tvg-id="RT.ru" tvg-name="RT" group-title="News" tvg-language="eng" tvg-quality="720p",RT
 http://212.5.144.156:8080/rt/index.m3u8

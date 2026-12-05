@@ -4,7 +4,7 @@
 
 Find free Uzbek live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**34 channels · 39 stream entries**
+**34 channels · 40 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/uzb/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 39 | `https://iman-py.github.io/open-tv-atlas/playlists/uzb/all.m3u` |
+| All channels | 40 | `https://iman-py.github.io/open-tv-atlas/playlists/uzb/all.m3u` |
 | HD | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/uzb/hd.m3u` |
-| SD / unknown | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/uzb/sd.m3u` |
+| SD / unknown | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/uzb/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -33,7 +33,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Documentary | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/uzb/documentary.m3u` |
 | Entertainment | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/uzb/entertainment.m3u` |
 | Family | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/uzb/family.m3u` |
-| General | 14 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/uzb/general.m3u` |
+| General | 14 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/uzb/general.m3u` |
 
 ## Included channels
 
@@ -60,7 +60,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | MiMi TV | MiMiTV.uz | 720p | 1 |
 | Muz TV Uzbekistan | MuzTVUzbekistan.uz | 1080p | 1 |
 | MY5 | MY5.uz | 576p | 1 |
-| Navo | Navo.uz | 576p | 1 |
+| Navo | Navo.uz | 576p | 2 |
 | Navoiy MTRK | NavoiyMTRK.uz | 576i | 1 |
 | Nurafshon TV | NurafshonTV.uz | 1080p | 1 |
 | O&#x27;zbekiston | Ozbekiston.uz | 576p | 1 |

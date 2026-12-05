@@ -178,6 +178,9 @@ https://stream.oursnetworktv.com/latin/encoder13/playlist.m3u8
 #EXTINF:-1 tvg-id="AtabalTV.do" tvg-name="Atabal TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Atabal TV
 https://vdopanel.jlahozconsulting.com:3648/live/atabaltvlive.m3u8
 
+#EXTINF:-1 tvg-id="ATB.bo" tvg-name="ATB" group-title="General" tvg-language="spa" tvg-quality="1080p",ATB
+http://186.33.57.100:8000/play/a2sm/index.m3u8
+
 #EXTINF:-1 tvg-id="AtlantisRadioTV.pe" tvg-name="Atlantis Radio TV" group-title="General" tvg-language="spa" tvg-quality="720p",Atlantis Radio TV
 https://live-evg8.tv360.bitel.com.pe/bitel/atlantisSRT/playlist.m3u8
 
@@ -504,6 +507,9 @@ http://45.186.106.207:8000/play/a09t/index.m3u8
 #EXTINF:-1 tvg-id="Canal4.cr" tvg-name="Canal 4" group-title="General" tvg-language="spa" tvg-quality="720p",Canal 4
 https://alba-cr-repretel-c4.stream.mediatiquestream.com/index.m3u8
 
+#EXTINF:-1 tvg-id="Canal4.uy" tvg-name="Canal 4" group-title="General" tvg-language="spa" tvg-quality="1080p",Canal 4
+http://186.33.57.100:8000/play/a2s8/index.m3u8
+
 #EXTINF:-1 tvg-id="Canal4RD.do" tvg-name="Canal 4 RD" group-title="General" tvg-language="spa" tvg-quality="1080p",Canal 4 RD
 https://cdn.protvradiostream.com/canal4rd-1/ngrp:canal4rd-1_all/playlist.m3u8
 
@@ -588,6 +594,9 @@ https://tigocloudgen.desdeparaguay.net/satelitaltv/satelitaltv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Canal9Resistencia.ar" tvg-name="Canal 9 Resistencia" group-title="General" tvg-language="spa" tvg-quality="720p",Canal 9 Resistencia
 http://coninfo.net:1935/9linklivert/smil:9linkmultibr.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CanalCdelZulia.ve" tvg-name="Canal C del Zulia" group-title="General" tvg-language="spa" tvg-quality="1080p",Canal C del Zulia
+https://183.giatvcdn.com/ssh101/ssh101/canalczulia/chunks.m3u8
 
 #EXTINF:-1 tvg-id="CanalCdelZulia.ve" tvg-name="Canal C del Zulia" group-title="General" tvg-language="spa" tvg-quality="1080p",Canal C del Zulia
 #EXTVLCOPT:http-referrer=https://canalc.vercel.app
@@ -1101,9 +1110,6 @@ https://streaming.ctvbolivia.com/hlsweb/ctv.m3u8
 https://cdn.teveo.cu/live/video/A36pWmuWvZBQskuZ/ngrp:9KJTMRBAm2BbnsYK.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CubavisionInternacional.cu" tvg-name="Cubavision Internacional" group-title="General" tvg-language="spa" tvg-quality="1080p",Cubavision Internacional
-http://103.165.207.108:8000/play/a01q/index.m3u8
-
-#EXTINF:-1 tvg-id="CubavisionInternacional.cu" tvg-name="Cubavision Internacional" group-title="General" tvg-language="spa" tvg-quality="1080p",Cubavision Internacional
 http://90.183.52.46:4000/play/a04a/index.m3u8
 
 #EXTINF:-1 tvg-id="CubavisionInternacional.cu" tvg-name="Cubavision Internacional" group-title="General" tvg-language="spa" tvg-quality="720p",Cubavision Internacional
@@ -1450,6 +1456,9 @@ https://redirector.dps.live/hls/itv/playlist.m3u8
 #EXTINF:-1 tvg-id="ITVPatagonia.cl" tvg-name="ITV Patagonia" group-title="General" tvg-language="spa" tvg-quality="720p",ITV Patagonia
 https://unlimited1-us.dps.live/itv/itv.smil/playlist.m3u8
 
+#EXTINF:-1 tvg-id="IVC.ve" tvg-name="IVC" group-title="General" tvg-language="spa" tvg-quality="1080p",IVC
+http://186.33.57.100:8000/play/a25t/index.m3u8
+
 #EXTINF:-1 tvg-id="JacalCanal5.gt" tvg-name="Jacal Canal 5" group-title="General" tvg-language="spa" tvg-quality="720p",Jacal Canal 5
 https://stream.oursnetworktv.com/latin/jacaltv/playlist.m3u8
 
@@ -1528,6 +1537,9 @@ https://jireh-8-hls-video-us-isp.dps.live/hls-video/931b584451fa6dd1313ee66efbfd
 
 #EXTINF:-1 tvg-id="LaPopularTV.cl" tvg-name="La Popular TV" group-title="General" tvg-language="spa" tvg-quality="720p",La Popular TV
 https://tv.arkeo.cl:1936/enlacetv1/enlacetv1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="LaRed.cl" tvg-name="La Red" group-title="General" tvg-language="spa" tvg-quality="1080p",La Red
+http://186.33.57.100:8000/play/a2sz/index.m3u8
 
 #EXTINF:-1 tvg-id="LaRed.cl" tvg-name="La Red" group-title="General" tvg-language="spa" tvg-quality="720p",La Red
 https://alba-cl-lared-lared.stream.mediatiquestream.com/index.m3u8
@@ -2153,6 +2165,9 @@ https://5eaccbab48461.streamlock.net:1936/8124/8124/playlist.m3u8
 https://rtvelivestream.rtve.es/rtvesec/rne/rne_para_todos_main.m3u8
 
 #EXTINF:-1 tvg-id="RTP.bo" tvg-name="RTP" group-title="General" tvg-language="spa" tvg-quality="1080p",RTP
+http://186.33.57.100:8000/play/a2sn/index.m3u8
+
+#EXTINF:-1 tvg-id="RTP.bo" tvg-name="RTP" group-title="General" tvg-language="spa" tvg-quality="1080p",RTP
 http://190.181.61.93:8000/play/a00n/index.m3u8
 
 #EXTINF:-1 tvg-id="RTP.pe" tvg-name="RTP" group-title="General" tvg-language="spa" tvg-quality="720p",RTP
@@ -2646,6 +2661,9 @@ http://server2grupocam.com:1945/teleunion/TU/playlist.m3u8
 https://hls.tvabierta.net/hls/029.m3u8
 
 #EXTINF:-1 tvg-id="Televen.ve" tvg-name="Televen" group-title="General" tvg-language="spa" tvg-quality="1080p",Televen
+http://186.33.57.100:8000/play/a2pz/index.m3u8
+
+#EXTINF:-1 tvg-id="Televen.ve" tvg-name="Televen" group-title="General" tvg-language="spa" tvg-quality="1080p",Televen
 http://38.134.250.110:8000/play/a02i/index.m3u8
 
 #EXTINF:-1 tvg-id="Telever.do" tvg-name="Telever" group-title="General" tvg-language="spa" tvg-quality="1080p",Telever
@@ -2985,6 +3003,9 @@ http://190.181.61.93:8000/play/1913/index.m3u8
 
 #EXTINF:-1 tvg-id="Unitel.bo" tvg-name="Unitel" group-title="General" tvg-language="spa" tvg-quality="1080p",Unitel
 http://190.181.61.93:8000/play/a00r/index.m3u8
+
+#EXTINF:-1 tvg-id="Unitel.bo" tvg-name="Unitel" group-title="General" tvg-language="spa" tvg-quality="1080p",Unitel
+https://edge.enhdtv.com/global/index.m3u8
 
 #EXTINF:-1 tvg-id="Unitel.pe" tvg-name="Unitel" group-title="General" tvg-language="spa" tvg-quality="1080p",Unitel
 https://play.agenciastreaming.com:8081/uniteltv/index.m3u8

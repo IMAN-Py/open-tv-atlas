@@ -4,7 +4,7 @@
 
 Find free Bulgarian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**93 channels · 111 stream entries**
+**94 channels · 112 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/bul/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 111 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/all.m3u` |
+| All channels | 112 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/all.m3u` |
 | HD | 34 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/hd.m3u` |
-| SD / unknown | 77 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/sd.m3u` |
+| SD / unknown | 78 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -110,6 +110,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Live 7 TV | Live7TV.bg | 720p | 1 |
 | Love Nature | LoveNature.ca | 1080p, 720p | 6 |
 | Magic TV | MagicTV.bg | 720p | 1 |
+| Max One | MaxOne.bg | 576i | 1 |
 | Max Sport 1 | MaxSport1.bg | 720p | 1 |
 | Max Sport 2 | MaxSport2.bg | 720p | 1 |
 | Max Sport 3 | MaxSport3.bg | 720p | 1 |

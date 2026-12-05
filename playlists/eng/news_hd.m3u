@@ -927,6 +927,9 @@ https://amg00453-reuters-amg00453c1-xumo-us-2073.playouts.now.amagi.tv/reuters-r
 #EXTINF:-1 tvg-id="ReutersTV.us" tvg-name="Reuters TV" group-title="News" tvg-language="eng" tvg-quality="1080p",Reuters TV
 https://d5bxknkoxytmb.cloudfront.net/playlist/amg00453-reuters-reuters-samsunggb/playlist.m3u8
 
+#EXTINF:-1 tvg-id="RT.ru" tvg-name="RT" group-title="News" tvg-language="eng" tvg-quality="1080p",RT
+http://186.33.57.100:8000/play/a2sl/index.m3u8
+
 #EXTINF:-1 tvg-id="RT.ru" tvg-name="RT" group-title="News" tvg-language="eng" tvg-quality="720p",RT
 http://212.5.144.156:8080/rt/index.m3u8
 

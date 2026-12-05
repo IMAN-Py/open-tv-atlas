@@ -4,7 +4,7 @@
 
 Find free Vietnamese live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**113 channels · 147 stream entries**
+**114 channels · 148 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/vie/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 147 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/all.m3u` |
+| All channels | 148 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/all.m3u` |
 | HD | 136 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/hd.m3u` |
-| SD / unknown | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/sd.m3u` |
+| SD / unknown | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -38,7 +38,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 6 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/culture.m3u` |
 | Education | 3 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/education.m3u` |
 | Family | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/family.m3u` |
-| General | 27 | 37 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/general.m3u` |
+| General | 28 | 38 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/general.m3u` |
 | Lifestyle | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/lifestyle.m3u` |
 | Outdoor | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/outdoor.m3u` |
 | Religious | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/religious.m3u` |
@@ -53,6 +53,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Channel | Channel ID | Reported quality | Streams |
 | --- | --- | --- | ---: |
 | ABHP TV | ABHPTV.us | 480p | 1 |
+| An Giang TV 1 | AnGiangTV1.vn | 576p | 1 |
 | An Ninh TV | AnNinhTV.vn | 1080p | 2 |
 | Asian Food Network | AsianFoodNetwork.sg | 1080p | 1 |
 | AXN Asia | AXNAsia.sg | 720p | 1 |

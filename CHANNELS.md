@@ -4,9 +4,9 @@
 
 **216 languages · 29 categories**
 
-**English: 2476 channels · 4434 stream entries · 3408 HD · 1026 SD / unknown**
+**English: 2477 channels · 4447 stream entries · 3415 HD · 1032 SD / unknown**
 
-**Farsi: 191 channels · 218 stream entries · 114 HD · 104 SD / unknown**
+**Farsi: 192 channels · 219 stream entries · 115 HD · 104 SD / unknown**
 
 Counts describe playlist entries, not verified live streams.
 
@@ -169,6 +169,7 @@ Generated from the published Farsi playlist. Alternative stream URLs can belong 
 | Pooya TV Plus | PooyaTVPlus.ir | 576p | 1 |
 | Qazvin TV | QazvinTV.ir | 576p | 1 |
 | Quran TV | QuranTV.ir | 1080p | 1 |
+| Rahe Nejat TV | RaheNejatTV.us | 720p | 1 |
 | RasoulallahTv | RasoulallahTv.ir | 1080p | 1 |
 | Razavi TV | RazaviTV.ir | 720p | 1 |
 | RJTV | RJTV.us | 1080p | 1 |

@@ -2,6 +2,9 @@
 #EXTINF:-1 tvg-id="ABHPTV.us" tvg-name="ABHP TV" group-title="Religious" tvg-language="vie" tvg-quality="480p",ABHP TV
 https://vietprocast.app/hls/abhp/index.m3u8
 
+#EXTINF:-1 tvg-id="AnGiangTV1.vn" tvg-name="An Giang TV 1" group-title="General" tvg-language="vie" tvg-quality="576p",An Giang TV 1
+https://luuchieu.truyenhinhso.vn/media/live/EC0F7C1B237EB60327827853/index.m3u8
+
 #EXTINF:-1 tvg-id="DongNaiTV1.vn" tvg-name="Dong Nai TV 1" group-title="General;News" tvg-language="vie" tvg-quality="480p",Dong Nai TV 1
 http://118.107.85.4:1935/live/smil:DNTV1.smil/chunklist.m3u8
 

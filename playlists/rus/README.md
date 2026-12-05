@@ -4,7 +4,7 @@
 
 Find free Russian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**597 channels · 1434 stream entries**
+**596 channels · 1441 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 1434 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u` |
-| HD | 595 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/hd.m3u` |
-| SD / unknown | 839 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/sd.m3u` |
+| All channels | 1441 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u` |
+| HD | 596 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/hd.m3u` |
+| SD / unknown | 845 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -26,9 +26,9 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 30 | 63 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/sports.m3u` |
-| Movies | 92 | 176 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/movies.m3u` |
+| Movies | 92 | 180 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/movies.m3u` |
 | News | 32 | 152 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/news.m3u` |
-| Music | 47 | 92 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/music.m3u` |
+| Music | 47 | 94 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/music.m3u` |
 | Kids | 36 | 90 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/kids.m3u` |
 | Documentary | 22 | 45 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/documentary.m3u` |
 | Series | 29 | 45 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/series.m3u` |
@@ -45,7 +45,7 @@ Each list combines this language with a source category. Counts are stream entri
 | General | 118 | 375 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/general.m3u` |
 | Legislative | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/legislative.m3u` |
 | Lifestyle | 11 | 22 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/lifestyle.m3u` |
-| Outdoor | 13 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/outdoor.m3u` |
+| Outdoor | 13 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/outdoor.m3u` |
 | Relax | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/relax.m3u` |
 | Religious | 14 | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/religious.m3u` |
 | Science | 3 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/science.m3u` |
@@ -125,7 +125,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Blokbaster | Blokbaster.ru | 1080p | 1 |
 | Bober | Bober.ru | 576p | 2 |
 | Boks TV | BoksTV.ru | 576p, 720p | 3 |
-| Bollywood | Bollywood.ru | 576p | 1 |
+| Bollywood | Bollywood.ru | 1080p, 576p | 2 |
 | Bollywood HD | BollywoodHD.ro | 576p | 1 |
 | BRIDGE | BRIDGE.ru | 576p | 5 |
 | BRIDGE Classic | BRIDGEClassic.ru | 576p | 4 |
@@ -228,7 +228,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | FilmUADrama | FilmUADrama.ua | 576i | 1 |
 | First Music Channel | FirstMusicChannel.by | 1080p, 576p, 720p | 4 |
 | First Music Channel Russia | FirstMusicChannelRussia.by | 1080p, 576p | 2 |
-| FON Music | FONMusic.ru | 576p | 2 |
+| FON Music | FONMusic.ru | 576p | 3 |
 | FON TV | FONTV.ru | 1080p | 2 |
 | Food Network | FoodNetwork.ru | 1080p, 576p | 2 |
 | Fox | Fox.ru | 576p | 1 |
@@ -253,7 +253,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Huzur TV | HuzurTV.ru | 1080p | 1 |
 | Illusion+ | IllusionPlus.ru | 576p | 2 |
 | India | India.ru | 576p | 2 |
-| Indiyskoye Kino | IndiyskoyeKino.ru | 1080p, 576p | 4 |
+| Indiyskoye Kino | IndiyskoyeKino.ru | 1080p, 576p | 5 |
 | Ingushetia | Ingushetia.ru | 1080p | 1 |
 | Inter+ | InterPlus.ua | 576i | 1 |
 | Investigation Discovery | InvestigationDiscovery.ru | 1080p | 1 |
@@ -397,7 +397,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | o2tv | o2tv.ru | 576p, 720p | 2 |
 | Obshchestvennoe Nezavisimoe Televidenie | ObshchestvennoeNezavisimoeTelevidenie.ua | 576p | 1 |
 | Ohotnik i rybolov | Ohotnikirybolov.ru | 1080p, 576i | 2 |
-| Okhota i rybalka | Okhotairybalka.ru | 1080p, 576p | 3 |
+| Okhota i rybalka | Okhotairybalka.ru | 1080p, 576p | 4 |
 | Okko Futbol | OkkoFutbol.ru | 576p | 1 |
 | Okko Prajm Sport | OkkoPrajmSport.ru | 1080p | 1 |
 | Oplot 2 | Oplot2.ru | 720p | 1 |
@@ -455,7 +455,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | RTR-Planeta | RTRPlaneta.ru | 576p, 720p | 4 |
 | RTVi | RTVi.ru | 450p, 576p | 2 |
 | RTVi US | RTViUS.us | 1080p | 1 |
-| RU.TV | RUTV.ru | 1080p, 576p | 4 |
+| RU.TV | RUTV.ru | 1080p, 576p | 5 |
 | RU.TV Kids | RUTVKids.ru | 720p | 1 |
 | Rus | Rus.ru | 576p | 1 |
 | Russia-1 | Russia1.ru | 1080p, 450p, 576p | 156 |
@@ -574,7 +574,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TV 21 | TV21.ru | 576p | 3 |
 | TV 21 International | TV21International.ru | 576p | 1 |
 | TV BRICS Russian | TVBRICSRussian.ru | 1080p | 2 |
-| TV Centr | TVCentr.ru | 450p, 480p, 576p | 8 |
+| TV Centr | TVCentr.ru | 450p, 480p, 576p | 9 |
 | TV Centr International | TVCentrInternational.ru | 576p | 1 |
 | TV Mana Russkiy | TVManaRusskiy.pt | 1080p | 1 |
 | TV PRO | TVPRO.ru | 576i | 1 |
@@ -619,9 +619,9 @@ Availability is not verified. Use your browser’s Find command to search this t
 | viju Explore | vijuExplore.ru | 576p | 2 |
 | viju History | vijuHistory.ru | 576p | 3 |
 | viju Nature | vijuNature.ru | 1080p, 576p | 2 |
-| viju TV1000 | vijuTV1000.ru | 576p | 2 |
+| viju TV1000 | vijuTV1000.ru | 576p | 3 |
 | viju TV1000 action | vijuTV1000action.ru | 1080p, 576p | 3 |
-| viju TV1000 russkoe | vijuTV1000russkoe.ru | 1080p, 576p | 4 |
+| viju TV1000 russkoe | vijuTV1000russkoe.ru | 1080p, 576p | 5 |
 | viju+ Comedy | vijuPlusComedy.ru | 1080p | 1 |
 | viju+ Megahit | vijuPlusMegahit.ru | 1080p | 1 |
 | viju+ Planet | vijuPlusPlanet.ru | 1080p | 1 |
@@ -640,7 +640,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Voprosy i Otvety | VoprosyiOtvety.ru | 576p | 1 |
 | Vostok 24 | Vostok24.ru | 1080p, 576i | 2 |
 | Vremya | Vremya.ru | 576p, 720p | 5 |
-| Yalta TV | YaltaTV.ru | 480p | 1 |
 | YaPervyy | YaPervyy.ru | 1080p | 1 |
 | Yuvelirochka | Yuvelirochka.ru | 576p | 2 |
 | Za! TV | ZaTV.ru | 576p | 1 |

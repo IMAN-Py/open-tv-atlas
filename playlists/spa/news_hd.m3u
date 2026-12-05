@@ -4,6 +4,9 @@
 #EXTVLCOPT:http-referrer=https://player.instantvideocloud.net/
 https://liveingesta318.cdnmedia.tv/101televisionlive/smil:malagaott.smil/playlist.m3u8
 
+#EXTINF:-1 tvg-id="24Horas.cl" tvg-name="24 Horas" group-title="News" tvg-language="spa" tvg-quality="1080p",24 Horas
+http://186.33.57.100:8000/play/a2sy/index.m3u8
+
 #EXTINF:-1 tvg-id="24Horas.es" tvg-name="24 Horas" group-title="News;Public" tvg-language="spa" tvg-quality="720p",24 Horas
 https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8
 
@@ -78,6 +81,9 @@ https://novacasthd.com/hls/buendiamundo/index.m3u8
 
 #EXTINF:-1 tvg-id="Cablenoticias.co" tvg-name="Cablenoticias" group-title="News" tvg-language="spa" tvg-quality="1080p",Cablenoticias
 http://181.78.211.244:8005/play/a09u/index.m3u8
+
+#EXTINF:-1 tvg-id="Cablenoticias.co" tvg-name="Cablenoticias" group-title="News" tvg-language="spa" tvg-quality="1080p",Cablenoticias
+http://186.33.57.100:8000/play/a27o/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal26.ar" tvg-name="Canal 26" group-title="News" tvg-language="spa" tvg-quality="1080p",Canal 26
 https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8

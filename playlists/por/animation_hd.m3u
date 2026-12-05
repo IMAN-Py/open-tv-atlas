@@ -35,6 +35,9 @@ http://45.185.163.75:8000/play/a02j/index.m3u8
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar" tvg-name="Disney Channel Latin America" group-title="Animation;Kids" tvg-language="por;spa" tvg-quality="1080p",Disney Channel Latin America
 https://barinaslive1.boldmss.com/DISNEY/DISNEY.isml/DISNEY.m3u8
 
+#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar" tvg-name="Disney Channel Latin America" group-title="Animation;Kids" tvg-language="por;spa" tvg-quality="1080p",Disney Channel Latin America
+https://cdnbarinas.tvzamora.com/disneychannel/index.m3u8
+
 #EXTINF:-1 tvg-id="Geekdot.br" tvg-name="Geekdot" group-title="Animation" tvg-language="por" tvg-quality="720p",Geekdot
 https://stream.ichibantv.com:3764/hybrid/play.m3u8
 

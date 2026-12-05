@@ -159,6 +159,9 @@ http://stream.mcquack.net/364/index.m3u8
 #EXTINF:-1 tvg-id="BoksTV.ru" tvg-name="Boks TV" group-title="Sports" tvg-language="rus" tvg-quality="720p",Boks TV
 http://31.148.48.15/Boks_TV/index.m3u8
 
+#EXTINF:-1 tvg-id="Bollywood.ru" tvg-name="Bollywood" group-title="Movies" tvg-language="rus" tvg-quality="1080p",Bollywood
+http://185.121.1.163:8083/Bollywood/index.m3u8
+
 #EXTINF:-1 tvg-id="BRIDGEDance.ru" tvg-name="BRIDGE Dance" group-title="Music" tvg-language="rus" tvg-quality="720p",BRIDGE Dance
 https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff09f290affe00013a80a9/720p.m3u8
 

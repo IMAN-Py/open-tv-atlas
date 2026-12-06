@@ -4,7 +4,7 @@
 
 Find free Russian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**596 channels · 1441 stream entries**
+**596 channels · 1443 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 1441 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u` |
-| HD | 596 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/hd.m3u` |
-| SD / unknown | 845 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/sd.m3u` |
+| All channels | 1443 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u` |
+| HD | 597 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/hd.m3u` |
+| SD / unknown | 846 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -26,13 +26,13 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 30 | 63 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/sports.m3u` |
-| Movies | 92 | 180 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/movies.m3u` |
+| Movies | 93 | 181 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/movies.m3u` |
 | News | 32 | 152 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/news.m3u` |
 | Music | 47 | 94 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/music.m3u` |
 | Kids | 36 | 90 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/kids.m3u` |
-| Documentary | 22 | 45 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/documentary.m3u` |
+| Documentary | 22 | 46 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/documentary.m3u` |
 | Series | 29 | 45 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/series.m3u` |
-| Entertainment | 37 | 96 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/entertainment.m3u` |
+| Entertainment | 37 | 97 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/entertainment.m3u` |
 | Animation | 5 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/animation.m3u` |
 | Auto | 4 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/auto.m3u` |
 | Business | 4 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/business.m3u` |
@@ -42,7 +42,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 8 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/culture.m3u` |
 | Education | 4 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/education.m3u` |
 | Family | 9 | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/family.m3u` |
-| General | 118 | 375 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/general.m3u` |
+| General | 117 | 374 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/general.m3u` |
 | Legislative | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/legislative.m3u` |
 | Lifestyle | 11 | 22 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/lifestyle.m3u` |
 | Outdoor | 13 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/outdoor.m3u` |
@@ -117,7 +117,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Belarus-4 | Belarus4.by | 1080p | 2 |
 | Belarus-5 | Belarus5.by | 1080p, 576p | 6 |
 | Belgorod 24 | Belgorod24.ru | 1080p | 1 |
-| Belsat TV | BelsatTV.pl | 576i | 1 |
 | Big Asia | BigAsia.ru | 720p | 2 |
 | Big Planet | BigPlanet.ru | 576p | 1 |
 | Bilim Ilim | BilimIlim.kg | 480p | 1 |
@@ -199,7 +198,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Dikij | Dikij.ru | 576p | 1 |
 | Discovery Channel | DiscoveryChannel.ru | 1080p | 1 |
 | Doctor | Doctor.ru | 1080p, 576i, 576p | 4 |
-| DocuBox | DocuBox.nl | 576i | 1 |
+| DocuBox | DocuBox.nl | 576i | 2 |
 | Dom kino | Domkino.ru | 1080p, 576p | 7 |
 | Dom kino Premium | DomkinoPremium.ru | 1080p, 576p | 4 |
 | Domashnie Zhivotnye | DomashnieZhivotnye.ru | 576p | 2 |
@@ -377,6 +376,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Nostalgia | Nostalgia.ru | 576p | 3 |
 | NovgorOblTV | NovgorOblTV.ru | 1080i | 1 |
 | Novorossiya TV | NovorossiyaTV.ru | 1080p | 1 |
+| Novosilky TV | NovosilkyTV.ua | 720p | 1 |
 | Novyi Channel | NovyiChannel.ua | 1080p | 1 |
 | NST | NST.ru | 576p | 2 |
 | NTK | NTK.kz | 576p | 2 |
@@ -550,7 +550,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TiJi | TiJi.ru | 576p | 5 |
 | TKR | TKR.ru | 1080p | 1 |
 | TLC | TLC.ru | 1080p, 576p | 2 |
-| TNT | TNT.ru | 1080p, 540p, 576p | 10 |
+| TNT | TNT.ru | 1080p, 540p, 576p | 11 |
 | TNT International | TNTInternational.ru | 480p | 2 |
 | TNT4 | TNT4.ru | 450p, 576p | 6 |
 | TNT4 International | TNT4International.ru | 576p | 1 |

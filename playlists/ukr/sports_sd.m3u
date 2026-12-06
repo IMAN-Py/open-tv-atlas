@@ -7,6 +7,9 @@ http://stream.mcquack.net/391/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://stream.mcquack.net/394/index.m3u8
 
+#EXTINF:-1 tvg-id="SuspilneSport.ua" tvg-name="Suspilne. Sport" group-title="Sports" tvg-language="ukr" tvg-quality="576i",Suspilne. Sport
+https://cdn15.live-tv.cloud/suspilne/sport-abr/playlist.m3u8
+
 #EXTINF:-1 tvg-id="UPLTV.ua" tvg-name="UPL.TV" group-title="Sports" tvg-language="ukr" tvg-quality="576i",UPL.TV
 http://dtv.vol.net.ua/UPL-TV/index.m3u8
 

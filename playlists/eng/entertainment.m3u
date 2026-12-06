@@ -40,6 +40,18 @@ https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_51
 #EXTINF:-1 tvg-id="AdultSwim.us" tvg-name="Adult Swim" group-title="Entertainment" tvg-language="eng;spa" tvg-quality="480i",Adult Swim
 https://turnerlive.warnermediacdn.com/hls/live/2023185/aswest/noslate/VIDEO_1_5128000.m3u8
 
+#EXTINF:-1 tvg-id="AdultSwimChannel5.us" tvg-name="Adult Swim Channel 5" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Adult Swim Channel 5
+https://adultswim-vodlive.cdn.turner.com/live/channel-5/stream.m3u8
+
+#EXTINF:-1 tvg-id="AdultSwimInfomercials.us" tvg-name="Adult Swim Infomercials" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Adult Swim Infomercials
+https://adultswim-vodlive.cdn.turner.com/live/infomercials/stream.m3u8
+
+#EXTINF:-1 tvg-id="AdultSwimLastStreamOnTheLeft.us" tvg-name="Adult Swim Last Stream On The Left" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Adult Swim Last Stream On The Left
+https://adultswim-vodlive.cdn.turner.com/live/lsotl/stream.m3u8
+
+#EXTINF:-1 tvg-id="AdultSwimMetalocalypse.us" tvg-name="Adult Swim Metalocalypse" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Adult Swim Metalocalypse
+https://adultswim-vodlive.cdn.turner.com/live/metalocalypse/stream.m3u8
+
 #EXTINF:-1 tvg-id="AfroLandTV.us" tvg-name="AfroLandTV" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",AfroLandTV
 https://alt-al.otteravision.com/alt/al/al.m3u8
 
@@ -507,6 +519,9 @@ https://5c46fa289c89f.streamlock.net/kc2/kc2/chunklist.m3u8
 
 #EXTINF:-1 tvg-id="KCM.sg" tvg-name="KCM" group-title="Entertainment;Movies" tvg-language="eng" tvg-quality="1080p",KCM
 https://amg02159-amg02159c7-samsung-in-4001.playouts.now.amagi.tv/playlist/amg02159-kcglobal-kcm-samsungin/playlist.m3u8
+
+#EXTINF:-1 tvg-id="KCM.sg" tvg-name="KCM" group-title="Entertainment;Movies" tvg-language="eng" tvg-quality="576i",KCM
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8
 
 #EXTINF:-1 tvg-id="KingsviewTV.ng" tvg-name="Kingsview TV" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Kingsview TV
 https://j78dp6reyq5r-hls-live.5centscdn.com/4896_push_1963_001/00cb1f2e4ff89048f2e77e26940c00e6.sdp/playlist.m3u8

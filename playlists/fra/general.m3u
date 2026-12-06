@@ -95,6 +95,9 @@ https://live20.bozztv.com/dvrfl06/astv/astv-douniatv/index.m3u8
 #EXTINF:-1 tvg-id="DRTVInternational.cg" tvg-name="DRTV International" group-title="General" tvg-language="fra" tvg-quality="576i",DRTV International
 https://vps122407.serveur-vps.net/hls/drtv.m3u8
 
+#EXTINF:-1 tvg-id="EchoroukTV.dz" tvg-name="Echorouk TV" group-title="General" tvg-language="ara;fra" tvg-quality="1080p",Echorouk TV
+http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8
+
 #EXTINF:-1 tvg-id="EdenTV.bj" tvg-name="Eden TV" group-title="General" tvg-language="ayb;fon;fra" tvg-quality="540p",Eden TV
 https://rtmp.edentv.bj/hls/stream.m3u8
 

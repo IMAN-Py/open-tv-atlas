@@ -4,7 +4,7 @@
 
 Find free Tamil live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**104 channels · 197 stream entries**
+**105 channels · 198 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/tam/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 197 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/all.m3u` |
-| HD | 80 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/hd.m3u` |
+| All channels | 198 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/all.m3u` |
+| HD | 81 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/hd.m3u` |
 | SD / unknown | 117 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/sd.m3u` |
 
 <a id="categories"></a>
@@ -27,7 +27,7 @@ Each list combines this language with a source category. Counts are stream entri
 | --- | ---: | ---: | --- |
 | Sports | 1 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/sports.m3u` |
 | Movies | 6 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/movies.m3u` |
-| News | 18 | 48 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/news.m3u` |
+| News | 19 | 49 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/news.m3u` |
 | Music | 11 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/music.m3u` |
 | Kids | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/kids.m3u` |
 | Documentary | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/documentary.m3u` |
@@ -84,6 +84,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Makkal TV | MakkalTV.in | 576i, 576p | 4 |
 | Malai Murasu TV | MalaiMurasuTV.in | 1080p, 576p, 720p | 5 |
 | Marutam TV | MarutamTV.in | 1080p | 1 |
+| ME24 Tamil | ME24Tamil.in | 720p | 1 |
 | Mei Alai TV | MeiAlaiTV.in | 576p | 1 |
 | MK Six | MKSix.in | 576p, 720p | 2 |
 | Monara TV | MonaraTV.lk | 720p | 1 |

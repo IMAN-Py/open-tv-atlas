@@ -742,6 +742,9 @@ https://rt-nw-novg-htlive.cdn.ngenix.net/hls/CH_R02_NOVGORODTV/variant.m3u8
 #EXTINF:-1 tvg-id="NovorossiyaTV.ru" tvg-name="Novorossiya TV" group-title="News" tvg-language="rus" tvg-quality="1080p",Novorossiya TV
 http://31.131.139.253:9002/novoros/index.m3u8
 
+#EXTINF:-1 tvg-id="NovosilkyTV.ua" tvg-name="Novosilky TV" group-title="Movies" tvg-language="rus" tvg-quality="720p",Novosilky TV
+https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8
+
 #EXTINF:-1 tvg-id="NovyiChannel.ua" tvg-name="Novyi Channel" group-title="Entertainment" tvg-language="rus;ukr" tvg-quality="1080p",Novyi Channel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://stream.mcquack.net/157/index.m3u8

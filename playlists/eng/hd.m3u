@@ -447,6 +447,48 @@ https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_51
 #EXTINF:-1 tvg-id="AdultSwimAquaTeenHungerForce.us" tvg-name="Adult Swim Aqua Teen Hunger Force" group-title="Animation" tvg-language="eng" tvg-quality="1080p",Adult Swim Aqua Teen Hunger Force
 https://adultswim-vodlive.cdn.turner.com/live/aqua-teen/stream.m3u8
 
+#EXTINF:-1 tvg-id="AdultSwimBlackJesus.us" tvg-name="Adult Swim Black Jesus" group-title="Series" tvg-language="eng" tvg-quality="1080p",Adult Swim Black Jesus
+https://adultswim-vodlive.cdn.turner.com/live/black-jesus/stream.m3u8
+
+#EXTINF:-1 tvg-id="AdultSwimChannel5.us" tvg-name="Adult Swim Channel 5" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Adult Swim Channel 5
+https://adultswim-vodlive.cdn.turner.com/live/channel-5/stream.m3u8
+
+#EXTINF:-1 tvg-id="AdultSwimDreamCorpLLC.us" tvg-name="Adult Swim Dream Corp LLC" group-title="Comedy" tvg-language="eng" tvg-quality="1080p",Adult Swim Dream Corp LLC
+https://adultswim-vodlive.cdn.turner.com/live/DREAM-CORP-LLC/stream.m3u8
+
+#EXTINF:-1 tvg-id="AdultSwimInfomercials.us" tvg-name="Adult Swim Infomercials" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Adult Swim Infomercials
+https://adultswim-vodlive.cdn.turner.com/live/infomercials/stream.m3u8
+
+#EXTINF:-1 tvg-id="AdultSwimLastStreamOnTheLeft.us" tvg-name="Adult Swim Last Stream On The Left" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Adult Swim Last Stream On The Left
+https://adultswim-vodlive.cdn.turner.com/live/lsotl/stream.m3u8
+
+#EXTINF:-1 tvg-id="AdultSwimMetalocalypse.us" tvg-name="Adult Swim Metalocalypse" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Adult Swim Metalocalypse
+https://adultswim-vodlive.cdn.turner.com/live/metalocalypse/stream.m3u8
+
+#EXTINF:-1 tvg-id="AdultSwimOffTheAir.us" tvg-name="Adult Swim Off The Air" group-title="Relax" tvg-language="eng" tvg-quality="1080p",Adult Swim Off The Air
+https://adultswim-vodlive.cdn.turner.com/live/off-the-air/stream.m3u8
+
+#EXTINF:-1 tvg-id="AdultSwimPrimal.us" tvg-name="Adult Swim Primal" group-title="Animation" tvg-language="eng" tvg-quality="1080p",Adult Swim Primal
+https://adultswim-vodlive.cdn.turner.com/live/primal/stream.m3u8
+
+#EXTINF:-1 tvg-id="AdultSwimRickandMorty.us" tvg-name="Adult Swim Rick and Morty" group-title="Animation" tvg-language="eng" tvg-quality="1080p",Adult Swim Rick and Morty
+https://adultswim-vodlive.cdn.turner.com/live/rick-and-morty/stream.m3u8
+
+#EXTINF:-1 tvg-id="AdultSwimRobotChicken.us" tvg-name="Adult Swim Robot Chicken" group-title="Animation" tvg-language="eng" tvg-quality="1080p",Adult Swim Robot Chicken
+https://adultswim-vodlive.cdn.turner.com/live/robot-chicken/stream.m3u8
+
+#EXTINF:-1 tvg-id="AdultSwimSamuraiJack.us" tvg-name="Adult Swim Samurai Jack" group-title="Animation" tvg-language="eng" tvg-quality="1080p",Adult Swim Samurai Jack
+https://adultswim-vodlive.cdn.turner.com/live/samurai-jack/stream.m3u8
+
+#EXTINF:-1 tvg-id="AdultSwimTheEricAndreShow.us" tvg-name="Adult Swim The Eric Andre Show" group-title="Series" tvg-language="eng" tvg-quality="1080p",Adult Swim The Eric Andre Show
+https://adultswim-vodlive.cdn.turner.com/live/eric-andre/stream.m3u8
+
+#EXTINF:-1 tvg-id="AdultSwimTheVentureBros.us" tvg-name="Adult Swim The Venture Bros" group-title="Animation" tvg-language="eng" tvg-quality="1080p",Adult Swim The Venture Bros
+https://adultswim-vodlive.cdn.turner.com/live/venture-bros/stream.m3u8
+
+#EXTINF:-1 tvg-id="AdultSwimYourPrettyFaceIsGoingToHell.us" tvg-name="Adult Swim Your Pretty Face Is Going To Hell" group-title="Series" tvg-language="eng" tvg-quality="1080p",Adult Swim Your Pretty Face Is Going To Hell
+https://adultswim-vodlive.cdn.turner.com/live/ypf/stream.m3u8
+
 #EXTINF:-1 tvg-id="AdventureEarth.de" tvg-name="Adventure Earth" group-title="Documentary" tvg-language="eng" tvg-quality="1080p",Adventure Earth
 https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AdventureEarth/playlist.m3u8
 
@@ -1790,6 +1832,9 @@ http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
 #EXTINF:-1 tvg-id="CartoonNetwork.us" tvg-name="Cartoon Network" group-title="Animation;Kids" tvg-language="eng;por;spa" tvg-quality="1080p",Cartoon Network
 http://212.5.144.156:8080/cartoon/index.m3u8
 
+#EXTINF:-1 tvg-id="CartoonNetwork.us" tvg-name="Cartoon Network" group-title="Animation;Kids" tvg-language="eng;spa" tvg-quality="1080p",Cartoon Network
+https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8
+
 #EXTINF:-1 tvg-id="CartoonNetworkAsia.sg" tvg-name="Cartoon Network Asia" group-title="Animation;Kids" tvg-language="eng;tha" tvg-quality="1080i",Cartoon Network Asia
 http://103.148.210.190:8000/play/a14r
 
@@ -2447,6 +2492,9 @@ https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlis
 
 #EXTINF:-1 tvg-id="CNN.us" tvg-name="CNN" group-title="News" tvg-language="eng" tvg-quality="720p",CNN
 http://212.5.144.156:8080/cnn/index.m3u8
+
+#EXTINF:-1 tvg-id="CNN.us" tvg-name="CNN" group-title="News" tvg-language="eng" tvg-quality="1080p",CNN
+https://turnerlive.warnermediacdn.com/hls/live/2023181/toonwest/noslate/VIDEO_1_5128000.m3u8
 
 #EXTINF:-1 tvg-id="CNN.us" tvg-name="CNN" group-title="News" tvg-language="eng" tvg-quality="720p",CNN
 https://tvsen6.aynaott.com/cnn/index.m3u8
@@ -3396,6 +3444,9 @@ http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
 #EXTINF:-1 tvg-id="F1Channel.ie" tvg-name="F1 Channel" group-title="Sports" tvg-language="eng" tvg-quality="1080p",F1 Channel
 https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="F1Channel.ie" tvg-name="F1 Channel" group-title="Sports" tvg-language="eng" tvg-quality="1080p",F1 Channel
+https://zzytv.ddns.net/stream/US-FORMULA-1-ENG.ts
+
 #EXTINF:-1 tvg-id="FailArmy.us" tvg-name="FailArmy" group-title="Comedy" tvg-language="eng" tvg-quality="720p",FailArmy
 https://482d9335.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRmFpbEFybXlfSExT/playlist.m3u8
 
@@ -4139,6 +4190,9 @@ https://streamer12.vdn.dstreamone.net/carishowtime/showtime/chunks.m3u8
 
 #EXTINF:-1 tvg-id="GTNTV.ke" tvg-name="GTN TV" group-title="General" tvg-language="eng;swa" tvg-quality="1080p",GTN TV
 https://goliveafrica.media:9998/live/644e07abdc1d3/index.m3u8
+
+#EXTINF:-1 tvg-id="GuadalupeMedia.bz" tvg-name="Guadalupe Media" group-title="Religious" tvg-language="eng" tvg-quality="1080p",Guadalupe Media
+https://guadalupemedia.com/nextgen/GUADALUPE_MEDIA/index.m3u8
 
 #EXTINF:-1 tvg-id="GuadalupeMedia.bz" tvg-name="Guadalupe Media" group-title="Religious" tvg-language="eng" tvg-quality="720p",Guadalupe Media
 https://streamer1.nexgen.bz/GUADALUPE_MEDIA/index.m3u8
@@ -7446,9 +7500,6 @@ https://amg00378-maverickenterta-mavtv-vizious-y216k.amagi.tv/playlist/amg00378-
 
 #EXTINF:-1 tvg-id="RacerSelect.us" tvg-name="Racer Select" group-title="Sports" tvg-language="eng" tvg-quality="1080p",Racer Select
 https://d85qrcmltdfp8.cloudfront.net/MAVTV_Select.m3u8
-
-#EXTINF:-1 tvg-id="Racingcom.au" tvg-name="Racing.com" group-title="Sports" tvg-language="eng" tvg-quality="720p",Racing.com
-https://racingvic-i.akamaized.net/hls/live/598695/racingvic/index1500.m3u8
 
 #EXTINF:-1 tvg-id="RadaTV.ua" tvg-name="Rada TV" group-title="Legislative" tvg-language="eng;rus;ukr" tvg-quality="720p",Rada TV
 https://cdn15.live-tv.cloud/ua_infinitas_tv/rada-abr/playlist.m3u8

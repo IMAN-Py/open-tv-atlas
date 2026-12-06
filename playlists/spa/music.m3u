@@ -363,6 +363,9 @@ https://vcp.myplaytv.com/oxigenotv/oxigenotv/playlist.m3u8
 #EXTINF:-1 tvg-id="PalMundoFM.cl" tvg-name="PalMundo FM" group-title="Music" tvg-language="spa" tvg-quality="1080p",PalMundo FM
 https://streampanelcp.palmundofm.cl/hls/palmundofm/visual/hd.m3u8
 
+#EXTINF:-1 tvg-id="PalMundoFM.cl" tvg-name="PalMundo FM" group-title="Music" tvg-language="spa" tvg-quality="720p",PalMundo FM
+https://streampanelcp.palmundofm.cl/hls/palmundofm/visual/live.m3u8
+
 #EXTINF:-1 tvg-id="ParrandaVallenata.co" tvg-name="Parranda Vallenata" group-title="Music" tvg-language="spa" tvg-quality="720p",Parranda Vallenata
 https://backupmaxmedia.hvmultiplay.com/hls/stream3/parrandavallenata.m3u8
 

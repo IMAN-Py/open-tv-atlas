@@ -135,6 +135,10 @@ https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk3%2Fu
 #EXTINF:-1 tvg-id="DigiSport4.ro" tvg-name="Digi Sport 4" group-title="Sports" tvg-language="ron" tvg-quality="576i",Digi Sport 4
 https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk4%2Fusergendk9g3ks42t3n-got.htm
 
+#EXTINF:-1 tvg-id="DigiWorld.ro" tvg-name="Digi World" group-title="General" tvg-language="ron" tvg-quality="576i",Digi World
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://dokagents.site/live/digiworld/mono.m3u8
+
 #EXTINF:-1 tvg-id="DiscoveryChannel.ro" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="ron" tvg-quality="576i",Discovery Channel
 https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/disco/usergenrxljmx9su.m3u8
 
@@ -315,6 +319,10 @@ https://live77cdn2.antenaplay.ro/live_ObservatorNews/live_ObservatorNews.m3u8
 #EXTINF:-1 tvg-id="OrizontTV.ro" tvg-name="Orizont TV" group-title="Music" tvg-language="ron" tvg-quality="576i",Orizont TV
 https://hls01ns.antenaplay.ro/hls/orizont-tv-sd/index.m3u8
 
+#EXTINF:-1 tvg-id="PrimaComedy.ro" tvg-name="Prima Comedy" group-title="Comedy" tvg-language="ron" tvg-quality="576i",Prima Comedy
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://dokagents.site/live/primacomedy/mono.m3u8
+
 #EXTINF:-1 tvg-id="PrimaNews.ro" tvg-name="Prima News" group-title="News" tvg-language="ron" tvg-quality="576i",Prima News
 https://hls02ns.antenaplay.ro/hls/prima-news-hd/index.m3u8
 
@@ -335,6 +343,10 @@ http://91.235.165.117:8001/play/a080/index.m3u8
 
 #EXTINF:-1 tvg-id="PrimaTV.ro" tvg-name="Prima TV" group-title="General" tvg-language="ron" tvg-quality="576i",Prima TV
 http://89.44.231.73:7000/primatv
+
+#EXTINF:-1 tvg-id="ProCinema.ro" tvg-name="Pro Cinema" group-title="Movies" tvg-language="ron" tvg-quality="576i",Pro Cinema
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://dokagents.site/live/procinema/mono.m3u8
 
 #EXTINF:-1 tvg-id="PROTVChisinau.md" tvg-name="PRO TV Chisinau" group-title="General;News" tvg-language="ron" tvg-quality="576p",PRO TV Chisinau
 http://178.76.68.60:7442/15/mpegts
@@ -381,6 +393,9 @@ https://stream.realitatea.net/realitatea/star_md/ts:playlist.m3u8
 
 #EXTINF:-1 tvg-id="RealitateaTV.md" tvg-name="Realitatea TV" group-title="News" tvg-language="ron" tvg-quality="406p",Realitatea TV
 https://realitatealive.md/tv/rlive.m3u8
+
+#EXTINF:-1 tvg-id="RepublikaNewsTV.ro" tvg-name="RepublikaNews TV" group-title="News" tvg-language="ron" tvg-quality="576i",RepublikaNews TV
+https://v1.mediastreaming.ro/stream/hls/ploiestitv.m3u8
 
 #EXTINF:-1 tvg-id="RomaniaTV.ro" tvg-name="Romania TV" group-title="Uncategorized" tvg-language="ron" tvg-quality="576p",Romania TV
 https://hls01ns.antenaplay.ro/hls/romania-tv-sd/index.m3u8

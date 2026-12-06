@@ -54,6 +54,9 @@ https://10gb1.acangroup.org:1929/crtv/crtv_all/playlist.m3u8
 #EXTINF:-1 tvg-id="DaabaaruTV.bj" tvg-name="Daabaaru TV" group-title="General" tvg-language="fra" tvg-quality="1080p",Daabaaru TV
 https://tv.daabaaru.bj/hls/live.m3u8
 
+#EXTINF:-1 tvg-id="EchoroukTV.dz" tvg-name="Echorouk TV" group-title="General" tvg-language="ara;fra" tvg-quality="1080p",Echorouk TV
+http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8
+
 #EXTINF:-1 tvg-id="EspoirTV.cd" tvg-name="Espoir TV" group-title="General" tvg-language="fra" tvg-quality="720p",Espoir TV
 https://stream.berosat.live/hls/espoir-tv-stream/espoir-tv-stream.m3u8
 

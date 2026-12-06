@@ -698,6 +698,9 @@ http://185.9.2.18/chid_423/index.m3u8
 #EXTINF:-1 tvg-id="AlmahriahTV.tr" tvg-name="Almahriah TV" group-title="News" tvg-language="ara" tvg-quality="576p",Almahriah TV
 https://starmenajo.com/hls/almahriah/index.m3u8
 
+#EXTINF:-1 tvg-id="Almeria24hTV.es" tvg-name="Almeria 24h TV" group-title="News" tvg-language="spa" tvg-quality="1080p",Almeria 24h TV
+https://broadcast1.radioponiente.org/almeria24h_aac/index.m3u8
+
 #EXTINF:-1 tvg-id="AltaghierTV.jo" tvg-name="Altaghier TV" group-title="News" tvg-language="ara" tvg-quality="1080p",Altaghier TV
 https://jmc-live.ercdn.net/altaghier/altaghier.m3u8
 
@@ -1809,6 +1812,9 @@ http://212.5.144.156:8080/cnn/index.m3u8
 #EXTVLCOPT:http-referrer=https://usnewson.com
 https://p13.usnlive.com/stream/cnn.m3u8
 
+#EXTINF:-1 tvg-id="CNN.us" tvg-name="CNN" group-title="News" tvg-language="eng" tvg-quality="1080p",CNN
+https://turnerlive.warnermediacdn.com/hls/live/2023181/toonwest/noslate/VIDEO_1_5128000.m3u8
+
 #EXTINF:-1 tvg-id="CNN.us" tvg-name="CNN" group-title="News" tvg-language="eng" tvg-quality="720p",CNN
 https://tvsen6.aynaott.com/cnn/index.m3u8
 
@@ -2163,6 +2169,9 @@ https://redirector.dps.live/hls/pinguinotv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ElyssaTV.tn" tvg-name="Elyssa TV" group-title="News" tvg-language="ara" tvg-quality="1080p",Elyssa TV
 https://tv.elyssatv.com/live/master.m3u8
+
+#EXTINF:-1 tvg-id="EnnaharTV.dz" tvg-name="Ennahar TV" group-title="News" tvg-language="ara;fra" tvg-quality="1080p",Ennahar TV
+http://edge01.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8
 
 #EXTINF:-1 tvg-id="EntertainmentTonight.us" tvg-name="Entertainment Tonight" group-title="Entertainment;News" tvg-language="eng" tvg-quality="1080p",Entertainment Tonight
 https://enterbcef94b.airspace-cdn.cbsivideo.com/master.m3u8
@@ -3619,6 +3628,9 @@ https://media.streambrothers.com:19360/8036/8036.m3u8
 #EXTINF:-1 tvg-id="MayaTV.hn" tvg-name="Maya TV" group-title="News" tvg-language="spa" tvg-quality="480p",Maya TV
 https://media.streambrothers.com:19360/8356/8356.m3u8
 
+#EXTINF:-1 tvg-id="ME24Tamil.in" tvg-name="ME24 Tamil" group-title="News" tvg-language="tam" tvg-quality="720p",ME24 Tamil
+https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8
+
 #EXTINF:-1 tvg-id="Medi1TVAfrique.ma" tvg-name="Medi1TV Afrique" group-title="News" tvg-language="fra" tvg-quality="1080p",Medi1TV Afrique
 https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist.m3u8
 
@@ -3901,6 +3913,9 @@ https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678/ndtv24x7/master.m3u8
 
 #EXTINF:-1 tvg-id="NDTV24x7.in" tvg-name="NDTV 24x7" group-title="News" tvg-language="eng" tvg-quality="720p",NDTV 24x7
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/NDTV24x7.m3u8
+
+#EXTINF:-1 tvg-id="NDTVIndia.in" tvg-name="NDTV India" group-title="News" tvg-language="hin" tvg-quality="576p",NDTV India
+http://58.147.140.106:8000/play/a0fn/index.m3u8
 
 #EXTINF:-1 tvg-id="NDTVIndia.in" tvg-name="NDTV India" group-title="News" tvg-language="hin" tvg-quality="1080p",NDTV India
 https://backupndtvindiaelemarchana.akamaized.net/hls/live/2004134/ndtvindia/master_1.m3u8
@@ -5178,6 +5193,9 @@ https://samsung-republictv.amagi.tv/ts-ap-s1-n1/playlist/samsungin-republictv-sa
 
 #EXTINF:-1 tvg-id="RepublicTV.in" tvg-name="Republic TV" group-title="News" tvg-language="eng" tvg-quality="576p",Republic TV
 https://streams.tangotv.in/REPUBLICTV/ORIGIN/index.m3u8
+
+#EXTINF:-1 tvg-id="RepublikaNewsTV.ro" tvg-name="RepublikaNews TV" group-title="News" tvg-language="ron" tvg-quality="576i",RepublikaNews TV
+https://v1.mediastreaming.ro/stream/hls/ploiestitv.m3u8
 
 #EXTINF:-1 tvg-id="ReutersTV.us" tvg-name="Reuters TV" group-title="News" tvg-language="eng" tvg-quality="1080p",Reuters TV
 https://amg00453-reuters-amg00453c1-rakuten-uk-2110.playouts.now.amagi.tv/playlist/amg00453-reuters-reuters-rakutenuk/playlist.m3u8

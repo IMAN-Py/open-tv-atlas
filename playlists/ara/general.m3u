@@ -121,6 +121,12 @@ https://stream.cisk.tech/drpal/index.m3u8
 #EXTINF:-1 tvg-id="DubaiTVInternational.ae" tvg-name="Dubai TV International" group-title="General" tvg-language="ara" tvg-quality="1080p",Dubai TV International
 http://185.9.2.18/chid_139/index.m3u8
 
+#EXTINF:-1 tvg-id="EchoroukTV.dz" tvg-name="Echorouk TV" group-title="General" tvg-language="ara;fra" tvg-quality="1080p",Echorouk TV
+http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8
+
+#EXTINF:-1 tvg-id="ElBiladTV.dz" tvg-name="El Bilad TV" group-title="General" tvg-language="ara" tvg-quality="1080p",El Bilad TV
+http://edge01.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8
+
 #EXTINF:-1 tvg-id="ElWatania1.tn" tvg-name="El Watania 1" group-title="General" tvg-language="ara" tvg-quality="1080i",El Watania 1
 https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8
 

@@ -89,9 +89,8 @@ https://cdn10.live-tv.cloud/sferarv/sferarv-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="Simon.ua" tvg-name="Simon" group-title="General" tvg-language="rus;ukr" tvg-quality="720p",Simon
 https://hls.simon.ua/live-HD/live/playlist.m3u8
 
-#EXTINF:-1 tvg-id="SuspilneKrym.ua" tvg-name="Suspilne. Krym" group-title="General" tvg-language="ukr" tvg-quality="1080p",Suspilne. Krym
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/436/index.m3u8
+#EXTINF:-1 tvg-id="SuspilneVinnytsia.ua" tvg-name="Suspilne. Vinnytsia" group-title="General" tvg-language="ukr" tvg-quality="1080p",Suspilne. Vinnytsia
+https://cdn15.live-tv.cloud/suspvin/1080i/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SvitPlus.ua" tvg-name="Svit+" group-title="General" tvg-language="ukr" tvg-quality="1080p",Svit+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36

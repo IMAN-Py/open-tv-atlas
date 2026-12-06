@@ -4,7 +4,7 @@
 
 Find free English live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**2477 channels · 4447 stream entries**
+**2492 channels · 4467 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/eng/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 4447 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/all.m3u` |
-| HD | 3415 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/hd.m3u` |
-| SD / unknown | 1032 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/sd.m3u` |
+| All channels | 4467 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/all.m3u` |
+| HD | 3432 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/hd.m3u` |
+| SD / unknown | 1035 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,19 +25,19 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 151 | 326 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/sports.m3u` |
-| Movies | 165 | 257 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/movies.m3u` |
-| News | 198 | 498 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/news.m3u` |
+| Sports | 151 | 327 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/sports.m3u` |
+| Movies | 165 | 258 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/movies.m3u` |
+| News | 198 | 499 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/news.m3u` |
 | Music | 160 | 243 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/music.m3u` |
-| Kids | 136 | 233 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/kids.m3u` |
+| Kids | 136 | 234 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/kids.m3u` |
 | Documentary | 82 | 172 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/documentary.m3u` |
-| Series | 191 | 449 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/series.m3u` |
-| Entertainment | 217 | 344 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/entertainment.m3u` |
-| Animation | 50 | 85 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/animation.m3u` |
+| Series | 194 | 452 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/series.m3u` |
+| Entertainment | 221 | 349 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/entertainment.m3u` |
+| Animation | 56 | 92 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/animation.m3u` |
 | Auto | 17 | 49 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/auto.m3u` |
 | Business | 26 | 65 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/business.m3u` |
 | Classic | 43 | 53 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/classic.m3u` |
-| Comedy | 79 | 169 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/comedy.m3u` |
+| Comedy | 80 | 170 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/comedy.m3u` |
 | Cooking | 30 | 47 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/cooking.m3u` |
 | Culture | 46 | 67 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/culture.m3u` |
 | Education | 71 | 91 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/education.m3u` |
@@ -46,8 +46,8 @@ Each list combines this language with a source category. Counts are stream entri
 | Legislative | 113 | 122 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/legislative.m3u` |
 | Lifestyle | 57 | 90 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/lifestyle.m3u` |
 | Outdoor | 27 | 78 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/outdoor.m3u` |
-| Relax | 9 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/relax.m3u` |
-| Religious | 220 | 279 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/religious.m3u` |
+| Relax | 10 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/relax.m3u` |
+| Religious | 220 | 280 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/religious.m3u` |
 | Science | 6 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/science.m3u` |
 | Shop | 27 | 42 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/shop.m3u` |
 | Travel | 30 | 54 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/travel.m3u` |
@@ -155,6 +155,20 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Adinkra TV | AdinkraTV.gh | 1080p | 1 |
 | Adult Swim | AdultSwim.us | 1080p, 480i | 2 |
 | Adult Swim Aqua Teen Hunger Force | AdultSwimAquaTeenHungerForce.us | 1080p | 1 |
+| Adult Swim Black Jesus | AdultSwimBlackJesus.us | 1080p | 1 |
+| Adult Swim Channel 5 | AdultSwimChannel5.us | 1080p | 1 |
+| Adult Swim Dream Corp LLC | AdultSwimDreamCorpLLC.us | 1080p | 1 |
+| Adult Swim Infomercials | AdultSwimInfomercials.us | 1080p | 1 |
+| Adult Swim Last Stream On The Left | AdultSwimLastStreamOnTheLeft.us | 1080p | 1 |
+| Adult Swim Metalocalypse | AdultSwimMetalocalypse.us | 1080p | 1 |
+| Adult Swim Off The Air | AdultSwimOffTheAir.us | 1080p | 1 |
+| Adult Swim Primal | AdultSwimPrimal.us | 1080p | 1 |
+| Adult Swim Rick and Morty | AdultSwimRickandMorty.us | 1080p | 1 |
+| Adult Swim Robot Chicken | AdultSwimRobotChicken.us | 1080p | 1 |
+| Adult Swim Samurai Jack | AdultSwimSamuraiJack.us | 1080p | 1 |
+| Adult Swim The Eric Andre Show | AdultSwimTheEricAndreShow.us | 1080p | 1 |
+| Adult Swim The Venture Bros | AdultSwimTheVentureBros.us | 1080p | 1 |
+| Adult Swim Your Pretty Face Is Going To Hell | AdultSwimYourPrettyFaceIsGoingToHell.us | 1080p | 1 |
 | Adventure Earth | AdventureEarth.de | 1080p, 720p | 3 |
 | Afaq TV | AfaqTV.iq | 576i | 1 |
 | Afghanistan International | AfghanistanInternational.uk | 720p | 1 |
@@ -449,7 +463,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Cartoon Classics | CartoonClassics.pl | 1080i | 1 |
 | Cartoon Network | CartoonNetwork.jp | 1080i | 1 |
 | Cartoon Network | CartoonNetwork.pk | 576i | 1 |
-| Cartoon Network | CartoonNetwork.us | 1080p, 480i | 2 |
+| Cartoon Network | CartoonNetwork.us | 1080p, 480i | 3 |
 | Cartoon Network Asia | CartoonNetworkAsia.sg | 1080i, 720p | 4 |
 | Cartoonito Asia | CartoonitoAsia.sg | 720p | 1 |
 | Cartoonito CEE | CartoonitoCEE.uk | 1080p, 576i | 2 |
@@ -597,7 +611,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | CNBC TV18 | CNBCTV18.in | 1080p | 1 |
 | CNBC TV18 Prime HD | CNBCTV18PrimeHD.in | 1080p | 1 |
 | CNBC UK | CNBCUK.uk | 1080p | 2 |
-| CNN | CNN.us | 480i, 720p | 3 |
+| CNN | CNN.us | 1080p, 480i, 720p | 4 |
 | CNN Headlines | CNNHeadlines.us | 1080p | 1 |
 | CNN International | CNNInternational.us | 1080p, 480i, 576i, 576p | 6 |
 | CNN News 18 | CNNNews18.in | 1080p | 1 |
@@ -834,7 +848,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | EWTN | EWTN.us | 576p, 720p | 7 |
 | Expo Channel | ExpoChannel.au | 360p | 1 |
 | Extrema TV | ExtremaTV.us | 720p | 1 |
-| F1 Channel | F1Channel.ie | 1080p | 1 |
+| F1 Channel | F1Channel.ie | 1080p | 2 |
 | FailArmy | FailArmy.us | 480i, 720p | 21 |
 | Fairground AI Creator TV | FairgroundAICreatorTV.us | 1080p | 1 |
 | Faith Africa | FaithAfrica.za | 1080p, 576p | 2 |
@@ -913,6 +927,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | France 24 | France24.fr | 1080p, 360p, 576i, 576p, 720p | 15 |
 | Frasier | Frasier.us | 720p | 1 |
 | Free Speech TV | FreeSpeechTV.us | 720p | 1 |
+| Free Stuff | FreeStuff.us | 576p | 1 |
 | Freebie TV | FreebieTV.us | 720p | 1 |
 | Freeform | Freeform.us | 720p | 1 |
 | FrightFlix | FrightFlix.us | 720p | 1 |
@@ -992,7 +1007,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | GTN Canada | GTNCanada.ca | 1080i | 1 |
 | GTN TV | GTNTV.ke | 1080p | 1 |
 | GTV | GTV.gh | 540p | 1 |
-| Guadalupe Media | GuadalupeMedia.bz | 720p | 1 |
+| Guadalupe Media | GuadalupeMedia.bz | 1080p, 720p | 2 |
 | Guardian Talk Radio | GuardianTalkRadio.bs | 1080p | 1 |
 | Gugudde TV | GuguddeTV.ug | 480p | 1 |
 | Gunsmoke | Gunsmoke.us | 480i | 1 |
@@ -1170,7 +1185,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | KBSV 23.1 | KBSV231.us | 720p | 1 |
 | KC2 | KC2.rw | 720p | 2 |
 | KCAT | KCAT.us | 1080p | 1 |
-| KCM | KCM.sg | 1080p | 1 |
+| KCM | KCM.sg | 1080p, 576i | 2 |
 | Kentucky Educational Television | KentuckyEducationalTelevision.us | 480p | 2 |
 | Kern County TV | KernCountyTV.us | 720p | 1 |
 | Ketchup TV | KetchupTV.us | 720p | 1 |
@@ -1823,7 +1838,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | RACER International | RACERInternational.pl | 1080p | 1 |
 | Racer Network | RacerNetwork.us | 1080p | 3 |
 | Racer Select | RacerSelect.us | 1080p | 3 |
-| Racing.com | Racingcom.au | 720p | 1 |
 | Rada TV | RadaTV.ua | 720p | 1 |
 | RadiantTV | RadiantTV.us | 1080p | 1 |
 | Radio Fx Net | RadioFxNet.ro | 720p | 1 |
@@ -1985,6 +1999,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Sky Racing 1 | SkyRacing1.au | 720p | 2 |
 | Sky Racing 2 | SkyRacing2.au | 720p | 1 |
 | Sky Sports F1 | SkySportsF1.uk | 720p | 1 |
+| Sky Sports Football | SkySportsFootball.uk | 576i | 1 |
 | Sky Sports News | SkySportsNews.ie | 720p | 1 |
 | Sky Sports News | SkySportsNews.uk | 576p | 1 |
 | Sky Sports NFL | SkySportsNFL.uk | 720p | 1 |

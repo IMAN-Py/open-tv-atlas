@@ -4,7 +4,7 @@
 
 Browse live documentary channels from the iptv-org collection. Use the worldwide M3U playlist or choose a language below. English appears first, followed by Farsi, then the other available languages.
 
-**212 channels · 383 stream entries**
+**212 channels · 384 stream entries**
 
 ## All languages
 
@@ -41,7 +41,7 @@ https://iman-py.github.io/open-tv-atlas/categories/documentary.m3u
 | [Polish](../playlists/pol/README.md) | 6 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/documentary.m3u` |
 | [Portuguese](../playlists/por/README.md) | 10 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/por/documentary.m3u` |
 | [Romanian](../playlists/ron/README.md) | 7 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/documentary.m3u` |
-| [Russian](../playlists/rus/README.md) | 22 | 45 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/documentary.m3u` |
+| [Russian](../playlists/rus/README.md) | 22 | 46 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/documentary.m3u` |
 | [Slovak](../playlists/slk/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/slk/documentary.m3u` |
 | [Slovenian](../playlists/slv/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/slv/documentary.m3u` |
 | [Spanish](../playlists/spa/README.md) | 20 | 47 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/documentary.m3u` |

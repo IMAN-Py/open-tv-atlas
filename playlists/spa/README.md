@@ -4,7 +4,7 @@
 
 Find free Spanish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**2334 channels · 3310 stream entries**
+**2344 channels · 3323 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/spa/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 3310 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/all.m3u` |
-| HD | 2615 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/hd.m3u` |
-| SD / unknown | 695 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/sd.m3u` |
+| All channels | 3323 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/all.m3u` |
+| HD | 2625 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/hd.m3u` |
+| SD / unknown | 698 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,15 +25,15 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 73 | 124 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/sports.m3u` |
+| Sports | 74 | 124 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/sports.m3u` |
 | Movies | 96 | 145 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/movies.m3u` |
-| News | 127 | 214 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/news.m3u` |
-| Music | 197 | 231 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/music.m3u` |
-| Kids | 51 | 105 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/kids.m3u` |
+| News | 128 | 215 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/news.m3u` |
+| Music | 197 | 232 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/music.m3u` |
+| Kids | 51 | 106 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/kids.m3u` |
 | Documentary | 20 | 47 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/documentary.m3u` |
 | Series | 74 | 113 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/series.m3u` |
-| Entertainment | 177 | 269 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/entertainment.m3u` |
-| Animation | 37 | 67 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/animation.m3u` |
+| Entertainment | 178 | 270 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/entertainment.m3u` |
+| Animation | 37 | 68 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/animation.m3u` |
 | Auto | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/auto.m3u` |
 | Business | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/business.m3u` |
 | Classic | 8 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/classic.m3u` |
@@ -42,11 +42,11 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 43 | 52 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/culture.m3u` |
 | Education | 37 | 43 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/education.m3u` |
 | Family | 12 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/family.m3u` |
-| General | 898 | 1258 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/general.m3u` |
+| General | 902 | 1264 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/general.m3u` |
 | Legislative | 32 | 36 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/legislative.m3u` |
 | Lifestyle | 18 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/lifestyle.m3u` |
 | Outdoor | 12 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/outdoor.m3u` |
-| Public | 20 | 33 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/public.m3u` |
+| Public | 21 | 34 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/public.m3u` |
 | Relax | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/relax.m3u` |
 | Religious | 191 | 232 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/religious.m3u` |
 | Science | 4 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/science.m3u` |
@@ -139,6 +139,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Alfa &amp; Omega Vision | AlfaOmegaVision.hn | 480p | 1 |
 | Aliento Vision | AlientoVision.us | 720p | 1 |
 | Allegro HD | AllegroHD.ar | 1080p | 1 |
+| Almeria 24h TV | Almeria24hTV.es | 1080p | 1 |
 | Alsacias Television | AlsaciasTelevision.hn | 720p | 1 |
 | Alt Media TV | AltMediaTV.py | 576i | 1 |
 | Altanto TV | AltantoTV.do | 1080p | 1 |
@@ -463,6 +464,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Canal CHD | CanalCHD.co | 576i | 1 |
 | Canal Chilote | CanalChilote.cl | 720p | 1 |
 | Canal Cine Dios | CanalCineDios.co | 480i | 1 |
+| Canal Coin TV | CanalCoinTV.es | 576i | 1 |
 | Canal Congreso | CanalCongreso.co | 1080p | 2 |
 | Canal Cvision | CanalCvision.ni | 720p | 1 |
 | Canal de la Fe | CanaldelaFe.us | 720p | 1 |
@@ -473,6 +475,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Canal Donana | CanalDonana.es | 720p | 1 |
 | Canal Dos | CanalDos.co | 480i, 720p | 2 |
 | Canal DTV | CanalDTV.do | 720p | 1 |
+| Canal Extremadura | CanalExtremadura.es | 1080p | 1 |
 | Canal Guapa | CanalGuapa.py | 1080p | 1 |
 | Canal Guia ABE | CanalGuiaABE.bo | 1080p | 1 |
 | Canal I | CanalI.ve | 1080p | 1 |
@@ -545,7 +548,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Caritas TV | CaritasTV.py | 1080p | 1 |
 | Carivision | Carivision.do | 1080p | 1 |
 | Cartago Medios TV | CartagoMediosTV.cr | 720p | 1 |
-| Cartoon Network | CartoonNetwork.us | 1080p, 480i | 2 |
+| Cartoon Network | CartoonNetwork.us | 1080p, 480i | 3 |
 | Cartoon Network Latin America | CartoonNetworkLatinAmerica.us | 1080i, 1080p, 576p | 5 |
 | Cartoonito Latin America | CartoonitoLatinAmerica.us | 1080p | 2 |
 | Cascara TV | CascaraTV.do | 720p | 1 |
@@ -647,6 +650,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Conecta TV | ConectaTV.mx | 720p | 1 |
 | Conecta2TV | Conecta2TV.pe | 720p | 1 |
 | Conectados con Dios | ConectadosconDios.gt | 480i | 1 |
+| Conectatel TV | ConectatelTV.bo | 720p | 1 |
 | Conexion Positiva Television | ConexionPositivaTelevision.cr | 1080p | 1 |
 | Conexion TV | ConexionTV.ve | 1080p | 1 |
 | Congreso de los Diputados 1 | CongresodelosDiputados1.es | 360p | 1 |
@@ -749,6 +753,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | DSports | DSports.us | 1080p, 576i, 720p | 3 |
 | DSports 2 | DSports2.us | 576i | 1 |
 | DSports Uruguay Premium | DSportsUruguayPremium.uy | 1080p | 1 |
+| DT Play | DTPlay.bo | 720p | 1 |
 | DTV | DTV.pe | 720p | 1 |
 | Duende Tv | DuendeTv.ec | 720p | 1 |
 | Duran TV | DuranTV.ec | 480p | 1 |
@@ -987,6 +992,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | HTV | HTV.us | 720p | 2 |
 | HTV Live | HTVLive.do | 1080p | 1 |
 | Huacho Peru TV | HuachoPeruTV.pe | 480i | 1 |
+| Huelva Conecta TV | HuelvaConectaTV.es | 720p | 1 |
 | Huila TV | HuilaTV.co | 1080p | 1 |
 | iCarly | iCarly.us | 720p | 1 |
 | ICN Digital | ICNDigital.hn | 576i | 1 |
@@ -1009,7 +1015,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Ingenio TV | IngenioTV.mx | 720p | 1 |
 | Inmaculada TV | InmaculadaTV.hn | 720p | 1 |
 | Inter TV | InterTV.ve | 1080p | 1 |
-| Interactivo Television | InteractivoTelevision.bo | 720p | 2 |
+| Interactivo Television | InteractivoTelevision.bo | 720p | 4 |
 | Interalmeria TV | InteralmeriaTV.es | 1080p | 1 |
 | Intercomarcal TV | IntercomarcalTV.es | 576p | 1 |
 | Inti TV | IntiTV.ec | 1080p | 1 |
@@ -1218,6 +1224,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Mega TV Jaen | MegaTVJaen.pe | 720p | 2 |
 | MegaBox | MegaBox.ni | 720p | 1 |
 | Meganoticias Ahora | MeganoticiasAhora.cl | 1080p | 1 |
+| MegaTV Yacuiba | MegaTVYacuiba.bo | 720p | 1 |
 | Megavision Canal 19 | MegavisionCanal19.sv | 720p | 2 |
 | Megavision Canal 21 | MegavisionCanal21.sv | 720p | 1 |
 | MegaVision TV | MegaVisionTV.do | 480p | 2 |
@@ -1406,7 +1413,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Pakapaka | Pakapaka.ar | 1080p, 576p | 2 |
 | Palenque TV | PalenqueTV.bo | 480i, 576p | 3 |
 | Palmar TV | PalmarTV.do | 720p | 1 |
-| PalMundo FM | PalMundoFM.cl | 1080p | 1 |
+| PalMundo FM | PalMundoFM.cl | 1080p, 720p | 2 |
 | Panamericana TV | PanamericanaTV.pe | 1080p | 4 |
 | Panc TV | PancTV.ar | 720p | 1 |
 | Panche Television | PancheTelevision.co | 576i | 1 |
@@ -1719,6 +1726,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Ruta 66 TV | Ruta66TV.do | 1080p | 1 |
 | SABCO Vision | SABCOVision.bo | 720p | 1 |
 | Sabor TV | SaborTV.cl | 720p | 1 |
+| Sal Television | SalTelevision.es | 576i | 1 |
 | Salsa Gorda Television | SalsaGordaTelevision.co | 1080p | 1 |
 | Salvacion TV | SalvacionTV.pr | 720p | 1 |
 | San Ignacio TV | SanIgnacioTV.hn | 720p | 1 |
@@ -2019,7 +2027,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Thema Television | ThemaTelevision.cl | 720p | 2 |
 | TicaVision | TicaVision.cr | 1080p | 1 |
 | Tigo Sports | TigoSports.bo | 1080p, 720p | 4 |
-| Tigo Sports | TigoSports.hn | 1080p | 2 |
+| Tigo Sports | TigoSports.hn | 1080p | 1 |
 | Tigo Sports+ | TigoSportsPlus.py | 1080p, 1280p | 2 |
 | Tiguerito TV | TigueritoTV.do | 720p | 1 |
 | Tito TV | TitoTV.es | 720p | 1 |
@@ -2050,6 +2058,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Topical Moon RD | TopicalMoonRD.do | 720p | 1 |
 | Tora Canal 69 | ToraCanal69.do | 720p | 1 |
 | Torococo TV | TorococoTV.ve | 720p | 1 |
+| Torrevision | Torrevision.es | 576i | 1 |
 | Totalmusic | Totalmusic.uk | 1080p | 1 |
 | Totalmusic 2000s | Totalmusic2000s.uk | 720p | 1 |
 | Totalmusic 80s | Totalmusic80s.uk | 720p | 1 |
@@ -2086,6 +2095,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Turismo Travel TV | TurismoTravelTV.cl | 480i | 1 |
 | Turistik TV | TuristikTV.mx | 720p | 1 |
 | Turno | Turno.cl | 720p | 1 |
+| Tuya La Janda Television | TuyaLaJandaTelevision.es | 720p | 1 |
 | TV 10 San Juan | TV10SanJuan.do | 720p | 1 |
 | TV 45 | TV45.ni | 720p | 1 |
 | TV Aire | TVAire.py | 1080p, 576i | 2 |

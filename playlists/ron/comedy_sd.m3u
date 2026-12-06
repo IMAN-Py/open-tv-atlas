@@ -11,3 +11,7 @@ https://live77cdn2.antenaplay.ro/live2_fast/ch3/stream.m3u8
 #EXTINF:-1 tvg-id="iUmor.ro" tvg-name="iUmor" group-title="Comedy" tvg-language="ron" tvg-quality="576p",iUmor
 https://live77cdn2.antenaplay.ro/live2_fast/ch2/stream.m3u8
 
+#EXTINF:-1 tvg-id="PrimaComedy.ro" tvg-name="Prima Comedy" group-title="Comedy" tvg-language="ron" tvg-quality="576i",Prima Comedy
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://dokagents.site/live/primacomedy/mono.m3u8
+

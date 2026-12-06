@@ -8,6 +8,9 @@ https://30a-tv.com/feeds/720p/63.m3u8
 #EXTINF:-1 tvg-id="3CatPlatsbruts.es" tvg-name="3Cat Plats bruts" group-title="Classic;Comedy;Public;Series" tvg-language="cat" tvg-quality="1080p",3Cat Plats bruts
 https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8
 
+#EXTINF:-1 tvg-id="AdultSwimDreamCorpLLC.us" tvg-name="Adult Swim Dream Corp LLC" group-title="Comedy" tvg-language="eng" tvg-quality="1080p",Adult Swim Dream Corp LLC
+https://adultswim-vodlive.cdn.turner.com/live/DREAM-CORP-LLC/stream.m3u8
+
 #EXTINF:-1 tvg-id="AFV.us" tvg-name="AFV" group-title="Comedy" tvg-language="eng" tvg-quality="720p",AFV
 https://linear-12.frequency.stream/dist/plex/12/hls/master/playlist.m3u8
 
@@ -553,6 +556,10 @@ https://jmp2.uk/plu-5d767ab2b456c8cf265ce921.m3u8
 
 #EXTINF:-1 tvg-id="PlutoTVSitcoms.de" tvg-name="Pluto TV Sitcoms" group-title="Comedy;Series" tvg-language="eng" tvg-quality="720p",Pluto TV Sitcoms
 https://jmp2.uk/plu-62f53dc6ee9a0400071dc22b.m3u8
+
+#EXTINF:-1 tvg-id="PrimaComedy.ro" tvg-name="Prima Comedy" group-title="Comedy" tvg-language="ron" tvg-quality="576i",Prima Comedy
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://dokagents.site/live/primacomedy/mono.m3u8
 
 #EXTINF:-1 tvg-id="Reno911.se" tvg-name="Reno 911" group-title="Comedy" tvg-language="dan;eng" tvg-quality="720p",Reno 911
 https://jmp2.uk/plu-65e9766eec9fda0008cb418a.m3u8

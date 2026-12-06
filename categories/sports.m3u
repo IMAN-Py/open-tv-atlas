@@ -438,6 +438,9 @@ http://45.134.141.161:2200/ARG/DTV_SP2/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="DSportsUruguayPremium.uy" tvg-name="DSports Uruguay Premium" group-title="Sports" tvg-language="spa" tvg-quality="1080p",DSports Uruguay Premium
 http://186.33.57.100:8000/play/a2o3/index.m3u8
 
+#EXTINF:-1 tvg-id="DTPlay.bo" tvg-name="DT Play" group-title="Sports" tvg-language="spa" tvg-quality="720p",DT Play
+https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8
+
 #EXTINF:-1 tvg-id="DynamoKyivTV.ua" tvg-name="Dynamo Kyiv TV" group-title="Sports" tvg-language="ukr" tvg-quality="1080p",Dynamo Kyiv TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://stream.mcquack.net/396/index.m3u8
@@ -697,6 +700,9 @@ https://fs.uplink.kz/extreme_sports/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="F1Channel.ie" tvg-name="F1 Channel" group-title="Sports" tvg-language="eng" tvg-quality="1080p",F1 Channel
 https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="F1Channel.ie" tvg-name="F1 Channel" group-title="Sports" tvg-language="eng" tvg-quality="1080p",F1 Channel
+https://zzytv.ddns.net/stream/US-FORMULA-1-ENG.ts
 
 #EXTINF:-1 tvg-id="FastSports1.am" tvg-name="Fast Sports 1" group-title="Sports" tvg-language="hye" tvg-quality="1080p",Fast Sports 1
 http://s7.merlive.am/Fastsports/index.m3u8
@@ -1593,9 +1599,6 @@ https://amg00378-maverickenterta-mavtv-vizious-y216k.amagi.tv/playlist/amg00378-
 #EXTINF:-1 tvg-id="RacerSelect.us" tvg-name="Racer Select" group-title="Sports" tvg-language="eng" tvg-quality="1080p",Racer Select
 https://d85qrcmltdfp8.cloudfront.net/MAVTV_Select.m3u8
 
-#EXTINF:-1 tvg-id="Racingcom.au" tvg-name="Racing.com" group-title="Sports" tvg-language="eng" tvg-quality="720p",Racing.com
-https://racingvic-i.akamaized.net/hls/live/598695/racingvic/index1500.m3u8
-
 #EXTINF:-1 tvg-id="RadioTurrialbaTVSports.cr" tvg-name="Radio Turrialba TV Sports" group-title="Sports" tvg-language="spa" tvg-quality="720p",Radio Turrialba TV Sports
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://iblups.com/
@@ -1792,6 +1795,9 @@ http://200.115.120.1:8000/play/ca82266/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://stmify.com/
 https://cdn.stmify.com/out/v1/SKY_SPORTS_F1/index.m3u8
+
+#EXTINF:-1 tvg-id="SkySportsFootball.uk" tvg-name="Sky Sports Football" group-title="Sports" tvg-language="eng" tvg-quality="576i",Sky Sports Football
+https://zzytv.ddns.net/stream/Sky-Sports-Football-HD.ts
 
 #EXTINF:-1 tvg-id="SkySportsNews.ie" tvg-name="Sky Sports News" group-title="Sports" tvg-language="eng" tvg-quality="720p",Sky Sports News
 http://92.118.39.47:8081/skyarena/index.m3u8
@@ -2053,9 +2059,8 @@ https://rightsboosterltd-scl-1-us.xumo.wurl.tv/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://57.128.225.206/stream/7/index.m3u8
 
-#EXTINF:-1 tvg-id="SuspilneSport.ua" tvg-name="Suspilne. Sport" group-title="Sports" tvg-language="ukr" tvg-quality="1080p",Suspilne. Sport
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/444/index.m3u8
+#EXTINF:-1 tvg-id="SuspilneSport.ua" tvg-name="Suspilne. Sport" group-title="Sports" tvg-language="ukr" tvg-quality="576i",Suspilne. Sport
+https://cdn15.live-tv.cloud/suspilne/sport-abr/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SwerveCombat.us" tvg-name="Swerve Combat" group-title="Sports" tvg-language="eng" tvg-quality="720p",Swerve Combat
 https://a-cdn.klowdtv.com/live3/swervecombat_720p/playlist.m3u8
@@ -2164,9 +2169,6 @@ http://186.33.57.100:8000/play/a2dt/index.m3u8
 
 #EXTINF:-1 tvg-id="TigoSports.bo" tvg-name="Tigo Sports" group-title="Sports" tvg-language="spa" tvg-quality="720p",Tigo Sports
 https://dipdxjic51jcl.cloudfront.net/out/v1/81f769d780694be488d85811331c8a4f/index.m3u8
-
-#EXTINF:-1 tvg-id="TigoSports.hn" tvg-name="Tigo Sports" group-title="Sports" tvg-language="spa" tvg-quality="1080p",Tigo Sports
-http://168.196.127.137:6001/play/a0ay/index.m3u8
 
 #EXTINF:-1 tvg-id="TigoSports.hn" tvg-name="Tigo Sports" group-title="Sports" tvg-language="spa" tvg-quality="1080p",Tigo Sports
 http://186.33.57.100:8000/play/a2r7/index.m3u8

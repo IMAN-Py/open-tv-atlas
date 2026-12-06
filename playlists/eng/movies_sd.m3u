@@ -90,6 +90,9 @@ http://103.148.210.190:8000/play/a0s8/index.m3u8
 #EXTINF:-1 tvg-id="iFilmEnglish.ir" tvg-name="iFilm English" group-title="Movies" tvg-language="eng" tvg-quality="576i",iFilm English
 https://live.presstv.co.uk/hls/ifilmen.m3u8
 
+#EXTINF:-1 tvg-id="KCM.sg" tvg-name="KCM" group-title="Entertainment;Movies" tvg-language="eng" tvg-quality="576i",KCM
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8
+
 #EXTINF:-1 tvg-id="KidsMovieClub.us" tvg-name="Kids Movie Club" group-title="Kids;Movies" tvg-language="eng" tvg-quality="480i",Kids Movie Club
 https://jmp2.uk/plu-5db0ad56edc89300090d2ebb.m3u8
 

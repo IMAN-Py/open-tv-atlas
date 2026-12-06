@@ -4,7 +4,7 @@
 
 Find free Telugu live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**67 channels · 193 stream entries**
+**67 channels · 194 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/tel/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 193 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/all.m3u` |
+| All channels | 194 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/all.m3u` |
 | HD | 80 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/hd.m3u` |
-| SD / unknown | 113 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/sd.m3u` |
+| SD / unknown | 114 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -36,7 +36,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Comedy | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/comedy.m3u` |
 | General | 4 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/general.m3u` |
 | Lifestyle | 2 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/lifestyle.m3u` |
-| Religious | 12 | 35 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/religious.m3u` |
+| Religious | 12 | 36 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/religious.m3u` |
 
 ## Included channels
 
@@ -85,7 +85,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Metro TV | MetroTV.in | 1080p | 2 |
 | Mojo TV | MojoTV.in | 576p | 1 |
 | Nickelodeon | Nickelodeon.in | 576i | 1 |
-| Nireekshana TV | NireekshanaTV.in | 576p | 2 |
+| Nireekshana TV | NireekshanaTV.in | 576p | 3 |
 | NTV Telugu | NTVTelugu.in | 1080p, 576p | 4 |
 | PMC Telugu | PMCTelugu.in | 1080p | 1 |
 | Prime9 News | Prime9News.in | 1080p, 576p | 4 |

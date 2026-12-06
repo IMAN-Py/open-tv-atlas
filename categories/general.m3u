@@ -1538,9 +1538,6 @@ https://belnovosti.cdn.easyhoster.ru:8443/stream.m3u8
 #EXTINF:-1 tvg-id="BelleAmie.rs" tvg-name="Belle Amie" group-title="General" tvg-language="srp" tvg-quality="1080p",Belle Amie
 http://93.86.254.37:52935/live/web/playlist.m3u8
 
-#EXTINF:-1 tvg-id="BelsatTV.pl" tvg-name="Belsat TV" group-title="General" tvg-language="bel;rus;ukr" tvg-quality="576i",Belsat TV
-http://78.62.9.23:55555/Belsat
-
 #EXTINF:-1 tvg-id="BenguturkTV.tr" tvg-name="Benguturk TV" group-title="General" tvg-language="tur" tvg-quality="1080p",Benguturk TV
 http://185.234.111.229:8000/play/a05u
 
@@ -2192,6 +2189,9 @@ https://stream.haislin.com/14tv/index.m3u8
 #EXTINF:-1 tvg-id="CanalCHD.co" tvg-name="Canal CHD" group-title="General" tvg-language="spa" tvg-quality="576i",Canal CHD
 https://vs20.live.opencaster.com/canalchd2025_8d99626c/index.m3u8
 
+#EXTINF:-1 tvg-id="CanalCoinTV.es" tvg-name="Canal Coin TV" group-title="General" tvg-language="spa" tvg-quality="576i",Canal Coin TV
+https://canalcoin.garjim.es/hls/directo.m3u8
+
 #EXTINF:-1 tvg-id="CanalCvision.ni" tvg-name="Canal Cvision" group-title="General" tvg-language="spa" tvg-quality="720p",Canal Cvision
 https://stream.cvision.live/cvision_stream.m3u8
 
@@ -2206,6 +2206,9 @@ https://stream2.micanal2.tv/hls/canal2.m3u8
 
 #EXTINF:-1 tvg-id="CanalDTV.do" tvg-name="Canal DTV" group-title="General" tvg-language="spa" tvg-quality="720p",Canal DTV
 https://s.emisoras.tv:8081/dtv/index.m3u8
+
+#EXTINF:-1 tvg-id="CanalExtremadura.es" tvg-name="Canal Extremadura" group-title="General;Public" tvg-language="spa" tvg-quality="1080p",Canal Extremadura
+https://d2ymuyhevki1a1.cloudfront.net/wct-ddd2992e-86fc-4611-a491-7f392259e9ba/continuous/9be76611-d2cd-474d-bf19-ef702ba31b02/index.m3u8
 
 #EXTINF:-1 tvg-id="CanalFDR.br" tvg-name="Canal FDR" group-title="Education;General" tvg-language="por" tvg-quality="1080p",Canal FDR
 https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8
@@ -3158,6 +3161,9 @@ https://stream.blserver.cl/hls/ctv/index.m3u8
 #EXTINF:-1 tvg-id="ConcordTV.us" tvg-name="Concord TV" group-title="General" tvg-language="eng" tvg-quality="720p",Concord TV
 https://concordca.cablecast.tv/live/stream-2/live.m3u8
 
+#EXTINF:-1 tvg-id="ConectatelTV.bo" tvg-name="Conectatel TV" group-title="General" tvg-language="spa" tvg-quality="720p",Conectatel TV
+https://edge.enhdtv.com/conectatel/index.m3u8
+
 #EXTINF:-1 tvg-id="ConecTVBrasil.br" tvg-name="ConecTV Brasil" group-title="General" tvg-language="por" tvg-quality="720p",ConecTV Brasil
 https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8
 
@@ -3689,6 +3695,10 @@ https://streaming.cloud.innovasur.es/mmj2/index.m3u8
 #EXTINF:-1 tvg-id="DiezTVUbeda.es" tvg-name="Diez TV Ubeda" group-title="General" tvg-language="spa" tvg-quality="1080p",Diez TV Ubeda
 https://streaming.cloud.innovasur.es/mmj/index.m3u8
 
+#EXTINF:-1 tvg-id="DigiWorld.ro" tvg-name="Digi World" group-title="General" tvg-language="ron" tvg-quality="576i",Digi World
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://dokagents.site/live/digiworld/mono.m3u8
+
 #EXTINF:-1 tvg-id="Digital15.do" tvg-name="Digital 15" group-title="General" tvg-language="spa" tvg-quality="1080p",Digital 15
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:152.0) Gecko/20100101 Firefox/152.0
 #EXTVLCOPT:http-referrer=https://telemicro.com.do/players/15tv/index_pc.php
@@ -3859,6 +3869,9 @@ https://dutatv.siar.us/dutatv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="Echo24.pl" tvg-name="Echo24" group-title="General" tvg-language="pol" tvg-quality="720p",Echo24
 https://echo24new.pl/LiveAppStreamECHO24/streams/GL0VksiIgQUS1672825288490.m3u8
 
+#EXTINF:-1 tvg-id="EchoroukTV.dz" tvg-name="Echorouk TV" group-title="General" tvg-language="ara;fra" tvg-quality="1080p",Echorouk TV
+http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8
+
 #EXTINF:-1 tvg-id="EclipseTV.mx" tvg-name="Eclipse TV" group-title="General" tvg-language="spa" tvg-quality="720p",Eclipse TV
 https://vdo6.instainternet.com:3272/live/jobetalborezlive.m3u8
 
@@ -3914,6 +3927,9 @@ https://streaming.grupocsanetwork.com:19360/canal15/canal15.m3u8
 
 #EXTINF:-1 tvg-id="El3deConce.cl" tvg-name="El 3 de Conce" group-title="General" tvg-language="spa" tvg-quality="1080p",El 3 de Conce
 https://5ff3d9babae13.streamlock.net/xedkektnqj/xedkektnqj/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ElBiladTV.dz" tvg-name="El Bilad TV" group-title="General" tvg-language="ara" tvg-quality="1080p",El Bilad TV
+http://edge01.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8
 
 #EXTINF:-1 tvg-id="ELDEBER.bo" tvg-name="EL DEBER" group-title="General" tvg-language="spa" tvg-quality="1080p",EL DEBER
 https://master.tucableip.com/eldebertv/index.m3u8
@@ -4856,6 +4872,9 @@ https://freem3u.xyz/api/live/play.m3u8?vid=194
 #EXTINF:-1 tvg-id="HuachoPeruTV.pe" tvg-name="Huacho Peru TV" group-title="General" tvg-language="spa" tvg-quality="480i",Huacho Peru TV
 https://tv.huachotv.com/stream.m3u8
 
+#EXTINF:-1 tvg-id="HuelvaConectaTV.es" tvg-name="Huelva Conecta TV" group-title="General" tvg-language="spa" tvg-quality="720p",Huelva Conecta TV
+https://servidor.islahostingla.com:3542/live/huelvaconecta3live.m3u8
+
 #EXTINF:-1 tvg-id="HuilaTV.co" tvg-name="Huila TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Huila TV
 https://server.asilivehd.com:3333/live/huilatvlive.m3u8
 
@@ -4953,6 +4972,12 @@ https://mist01.homestream.fun/hls/interactivotv/index.m3u8
 
 #EXTINF:-1 tvg-id="InteractivoTelevision.bo" tvg-name="Interactivo Television" group-title="General" tvg-language="spa" tvg-quality="720p",Interactivo Television
 https://mist01.homestream.fun/hls/interactivotv2/index.m3u8
+
+#EXTINF:-1 tvg-id="InteractivoTelevision.bo" tvg-name="Interactivo Television" group-title="General" tvg-language="spa" tvg-quality="720p",Interactivo Television
+https://mist89.homestreamiptv.com/hls/interactivotv/index.m3u8
+
+#EXTINF:-1 tvg-id="InteractivoTelevision.bo" tvg-name="Interactivo Television" group-title="General" tvg-language="spa" tvg-quality="720p",Interactivo Television
+https://mist89.homestreamiptv.com/hls/interactivotv2/index.m3u8
 
 #EXTINF:-1 tvg-id="InteralmeriaTV.es" tvg-name="Interalmeria TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Interalmeria TV
 https://interalmeria.tv/directo/live.m3u8
@@ -7736,8 +7761,8 @@ https://panel.host-live.com:19360/20004/20004.m3u8
 #EXTINF:-1 tvg-id="PancheTelevision.co" tvg-name="Panche Television" group-title="General" tvg-language="spa" tvg-quality="576i",Panche Television
 https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8
 
-#EXTINF:-1 tvg-id="PanerexTV.pl" tvg-name="PanerexTV" group-title="General" tvg-language="pol" tvg-quality="1080p",PanerexTV
-https://owncast.rudd-adhara.ts.net/hls/stream.m3u8
+#EXTINF:-1 tvg-id="PanerexTV.pl" tvg-name="PanerexTV" group-title="General" tvg-language="pol" tvg-quality="720p",PanerexTV
+https://panerextv.rudd-adhara.ts.net/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="PannonTV.rs" tvg-name="Pannon TV" group-title="General" tvg-language="srp" tvg-quality="648p",Pannon TV
 https://stream.nmih.hu:4102/live.m3u8
@@ -9645,12 +9670,63 @@ https://us.streaminghd.cl/suramtv/index.m3u8
 #EXTINF:-1 tvg-id="SurenaTV.cl" tvg-name="Surena TV" group-title="General" tvg-language="spa" tvg-quality="576i",Surena TV
 https://vs20.live.opencaster.com/surenatv_187f915a/index.m3u8
 
-#EXTINF:-1 tvg-id="SuspilneKrym.ua" tvg-name="Suspilne. Krym" group-title="General" tvg-language="ukr" tvg-quality="1080p",Suspilne. Krym
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/436/index.m3u8
+#EXTINF:-1 tvg-id="SuspilneCherkasy.ua" tvg-name="Suspilne. Cherkasy" group-title="General" tvg-language="ukr" tvg-quality="576i",Suspilne. Cherkasy
+https://cdn15.live-tv.cloud/suspilne/suspcherkasi-abr/playlist.m3u8
 
-#EXTINF:-1 tvg-id="SuspilneKyiv.ua" tvg-name="Suspilne. Kyiv" group-title="General" tvg-language="ukr" tvg-quality="360p",Suspilne. Kyiv
-https://live-nstu.cdn-03.cosmonova.net.ua/mobile-app/main/nstu-kyiv/master.m3u8
+#EXTINF:-1 tvg-id="SuspilneChernihiv.ua" tvg-name="Suspilne. Chernihiv" group-title="General" tvg-language="ukr" tvg-quality="576i",Suspilne. Chernihiv
+https://cdn15.live-tv.cloud/suspilne/suspilnechernigiv-abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuspilneDnipro.ua" tvg-name="Suspilne. Dnipro" group-title="General" tvg-language="ukr" tvg-quality="576i",Suspilne. Dnipro
+https://cdn15.live-tv.cloud/suspilne/suspdnipro-abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuspilneDonbas.ua" tvg-name="Suspilne. Donbas" group-title="General" tvg-language="ukr" tvg-quality="576i",Suspilne. Donbas
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://138.201.201.47/playlist.php?id=suspilne-donbas
+
+#EXTINF:-1 tvg-id="SuspilneKharkiv.ua" tvg-name="Suspilne. Kharkiv" group-title="General" tvg-language="ukr" tvg-quality="576i",Suspilne. Kharkiv
+https://cdn15.live-tv.cloud/suspilne/suspharkiv-abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuspilneKherson.ua" tvg-name="Suspilne. Kherson" group-title="General" tvg-language="ukr" tvg-quality="576i",Suspilne. Kherson
+https://cdn15.live-tv.cloud/suspilne/uakherson-abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuspilneKropyvnytskyi.ua" tvg-name="Suspilne. Kropyvnytskyi" group-title="General" tvg-language="ukr" tvg-quality="576i",Suspilne. Kropyvnytskyi
+https://cdn15.live-tv.cloud/suspilne/suspkrop-abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuspilneKrym.ua" tvg-name="Suspilne. Krym" group-title="General" tvg-language="ukr" tvg-quality="576i",Suspilne. Krym
+https://cdn15.live-tv.cloud/suspilne/uakrim/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuspilneKyiv.ua" tvg-name="Suspilne. Kyiv" group-title="General" tvg-language="ukr" tvg-quality="576i",Suspilne. Kyiv
+https://cdn15.live-tv.cloud/suspilne/suspkyiv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuspilneLviv.ua" tvg-name="Suspilne. Lviv" group-title="General" tvg-language="ukr" tvg-quality="576i",Suspilne. Lviv
+https://cdn15.live-tv.cloud/suspilne/susplviv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuspilneMykolaiv.ua" tvg-name="Suspilne. Mykolaiv" group-title="General" tvg-language="ukr" tvg-quality="576i",Suspilne. Mykolaiv
+https://cdn15.live-tv.cloud/suspilne/uam-abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuspilneOdesa.ua" tvg-name="Suspilne. Odesa" group-title="General" tvg-language="ukr" tvg-quality="576i",Suspilne. Odesa
+https://cdn15.live-tv.cloud/suspilne/uaod-abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuspilnePoltava.ua" tvg-name="Suspilne. Poltava" group-title="General" tvg-language="ukr" tvg-quality="576i",Suspilne. Poltava
+https://cdn15.live-tv.cloud/suspilne/susppoltava-abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuspilneRivne.ua" tvg-name="Suspilne. Rivne" group-title="General" tvg-language="ukr" tvg-quality="576i",Suspilne. Rivne
+https://cdn15.live-tv.cloud/suspilne/susprivne-abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuspilneSumy.ua" tvg-name="Suspilne. Sumy" group-title="General" tvg-language="ukr" tvg-quality="576i",Suspilne. Sumy
+https://cdn15.live-tv.cloud/suspilne/suspsumi-abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuspilneTernopil.ua" tvg-name="Suspilne. Ternopil" group-title="General" tvg-language="ukr" tvg-quality="576i",Suspilne. Ternopil
+https://cdn15.live-tv.cloud/suspilne/suspternopil-abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuspilneVinnytsia.ua" tvg-name="Suspilne. Vinnytsia" group-title="General" tvg-language="ukr" tvg-quality="1080p",Suspilne. Vinnytsia
+https://cdn15.live-tv.cloud/suspvin/1080i/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuspilneZaporizhzhya.ua" tvg-name="Suspilne. Zaporizhzhya" group-title="General" tvg-language="ukr" tvg-quality="576i",Suspilne. Zaporizhzhya
+https://cdn15.live-tv.cloud/suspilne/suspzapor-abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuspilneZhytomyr.ua" tvg-name="Suspilne. Zhytomyr" group-title="General" tvg-language="ukr" tvg-quality="576i",Suspilne. Zhytomyr
+https://cdn15.live-tv.cloud/suspilne/suspzhito-abr/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SutelTV.mk" tvg-name="Sutel TV" group-title="General" tvg-language="mkd" tvg-quality="576i",Sutel TV
 https://vipottbpkstream.vip.hr/Content/onevip-hls/Live/Channel(Shutel)/index.m3u8

@@ -481,6 +481,12 @@ http://185.9.2.18/chid_139/index.m3u8
 #EXTINF:-1 tvg-id="DW.de" tvg-name="DW" group-title="News" tvg-language="ara" tvg-quality="1080p",DW
 https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8
 
+#EXTINF:-1 tvg-id="EchoroukTV.dz" tvg-name="Echorouk TV" group-title="General" tvg-language="ara;fra" tvg-quality="1080p",Echorouk TV
+http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8
+
+#EXTINF:-1 tvg-id="ElBiladTV.dz" tvg-name="El Bilad TV" group-title="General" tvg-language="ara" tvg-quality="1080p",El Bilad TV
+http://edge01.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8
+
 #EXTINF:-1 tvg-id="ElWatania1.tn" tvg-name="El Watania 1" group-title="General" tvg-language="ara" tvg-quality="1080i",El Watania 1
 https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8
 
@@ -507,6 +513,9 @@ https://livesstream.work.gd:5443/WebRTCApp/streams/stream.m3u8
 
 #EXTINF:-1 tvg-id="ElyssaTV.tn" tvg-name="Elyssa TV" group-title="News" tvg-language="ara" tvg-quality="1080p",Elyssa TV
 https://tv.elyssatv.com/live/master.m3u8
+
+#EXTINF:-1 tvg-id="EnnaharTV.dz" tvg-name="Ennahar TV" group-title="News" tvg-language="ara;fra" tvg-quality="1080p",Ennahar TV
+http://edge01.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8
 
 #EXTINF:-1 tvg-id="Fairuz.sa" tvg-name="Fairuz" group-title="Music" tvg-language="ara" tvg-quality="1080p",Fairuz
 https://shd-amg-fast.edgenextcdn.net/tx029/playlist.m3u8

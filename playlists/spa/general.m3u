@@ -808,6 +808,9 @@ https://stream.haislin.com/14tv/index.m3u8
 #EXTINF:-1 tvg-id="CanalCHD.co" tvg-name="Canal CHD" group-title="General" tvg-language="spa" tvg-quality="576i",Canal CHD
 https://vs20.live.opencaster.com/canalchd2025_8d99626c/index.m3u8
 
+#EXTINF:-1 tvg-id="CanalCoinTV.es" tvg-name="Canal Coin TV" group-title="General" tvg-language="spa" tvg-quality="576i",Canal Coin TV
+https://canalcoin.garjim.es/hls/directo.m3u8
+
 #EXTINF:-1 tvg-id="CanalCvision.ni" tvg-name="Canal Cvision" group-title="General" tvg-language="spa" tvg-quality="720p",Canal Cvision
 https://stream.cvision.live/cvision_stream.m3u8
 
@@ -822,6 +825,9 @@ https://stream2.micanal2.tv/hls/canal2.m3u8
 
 #EXTINF:-1 tvg-id="CanalDTV.do" tvg-name="Canal DTV" group-title="General" tvg-language="spa" tvg-quality="720p",Canal DTV
 https://s.emisoras.tv:8081/dtv/index.m3u8
+
+#EXTINF:-1 tvg-id="CanalExtremadura.es" tvg-name="Canal Extremadura" group-title="General;Public" tvg-language="spa" tvg-quality="1080p",Canal Extremadura
+https://d2ymuyhevki1a1.cloudfront.net/wct-ddd2992e-86fc-4611-a491-7f392259e9ba/continuous/9be76611-d2cd-474d-bf19-ef702ba31b02/index.m3u8
 
 #EXTINF:-1 tvg-id="CanalGuiaABE.bo" tvg-name="Canal Guia ABE" group-title="General" tvg-language="spa" tvg-quality="1080p",Canal Guia ABE
 http://190.181.61.93:8000/play/a00q/index.m3u8
@@ -1280,6 +1286,9 @@ https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=16960
 #EXTINF:-1 tvg-id="ConcepcionTV.cl" tvg-name="Concepcion TV" group-title="General" tvg-language="spa" tvg-quality="720p",Concepcion TV
 https://stream.blserver.cl/hls/ctv/index.m3u8
 
+#EXTINF:-1 tvg-id="ConectatelTV.bo" tvg-name="Conectatel TV" group-title="General" tvg-language="spa" tvg-quality="720p",Conectatel TV
+https://edge.enhdtv.com/conectatel/index.m3u8
+
 #EXTINF:-1 tvg-id="ConstanzaTV.do" tvg-name="ConstanzaTV" group-title="General" tvg-language="spa" tvg-quality="720p",ConstanzaTV
 https://183.giatvcdn.com/ssh101/ssh101/ctv8hd/playlist.m3u8
 
@@ -1724,6 +1733,9 @@ https://hilandofinotv.essastream.com:3606/live/canalhilandofinotvlive.m3u8
 #EXTINF:-1 tvg-id="HuachoPeruTV.pe" tvg-name="Huacho Peru TV" group-title="General" tvg-language="spa" tvg-quality="480i",Huacho Peru TV
 https://tv.huachotv.com/stream.m3u8
 
+#EXTINF:-1 tvg-id="HuelvaConectaTV.es" tvg-name="Huelva Conecta TV" group-title="General" tvg-language="spa" tvg-quality="720p",Huelva Conecta TV
+https://servidor.islahostingla.com:3542/live/huelvaconecta3live.m3u8
+
 #EXTINF:-1 tvg-id="HuilaTV.co" tvg-name="Huila TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Huila TV
 https://server.asilivehd.com:3333/live/huilatvlive.m3u8
 
@@ -1753,6 +1765,12 @@ https://mist01.homestream.fun/hls/interactivotv/index.m3u8
 
 #EXTINF:-1 tvg-id="InteractivoTelevision.bo" tvg-name="Interactivo Television" group-title="General" tvg-language="spa" tvg-quality="720p",Interactivo Television
 https://mist01.homestream.fun/hls/interactivotv2/index.m3u8
+
+#EXTINF:-1 tvg-id="InteractivoTelevision.bo" tvg-name="Interactivo Television" group-title="General" tvg-language="spa" tvg-quality="720p",Interactivo Television
+https://mist89.homestreamiptv.com/hls/interactivotv/index.m3u8
+
+#EXTINF:-1 tvg-id="InteractivoTelevision.bo" tvg-name="Interactivo Television" group-title="General" tvg-language="spa" tvg-quality="720p",Interactivo Television
+https://mist89.homestreamiptv.com/hls/interactivotv2/index.m3u8
 
 #EXTINF:-1 tvg-id="InteralmeriaTV.es" tvg-name="Interalmeria TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Interalmeria TV
 https://interalmeria.tv/directo/live.m3u8

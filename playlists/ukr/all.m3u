@@ -71,9 +71,6 @@ http://194.50.51.34/playlist.m3u8
 #EXTINF:-1 tvg-id="BamBarBiaTV.ua" tvg-name="BamBarBia.TV" group-title="Travel" tvg-language="ukr" tvg-quality="720p",BamBarBia.TV
 http://cdn1.live-tv.od.ua:8081/bbb/bbbtv-abr/playlist.m3u8
 
-#EXTINF:-1 tvg-id="BelsatTV.pl" tvg-name="Belsat TV" group-title="General" tvg-language="bel;rus;ukr" tvg-quality="576i",Belsat TV
-http://78.62.9.23:55555/Belsat
-
 #EXTINF:-1 tvg-id="Bigudi.ua" tvg-name="Bigudi" group-title="Uncategorized" tvg-language="ukr" tvg-quality="576p",Bigudi
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://stream.mcquack.net/340/index.m3u8
@@ -551,19 +548,84 @@ http://stream.mcquack.net/156/index.m3u8
 #EXTINF:-1 tvg-id="SuperPlus.ua" tvg-name="Super+" group-title="Entertainment;General" tvg-language="ukr" tvg-quality="360p",Super+
 http://dtv.vol.net.ua/super_plus/index.m3u8
 
-#EXTINF:-1 tvg-id="SuspilneKrym.ua" tvg-name="Suspilne. Krym" group-title="General" tvg-language="ukr" tvg-quality="1080p",Suspilne. Krym
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/436/index.m3u8
+#EXTINF:-1 tvg-id="SuspilneCherkasy.ua" tvg-name="Suspilne. Cherkasy" group-title="General" tvg-language="ukr" tvg-quality="576i",Suspilne. Cherkasy
+https://cdn15.live-tv.cloud/suspilne/suspcherkasi-abr/playlist.m3u8
 
-#EXTINF:-1 tvg-id="SuspilneKultura.ua" tvg-name="Suspilne. Kultura" group-title="Culture" tvg-language="ukr" tvg-quality="1080p",Suspilne. Kultura
-http://stream.mcquack.net/435/index.m3u8
+#EXTINF:-1 tvg-id="SuspilneChernihiv.ua" tvg-name="Suspilne. Chernihiv" group-title="General" tvg-language="ukr" tvg-quality="576i",Suspilne. Chernihiv
+https://cdn15.live-tv.cloud/suspilne/suspilnechernigiv-abr/playlist.m3u8
 
-#EXTINF:-1 tvg-id="SuspilneKyiv.ua" tvg-name="Suspilne. Kyiv" group-title="General" tvg-language="ukr" tvg-quality="360p",Suspilne. Kyiv
-https://live-nstu.cdn-03.cosmonova.net.ua/mobile-app/main/nstu-kyiv/master.m3u8
+#EXTINF:-1 tvg-id="SuspilneChernivtsi.ua" tvg-name="Suspilne. Chernivtsi" group-title="Uncategorized" tvg-language="ukr" tvg-quality="576i",Suspilne. Chernivtsi
+https://cdn15.live-tv.cloud/suspilne/suspilnechernivci-abr/playlist.m3u8
 
-#EXTINF:-1 tvg-id="SuspilneSport.ua" tvg-name="Suspilne. Sport" group-title="Sports" tvg-language="ukr" tvg-quality="1080p",Suspilne. Sport
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/444/index.m3u8
+#EXTINF:-1 tvg-id="SuspilneDnipro.ua" tvg-name="Suspilne. Dnipro" group-title="General" tvg-language="ukr" tvg-quality="576i",Suspilne. Dnipro
+https://cdn15.live-tv.cloud/suspilne/suspdnipro-abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuspilneDonbas.ua" tvg-name="Suspilne. Donbas" group-title="General" tvg-language="ukr" tvg-quality="576i",Suspilne. Donbas
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://138.201.201.47/playlist.php?id=suspilne-donbas
+
+#EXTINF:-1 tvg-id="SuspilneIvanoFrankivsk.ua" tvg-name="Suspilne. Ivano-Frankivsk" group-title="Uncategorized" tvg-language="ukr" tvg-quality="576i",Suspilne. Ivano-Frankivsk
+https://cdn15.live-tv.cloud/suspilne/suspfran-abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuspilneKharkiv.ua" tvg-name="Suspilne. Kharkiv" group-title="General" tvg-language="ukr" tvg-quality="576i",Suspilne. Kharkiv
+https://cdn15.live-tv.cloud/suspilne/suspharkiv-abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuspilneKherson.ua" tvg-name="Suspilne. Kherson" group-title="General" tvg-language="ukr" tvg-quality="576i",Suspilne. Kherson
+https://cdn15.live-tv.cloud/suspilne/uakherson-abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuspilneKhmelnytskyi.ua" tvg-name="Suspilne. Khmelnytskyi" group-title="Uncategorized" tvg-language="ukr" tvg-quality="576i",Suspilne. Khmelnytskyi
+https://cdn15.live-tv.cloud/suspilne/susphmel-abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuspilneKropyvnytskyi.ua" tvg-name="Suspilne. Kropyvnytskyi" group-title="General" tvg-language="ukr" tvg-quality="576i",Suspilne. Kropyvnytskyi
+https://cdn15.live-tv.cloud/suspilne/suspkrop-abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuspilneKrym.ua" tvg-name="Suspilne. Krym" group-title="General" tvg-language="ukr" tvg-quality="576i",Suspilne. Krym
+https://cdn15.live-tv.cloud/suspilne/uakrim/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuspilneKultura.ua" tvg-name="Suspilne. Kultura" group-title="Culture" tvg-language="ukr" tvg-quality="576i",Suspilne. Kultura
+https://cdn15.live-tv.cloud/suspilne/kultura-abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuspilneKyiv.ua" tvg-name="Suspilne. Kyiv" group-title="General" tvg-language="ukr" tvg-quality="576i",Suspilne. Kyiv
+https://cdn15.live-tv.cloud/suspilne/suspkyiv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuspilneLutsk.ua" tvg-name="Suspilne. Lutsk" group-title="Uncategorized" tvg-language="ukr" tvg-quality="576i",Suspilne. Lutsk
+https://cdn15.live-tv.cloud/suspilne/suspluc-abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuspilneLviv.ua" tvg-name="Suspilne. Lviv" group-title="General" tvg-language="ukr" tvg-quality="576i",Suspilne. Lviv
+https://cdn15.live-tv.cloud/suspilne/susplviv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuspilneMykolaiv.ua" tvg-name="Suspilne. Mykolaiv" group-title="General" tvg-language="ukr" tvg-quality="576i",Suspilne. Mykolaiv
+https://cdn15.live-tv.cloud/suspilne/uam-abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuspilneOdesa.ua" tvg-name="Suspilne. Odesa" group-title="General" tvg-language="ukr" tvg-quality="576i",Suspilne. Odesa
+https://cdn15.live-tv.cloud/suspilne/uaod-abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuspilnePoltava.ua" tvg-name="Suspilne. Poltava" group-title="General" tvg-language="ukr" tvg-quality="576i",Suspilne. Poltava
+https://cdn15.live-tv.cloud/suspilne/susppoltava-abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuspilneRivne.ua" tvg-name="Suspilne. Rivne" group-title="General" tvg-language="ukr" tvg-quality="576i",Suspilne. Rivne
+https://cdn15.live-tv.cloud/suspilne/susprivne-abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuspilneSport.ua" tvg-name="Suspilne. Sport" group-title="Sports" tvg-language="ukr" tvg-quality="576i",Suspilne. Sport
+https://cdn15.live-tv.cloud/suspilne/sport-abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuspilneSumy.ua" tvg-name="Suspilne. Sumy" group-title="General" tvg-language="ukr" tvg-quality="576i",Suspilne. Sumy
+https://cdn15.live-tv.cloud/suspilne/suspsumi-abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuspilneTernopil.ua" tvg-name="Suspilne. Ternopil" group-title="General" tvg-language="ukr" tvg-quality="576i",Suspilne. Ternopil
+https://cdn15.live-tv.cloud/suspilne/suspternopil-abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuspilneUzhhorod.ua" tvg-name="Suspilne. Uzhhorod" group-title="Uncategorized" tvg-language="ukr" tvg-quality="576i",Suspilne. Uzhhorod
+https://cdn15.live-tv.cloud/suspilne/uazakar-abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuspilneVinnytsia.ua" tvg-name="Suspilne. Vinnytsia" group-title="General" tvg-language="ukr" tvg-quality="1080p",Suspilne. Vinnytsia
+https://cdn15.live-tv.cloud/suspvin/1080i/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuspilneZaporizhzhya.ua" tvg-name="Suspilne. Zaporizhzhya" group-title="General" tvg-language="ukr" tvg-quality="576i",Suspilne. Zaporizhzhya
+https://cdn15.live-tv.cloud/suspilne/suspzapor-abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SuspilneZhytomyr.ua" tvg-name="Suspilne. Zhytomyr" group-title="General" tvg-language="ukr" tvg-quality="576i",Suspilne. Zhytomyr
+https://cdn15.live-tv.cloud/suspilne/suspzhito-abr/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Svarozhychy.ua" tvg-name="Svarozhychy" group-title="Entertainment" tvg-language="ukr" tvg-quality="1080p",Svarozhychy
 http://svarozhichi.cdn-03.cosmonova.net.ua/mobile-app/main/svarozhichi/master.m3u8
@@ -634,6 +696,15 @@ https://rtsp.cdn.ua/tva.ua_live/_definst_/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="Tviyserial.ua" tvg-name="Tviy serial" group-title="Series" tvg-language="ukr" tvg-quality="1080p",Tviy serial
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://stream.mcquack.net/466/index.m3u8
+
+#EXTINF:-1 tvg-id="TvoyeKinoAction.ua" tvg-name="Tvoye Kino Action" group-title="Movies" tvg-language="ukr" tvg-quality="576i",Tvoye Kino Action
+http://194.213.121.1:4321/udp/228.0.3.174:1234
+
+#EXTINF:-1 tvg-id="TvoyeKinoHit.ua" tvg-name="Tvoye Kino Hit" group-title="Movies" tvg-language="ukr" tvg-quality="576i",Tvoye Kino Hit
+http://194.213.121.1:4321/udp/228.0.3.173:1234
+
+#EXTINF:-1 tvg-id="TvoyeKinoRelax.ua" tvg-name="Tvoye Kino Relax" group-title="Movies" tvg-language="ukr" tvg-quality="576i",Tvoye Kino Relax
+http://194.213.121.1:4321/udp/228.0.3.175:1234
 
 #EXTINF:-1 tvg-id="UTravel.ua" tvg-name="U Travel" group-title="Travel" tvg-language="ukr" tvg-quality="576i",U Travel
 http://194.213.121.1:4321/udp/228.0.0.42:1234

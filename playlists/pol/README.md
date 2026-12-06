@@ -119,7 +119,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Nick Jr. | NickJr.pl | 576i | 1 |
 | Nickelodeon | Nickelodeon.pl | 1080p, 576i | 2 |
 | Nowa TV | NowaTV.pl | 1080p | 1 |
-| PanerexTV | PanerexTV.pl | 1080p | 1 |
+| PanerexTV | PanerexTV.pl | 720p | 1 |
 | Paramount Network | ParamountNetwork.pl | 1080p | 1 |
 | Polonia 1 | Polonia1.pl | 576i | 1 |
 | Polsat | Polsat.pl | 1080p | 2 |

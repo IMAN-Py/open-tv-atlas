@@ -176,6 +176,9 @@ https://9now-livestreams.akamaized.net/hls/live/2008312/go-syd/master.m3u8
 #EXTINF:-1 tvg-id="9Life.au" tvg-name="9Life" group-title="Lifestyle" tvg-language="eng" tvg-quality="720p",9Life
 https://9now-livestreams.akamaized.net/hls/live/2008313/life-syd/master.m3u8
 
+#EXTINF:-1 tvg-id="ANews.tr" tvg-name="A News" group-title="News" tvg-language="eng" tvg-quality="1080p",A News
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8
+
 #EXTINF:-1 tvg-id="AE.us" tvg-name="A&E" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",A&E
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36 Edge/12.246
 #EXTVLCOPT:http-referrer=https://tvnow.st
@@ -4101,6 +4104,9 @@ https://amg01201-amg01201c30-vizio-us-4216.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="DogWhisperer.us" tvg-name="Dog Whisperer" group-title="Series" tvg-language="eng" tvg-quality="1080p",Dog Whisperer
 https://pb-ffpxvjshv4rxx.akamaized.net/Dog_Whisperer_with_Cesar_Millan.m3u8
 
+#EXTINF:-1 tvg-id="DondeDieuTV.ng" tvg-name="Don de Dieu TV" group-title="General" tvg-language="eng" tvg-quality="1080p",Don de Dieu TV
+https://live.aloreisdigilab.com/master.m3u8
+
 #EXTINF:-1 tvg-id="DontTellTheBride.uk" tvg-name="Don't Tell The Bride" group-title="Series" tvg-language="eng" tvg-quality="1080p",Don't Tell The Bride
 https://amg00426-lds-amg00426c15-samsung-au-3684.playouts.now.amagi.tv/playlist.m3u8
 
@@ -4464,6 +4470,9 @@ https://iptv.bitred.cl/EUROPAEUROPA_HD/index.m3u8
 #EXTINF:-1 tvg-id="Eurosport.fr" tvg-name="Eurosport" group-title="Sports" tvg-language="eng" tvg-quality="576i",Eurosport
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://103.253.74.210:7070/stream/122/index.m3u8
+
+#EXTINF:-1 tvg-id="Eurosport.no" tvg-name="Eurosport" group-title="Sports" tvg-language="eng" tvg-quality="576i",Eurosport
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=330188485
 
 #EXTINF:-1 tvg-id="Eurosport1.fr" tvg-name="Eurosport 1" group-title="Sports" tvg-language="eng" tvg-quality="720p",Eurosport 1
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8
@@ -8383,9 +8392,6 @@ https://i.mjh.nz/.r/10shake-nsw.m3u8
 #EXTINF:-1 tvg-id="Nickelodeon.de" tvg-name="Nickelodeon" group-title="Kids" tvg-language="deu;eng" tvg-quality="576i",Nickelodeon
 https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php
 
-#EXTINF:-1 tvg-id="Nickelodeon.de" tvg-name="Nickelodeon" group-title="Kids" tvg-language="deu;eng" tvg-quality="576i",Nickelodeon
-https://unilivemtveu-lh.akamaihd.net/i/nickde_1@448749/master.m3u8
-
 #EXTINF:-1 tvg-id="Nickelodeon.nl" tvg-name="Nickelodeon" group-title="Kids" tvg-language="eng;nld" tvg-quality="576i",Nickelodeon
 http://185.77.12.179:9981/stream/channelid/788918401?profile=pass
 
@@ -8406,8 +8412,14 @@ http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8
 #EXTINF:-1 tvg-id="NickelodeonAsia.sg" tvg-name="Nickelodeon Asia" group-title="Kids" tvg-language="eng;ind" tvg-quality="720p",Nickelodeon Asia
 http://103.165.207.108:8000/play/a00v/index.m3u8
 
+#EXTINF:-1 tvg-id="NickelodeonAsia.sg" tvg-name="Nickelodeon Asia" group-title="Kids" tvg-language="eng" tvg-quality="1080i",Nickelodeon Asia
+http://217.131.2.164:9999/stream/test/nickth/master.m3u8
+
 #EXTINF:-1 tvg-id="Nickelodeonenespanol.us" tvg-name="Nickelodeon en espanol" group-title="Kids" tvg-language="eng" tvg-quality="720p",Nickelodeon en espanol
 https://jmp2.uk/plu-5d8d08395f39465da6fb3ec4.m3u8
+
+#EXTINF:-1 tvg-id="NickelodeonGlobal.uk" tvg-name="Nickelodeon Global" group-title="Kids" tvg-language="eng" tvg-quality="576p",Nickelodeon Global
+http://62.210.114.45:4321/stream/nickelodeonruslithuania/master.m3u8
 
 #EXTINF:-1 tvg-id="NickelodeonPlutoTV.us" tvg-name="Nickelodeon Pluto TV" group-title="Animation;Kids" tvg-language="eng" tvg-quality="720p",Nickelodeon Pluto TV
 https://jmp2.uk/plu-5ca673e0d0bd6c2689c94ce3.m3u8
@@ -8756,9 +8768,6 @@ https://jmp2.uk/plu-62cd9f1cda044a00077b8f41.m3u8
 
 #EXTINF:-1 tvg-id="OnTheCase.us" tvg-name="On The Case" group-title="Documentary" tvg-language="eng" tvg-quality="576i",On The Case
 https://jmp2.uk/plu-62cdad7b5c38c00007f566c2.m3u8
-
-#EXTINF:-1 tvg-id="One31.th" tvg-name="One 31" group-title="General" tvg-language="eng;tha" tvg-quality="576i",One 31
-https://bcovlive-a.akamaihd.net/b6603a14ea59440a95e9235e14bc9332/ap-southeast-1/6415628290001/9c3d7fc7d10840a69e48b5939ae886e0/playlist_ssaiM.m3u8
 
 #EXTINF:-1 tvg-id="One31.th" tvg-name="One 31" group-title="General" tvg-language="eng;tha" tvg-quality="720p",One 31
 https://lb1-live-mv.v2h-cdn.com/hls/ffba/yogvfi/yogvfi.m3u8
@@ -9663,6 +9672,9 @@ https://d1g3ue0w0jg45k.cloudfront.net/POWERNATION.m3u8
 #EXTINF:-1 tvg-id="PowerNationTV.us" tvg-name="PowerNation TV" group-title="Auto" tvg-language="eng" tvg-quality="480i",PowerNation TV
 https://jmp2.uk/plu-63b48016d9dd51000828fa37.m3u8
 
+#EXTINF:-1 tvg-id="PPPTV.ke" tvg-name="PPP TV" group-title="Uncategorized" tvg-language="eng" tvg-quality="1080p",PPP TV
+https://video.pppfan.com/hls/master.m3u8
+
 #EXTINF:-1 tvg-id="PraiseTV.pk" tvg-name="Praise TV" group-title="Uncategorized" tvg-language="eng" tvg-quality="720p",Praise TV
 https://livecdn.live247stream.com/praise/tv/playlist.m3u8
 
@@ -10233,9 +10245,6 @@ http://31.148.48.15/RTG/index.m3u8
 #EXTINF:-1 tvg-id="RTGTV.ru" tvg-name="RTG TV" group-title="Travel" tvg-language="eng;rus;tur" tvg-quality="720p",RTG TV
 http://31.148.48.15/RTG_HD/index.m3u8
 
-#EXTINF:-1 tvg-id="RTHKTV32.hk" tvg-name="RTHK TV 32" group-title="Uncategorized" tvg-language="eng;zho" tvg-quality="360p",RTHK TV 32
-https://rthklive2-lh.akamaihd.net/i/rthk32_1@168450/master.m3u8
-
 #EXTINF:-1 tvg-id="RTHKTV32.hk" tvg-name="RTHK TV 32" group-title="Uncategorized" tvg-language="eng;zho" tvg-quality="1080p",RTHK TV 32
 https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8
 
@@ -10316,9 +10325,6 @@ https://pocketwat-ryan-friends-vizio-fr7uq.amagi.tv/playlist/pocketwat-ryan-frie
 
 #EXTINF:-1 tvg-id="RyanandFriends.us" tvg-name="Ryan and Friends" group-title="Kids" tvg-language="eng" tvg-quality="1080p",Ryan and Friends
 https://ryanandfriends-samsungau.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="SSport2.tr" tvg-name="S Sport 2" group-title="Sports" tvg-language="eng;tur" tvg-quality="576i",S Sport 2
-https://bcovlive-a.akamaihd.net/29c60f23ea4840ba8726925a77fcfd0b/eu-central-1/6415845530001/profile_0/chunklist.m3u8
 
 #EXTINF:-1 tvg-id="S4C.uk" tvg-name="S4C" group-title="Uncategorized" tvg-language="cym;eng" tvg-quality="1080p",S4C
 https://matchmaker.live.bidi.net.uk/vs-cmaf-pushb-uk/x=4/i=urn:bbc:pips:service:s4cpbs/pc_hd_abr_v2.mpd
@@ -11244,9 +11250,6 @@ https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_038/Stream/playlist.m3u
 
 #EXTINF:-1 tvg-id="TPlusE.ca" tvg-name="T+E" group-title="Series" tvg-language="eng" tvg-quality="720p",T+E
 http://185.246.209.113/T+E/index.m3u8
-
-#EXTINF:-1 tvg-id="TaiwanPlusTV.tw" tvg-name="Taiwan Plus TV" group-title="Uncategorized" tvg-language="eng" tvg-quality="1080p",Taiwan Plus TV
-https://bcovlive-a.akamaihd.net/rce33d845cb9e42dfa302c7ac345f7858/ap-northeast-1/6282251407001/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TalentTV.lk" tvg-name="Talent TV" group-title="Sports" tvg-language="eng" tvg-quality="720p",Talent TV
 http://live.talenttv.lk:8080/hls/x8kd5n3tm8e8lsv/index.m3u8
@@ -12510,9 +12513,6 @@ https://duoak7vltfob0.cloudfront.net/v1/master/b1f4432f8f95be9e629d97baabfed15b8
 
 #EXTINF:-1 tvg-id="TVNZDUKE.nz" tvg-name="TVNZ DUKE" group-title="General" tvg-language="eng" tvg-quality="576i",TVNZ DUKE
 https://dayqb844napyo.cloudfront.net/v1/master/b1f4432f8f95be9e629d97baabfed15b8cacd1f8/TVNZ_Duke/master.m3u8
-
-#EXTINF:-1 tvg-id="TVOKids.ca" tvg-name="TVOKids" group-title="Kids" tvg-language="eng" tvg-quality="480i",TVOKids
-https://bcovlive-a.akamaihd.net/rf86f817779524249abf842af6d16f55f/us-east-1/15364602001/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TVOKids.ca" tvg-name="TVOKids" group-title="Kids" tvg-language="eng" tvg-quality="720p",TVOKids
 https://fastly.live.brightcove.com/6369851620112/us-east-1/15364602001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoicGZncmlmLmVncmVzcy50N2M3emwiLCJhY2NvdW50X2lkIjoiMTUzNjQ2MDIwMDEiLCJlaG4iOiJmYXN0bHkubGl2ZS5icmlnaHRjb3ZlLmNvbSIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiMTUzNjQ2MDIwMDEiXSwianRpIjoiNjM2OTg1MTYyMDExMiJ9.zRE6fD9JwdbNLUIK5zgvlTAvXCQ3HeeE5p0yH0Pd3-Q/playlist-hls.m3u8

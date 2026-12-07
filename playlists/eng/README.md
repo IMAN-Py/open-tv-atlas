@@ -4,7 +4,7 @@
 
 Find free English live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**2492 channels · 4467 stream entries**
+**2495 channels · 4467 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -15,8 +15,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/eng/all.m3u
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
 | All channels | 4467 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/all.m3u` |
-| HD | 3432 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/hd.m3u` |
-| SD / unknown | 1035 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/sd.m3u` |
+| HD | 3435 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/hd.m3u` |
+| SD / unknown | 1032 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -27,9 +27,9 @@ Each list combines this language with a source category. Counts are stream entri
 | --- | ---: | ---: | --- |
 | Sports | 151 | 327 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/sports.m3u` |
 | Movies | 165 | 258 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/movies.m3u` |
-| News | 198 | 499 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/news.m3u` |
+| News | 199 | 500 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/news.m3u` |
 | Music | 160 | 243 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/music.m3u` |
-| Kids | 136 | 234 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/kids.m3u` |
+| Kids | 137 | 234 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/kids.m3u` |
 | Documentary | 82 | 172 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/documentary.m3u` |
 | Series | 194 | 452 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/series.m3u` |
 | Entertainment | 221 | 349 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/entertainment.m3u` |
@@ -42,7 +42,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 46 | 67 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/culture.m3u` |
 | Education | 71 | 91 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/education.m3u` |
 | Family | 16 | 35 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/family.m3u` |
-| General | 297 | 562 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/general.m3u` |
+| General | 298 | 562 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/general.m3u` |
 | Legislative | 113 | 122 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/legislative.m3u` |
 | Lifestyle | 57 | 90 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/lifestyle.m3u` |
 | Outdoor | 27 | 78 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/outdoor.m3u` |
@@ -108,6 +108,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | 9Gem | 9Gem.au | 720p | 1 |
 | 9Go! | 9Go.au | 720p | 1 |
 | 9Life | 9Life.au | 720p | 1 |
+| A News | ANews.tr | 1080p | 1 |
 | A&amp;E | AE.us | 1080p | 1 |
 | A1 | A1.ru | 576p | 3 |
 | A2i TV | A2iTV.it | 1080p | 1 |
@@ -780,6 +781,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Docurama | Docurama.us | 1080p | 2 |
 | Dog the Bounty Hunter | DogtheBountyHunter.us | 1080p, 480i, 576i, 684p, 720p | 11 |
 | Dog Whisperer | DogWhisperer.us | 1080p | 2 |
+| Don de Dieu TV | DondeDieuTV.ng | 1080p | 1 |
 | Don&#x27;t Tell The Bride | DontTellTheBride.uk | 1080p | 4 |
 | Dora TV | DoraTV.us | 720p | 1 |
 | Dove Channel | DoveChannel.us | 1080p | 4 |
@@ -840,6 +842,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Euronews English | EuronewsEnglish.fr | 1080i, 720p | 7 |
 | Europa Europa | EuropaEuropa.ar | 1080p | 4 |
 | Eurosport | Eurosport.fr | 576i | 1 |
+| Eurosport | Eurosport.no | 576i | 1 |
 | Eurosport 1 | Eurosport1.fr | 720p | 1 |
 | Eurosport 2 | Eurosport2.fr | 540p | 1 |
 | Eurovision Sport | EurovisionSport.uk | 1080p | 1 |
@@ -1548,13 +1551,14 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Nick Jr. Pluto TV | NickJrPlutoTV.us | 720p | 2 |
 | Nick/Comedy Central +1 | NickComedyCentralPlus1.de | 576i | 1 |
 | Nickelodeon | Nickelodeon.au | 576i | 1 |
-| Nickelodeon | Nickelodeon.de | 576i | 2 |
+| Nickelodeon | Nickelodeon.de | 576i | 1 |
 | Nickelodeon | Nickelodeon.nl | 1080i, 576i | 2 |
 | Nickelodeon | Nickelodeon.ru | 576p | 1 |
 | Nickelodeon | Nickelodeon.us | 480i | 1 |
 | Nickelodeon Arabia | NickelodeonArabia.ae | 1080i | 1 |
-| Nickelodeon Asia | NickelodeonAsia.sg | 720p | 1 |
+| Nickelodeon Asia | NickelodeonAsia.sg | 1080i, 720p | 2 |
 | Nickelodeon en espanol | Nickelodeonenespanol.us | 720p | 1 |
+| Nickelodeon Global | NickelodeonGlobal.uk | 576p | 1 |
 | Nickelodeon Pluto TV | NickelodeonPlutoTV.us | 720p | 1 |
 | NickToons | NickToons.au | 720p | 1 |
 | Nicktoons | Nicktoons.pl | 576i | 1 |
@@ -1612,7 +1616,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | ON News HD | ONNewsHD.pk | 576p | 1 |
 | On Patrol: Live | OnPatrolLive.us | 1080p, 720p | 2 |
 | On The Case | OnTheCase.us | 576i | 4 |
-| One 31 | One31.th | 576i, 576p, 720p | 3 |
+| One 31 | One31.th | 576p, 720p | 2 |
 | One America News Network | OneAmericaNewsNetwork.us | 480i, 720p | 3 |
 | One Golf | OneGolf.pk | 720p | 1 |
 | Ontario Parliamentary Network | OntarioParliamentaryNetwork.ca | 720p | 2 |
@@ -1798,6 +1802,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Power 101.7 FM | Power1017FM.aw | 720p | 1 |
 | PowerHD | PowerHD.ar | 720p | 1 |
 | PowerNation TV | PowerNationTV.us | 1080p, 480i | 5 |
+| PPP TV | PPPTV.ke | 1080p | 1 |
 | Praise TV | PraiseTV.pk | 720p | 2 |
 | Premier Sports | PremierSports.ph | 1080p | 1 |
 | Premier Sports 2 | PremierSports2.ph | 1080p | 1 |
@@ -1902,7 +1907,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | RTEjr | RTEjr.ie | 576i | 1 |
 | RTG int. | RTGint.ru | 576i | 1 |
 | RTG TV | RTGTV.ru | 576p, 720p | 2 |
-| RTHK TV 32 | RTHKTV32.hk | 1080p, 360p | 2 |
+| RTHK TV 32 | RTHKTV32.hk | 1080p | 1 |
 | RTHK TV 33 | RTHKTV33.hk | 1080p | 1 |
 | RTHK TV 34 | RTHKTV34.hk | 1080p | 1 |
 | RTHK TV 35 | RTHKTV35.hk | 1080p | 1 |
@@ -1919,7 +1924,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | RVTV Voices | RVTVVoices.us | 720p | 1 |
 | Rwanda TV | RwandaTV.rw | 480p | 2 |
 | Ryan and Friends | RyanandFriends.us | 1080p, 480i | 5 |
-| S Sport 2 | SSport2.tr | 576i | 1 |
 | S4C | S4C.uk | 1080p, 576i, 720p | 5 |
 | SABC 1 | SABC1.za | 720p | 1 |
 | SABC 2 | SABC2.za | 576i | 1 |
@@ -2128,7 +2132,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | SYFY | SYFY.us | 720p | 2 |
 | Synagogue TV | SynagogueTV.ng | 576p | 1 |
 | T+E | TPlusE.ca | 720p | 1 |
-| Taiwan Plus TV | TaiwanPlusTV.tw | 1080p | 1 |
 | Talent TV | TalentTV.lk | 480p, 720p | 2 |
 | Talkin Live Classics TV | TalkinLiveClassicsTV.us | 480p | 1 |
 | Talking Pictures TV | TalkingPicturesTV.uk | 576p | 1 |
@@ -2348,7 +2351,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TVNZ 1 | TVNZ1.nz | 576i | 1 |
 | TVNZ 2 | TVNZ2.nz | 576i | 1 |
 | TVNZ DUKE | TVNZDUKE.nz | 576i | 1 |
-| TVOKids | TVOKids.ca | 480i, 720p | 2 |
+| TVOKids | TVOKids.ca | 720p | 1 |
 | TVP World | TVPWorld.pl | 576i | 1 |
 | TVRI World | TVRIWorld.id | 1080p | 1 |
 | TVS Bowling Network | TVSBowlingNetwork.us | 720p | 1 |

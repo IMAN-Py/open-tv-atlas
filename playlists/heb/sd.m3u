@@ -19,9 +19,6 @@ https://edge3.uk.kab.tv/live/tv66-heb-high/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://stream.mcquack.net/48/index.m3u8
 
-#EXTINF:-1 tvg-id="KnessetChannel.il" tvg-name="Knesset Channel" group-title="Legislative" tvg-language="heb" tvg-quality="480p",Knesset Channel
-https://contact.gostreaming.tv/Knesset/myStream/playlist.m3u8
-
 #EXTINF:-1 tvg-id="RealityChannel.il" tvg-name="Reality Channel" group-title="Entertainment" tvg-language="heb" tvg-quality="576i",Reality Channel
 https://d2dffl3588mvfk.cloudfront.net/out/v1/d8e15050ca4148aab0ee387a5e2eb46b/index_1.m3u8
 

@@ -20,6 +20,9 @@ https://origin.dpsgo.com/ssai/event/g7_JOM0ORki9SR5RKHe-Kw/master.m3u8
 #EXTINF:-1 tvg-id="13E.cl" tvg-name="13E" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",13E
 https://origin.dpsgo.com/ssai/event/BBp0VeP6QtOOlH8nu3bWTg/master.m3u8
 
+#EXTINF:-1 tvg-id="13emeRue.fr" tvg-name="13eme Rue" group-title="Entertainment" tvg-language="fra" tvg-quality="1080p",13eme Rue
+http://92.5.166.217:3000/direct/1295685361
+
 #EXTINF:-1 tvg-id="16AnnieIncinta.de" tvg-name="16 Anni e Incinta" group-title="Entertainment" tvg-language="ita" tvg-quality="720p",16 Anni e Incinta
 https://jmp2.uk/plu-60940a07d88ba90007b9cb71.m3u8
 
@@ -590,6 +593,9 @@ https://streamfi-alphadgtl1.zettawiseroutes.com:8181/hls/stream.m3u8
 #EXTINF:-1 tvg-id="BuenaTV.pr" tvg-name="Buena TV" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Buena TV
 https://59825a54e4454.streamlock.net:8443/papo351/papo351/playlist.m3u8
 
+#EXTINF:-1 tvg-id="BujaTV.bi" tvg-name="Buja TV" group-title="Entertainment" tvg-language="run" tvg-quality="1080p",Buja TV
+https://cfatunwadigital.streamguys1.com/brilatv/brilatv/playlist.m3u8
+
 #EXTINF:-1 tvg-id="Buzzr.us" tvg-name="Buzzr" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Buzzr
 http://23.237.104.106:8080/USA_BUZZR/index.m3u8
 
@@ -979,6 +985,9 @@ http://125.227.210.55:1004/VideoInput/play.ts
 #EXTINF:-1 tvg-id="DiscoveryChannel.bg" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="bul" tvg-quality="576i",Discovery Channel
 http://213.91.179.28:8000/play/a044
 
+#EXTINF:-1 tvg-id="DiscoveryChannel.dk" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="dan" tvg-quality="576i",Discovery Channel
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3051100732
+
 #EXTINF:-1 tvg-id="DiscoveryChannel.fr" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="fra" tvg-quality="576i",Discovery Channel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://192.99.186.30/stream/68/index.m3u8
@@ -1030,6 +1039,9 @@ http://168.196.127.137:6001/play/a097/index.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryWorld.us" tvg-name="Discovery World" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Discovery World
 http://209.61.12.77:9000/play/a08v/index.m3u8
+
+#EXTINF:-1 tvg-id="DiscoveryWorld.us" tvg-name="Discovery World" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Discovery World
+http://38.250.174.39:8199/play/a01i/index.m3u8
 
 #EXTINF:-1 tvg-id="Diva.ro" tvg-name="Diva" group-title="Entertainment" tvg-language="ron" tvg-quality="576i",Diva
 https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/diva/usergenm48Qhxrnd.m3u8
@@ -1385,6 +1397,9 @@ http://168.196.127.137:6001/play/a05u/index.m3u8
 #EXTINF:-1 tvg-id="FXLatinAmerica.us" tvg-name="FX Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",FX Latin America
 http://190.93.224.42/FX/index.m3u8
 
+#EXTINF:-1 tvg-id="FXLatinAmerica.us" tvg-name="FX Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",FX Latin America
+http://38.250.174.39:8199/play/a03j/index.m3u8
+
 #EXTINF:-1 tvg-id="FXLatinAmerica.us" tvg-name="FX Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="480i",FX Latin America
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/fx-key/chunks.m3u8
@@ -1619,12 +1634,6 @@ https://d1k3vzh2ivy22k.cloudfront.net/Historia1080.m3u8
 #EXTINF:-1 tvg-id="Hogspanning.se" tvg-name="Hogspanning" group-title="Entertainment" tvg-language="eng;swe" tvg-quality="720p",Hogspanning
 https://jmp2.uk/plu-6537abf42cf1310008441686.m3u8
 
-#EXTINF:-1 tvg-id="HolaTVLatinAmerica.us" tvg-name="Hola! TV Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Hola! TV Latin America
-http://15.204.246.24:8080/HOLATVHD/index.m3u8
-
-#EXTINF:-1 tvg-id="HolaTVLatinAmerica.us" tvg-name="Hola! TV Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Hola! TV Latin America
-http://168.196.127.137:6001/play/a03q/index.m3u8
-
 #EXTINF:-1 tvg-id="HollyWire.us" tvg-name="HollyWire" group-title="Entertainment;News" tvg-language="eng" tvg-quality="720p",HollyWire
 https://bozztv.com/hwotta/playlist/playlist.m3u8
 
@@ -1648,6 +1657,12 @@ https://dethich.pw/htv3/index.m3u8
 
 #EXTINF:-1 tvg-id="HTV3.vn" tvg-name="HTV3" group-title="Entertainment;General;Series" tvg-language="vie" tvg-quality="1080p",HTV3
 https://freem3u.xyz/api/live/play.m3u8?vid=192
+
+#EXTINF:-1 tvg-id="HTVCPlus.vn" tvg-name="HTVC Plus" group-title="Entertainment" tvg-language="vie" tvg-quality="1080p",HTVC Plus
+https://freem3u.xyz/api/live/play.m3u8?vid=132
+
+#EXTINF:-1 tvg-id="HTVCPureVietnamese.vn" tvg-name="HTVC Pure Vietnamese" group-title="Culture;Entertainment" tvg-language="vie" tvg-quality="1080p",HTVC Pure Vietnamese
+https://freem3u.xyz/api/live/play.m3u8?vid=13
 
 #EXTINF:-1 tvg-id="HumTV.pk" tvg-name="Hum TV" group-title="Entertainment" tvg-language="urd" tvg-quality="576i",Hum TV
 https://cdn4.mjunoon.tv:8087/streamtest/82M/chunks.m3u8
@@ -1826,6 +1841,12 @@ https://segment.yuppcdn.net/050522/murasu/playlist.m3u8
 
 #EXTINF:-1 tvg-id="KalaignarMurasu.in" tvg-name="Kalaignar Murasu" group-title="Entertainment" tvg-language="tam" tvg-quality="396p",Kalaignar Murasu
 https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/murasu_nim_https/050522/murasu/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Kanal4.dk" tvg-name="Kanal 4" group-title="Entertainment" tvg-language="dan" tvg-quality="576i",Kanal 4
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4207254686
+
+#EXTINF:-1 tvg-id="Kanal5.dk" tvg-name="Kanal 5" group-title="Entertainment" tvg-language="dan" tvg-quality="576i",Kanal 5
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1022014852
 
 #EXTINF:-1 tvg-id="Kanal7.tr" tvg-name="Kanal 7" group-title="Entertainment" tvg-language="tur" tvg-quality="1080p",Kanal 7
 https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8
@@ -2418,6 +2439,9 @@ http://15.204.246.24:8080/MTVHD/index.m3u8
 
 #EXTINF:-1 tvg-id="MTVLatinAmerica.us" tvg-name="MTV Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="480i",MTV Latin America
 http://181.78.79.131:8000/play/a0nc
+
+#EXTINF:-1 tvg-id="MTVLatinAmerica.us" tvg-name="MTV Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",MTV Latin America
+http://38.250.174.39:8199/play/a01m/index.m3u8
 
 #EXTINF:-1 tvg-id="MTVLatinAmerica.us" tvg-name="MTV Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",MTV Latin America
 https://cdnbarinas.tvzamora.com/mtv/index.m3u8
@@ -3810,9 +3834,6 @@ https://tvk.smnt.pl/memfs/cf3a66ef-133a-4579-86da-5995ab23ae2a.m3u8
 #EXTINF:-1 tvg-id="TVMax.pa" tvg-name="TVMax" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",TVMax
 http://186.33.57.100:8000/play/a27a/index.m3u8
 
-#EXTINF:-1 tvg-id="TVMax.pa" tvg-name="TVMax" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",TVMax
-https://bcovlive-a.akamaihd.net/74f665e9ff8447639d4de4b8b458d8ae/us-east-1/6058004209001/playlist_dvr.m3u8
-
 #EXTINF:-1 tvg-id="TvoeTV.ru" tvg-name="Tvoe TV" group-title="Entertainment" tvg-language="rus" tvg-quality="1080p",Tvoe TV
 http://tvoetv.space:8080/tvoetv/index.m3u8
 
@@ -4056,6 +4077,9 @@ https://live.yourtime.tv/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="YoutooAmerica.us" tvg-name="Youtoo America" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Youtoo America
 https://2-fss-2.streamhoster.com/pl_138/amlst:201950-1309230/playlist.m3u8
+
+#EXTINF:-1 tvg-id="YouTV.vn" tvg-name="YouTV" group-title="Entertainment;Family" tvg-language="vie" tvg-quality="576i",YouTV
+https://freem3u.xyz/api/live/play.m3u8?vid=31
 
 #EXTINF:-1 tvg-id="YTATV.us" tvg-name="YTA TV" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",YTA TV
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=16767

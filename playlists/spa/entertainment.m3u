@@ -187,6 +187,9 @@ http://168.196.127.137:6001/play/a097/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryWorld.us" tvg-name="Discovery World" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Discovery World
 http://209.61.12.77:9000/play/a08v/index.m3u8
 
+#EXTINF:-1 tvg-id="DiscoveryWorld.us" tvg-name="Discovery World" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Discovery World
+http://38.250.174.39:8199/play/a01i/index.m3u8
+
 #EXTINF:-1 tvg-id="ELatinAmerica.us" tvg-name="E! Latin America" group-title="Entertainment;News" tvg-language="spa" tvg-quality="1080p",E! Latin America
 http://38.134.250.110:8000/play/a00x/index.m3u8
 
@@ -277,6 +280,9 @@ http://168.196.127.137:6001/play/a05u/index.m3u8
 #EXTINF:-1 tvg-id="FXLatinAmerica.us" tvg-name="FX Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",FX Latin America
 http://190.93.224.42/FX/index.m3u8
 
+#EXTINF:-1 tvg-id="FXLatinAmerica.us" tvg-name="FX Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",FX Latin America
+http://38.250.174.39:8199/play/a03j/index.m3u8
+
 #EXTINF:-1 tvg-id="FXLatinAmerica.us" tvg-name="FX Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="480i",FX Latin America
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/fx-key/chunks.m3u8
@@ -328,12 +334,6 @@ https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8
 
 #EXTINF:-1 tvg-id="Historia.es" tvg-name="Historia" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Historia
 https://d1k3vzh2ivy22k.cloudfront.net/Historia1080.m3u8
-
-#EXTINF:-1 tvg-id="HolaTVLatinAmerica.us" tvg-name="Hola! TV Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Hola! TV Latin America
-http://15.204.246.24:8080/HOLATVHD/index.m3u8
-
-#EXTINF:-1 tvg-id="HolaTVLatinAmerica.us" tvg-name="Hola! TV Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Hola! TV Latin America
-http://168.196.127.137:6001/play/a03q/index.m3u8
 
 #EXTINF:-1 tvg-id="HTVLive.do" tvg-name="HTV Live" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",HTV Live
 https://stream1.28tv.online/HTVLiveCanal52/index.m3u8
@@ -516,6 +516,9 @@ http://15.204.246.24:8080/MTVHD/index.m3u8
 
 #EXTINF:-1 tvg-id="MTVLatinAmerica.us" tvg-name="MTV Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="480i",MTV Latin America
 http://181.78.79.131:8000/play/a0nc
+
+#EXTINF:-1 tvg-id="MTVLatinAmerica.us" tvg-name="MTV Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",MTV Latin America
+http://38.250.174.39:8199/play/a01m/index.m3u8
 
 #EXTINF:-1 tvg-id="MTVLatinAmerica.us" tvg-name="MTV Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",MTV Latin America
 https://cdnbarinas.tvzamora.com/mtv/index.m3u8
@@ -762,9 +765,6 @@ https://cdn.mycloudstream.io/hls/live/broadcast/xn44vdc5/index.m3u8
 
 #EXTINF:-1 tvg-id="TVMax.pa" tvg-name="TVMax" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",TVMax
 http://186.33.57.100:8000/play/a27a/index.m3u8
-
-#EXTINF:-1 tvg-id="TVMax.pa" tvg-name="TVMax" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",TVMax
-https://bcovlive-a.akamaihd.net/74f665e9ff8447639d4de4b8b458d8ae/us-east-1/6058004209001/playlist_dvr.m3u8
 
 #EXTINF:-1 tvg-id="TVS.do" tvg-name="TVS" group-title="Entertainment" tvg-language="spa" tvg-quality="540p",TVS
 https://imagenuniversaltv.net:3741/live/tvslive.m3u8

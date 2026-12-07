@@ -1,4 +1,10 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="ANTENNAAnime.ru" tvg-name="ANTENNA Anime" group-title="Animation" tvg-language="rus" tvg-quality="1080p",ANTENNA Anime
+https://live.antenna-tv.com/anime/index.m3u8
+
+#EXTINF:-1 tvg-id="ANTENNACartoons.ru" tvg-name="ANTENNA Cartoons" group-title="Animation" tvg-language="rus" tvg-quality="1080p",ANTENNA Cartoons
+https://live.antenna-tv.com/multfilmy/index.m3u8
+
 #EXTINF:-1 tvg-id="DetvoraPlus.ru" tvg-name="Detvora+" group-title="Animation;Family;Kids" tvg-language="rus" tvg-quality="1080p",Detvora+
 https://cdn.rostelekom-tv.xyz/live/WAYU4PTJ_VVz4wAQ.m3u8
 

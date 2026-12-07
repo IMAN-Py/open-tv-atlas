@@ -4,7 +4,7 @@
 
 Find free Vietnamese live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**114 channels · 148 stream entries**
+**118 channels · 152 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/vie/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 148 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/all.m3u` |
-| HD | 136 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/hd.m3u` |
-| SD / unknown | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/sd.m3u` |
+| All channels | 152 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/all.m3u` |
+| HD | 139 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/hd.m3u` |
+| SD / unknown | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -31,20 +31,20 @@ Each list combines this language with a source category. Counts are stream entri
 | Music | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/music.m3u` |
 | Kids | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/kids.m3u` |
 | Series | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/series.m3u` |
-| Entertainment | 14 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/entertainment.m3u` |
+| Entertainment | 17 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/entertainment.m3u` |
 | Animation | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/animation.m3u` |
 | Business | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/business.m3u` |
 | Cooking | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/cooking.m3u` |
-| Culture | 6 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/culture.m3u` |
+| Culture | 7 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/culture.m3u` |
 | Education | 3 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/education.m3u` |
-| Family | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/family.m3u` |
+| Family | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/family.m3u` |
 | General | 28 | 38 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/general.m3u` |
-| Lifestyle | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/lifestyle.m3u` |
+| Lifestyle | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/lifestyle.m3u` |
 | Outdoor | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/outdoor.m3u` |
 | Religious | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/religious.m3u` |
 | Science | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/science.m3u` |
 | Shop | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/shop.m3u` |
-| Travel | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/travel.m3u` |
+| Travel | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/travel.m3u` |
 
 ## Included channels
 
@@ -97,6 +97,9 @@ Availability is not verified. Use your browser’s Find command to search this t
 | HTV9 | HTV9.vn | 1080p, 720p | 2 |
 | HTVC Family | HTVCFamily.vn | 720p | 1 |
 | HTVC Movies | HTVCMovies.vn | 720p | 1 |
+| HTVC Plus | HTVCPlus.vn | 1080p | 1 |
+| HTVC Pure Vietnamese | HTVCPureVietnamese.vn | 1080p | 1 |
+| HTVC Travel and Life | HTVCTravelandLife.vn | 1080p | 1 |
 | HTVC Women | HTVCWomen.vn | 720p | 1 |
 | Hung Yen TV | HungYenTV.vn | 480p | 1 |
 | ISTV | ISTV.la | 480p | 1 |
@@ -166,3 +169,4 @@ Availability is not verified. Use your browser’s Find command to search this t
 | VTV7 | VTV7.vn | 720p | 2 |
 | VTV8 | VTV8.vn | 720p | 2 |
 | VTV9 | VTV9.vn | 720p | 2 |
+| YouTV | YouTV.vn | 576i | 1 |

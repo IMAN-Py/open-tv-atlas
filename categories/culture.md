@@ -4,7 +4,7 @@
 
 Browse live culture channels from the iptv-org collection. Use the worldwide M3U playlist or choose a language below. English appears first, followed by Farsi, then the other available languages.
 
-**192 channels · 266 stream entries**
+**193 channels · 267 stream entries**
 
 ## All languages
 
@@ -96,7 +96,7 @@ https://iman-py.github.io/open-tv-atlas/categories/culture.m3u
 | [Turkmen](../playlists/tuk/README.md) | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tuk/culture.m3u` |
 | [Ukrainian](../playlists/ukr/README.md) | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/culture.m3u` |
 | [Urdu](../playlists/urd/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/culture.m3u` |
-| [Vietnamese](../playlists/vie/README.md) | 6 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/culture.m3u` |
+| [Vietnamese](../playlists/vie/README.md) | 7 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/culture.m3u` |
 
 ## How to use this playlist
 

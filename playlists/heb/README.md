@@ -4,7 +4,7 @@
 
 Find free Hebrew live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**46 channels · 51 stream entries**
+**44 channels · 48 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/heb/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 51 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/all.m3u` |
-| HD | 40 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/hd.m3u` |
-| SD / unknown | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/sd.m3u` |
+| All channels | 48 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/all.m3u` |
+| HD | 38 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/hd.m3u` |
+| SD / unknown | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -29,12 +29,12 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/movies.m3u` |
 | News | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/news.m3u` |
 | Music | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/music.m3u` |
-| Kids | 6 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/kids.m3u` |
+| Kids | 5 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/kids.m3u` |
 | Series | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/series.m3u` |
 | Entertainment | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/entertainment.m3u` |
 | Education | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/education.m3u` |
-| General | 9 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/general.m3u` |
-| Legislative | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/legislative.m3u` |
+| General | 8 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/general.m3u` |
+| Legislative | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/legislative.m3u` |
 | Lifestyle | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/lifestyle.m3u` |
 | Religious | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/religious.m3u` |
 
@@ -63,7 +63,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Foody | Foody.il | 1080p | 1 |
 | Good Life | GoodLife.il | 576p | 1 |
 | Hidabroot | Hidabroot.il | 1080p | 1 |
-| Hop! | Hop.il | 1080p | 1 |
 | HOT Drama | HOTDrama.il | 1080p | 1 |
 | HOT Zone | HOTZone.il | 1080p | 1 |
 | i24NEWS Hebrew | i24NEWSHebrew.il | 1080p | 1 |
@@ -72,8 +71,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Kabbalah for the People Israel | KabbalahforthePeopleIsrael.il | 504p | 1 |
 | Kan 11 | Kan11.il | 1080p | 1 |
 | Kan Educational | KanEducational.il | 720p | 1 |
-| Keshet 12 | Keshet12.il | 1080p | 1 |
-| Knesset Channel | KnessetChannel.il | 480p, 576p | 2 |
+| Knesset Channel | KnessetChannel.il | 576p | 1 |
 | Ma&#x27;an TV | MaanTV.ps | 720p | 1 |
 | Music IL | MusicIL.il | 720p | 1 |
 | Now 14 | Now14.il | 1080p | 1 |

@@ -124,29 +124,8 @@ https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8
 #EXTINF:-1 tvg-id="Record.br" tvg-name="Record" group-title="General" tvg-language="por" tvg-quality="576p",Record
 https://media.cdntvms.com.br/record_nacional_sat/index.m3u8
 
-#EXTINF:-1 tvg-id="RecordRS.br" tvg-name="Record RS" group-title="General" tvg-language="por" tvg-quality="720p",Record RS
-https://playpluspoa-lh.akamaihd.net/i/pp_poa@377864/index_720_av-p.m3u8
-
-#EXTINF:-1 tvg-id="RecordTVBelem.br" tvg-name="RecordTV Belem" group-title="General" tvg-language="por" tvg-quality="720p",RecordTV Belem
-https://playpluspa-lh.akamaihd.net/i/pp_pa@377468/index_720_av-p.m3u8
-
-#EXTINF:-1 tvg-id="RecordTVBrasilia.br" tvg-name="RecordTV Brasilia" group-title="General" tvg-language="por" tvg-quality="720p",RecordTV Brasilia
-https://playplusbsa-lh.akamaihd.net/i/pp_bsa@377860/index_720_av-p.m3u8
-
-#EXTINF:-1 tvg-id="RecordTVGoias.br" tvg-name="RecordTV Goias" group-title="General" tvg-language="por" tvg-quality="720p",RecordTV Goias
-https://playplusgoya-lh.akamaihd.net/i/pp_gna@377833/index_720_av-p.m3u8
-
 #EXTINF:-1 tvg-id="RecordTVInteriorSP.br" tvg-name="RecordTV Interior SP" group-title="General" tvg-language="por" tvg-quality="480i",RecordTV Interior SP
 http://200.77.176.130:8000/udp/224.0.0.4:49152
-
-#EXTINF:-1 tvg-id="RecordTVItapoan.br" tvg-name="RecordTV Itapoan" group-title="General" tvg-language="por" tvg-quality="720p",RecordTV Itapoan
-https://playplussdr-lh.akamaihd.net/i/pp_sdr@377858/index_720_av-b.m3u8
-
-#EXTINF:-1 tvg-id="RecordTVRio.br" tvg-name="RecordTV Rio" group-title="General" tvg-language="por" tvg-quality="720p",RecordTV Rio
-https://playplusrjo-lh.akamaihd.net/i/pp_rj@377859/index_720_av-p.m3u8
-
-#EXTINF:-1 tvg-id="RecordTVSaoPaulo.br" tvg-name="RecordTV Sao Paulo" group-title="General" tvg-language="por" tvg-quality="720p",RecordTV Sao Paulo
-https://playplusspo-lh.akamaihd.net/i/pp_sp@350176/index_720_av-p.m3u8
 
 #EXTINF:-1 tvg-id="RedeBrasil.br" tvg-name="Rede Brasil" group-title="General" tvg-language="por" tvg-quality="720p",Rede Brasil
 http://170.84.165.204/REDEBRASIL/index.m3u8

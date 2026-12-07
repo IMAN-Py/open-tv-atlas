@@ -8,6 +8,9 @@ http://200.59.191.177:8000/play/a0p7/index.m3u8
 #EXTINF:-1 tvg-id="GaliciaTVEuropa.es" tvg-name="Galicia TV Europa" group-title="General;Public" tvg-language="glg" tvg-quality="720p",Galicia TV Europa
 https://crtvg-europa.flumotion.cloud/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Telemino.es" tvg-name="Telemino" group-title="General" tvg-language="glg;spa" tvg-quality="1080p",Telemino
+https://laregionlive.flumotion.cloud/laregionlive/smil:channel1.smil/playlist.m3u8
+
 #EXTINF:-1 tvg-id="TVGMiraRadioGalega.es" tvg-name="TVG Mira Radio Galega" group-title="General" tvg-language="glg" tvg-quality="576i",TVG Mira Radio Galega
 https://crtvg-mirarg-schlive.flumotion.cloud/crtvglive/smil:channel1PRG.smil/playlist.m3u8
 

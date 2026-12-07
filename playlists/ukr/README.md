@@ -4,7 +4,7 @@
 
 Find free Ukrainian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**193 channels · 221 stream entries**
+**194 channels · 222 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/ukr/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 221 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/all.m3u` |
+| All channels | 222 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/all.m3u` |
 | HD | 129 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/hd.m3u` |
-| SD / unknown | 92 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/sd.m3u` |
+| SD / unknown | 93 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -37,7 +37,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Business | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/business.m3u` |
 | Culture | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/culture.m3u` |
 | Education | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/education.m3u` |
-| General | 59 | 68 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/general.m3u` |
+| General | 60 | 69 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/general.m3u` |
 | Legislative | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/legislative.m3u` |
 | Lifestyle | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/lifestyle.m3u` |
 | Outdoor | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/outdoor.m3u` |
@@ -72,6 +72,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Avtoradio Ukraine | AvtoradioUkraine.ua | 576i | 1 |
 | Balta TV | BaltaTV.ua | 768p | 1 |
 | BamBarBia.TV | BamBarBiaTV.ua | 720p | 1 |
+| Belsat TV | BelsatTV.pl | 576i | 1 |
 | Bigudi | Bigudi.ua | 576p | 1 |
 | Black | Black.ua | 1080p | 1 |
 | Black Sea TV | BlackSeaTV.ua | 576i | 1 |

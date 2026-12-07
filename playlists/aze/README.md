@@ -15,8 +15,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/aze/all.m3u
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
 | All channels | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/aze/all.m3u` |
-| HD | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/aze/hd.m3u` |
-| SD / unknown | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/aze/sd.m3u` |
+| HD | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/aze/hd.m3u` |
+| SD / unknown | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/aze/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -41,7 +41,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | ARB 24 | ARB24.az | 576i | 2 |
 | Ayaz TV | AyazTV.az | 576i | 3 |
 | Az Star TV | AzStarTV.ca | 1080p, 240p | 2 |
-| Az TV | AzTV.az | 576i | 3 |
+| Az TV | AzTV.az | 1080p, 576i | 3 |
 | Aznews TV | AznewsTV.se | 720p | 1 |
 | Baku.TV | BakuTV.az | 576i | 2 |
 | CBC Sport | CBCSport.az | 1080i | 1 |

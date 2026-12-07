@@ -146,6 +146,9 @@ https://9now-livestreams.akamaized.net/hls/live/2008312/go-syd/master.m3u8
 #EXTINF:-1 tvg-id="9Life.au" tvg-name="9Life" group-title="Lifestyle" tvg-language="eng" tvg-quality="720p",9Life
 https://9now-livestreams.akamaized.net/hls/live/2008313/life-syd/master.m3u8
 
+#EXTINF:-1 tvg-id="ANews.tr" tvg-name="A News" group-title="News" tvg-language="eng" tvg-quality="1080p",A News
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8
+
 #EXTINF:-1 tvg-id="AE.us" tvg-name="A&E" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",A&E
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36 Edge/12.246
 #EXTVLCOPT:http-referrer=https://tvnow.st
@@ -3118,6 +3121,9 @@ https://amg01201-amg01201c30-vizio-us-4216.playouts.now.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="DogWhisperer.us" tvg-name="Dog Whisperer" group-title="Series" tvg-language="eng" tvg-quality="1080p",Dog Whisperer
 https://pb-ffpxvjshv4rxx.akamaized.net/Dog_Whisperer_with_Cesar_Millan.m3u8
+
+#EXTINF:-1 tvg-id="DondeDieuTV.ng" tvg-name="Don de Dieu TV" group-title="General" tvg-language="eng" tvg-quality="1080p",Don de Dieu TV
+https://live.aloreisdigilab.com/master.m3u8
 
 #EXTINF:-1 tvg-id="DontTellTheBride.uk" tvg-name="Don't Tell The Bride" group-title="Series" tvg-language="eng" tvg-quality="1080p",Don't Tell The Bride
 https://amg00426-lds-amg00426c15-samsung-au-3684.playouts.now.amagi.tv/playlist.m3u8
@@ -6364,6 +6370,9 @@ http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8
 #EXTINF:-1 tvg-id="NickelodeonAsia.sg" tvg-name="Nickelodeon Asia" group-title="Kids" tvg-language="eng;ind" tvg-quality="720p",Nickelodeon Asia
 http://103.165.207.108:8000/play/a00v/index.m3u8
 
+#EXTINF:-1 tvg-id="NickelodeonAsia.sg" tvg-name="Nickelodeon Asia" group-title="Kids" tvg-language="eng" tvg-quality="1080i",Nickelodeon Asia
+http://217.131.2.164:9999/stream/test/nickth/master.m3u8
+
 #EXTINF:-1 tvg-id="Nickelodeonenespanol.us" tvg-name="Nickelodeon en espanol" group-title="Kids" tvg-language="eng" tvg-quality="720p",Nickelodeon en espanol
 https://jmp2.uk/plu-5d8d08395f39465da6fb3ec4.m3u8
 
@@ -7364,6 +7373,9 @@ https://amg01258-raycomsports-powernationnz-samsungnz-q92ks.amagi.tv/playlist.m3
 
 #EXTINF:-1 tvg-id="PowerNationTV.us" tvg-name="PowerNation TV" group-title="Auto" tvg-language="eng" tvg-quality="1080p",PowerNation TV
 https://d1g3ue0w0jg45k.cloudfront.net/POWERNATION.m3u8
+
+#EXTINF:-1 tvg-id="PPPTV.ke" tvg-name="PPP TV" group-title="Uncategorized" tvg-language="eng" tvg-quality="1080p",PPP TV
+https://video.pppfan.com/hls/master.m3u8
 
 #EXTINF:-1 tvg-id="PraiseTV.pk" tvg-name="Praise TV" group-title="Uncategorized" tvg-language="eng" tvg-quality="720p",Praise TV
 https://livecdn.live247stream.com/praise/tv/playlist.m3u8
@@ -8626,9 +8638,6 @@ http://tvsen7.aynascope.net/syfy/index.m3u8
 
 #EXTINF:-1 tvg-id="TPlusE.ca" tvg-name="T+E" group-title="Series" tvg-language="eng" tvg-quality="720p",T+E
 http://185.246.209.113/T+E/index.m3u8
-
-#EXTINF:-1 tvg-id="TaiwanPlusTV.tw" tvg-name="Taiwan Plus TV" group-title="Uncategorized" tvg-language="eng" tvg-quality="1080p",Taiwan Plus TV
-https://bcovlive-a.akamaihd.net/rce33d845cb9e42dfa302c7ac345f7858/ap-northeast-1/6282251407001/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TalentTV.lk" tvg-name="Talent TV" group-title="Sports" tvg-language="eng" tvg-quality="720p",Talent TV
 http://live.talenttv.lk:8080/hls/x8kd5n3tm8e8lsv/index.m3u8

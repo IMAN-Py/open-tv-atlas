@@ -198,6 +198,9 @@ http://102.129.186.182:81/dmax/index.m3u8
 #EXTINF:-1 tvg-id="DMAX.it" tvg-name="DMAX" group-title="Lifestyle" tvg-language="eng;ita" tvg-quality="1080p",DMAX
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DMAX/CMAF/index.m3u8
 
+#EXTINF:-1 tvg-id="DMAX.tr" tvg-name="DMAX" group-title="Lifestyle" tvg-language="tur" tvg-quality="1080p",DMAX
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/dmaxhd.m3u8
+
 #EXTINF:-1 tvg-id="Doctor.ru" tvg-name="Doctor" group-title="Education;Lifestyle" tvg-language="rus" tvg-quality="576p",Doctor
 http://178.134.1.158:8081/doktor/index.m3u8
 
@@ -356,6 +359,9 @@ http://tvsen7.aynascope.net/hgtv/index.m3u8
 https://freem3u.xyz/api/live/play.m3u8?vid=99
 
 #EXTINF:-1 tvg-id="HGTVLatinAmerica.us" tvg-name="HGTV Latin America" group-title="Lifestyle" tvg-language="spa" tvg-quality="1080p",HGTV Latin America
+http://38.250.174.39:8199/play/a02w/index.m3u8
+
+#EXTINF:-1 tvg-id="HGTVLatinAmerica.us" tvg-name="HGTV Latin America" group-title="Lifestyle" tvg-language="spa" tvg-quality="1080p",HGTV Latin America
 http://38.87.224.19:2220/play/a01p/index.m3u8
 
 #EXTINF:-1 tvg-id="HGTVLatinAmerica.us" tvg-name="HGTV Latin America" group-title="Lifestyle" tvg-language="spa" tvg-quality="1080p",HGTV Latin America
@@ -372,6 +378,9 @@ http://181.78.211.244:8005/play/a06w/index.m3u8
 
 #EXTINF:-1 tvg-id="HogarTV.co" tvg-name="Hogar TV" group-title="Lifestyle" tvg-language="spa" tvg-quality="1080p",Hogar TV
 http://190.61.47.54:8000/play/a01n/index.m3u8
+
+#EXTINF:-1 tvg-id="HTVCTravelandLife.vn" tvg-name="HTVC Travel and Life" group-title="Lifestyle;Travel" tvg-language="vie" tvg-quality="1080p",HTVC Travel and Life
+https://freem3u.xyz/api/live/play.m3u8?vid=133
 
 #EXTINF:-1 tvg-id="HTVCWomen.vn" tvg-name="HTVC Women" group-title="Lifestyle" tvg-language="vie" tvg-quality="720p",HTVC Women
 https://dethich.pw/htvcphunu/index.m3u8
@@ -654,6 +663,9 @@ http://stream.mcquack.net/168/index.m3u8
 
 #EXTINF:-1 tvg-id="TLCLatinAmerica.us" tvg-name="TLC Latin America" group-title="Lifestyle" tvg-language="spa" tvg-quality="1080p",TLC Latin America
 http://38.134.250.110:8000/play/a00n/index.m3u8
+
+#EXTINF:-1 tvg-id="TLCLatinAmerica.us" tvg-name="TLC Latin America" group-title="Lifestyle" tvg-language="spa" tvg-quality="1080p",TLC Latin America
+http://38.250.174.39:8199/play/a02r/index.m3u8
 
 #EXTINF:-1 tvg-id="TLCLatinAmerica.us" tvg-name="TLC Latin America" group-title="Lifestyle" tvg-language="por" tvg-quality="720p",TLC Latin America
 http://79.127.238.228:14433

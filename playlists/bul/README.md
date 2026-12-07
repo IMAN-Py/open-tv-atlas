@@ -4,7 +4,7 @@
 
 Find free Bulgarian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**94 channels · 112 stream entries**
+**94 channels · 113 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/bul/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 112 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/all.m3u` |
-| HD | 34 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/hd.m3u` |
+| All channels | 113 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/all.m3u` |
+| HD | 35 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/hd.m3u` |
 | SD / unknown | 78 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/sd.m3u` |
 
 <a id="categories"></a>
@@ -40,7 +40,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Comedy | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/comedy.m3u` |
 | Culture | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/culture.m3u` |
 | Family | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/family.m3u` |
-| General | 12 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/general.m3u` |
+| General | 12 | 18 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/general.m3u` |
 | Legislative | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/legislative.m3u` |
 | Lifestyle | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/lifestyle.m3u` |
 | Outdoor | 4 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/outdoor.m3u` |
@@ -63,7 +63,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | AXN CEE | AXNCEE.es | 576i | 1 |
 | AXN White | AXNWhite.us | 576i | 1 |
 | Bloomberg TV Bulgaria | BloombergTVBulgaria.bg | 576i | 1 |
-| BNT 1 | BNT1.bg | 1080p, 576i | 2 |
+| BNT 1 | BNT1.bg | 1080p, 576i, 720p | 3 |
 | BNT 2 | BNT2.bg | 1080p, 576i | 2 |
 | BNT 3 | BNT3.bg | 1080p, 576i | 2 |
 | BNT 4 | BNT4.bg | 1080p, 576i | 2 |

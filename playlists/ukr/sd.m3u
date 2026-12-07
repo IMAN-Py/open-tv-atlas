@@ -15,6 +15,9 @@ https://avers.pp.ua/hls/efir.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://138.201.201.47//playlist.php?id=avtoradio_fm
 
+#EXTINF:-1 tvg-id="BelsatTV.pl" tvg-name="Belsat TV" group-title="General" tvg-language="bel;rus;ukr" tvg-quality="576i",Belsat TV
+https://iptv.prosto.tv/ch171/index.m3u8
+
 #EXTINF:-1 tvg-id="Bigudi.ua" tvg-name="Bigudi" group-title="Uncategorized" tvg-language="ukr" tvg-quality="576p",Bigudi
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://stream.mcquack.net/340/index.m3u8

@@ -4,7 +4,7 @@
 
 Find free Turkish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**186 channels · 234 stream entries**
+**187 channels · 235 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 234 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u` |
-| HD | 202 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/hd.m3u` |
-| SD / unknown | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/sd.m3u` |
+| All channels | 235 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u` |
+| HD | 204 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/hd.m3u` |
+| SD / unknown | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -39,7 +39,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/culture.m3u` |
 | Education | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/education.m3u` |
 | General | 55 | 65 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/general.m3u` |
-| Lifestyle | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/lifestyle.m3u` |
+| Lifestyle | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/lifestyle.m3u` |
 | Outdoor | 2 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/outdoor.m3u` |
 | Relax | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/relax.m3u` |
 | Religious | 7 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/religious.m3u` |
@@ -95,6 +95,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Disney Jr. | DisneyJr.tr | 1080p | 1 |
 | Diyanet TV | DiyanetTV.tr | 1080p | 1 |
 | Diyar TV | DiyarTV.tr | 720p | 1 |
+| DMAX | DMAX.tr | 1080p | 1 |
 | Dost TV | DostTV.tr | 576p | 1 |
 | Dream Turk | DreamTurk.tr | 720p | 1 |
 | Edessa TV | EdessaTV.tr | 1080p | 1 |
@@ -182,7 +183,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | PowerTurk Taptaze | PowerTurkTaptaze.tr | 1080p | 1 |
 | PowerTurk TV | PowerTurkTV.tr | 1080p, 576i, 720p | 4 |
 | RTG TV | RTGTV.ru | 576p, 720p | 2 |
-| S Sport 2 | SSport2.tr | 576i | 1 |
 | Sat 7 Turk | Sat7Turk.cy | 1080p, 720p | 3 |
 | Science &amp; Vie TV | ScienceVieTV.fr | 720p | 1 |
 | Semerkand TV | SemerkandTV.tr | 1080p | 1 |
@@ -200,6 +200,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TGRT Belgesel | TGRTBelgesel.tr | 576p | 1 |
 | TGRT Haber | TGRTHaber.tr | 360p, 720p | 2 |
 | Tivi 6 | Tivi6.tr | 720p | 1 |
+| Tivibu Spor | TivibuSpor.tr | 1080p | 1 |
 | TJK TV | TJKTV.tr | 1080p | 1 |
 | TJK TV 2 | TJKTV2.tr | 1080p | 1 |
 | Ton TV | TonTV.tr | 720p | 1 |

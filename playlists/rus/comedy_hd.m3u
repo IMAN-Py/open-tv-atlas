@@ -2,6 +2,15 @@
 #EXTINF:-1 tvg-id="alphaCinema.ru" tvg-name="alpha Cinema" group-title="Comedy;Family;Movies" tvg-language="rus" tvg-quality="1080p",alpha Cinema
 https://live.15plusmg.ru/memfs/b389173a-df4e-4171-8904-e249893e71eb.m3u8
 
+#EXTINF:-1 tvg-id="ANTENNAActionComedy.ru" tvg-name="ANTENNA Action Comedy" group-title="Comedy" tvg-language="rus" tvg-quality="1080p",ANTENNA Action Comedy
+https://live.antenna-tv.com/komedii-boeviki/index.m3u8
+
+#EXTINF:-1 tvg-id="ANTENNAComedy.ru" tvg-name="ANTENNA Comedy" group-title="Comedy" tvg-language="rus" tvg-quality="1080p",ANTENNA Comedy
+https://live.antenna-tv.com/komedii/index.m3u8
+
+#EXTINF:-1 tvg-id="ANTENNAHorrorComedy.ru" tvg-name="ANTENNA Horror Comedy" group-title="Comedy" tvg-language="rus" tvg-quality="1080p",ANTENNA Horror Comedy
+https://live.antenna-tv.com/komedii-uzhasov/index.m3u8
+
 #EXTINF:-1 tvg-id="Komediynoe.ru" tvg-name="Komediynoe" group-title="Comedy" tvg-language="rus" tvg-quality="1080p",Komediynoe
 http://stream.mcquack.net/74/index.m3u8
 

@@ -4,7 +4,7 @@
 
 Find free French live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**469 channels · 623 stream entries**
+**470 channels · 623 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -15,8 +15,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
 | All channels | 623 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u` |
-| HD | 428 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/hd.m3u` |
-| SD / unknown | 195 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sd.m3u` |
+| HD | 427 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/hd.m3u` |
+| SD / unknown | 196 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -27,12 +27,12 @@ Each list combines this language with a source category. Counts are stream entri
 | --- | ---: | ---: | --- |
 | Sports | 13 | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sports.m3u` |
 | Movies | 26 | 30 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/movies.m3u` |
-| News | 55 | 86 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/news.m3u` |
+| News | 55 | 85 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/news.m3u` |
 | Music | 43 | 64 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/music.m3u` |
-| Kids | 23 | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/kids.m3u` |
+| Kids | 24 | 28 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/kids.m3u` |
 | Documentary | 11 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/documentary.m3u` |
 | Series | 24 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/series.m3u` |
-| Entertainment | 40 | 50 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/entertainment.m3u` |
+| Entertainment | 41 | 51 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/entertainment.m3u` |
 | Animation | 8 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/animation.m3u` |
 | Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/auto.m3u` |
 | Business | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/business.m3u` |
@@ -41,7 +41,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 16 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/culture.m3u` |
 | Education | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/education.m3u` |
 | Family | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/family.m3u` |
-| General | 110 | 133 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/general.m3u` |
+| General | 109 | 132 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/general.m3u` |
 | Interactive | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/interactive.m3u` |
 | Legislative | 4 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/legislative.m3u` |
 | Lifestyle | 11 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/lifestyle.m3u` |
@@ -57,6 +57,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 
 | Channel | Channel ID | Reported quality | Streams |
 | --- | --- | --- | ---: |
+| 13eme Rue | 13emeRue.fr | 1080p | 1 |
 | 20 Minutes TV | 20MinutesTV.fr | 1080p | 1 |
 | 2M Monde | 2MMonde.ma | 1080i, 1080p, 360p | 3 |
 | 3ABN French | 3ABNFrench.us | 720p | 1 |
@@ -186,6 +187,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Digital Channel | DigitalChannel.bj | 480p | 1 |
 | Digital Congo TV | DigitalCongoTV.cd | 576i | 1 |
 | Discovery Channel | DiscoveryChannel.fr | 576i | 1 |
+| Disney Channel | DisneyChannel.be | 576i | 1 |
 | Disney Channel | DisneyChannel.fr | 576i | 1 |
 | Disney Jr. | DisneyJr.fr | 1080p, 576p | 2 |
 | Dossiers FBI | DossiersFBI.us | 576i | 1 |
@@ -245,7 +247,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Helene et les garcons | Heleneetlesgarcons.us | 576i | 1 |
 | Histoire TV | HistoireTV.fr | 720p | 1 |
 | HMI PROMZ NEWS | HMIPROMZNEWS.us | 720p | 1 |
-| i24NEWS French | i24NEWSFrench.il | 1080p, 720p | 2 |
+| i24NEWS French | i24NEWSFrench.il | 1080p | 1 |
 | IBM Soul TV | IBMSoulTV.gn | 1080p | 1 |
 | Ici Radio-Canada Tele | IciRadioCanadaTele.ca | 1080p, 480i | 12 |
 | Ici RDI | IciRDI.ca | 720p | 1 |
@@ -462,7 +464,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TMA | TMA.gp | 1080p | 1 |
 | TMC | TMC.fr | 1080p | 2 |
 | TNH | TNH.ht | 720p | 1 |
-| TNTV | TNTV.pf | 720p | 1 |
 | Tout le monde deteste Chris | ToutlemondedetesteChris.de | 720p | 1 |
 | Toute l&#x27;Histoire | ToutelHistoire.fr | 720p | 1 |
 | TR24 Television | TR24Television.cm | 720p | 1 |

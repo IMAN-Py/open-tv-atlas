@@ -155,6 +155,9 @@ http://88.212.15.50/live/test_trojka_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="AHaber.tr" tvg-name="A Haber" group-title="News" tvg-language="tur" tvg-quality="1080p",A Haber
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
 
+#EXTINF:-1 tvg-id="ANews.tr" tvg-name="A News" group-title="News" tvg-language="eng" tvg-quality="1080p",A News
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8
+
 #EXTINF:-1 tvg-id="APara.tr" tvg-name="A Para" group-title="News" tvg-language="tur" tvg-quality="1080p",A Para
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8
 
@@ -1410,6 +1413,9 @@ https://stmv5.samcast.com.br/claudio8701/claudio8701/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalN.pe" tvg-name="Canal N" group-title="News" tvg-language="spa" tvg-quality="576p",Canal N
 http://190.108.91.206:9050/play/a0bd/index.m3u8
 
+#EXTINF:-1 tvg-id="CanalN.pe" tvg-name="Canal N" group-title="News" tvg-language="spa" tvg-quality="1080p",Canal N
+http://38.250.174.39:8199/play/a03o/index.m3u8
+
 #EXTINF:-1 tvg-id="CanalPyC.co" tvg-name="Canal PyC" group-title="News" tvg-language="spa" tvg-quality="720p",Canal PyC
 https://live20.bozztv.com/akamaissh101/ssh101/pyctelevision/playlist.m3u8
 
@@ -2374,6 +2380,9 @@ http://187.102.210.46/EXITOSA/index.m3u8
 #EXTINF:-1 tvg-id="ExitosaTV.pe" tvg-name="Exitosa TV" group-title="News" tvg-language="spa" tvg-quality="1080p",Exitosa TV
 http://190.93.224.42/EXITOSA/index.m3u8
 
+#EXTINF:-1 tvg-id="ExitosaTV.pe" tvg-name="Exitosa TV" group-title="News" tvg-language="spa" tvg-quality="1080p",Exitosa TV
+http://38.250.174.39:8199/play/a03p/index.m3u8
+
 #EXTINF:-1 tvg-id="ExitosaTV.pe" tvg-name="Exitosa TV" group-title="News" tvg-language="spa" tvg-quality="720p",Exitosa TV
 https://luna-4-video.mediaserver.digital/exitosatv_233b-4b49-a726-5a451262/index.m3u8
 
@@ -2902,9 +2911,6 @@ https://hlspackager.akamaized.net/live/DB/i24_ENGLISH/HLS/i24_ENGLISH.m3u8
 
 #EXTINF:-1 tvg-id="i24NEWSEnglishWorld.il" tvg-name="i24NEWS English World" group-title="News" tvg-language="eng" tvg-quality="1080p",i24NEWS English World
 https://i24newsenglish-cdn.encoders.immergo.tv/master.m3u8
-
-#EXTINF:-1 tvg-id="i24NEWSFrench.il" tvg-name="i24NEWS French" group-title="News" tvg-language="fra" tvg-quality="720p",i24NEWS French
-https://bcovlive-a.akamaihd.net/41814196d97e433fb401c5e632d985e9/eu-central-1/5377161796001/playlist.m3u8
 
 #EXTINF:-1 tvg-id="i24NEWSFrench.il" tvg-name="i24NEWS French" group-title="News" tvg-language="fra" tvg-quality="1080p",i24NEWS French
 https://i24newsfrench-cdn.encoders.immergo.tv/master.m3u8
@@ -4600,6 +4606,9 @@ http://181.78.12.119:16123/play/ch80/index.m3u8
 #EXTINF:-1 tvg-id="NTN24.co" tvg-name="NTN24" group-title="News" tvg-language="spa" tvg-quality="576p",NTN24
 http://181.78.8.199:8000/play/a0a6/index.m3u8
 
+#EXTINF:-1 tvg-id="NTN24.co" tvg-name="NTN24" group-title="News" tvg-language="spa" tvg-quality="576p",NTN24
+http://186.33.57.100:8000/play/a227/index.m3u8
+
 #EXTINF:-1 tvg-id="NTN24.co" tvg-name="NTN24" group-title="News" tvg-language="spa" tvg-quality="1080p",NTN24
 https://stream1.bitred.cl/ntn24/index.m3u8
 
@@ -5105,9 +5114,6 @@ http://186.219.52.187/record_news/index.m3u8
 http://45.177.114.115/RECORD_NEWS/index.m3u8
 
 #EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News" group-title="News" tvg-language="por" tvg-quality="720p",Record News
-https://playplusnews-lh.akamaihd.net/i/pp_nws@377849/master.m3u8
-
-#EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News" group-title="News" tvg-language="por" tvg-quality="720p",Record News
 https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8
 
 #EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News" group-title="News" tvg-language="por" tvg-quality="480i",Record News
@@ -5350,6 +5356,9 @@ https://rtsinfo-d.akamaized.net/out/v1/2b7ae2e1ba3f43c6aba15bced153baf5/index.m3
 
 #EXTINF:-1 tvg-id="RTSH24.al" tvg-name="RTSH 24" group-title="News" tvg-language="sqi" tvg-quality="1080p",RTSH 24
 http://178.33.11.6:8696/live/rtsh24/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RTU.ec" tvg-name="RTU" group-title="News" tvg-language="spa" tvg-quality="1080p",RTU
+http://186.33.57.100:8000/play/a22c/index.m3u8
 
 #EXTINF:-1 tvg-id="RTU.ec" tvg-name="RTU" group-title="News" tvg-language="spa" tvg-quality="1080p",RTU
 http://45.224.97.181:9999/RTU/index.m3u8
@@ -6205,6 +6214,9 @@ https://edge1.socialsmart.tv/turkhaber/bant1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Turno.cl" tvg-name="Turno" group-title="News" tvg-language="spa" tvg-quality="720p",Turno
 https://redirector.dps.live/hls/turno/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TV2News.dk" tvg-name="TV 2 News" group-title="News" tvg-language="dan" tvg-quality="576i",TV 2 News
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=937818566
 
 #EXTINF:-1 tvg-id="TVAFolha.br" tvg-name="TV A Folha" group-title="News" tvg-language="por" tvg-quality="720p",TV A Folha
 https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8

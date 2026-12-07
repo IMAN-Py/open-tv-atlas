@@ -4,7 +4,7 @@
 
 Find free Russian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**596 channels · 1443 stream entries**
+**627 channels · 1475 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 1443 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u` |
-| HD | 597 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/hd.m3u` |
-| SD / unknown | 846 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/sd.m3u` |
+| All channels | 1475 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u` |
+| HD | 628 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/hd.m3u` |
+| SD / unknown | 847 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -26,23 +26,23 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 30 | 63 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/sports.m3u` |
-| Movies | 93 | 181 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/movies.m3u` |
+| Movies | 112 | 200 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/movies.m3u` |
 | News | 32 | 152 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/news.m3u` |
 | Music | 47 | 94 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/music.m3u` |
-| Kids | 36 | 90 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/kids.m3u` |
+| Kids | 37 | 91 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/kids.m3u` |
 | Documentary | 22 | 46 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/documentary.m3u` |
 | Series | 29 | 45 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/series.m3u` |
 | Entertainment | 37 | 97 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/entertainment.m3u` |
-| Animation | 5 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/animation.m3u` |
+| Animation | 7 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/animation.m3u` |
 | Auto | 4 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/auto.m3u` |
 | Business | 4 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/business.m3u` |
-| Classic | 8 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/classic.m3u` |
-| Comedy | 11 | 18 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/comedy.m3u` |
+| Classic | 12 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/classic.m3u` |
+| Comedy | 14 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/comedy.m3u` |
 | Cooking | 5 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/cooking.m3u` |
 | Culture | 8 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/culture.m3u` |
 | Education | 4 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/education.m3u` |
-| Family | 9 | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/family.m3u` |
-| General | 117 | 374 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/general.m3u` |
+| Family | 10 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/family.m3u` |
+| General | 118 | 376 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/general.m3u` |
 | Legislative | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/legislative.m3u` |
 | Lifestyle | 11 | 22 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/lifestyle.m3u` |
 | Outdoor | 13 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/outdoor.m3u` |
@@ -90,6 +90,36 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Angel TV | AngelTV.in | 720p | 1 |
 | Ani | Ani.ru | 576p | 5 |
 | Animal Planet | AnimalPlanet.ru | 1080p, 576p | 2 |
+| ANTENNA 2000s Movies | ANTENNA2000sMovies.ru | 1080p | 1 |
+| ANTENNA 70s Movies | ANTENNA70sMovies.ru | 1080p | 1 |
+| ANTENNA 80s Movies | ANTENNA80sMovies.ru | 1080p | 1 |
+| ANTENNA Action Comedy | ANTENNAActionComedy.ru | 1080p | 1 |
+| ANTENNA Adventure | ANTENNAAdventure.ru | 1080p | 1 |
+| ANTENNA Amoral | ANTENNAAmoral.ru | 1080p | 1 |
+| ANTENNA Anime | ANTENNAAnime.ru | 1080p | 1 |
+| ANTENNA Cartoons | ANTENNACartoons.ru | 1080p | 1 |
+| ANTENNA China &amp; Hong Kong | ANTENNAChinaHongKong.ru | 1080p | 1 |
+| ANTENNA Comedy | ANTENNAComedy.ru | 1080p | 1 |
+| ANTENNA Crime | ANTENNACrime.ru | 1080p | 1 |
+| ANTENNA Detective | ANTENNADetective.ru | 1080p | 1 |
+| ANTENNA Disaster Movies | ANTENNADisasterMovies.ru | 1080p | 1 |
+| ANTENNA Epics &amp; Legends | ANTENNAEpicsLegends.ru | 1080p | 1 |
+| ANTENNA Family | ANTENNAFamily.ru | 1080p | 1 |
+| ANTENNA Fantasy | ANTENNAFantasy.ru | 1080p | 1 |
+| ANTENNA German Cinema | ANTENNAGermanCinema.ru | 1080p | 1 |
+| ANTENNA History Movies | ANTENNAHistoryMovies.ru | 1080p | 1 |
+| ANTENNA Hollywood Classics | ANTENNAHollywoodClassics.ru | 1080p | 1 |
+| ANTENNA Horror | ANTENNAHorror.ru | 1080p | 1 |
+| ANTENNA Horror Comedy | ANTENNAHorrorComedy.ru | 1080p | 1 |
+| ANTENNA Kids | ANTENNAKids.ru | 1080p | 1 |
+| ANTENNA Korean Cinema | ANTENNAKoreanCinema.ru | 1080p | 1 |
+| ANTENNA Mafia &amp; Gangsters | ANTENNAMafiaGangsters.ru | 1080p | 1 |
+| ANTENNA Martial Arts | ANTENNAMartialArts.ru | 1080p | 1 |
+| ANTENNA Monsters &amp; Zombies | ANTENNAMonstersZombies.ru | 1080p | 1 |
+| ANTENNA New Releases | ANTENNANewReleases.ru | 1080p | 1 |
+| ANTENNA Noir | ANTENNANoir.ru | 1080p | 1 |
+| ANTENNA War | ANTENNAWar.ru | 1080p | 1 |
+| ANTENNA Westerns | ANTENNAWesterns.ru | 1080p | 1 |
 | Apsua TV | ApsuaTV.ge | 1080p | 1 |
 | Aqlvoy | Aqlvoy.uz | 1080p | 1 |
 | Aris 24 | Aris24.ru | 720p | 1 |
@@ -117,6 +147,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Belarus-4 | Belarus4.by | 1080p | 2 |
 | Belarus-5 | Belarus5.by | 1080p, 576p | 6 |
 | Belgorod 24 | Belgorod24.ru | 1080p | 1 |
+| Belsat TV | BelsatTV.pl | 576i | 1 |
 | Big Asia | BigAsia.ru | 720p | 2 |
 | Big Planet | BigPlanet.ru | 576p | 1 |
 | Bilim Ilim | BilimIlim.kg | 480p | 1 |
@@ -155,7 +186,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Channel 8 International | Channel8International.ru | 576p | 1 |
 | Channel 8 Novosibirsk | Channel8Novosibirsk.ru | 480i | 1 |
 | Channel 9 | Channel9.il | 1080p | 1 |
-| Channel One | ChannelOne.ru | 1080p, 450p, 480p, 576p, 720p | 11 |
+| Channel One | ChannelOne.ru | 1080p, 450p, 480p, 576p, 720p | 12 |
 | Channel One CIS | ChannelOneCIS.ru | 576p | 1 |
 | Channel One Eurasia | ChannelOneEurasia.kz | 576p | 1 |
 | Channel-16 | Channel16.ru | 406p | 1 |

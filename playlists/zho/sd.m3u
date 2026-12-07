@@ -124,8 +124,14 @@ https://restream.pdtvhd.com/memfs/0b1b95c9-3543-4af9-9fdb-cf45f1602f17.m3u8
 #EXTINF:-1 tvg-id="EBCForeignMovie.tw" tvg-name="EBC Foreign Movie" group-title="Movies" tvg-language="zho" tvg-quality="480i",EBC Foreign Movie
 http://111.59.139.85:11888/tsfile/live/1217_1.m3u8?key=txiptv
 
+#EXTINF:-1 tvg-id="FujianChildrensChannel.cn" tvg-name="Fujian Children's Channel" group-title="Kids" tvg-language="zho" tvg-quality="576i",Fujian Children's Channel
+http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
+
 #EXTINF:-1 tvg-id="FujianComprehensiveChannel.cn" tvg-name="Fujian Comprehensive Channel" group-title="General" tvg-language="zho" tvg-quality="576i",Fujian Comprehensive Channel
 http://120.39.52.202:5140/福建综合
+
+#EXTINF:-1 tvg-id="FujianStraitsTV.cn" tvg-name="Fujian Straits TV" group-title="Uncategorized" tvg-language="zho" tvg-quality="576i",Fujian Straits TV
+http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
 
 #EXTINF:-1 tvg-id="GodStandsKidsClubTV.pk" tvg-name="God Stands Kids Club TV" group-title="Kids;Religious" tvg-language="zho" tvg-quality="480i",God Stands Kids Club TV
 https://online.godstands.tv:5443/WebRTCApp/streams/KidsChinese.m3u8
@@ -417,9 +423,6 @@ http://video10.qtv.com.cn/drm/qtv6at/manifest.m3u8
 #EXTINF:-1 tvg-id="RTHKTV31.hk" tvg-name="RTHK TV 31" group-title="Uncategorized" tvg-language="zho" tvg-quality="360p",RTHK TV 31
 https://rthklive1-lh.akamaihd.net/i/rthk31_1@167495/master.m3u8
 
-#EXTINF:-1 tvg-id="RTHKTV32.hk" tvg-name="RTHK TV 32" group-title="Uncategorized" tvg-language="eng;zho" tvg-quality="360p",RTHK TV 32
-https://rthklive2-lh.akamaihd.net/i/rthk32_1@168450/master.m3u8
-
 #EXTINF:-1 tvg-id="ShandongTV.cn" tvg-name="Shandong TV" group-title="Uncategorized" tvg-language="zho" tvg-quality="576p",Shandong TV
 http://183.207.248.71/gitv/live1/SDWS/SDWS
 
@@ -488,6 +491,9 @@ http://stream2.xiancity.cn/xatv3/playlist.m3u8
 
 #EXTINF:-1 tvg-id="XianSilkRoadChannel.cn" tvg-name="Xi'an Silk Road Channel" group-title="Uncategorized" tvg-language="zho" tvg-quality="404p",Xi'an Silk Road Channel
 http://stream2.xiancity.cn/xatv5/playlist.m3u8
+
+#EXTINF:-1 tvg-id="XiamenStarTVChina.cn" tvg-name="Xiamen Star TV China" group-title="Uncategorized" tvg-language="zho" tvg-quality="576i",Xiamen Star TV China
+http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8
 
 #EXTINF:-1 tvg-id="XinjiangTV1.cn" tvg-name="Xinjiang TV 1" group-title="Uncategorized" tvg-language="zho" tvg-quality="576i",Xinjiang TV 1
 https://klmysjtzb.rcsxzx.com/hls/klmy2.m3u8

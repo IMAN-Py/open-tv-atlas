@@ -8,6 +8,9 @@ https://mgv-awapa.akamaized.net/hls/live/2104282/MGV_CHANNEL15/master.m3u8
 #EXTINF:-1 tvg-id="AyMSports.mx" tvg-name="AyM Sports" group-title="Sports" tvg-language="spa" tvg-quality="1080p",AyM Sports
 http://168.196.127.137:6001/play/a06v/index.m3u8
 
+#EXTINF:-1 tvg-id="AztecaDeportesNetwork.mx" tvg-name="Azteca Deportes Network" group-title="Sports" tvg-language="spa" tvg-quality="576p",Azteca Deportes Network
+http://186.33.57.100:8000/play/a1x4/index.m3u8
+
 #EXTINF:-1 tvg-id="AztecaDeportesNetwork.mx" tvg-name="Azteca Deportes Network" group-title="Sports" tvg-language="spa" tvg-quality="720p",Azteca Deportes Network
 http://38.194.226.190:8000/play/a02r/index.m3u8
 
@@ -54,6 +57,9 @@ https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
 #EXTINF:-1 tvg-id="ColimdoTV.do" tvg-name="Colimdo TV" group-title="Sports" tvg-language="spa" tvg-quality="720p",Colimdo TV
 https://cnn.livestreaminggroup.info:3132/live/colimdotvlive.m3u8
 
+#EXTINF:-1 tvg-id="ColimdoTV.do" tvg-name="Colimdo TV" group-title="Sports" tvg-language="spa" tvg-quality="1080p",Colimdo TV
+https://edge.livestreaminggroup.info/colimdotvlive/index.m3u8
+
 #EXTINF:-1 tvg-id="CRTV.cl" tvg-name="CRTV" group-title="Sports" tvg-language="spa" tvg-quality="720p",CRTV
 https://stmv2.voxtvhd.com.br/crtvchile/crtvchile/playlist.m3u8
 
@@ -84,6 +90,9 @@ http://186.33.57.100:8000/play/a2o3/index.m3u8
 #EXTINF:-1 tvg-id="DTPlay.bo" tvg-name="DT Play" group-title="Sports" tvg-language="spa" tvg-quality="720p",DT Play
 https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8
 
+#EXTINF:-1 tvg-id="ElCanaldelFutbol.ec" tvg-name="El Canal del Futbol" group-title="Sports" tvg-language="spa" tvg-quality="576p",El Canal del Futbol
+http://186.33.57.100:8000/play/a2bk/index.m3u8
+
 #EXTINF:-1 tvg-id="EntelGolPlus.bo" tvg-name="Entel Gol+" group-title="Sports" tvg-language="spa" tvg-quality="1080p",Entel Gol+
 http://186.33.57.100:8000/play/a2il/index.m3u8
 
@@ -98,12 +107,18 @@ http://38.211.118.56:50002/play/a0fa/index.m3u8
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn2-mux/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ESPN3LatinAmerica.us" tvg-name="ESPN 3 Latin America" group-title="Sports" tvg-language="spa" tvg-quality="1080p",ESPN 3 Latin America
+http://38.250.174.39:8199/play/a01l/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPN3LatinAmerica.us" tvg-name="ESPN 3 Latin America" group-title="Sports" tvg-language="spa" tvg-quality="1080p",ESPN 3 Latin America
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 https://360tv-live1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3.m3u8
 
 #EXTINF:-1 tvg-id="ESPN3LatinAmerica.us" tvg-name="ESPN 3 Latin America" group-title="Sports" tvg-language="spa" tvg-quality="576i",ESPN 3 Latin America
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn3-mux/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ESPN4LatinAmerica.us" tvg-name="ESPN 4 Latin America" group-title="Sports" tvg-language="spa" tvg-quality="1080p",ESPN 4 Latin America
+http://38.250.174.39:8199/play/a03i/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPN4LatinAmerica.us" tvg-name="ESPN 4 Latin America" group-title="Sports" tvg-language="spa" tvg-quality="1080p",ESPN 4 Latin America
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
@@ -119,6 +134,9 @@ https://360tv-live1.boldmss.com/ESPN_5/ESPN_5.isml/ESPN_5.m3u8
 #EXTINF:-1 tvg-id="ESPN5LatinAmerica.us" tvg-name="ESPN 5 Latin America" group-title="Sports" tvg-language="spa" tvg-quality="720p",ESPN 5 Latin America
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn5-mux/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ESPN6LatinAmerica.us" tvg-name="ESPN 6 Latin America" group-title="Sports" tvg-language="spa" tvg-quality="1080p",ESPN 6 Latin America
+http://38.250.174.39:8199/play/a01a/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPN6LatinAmerica.us" tvg-name="ESPN 6 Latin America" group-title="Sports" tvg-language="spa" tvg-quality="1080p",ESPN 6 Latin America
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
@@ -212,6 +230,9 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8
 #EXTINF:-1 tvg-id="FTV.bo" tvg-name="FTV" group-title="Sports" tvg-language="spa" tvg-quality="720p",FTV
 https://master.tucableip.com/ftvhd/index.m3u8
 
+#EXTINF:-1 tvg-id="FUTV.cr" tvg-name="FUTV" group-title="Sports" tvg-language="spa" tvg-quality="720p",FUTV
+http://186.33.57.100:8000/play/a179/index.m3u8
+
 #EXTINF:-1 tvg-id="FUTV.cr" tvg-name="FUTV" group-title="Sports" tvg-language="spa" tvg-quality="1080p",FUTV
 http://45.228.234.9:8000/play/a06o/index.m3u8
 
@@ -234,7 +255,13 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=3010
 https://thm-it-roku.otteravision.com/thm/it/it.m3u8
 
 #EXTINF:-1 tvg-id="L1.pe" tvg-name="L1" group-title="Sports" tvg-language="spa" tvg-quality="1080p",L1
+http://186.33.57.100:8000/play/a2hh/index.m3u8
+
+#EXTINF:-1 tvg-id="L1.pe" tvg-name="L1" group-title="Sports" tvg-language="spa" tvg-quality="1080p",L1
 http://45.4.1.201:8000/play/a1ai/index.m3u8
+
+#EXTINF:-1 tvg-id="L1Max.pe" tvg-name="L1 Max" group-title="Sports" tvg-language="spa" tvg-quality="1080p",L1 Max
+http://186.33.57.100:8000/play/a2lc/index.m3u8
 
 #EXTINF:-1 tvg-id="L1Max.pe" tvg-name="L1 Max" group-title="Sports" tvg-language="spa" tvg-quality="1080p",L1 Max
 http://190.93.224.42/LIGA-1-MAX/index.m3u8
@@ -247,6 +274,9 @@ http://181.78.8.199:8000/play/a0fr/index.m3u8
 
 #EXTINF:-1 tvg-id="MonterricoTV.pe" tvg-name="Monterrico TV" group-title="Sports" tvg-language="spa" tvg-quality="480i",Monterrico TV
 https://h.jcp.live.opencaster.com/play_src/index.m3u8
+
+#EXTINF:-1 tvg-id="MovistarDeportes.pe" tvg-name="Movistar Deportes" group-title="Sports" tvg-language="spa" tvg-quality="1080p",Movistar Deportes
+http://186.33.57.100:8000/play/a2m7/index.m3u8
 
 #EXTINF:-1 tvg-id="MovistarDeportes.pe" tvg-name="Movistar Deportes" group-title="Sports" tvg-language="spa" tvg-quality="1080p",Movistar Deportes
 http://195.178.110.110/movistar/index.m3u8
@@ -309,6 +339,9 @@ https://live-evg8.tv360.bitel.com.pe/bitel/studiotvhuanta/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Teledeporte.es" tvg-name="Teledeporte" group-title="Sports" tvg-language="spa" tvg-quality="720p",Teledeporte
 https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8
+
+#EXTINF:-1 tvg-id="TigoSports.bo" tvg-name="Tigo Sports" group-title="Sports" tvg-language="spa" tvg-quality="1080p",Tigo Sports
+http://186.33.57.100:8000/play/a1az/index.m3u8
 
 #EXTINF:-1 tvg-id="TigoSports.bo" tvg-name="Tigo Sports" group-title="Sports" tvg-language="spa" tvg-quality="1080p",Tigo Sports
 http://186.33.57.100:8000/play/a1vl/index.m3u8

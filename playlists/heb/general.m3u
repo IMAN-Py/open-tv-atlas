@@ -17,10 +17,6 @@ http://stream.mcquack.net/379/index.m3u8
 #EXTINF:-1 tvg-id="Kan11.il" tvg-name="Kan 11" group-title="General" tvg-language="heb" tvg-quality="1080p",Kan 11
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Keshet12.il" tvg-name="Keshet 12" group-title="General" tvg-language="heb" tvg-quality="1080p",Keshet 12
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/294/index.m3u8
-
 #EXTINF:-1 tvg-id="Now14.il" tvg-name="Now 14" group-title="General" tvg-language="heb" tvg-quality="1080p",Now 14
 https://r.il.cdn-redge.media/livehls/oil/ch14/live/ch14/live.livx/playlist.m3u8
 

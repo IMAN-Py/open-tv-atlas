@@ -1,4 +1,16 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="ANTENNA70sMovies.ru" tvg-name="ANTENNA 70s Movies" group-title="Classic" tvg-language="rus" tvg-quality="1080p",ANTENNA 70s Movies
+https://live.antenna-tv.com/70s/index.m3u8
+
+#EXTINF:-1 tvg-id="ANTENNA80sMovies.ru" tvg-name="ANTENNA 80s Movies" group-title="Classic" tvg-language="rus" tvg-quality="1080p",ANTENNA 80s Movies
+https://live.antenna-tv.com/80s/index.m3u8
+
+#EXTINF:-1 tvg-id="ANTENNAHollywoodClassics.ru" tvg-name="ANTENNA Hollywood Classics" group-title="Classic" tvg-language="rus" tvg-quality="1080p",ANTENNA Hollywood Classics
+https://live.antenna-tv.com/gollivud-klassika/index.m3u8
+
+#EXTINF:-1 tvg-id="ANTENNANoir.ru" tvg-name="ANTENNA Noir" group-title="Classic" tvg-language="rus" tvg-quality="1080p",ANTENNA Noir
+https://live.antenna-tv.com/noir/index.m3u8
+
 #EXTINF:-1 tvg-id="BRIDGEClassic.ru" tvg-name="BRIDGE Classic" group-title="Classic;Music" tvg-language="rus" tvg-quality="576p",BRIDGE Classic
 http://31.148.48.15/Bridge_TV_Classic/index.m3u8
 

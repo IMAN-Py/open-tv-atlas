@@ -4,7 +4,7 @@
 
 Browse live legislative channels from the iptv-org collection. Use the worldwide M3U playlist or choose a language below. English appears first, followed by Farsi, then the other available languages.
 
-**177 channels · 206 stream entries**
+**177 channels · 205 stream entries**
 
 ## All languages
 
@@ -34,7 +34,7 @@ https://iman-py.github.io/open-tv-atlas/categories/legislative.m3u
 | [French](../playlists/fra/README.md) | 4 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/legislative.m3u` |
 | [German](../playlists/deu/README.md) | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/legislative.m3u` |
 | [Greek](../playlists/ell/README.md) | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/legislative.m3u` |
-| [Hebrew](../playlists/heb/README.md) | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/legislative.m3u` |
+| [Hebrew](../playlists/heb/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/legislative.m3u` |
 | [Hindi](../playlists/hin/README.md) | 2 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/legislative.m3u` |
 | [Hungarian](../playlists/hun/README.md) | 4 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/legislative.m3u` |
 | [Indonesian](../playlists/ind/README.md) | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/legislative.m3u` |

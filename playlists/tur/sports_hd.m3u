@@ -14,6 +14,9 @@ http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="HTSporTV.tr" tvg-name="HTSpor TV" group-title="Sports" tvg-language="tur" tvg-quality="1080p",HTSpor TV
 https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
 
+#EXTINF:-1 tvg-id="TivibuSpor.tr" tvg-name="Tivibu Spor" group-title="Sports" tvg-language="tur" tvg-quality="1080p",Tivibu Spor
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8
+
 #EXTINF:-1 tvg-id="TJKTV.tr" tvg-name="TJK TV" group-title="Sports" tvg-language="tur" tvg-quality="1080p",TJK TV
 https://tjktv-live.tjk.org/tjktv.m3u8
 

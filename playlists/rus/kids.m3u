@@ -14,6 +14,9 @@ http://s7.merlive.am/Ani/index.m3u8
 #EXTINF:-1 tvg-id="Ani.ru" tvg-name="Ani" group-title="Kids" tvg-language="rus" tvg-quality="576p",Ani
 http://stream.mcquack.net/306/index.m3u8
 
+#EXTINF:-1 tvg-id="ANTENNAKids.ru" tvg-name="ANTENNA Kids" group-title="Kids" tvg-language="rus" tvg-quality="1080p",ANTENNA Kids
+https://live.antenna-tv.com/detskoe/index.m3u8
+
 #EXTINF:-1 tvg-id="Aqlvoy.uz" tvg-name="Aqlvoy" group-title="Kids" tvg-language="eng;rus;uzb" tvg-quality="1080p",Aqlvoy
 https://stream8.cinerama.uz/1205/tracks-v1a1/mono.m3u8
 

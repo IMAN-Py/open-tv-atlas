@@ -2,6 +2,18 @@
 #EXTINF:-1 tvg-id="3CatPlatsbruts.es" tvg-name="3Cat Plats bruts" group-title="Classic;Comedy;Public;Series" tvg-language="cat" tvg-quality="1080p",3Cat Plats bruts
 https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8
 
+#EXTINF:-1 tvg-id="ANTENNA70sMovies.ru" tvg-name="ANTENNA 70s Movies" group-title="Classic" tvg-language="rus" tvg-quality="1080p",ANTENNA 70s Movies
+https://live.antenna-tv.com/70s/index.m3u8
+
+#EXTINF:-1 tvg-id="ANTENNA80sMovies.ru" tvg-name="ANTENNA 80s Movies" group-title="Classic" tvg-language="rus" tvg-quality="1080p",ANTENNA 80s Movies
+https://live.antenna-tv.com/80s/index.m3u8
+
+#EXTINF:-1 tvg-id="ANTENNAHollywoodClassics.ru" tvg-name="ANTENNA Hollywood Classics" group-title="Classic" tvg-language="rus" tvg-quality="1080p",ANTENNA Hollywood Classics
+https://live.antenna-tv.com/gollivud-klassika/index.m3u8
+
+#EXTINF:-1 tvg-id="ANTENNANoir.ru" tvg-name="ANTENNA Noir" group-title="Classic" tvg-language="rus" tvg-quality="1080p",ANTENNA Noir
+https://live.antenna-tv.com/noir/index.m3u8
+
 #EXTINF:-1 tvg-id="ARTFLIXMovieClassics.us" tvg-name="ARTFLIX Movie Classics" group-title="Classic;Movies" tvg-language="eng" tvg-quality="720p",ARTFLIX Movie Classics
 https://amogonetworx-artflix-1-nl.samsung.wurl.tv/playlist.m3u8
 

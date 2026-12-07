@@ -11,6 +11,9 @@ https://3awlive.akamaized.net/hls/live/2032295/3AW/index.m3u8
 #EXTINF:-1 tvg-id="6PR.au" tvg-name="6PR" group-title="News" tvg-language="eng" tvg-quality="1080p",6PR
 https://6prlive.akamaized.net/hls/live/2033806/6PR/index.m3u8
 
+#EXTINF:-1 tvg-id="ANews.tr" tvg-name="A News" group-title="News" tvg-language="eng" tvg-quality="1080p",A News
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8
+
 #EXTINF:-1 tvg-id="AbanteTV.ph" tvg-name="Abante TV" group-title="News" tvg-language="eng" tvg-quality="1080p",Abante TV
 https://amg19223-amg19223c12-amgplt0352.playout.now3.amagi.tv/playlist/amg19223-amg19223c12-amgplt0352/playlist.m3u8
 

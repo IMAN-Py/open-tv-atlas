@@ -4,7 +4,7 @@
 
 Find free Chinese live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**219 channels · 377 stream entries**
+**222 channels · 379 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/zho/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 377 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/all.m3u` |
+| All channels | 379 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/all.m3u` |
 | HD | 197 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/hd.m3u` |
-| SD / unknown | 180 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/sd.m3u` |
+| SD / unknown | 182 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -29,7 +29,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 14 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/movies.m3u` |
 | News | 28 | 41 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/news.m3u` |
 | Music | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/music.m3u` |
-| Kids | 9 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/kids.m3u` |
+| Kids | 10 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/kids.m3u` |
 | Documentary | 8 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/documentary.m3u` |
 | Entertainment | 10 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/entertainment.m3u` |
 | Animation | 3 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/animation.m3u` |
@@ -144,7 +144,9 @@ Availability is not verified. Use your browser’s Find command to search this t
 | FTV | FTV.tw | 720p | 1 |
 | FTV One | FTVOne.tw | 720p | 1 |
 | FTV Taiwan | FTVTaiwan.tw | 720p | 1 |
+| Fujian Children&#x27;s Channel | FujianChildrensChannel.cn | 576i | 1 |
 | Fujian Comprehensive Channel | FujianComprehensiveChannel.cn | 576i | 1 |
+| Fujian Straits TV | FujianStraitsTV.cn | 576i | 1 |
 | God Stands Kids Club TV | GodStandsKidsClubTV.pk | 480i | 1 |
 | God Stands TV | GodStandsTV.pk | 480i | 1 |
 | Golden Eagle Cartoon | GoldenEagleCartoon.cn | 540p, 576i, 576p | 4 |
@@ -224,7 +226,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | QTV-5 | QTV5.cn | 576i | 1 |
 | QTV-6 | QTV6.cn | 576i | 2 |
 | RTHK TV 31 | RTHKTV31.hk | 1080p, 360p | 2 |
-| RTHK TV 32 | RTHKTV32.hk | 1080p, 360p | 2 |
+| RTHK TV 32 | RTHKTV32.hk | 1080p | 1 |
 | RTHK TV 33 | RTHKTV33.hk | 1080p | 1 |
 | SET News | SETNews.tw | 1080p | 1 |
 | Shandong Satellite TV | ShandongSatelliteTV.cn | 720p | 1 |
@@ -262,6 +264,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | WXTV | WXTV.tw | 480p | 1 |
 | Xi&#x27;an Business Information Channel | XianBusinessInformationChannel.cn | 180p | 1 |
 | Xi&#x27;an Silk Road Channel | XianSilkRoadChannel.cn | 404p | 1 |
+| Xiamen Star TV China | XiamenStarTVChina.cn | 576i | 1 |
 | Xinjiang TV 1 | XinjiangTV1.cn | 576i | 1 |
 | Xizang TV Chinese | XizangTVChinese.cn | 576i | 1 |
 | Xuzhou Economic Life Channel | XuzhouEconomicLifeChannel.cn | 1080p | 1 |

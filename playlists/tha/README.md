@@ -4,7 +4,7 @@
 
 Find free Thai live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**75 channels · 101 stream entries**
+**75 channels · 99 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/tha/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 101 | `https://iman-py.github.io/open-tv-atlas/playlists/tha/all.m3u` |
+| All channels | 99 | `https://iman-py.github.io/open-tv-atlas/playlists/tha/all.m3u` |
 | HD | 56 | `https://iman-py.github.io/open-tv-atlas/playlists/tha/hd.m3u` |
-| SD / unknown | 45 | `https://iman-py.github.io/open-tv-atlas/playlists/tha/sd.m3u` |
+| SD / unknown | 43 | `https://iman-py.github.io/open-tv-atlas/playlists/tha/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -33,7 +33,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Entertainment | 6 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/tha/entertainment.m3u` |
 | Animation | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/tha/animation.m3u` |
 | Education | 18 | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/tha/education.m3u` |
-| General | 15 | 28 | `https://iman-py.github.io/open-tv-atlas/playlists/tha/general.m3u` |
+| General | 15 | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/tha/general.m3u` |
 | Legislative | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tha/legislative.m3u` |
 | Religious | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/tha/religious.m3u` |
 
@@ -77,7 +77,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Drama Channel | DramaChannel.th | 1080p | 1 |
 | ETV | ETV.th | 1080p | 1 |
 | Global Buddhist Network | GlobalBuddhistNetwork.us | 1080p | 1 |
-| GMM 25 | GMM25.th | 576i, 576p, 720p | 3 |
+| GMM 25 | GMM25.th | 576p, 720p | 2 |
 | Good Idea TV | GoodIdeaTV.th | 720p | 1 |
 | Halal TV | HalalTV.th | 576i | 1 |
 | JKN 18 | JKN18.th | 1080p | 1 |
@@ -92,7 +92,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | NBT TV Chiang Mai | NBTTVChiangMai.th | 576i | 1 |
 | New TM | NewTM.th | 1080p | 1 |
 | News1 | News1.th | 576p, 720p | 2 |
-| One 31 | One31.th | 576i, 576p, 720p | 3 |
+| One 31 | One31.th | 576p, 720p | 2 |
 | Police TV | PoliceTV.th | 1080p | 1 |
 | R Channel | RChannel.th | 576i | 1 |
 | Rama Channel | RamaChannel.th | 576i | 1 |

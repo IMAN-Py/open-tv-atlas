@@ -60,7 +60,7 @@ http://stream2.taksimbilisim.com:1935/alanyatv/alanyatv.smil/playlist.m3u8
 https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ATVAvrupa.tr" tvg-name="ATV Avrupa" group-title="Uncategorized" tvg-language="tur" tvg-quality="576p",ATV Avrupa
-https://flask-api-hls-atvavrupahdtrkvz-live.onrender.com/hls_stream/master.m3u8
+https://flaskapihls-atv-avrupa-hd-trkvzlive.onrender.com/hls_stream/master.m3u8
 
 #EXTINF:-1 tvg-id="Automotolachaine.fr" tvg-name="Automoto la chaine" group-title="Auto" tvg-language="fra;tur" tvg-quality="720p",Automoto la chaine
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u8
@@ -152,6 +152,9 @@ https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95
 
 #EXTINF:-1 tvg-id="DiyarTV.tr" tvg-name="Diyar TV" group-title="Religious" tvg-language="tur" tvg-quality="720p",Diyar TV
 https://live.artidijitalmedya.com/artidijital_diyartv/diyartv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="DMAX.tr" tvg-name="DMAX" group-title="Lifestyle" tvg-language="tur" tvg-quality="1080p",DMAX
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/dmaxhd.m3u8
 
 #EXTINF:-1 tvg-id="DostTV.tr" tvg-name="Dost TV" group-title="Religious" tvg-language="tur" tvg-quality="576p",Dost TV
 https://dost.stream.emsal.im/tv/live.m3u8
@@ -504,9 +507,6 @@ http://31.148.48.15/RTG/index.m3u8
 #EXTINF:-1 tvg-id="RTGTV.ru" tvg-name="RTG TV" group-title="Travel" tvg-language="eng;rus;tur" tvg-quality="720p",RTG TV
 http://31.148.48.15/RTG_HD/index.m3u8
 
-#EXTINF:-1 tvg-id="SSport2.tr" tvg-name="S Sport 2" group-title="Sports" tvg-language="eng;tur" tvg-quality="576i",S Sport 2
-https://bcovlive-a.akamaihd.net/29c60f23ea4840ba8726925a77fcfd0b/eu-central-1/6415845530001/profile_0/chunklist.m3u8
-
 #EXTINF:-1 tvg-id="Sat7Turk.cy" tvg-name="Sat 7 Turk" group-title="Uncategorized" tvg-language="tur" tvg-quality="1080p",Sat 7 Turk
 https://live.artidijitalmedya.com/artidijital_sat7turk/sat7turk/playlist.m3u8
 
@@ -573,6 +573,9 @@ https://canli.tgrthaber.com/tgrt.m3u8
 
 #EXTINF:-1 tvg-id="Tivi6.tr" tvg-name="Tivi 6" group-title="General" tvg-language="tur" tvg-quality="720p",Tivi 6
 https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TivibuSpor.tr" tvg-name="Tivibu Spor" group-title="Sports" tvg-language="tur" tvg-quality="1080p",Tivibu Spor
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8
 
 #EXTINF:-1 tvg-id="TJKTV.tr" tvg-name="TJK TV" group-title="Sports" tvg-language="tur" tvg-quality="1080p",TJK TV
 https://tjktv-live.tjk.org/tjktv.m3u8

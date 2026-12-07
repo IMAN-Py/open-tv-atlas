@@ -182,6 +182,15 @@ https://dethich.pw/htvcgiadinh/index.m3u8
 #EXTINF:-1 tvg-id="HTVCMovies.vn" tvg-name="HTVC Movies" group-title="Movies;Series" tvg-language="vie" tvg-quality="720p",HTVC Movies
 https://dethich.pw/htvcphim/index.m3u8
 
+#EXTINF:-1 tvg-id="HTVCPlus.vn" tvg-name="HTVC Plus" group-title="Entertainment" tvg-language="vie" tvg-quality="1080p",HTVC Plus
+https://freem3u.xyz/api/live/play.m3u8?vid=132
+
+#EXTINF:-1 tvg-id="HTVCPureVietnamese.vn" tvg-name="HTVC Pure Vietnamese" group-title="Culture;Entertainment" tvg-language="vie" tvg-quality="1080p",HTVC Pure Vietnamese
+https://freem3u.xyz/api/live/play.m3u8?vid=13
+
+#EXTINF:-1 tvg-id="HTVCTravelandLife.vn" tvg-name="HTVC Travel and Life" group-title="Lifestyle;Travel" tvg-language="vie" tvg-quality="1080p",HTVC Travel and Life
+https://freem3u.xyz/api/live/play.m3u8?vid=133
+
 #EXTINF:-1 tvg-id="HTVCWomen.vn" tvg-name="HTVC Women" group-title="Lifestyle" tvg-language="vie" tvg-quality="720p",HTVC Women
 https://dethich.pw/htvcphunu/index.m3u8
 

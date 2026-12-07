@@ -20,6 +20,9 @@ https://live.15plusmg.ru/memfs/b389173a-df4e-4171-8904-e249893e71eb.m3u8
 #EXTINF:-1 tvg-id="AMGTV.us" tvg-name="AMG TV" group-title="Family" tvg-language="eng" tvg-quality="1080p",AMG TV
 https://2-fss-2.streamhoster.com/pl_138/201660-1270634-1/playlist.m3u8
 
+#EXTINF:-1 tvg-id="ANTENNAFamily.ru" tvg-name="ANTENNA Family" group-title="Family" tvg-language="rus" tvg-quality="1080p",ANTENNA Family
+https://live.antenna-tv.com/dlya-semi/index.m3u8
+
 #EXTINF:-1 tvg-id="AsiaTV.lk" tvg-name="Asia TV" group-title="Entertainment;Family;General" tvg-language="eng;sin;tam" tvg-quality="720p",Asia TV
 https://stream.asiatvnet.com/1/live/master.m3u8
 
@@ -313,4 +316,7 @@ https://cdn.rostelekom-tv.xyz/live/HSxyMqDlSVR54UTN.m3u8
 
 #EXTINF:-1 tvg-id="VelvetWorldSeries.ru" tvg-name="Velvet. World Series" group-title="Comedy;Family;Series" tvg-language="rus" tvg-quality="1080p",Velvet. World Series
 https://cdn.rostelekom-tv.xyz/live/2RR44py-yGlIWQIp.m3u8
+
+#EXTINF:-1 tvg-id="YouTV.vn" tvg-name="YouTV" group-title="Entertainment;Family" tvg-language="vie" tvg-quality="576i",YouTV
+https://freem3u.xyz/api/live/play.m3u8?vid=31
 

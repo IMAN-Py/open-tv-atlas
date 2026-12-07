@@ -14,6 +14,9 @@ https://fs.uplink.kz/365_dney/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="365daysTV.ru" tvg-name="365 days TV" group-title="Documentary" tvg-language="rus" tvg-quality="576p",365 days TV
 https://stream8.cinerama.uz/1242/tracks-v1a1/mono.m3u8
 
+#EXTINF:-1 tvg-id="6eren.dk" tvg-name="6'eren" group-title="Documentary" tvg-language="dan" tvg-quality="576i",6'eren
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=2746922057
+
 #EXTINF:-1 tvg-id="AdventureEarth.de" tvg-name="Adventure Earth" group-title="Documentary" tvg-language="eng" tvg-quality="1080p",Adventure Earth
 https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AdventureEarth/playlist.m3u8
 
@@ -546,8 +549,14 @@ http://88.212.7.14/live/id_hun/index.m3u8
 #EXTINF:-1 tvg-id="InvestigationDiscovery.ru" tvg-name="Investigation Discovery" group-title="Documentary" tvg-language="rus" tvg-quality="1080p",Investigation Discovery
 http://stream.mcquack.net/205/index.m3u8
 
+#EXTINF:-1 tvg-id="InvestigationDiscovery.se" tvg-name="Investigation Discovery" group-title="Documentary" tvg-language="dan;swe" tvg-quality="576i",Investigation Discovery
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4202971985
+
 #EXTINF:-1 tvg-id="InvestigationDiscovery.us" tvg-name="Investigation Discovery" group-title="Documentary" tvg-language="eng" tvg-quality="1080p",Investigation Discovery
 http://212.5.144.156:8080/id/index.m3u8
+
+#EXTINF:-1 tvg-id="InvestigationDiscoveryLatinAmerica.us" tvg-name="Investigation Discovery Latin America" group-title="Documentary" tvg-language="spa" tvg-quality="1080p",Investigation Discovery Latin America
+http://38.250.174.39:8199/play/a03f/index.m3u8
 
 #EXTINF:-1 tvg-id="InvestigationDiscoveryLatinAmerica.us" tvg-name="Investigation Discovery Latin America" group-title="Documentary" tvg-language="spa" tvg-quality="480i",Investigation Discovery Latin America
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/41.m3u8
@@ -668,6 +677,9 @@ http://213.91.179.28:8000/play/a0ct
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.15.50/live/test_ngc/playlist.m3u8
 
+#EXTINF:-1 tvg-id="NationalGeographic.dk" tvg-name="National Geographic" group-title="Documentary" tvg-language="dan" tvg-quality="576i",National Geographic
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=31467150
+
 #EXTINF:-1 tvg-id="NationalGeographic.fi" tvg-name="National Geographic" group-title="Documentary" tvg-language="fin" tvg-quality="720p",National Geographic
 https://live-fi.tvkaista.net/national-geographic/live.m3u8?hd=true
 
@@ -717,6 +729,9 @@ http://181.78.79.131:8000/play/a0pt
 
 #EXTINF:-1 tvg-id="NationalGeographicLatinAmerica.us" tvg-name="National Geographic Latin America" group-title="Documentary" tvg-language="spa" tvg-quality="1080p",National Geographic Latin America
 http://190.93.224.42/NAT-GEO/index.m3u8
+
+#EXTINF:-1 tvg-id="NationalGeographicLatinAmerica.us" tvg-name="National Geographic Latin America" group-title="Documentary" tvg-language="spa" tvg-quality="1080p",National Geographic Latin America
+http://38.250.174.39:8199/play/a03a/index.m3u8
 
 #EXTINF:-1 tvg-id="NationalGeographicLatinAmerica.us" tvg-name="National Geographic Latin America" group-title="Documentary" tvg-language="spa" tvg-quality="1080p",National Geographic Latin America
 http://45.173.231.22:8000/play/a05z/index.m3u8

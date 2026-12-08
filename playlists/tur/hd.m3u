@@ -20,6 +20,9 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
 #EXTINF:-1 tvg-id="A2TV.tr" tvg-name="A2TV" group-title="General" tvg-language="tur" tvg-quality="1080p",A2TV
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
 
+#EXTINF:-1 tvg-id="AgroTV.tr" tvg-name="Agro TV" group-title="Education;Outdoor" tvg-language="tur" tvg-quality="1080p",Agro TV
+https://agro.fatihdemirsoy.com:8181/memfs/master.m3u8
+
 #EXTINF:-1 tvg-id="AksuTV.tr" tvg-name="Aksu TV" group-title="General" tvg-language="tur" tvg-quality="720p",Aksu TV
 https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8
 
@@ -259,6 +262,9 @@ https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
 
 #EXTINF:-1 tvg-id="KanalDDrama.tr" tvg-name="Kanal D Drama" group-title="Entertainment" tvg-language="spa;sqi;tur" tvg-quality="1080p",Kanal D Drama
 http://190.93.224.42/KANAL-D-DRAMA/index.m3u8
+
+#EXTINF:-1 tvg-id="KanalDDrama.tr" tvg-name="Kanal D Drama" group-title="Entertainment" tvg-language="spa;sqi;tur" tvg-quality="1080p",Kanal D Drama
+http://38.250.174.39:8199/play/a03r/index.m3u8
 
 #EXTINF:-1 tvg-id="KanalDDrama.tr" tvg-name="Kanal D Drama" group-title="Entertainment" tvg-language="spa;sqi;tur" tvg-quality="1080p",Kanal D Drama
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36

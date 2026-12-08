@@ -5,17 +5,11 @@ http://31.148.48.15/A2/index.m3u8
 #EXTINF:-1 tvg-id="A2.ru" tvg-name="A2" group-title="Series" tvg-language="rus" tvg-quality="576p",A2
 http://58.147.140.106:8000/play/a0jj/index.m3u8
 
-#EXTINF:-1 tvg-id="A2.ru" tvg-name="A2" group-title="Series" tvg-language="rus" tvg-quality="576p",A2
-http://s7.merlive.am/Amedia2/index.m3u8
-
 #EXTINF:-1 tvg-id="AmediaHit.ru" tvg-name="Amedia Hit" group-title="Movies;Series" tvg-language="rus" tvg-quality="576p",Amedia Hit
 http://flussonic.linkintel.ru/amedia-hit/index.m3u8
 
 #EXTINF:-1 tvg-id="FilmUADrama.ua" tvg-name="FilmUADrama" group-title="Movies;Series" tvg-language="rus;ukr" tvg-quality="576i",FilmUADrama
 https://dash2.antik.sk/live/test_film_drama_atktv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="FoxLife.ru" tvg-name="Fox Life" group-title="Series" tvg-language="rus" tvg-quality="576p",Fox Life
-http://stream.mcquack.net/129/index.m3u8
 
 #EXTINF:-1 tvg-id="MirSeriala.ru" tvg-name="Mir Seriala" group-title="Series" tvg-language="rus" tvg-quality="576p",Mir Seriala
 http://176.118.197.101/MirSeriala/index.m3u8
@@ -23,23 +17,11 @@ http://176.118.197.101/MirSeriala/index.m3u8
 #EXTINF:-1 tvg-id="MirSeriala.ru" tvg-name="Mir Seriala" group-title="Series" tvg-language="rus" tvg-quality="576p",Mir Seriala
 http://31.148.48.15/Mir_Seriala/index.m3u8
 
-#EXTINF:-1 tvg-id="Nashe.ru" tvg-name="Nashe" group-title="Movies;Series" tvg-language="rus" tvg-quality="576p",Nashe
-http://stream.mcquack.net/217/index.m3u8
-
-#EXTINF:-1 tvg-id="NTVSeries.ru" tvg-name="NTV Series" group-title="Series" tvg-language="rus" tvg-quality="576p",NTV Series
-http://s7.merlive.am/NTVSerial/index.m3u8
-
-#EXTINF:-1 tvg-id="NTVSeries.ru" tvg-name="NTV Series" group-title="Series" tvg-language="rus" tvg-quality="576p",NTV Series
-http://stream.mcquack.net/301/index.m3u8
-
 #EXTINF:-1 tvg-id="NTVSeries.ru" tvg-name="NTV Series" group-title="Series" tvg-language="rus" tvg-quality="576p",NTV Series
 https://cdn.ntv.ru/th_serial/playlist.m3u8
 
 #EXTINF:-1 tvg-id="NTVHit.ru" tvg-name="NTV-Hit" group-title="Series" tvg-language="rus" tvg-quality="576p",NTV-Hit
 http://178.134.1.158:8081/ntvhit/index.m3u8
-
-#EXTINF:-1 tvg-id="NTVHit.ru" tvg-name="NTV-Hit" group-title="Series" tvg-language="rus" tvg-quality="576p",NTV-Hit
-http://s7.merlive.am/ntvxit/index.m3u8
 
 #EXTINF:-1 tvg-id="NTVHit.ru" tvg-name="NTV-Hit" group-title="Series" tvg-language="rus" tvg-quality="576p",NTV-Hit
 https://cdn.ntv.ru/th_hit/playlist.m3u8

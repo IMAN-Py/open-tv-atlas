@@ -4,7 +4,7 @@
 
 Browse live legislative channels from the iptv-org collection. Use the worldwide M3U playlist or choose a language below. English appears first, followed by Farsi, then the other available languages.
 
-**177 channels · 205 stream entries**
+**176 channels · 204 stream entries**
 
 ## All languages
 
@@ -57,7 +57,7 @@ https://iman-py.github.io/open-tv-atlas/categories/legislative.m3u
 | [Spanish](../playlists/spa/README.md) | 32 | 36 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/legislative.m3u` |
 | [Swedish](../playlists/swe/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/legislative.m3u` |
 | [Thai](../playlists/tha/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tha/legislative.m3u` |
-| [Ukrainian](../playlists/ukr/README.md) | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/legislative.m3u` |
+| [Ukrainian](../playlists/ukr/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/legislative.m3u` |
 
 ## How to use this playlist
 

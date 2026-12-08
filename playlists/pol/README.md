@@ -4,7 +4,7 @@
 
 Find free Polish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**161 channels · 199 stream entries**
+**157 channels · 193 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/pol/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 199 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/all.m3u` |
+| All channels | 193 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/all.m3u` |
 | HD | 117 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/hd.m3u` |
-| SD / unknown | 82 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/sd.m3u` |
+| SD / unknown | 76 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -27,7 +27,7 @@ Each list combines this language with a source category. Counts are stream entri
 | --- | ---: | ---: | --- |
 | Sports | 9 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/sports.m3u` |
 | Movies | 12 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/movies.m3u` |
-| News | 8 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/news.m3u` |
+| News | 8 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/news.m3u` |
 | Music | 10 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/music.m3u` |
 | Kids | 12 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/kids.m3u` |
 | Documentary | 6 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/documentary.m3u` |
@@ -55,7 +55,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | 4 Fun TV | 4FunTV.pl | 288p | 1 |
 | Active Family | ActiveFamily.pl | 1080i | 1 |
 | Antena HD | AntenaHD.pl | 576i | 1 |
-| ATM Rozrywka REWORK | ATMRozrywkaREWORK.pl | 1080p | 1 |
+| ATM Rozrywka | ATMRozrywka.pl | 1080p | 1 |
 | AXN Black | AXNBlack.pl | 576i | 1 |
 | AXN Black | AXNBlack.us | 576p | 1 |
 | AXN Poland | AXNPoland.pl | 1080p | 1 |
@@ -115,7 +115,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | MTV | MTV.pl | 576i | 1 |
 | Nat Geo People | NatGeoPeople.pl | 576i | 1 |
 | National Geographic Wild | NationalGeographicWild.pl | 576i | 1 |
-| Newsmax Polska | NewsmaxPolska.pl | 576i | 2 |
+| Newsmax Polska | NewsmaxPolska.pl | 576i | 1 |
 | NewTV | NewTV.pl | 1080p | 2 |
 | Nick Jr. | NickJr.pl | 576i | 1 |
 | Nickelodeon | Nickelodeon.pl | 1080p, 576i | 2 |
@@ -136,7 +136,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Polsat Rodzina | PolsatRodzina.pl | 1080i, 1080p | 3 |
 | Polsat Seriale | PolsatSeriale.pl | 1080i, 1080p | 2 |
 | Polsat Sport 1 | PolsatSport1.pl | 1080p | 2 |
-| Polsat Sport 2 | PolsatSport2.pl | 1080p, 576i | 2 |
+| Polsat Sport 2 | PolsatSport2.pl | 1080p | 1 |
 | Polsat Sport 3 | PolsatSport3.pl | 1080p | 1 |
 | Polsat Sport Fight | PolsatSportFight.pl | 576i | 1 |
 | Polsat Sport Premium 1 | PolsatSportPremium1.pl | 576i | 1 |
@@ -204,10 +204,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Viasat Epic Drama | ViasatEpicDrama.uk | 1080p | 1 |
 | Viasat Explore Classic | ViasatExploreClassic.pl | 720p | 1 |
 | Viasat True Crime | ViasatTrueCrime.pl | 1080i | 1 |
-| VOD 205 | VOD205.pl | 576p | 1 |
-| VOD 206 | VOD206.pl | 576p | 1 |
-| VOD 207 | VOD207.pl | 576p | 1 |
-| VOD 208 | VOD208.pl | 576p | 1 |
 | VOX Music TV | VOXMusicTV.pl | 1080p | 1 |
 | W Polsce PL | WPolscePL.pl | 720p | 1 |
 | WP TV | WPTV.pl | 576i | 1 |

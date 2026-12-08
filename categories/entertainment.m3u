@@ -2,17 +2,11 @@
 #EXTINF:-1 tvg-id="PlusMaisUm.br" tvg-name="+MaisUm" group-title="Entertainment;General;Movies;Music" tvg-language="por" tvg-quality="720p",+MaisUm
 https://stream.ichibansys.com:3230/hybrid/play.m3u8
 
-#EXTINF:-1 tvg-id="black.ru" tvg-name=".black" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",.black
-http://stream.mcquack.net/263/index.m3u8
-
 #EXTINF:-1 tvg-id="red.ru" tvg-name=".red" group-title="Entertainment" tvg-language="rus" tvg-quality="1080p",.red
 http://178.134.1.158:8081/red/index.m3u8
 
 #EXTINF:-1 tvg-id="red.ru" tvg-name=".red" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",.red
 http://5.188.159.128:8070/RED/index.m3u8
-
-#EXTINF:-1 tvg-id="red.ru" tvg-name=".red" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",.red
-http://stream.mcquack.net/69/index.m3u8
 
 #EXTINF:-1 tvg-id="13Realities.cl" tvg-name="13 Realities" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",13 Realities
 https://origin.dpsgo.com/ssai/event/g7_JOM0ORki9SR5RKHe-Kw/master.m3u8
@@ -47,12 +41,6 @@ http://31.148.48.15/2x2/index.m3u8
 #EXTINF:-1 tvg-id="2x2.ru" tvg-name="2x2" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",2x2
 http://flussonic.mkpnet.ru/tv-17540fb90079a865/video.m3u8
 
-#EXTINF:-1 tvg-id="2x2.ru" tvg-name="2x2" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",2x2
-http://s7.merlive.am/2x2/index.m3u8
-
-#EXTINF:-1 tvg-id="2x2.ru" tvg-name="2x2" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",2x2
-http://stream.mcquack.net/187/index.m3u8
-
 #EXTINF:-1 tvg-id="2x2.ru" tvg-name="2x2" group-title="Entertainment" tvg-language="rus" tvg-quality="576i",2x2
 https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?e=2068731801&s=tenr-yHXUv1wibfka78s2A&scheme=https
 
@@ -71,9 +59,6 @@ https://30a-tv.com/feeds/masters/30atv.m3u8
 
 #EXTINF:-1 tvg-id="312TV.kg" tvg-name="312 TV" group-title="Entertainment" tvg-language="kir;rus" tvg-quality="406p",312 TV
 http://176.126.166.43:1935/live/312musik/playlist.m3u8
-
-#EXTINF:-1 tvg-id="4everTheater.ua" tvg-name="4ever Theater" group-title="Entertainment" tvg-language="ukr" tvg-quality="1080p",4ever Theater
-http://stream.mcquack.net/259/index.m3u8
 
 #EXTINF:-1 tvg-id="4UTV.tr" tvg-name="4U TV" group-title="Entertainment" tvg-language="fas" tvg-quality="720p",4U TV
 https://hls.4utv.live/hls/stream.m3u8
@@ -113,6 +98,9 @@ http://170.83.16.50/AeE/index.m3u8
 
 #EXTINF:-1 tvg-id="AELatinAmerica.us" tvg-name="A&E Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",A&E Latin America
 http://190.93.224.42/AYE/index.m3u8
+
+#EXTINF:-1 tvg-id="AELatinAmerica.us" tvg-name="A&E Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",A&E Latin America
+http://38.250.174.39:8199/play/a012/index.m3u8
 
 #EXTINF:-1 tvg-id="AELatinAmerica.us" tvg-name="A&E Latin America" group-title="Entertainment" tvg-language="por" tvg-quality="720p",A&E Latin America
 http://79.127.238.228:14551
@@ -386,7 +374,7 @@ https://samitaorigin.tangotv.in/ASIANETMIDDLEEAST/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="AtlanticTV.tt" tvg-name="Atlantic TV" group-title="Entertainment" tvg-language="eng" tvg-quality="576i",Atlantic TV
 https://trinicricket.com/hls/0/stream.m3u8
 
-#EXTINF:-1 tvg-id="ATMRozrywkaREWORK.pl" tvg-name="ATM Rozrywka REWORK" group-title="Entertainment" tvg-language="pol" tvg-quality="1080p",ATM Rozrywka REWORK
+#EXTINF:-1 tvg-id="ATMRozrywka.pl" tvg-name="ATM Rozrywka" group-title="Entertainment" tvg-language="pol" tvg-quality="1080p",ATM Rozrywka
 https://183.giatvcdn.com/giatvplayout7/giatv-211353/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ATV.pk" tvg-name="ATV" group-title="Entertainment" tvg-language="urd" tvg-quality="1080p",ATV
@@ -757,9 +745,6 @@ http://31.148.48.15/Che/index.m3u8
 #EXTINF:-1 tvg-id="Che.ru" tvg-name="Che!" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",Che!
 http://flussonic.linkintel.ru/che/index.m3u8
 
-#EXTINF:-1 tvg-id="Che.ru" tvg-name="Che!" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",Che!
-http://s7.merlive.am/Che/index.m3u8
-
 #EXTINF:-1 tvg-id="Che.ru" tvg-name="Che!" group-title="Entertainment" tvg-language="rus" tvg-quality="540p",Che!
 #EXTVLCOPT:http-user-agent=WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ/variant.m3u8
@@ -953,6 +938,9 @@ https://mumbai-edge.smartplaytv.in/DDNational/index.m3u8
 #EXTINF:-1 tvg-id="DDNational.in" tvg-name="DD National" group-title="Entertainment" tvg-language="hin" tvg-quality="576p",DD National
 https://streams.tangotv.in/DDNATIONALHD/ORIGIN/index.m3u8
 
+#EXTINF:-1 tvg-id="DejatedeHistoriasTV.es" tvg-name="Dejate de Historias TV" group-title="Entertainment" tvg-language="spa" tvg-quality="576i",Dejate de Historias TV
+https://limited44.todostreaming.es/live/dejatedeh-livestream.m3u8
+
 #EXTINF:-1 tvg-id="DelReyTV.py" tvg-name="Del Rey TV" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Del Rey TV
 #EXTVLCOPT:http-referrer=https://tvonline.com.py/
 https://video.hostingcaaguazu.com:19360/delreytv/delreytv.m3u8
@@ -1007,9 +995,6 @@ http://46.149.222.219:18002/discoverychannel
 #EXTINF:-1 tvg-id="DiscoveryChannel.ro" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="ron" tvg-quality="576i",Discovery Channel
 https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/disco/usergenrxljmx9su.m3u8
 
-#EXTINF:-1 tvg-id="DiscoveryChannel.ru" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="rus" tvg-quality="1080p",Discovery Channel
-http://stream.mcquack.net/177/index.m3u8
-
 #EXTINF:-1 tvg-id="DiscoveryChannel.us" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Discovery Channel
 http://212.5.144.156:8080/discovery/index.m3u8
 
@@ -1042,9 +1027,6 @@ http://209.61.12.77:9000/play/a08v/index.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryWorld.us" tvg-name="Discovery World" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Discovery World
 http://38.250.174.39:8199/play/a01i/index.m3u8
-
-#EXTINF:-1 tvg-id="Diva.ro" tvg-name="Diva" group-title="Entertainment" tvg-language="ron" tvg-quality="576i",Diva
-https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/diva/usergenm48Qhxrnd.m3u8
 
 #EXTINF:-1 tvg-id="DongNaiTV2.vn" tvg-name="Dong Nai TV 2" group-title="Entertainment;Sports" tvg-language="vie" tvg-quality="1080p",Dong Nai TV 2
 https://freem3u.xyz/api/live/play.m3u8?vid=255
@@ -1331,9 +1313,6 @@ http://103.215.194.93:8282/hls/fortunetv/vmix.m3u8
 #EXTINF:-1 tvg-id="Fox.pl" tvg-name="Fox" group-title="Entertainment" tvg-language="eng" tvg-quality="576i",Fox
 http://92.114.85.87:8015/play/a00a/index.m3u8
 
-#EXTINF:-1 tvg-id="Fox.ru" tvg-name="Fox" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",Fox
-http://stream.mcquack.net/182/index.m3u8
-
 #EXTINF:-1 tvg-id="FreebieTV.us" tvg-name="Freebie TV" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",Freebie TV
 https://d1h1d6qoy9vnra.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/Freebie-Plex/187.m3u8
 
@@ -1345,12 +1324,6 @@ http://31.148.5.241/kanal_16/index.m3u8
 
 #EXTINF:-1 tvg-id="Friday.ru" tvg-name="Friday!" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",Friday!
 http://flussonic.linkintel.ru/Pyatnica/index.m3u8
-
-#EXTINF:-1 tvg-id="Friday.ru" tvg-name="Friday!" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",Friday!
-http://s7.merlive.am/Pyatnica/index.m3u8
-
-#EXTINF:-1 tvg-id="Friday.ru" tvg-name="Friday!" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",Friday!
-http://stream.mcquack.net/181/index.m3u8
 
 #EXTINF:-1 tvg-id="Friday.ru" tvg-name="Friday!" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",Friday!
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
@@ -1670,16 +1643,11 @@ https://cdn4.mjunoon.tv:8087/streamtest/82M/chunks.m3u8
 #EXTINF:-1 tvg-id="HumTV.pk" tvg-name="Hum TV" group-title="Entertainment" tvg-language="urd" tvg-quality="720p",Hum TV
 https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/playlist_dvr.m3u8
 
+#EXTINF:-1 tvg-id="HunanEntertainmentChannel.cn" tvg-name="Hunan Entertainment Channel" group-title="Entertainment" tvg-language="zho" tvg-quality="576i",Hunan Entertainment Channel
+http://192.151.150.154/live/hnyl.m3u8
+
 #EXTINF:-1 tvg-id="HyaTV.eg" tvg-name="Hya TV" group-title="Entertainment" tvg-language="ara" tvg-quality="1080p",Hya TV
 https://freem3u.xyz/api/live/play.m3u8?vid=187
-
-#EXTINF:-1 tvg-id="ICTV.ua" tvg-name="ICTV" group-title="Entertainment" tvg-language="ukr" tvg-quality="1080p",ICTV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://stream.mcquack.net/158/index.m3u8
-
-#EXTINF:-1 tvg-id="ICTV2.ua" tvg-name="ICTV2" group-title="Entertainment" tvg-language="ukr" tvg-quality="1080p",ICTV2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/368/index.m3u8
 
 #EXTINF:-1 tvg-id="IERTBCSCanal82.mx" tvg-name="IERTBCS Canal 8.2" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",IERTBCS Canal 8.2
 https://s5.mexside.net:1936/xhbzc82/xhbzc82/playlist.m3u8
@@ -1820,13 +1788,6 @@ https://a-cdn.klowdtv.com/live2/justicecentral_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="KContentbyCJENM.us" tvg-name="K-Content by CJ ENM" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",K-Content by CJ ENM
 https://d2q0mzb9bm4w5z.cloudfront.net/68fee8e1_605a_437b_b968_244c3c0d5f24/hls/playlist.m3u8
 
-#EXTINF:-1 tvg-id="K1.ua" tvg-name="K1" group-title="Entertainment" tvg-language="ukr" tvg-quality="1080p",K1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://stream.mcquack.net/270/index.m3u8
-
-#EXTINF:-1 tvg-id="K2.ua" tvg-name="K2" group-title="Entertainment" tvg-language="ukr" tvg-quality="1080p",K2
-http://stream.mcquack.net/324/index.m3u8
-
 #EXTINF:-1 tvg-id="K2.ua" tvg-name="K2" group-title="Entertainment" tvg-language="ukr" tvg-quality="720p",K2
 https://cdn15.live-tv.cloud/ua_infinitas_tv/k2-abr/playlist.m3u8
 
@@ -1859,6 +1820,9 @@ https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8
 
 #EXTINF:-1 tvg-id="KanalDDrama.tr" tvg-name="Kanal D Drama" group-title="Entertainment" tvg-language="spa;sqi;tur" tvg-quality="1080p",Kanal D Drama
 http://190.93.224.42/KANAL-D-DRAMA/index.m3u8
+
+#EXTINF:-1 tvg-id="KanalDDrama.tr" tvg-name="Kanal D Drama" group-title="Entertainment" tvg-language="spa;sqi;tur" tvg-quality="1080p",Kanal D Drama
+http://38.250.174.39:8199/play/a03r/index.m3u8
 
 #EXTINF:-1 tvg-id="KanalDDrama.tr" tvg-name="Kanal D Drama" group-title="Entertainment" tvg-language="spa;sqi;tur" tvg-quality="1080p",Kanal D Drama
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
@@ -2031,10 +1995,6 @@ https://lonestar-rakuten.amagi.tv/playlist.m3u8
 http://lsm.eu.cdns-redge.media/livehls/o2/lsm-live/live/ltv7_pasaule/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="LTV7.lv" tvg-name="LTV7" group-title="Entertainment" tvg-language="lav" tvg-quality="1080p",LTV7
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/371/index.m3u8
-
-#EXTINF:-1 tvg-id="LTV7.lv" tvg-name="LTV7" group-title="Entertainment" tvg-language="lav" tvg-quality="1080p",LTV7
 https://lsm.eu.cdns-redge.media/livehls/o2/lsm-live/live/ltv7_pasaule/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Luksusfaelden.se" tvg-name="Luksusfaelden" group-title="Entertainment" tvg-language="dan;eng" tvg-quality="720p",Luksusfaelden
@@ -2186,10 +2146,6 @@ https://jmp2.uk/plu-687fea9a4fa995eff284a1c8.m3u8
 
 #EXTINF:-1 tvg-id="MasTalk.ve" tvg-name="Mas Talk" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Mas Talk
 https://vod2live.univtec.com/manifest/89290956-94ab-4950-accb-a54bbd7e176f.m3u8
-
-#EXTINF:-1 tvg-id="MasonTV.ua" tvg-name="Mason TV" group-title="Entertainment" tvg-language="ukr" tvg-quality="1080p",Mason TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/346/index.m3u8
 
 #EXTINF:-1 tvg-id="MaximaTV.ve" tvg-name="Maxima TV" group-title="Entertainment" tvg-language="spa" tvg-quality="576i",Maxima TV
 https://maximatv.net/hls/stream.m3u8
@@ -2631,10 +2587,6 @@ https://cdn01.setar.aw/Canal23/canal23/playlist.m3u8
 #EXTINF:-1 tvg-id="NosPais.cw" tvg-name="Nos Pais" group-title="Entertainment" tvg-language="eng;nld;pap" tvg-quality="720p",Nos Pais
 https://5f86a49aedff6.streamlock.net/nos_pais_24_7/nos_pais_24_7/playlist.m3u8
 
-#EXTINF:-1 tvg-id="NovyiChannel.ua" tvg-name="Novyi Channel" group-title="Entertainment" tvg-language="rus;ukr" tvg-quality="1080p",Novyi Channel
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/157/index.m3u8
-
 #EXTINF:-1 tvg-id="NOW.tr" tvg-name="NOW" group-title="Entertainment" tvg-language="tur" tvg-quality="720p",NOW
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
 
@@ -2697,10 +2649,6 @@ https://tv.vietanhtv.top/vieon/vieon.php?id=vie-giai-tri-hd
 
 #EXTINF:-1 tvg-id="OnePaschima.in" tvg-name="One Paschima" group-title="Entertainment" tvg-language="ory" tvg-quality="400p",One Paschima
 https://live.ekamraott.com/onepaschima/onepaschima/index.m3u8
-
-#EXTINF:-1 tvg-id="OTSE.ua" tvg-name="OTSE" group-title="Entertainment" tvg-language="ukr" tvg-quality="1080p",OTSE
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/329/index.m3u8
 
 #EXTINF:-1 tvg-id="OTV.ee" tvg-name="OTV" group-title="Entertainment" tvg-language="rus;ukr" tvg-quality="576i",OTV
 http://88.212.7.14/live/otv/playlist.m3u8
@@ -2818,9 +2766,6 @@ https://jukin-peopleareawesome-2-se.samsung.wurl.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="PeopleAreAwesome.us" tvg-name="People Are Awesome" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",People Are Awesome
 https://mumbai-edge.smartplaytv.in/PeopleAreAwesome/index.m3u8
-
-#EXTINF:-1 tvg-id="PeretzInternational.ru" tvg-name="Peretz International" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",Peretz International
-http://stream.mcquack.net/121/index.m3u8
 
 #EXTINF:-1 tvg-id="PeriyarVision.in" tvg-name="Periyar Vision" group-title="Entertainment" tvg-language="mal" tvg-quality="1080p",Periyar Vision
 https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8
@@ -3015,10 +2960,6 @@ https://tvsen6.aynaott.com/3PjZZahm/index.m3u8
 #EXTINF:-1 tvg-id="QonaevMedia.kz" tvg-name="Qonaev Media" group-title="Entertainment" tvg-language="kaz;rus" tvg-quality="576i",Qonaev Media
 https://s.qonaevtv.kz/live/qonaev/playlist.m3u8
 
-#EXTINF:-1 tvg-id="QuizTV.ua" tvg-name="Quiz TV" group-title="Entertainment" tvg-language="rus" tvg-quality="1080p",Quiz TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://stream.mcquack.net/397/index.m3u8
-
 #EXTINF:-1 tvg-id="RETV.do" tvg-name="R&E TV" group-title="Entertainment" tvg-language="spa" tvg-quality="480p",R&E TV
 https://cloud2.streaminglivehd.com:1936/8072/8072/playlist.m3u8
 
@@ -3057,12 +2998,6 @@ https://streaming.tvnepal.com:19360/raynewsdaily/480p.m3u8
 
 #EXTINF:-1 tvg-id="RayTVHD.np" tvg-name="Ray TV HD" group-title="Entertainment;General" tvg-language="mai;nep" tvg-quality="1080p",Ray TV HD
 https://streaming.tvnepal.com:19360/raynewsdaily/720p.m3u8
-
-#EXTINF:-1 tvg-id="RAZ1.ua" tvg-name="RAZ 1" group-title="Entertainment" tvg-language="rus" tvg-quality="1080p",RAZ 1
-http://stream.mcquack.net/463/index.m3u8
-
-#EXTINF:-1 tvg-id="RAZ2.ua" tvg-name="RAZ 2" group-title="Entertainment" tvg-language="rus" tvg-quality="1080p",RAZ 2
-http://stream.mcquack.net/464/index.m3u8
 
 #EXTINF:-1 tvg-id="RCNMas.co" tvg-name="RCN Mas" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",RCN Mas
 http://190.128.214.97:64333/play/a04v/index.m3u8
@@ -3420,9 +3355,6 @@ http://31.148.48.15/Super/index.m3u8
 http://46.32.176.50/subbota/index.m3u8
 
 #EXTINF:-1 tvg-id="Subbota.ru" tvg-name="Subbota!" group-title="Entertainment" tvg-language="rus" tvg-quality="1080p",Subbota!
-http://stream.mcquack.net/269/index.m3u8
-
-#EXTINF:-1 tvg-id="Subbota.ru" tvg-name="Subbota!" group-title="Entertainment" tvg-language="rus" tvg-quality="1080p",Subbota!
 https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?e=2066519758&s=dmUf6BUQzDBTwtQOseAfog&scheme=https
 
 #EXTINF:-1 tvg-id="Subbota.ru" tvg-name="Subbota!" group-title="Entertainment" tvg-language="rus" tvg-quality="450p",Subbota!
@@ -3624,12 +3556,6 @@ http://45.153.24.78/TNT/index.m3u8
 #EXTINF:-1 tvg-id="TNT.ru" tvg-name="TNT" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",TNT
 http://flussonic.linkintel.ru/tnt/index.m3u8
 
-#EXTINF:-1 tvg-id="TNT.ru" tvg-name="TNT" group-title="Entertainment" tvg-language="rus" tvg-quality="1080p",TNT
-http://s7.merlive.am/tnthd/index.m3u8
-
-#EXTINF:-1 tvg-id="TNT.ru" tvg-name="TNT" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",TNT
-http://stream.mcquack.net/135/index.m3u8
-
 #EXTINF:-1 tvg-id="TNT.ru" tvg-name="TNT" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",TNT
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
@@ -3646,9 +3572,6 @@ https://streaming.thestream.cyou/live/38-req_offset_28000000-req_window_0k_v5.m3
 https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8
 
 #EXTINF:-1 tvg-id="TNTInternational.ru" tvg-name="TNT International" group-title="Entertainment" tvg-language="rus" tvg-quality="480p",TNT International
-http://91.228.35.249:8001/1:0:1:6a7:3138:13e:820000:0:0:0:
-
-#EXTINF:-1 tvg-id="TNTInternational.ru" tvg-name="TNT International" group-title="Entertainment" tvg-language="rus" tvg-quality="480p",TNT International
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/THT/HLSv3-FTA/THT.m3u8
 
@@ -3660,12 +3583,6 @@ http://31.148.48.15/TNT4/index.m3u8
 
 #EXTINF:-1 tvg-id="TNT4.ru" tvg-name="TNT4" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",TNT4
 http://flussonic.linkintel.ru/tnt4/index.m3u8
-
-#EXTINF:-1 tvg-id="TNT4.ru" tvg-name="TNT4" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",TNT4
-http://s7.merlive.am/TNT4/index.m3u8
-
-#EXTINF:-1 tvg-id="TNT4.ru" tvg-name="TNT4" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",TNT4
-http://stream.mcquack.net/106/index.m3u8
 
 #EXTINF:-1 tvg-id="TNT4.ru" tvg-name="TNT4" group-title="Entertainment" tvg-language="rus" tvg-quality="450p",TNT4
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
@@ -3795,12 +3712,6 @@ http://31.148.5.241/kanal_15/index.m3u8
 http://flussonic.linkintel.ru/tv-3/index.m3u8
 
 #EXTINF:-1 tvg-id="TV3.ru" tvg-name="TV-3" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",TV-3
-http://s7.merlive.am/TV3International/index.m3u8
-
-#EXTINF:-1 tvg-id="TV3.ru" tvg-name="TV-3" group-title="Entertainment" tvg-language="rus" tvg-quality="1080p",TV-3
-http://stream.mcquack.net/136/index.m3u8
-
-#EXTINF:-1 tvg-id="TV3.ru" tvg-name="TV-3" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",TV-3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
 https://streaming.televizor-24-tochka.ru/live/18.m3u8
@@ -3808,10 +3719,6 @@ https://streaming.televizor-24-tochka.ru/live/18.m3u8
 #EXTINF:-1 tvg-id="TV3.ru" tvg-name="TV-3" group-title="Entertainment" tvg-language="rus" tvg-quality="540p",TV-3
 #EXTVLCOPT:http-user-agent=WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_TV3/variant.m3u8
-
-#EXTINF:-1 tvg-id="TV3Life.lv" tvg-name="TV3 Life" group-title="Entertainment;Lifestyle" tvg-language="lav" tvg-quality="1080p",TV3 Life
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/373/index.m3u8
 
 #EXTINF:-1 tvg-id="TV7Kharkiv.ua" tvg-name="TV7 Kharkiv" group-title="Entertainment" tvg-language="ukr" tvg-quality="576p",TV7 Kharkiv
 https://twitch.n4ri.xyz/tv7kharkov/index.m3u8
@@ -3851,9 +3758,6 @@ http://178.134.1.158:8081/U/index.m3u8
 
 #EXTINF:-1 tvg-id="U.ru" tvg-name="U" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",U
 http://31.148.48.15/U/index.m3u8
-
-#EXTINF:-1 tvg-id="U.ru" tvg-name="U" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",U
-http://stream.mcquack.net/230/index.m3u8
 
 #EXTINF:-1 tvg-id="U.ru" tvg-name="U" group-title="Entertainment" tvg-language="rus" tvg-quality="450p",U
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
@@ -3975,9 +3879,6 @@ https://soportedvb.click:3891/live/visionndvlive.m3u8
 
 #EXTINF:-1 tvg-id="VissaTV.in" tvg-name="Vissa TV" group-title="Entertainment" tvg-language="tel" tvg-quality="576p",Vissa TV
 https://mumt07.tangotv.in/zHjX9OFlVISSATV/index.m3u8
-
-#EXTINF:-1 tvg-id="VoprosyiOtvety.ru" tvg-name="Voprosy i Otvety" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",Voprosy i Otvety
-http://stream.mcquack.net/76/index.m3u8
 
 #EXTINF:-1 tvg-id="VozDiBonaireTV.bq" tvg-name="Voz Di Bonaire TV" group-title="Entertainment" tvg-language="nld;pap" tvg-quality="720p",Voz Di Bonaire TV
 https://tv.westream.cloud/VozdiBonaireTV/VozdiBonaireTV.m3u8
@@ -4140,10 +4041,6 @@ https://ranacable.duckdns.org/ZodiakTv/index.m3u8
 
 #EXTINF:-1 tvg-id="ZonaPlayTV.cl" tvg-name="Zona Play TV" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",Zona Play TV
 https://tv1.mediacp.eu:3131/live/dilxbgxylive.m3u8
-
-#EXTINF:-1 tvg-id="Zoom.ua" tvg-name="Zoom" group-title="Entertainment" tvg-language="ukr" tvg-quality="1080p",Zoom
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://stream.mcquack.net/327/index.m3u8
 
 #EXTINF:-1 tvg-id="ZugloTV.hu" tvg-name="Zuglo TV" group-title="Entertainment" tvg-language="hun" tvg-quality="360p",Zuglo TV
 https://cloudfront44.lexanetwork.com:1344/freerelay/zuglotv.sdp/playlist.m3u8

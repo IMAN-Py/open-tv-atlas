@@ -5,9 +5,6 @@ http://31.148.48.15/A1/index.m3u8
 #EXTINF:-1 tvg-id="A1.ru" tvg-name="A1" group-title="Music" tvg-language="eng;rus" tvg-quality="576p",A1
 http://58.147.140.106:8000/play/a0ji/index.m3u8
 
-#EXTINF:-1 tvg-id="A1.ru" tvg-name="A1" group-title="Music" tvg-language="eng;rus" tvg-quality="576p",A1
-http://s7.merlive.am/Amedia1/index.m3u8
-
 #EXTINF:-1 tvg-id="ACECountryRadio.us" tvg-name="ACE Country Radio" group-title="Music" tvg-language="eng" tvg-quality="480p",ACE Country Radio
 https://2-fss-1.streamhoster.com/pl_122/206858-4412960-1/playlist.m3u8
 
@@ -29,6 +26,9 @@ https://videostream.jpbgdigital.com/NOWTV.m3u8
 #EXTINF:-1 tvg-id="ClubbingTV.us" tvg-name="Clubbing TV" group-title="Music" tvg-language="eng;fra" tvg-quality="576i",Clubbing TV
 https://d1j2csarxnwazk.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-uze1m6xh4fiyr-ssai-prd/master.m3u8
 
+#EXTINF:-1 tvg-id="ClublandTV.uk" tvg-name="Clubland TV" group-title="Music" tvg-language="eng" tvg-quality="576i",Clubland TV
+http://xu3echurojl5ncfywtv3g6bmzi.srv.us/play/a001
+
 #EXTINF:-1 tvg-id="DanceHits80.ru" tvg-name="DanceHits80" group-title="Music" tvg-language="eng;rus" tvg-quality="480i",DanceHits80
 http://dancehits80.denvs.ru:8080/index.m3u8
 
@@ -43,6 +43,9 @@ https://live2.tensila.com/heart-v-1.heartar/hls/live/mystream.m3u8
 
 #EXTINF:-1 tvg-id="HopeChannelPROYECTOJA.cr" tvg-name="Hope Channel PROYECTO JA" group-title="Family;Music;Religious" tvg-language="eng;spa" tvg-quality="360p",Hope Channel PROYECTO JA
 https://edge1-us-miami.picarto.tv/stream/hls/golive%2bXSTUDIOCODE/0_1/index.m3u8
+
+#EXTINF:-1 tvg-id="iHypnosisTV.uk" tvg-name="iHypnosis TV" group-title="Education;Lifestyle;Music;Relax" tvg-language="ces;eng" tvg-quality="360p",iHypnosis TV
+https://tv.ihypnosis.org.uk/live/index.m3u8
 
 #EXTINF:-1 tvg-id="JalwaTV.pk" tvg-name="Jalwa TV" group-title="Music" tvg-language="eng" tvg-quality="576i",Jalwa TV
 http://119.156.228.231:9983/stream/channelid/1893273325?profile=pass&ticket=B3DB50D5930411D593B973B8404789C46D3559B8
@@ -85,8 +88,20 @@ http://88.212.15.50/live/mb_sexy/index.m3u8
 #EXTVLCOPT:http-referrer=https://muzzone.tv/
 https://streams.adapto.kz/hls/live/muzzone/main_stream.m3u8
 
+#EXTINF:-1 tvg-id="Now70s.uk" tvg-name="Now 70s" group-title="Music" tvg-language="eng" tvg-quality="576i",Now 70s
+http://xu3echurojl5ncfywtv3g6bmzi.srv.us/play/a006
+
+#EXTINF:-1 tvg-id="Now80s.uk" tvg-name="Now 80s" group-title="Music" tvg-language="eng" tvg-quality="576i",Now 80s
+http://xu3echurojl5ncfywtv3g6bmzi.srv.us/play/a005
+
+#EXTINF:-1 tvg-id="Now90s00s.uk" tvg-name="Now 90s00s" group-title="Music" tvg-language="eng" tvg-quality="576i",Now 90s00s
+http://xu3echurojl5ncfywtv3g6bmzi.srv.us/play/a002
+
 #EXTINF:-1 tvg-id="Now90s00s.uk" tvg-name="Now 90s00s" group-title="Music" tvg-language="eng" tvg-quality="576p",Now 90s00s
 https://web-primeprimetv2026.onrender.com/playlist.m3u8
+
+#EXTINF:-1 tvg-id="NOWRock.uk" tvg-name="NOW Rock" group-title="Music" tvg-language="eng" tvg-quality="576i",NOW Rock
+http://xu3echurojl5ncfywtv3g6bmzi.srv.us/play/a007
 
 #EXTINF:-1 tvg-id="NOWRock.uk" tvg-name="NOW Rock" group-title="Music" tvg-language="eng" tvg-quality="480p",NOW Rock
 https://lightning-now90s-rakuten.amagi.tv/playlist.m3u8
@@ -118,9 +133,6 @@ https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83da
 
 #EXTINF:-1 tvg-id="TeleHit.mx" tvg-name="TeleHit" group-title="Music" tvg-language="eng;spa" tvg-quality="576p",TeleHit
 http://200.115.120.1:8000/play/ca048/index.m3u8
-
-#EXTINF:-1 tvg-id="Thats70s.uk" tvg-name="That's 70s" group-title="Music" tvg-language="eng" tvg-quality="576p",That's 70s
-http://92.114.85.72:8000/play/a0lc
 
 #EXTINF:-1 tvg-id="TZiK.fr" tvg-name="TZiK" group-title="Music" tvg-language="eng" tvg-quality="576i",TZiK
 https://54627d4fc5996.streamlock.net/tzik/tzik/chunklist.m3u8

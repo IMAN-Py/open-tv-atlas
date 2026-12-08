@@ -47,10 +47,6 @@ http://serv25.vintera.tv:8081/test/aris/playlist.m3u8
 #EXTINF:-1 tvg-id="Arktika24.ru" tvg-name="Arktika 24" group-title="General" tvg-language="rus" tvg-quality="1080p",Arktika 24
 https://live-gtrk.smotrim.ru/vgtrk/arhangelsk/arktika24-hd/index.m3u8
 
-#EXTINF:-1 tvg-id="ArmeniaTVSatellite.am" tvg-name="Armenia TV Satellite" group-title="General" tvg-language="hye;rus" tvg-quality="576p",Armenia TV Satellite
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/175/index.m3u8
-
 #EXTINF:-1 tvg-id="ARTNTV.us" tvg-name="ARTN TV" group-title="General" tvg-language="hye;rus" tvg-quality="1080p",ARTN TV
 https://streamer1.connectto.com/ARTN_mobile/index.m3u8
 
@@ -120,9 +116,6 @@ https://cdn4.skygo.mn/live/disk1/Channel_5/HLSv3-FTA/Channel_5.m3u8
 https://fs.uplink.kz/5_kanal/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="Channel7.kz" tvg-name="Channel 7" group-title="General" tvg-language="kaz;rus" tvg-quality="576p",Channel 7
-http://stream.mcquack.net/27/index.m3u8
-
-#EXTINF:-1 tvg-id="Channel7.kz" tvg-name="Channel 7" group-title="General" tvg-language="kaz;rus" tvg-quality="576p",Channel 7
 https://fs.uplink.kz/7_kanal/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="Channel8International.ru" tvg-name="Channel 8 International" group-title="General" tvg-language="rus" tvg-quality="576p",Channel 8 International
@@ -148,9 +141,6 @@ http://45.153.24.78/1TV/index.m3u8
 
 #EXTINF:-1 tvg-id="ChannelOne.ru" tvg-name="Channel One" group-title="General" tvg-language="rus" tvg-quality="720p",Channel One
 http://94.250.255.172/ptv/vitrina/ch.php?id=aHR0cHM6Ly9tZWRpYS5tZWRpYXZpdHJpbmEucnUvYmFsYW5jZXIvdjMvMXR2LzF0dmNoL3N0cmVhbXMuanNvbg
-
-#EXTINF:-1 tvg-id="ChannelOne.ru" tvg-name="Channel One" group-title="General" tvg-language="rus" tvg-quality="576p",Channel One
-http://s7.merlive.am/pervyj/index.m3u8
 
 #EXTINF:-1 tvg-id="ChannelOne.ru" tvg-name="Channel One" group-title="General" tvg-language="rus" tvg-quality="720p",Channel One
 https://edge1.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
@@ -197,10 +187,6 @@ http://tshift-1.telecoma.tv/enisei/index.m3u8
 #EXTINF:-1 tvg-id="Enisey.ru" tvg-name="Enisey" group-title="General" tvg-language="rus" tvg-quality="1080p",Enisey
 https://hls-eniseytv.cdnvideo.ru/eniseytv/stream1/playlist.m3u8
 
-#EXTINF:-1 tvg-id="eQtv.ua" tvg-name="eQtv" group-title="General" tvg-language="rus" tvg-quality="576i",eQtv
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-http://91.228.35.249:8001/1:0:1:72:2FA8:13E:820000:0:0:0
-
 #EXTINF:-1 tvg-id="Eurasia.ru" tvg-name="Eurasia" group-title="General" tvg-language="rus" tvg-quality="720p",Eurasia
 https://infochh.trkeurasia.ru/hlsinfoch/infochhd.m3u8
 
@@ -236,10 +222,6 @@ https://stream.qazcdn.net/ex6r514/jjtv/playlist.m3u8
 #EXTINF:-1 tvg-id="Kavkaz24.ru" tvg-name="Kavkaz 24" group-title="General" tvg-language="rus" tvg-quality="576p",Kavkaz 24
 https://live-gtrk.smotrim.ru/vgtrk/stavropol/kavkaz24-hd/index.m3u8
 
-#EXTINF:-1 tvg-id="KentronTV.am" tvg-name="Kentron TV" group-title="General" tvg-language="hye;rus" tvg-quality="1080p",Kentron TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/39/index.m3u8
-
 #EXTINF:-1 tvg-id="Khabar.kz" tvg-name="Khabar" group-title="General" tvg-language="kaz;rus" tvg-quality="576p",Khabar
 https://fs.uplink.kz/habar/mono.m3u8?token=onlinetv
 
@@ -253,16 +235,10 @@ https://stitch.teletarget.ru/api/v1/hls/504/158/index.m3u8
 http://89.218.30.37/ktklive/live.hq/playlist.m3u8
 
 #EXTINF:-1 tvg-id="KTK.kz" tvg-name="KTK" group-title="General" tvg-language="kaz;rus" tvg-quality="576p",KTK
-http://stream.mcquack.net/26/index.m3u8
-
-#EXTINF:-1 tvg-id="KTK.kz" tvg-name="KTK" group-title="General" tvg-language="kaz;rus" tvg-quality="576p",KTK
 https://fs.uplink.kz/ktk/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="KTK.kz" tvg-name="KTK" group-title="General" tvg-language="kaz;rus" tvg-quality="720p",KTK
 https://wz-kt.ktk.kz/ktklive/smil:ktk-live.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="KTOKUDA.ru" tvg-name="KTOKUDA" group-title="General" tvg-language="rus" tvg-quality="576p",KTOKUDA
-http://s7.merlive.am/ktokuda/index.m3u8
 
 #EXTINF:-1 tvg-id="Kuban24.ru" tvg-name="Kuban 24" group-title="General" tvg-language="rus" tvg-quality="480p",Kuban 24
 http://dmi3y-tv.online/hls/zabava/region/MAYK/CH_MAYKOP.m3u8
@@ -273,10 +249,6 @@ https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R04_KUBAN24/variant.m3u8
 
 #EXTINF:-1 tvg-id="KurajTV.ru" tvg-name="Kuraj-TV" group-title="General" tvg-language="rus" tvg-quality="576p",Kuraj-TV
 https://bsttv.bonus-tv.ru/cdn/kurai/playlist.m3u8
-
-#EXTINF:-1 tvg-id="LawTV.ru" tvg-name="Law TV" group-title="General" tvg-language="rus" tvg-quality="1080p",Law TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/406/index.m3u8
 
 #EXTINF:-1 tvg-id="LDPRTV.ru" tvg-name="LDPR TV" group-title="General" tvg-language="rus" tvg-quality="1080p",LDPR TV
 http://46.46.143.222:1935/live/mp4:ldpr.stream/playlist.m3u8
@@ -394,9 +366,6 @@ https://live-vestinn.cdnvideo.ru/vestinn/nn24-khl/playlist.m3u8
 https://rt-nw-novg-htlive.cdn.ngenix.net/hls/CH_R02_NOVGORODTV/variant.m3u8
 
 #EXTINF:-1 tvg-id="NTK.kz" tvg-name="NTK" group-title="General" tvg-language="kaz;rus" tvg-quality="576p",NTK
-http://stream.mcquack.net/389/index.m3u8
-
-#EXTINF:-1 tvg-id="NTK.kz" tvg-name="NTK" group-title="General" tvg-language="kaz;rus" tvg-quality="576p",NTK
 https://fs.uplink.kz/ntk/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="NTK21.ru" tvg-name="NTK 21" group-title="General" tvg-language="rus" tvg-quality="1080i",NTK 21
@@ -423,9 +392,6 @@ http://45.153.24.78/NTV/index.m3u8
 
 #EXTINF:-1 tvg-id="NTV.ru" tvg-name="NTV" group-title="General" tvg-language="rus" tvg-quality="1080p",NTV
 http://flussonic.linkintel.ru/ntv/index.m3u8
-
-#EXTINF:-1 tvg-id="NTV.ru" tvg-name="NTV" group-title="General" tvg-language="rus" tvg-quality="1080p",NTV
-http://s7.merlive.am/ntvhd/index.m3u8
 
 #EXTINF:-1 tvg-id="NTV.ru" tvg-name="NTV" group-title="General" tvg-language="rus" tvg-quality="1080p",NTV
 https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?e=2077050299&s=HSWg81JrQ3OqmwuWkEIDAQ&scheme=https
@@ -526,9 +492,6 @@ http://31.148.5.241/kanal_11/index.m3u8
 
 #EXTINF:-1 tvg-id="RENTV.ru" tvg-name="REN TV" group-title="General" tvg-language="rus" tvg-quality="576p",REN TV
 http://flussonic.linkintel.ru/ren_tv/index.m3u8
-
-#EXTINF:-1 tvg-id="RENTV.ru" tvg-name="REN TV" group-title="General" tvg-language="rus" tvg-quality="576p",REN TV
-http://s7.merlive.am/RENTV/index.m3u8
 
 #EXTINF:-1 tvg-id="RENTV.ru" tvg-name="REN TV" group-title="General" tvg-language="rus" tvg-quality="540p",REN TV
 #EXTVLCOPT:http-user-agent=WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer
@@ -722,9 +685,6 @@ http://live-gtrk.smotrim.ru/vgtrk/yakutsk/russia1-hd/index.m3u8
 
 #EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" group-title="General" tvg-language="rus" tvg-quality="1080p",Russia-1
 http://live-gtrk.smotrim.ru/vgtrk/yoshkar-ola/russia1-hd/index.m3u8
-
-#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" group-title="General" tvg-language="rus" tvg-quality="576p",Russia-1
-http://s7.merlive.am/Rossia1/index.m3u8
 
 #EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" group-title="General" tvg-language="rus" tvg-quality="1080p",Russia-1
 https://live-gtrk.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
@@ -1140,9 +1100,6 @@ http://51.158.144.33:2021/zvezda/index.m3u8
 
 #EXTINF:-1 tvg-id="Zvezda.ru" tvg-name="Zvezda" group-title="General" tvg-language="rus" tvg-quality="576p",Zvezda
 http://flussonic.linkintel.ru/zvezda/index.m3u8
-
-#EXTINF:-1 tvg-id="Zvezda.ru" tvg-name="Zvezda" group-title="General" tvg-language="rus" tvg-quality="576p",Zvezda
-http://s7.merlive.am/Zvezda/index.m3u8
 
 #EXTINF:-1 tvg-id="Zvezda.ru" tvg-name="Zvezda" group-title="General" tvg-language="rus" tvg-quality="576p",Zvezda
 https://fs.uplink.kz/zvezda/mono.m3u8?token=onlinetv

@@ -113,12 +113,6 @@ https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out
 #EXTINF:-1 tvg-id="FoodNetwork.ro" tvg-name="Food Network" group-title="Cooking" tvg-language="eng" tvg-quality="576i",Food Network
 https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/travil/usergenjc20r4rnd.m3u8
 
-#EXTINF:-1 tvg-id="FoodNetwork.ru" tvg-name="Food Network" group-title="Cooking" tvg-language="rus" tvg-quality="576p",Food Network
-http://s7.merlive.am/FoodNetwork/index.m3u8
-
-#EXTINF:-1 tvg-id="FoodNetwork.ru" tvg-name="Food Network" group-title="Cooking" tvg-language="rus" tvg-quality="1080p",Food Network
-http://stream.mcquack.net/298/index.m3u8
-
 #EXTINF:-1 tvg-id="FoodNetwork.us" tvg-name="Food Network" group-title="Cooking" tvg-language="eng" tvg-quality="720p",Food Network
 http://212.5.144.156:8080/foodnetwork/index.m3u8
 
@@ -178,9 +172,6 @@ http://213.91.179.28:8000/play/a03n
 
 #EXTINF:-1 tvg-id="Kochenpatoppen.se" tvg-name="Koch'en pa toppen" group-title="Cooking;Lifestyle" tvg-language="dan;eng" tvg-quality="720p",Koch'en pa toppen
 https://jmp2.uk/plu-660d667519ca71000849a1e1.m3u8
-
-#EXTINF:-1 tvg-id="Kuhnya.ru" tvg-name="Kuhnya" group-title="Cooking" tvg-language="rus" tvg-quality="576p",Kuhnya
-http://stream.mcquack.net/179/index.m3u8
 
 #EXTINF:-1 tvg-id="Kuhnya.ru" tvg-name="Kuhnya" group-title="Cooking" tvg-language="rus" tvg-quality="576p",Kuhnya
 https://stream8.cinerama.uz/1236/tracks-v1a1/mono.m3u8
@@ -271,12 +262,6 @@ http://31.148.48.15/Telekafe/index.m3u8
 
 #EXTINF:-1 tvg-id="Telecafe.ru" tvg-name="Telecafe" group-title="Cooking" tvg-language="rus" tvg-quality="576p",Telecafe
 http://88.212.15.50/live/test_telecafe_tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Telecafe.ru" tvg-name="Telecafe" group-title="Cooking" tvg-language="rus" tvg-quality="576p",Telecafe
-http://s7.merlive.am/telekafe/index.m3u8
-
-#EXTINF:-1 tvg-id="Telecafe.ru" tvg-name="Telecafe" group-title="Cooking" tvg-language="rus" tvg-quality="576p",Telecafe
-http://stream.mcquack.net/314/index.m3u8
 
 #EXTINF:-1 tvg-id="Telecafe.ru" tvg-name="Telecafe" group-title="Cooking" tvg-language="rus" tvg-quality="720p",Telecafe
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36

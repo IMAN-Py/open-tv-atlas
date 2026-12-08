@@ -21,6 +21,9 @@ http://117.161.133.51:81/gitv_live/G_CETV-1/G_CETV-1.m3u8?p=GITV
 #EXTINF:-1 tvg-id="CETV2.cn" tvg-name="CETV-2" group-title="Education" tvg-language="zho" tvg-quality="576p",CETV-2
 http://117.161.133.51:81/gitv_live/G_CETV-2/G_CETV-2.m3u8?p=GITV
 
+#EXTINF:-1 tvg-id="CETV3.cn" tvg-name="CETV-3" group-title="Documentary;Education" tvg-language="zho" tvg-quality="576i",CETV-3
+http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
+
 #EXTINF:-1 tvg-id="ChuzhouScienceEducationChannel.cn" tvg-name="Chuzhou Science & Education Channel" group-title="Education;Science" tvg-language="zho" tvg-quality="400p",Chuzhou Science & Education Channel
 http://live.cztv.cc:85/live/sjpd.m3u8
 

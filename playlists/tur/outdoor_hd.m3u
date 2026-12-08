@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="AgroTV.tr" tvg-name="Agro TV" group-title="Education;Outdoor" tvg-language="tur" tvg-quality="1080p",Agro TV
+https://agro.fatihdemirsoy.com:8181/memfs/master.m3u8
+
 #EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" group-title="Outdoor" tvg-language="bul;ces;eng;hun;rus;spa;tur;zho" tvg-quality="1080p",Love Nature
 https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8
 

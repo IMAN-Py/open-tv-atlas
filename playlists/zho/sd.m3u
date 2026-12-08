@@ -63,6 +63,9 @@ http://117.161.133.51:81/gitv_live/G_CETV-1/G_CETV-1.m3u8?p=GITV
 #EXTINF:-1 tvg-id="CETV2.cn" tvg-name="CETV-2" group-title="Education" tvg-language="zho" tvg-quality="576p",CETV-2
 http://117.161.133.51:81/gitv_live/G_CETV-2/G_CETV-2.m3u8?p=GITV
 
+#EXTINF:-1 tvg-id="CETV3.cn" tvg-name="CETV-3" group-title="Documentary;Education" tvg-language="zho" tvg-quality="576i",CETV-3
+http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
+
 #EXTINF:-1 tvg-id="CGTN.cn" tvg-name="CGTN" group-title="News" tvg-language="eng;zho" tvg-quality="576i",CGTN
 https://dash4.antik.sk/live/test_cgtn/playlist.m3u8
 
@@ -198,6 +201,9 @@ https://hoytv-live-stream.hoy.tv/ch76/va2-index.m3u8
 
 #EXTINF:-1 tvg-id="HunanEconomyChannel.cn" tvg-name="Hunan Economy Channel" group-title="General" tvg-language="zho" tvg-quality="576i",Hunan Economy Channel
 https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
+
+#EXTINF:-1 tvg-id="HunanEntertainmentChannel.cn" tvg-name="Hunan Entertainment Channel" group-title="Entertainment" tvg-language="zho" tvg-quality="576i",Hunan Entertainment Channel
+http://192.151.150.154/live/hnyl.m3u8
 
 #EXTINF:-1 tvg-id="HunanNewsChannel.cn" tvg-name="Hunan News Channel" group-title="News" tvg-language="zho" tvg-quality="576i",Hunan News Channel
 http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8

@@ -9,9 +9,6 @@ https://iptv.prosto.tv/ch171/index.m3u8
 #EXTVLCOPT:http-user-agent=curl/8.16.0
 https://ext.cdn.nashnet.tv/228.0.0.136/index.m3u8
 
-#EXTINF:-1 tvg-id="DIM.ua" tvg-name="DIM" group-title="General" tvg-language="ukr" tvg-quality="576p",DIM
-http://stream.mcquack.net/383/index.m3u8
-
 #EXTINF:-1 tvg-id="DIM.ua" tvg-name="DIM" group-title="General" tvg-language="ukr" tvg-quality="576i",DIM
 https://dash2.antik.sk/live/telekanal_dim/playlist.m3u8
 

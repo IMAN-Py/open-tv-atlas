@@ -47,6 +47,9 @@ http://212.5.144.156:8080/boomerang/index.m3u8
 #EXTINF:-1 tvg-id="Boomerang.us" tvg-name="Boomerang" group-title="Kids" tvg-language="eng;spa" tvg-quality="720p",Boomerang
 http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
 
+#EXTINF:-1 tvg-id="BotflixKids.us" tvg-name="Botflix Kids" group-title="Animation;Kids" tvg-language="eng" tvg-quality="1080p",Botflix Kids
+https://hls.botflix.tv/kids/index.m3u8
+
 #EXTINF:-1 tvg-id="BratTV.us" tvg-name="Brat TV" group-title="Kids" tvg-language="eng" tvg-quality="720p",Brat TV
 https://amg00350-amg00350c1-klowdtv-us-2536.playouts.now.amagi.tv/playlist/amg00350-bratstudiofast-brat-klowdtvus/playlist.m3u8
 

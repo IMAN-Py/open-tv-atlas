@@ -23,22 +23,6 @@ https://streamer01.xploretv.si/__cl/cg:prod/__c/A1_SI_AKANALHD_ott/__op/dash-def
 #EXTINF:-1 tvg-id="Rai3.it" tvg-name="Rai 3" group-title="Uncategorized" tvg-language="ita;slv" tvg-quality="408p",Rai 3
 https://tgrfriulibis-live.akamaized.net/hls/live/2025579/tgrfriulibis/tgrfriulibis/playlist.m3u8
 
-#EXTINF:-1 tvg-id="StarChannel.si" tvg-name="Star Channel" group-title="Movies" tvg-language="slv" tvg-quality="576i",Star Channel
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
-http://92.36.202.5:10001/play/a01s
-
-#EXTINF:-1 tvg-id="StarCrime.si" tvg-name="Star Crime" group-title="Series" tvg-language="slv" tvg-quality="576i",Star Crime
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
-http://92.36.202.5:10001/play/a02o
-
-#EXTINF:-1 tvg-id="StarLife.si" tvg-name="Star Life" group-title="Series" tvg-language="slv" tvg-quality="576i",Star Life
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
-http://92.36.202.5:10001/play/a02n
-
-#EXTINF:-1 tvg-id="StarMovies.si" tvg-name="Star Movies" group-title="Movies" tvg-language="slv" tvg-quality="576i",Star Movies
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
-http://92.36.202.5:10001/play/a01o
-
 #EXTINF:-1 tvg-id="TelevizijaUrslja.si" tvg-name="Televizija Urslja" group-title="General" tvg-language="slv" tvg-quality="1080p",Televizija Urslja
 http://ott.sgn.net/hls/tvurslja.m3u8
 

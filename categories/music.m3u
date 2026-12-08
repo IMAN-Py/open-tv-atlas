@@ -38,9 +38,6 @@ https://itthls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="4Music.fr" tvg-name="4 Music" group-title="Music" tvg-language="fas" tvg-quality="720p",4 Music
 https://musichls.persiana.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="4everMusic.ua" tvg-name="4ever Music" group-title="Music" tvg-language="ukr" tvg-quality="1080p",4ever Music
-http://stream.mcquack.net/257/index.m3u8
-
 #EXTINF:-1 tvg-id="4Kurd.fr" tvg-name="4Kurd" group-title="Music" tvg-language="fas;kur" tvg-quality="576i",4Kurd
 https://4kuhls.persiana.live/hls/stream.m3u8
 
@@ -155,9 +152,6 @@ http://31.148.48.15/A1/index.m3u8
 
 #EXTINF:-1 tvg-id="A1.ru" tvg-name="A1" group-title="Music" tvg-language="eng;rus" tvg-quality="576p",A1
 http://58.147.140.106:8000/play/a0ji/index.m3u8
-
-#EXTINF:-1 tvg-id="A1.ru" tvg-name="A1" group-title="Music" tvg-language="eng;rus" tvg-quality="576p",A1
-http://s7.merlive.am/Amedia1/index.m3u8
 
 #EXTINF:-1 tvg-id="A2iMusic.sn" tvg-name="A2i Music" group-title="Music" tvg-language="fra;wol" tvg-quality="720p",A2i Music
 https://stream.sen-gt.com/A2iMusic/myStream/playlist.m3u8
@@ -366,9 +360,6 @@ https://fl.biztv.media/music_720_QAKpGmVUjaPApCNjpsgBxrdqNihAkl/index.m3u8
 #EXTINF:-1 tvg-id="BIZMusic.uz" tvg-name="BIZ Music" group-title="Music" tvg-language="uzb" tvg-quality="1080p",BIZ Music
 https://stream8.cinerama.uz/1212/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-id="Black.ua" tvg-name="Black" group-title="Music" tvg-language="ukr" tvg-quality="1080p",Black
-http://stream.mcquack.net/283/index.m3u8
-
 #EXTINF:-1 tvg-id="BOKTV.za" tvg-name="BOKTV" group-title="Music" tvg-language="afr;eng" tvg-quality="720p",BOKTV
 https://livestream2.bokradio.co.za/hls/Bok5c.m3u8
 
@@ -401,17 +392,11 @@ http://31.148.48.15/Bridge_TV/index.m3u8
 #EXTINF:-1 tvg-id="BRIDGE.ru" tvg-name="BRIDGE" group-title="Music" tvg-language="rus" tvg-quality="576p",BRIDGE
 http://58.147.140.106:8000/play/a0hw/index.m3u8
 
-#EXTINF:-1 tvg-id="BRIDGE.ru" tvg-name="BRIDGE" group-title="Music" tvg-language="rus" tvg-quality="576p",BRIDGE
-http://stream.mcquack.net/318/index.m3u8
-
 #EXTINF:-1 tvg-id="BRIDGEClassic.ru" tvg-name="BRIDGE Classic" group-title="Classic;Music" tvg-language="rus" tvg-quality="576p",BRIDGE Classic
 http://31.148.48.15/Bridge_TV_Classic/index.m3u8
 
 #EXTINF:-1 tvg-id="BRIDGEClassic.ru" tvg-name="BRIDGE Classic" group-title="Classic;Music" tvg-language="rus" tvg-quality="576p",BRIDGE Classic
 http://5.188.159.128:8070/Bridge_TV_Classic/index.m3u8
-
-#EXTINF:-1 tvg-id="BRIDGEClassic.ru" tvg-name="BRIDGE Classic" group-title="Classic;Music" tvg-language="rus" tvg-quality="576p",BRIDGE Classic
-http://stream.mcquack.net/272/index.m3u8
 
 #EXTINF:-1 tvg-id="BRIDGEClassic.ru" tvg-name="BRIDGE Classic" group-title="Classic;Music" tvg-language="rus" tvg-quality="576p",BRIDGE Classic
 https://fs.uplink.kz/bridge_classic/mono.m3u8?token=onlinetv
@@ -422,20 +407,11 @@ https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff09f290affe00013a80a9/720p.m3u8
 #EXTINF:-1 tvg-id="BRIDGEDeluxe.ru" tvg-name="BRIDGE Deluxe" group-title="Music" tvg-language="rus" tvg-quality="1080p",BRIDGE Deluxe
 http://31.148.48.15/Bridge_TV_HD/index.m3u8
 
-#EXTINF:-1 tvg-id="BRIDGEDeluxe.ru" tvg-name="BRIDGE Deluxe" group-title="Music" tvg-language="rus" tvg-quality="576p",BRIDGE Deluxe
-http://stream.mcquack.net/92/index.m3u8
-
 #EXTINF:-1 tvg-id="BRIDGEHits.ru" tvg-name="BRIDGE Hits" group-title="Music" tvg-language="rus" tvg-quality="576p",BRIDGE Hits
 http://31.148.48.15/Bridge_TV_Dance/index.m3u8
 
 #EXTINF:-1 tvg-id="BRIDGEHits.ru" tvg-name="BRIDGE Hits" group-title="Music" tvg-language="rus" tvg-quality="576p",BRIDGE Hits
 http://5.188.159.128:8070/Bridge_TV_Hits/index.m3u8
-
-#EXTINF:-1 tvg-id="BRIDGEHits.ru" tvg-name="BRIDGE Hits" group-title="Music" tvg-language="rus" tvg-quality="576p",BRIDGE Hits
-http://s7.merlive.am/BRIDGETV/index.m3u8
-
-#EXTINF:-1 tvg-id="BRIDGEHits.ru" tvg-name="BRIDGE Hits" group-title="Music" tvg-language="rus" tvg-quality="576p",BRIDGE Hits
-http://stream.mcquack.net/320/index.m3u8
 
 #EXTINF:-1 tvg-id="BRIDGEJazz.ru" tvg-name="BRIDGE Jazz" group-title="Music" tvg-language="rus" tvg-quality="720p",BRIDGE Jazz
 https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0a0390affe00013a80aa/720p.m3u8
@@ -527,9 +503,6 @@ http://45.171.64.30:6060/play/a010
 #EXTINF:-1 tvg-id="ClaroMusicaTV.co" tvg-name="Claro Musica TV" group-title="Music" tvg-language="spa" tvg-quality="1080p",Claro Musica TV
 http://45.171.64.30:6060/play/a010/index.m3u8
 
-#EXTINF:-1 tvg-id="ClassicMusic.ru" tvg-name="Classic Music" group-title="Music" tvg-language="rus" tvg-quality="1080p",Classic Music
-http://stream.mcquack.net/312/index.m3u8
-
 #EXTINF:-1 tvg-id="Classica.us" tvg-name="Classica" group-title="Music" tvg-language="eng" tvg-quality="720p",Classica
 https://jmp2.uk/plu-5f779951372da90007fd45e8.m3u8
 
@@ -538,6 +511,9 @@ https://a-cdn.klowdtv.com/live3/clubbingtv_720p/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ClubbingTV.us" tvg-name="Clubbing TV" group-title="Music" tvg-language="eng;fra" tvg-quality="576i",Clubbing TV
 https://d1j2csarxnwazk.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-uze1m6xh4fiyr-ssai-prd/master.m3u8
+
+#EXTINF:-1 tvg-id="ClublandTV.uk" tvg-name="Clubland TV" group-title="Music" tvg-language="eng" tvg-quality="576i",Clubland TV
+http://xu3echurojl5ncfywtv3g6bmzi.srv.us/play/a001
 
 #EXTINF:-1 tvg-id="CMCTV.hr" tvg-name="CMC TV" group-title="Music" tvg-language="hrv" tvg-quality="1080p",CMC TV
 https://stream.cmctv.hr:49998/cmc/live.m3u8
@@ -767,17 +743,11 @@ https://diy3vq1irs76a.cloudfront.net/78e9244a64104ef48987207cea0cf20b/index.m3u8
 #EXTINF:-1 tvg-id="ETVMusic.in" tvg-name="ETV Music" group-title="Music" tvg-language="tel" tvg-quality="1080p",ETV Music
 https://mumbai-edge.smartplaytv.in/ETVABHIRUCHI/index.m3u8
 
-#EXTINF:-1 tvg-id="EUMusic.ua" tvg-name="EU Music" group-title="Music" tvg-language="ukr" tvg-quality="1080p",EU Music
-http://stream.mcquack.net/261/index.m3u8
-
 #EXTINF:-1 tvg-id="EuroIndieMusicChartTV.it" tvg-name="Euro Indie Music Chart TV" group-title="Music" tvg-language="ita" tvg-quality="360p",Euro Indie Music Chart TV
 http://178.33.224.197:1935/euroindiemusic/euroindiemusic/playlist.m3u8
 
 #EXTINF:-1 tvg-id="EuropaPlusTV.ru" tvg-name="Europa Plus TV" group-title="Music" tvg-language="rus" tvg-quality="1080p",Europa Plus TV
 http://31.148.48.15/Europa_Plus_HD/index.m3u8
-
-#EXTINF:-1 tvg-id="EuropaPlusTV.ru" tvg-name="Europa Plus TV" group-title="Music" tvg-language="rus" tvg-quality="576p",Europa Plus TV
-http://stream.mcquack.net/184/index.m3u8
 
 #EXTINF:-1 tvg-id="EuropaPlusTV.ru" tvg-name="Europa Plus TV" group-title="Music" tvg-language="rus" tvg-quality="576p",Europa Plus TV
 https://fs.uplink.kz/europa_plus/mono.m3u8?token=onlinetv
@@ -871,9 +841,6 @@ https://stream.fomixmedia.nl/FomixTV/video.m3u8
 http://185.121.1.163:8083/THTMusic/index.m3u8
 
 #EXTINF:-1 tvg-id="FONMusic.ru" tvg-name="FON Music" group-title="Music" tvg-language="rus" tvg-quality="576p",FON Music
-http://s7.merlive.am/TNTMusic/index.m3u8
-
-#EXTINF:-1 tvg-id="FONMusic.ru" tvg-name="FON Music" group-title="Music" tvg-language="rus" tvg-quality="576p",FON Music
 https://stream8.cinerama.uz/1272/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="FTV.uz" tvg-name="FTV" group-title="Music" tvg-language="uzb" tvg-quality="576p",FTV
@@ -921,9 +888,6 @@ https://rds3.desdeparaguay.net/gotv/gotv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="GugakTV.kr" tvg-name="Gugak TV" group-title="Music" tvg-language="kor" tvg-quality="1080p",Gugak TV
 https://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8
-
-#EXTINF:-1 tvg-id="HtMusicChannel.hu" tvg-name="H!t Music Channel" group-title="Music" tvg-language="hun" tvg-quality="480p",H!t Music Channel
-http://hitmusic.hu/hitmusic.m3u8
 
 #EXTINF:-1 tvg-id="HtMusicChannel.ro" tvg-name="H!t Music Channel" group-title="Music" tvg-language="ron" tvg-quality="576i",H!t Music Channel
 http://91.235.165.117:8001/play/a01e/index.m3u8
@@ -999,6 +963,9 @@ https://vdo2.pro-fhi.net:3769/stream/play.m3u8
 #EXTINF:-1 tvg-id="IDJTV.rs" tvg-name="IDJTV" group-title="Music" tvg-language="srp" tvg-quality="576p",IDJTV
 https://best-str.umn.cdn.united.cloud/stream?channel=idjhd&p=In$trum300na765ta&player=m3u8&sp=idjtv&stream=hp1400&u=idjtv
 
+#EXTINF:-1 tvg-id="iHypnosisTV.uk" tvg-name="iHypnosis TV" group-title="Education;Lifestyle;Music;Relax" tvg-language="ces;eng" tvg-quality="360p",iHypnosis TV
+https://tv.ihypnosis.org.uk/live/index.m3u8
+
 #EXTINF:-1 tvg-id="ImagenFM1051.hn" tvg-name="Imagen FM 105.1" group-title="Music" tvg-language="spa" tvg-quality="720p",Imagen FM 105.1
 https://streaming.imagenfm105-1.com/hls/stream.m3u8
 
@@ -1017,10 +984,6 @@ https://online.tvimpact.live/hls/impact_tv.m3u8
 
 #EXTINF:-1 tvg-id="InfinitaTV.ec" tvg-name="Infinita TV" group-title="Music" tvg-language="spa" tvg-quality="1080p",Infinita TV
 https://s2.tvdatta.com:3753/hybrid/play.m3u8
-
-#EXTINF:-1 tvg-id="InRatingTV.ua" tvg-name="InRating TV" group-title="Music" tvg-language="ukr" tvg-quality="1080p",InRating TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/147/index.m3u8
 
 #EXTINF:-1 tvg-id="Insync.in" tvg-name="Insync" group-title="Music" tvg-language="hin" tvg-quality="576p",Insync
 https://d1msejlow1t3l4.cloudfront.net/fta/insync/playlist.m3u8
@@ -1255,14 +1218,6 @@ https://m-1.data.lt/m-1/smil:m-1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="M1.ua" tvg-name="M1" group-title="Music" tvg-language="ukr" tvg-quality="1080p",M1
 http://dtv.vol.net.ua/M1-HD/index.m3u8
 
-#EXTINF:-1 tvg-id="M1.ua" tvg-name="M1" group-title="Music" tvg-language="ukr" tvg-quality="1080p",M1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://stream.mcquack.net/218/index.m3u8
-
-#EXTINF:-1 tvg-id="M2.ua" tvg-name="M2" group-title="Music" tvg-language="ukr" tvg-quality="1080p",M2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://stream.mcquack.net/330/index.m3u8
-
 #EXTINF:-1 tvg-id="m2oTV.it" tvg-name="m2o TV" group-title="Music" tvg-language="ita" tvg-quality="1080p",m2o TV
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/playlist.m3u8
 
@@ -1347,9 +1302,6 @@ http://185.228.163.146:8000/play/a00g/index.m3u8
 #EXTINF:-1 tvg-id="MCMTop.ru" tvg-name="MCM Top" group-title="Music" tvg-language="fra" tvg-quality="576p",MCM Top
 http://46.32.176.50/mcmtop/index.m3u8
 
-#EXTINF:-1 tvg-id="MCMTop.ru" tvg-name="MCM Top" group-title="Music" tvg-language="fra" tvg-quality="576p",MCM Top
-http://s7.merlive.am/vipserial/index.m3u8
-
 #EXTINF:-1 tvg-id="MCN6MusicChannel.us" tvg-name="MCN6 Music Channel" group-title="Animation;Kids;Music" tvg-language="eng" tvg-quality="1080p",MCN6 Music Channel
 https://d18fcxaqfnwjhj.cloudfront.net/CDN_Ingest/MCN6_MUSIC.smil/Playlist.m3u8
 
@@ -1388,9 +1340,6 @@ http://92.180.26.103/stream/62/index.m3u8
 #EXTINF:-1 tvg-id="MezzoLive.fr" tvg-name="Mezzo Live" group-title="Music" tvg-language="eng" tvg-quality="576i",Mezzo Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://45.84.187.172:3001/udp/239.10.10.76:5000
-
-#EXTINF:-1 tvg-id="MezzoLive.fr" tvg-name="Mezzo Live" group-title="Music" tvg-language="eng" tvg-quality="1080p",Mezzo Live
-http://stream.mcquack.net/276/index.m3u8
 
 #EXTINF:-1 tvg-id="MezzoLive.fr" tvg-name="Mezzo Live" group-title="Music" tvg-language="eng" tvg-quality="576i",Mezzo Live
 https://test.946985.filegear-sg.me/proxy/749755700e4ed9c6
@@ -1586,12 +1535,6 @@ http://31.148.5.241/kanal_20/index.m3u8
 http://46.32.176.50/muztv/index.m3u8
 
 #EXTINF:-1 tvg-id="MuzTV.ru" tvg-name="Muz-TV" group-title="Music" tvg-language="rus" tvg-quality="576p",Muz-TV
-http://s7.merlive.am/muztv/index.m3u8
-
-#EXTINF:-1 tvg-id="MuzTV.ru" tvg-name="Muz-TV" group-title="Music" tvg-language="rus" tvg-quality="576p",Muz-TV
-http://stream.mcquack.net/86/index.m3u8
-
-#EXTINF:-1 tvg-id="MuzTV.ru" tvg-name="Muz-TV" group-title="Music" tvg-language="rus" tvg-quality="576p",Muz-TV
 https://fs.uplink.kz/muz_tv/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="MuzTV.ru" tvg-name="Muz-TV" group-title="Music" tvg-language="rus" tvg-quality="1080p",Muz-TV
@@ -1628,14 +1571,8 @@ https://kino-1.catcast.tv/content/37745/index.m3u8
 #EXTINF:-1 tvg-id="MuzykaKino.ru" tvg-name="Muzyka Kino" group-title="Music" tvg-language="rus" tvg-quality="480p",Muzyka Kino
 https://kino-1.catcast.tv/content/37739/index.m3u8
 
-#EXTINF:-1 tvg-id="MuzykaLive.ru" tvg-name="Muzyka Live" group-title="Music" tvg-language="rus" tvg-quality="576p",Muzyka Live
-http://stream.mcquack.net/303/index.m3u8
-
 #EXTINF:-1 tvg-id="MuzykaPervogo.ru" tvg-name="Muzyka Pervogo" group-title="Music" tvg-language="rus;ukr" tvg-quality="576p",Muzyka Pervogo
 http://88.212.15.50/live/test_muzyka_pervogo/playlist.m3u8
-
-#EXTINF:-1 tvg-id="MuzykaPervogo.ru" tvg-name="Muzyka Pervogo" group-title="Music" tvg-language="rus;ukr" tvg-quality="576p",Muzyka Pervogo
-http://stream.mcquack.net/153/index.m3u8
 
 #EXTINF:-1 tvg-id="MuzykaPervogo.ru" tvg-name="Muzyka Pervogo" group-title="Music" tvg-language="rus;ukr" tvg-quality="1080p",Muzyka Pervogo
 https://stream8.cinerama.uz/1201/tracks-v1a1/mono.m3u8
@@ -1677,6 +1614,9 @@ https://live.noroc.tv/noroc/noroc.m3u8
 #EXTINF:-1 tvg-id="NorocTV.md" tvg-name="Noroc TV" group-title="Music" tvg-language="ron" tvg-quality="576i",Noroc TV
 https://media.noroc.tv/noroc/bitrate_1080p.m3u8
 
+#EXTINF:-1 tvg-id="Now70s.uk" tvg-name="Now 70s" group-title="Music" tvg-language="eng" tvg-quality="576i",Now 70s
+http://xu3echurojl5ncfywtv3g6bmzi.srv.us/play/a006
+
 #EXTINF:-1 tvg-id="Now70s.uk" tvg-name="Now 70s" group-title="Music" tvg-language="eng" tvg-quality="720p",Now 70s
 https://amg01076-amg01076c1-samsung-gb-6682.playouts.now.amagi.tv/playlist.m3u8
 
@@ -1688,6 +1628,9 @@ https://lightning-now70s-samsungnz.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Now70s.uk" tvg-name="Now 70s" group-title="Music" tvg-language="eng" tvg-quality="720p",Now 70s
 https://lightningnow70-samsungau.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Now80s.uk" tvg-name="Now 80s" group-title="Music" tvg-language="eng" tvg-quality="576i",Now 80s
+http://xu3echurojl5ncfywtv3g6bmzi.srv.us/play/a005
 
 #EXTINF:-1 tvg-id="Now80s.uk" tvg-name="Now 80s" group-title="Music" tvg-language="eng" tvg-quality="720p",Now 80s
 https://lightning-now80s-rakuten.amagi.tv/playlist.m3u8
@@ -1707,6 +1650,9 @@ https://lightningnow80-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Now80s.uk" tvg-name="Now 80s" group-title="Music" tvg-language="eng" tvg-quality="1080p",Now 80s
 https://samsunguk-lightning-now80s-samsunguk-n908q.amagi.tv/playlist/samsunguk-lightning-now80s-samsunguk/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Now90s00s.uk" tvg-name="Now 90s00s" group-title="Music" tvg-language="eng" tvg-quality="576i",Now 90s00s
+http://xu3echurojl5ncfywtv3g6bmzi.srv.us/play/a002
+
 #EXTINF:-1 tvg-id="Now90s00s.uk" tvg-name="Now 90s00s" group-title="Music" tvg-language="eng" tvg-quality="1080p",Now 90s00s
 https://amg01076-amg01076c19-rakuten-gb-8653.playouts.now.amagi.tv/playlist/amg01076-lightning-now90s00s-rakutengb/playlist.m3u8
 
@@ -1724,6 +1670,9 @@ https://jmp2.uk/plu-660c209e19ca71000846cf38.m3u8
 
 #EXTINF:-1 tvg-id="Now90s00s.uk" tvg-name="Now 90s00s" group-title="Music" tvg-language="eng" tvg-quality="576p",Now 90s00s
 https://web-primeprimetv2026.onrender.com/playlist.m3u8
+
+#EXTINF:-1 tvg-id="NOWRock.uk" tvg-name="NOW Rock" group-title="Music" tvg-language="eng" tvg-quality="576i",NOW Rock
+http://xu3echurojl5ncfywtv3g6bmzi.srv.us/play/a007
 
 #EXTINF:-1 tvg-id="NOWRock.uk" tvg-name="NOW Rock" group-title="Music" tvg-language="eng" tvg-quality="720p",NOW Rock
 https://jmp2.uk/plu-6568a78d635c3c0008765f41.m3u8
@@ -1766,9 +1715,6 @@ https://mn-nl.mncdn.com/blutv_nr12/live.m3u8
 
 #EXTINF:-1 tvg-id="o2tv.ru" tvg-name="o2tv" group-title="Music" tvg-language="rus" tvg-quality="720p",o2tv
 http://31.148.48.15/O2_HD/index.m3u8
-
-#EXTINF:-1 tvg-id="o2tv.ru" tvg-name="o2tv" group-title="Music" tvg-language="rus" tvg-quality="576p",o2tv
-http://s7.merlive.am/o2tv/index.m3u8
 
 #EXTINF:-1 tvg-id="Ocko.cz" tvg-name="Ocko" group-title="Music" tvg-language="ces" tvg-quality="540p",Ocko
 https://ocko-live-dash.ssl.cdn.cra.cz/cra_live2/ocko.stream.1.smil/playlist.m3u8
@@ -1901,6 +1847,9 @@ http://connectiktv.ddns.net:5000/playtv/@playtv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="PlayTV.gr" tvg-name="Play TV" group-title="Music" tvg-language="ell" tvg-quality="480p",Play TV
 http://web.onair-radio.eu:1935/Alpha-Host/Alpha-Host/playlist.m3u8
+
+#EXTINF:-1 tvg-id="PleasantProgramming.us" tvg-name="Pleasant Programming" group-title="Music;Relax" tvg-language="eng" tvg-quality="1080p",Pleasant Programming
+https://hls.botflix.tv/pleasant-programming/index.m3u8
 
 #EXTINF:-1 tvg-id="PlutoTVShowsporStingray.us" tvg-name="Pluto TV Shows por Stingray" group-title="Music" tvg-language="por" tvg-quality="720p",Pluto TV Shows por Stingray
 https://jmp2.uk/plu-604b91e0692f770007d9f33f.m3u8
@@ -2340,9 +2289,6 @@ http://185.121.1.163:8083/RuTV/index.m3u8
 #EXTINF:-1 tvg-id="RUTV.ru" tvg-name="RU.TV" group-title="Music" tvg-language="rus" tvg-quality="576p",RU.TV
 http://31.148.48.15/RU_TV/index.m3u8
 
-#EXTINF:-1 tvg-id="RUTV.ru" tvg-name="RU.TV" group-title="Music" tvg-language="rus" tvg-quality="576p",RU.TV
-http://stream.mcquack.net/109/index.m3u8
-
 #EXTINF:-1 tvg-id="RUTV.ru" tvg-name="RU.TV" group-title="Music" tvg-language="rus" tvg-quality="1080p",RU.TV
 https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
 
@@ -2366,9 +2312,6 @@ http://38.134.250.110:8000/play/a01p/index.m3u8
 
 #EXTINF:-1 tvg-id="RumbaMixTV.pe" tvg-name="RumbaMix TV" group-title="Music" tvg-language="spa" tvg-quality="720p",RumbaMix TV
 https://live-evg5.tv360.bitel.com.pe/bitel/mixtvSRT/playlist.m3u8
-
-#EXTINF:-1 tvg-id="RussianMusicBox.ru" tvg-name="Russian MusicBox" group-title="Music" tvg-language="rus" tvg-quality="576p",Russian MusicBox
-http://stream.mcquack.net/319/index.m3u8
 
 #EXTINF:-1 tvg-id="SaborTV.cl" tvg-name="Sabor TV" group-title="Music" tvg-language="spa" tvg-quality="720p",Sabor TV
 https://v1.tustreaming.cl/sabortv/index.m3u8
@@ -2723,9 +2666,6 @@ https://stream.tequilamusic.net/hls/tequila_tv.m3u8
 #EXTINF:-1 tvg-id="TezaurTV.md" tvg-name="Tezaur TV" group-title="Music" tvg-language="ron" tvg-quality="576i",Tezaur TV
 https://tezaurtv.md/stream/index.m3u8
 
-#EXTINF:-1 tvg-id="Thats70s.uk" tvg-name="That's 70s" group-title="Music" tvg-language="eng" tvg-quality="576p",That's 70s
-http://92.114.85.72:8000/play/a0lc
-
 #EXTINF:-1 tvg-id="Thats70s.uk" tvg-name="That's 70s" group-title="Music" tvg-language="eng" tvg-quality="720p",That's 70s
 https://jmp2.uk/plu-69ef53e12f4d2b4f9c582e76.m3u8
 
@@ -3061,9 +3001,6 @@ https://streamtv.onliv3.online:1936/karibtv/karibtv/playlist.m3u8
 #EXTINF:-1 tvg-id="TZiK.fr" tvg-name="TZiK" group-title="Music" tvg-language="eng" tvg-quality="576i",TZiK
 https://54627d4fc5996.streamlock.net/tzik/tzik/chunklist.m3u8
 
-#EXTINF:-1 tvg-id="UAMusic.ua" tvg-name="UA Music" group-title="Music" tvg-language="ukr" tvg-quality="1080p",UA Music
-http://stream.mcquack.net/281/index.m3u8
-
 #EXTINF:-1 tvg-id="UltimateTV.in" tvg-name="Ultimate TV" group-title="Music" tvg-language="tam" tvg-quality="576p",Ultimate TV
 https://mumbai-edge.smartplaytv.in/utv/index.m3u8
 
@@ -3220,6 +3157,9 @@ https://d2hdqrshyzxswl.cloudfront.net/Vevo_Retro_Rock.m3u8
 #EXTINF:-1 tvg-id="VevoTrueSchoolHipHop.us" tvg-name="Vevo True School Hip-Hop" group-title="Music" tvg-language="eng" tvg-quality="480i",Vevo True School Hip-Hop
 https://jmp2.uk/plu-61d4c2817a823d00070ba53e.m3u8
 
+#EXTINF:-1 tvg-id="VH010.us" tvg-name="VH010" group-title="Music" tvg-language="eng" tvg-quality="1080p",VH010
+https://hls.botflix.tv/vh010/index.m3u8
+
 #EXTINF:-1 tvg-id="VH1.us" tvg-name="VH1" group-title="Music" tvg-language="eng" tvg-quality="1080p",VH1
 http://23.237.104.106:8080/USA_VH1/index.m3u8
 
@@ -3346,7 +3286,4 @@ https://mumbai-edge.smartplaytv.in/Zoom/index.m3u8
 
 #EXTINF:-1 tvg-id="ZweiMusicTelevision.de" tvg-name="Zwei Music Television" group-title="Music" tvg-language="deu" tvg-quality="576i",Zwei Music Television
 https://zweiapp.b-cdn.net/1080p/index.m3u8
-
-#EXTINF:-1 tvg-id="VivaLatino.ua" tvg-name="¡Viva Latino!" group-title="Music" tvg-language="ukr" tvg-quality="1080p",¡Viva Latino!
-http://stream.mcquack.net/285/index.m3u8
 

@@ -265,9 +265,8 @@ https://brightonco.cablecast.tv/live-4/live/live.m3u8
 #EXTINF:-1 tvg-id="KernCountyTV.us" tvg-name="Kern County TV" group-title="Legislative" tvg-language="eng" tvg-quality="720p",Kern County TV
 https://cdn3.wowza.com/5/dk84U1p2UUdoMGxT/kern/G0169_003/playlist.m3u8
 
-#EXTINF:-1 tvg-id="KnessetChannel.il" tvg-name="Knesset Channel" group-title="Legislative" tvg-language="heb" tvg-quality="576p",Knesset Channel
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/48/index.m3u8
+#EXTINF:-1 tvg-id="KnessetChannel.il" tvg-name="Knesset Channel" group-title="Legislative" tvg-language="heb" tvg-quality="576i",Knesset Channel
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/kneset/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="KTV.kr" tvg-name="KTV" group-title="Legislative;News" tvg-language="kor" tvg-quality="1080p",KTV
 https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8
@@ -429,10 +428,6 @@ https://pbcvideostreams1.pbc.gov/memfs/1af49f9a-6b90-4ec2-a640-7f65ceebed4a.m3u8
 
 #EXTINF:-1 tvg-id="PCTV26.us" tvg-name="PCTV 26" group-title="Legislative" tvg-language="eng" tvg-quality="480p",PCTV 26
 https://cdn3.wowza.com/5/cXdyRHF0Z3kxN0k2/pinole/G0032_004/playlist.m3u8
-
-#EXTINF:-1 tvg-id="PershyiZahidnyi.ua" tvg-name="Pershyi Zahidnyi" group-title="Legislative" tvg-language="ukr" tvg-quality="1080p",Pershyi Zahidnyi
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/246/index.m3u8
 
 #EXTINF:-1 tvg-id="PHLgovTV.us" tvg-name="PHLgovTV" group-title="Legislative" tvg-language="eng" tvg-quality="720p",PHLgovTV
 https://livestream.telvue.com/ctyphiladelphia1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8

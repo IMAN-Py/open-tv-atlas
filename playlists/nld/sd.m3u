@@ -89,6 +89,9 @@ https://ms2.mx-cd.net/tv/141-573555/OPEN_Rotterdam.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ORTSTV.nl" tvg-name="ORTS TV" group-title="General" tvg-language="nld" tvg-quality="480p",ORTS TV
 https://ms7.mx-cd.net/tv/200-1006554/ORTS_TV.smil/playlist.m3u8
 
+#EXTINF:-1 tvg-id="ParamountNetwork.nl" tvg-name="Paramount Network" group-title="Movies;Series" tvg-language="nld" tvg-quality="576i",Paramount Network
+http://195.184.91.188:8080/play/14/index.m3u8
+
 #EXTINF:-1 tvg-id="Radio350.nl" tvg-name="Radio 350" group-title="Uncategorized" tvg-language="nld" tvg-quality="360p",Radio 350
 https://stream.radio350.nl/hls/radio350.m3u8
 

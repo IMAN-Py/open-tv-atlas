@@ -5,9 +5,6 @@ https://live.15plusmg.ru/memfs/b389173a-df4e-4171-8904-e249893e71eb.m3u8
 #EXTINF:-1 tvg-id="AmediaHit.ru" tvg-name="Amedia Hit" group-title="Movies;Series" tvg-language="rus" tvg-quality="720p",Amedia Hit
 http://31.148.48.15/Amedia_HIT_HD/index.m3u8
 
-#EXTINF:-1 tvg-id="AmediaHit.ru" tvg-name="Amedia Hit" group-title="Movies;Series" tvg-language="rus" tvg-quality="1080p",Amedia Hit
-http://stream.mcquack.net/162/index.m3u8
-
 #EXTINF:-1 tvg-id="AmediaPremium.ru" tvg-name="Amedia Premium" group-title="Movies;Series" tvg-language="rus" tvg-quality="720p",Amedia Premium
 http://31.148.48.15/Amedia_Premium_HD/index.m3u8
 
@@ -68,9 +65,6 @@ https://live.antenna-tv.com/voennye/index.m3u8
 #EXTINF:-1 tvg-id="ANTENNAWesterns.ru" tvg-name="ANTENNA Westerns" group-title="Movies" tvg-language="rus" tvg-quality="1080p",ANTENNA Westerns
 https://live.antenna-tv.com/vesterny/index.m3u8
 
-#EXTINF:-1 tvg-id="Blokbaster.ru" tvg-name="Blokbaster" group-title="Movies" tvg-language="rus" tvg-quality="1080p",Blokbaster
-http://stream.mcquack.net/364/index.m3u8
-
 #EXTINF:-1 tvg-id="Bollywood.ru" tvg-name="Bollywood" group-title="Movies" tvg-language="rus" tvg-quality="1080p",Bollywood
 http://185.121.1.163:8083/Bollywood/index.m3u8
 
@@ -114,26 +108,13 @@ https://stream8.cinerama.uz/1054/tracks-v1a1/mono.m3u8
 http://31.148.48.15/Dom_Kino_Premium_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="DomkinoPremium.ru" tvg-name="Dom kino Premium" group-title="Movies" tvg-language="rus" tvg-quality="1080p",Dom kino Premium
-http://stream.mcquack.net/108/index.m3u8
-
-#EXTINF:-1 tvg-id="DomkinoPremium.ru" tvg-name="Dom kino Premium" group-title="Movies" tvg-language="rus" tvg-quality="1080p",Dom kino Premium
 https://fs.uplink.kz/dom_kino_premium/mono.m3u8?token=onlinetv
-
-#EXTINF:-1 tvg-id="Dorama.ru" tvg-name="Dorama" group-title="Movies" tvg-language="rus" tvg-quality="1080p",Dorama
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/412/index.m3u8
 
 #EXTINF:-1 tvg-id="Dorama.ru" tvg-name="Dorama" group-title="Movies" tvg-language="rus" tvg-quality="1080p",Dorama
 https://stream8.cinerama.uz/1273/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-id="Evrokino.ru" tvg-name="Evrokino" group-title="Movies" tvg-language="rus" tvg-quality="1080p",Evrokino
-http://stream.mcquack.net/385/index.m3u8
-
 #EXTINF:-1 tvg-id="FAN.ru" tvg-name="FAN" group-title="Animation;Movies" tvg-language="rus" tvg-quality="1080p",FAN
 http://31.148.48.15/Fan/index.m3u8
-
-#EXTINF:-1 tvg-id="Hit.ru" tvg-name="Hit" group-title="Movies" tvg-language="rus" tvg-quality="1080p",Hit
-http://stream.mcquack.net/363/index.m3u8
 
 #EXTINF:-1 tvg-id="Hollywood.ru" tvg-name="Hollywood" group-title="Movies" tvg-language="rus" tvg-quality="1080p",Hollywood
 http://31.148.48.15/MGM_HD/index.m3u8
@@ -146,17 +127,6 @@ https://stream8.cinerama.uz/1060/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="Kineko.ru" tvg-name="Kineko" group-title="Movies" tvg-language="rus" tvg-quality="1080p",Kineko
 http://31.148.48.15/Kineko_HD/index.m3u8
-
-#EXTINF:-1 tvg-id="Kineko.ru" tvg-name="Kineko" group-title="Movies" tvg-language="rus" tvg-quality="1080p",Kineko
-http://s7.merlive.am/kineko/index.m3u8
-
-#EXTINF:-1 tvg-id="Kino1.ua" tvg-name="Kino 1" group-title="Movies" tvg-language="rus" tvg-quality="1080p",Kino 1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/395/index.m3u8
-
-#EXTINF:-1 tvg-id="Kino2.ua" tvg-name="Kino 2" group-title="Movies" tvg-language="rus" tvg-quality="1080p",Kino 2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://stream.mcquack.net/465/index.m3u8
 
 #EXTINF:-1 tvg-id="Kino24.ru" tvg-name="Kino 24" group-title="Movies" tvg-language="rus" tvg-quality="720p",Kino 24
 http://sirius.greenhosting.ru/Kino24Ru/video.m3u8
@@ -173,9 +143,6 @@ https://fs.uplink.kz/kinoboevik/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="KinoHit.ru" tvg-name="KinoHit" group-title="Movies" tvg-language="rus" tvg-quality="1080p",KinoHit
 https://stream8.cinerama.uz/1055/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-id="Kinomix.ru" tvg-name="Kinomix" group-title="Movies" tvg-language="rus" tvg-quality="1080p",Kinomix
-http://s7.merlive.am/Kinomix/index.m3u8
-
 #EXTINF:-1 tvg-id="Kinopokaz.ru" tvg-name="Kinopokaz" group-title="Movies" tvg-language="rus" tvg-quality="1080p",Kinopokaz
 https://stream8.cinerama.uz/1057/tracks-v1a1/mono.m3u8
 
@@ -183,16 +150,10 @@ https://stream8.cinerama.uz/1057/tracks-v1a1/mono.m3u8
 http://185.121.1.163:8083/Kinopremyera/index.m3u8
 
 #EXTINF:-1 tvg-id="Kinopremyera.ru" tvg-name="Kinopremyera" group-title="Movies" tvg-language="rus" tvg-quality="1080p",Kinopremyera
-http://s7.merlive.am/Kinopremera/index.m3u8
-
-#EXTINF:-1 tvg-id="Kinopremyera.ru" tvg-name="Kinopremyera" group-title="Movies" tvg-language="rus" tvg-quality="1080p",Kinopremyera
 https://fs.uplink.kz/kinopremiera_hd/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="Kinosvidanie.ru" tvg-name="Kinosvidanie" group-title="Movies" tvg-language="rus" tvg-quality="1080p",Kinosvidanie
 https://stream8.cinerama.uz/1203/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-id="Kinouzhas.ru" tvg-name="Kinouzhas" group-title="Movies" tvg-language="rus" tvg-quality="1080p",Kinouzhas
-http://s7.merlive.am/Kinoujas/index.m3u8
 
 #EXTINF:-1 tvg-id="Mirovoekino.kz" tvg-name="Mirovoe kino" group-title="Movies" tvg-language="kaz;rus" tvg-quality="1080p",Mirovoe kino
 https://fs.uplink.kz/mirovoe_kino/mono.m3u8?token=onlinetv
@@ -200,36 +161,20 @@ https://fs.uplink.kz/mirovoe_kino/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="Muzhskoy.ru" tvg-name="Muzhskoy" group-title="Movies" tvg-language="rus" tvg-quality="1080p",Muzhskoy
 https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8
 
-#EXTINF:-1 tvg-id="NasheLubimoeKinoUkraine.ua" tvg-name="Nashe Lubimoe Kino Ukraine" group-title="Movies" tvg-language="rus;ukr" tvg-quality="1080p",Nashe Lubimoe Kino Ukraine
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://stream.mcquack.net/456/index.m3u8
-
-#EXTINF:-1 tvg-id="Nashemuzhskoe.ru" tvg-name="Nashe muzhskoe" group-title="Movies" tvg-language="rus" tvg-quality="1080p",Nashe muzhskoe
-http://stream.mcquack.net/362/index.m3u8
-
 #EXTINF:-1 tvg-id="NasheNovoeKino.ru" tvg-name="Nashe Novoe Kino" group-title="Movies" tvg-language="rus" tvg-quality="1080p",Nashe Novoe Kino
 https://stream8.cinerama.uz/1051/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="NovosilkyTV.ua" tvg-name="Novosilky TV" group-title="Movies" tvg-language="rus" tvg-quality="720p",Novosilky TV
 https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8
 
-#EXTINF:-1 tvg-id="Ostrosyuzhetnoye.ru" tvg-name="Ostrosyuzhetnoye" group-title="Movies" tvg-language="rus" tvg-quality="1080p",Ostrosyuzhetnoye
-http://stream.mcquack.net/214/index.m3u8
-
 #EXTINF:-1 tvg-id="Patriot.ru" tvg-name="Patriot" group-title="Movies" tvg-language="rus" tvg-quality="720p",Patriot
 https://stream.smotrim.ru/hls2/static/playlist_4.m3u8
-
-#EXTINF:-1 tvg-id="Premialnoe.ru" tvg-name="Premialnoe" group-title="Movies" tvg-language="rus" tvg-quality="1080p",Premialnoe
-http://stream.mcquack.net/421/index.m3u8
 
 #EXTINF:-1 tvg-id="RodnoeKino.ru" tvg-name="Rodnoe Kino" group-title="Movies" tvg-language="rus" tvg-quality="1080p",Rodnoe Kino
 https://stream8.cinerama.uz/1052/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="Russkiyroman.ru" tvg-name="Russkiy roman" group-title="Movies" tvg-language="rus" tvg-quality="1080p",Russkiy roman
 http://31.148.48.15/Russkiy_Roman_HD/index.m3u8
-
-#EXTINF:-1 tvg-id="Shokiruyushchee.ru" tvg-name="Shokiruyushchee" group-title="Movies" tvg-language="rus" tvg-quality="1080p",Shokiruyushchee
-http://stream.mcquack.net/75/index.m3u8
 
 #EXTINF:-1 tvg-id="SilkWayCinema.kz" tvg-name="Silk Way Cinema" group-title="Movies" tvg-language="kaz;rus" tvg-quality="1080p",Silk Way Cinema
 https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8
@@ -269,10 +214,4 @@ https://stream8.cinerama.uz/1058/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="vijuTV1000russkoe.ru" tvg-name="viju TV1000 russkoe" group-title="Movies" tvg-language="rus" tvg-quality="1080p",viju TV1000 russkoe
 https://stream8.cinerama.uz/1059/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-id="vijuPlusMegahit.ru" tvg-name="viju+ Megahit" group-title="Movies" tvg-language="rus" tvg-quality="1080p",viju+ Megahit
-http://stream.mcquack.net/200/index.m3u8
-
-#EXTINF:-1 tvg-id="vijuPlusPremiere.ru" tvg-name="viju+ Premiere" group-title="Movies" tvg-language="rus" tvg-quality="1080p",viju+ Premiere
-http://stream.mcquack.net/202/index.m3u8
 

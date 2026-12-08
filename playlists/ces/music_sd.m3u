@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="iHypnosisTV.uk" tvg-name="iHypnosis TV" group-title="Education;Lifestyle;Music;Relax" tvg-language="ces;eng" tvg-quality="360p",iHypnosis TV
+https://tv.ihypnosis.org.uk/live/index.m3u8
+
 #EXTINF:-1 tvg-id="Ocko.cz" tvg-name="Ocko" group-title="Music" tvg-language="ces" tvg-quality="540p",Ocko
 https://ocko-live-dash.ssl.cdn.cra.cz/cra_live2/ocko.stream.1.smil/playlist.m3u8
 

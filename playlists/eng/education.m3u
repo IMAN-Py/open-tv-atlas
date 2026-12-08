@@ -8,10 +8,6 @@ https://livestream.telvue.com/billerica2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/pl
 #EXTINF:-1 tvg-id="BUTV10.us" tvg-name="BUTV10" group-title="Education" tvg-language="eng" tvg-quality="1080p",BUTV10
 https://cdnapisec.kaltura.com/p/2184561/sp/218456100/playManifest/entryId/1_68qxw4eu/format/applehttp/a.m3u8
 
-#EXTINF:-1 tvg-id="ChemodanTV.ua" tvg-name="Chemodan TV" group-title="Documentary;Education" tvg-language="eng;ukr" tvg-quality="1080p",Chemodan TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://stream.mcquack.net/399/index.m3u8
-
 #EXTINF:-1 tvg-id="ClassicArtsShowcase.us" tvg-name="Classic Arts Showcase" group-title="Culture;Education" tvg-language="eng" tvg-quality="720p",Classic Arts Showcase
 https://classicarts.akamaized.net/hls/live/1024257/CAS/master.m3u8
 
@@ -116,6 +112,9 @@ https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-1/live.m3u8
 
 #EXTINF:-1 tvg-id="HKTV.us" tvg-name="HKTV" group-title="Education" tvg-language="eng" tvg-quality="1080p",HKTV
 https://reflect-hktv.cablecast.tv/live-3/live/live.m3u8
+
+#EXTINF:-1 tvg-id="iHypnosisTV.uk" tvg-name="iHypnosis TV" group-title="Education;Lifestyle;Music;Relax" tvg-language="ces;eng" tvg-quality="360p",iHypnosis TV
+https://tv.ihypnosis.org.uk/live/index.m3u8
 
 #EXTINF:-1 tvg-id="KBEV.us" tvg-name="KBEV" group-title="Education" tvg-language="eng;spa" tvg-quality="1080p",KBEV
 https://s3-us-west-2.amazonaws.com/beverly-hills-high-school.castus-vod/live/ch1/video.m3u8

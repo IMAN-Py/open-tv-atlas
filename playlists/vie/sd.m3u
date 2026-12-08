@@ -8,6 +8,9 @@ https://luuchieu.truyenhinhso.vn/media/live/EC0F7C1B237EB60327827853/index.m3u8
 #EXTINF:-1 tvg-id="DongNaiTV1.vn" tvg-name="Dong Nai TV 1" group-title="General;News" tvg-language="vie" tvg-quality="480p",Dong Nai TV 1
 http://118.107.85.4:1935/live/smil:DNTV1.smil/chunklist.m3u8
 
+#EXTINF:-1 tvg-id="HiTV.vn" tvg-name="HiTV" group-title="Uncategorized" tvg-language="vie" tvg-quality="576i",HiTV
+https://freem3u.xyz/api/live/play.m3u8?vid=32
+
 #EXTINF:-1 tvg-id="HungYenTV.vn" tvg-name="Hung Yen TV" group-title="General" tvg-language="vie" tvg-quality="480p",Hung Yen TV
 https://ott3.nethubtv.vn/live/hungyentv/playlist.m3u8
 

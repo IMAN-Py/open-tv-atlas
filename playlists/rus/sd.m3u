@@ -2,23 +2,11 @@
 #EXTINF:-1 tvg-id="PlusTV.by" tvg-name="+TV" group-title="General" tvg-language="bel;rus" tvg-quality="576p",+TV
 https://stream.plustv.by/plustv-web/plustv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="black.ru" tvg-name=".black" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",.black
-http://stream.mcquack.net/263/index.m3u8
-
 #EXTINF:-1 tvg-id="red.ru" tvg-name=".red" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",.red
 http://5.188.159.128:8070/RED/index.m3u8
 
-#EXTINF:-1 tvg-id="red.ru" tvg-name=".red" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",.red
-http://stream.mcquack.net/69/index.m3u8
-
 #EXTINF:-1 tvg-id="scifi.ru" tvg-name=".sci-fi" group-title="Science" tvg-language="rus" tvg-quality="576p",.sci-fi
 http://31.148.48.15/SONY_SCI_FI/index.m3u8
-
-#EXTINF:-1 tvg-id="scifi.ru" tvg-name=".sci-fi" group-title="Science" tvg-language="rus" tvg-quality="576p",.sci-fi
-http://s7.merlive.am/Sci-Fi/index.m3u8
-
-#EXTINF:-1 tvg-id="scifi.ru" tvg-name=".sci-fi" group-title="Science" tvg-language="rus" tvg-quality="576p",.sci-fi
-http://stream.mcquack.net/180/index.m3u8
 
 #EXTINF:-1 tvg-id="100NEWS.ua" tvg-name="100% NEWS" group-title="Business;News" tvg-language="rus;ukr" tvg-quality="576p",100% NEWS
 http://85.238.112.40:8810/hls_sec/239.33.16.32-.m3u8
@@ -37,12 +25,6 @@ http://31.148.48.15/2x2/index.m3u8
 
 #EXTINF:-1 tvg-id="2x2.ru" tvg-name="2x2" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",2x2
 http://flussonic.mkpnet.ru/tv-17540fb90079a865/video.m3u8
-
-#EXTINF:-1 tvg-id="2x2.ru" tvg-name="2x2" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",2x2
-http://s7.merlive.am/2x2/index.m3u8
-
-#EXTINF:-1 tvg-id="2x2.ru" tvg-name="2x2" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",2x2
-http://stream.mcquack.net/187/index.m3u8
 
 #EXTINF:-1 tvg-id="2x2.ru" tvg-name="2x2" group-title="Entertainment" tvg-language="rus" tvg-quality="576i",2x2
 https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?e=2068731801&s=tenr-yHXUv1wibfka78s2A&scheme=https
@@ -67,9 +49,6 @@ https://streaming.thestream.cyou/live/7000.m3u8
 http://31.148.48.15/365_dney/index.m3u8
 
 #EXTINF:-1 tvg-id="365daysTV.ru" tvg-name="365 days TV" group-title="Documentary" tvg-language="rus" tvg-quality="576p",365 days TV
-http://stream.mcquack.net/70/index.m3u8
-
-#EXTINF:-1 tvg-id="365daysTV.ru" tvg-name="365 days TV" group-title="Documentary" tvg-language="rus" tvg-quality="576p",365 days TV
 https://fs.uplink.kz/365_dney/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="365daysTV.ru" tvg-name="365 days TV" group-title="Documentary" tvg-language="rus" tvg-quality="576p",365 days TV
@@ -81,17 +60,11 @@ http://31.148.48.15/A1/index.m3u8
 #EXTINF:-1 tvg-id="A1.ru" tvg-name="A1" group-title="Music" tvg-language="eng;rus" tvg-quality="576p",A1
 http://58.147.140.106:8000/play/a0ji/index.m3u8
 
-#EXTINF:-1 tvg-id="A1.ru" tvg-name="A1" group-title="Music" tvg-language="eng;rus" tvg-quality="576p",A1
-http://s7.merlive.am/Amedia1/index.m3u8
-
 #EXTINF:-1 tvg-id="A2.ru" tvg-name="A2" group-title="Series" tvg-language="rus" tvg-quality="576p",A2
 http://31.148.48.15/A2/index.m3u8
 
 #EXTINF:-1 tvg-id="A2.ru" tvg-name="A2" group-title="Series" tvg-language="rus" tvg-quality="576p",A2
 http://58.147.140.106:8000/play/a0jj/index.m3u8
-
-#EXTINF:-1 tvg-id="A2.ru" tvg-name="A2" group-title="Series" tvg-language="rus" tvg-quality="576p",A2
-http://s7.merlive.am/Amedia2/index.m3u8
 
 #EXTINF:-1 tvg-id="Afontovo.ru" tvg-name="Afontovo" group-title="General" tvg-language="rus" tvg-quality="576i",Afontovo
 https://stream.afontovo.ru/hd.m3u8
@@ -117,19 +90,6 @@ http://46.32.176.50/anitv/index.m3u8
 #EXTINF:-1 tvg-id="Ani.ru" tvg-name="Ani" group-title="Kids" tvg-language="rus" tvg-quality="576p",Ani
 http://flussonic.linkintel.ru/Ani/index.m3u8
 
-#EXTINF:-1 tvg-id="Ani.ru" tvg-name="Ani" group-title="Kids" tvg-language="rus" tvg-quality="576p",Ani
-http://s7.merlive.am/Ani/index.m3u8
-
-#EXTINF:-1 tvg-id="Ani.ru" tvg-name="Ani" group-title="Kids" tvg-language="rus" tvg-quality="576p",Ani
-http://stream.mcquack.net/306/index.m3u8
-
-#EXTINF:-1 tvg-id="AnimalPlanet.ru" tvg-name="Animal Planet" group-title="Documentary" tvg-language="rus" tvg-quality="576p",Animal Planet
-http://s7.merlive.am/animalplanet/index.m3u8
-
-#EXTINF:-1 tvg-id="ArmeniaTVSatellite.am" tvg-name="Armenia TV Satellite" group-title="General" tvg-language="hye;rus" tvg-quality="576p",Armenia TV Satellite
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/175/index.m3u8
-
 #EXTINF:-1 tvg-id="Arsenal.ru" tvg-name="Arsenal" group-title="Documentary" tvg-language="rus" tvg-quality="576p",Arsenal
 https://stream8.cinerama.uz/1414/tracks-v1a1/mono.m3u8
 
@@ -150,12 +110,6 @@ http://31.148.48.15/Avto_Plus/index.m3u8
 
 #EXTINF:-1 tvg-id="Avto24.ru" tvg-name="Avto24" group-title="Auto" tvg-language="rus" tvg-quality="576p",Avto24
 http://185.121.1.163:8083/Avto24/index.m3u8
-
-#EXTINF:-1 tvg-id="Avto24.ru" tvg-name="Avto24" group-title="Auto" tvg-language="rus" tvg-quality="576p",Avto24
-http://s7.merlive.am/avto24/index.m3u8
-
-#EXTINF:-1 tvg-id="Avto24.ru" tvg-name="Avto24" group-title="Auto" tvg-language="rus" tvg-quality="576p",Avto24
-http://stream.mcquack.net/78/index.m3u8
 
 #EXTINF:-1 tvg-id="Avto24.ru" tvg-name="Avto24" group-title="Auto" tvg-language="rus" tvg-quality="576p",Avto24
 https://fs.uplink.kz/avto24/mono.m3u8?token=onlinetv
@@ -197,12 +151,6 @@ http://88.212.15.50/live/test_bober/playlist.m3u8
 #EXTINF:-1 tvg-id="Bober.ru" tvg-name="Bober" group-title="Uncategorized" tvg-language="rus" tvg-quality="576p",Bober
 https://fs.uplink.kz/bober/mono.m3u8?token=onlinetv
 
-#EXTINF:-1 tvg-id="BoksTV.ru" tvg-name="Boks TV" group-title="Sports" tvg-language="rus" tvg-quality="576p",Boks TV
-http://s7.merlive.am/BoxTV/index.m3u8
-
-#EXTINF:-1 tvg-id="BoksTV.ru" tvg-name="Boks TV" group-title="Sports" tvg-language="rus" tvg-quality="576p",Boks TV
-http://stream.mcquack.net/154/index.m3u8
-
 #EXTINF:-1 tvg-id="Bollywood.ru" tvg-name="Bollywood" group-title="Movies" tvg-language="rus" tvg-quality="576p",Bollywood
 http://176.118.197.101/Bollywood_HD/index.m3u8
 
@@ -221,9 +169,6 @@ http://31.148.48.15/Bridge_TV/index.m3u8
 #EXTINF:-1 tvg-id="BRIDGE.ru" tvg-name="BRIDGE" group-title="Music" tvg-language="rus" tvg-quality="576p",BRIDGE
 http://58.147.140.106:8000/play/a0hw/index.m3u8
 
-#EXTINF:-1 tvg-id="BRIDGE.ru" tvg-name="BRIDGE" group-title="Music" tvg-language="rus" tvg-quality="576p",BRIDGE
-http://stream.mcquack.net/318/index.m3u8
-
 #EXTINF:-1 tvg-id="BRIDGEClassic.ru" tvg-name="BRIDGE Classic" group-title="Classic;Music" tvg-language="rus" tvg-quality="576p",BRIDGE Classic
 http://31.148.48.15/Bridge_TV_Classic/index.m3u8
 
@@ -231,25 +176,13 @@ http://31.148.48.15/Bridge_TV_Classic/index.m3u8
 http://5.188.159.128:8070/Bridge_TV_Classic/index.m3u8
 
 #EXTINF:-1 tvg-id="BRIDGEClassic.ru" tvg-name="BRIDGE Classic" group-title="Classic;Music" tvg-language="rus" tvg-quality="576p",BRIDGE Classic
-http://stream.mcquack.net/272/index.m3u8
-
-#EXTINF:-1 tvg-id="BRIDGEClassic.ru" tvg-name="BRIDGE Classic" group-title="Classic;Music" tvg-language="rus" tvg-quality="576p",BRIDGE Classic
 https://fs.uplink.kz/bridge_classic/mono.m3u8?token=onlinetv
-
-#EXTINF:-1 tvg-id="BRIDGEDeluxe.ru" tvg-name="BRIDGE Deluxe" group-title="Music" tvg-language="rus" tvg-quality="576p",BRIDGE Deluxe
-http://stream.mcquack.net/92/index.m3u8
 
 #EXTINF:-1 tvg-id="BRIDGEHits.ru" tvg-name="BRIDGE Hits" group-title="Music" tvg-language="rus" tvg-quality="576p",BRIDGE Hits
 http://31.148.48.15/Bridge_TV_Dance/index.m3u8
 
 #EXTINF:-1 tvg-id="BRIDGEHits.ru" tvg-name="BRIDGE Hits" group-title="Music" tvg-language="rus" tvg-quality="576p",BRIDGE Hits
 http://5.188.159.128:8070/Bridge_TV_Hits/index.m3u8
-
-#EXTINF:-1 tvg-id="BRIDGEHits.ru" tvg-name="BRIDGE Hits" group-title="Music" tvg-language="rus" tvg-quality="576p",BRIDGE Hits
-http://s7.merlive.am/BRIDGETV/index.m3u8
-
-#EXTINF:-1 tvg-id="BRIDGEHits.ru" tvg-name="BRIDGE Hits" group-title="Music" tvg-language="rus" tvg-quality="576p",BRIDGE Hits
-http://stream.mcquack.net/320/index.m3u8
 
 #EXTINF:-1 tvg-id="BRIDGERock.ru" tvg-name="BRIDGE Rock" group-title="Music" tvg-language="rus" tvg-quality="576p",BRIDGE Rock
 http://178.134.1.158:8081/BRIDGEROCK/index.m3u8
@@ -265,9 +198,6 @@ http://88.212.15.50/live/test_karusel/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Carousel.ru" tvg-name="Carousel" group-title="Kids" tvg-language="rus" tvg-quality="576p",Carousel
 http://flussonic.linkintel.ru/Karusel/index.m3u8
-
-#EXTINF:-1 tvg-id="Carousel.ru" tvg-name="Carousel" group-title="Kids" tvg-language="rus" tvg-quality="576p",Carousel
-http://stream.mcquack.net/120/index.m3u8
 
 #EXTINF:-1 tvg-id="Carousel.ru" tvg-name="Carousel" group-title="Kids" tvg-language="rus" tvg-quality="576p",Carousel
 https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8
@@ -328,9 +258,6 @@ https://cdn4.skygo.mn/live/disk1/Channel_5/HLSv3-FTA/Channel_5.m3u8
 https://fs.uplink.kz/5_kanal/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="Channel7.kz" tvg-name="Channel 7" group-title="General" tvg-language="kaz;rus" tvg-quality="576p",Channel 7
-http://stream.mcquack.net/27/index.m3u8
-
-#EXTINF:-1 tvg-id="Channel7.kz" tvg-name="Channel 7" group-title="General" tvg-language="kaz;rus" tvg-quality="576p",Channel 7
 https://fs.uplink.kz/7_kanal/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="Channel8.ru" tvg-name="Channel 8" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",Channel 8
@@ -364,9 +291,6 @@ http://31.148.5.241/kanal_1/index.m3u8
 http://45.153.24.78/1TV/index.m3u8
 
 #EXTINF:-1 tvg-id="ChannelOne.ru" tvg-name="Channel One" group-title="General" tvg-language="rus" tvg-quality="576p",Channel One
-http://s7.merlive.am/pervyj/index.m3u8
-
-#EXTINF:-1 tvg-id="ChannelOne.ru" tvg-name="Channel One" group-title="General" tvg-language="rus" tvg-quality="576p",Channel One
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
 https://streaming.televizor-24-tochka.ru/live/4.m3u8
@@ -396,9 +320,6 @@ http://31.148.48.15/Che/index.m3u8
 #EXTINF:-1 tvg-id="Che.ru" tvg-name="Che!" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",Che!
 http://flussonic.linkintel.ru/che/index.m3u8
 
-#EXTINF:-1 tvg-id="Che.ru" tvg-name="Che!" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",Che!
-http://s7.merlive.am/Che/index.m3u8
-
 #EXTINF:-1 tvg-id="Che.ru" tvg-name="Che!" group-title="Entertainment" tvg-language="rus" tvg-quality="540p",Che!
 #EXTVLCOPT:http-user-agent=WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ/variant.m3u8
@@ -409,23 +330,14 @@ http://catchup.videoline.ru/cinema/playlist.m3u8
 #EXTINF:-1 tvg-id="Cinema.ru" tvg-name="Cinema" group-title="Movies" tvg-language="rus" tvg-quality="576p",Cinema
 http://flussonic.linkintel.ru/cinema/index.m3u8
 
-#EXTINF:-1 tvg-id="Cinema.ru" tvg-name="Cinema" group-title="Movies" tvg-language="rus" tvg-quality="576p",Cinema
-http://s7.merlive.am/sinema/index.m3u8
-
 #EXTINF:-1 tvg-id="Crimea24.ru" tvg-name="Crimea 24" group-title="News" tvg-language="rus" tvg-quality="576i",Crimea 24
 https://cdn.1tvcrimea.ru/24tvcrimea.m3u8
 
 #EXTINF:-1 tvg-id="Crimea24.ru" tvg-name="Crimea 24" group-title="News" tvg-language="rus" tvg-quality="576p",Crimea 24
 https://streaming.televizor-24-tochka.ru/live/28.m3u8
 
-#EXTINF:-1 tvg-id="CurrentTimeTV.cz" tvg-name="Current Time TV" group-title="News" tvg-language="rus" tvg-quality="576p",Current Time TV
-http://stream.mcquack.net/384/index.m3u8
-
 #EXTINF:-1 tvg-id="CurrentTimeTV.cz" tvg-name="Current Time TV" group-title="News" tvg-language="rus" tvg-quality="576i",Current Time TV
 https://dash3.antik.sk/live/test_current_time_atktv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="DaVinci.ru" tvg-name="Da Vinci" group-title="Education" tvg-language="rus" tvg-quality="576p",Da Vinci
-http://stream.mcquack.net/238/index.m3u8
 
 #EXTINF:-1 tvg-id="DaVinci.ru" tvg-name="Da Vinci" group-title="Education" tvg-language="rus" tvg-quality="576p",Da Vinci
 https://fs.uplink.kz/da_vinci/mono.m3u8?token=onlinetv
@@ -448,9 +360,6 @@ https://stream3.cinerama.uz/1230/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Doctor.ru" tvg-name="Doctor" group-title="Education;Lifestyle" tvg-language="rus" tvg-quality="576p",Doctor
 http://178.134.1.158:8081/doktor/index.m3u8
 
-#EXTINF:-1 tvg-id="Doctor.ru" tvg-name="Doctor" group-title="Education;Lifestyle" tvg-language="rus" tvg-quality="576p",Doctor
-http://stream.mcquack.net/80/index.m3u8
-
 #EXTINF:-1 tvg-id="Doctor.ru" tvg-name="Doctor" group-title="Education;Lifestyle" tvg-language="rus" tvg-quality="576i",Doctor
 https://stream8.cinerama.uz/1409/tracks-v1a1/mono.m3u8
 
@@ -465,12 +374,6 @@ http://185.121.1.163:8083/DomKino/index.m3u8
 
 #EXTINF:-1 tvg-id="Domkino.ru" tvg-name="Dom kino" group-title="Movies" tvg-language="rus" tvg-quality="576p",Dom kino
 http://88.212.15.50/live/test_dom_kino/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Domkino.ru" tvg-name="Dom kino" group-title="Movies" tvg-language="rus" tvg-quality="576p",Dom kino
-http://s7.merlive.am/Domkino/index.m3u8
-
-#EXTINF:-1 tvg-id="Domkino.ru" tvg-name="Dom kino" group-title="Movies" tvg-language="rus" tvg-quality="576p",Dom kino
-http://stream.mcquack.net/236/index.m3u8
 
 #EXTINF:-1 tvg-id="Domkino.ru" tvg-name="Dom kino" group-title="Movies" tvg-language="rus" tvg-quality="576p",Dom kino
 https://fs.uplink.kz/dom_kino/mono.m3u8?token=onlinetv
@@ -489,9 +392,6 @@ https://stream8.cinerama.uz/1426/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="Domashniy.ru" tvg-name="Domashniy" group-title="Lifestyle" tvg-language="rus" tvg-quality="576p",Domashniy
 http://31.148.5.241/kanal_14/index.m3u8
-
-#EXTINF:-1 tvg-id="Domashniy.ru" tvg-name="Domashniy" group-title="Lifestyle" tvg-language="rus" tvg-quality="576p",Domashniy
-http://stream.mcquack.net/227/index.m3u8
 
 #EXTINF:-1 tvg-id="Domashniy.ru" tvg-name="Domashniy" group-title="Lifestyle" tvg-language="rus" tvg-quality="576p",Domashniy
 https://fs.uplink.kz/domashniy/mono.m3u8?token=onlinetv
@@ -517,15 +417,8 @@ http://gohoski.fvds.ru:3000/mediabay/162/index.m3u8
 #EXTINF:-1 tvg-id="Enisey.ru" tvg-name="Enisey" group-title="General" tvg-language="rus" tvg-quality="576p",Enisey
 http://tshift-1.telecoma.tv/enisei/index.m3u8
 
-#EXTINF:-1 tvg-id="eQtv.ua" tvg-name="eQtv" group-title="General" tvg-language="rus" tvg-quality="576i",eQtv
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-http://91.228.35.249:8001/1:0:1:72:2FA8:13E:820000:0:0:0
-
 #EXTINF:-1 tvg-id="EuronewsRussian.fr" tvg-name="Euronews Russian" group-title="News" tvg-language="rus" tvg-quality="576p",Euronews Russian
 http://tmptv.sunduk.tv/CH31/index.m3u8
-
-#EXTINF:-1 tvg-id="EuropaPlusTV.ru" tvg-name="Europa Plus TV" group-title="Music" tvg-language="rus" tvg-quality="576p",Europa Plus TV
-http://stream.mcquack.net/184/index.m3u8
 
 #EXTINF:-1 tvg-id="EuropaPlusTV.ru" tvg-name="Europa Plus TV" group-title="Music" tvg-language="rus" tvg-quality="576p",Europa Plus TV
 https://fs.uplink.kz/europa_plus/mono.m3u8?token=onlinetv
@@ -545,15 +438,11 @@ http://46.32.176.50/extremesport/index.m3u8
 #EXTINF:-1 tvg-id="ExtremeSportsChannel.ru" tvg-name="Extreme Sports Channel" group-title="Sports" tvg-language="rus" tvg-quality="576p",Extreme Sports Channel
 https://fs.uplink.kz/extreme_sports/mono.m3u8?token=onlinetv
 
-#EXTINF:-1 tvg-id="FAN.ru" tvg-name="FAN" group-title="Animation;Movies" tvg-language="rus" tvg-quality="576p",FAN
-http://stream.mcquack.net/420/index.m3u8
-
-#EXTINF:-1 tvg-id="Fauna.ua" tvg-name="Fauna" group-title="Education" tvg-language="rus;ukr" tvg-quality="576p",Fauna
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/401/index.m3u8
-
 #EXTINF:-1 tvg-id="FeniksplusKino.ru" tvg-name="Feniks plus Kino" group-title="Movies" tvg-language="rus" tvg-quality="576p",Feniks plus Kino
 http://31.148.48.15/Feniks_plus_kino/index.m3u8
+
+#EXTINF:-1 tvg-id="FightBox.nl" tvg-name="FightBox" group-title="Sports" tvg-language="rus" tvg-quality="576i",FightBox
+http://194.213.121.1:4321/udp/228.0.0.229:1234
 
 #EXTINF:-1 tvg-id="FILMBOXPlusOne.pl" tvg-name="FILMBOX+ One" group-title="Movies" tvg-language="rus" tvg-quality="450p",FILMBOX+ One
 https://s70378.cdn.ngenix.net/filmbox/index.m3u8
@@ -574,19 +463,7 @@ http://rtmp.one.by:2200
 http://185.121.1.163:8083/THTMusic/index.m3u8
 
 #EXTINF:-1 tvg-id="FONMusic.ru" tvg-name="FON Music" group-title="Music" tvg-language="rus" tvg-quality="576p",FON Music
-http://s7.merlive.am/TNTMusic/index.m3u8
-
-#EXTINF:-1 tvg-id="FONMusic.ru" tvg-name="FON Music" group-title="Music" tvg-language="rus" tvg-quality="576p",FON Music
 https://stream8.cinerama.uz/1272/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-id="FoodNetwork.ru" tvg-name="Food Network" group-title="Cooking" tvg-language="rus" tvg-quality="576p",Food Network
-http://s7.merlive.am/FoodNetwork/index.m3u8
-
-#EXTINF:-1 tvg-id="Fox.ru" tvg-name="Fox" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",Fox
-http://stream.mcquack.net/182/index.m3u8
-
-#EXTINF:-1 tvg-id="FoxLife.ru" tvg-name="Fox Life" group-title="Series" tvg-language="rus" tvg-quality="576p",Fox Life
-http://stream.mcquack.net/129/index.m3u8
 
 #EXTINF:-1 tvg-id="FREEDOM.ua" tvg-name="FREEDOM" group-title="News" tvg-language="rus" tvg-quality="576i",FREEDOM
 https://dash2.antik.sk/live/test_uatv/playlist.m3u8
@@ -599,12 +476,6 @@ http://31.148.5.241/kanal_16/index.m3u8
 
 #EXTINF:-1 tvg-id="Friday.ru" tvg-name="Friday!" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",Friday!
 http://flussonic.linkintel.ru/Pyatnica/index.m3u8
-
-#EXTINF:-1 tvg-id="Friday.ru" tvg-name="Friday!" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",Friday!
-http://s7.merlive.am/Pyatnica/index.m3u8
-
-#EXTINF:-1 tvg-id="Friday.ru" tvg-name="Friday!" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",Friday!
-http://stream.mcquack.net/181/index.m3u8
 
 #EXTINF:-1 tvg-id="Friday.ru" tvg-name="Friday!" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",Friday!
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
@@ -621,12 +492,6 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNIZZA/variant.m3u8
 #EXTINF:-1 tvg-id="FridayInternational.ru" tvg-name="Friday! International" group-title="Entertainment" tvg-language="kaz;rus" tvg-quality="576p",Friday! International
 https://fs.uplink.kz/bolshaya_pyatnica/mono.m3u8?token=onlinetv
 
-#EXTINF:-1 tvg-id="Gagsnetwork.us" tvg-name="Gagsnetwork" group-title="Comedy" tvg-language="eng;rus" tvg-quality="576p",Gagsnetwork
-http://s7.merlive.am/gagsnetwork/index.m3u8
-
-#EXTINF:-1 tvg-id="Gagsnetwork.us" tvg-name="Gagsnetwork" group-title="Comedy" tvg-language="eng;rus" tvg-quality="576p",Gagsnetwork
-http://stream.mcquack.net/458/index.m3u8
-
 #EXTINF:-1 tvg-id="GlazamiTurista.ru" tvg-name="Glazami Turista" group-title="Travel" tvg-language="rus" tvg-quality="576i",Glazami Turista
 https://stream8.cinerama.uz/1423/tracks-v1a1/mono.m3u8
 
@@ -639,9 +504,6 @@ http://live.guberniatv.cdnvideo.ru/guberniatv/guberniatv.sdp/playlist.m3u8
 
 #EXTINF:-1 tvg-id="GulliGirl.ru" tvg-name="Gulli Girl" group-title="Kids" tvg-language="rus" tvg-quality="576p",Gulli Girl
 http://flussonic.linkintel.ru/gulli_girl/index.m3u8
-
-#EXTINF:-1 tvg-id="GulliGirl.ru" tvg-name="Gulli Girl" group-title="Kids" tvg-language="rus" tvg-quality="576p",Gulli Girl
-http://stream.mcquack.net/305/index.m3u8
 
 #EXTINF:-1 tvg-id="GulliGirl.ru" tvg-name="Gulli Girl" group-title="Kids" tvg-language="rus" tvg-quality="576p",Gulli Girl
 https://live-3.otcnet.ru/GulliGirl/index.m3u8
@@ -671,9 +533,6 @@ http://185.121.1.163:8083/IndiyskoeKino/index.m3u8
 http://188.113.190.12/329/index.m3u8
 
 #EXTINF:-1 tvg-id="IndiyskoyeKino.ru" tvg-name="Indiyskoye Kino" group-title="Movies" tvg-language="rus" tvg-quality="576p",Indiyskoye Kino
-http://stream.mcquack.net/104/index.m3u8
-
-#EXTINF:-1 tvg-id="IndiyskoyeKino.ru" tvg-name="Indiyskoye Kino" group-title="Movies" tvg-language="rus" tvg-quality="576p",Indiyskoye Kino
 https://fs.uplink.kz/indiyskoe_kino/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="InterPlus.ua" tvg-name="Inter+" group-title="General" tvg-language="rus;ukr" tvg-quality="576i",Inter+
@@ -682,9 +541,6 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h305/stream.m3u8
 
 #EXTINF:-1 tvg-id="Istoriya.ru" tvg-name="Istoriya" group-title="Documentary" tvg-language="rus" tvg-quality="576p",Istoriya
 http://31.148.48.15/Istoriya/index.m3u8
-
-#EXTINF:-1 tvg-id="Istoriya.ru" tvg-name="Istoriya" group-title="Documentary" tvg-language="rus" tvg-quality="576p",Istoriya
-http://s7.merlive.am/History2/index.m3u8
 
 #EXTINF:-1 tvg-id="Istoriya.ru" tvg-name="Istoriya" group-title="Documentary" tvg-language="rus" tvg-quality="576p",Istoriya
 https://fs.uplink.kz/istoriya/mono.m3u8?token=onlinetv
@@ -703,9 +559,6 @@ https://fs.uplink.kz/habar/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="KHL.ru" tvg-name="KHL" group-title="Sports" tvg-language="rus" tvg-quality="576p",KHL
 http://176.118.197.101/KHL/index.m3u8
-
-#EXTINF:-1 tvg-id="KHL.ru" tvg-name="KHL" group-title="Sports" tvg-language="rus" tvg-quality="576p",KHL
-http://stream.mcquack.net/166/index.m3u8
 
 #EXTINF:-1 tvg-id="KHL.ru" tvg-name="KHL" group-title="Sports" tvg-language="rus" tvg-quality="576p",KHL
 https://fs.uplink.kz/telekanal_khl/mono.m3u8?token=onlinetv
@@ -729,25 +582,10 @@ http://31.148.48.15/Kino_TV/index.m3u8
 http://flussonic.linkintel.ru/kino-tv/index.m3u8
 
 #EXTINF:-1 tvg-id="KinoTV.ru" tvg-name="Kino TV" group-title="Movies" tvg-language="rus" tvg-quality="576p",Kino TV
-http://stream.mcquack.net/221/index.m3u8
-
-#EXTINF:-1 tvg-id="KinoTV.ru" tvg-name="Kino TV" group-title="Movies" tvg-language="rus" tvg-quality="576p",Kino TV
 https://vod.tuva.ru/kinotv/index.m3u8
 
 #EXTINF:-1 tvg-id="KinoHit.ru" tvg-name="KinoHit" group-title="Movies" tvg-language="rus" tvg-quality="576p",KinoHit
-http://s7.merlive.am/Kinoxit/index.m3u8
-
-#EXTINF:-1 tvg-id="KinoHit.ru" tvg-name="KinoHit" group-title="Movies" tvg-language="rus" tvg-quality="576p",KinoHit
-http://stream.mcquack.net/126/index.m3u8
-
-#EXTINF:-1 tvg-id="KinoHit.ru" tvg-name="KinoHit" group-title="Movies" tvg-language="rus" tvg-quality="576p",KinoHit
 https://fs.uplink.kz/kinohit/mono.m3u8?token=onlinetv
-
-#EXTINF:-1 tvg-id="Kinokomedija.ru" tvg-name="Kinokomedija" group-title="Comedy" tvg-language="rus" tvg-quality="576p",Kinokomedija
-http://s7.merlive.am/Kinokomedia/index.m3u8
-
-#EXTINF:-1 tvg-id="Kinokomedija.ru" tvg-name="Kinokomedija" group-title="Comedy" tvg-language="rus" tvg-quality="576p",Kinokomedija
-http://stream.mcquack.net/265/index.m3u8
 
 #EXTINF:-1 tvg-id="Kinokomedija.ru" tvg-name="Kinokomedija" group-title="Comedy" tvg-language="rus" tvg-quality="576p",Kinokomedija
 https://fs.uplink.kz/kinokomedia/mono.m3u8?token=onlinetv
@@ -762,16 +600,10 @@ http://185.121.1.163:8083/Kinomiks/index.m3u8
 http://93.170.254.17/Kinomiks/index.m3u8
 
 #EXTINF:-1 tvg-id="Kinomix.ru" tvg-name="Kinomix" group-title="Movies" tvg-language="rus" tvg-quality="576p",Kinomix
-http://stream.mcquack.net/133/index.m3u8
-
-#EXTINF:-1 tvg-id="Kinomix.ru" tvg-name="Kinomix" group-title="Movies" tvg-language="rus" tvg-quality="576p",Kinomix
 https://fs.uplink.kz/kinomix/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="Kinopokaz.ru" tvg-name="Kinopokaz" group-title="Movies" tvg-language="rus" tvg-quality="576p",Kinopokaz
 http://31.148.48.15/Kinopokaz/index.m3u8
-
-#EXTINF:-1 tvg-id="Kinopokaz.ru" tvg-name="Kinopokaz" group-title="Movies" tvg-language="rus" tvg-quality="576p",Kinopokaz
-http://stream.mcquack.net/64/index.m3u8
 
 #EXTINF:-1 tvg-id="KinoSat.ru" tvg-name="KinoSat" group-title="Movies" tvg-language="rus" tvg-quality="576p",KinoSat
 http://31.148.48.15/Kineko/index.m3u8
@@ -780,16 +612,7 @@ http://31.148.48.15/Kineko/index.m3u8
 http://185.121.1.163:8083/Kinosemya/index.m3u8
 
 #EXTINF:-1 tvg-id="Kinosemja.ru" tvg-name="Kinosemja" group-title="Movies" tvg-language="rus" tvg-quality="576p",Kinosemja
-http://s7.merlive.am/Kinosemya/index.m3u8
-
-#EXTINF:-1 tvg-id="Kinosemja.ru" tvg-name="Kinosemja" group-title="Movies" tvg-language="rus" tvg-quality="576p",Kinosemja
-http://stream.mcquack.net/170/index.m3u8
-
-#EXTINF:-1 tvg-id="Kinosemja.ru" tvg-name="Kinosemja" group-title="Movies" tvg-language="rus" tvg-quality="576p",Kinosemja
 https://fs.uplink.kz/kinosemya/mono.m3u8?token=onlinetv
-
-#EXTINF:-1 tvg-id="Kinoseriya.ru" tvg-name="Kinoseriya" group-title="Movies" tvg-language="rus" tvg-quality="576p",Kinoseriya
-http://s7.merlive.am/Kinoseria/index.m3u8
 
 #EXTINF:-1 tvg-id="Kinoseriya.ru" tvg-name="Kinoseriya" group-title="Movies" tvg-language="rus" tvg-quality="576p",Kinoseriya
 https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
@@ -798,19 +621,10 @@ https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
 http://5.188.159.128:8070/kinosvidanie/index.m3u8
 
 #EXTINF:-1 tvg-id="Kinosvidanie.ru" tvg-name="Kinosvidanie" group-title="Movies" tvg-language="rus" tvg-quality="576p",Kinosvidanie
-http://s7.merlive.am/Kinosvidanie/index.m3u8
-
-#EXTINF:-1 tvg-id="Kinosvidanie.ru" tvg-name="Kinosvidanie" group-title="Movies" tvg-language="rus" tvg-quality="576p",Kinosvidanie
-http://stream.mcquack.net/171/index.m3u8
-
-#EXTINF:-1 tvg-id="Kinosvidanie.ru" tvg-name="Kinosvidanie" group-title="Movies" tvg-language="rus" tvg-quality="576p",Kinosvidanie
 https://fs.uplink.kz/kinosvidanie/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="Kinouzhas.ru" tvg-name="Kinouzhas" group-title="Movies" tvg-language="rus" tvg-quality="576p",Kinouzhas
 http://185.121.1.163:8083/Kinouzhas/index.m3u8
-
-#EXTINF:-1 tvg-id="Kinouzhas.ru" tvg-name="Kinouzhas" group-title="Movies" tvg-language="rus" tvg-quality="576p",Kinouzhas
-http://stream.mcquack.net/278/index.m3u8
 
 #EXTINF:-1 tvg-id="Kinouzhas.ru" tvg-name="Kinouzhas" group-title="Movies" tvg-language="rus" tvg-quality="576p",Kinouzhas
 https://fs.uplink.kz/kinouzhas/mono.m3u8?token=onlinetv
@@ -818,23 +632,11 @@ https://fs.uplink.kz/kinouzhas/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="Komedia.ru" tvg-name="Komedia" group-title="Comedy" tvg-language="rus" tvg-quality="576p",Komedia
 http://176.118.197.101/Komediya/index.m3u8
 
-#EXTINF:-1 tvg-id="Komedia.ru" tvg-name="Komedia" group-title="Comedy" tvg-language="rus" tvg-quality="576p",Komedia
-http://stream.mcquack.net/68/index.m3u8
-
-#EXTINF:-1 tvg-id="KTK.kz" tvg-name="KTK" group-title="General" tvg-language="kaz;rus" tvg-quality="576p",KTK
-http://stream.mcquack.net/26/index.m3u8
-
 #EXTINF:-1 tvg-id="KTK.kz" tvg-name="KTK" group-title="General" tvg-language="kaz;rus" tvg-quality="576p",KTK
 https://fs.uplink.kz/ktk/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="Ktoestkto.ru" tvg-name="Kto est kto" group-title="Education" tvg-language="rus" tvg-quality="576p",Kto est kto
 http://31.148.48.15/Kto_est_kto/index.m3u8
-
-#EXTINF:-1 tvg-id="Ktoestkto.ru" tvg-name="Kto est kto" group-title="Education" tvg-language="rus" tvg-quality="576p",Kto est kto
-http://s7.merlive.am/ktoestkto/index.m3u8
-
-#EXTINF:-1 tvg-id="KTOKUDA.ru" tvg-name="KTOKUDA" group-title="General" tvg-language="rus" tvg-quality="576p",KTOKUDA
-http://s7.merlive.am/ktokuda/index.m3u8
 
 #EXTINF:-1 tvg-id="Kuban24.ru" tvg-name="Kuban 24" group-title="General" tvg-language="rus" tvg-quality="480p",Kuban 24
 http://dmi3y-tv.online/hls/zabava/region/MAYK/CH_MAYKOP.m3u8
@@ -842,9 +644,6 @@ http://dmi3y-tv.online/hls/zabava/region/MAYK/CH_MAYKOP.m3u8
 #EXTINF:-1 tvg-id="Kuban24.ru" tvg-name="Kuban 24" group-title="General" tvg-language="rus" tvg-quality="576i",Kuban 24
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R04_KUBAN24/variant.m3u8
-
-#EXTINF:-1 tvg-id="Kuhnya.ru" tvg-name="Kuhnya" group-title="Cooking" tvg-language="rus" tvg-quality="576p",Kuhnya
-http://stream.mcquack.net/179/index.m3u8
 
 #EXTINF:-1 tvg-id="Kuhnya.ru" tvg-name="Kuhnya" group-title="Cooking" tvg-language="rus" tvg-quality="576p",Kuhnya
 https://stream8.cinerama.uz/1236/tracks-v1a1/mono.m3u8
@@ -860,9 +659,6 @@ http://178.124.179.122:8080/KVN-TV/index.m3u8
 
 #EXTINF:-1 tvg-id="KVNTV.ru" tvg-name="KVN TV" group-title="Comedy" tvg-language="rus" tvg-quality="576p",KVN TV
 http://31.148.48.15/KVN_TV/index.m3u8
-
-#EXTINF:-1 tvg-id="KVNTV.ru" tvg-name="KVN TV" group-title="Comedy" tvg-language="rus" tvg-quality="576p",KVN TV
-http://s7.merlive.am/kvntv/index.m3u8
 
 #EXTINF:-1 tvg-id="KVNTV.ru" tvg-name="KVN TV" group-title="Comedy" tvg-language="rus" tvg-quality="576p",KVN TV
 https://fs.uplink.kz/kvn_tv/mono.m3u8?token=onlinetv
@@ -902,9 +698,6 @@ http://31.148.48.15/Mama/index.m3u8
 http://flussonic.linkintel.ru/mama/index.m3u8
 
 #EXTINF:-1 tvg-id="Mama.ru" tvg-name="Mama" group-title="Kids" tvg-language="rus" tvg-quality="576p",Mama
-http://stream.mcquack.net/79/index.m3u8
-
-#EXTINF:-1 tvg-id="Mama.ru" tvg-name="Mama" group-title="Kids" tvg-language="rus" tvg-quality="576p",Mama
 https://stream8.cinerama.uz/1244/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="Mangystay.kz" tvg-name="Mangystay" group-title="General" tvg-language="eng;kaz;rus" tvg-quality="540p",Mangystay
@@ -913,20 +706,11 @@ https://stream.kaztrk.kz/regional/mangystautv/index.m3u8
 #EXTINF:-1 tvg-id="MatchArena.ru" tvg-name="Match! Arena" group-title="Sports" tvg-language="rus" tvg-quality="576p",Match! Arena
 http://31.148.48.15/Match_Arena/index.m3u8
 
-#EXTINF:-1 tvg-id="MatchArena.ru" tvg-name="Match! Arena" group-title="Sports" tvg-language="rus" tvg-quality="576p",Match! Arena
-http://stream.mcquack.net/163/index.m3u8
-
 #EXTINF:-1 tvg-id="MatchBoets.ru" tvg-name="Match! Boets" group-title="Sports" tvg-language="rus" tvg-quality="576p",Match! Boets
 http://31.148.48.15/Match_Boec/index.m3u8
 
-#EXTINF:-1 tvg-id="MatchBoets.ru" tvg-name="Match! Boets" group-title="Sports" tvg-language="rus" tvg-quality="576p",Match! Boets
-http://stream.mcquack.net/112/index.m3u8
-
 #EXTINF:-1 tvg-id="MatchIgra.ru" tvg-name="Match! Igra" group-title="Sports" tvg-language="rus" tvg-quality="576p",Match! Igra
 http://31.148.48.15/Match_Igra/index.m3u8
-
-#EXTINF:-1 tvg-id="MatchIgra.ru" tvg-name="Match! Igra" group-title="Sports" tvg-language="rus" tvg-quality="576p",Match! Igra
-http://stream.mcquack.net/188/index.m3u8
 
 #EXTINF:-1 tvg-id="MatchPlaneta.ru" tvg-name="Match! Planeta" group-title="Sports" tvg-language="rus" tvg-quality="576p",Match! Planeta
 https://fs.uplink.kz/match_planeta/mono.m3u8?token=onlinetv
@@ -934,17 +718,8 @@ https://fs.uplink.kz/match_planeta/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="MatchPremier.ru" tvg-name="Match! Premier" group-title="Sports" tvg-language="rus" tvg-quality="576p",Match! Premier
 http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
 
-#EXTINF:-1 tvg-id="MatchPremier.ru" tvg-name="Match! Premier" group-title="Sports" tvg-language="rus" tvg-quality="576p",Match! Premier
-http://s7.merlive.am/matchpremier/index.m3u8
-
 #EXTINF:-1 tvg-id="MatchStrana.ru" tvg-name="Match! Strana" group-title="Sports" tvg-language="rus" tvg-quality="576p",Match! Strana
 http://31.148.48.15/Match_Nash_Sport/index.m3u8
-
-#EXTINF:-1 tvg-id="MatchStrana.ru" tvg-name="Match! Strana" group-title="Sports" tvg-language="rus" tvg-quality="576p",Match! Strana
-http://s7.merlive.am/matchstrana/index.m3u8
-
-#EXTINF:-1 tvg-id="MatchStrana.ru" tvg-name="Match! Strana" group-title="Sports" tvg-language="rus" tvg-quality="576p",Match! Strana
-http://stream.mcquack.net/143/index.m3u8
 
 #EXTINF:-1 tvg-id="MatchStrana.ru" tvg-name="Match! Strana" group-title="Sports" tvg-language="rus" tvg-quality="576p",Match! Strana
 http://ukr.ukrainske.tv/134/keytvainua/video.m3u8
@@ -1007,9 +782,6 @@ http://31.148.48.15/Mir_24/index.m3u8
 #EXTINF:-1 tvg-id="Mir24.ru" tvg-name="Mir 24" group-title="News" tvg-language="rus" tvg-quality="576p",Mir 24
 http://5.188.159.128:8070/mir_24/index.m3u8
 
-#EXTINF:-1 tvg-id="Mir24.ru" tvg-name="Mir 24" group-title="News" tvg-language="rus" tvg-quality="576p",Mir 24
-http://s7.merlive.am/Mir24/index.m3u8
-
 #EXTINF:-1 tvg-id="MirSeriala.ru" tvg-name="Mir Seriala" group-title="Series" tvg-language="rus" tvg-quality="576p",Mir Seriala
 http://176.118.197.101/MirSeriala/index.m3u8
 
@@ -1024,12 +796,6 @@ http://185.121.1.163:8083/Mosfilm/index.m3u8
 
 #EXTINF:-1 tvg-id="MosfilmGoldCollection.ru" tvg-name="Mosfilm Gold Collection" group-title="Movies" tvg-language="rus" tvg-quality="576p",Mosfilm Gold Collection
 http://31.222.235.15/mosfilm/index.m3u8
-
-#EXTINF:-1 tvg-id="MosfilmGoldCollection.ru" tvg-name="Mosfilm Gold Collection" group-title="Movies" tvg-language="rus" tvg-quality="576p",Mosfilm Gold Collection
-http://s7.merlive.am/mosfilm/index.m3u8
-
-#EXTINF:-1 tvg-id="MosfilmGoldCollection.ru" tvg-name="Mosfilm Gold Collection" group-title="Movies" tvg-language="rus" tvg-quality="576p",Mosfilm Gold Collection
-http://stream.mcquack.net/369/index.m3u8
 
 #EXTINF:-1 tvg-id="MosfilmGoldCollection.ru" tvg-name="Mosfilm Gold Collection" group-title="Movies" tvg-language="rus" tvg-quality="576p",Mosfilm Gold Collection
 https://fs.uplink.kz/mosfilm/mono.m3u8?token=onlinetv
@@ -1048,9 +814,6 @@ https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8
 https://void.greenhosting.ru/MovifyKino_Mpeg4/index.m3u8
 
 #EXTINF:-1 tvg-id="MoyaPlaneta.ru" tvg-name="Moya Planeta" group-title="Outdoor" tvg-language="rus" tvg-quality="576p",Moya Planeta
-http://stream.mcquack.net/124/index.m3u8
-
-#EXTINF:-1 tvg-id="MoyaPlaneta.ru" tvg-name="Moya Planeta" group-title="Outdoor" tvg-language="rus" tvg-quality="576p",Moya Planeta
 https://fs.uplink.kz/moya_planeta/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="MTRK.kz" tvg-name="MTRK" group-title="General" tvg-language="rus" tvg-quality="576p",MTRK
@@ -1065,9 +828,6 @@ http://31.148.48.15/Mult/index.m3u8
 #EXTINF:-1 tvg-id="Mult.ru" tvg-name="Mult" group-title="Kids" tvg-language="kaz;rus" tvg-quality="576p",Mult
 http://flussonic.linkintel.ru/Mult/index.m3u8
 
-#EXTINF:-1 tvg-id="Mult.ru" tvg-name="Mult" group-title="Kids" tvg-language="kaz;rus" tvg-quality="576p",Mult
-http://stream.mcquack.net/232/index.m3u8
-
 #EXTINF:-1 tvg-id="Mult.ru" tvg-name="Mult" group-title="Kids" tvg-language="rus" tvg-quality="576p",Mult
 https://fs.uplink.kz/mult/mono.m3u8?token=onlinetv
 
@@ -1076,9 +836,6 @@ https://stream8.cinerama.uz/1246/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="Multimuzyka.ru" tvg-name="Mult i muzyka" group-title="Kids" tvg-language="rus" tvg-quality="576p",Mult i muzyka
 http://31.148.48.15/Multimuzika/index.m3u8
-
-#EXTINF:-1 tvg-id="Multimuzyka.ru" tvg-name="Mult i muzyka" group-title="Kids" tvg-language="rus" tvg-quality="576p",Mult i muzyka
-http://stream.mcquack.net/82/index.m3u8
 
 #EXTINF:-1 tvg-id="Multilandia.ru" tvg-name="Multilandia" group-title="Kids" tvg-language="rus" tvg-quality="576p",Multilandia
 http://31.148.48.15/Multilandiya/index.m3u8
@@ -1105,12 +862,6 @@ http://31.148.5.241/kanal_20/index.m3u8
 http://46.32.176.50/muztv/index.m3u8
 
 #EXTINF:-1 tvg-id="MuzTV.ru" tvg-name="Muz-TV" group-title="Music" tvg-language="rus" tvg-quality="576p",Muz-TV
-http://s7.merlive.am/muztv/index.m3u8
-
-#EXTINF:-1 tvg-id="MuzTV.ru" tvg-name="Muz-TV" group-title="Music" tvg-language="rus" tvg-quality="576p",Muz-TV
-http://stream.mcquack.net/86/index.m3u8
-
-#EXTINF:-1 tvg-id="MuzTV.ru" tvg-name="Muz-TV" group-title="Music" tvg-language="rus" tvg-quality="576p",Muz-TV
 https://fs.uplink.kz/muz_tv/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="MuzTV.ru" tvg-name="Muz-TV" group-title="Music" tvg-language="rus" tvg-quality="576p",Muz-TV
@@ -1129,9 +880,6 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV/variant.m3u8
 http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
 
 #EXTINF:-1 tvg-id="Muzhskoekino.ru" tvg-name="Muzhskoe kino" group-title="Movies" tvg-language="rus" tvg-quality="576p",Muzhskoe kino
-http://stream.mcquack.net/107/index.m3u8
-
-#EXTINF:-1 tvg-id="Muzhskoekino.ru" tvg-name="Muzhskoe kino" group-title="Movies" tvg-language="rus" tvg-quality="576p",Muzhskoe kino
 https://fs.uplink.kz/muzhskoe_kino/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="Muzyka1.ru" tvg-name="Muzyka 1" group-title="Music" tvg-language="rus" tvg-quality="480p",Muzyka 1
@@ -1143,14 +891,8 @@ https://kino-1.catcast.tv/content/37745/index.m3u8
 #EXTINF:-1 tvg-id="MuzykaKino.ru" tvg-name="Muzyka Kino" group-title="Music" tvg-language="rus" tvg-quality="480p",Muzyka Kino
 https://kino-1.catcast.tv/content/37739/index.m3u8
 
-#EXTINF:-1 tvg-id="MuzykaLive.ru" tvg-name="Muzyka Live" group-title="Music" tvg-language="rus" tvg-quality="576p",Muzyka Live
-http://stream.mcquack.net/303/index.m3u8
-
 #EXTINF:-1 tvg-id="MuzykaPervogo.ru" tvg-name="Muzyka Pervogo" group-title="Music" tvg-language="rus;ukr" tvg-quality="576p",Muzyka Pervogo
 http://88.212.15.50/live/test_muzyka_pervogo/playlist.m3u8
-
-#EXTINF:-1 tvg-id="MuzykaPervogo.ru" tvg-name="Muzyka Pervogo" group-title="Music" tvg-language="rus;ukr" tvg-quality="576p",Muzyka Pervogo
-http://stream.mcquack.net/153/index.m3u8
 
 #EXTINF:-1 tvg-id="MuzzOne.kz" tvg-name="MuzzOne" group-title="Music" tvg-language="eng;kaz;rus" tvg-quality="576i",MuzzOne
 #EXTVLCOPT:http-referrer=https://muzzone.tv/
@@ -1159,23 +901,8 @@ https://streams.adapto.kz/hls/live/muzzone/main_stream.m3u8
 #EXTINF:-1 tvg-id="Nano.ru" tvg-name="Nano" group-title="Documentary" tvg-language="rus" tvg-quality="576p",Nano
 http://s1.tv-nano.com/Nano_rec/index.m3u8
 
-#EXTINF:-1 tvg-id="Nano.ru" tvg-name="Nano" group-title="Documentary" tvg-language="rus" tvg-quality="576p",Nano
-http://stream.mcquack.net/419/index.m3u8
-
-#EXTINF:-1 tvg-id="Nashe.ru" tvg-name="Nashe" group-title="Movies;Series" tvg-language="rus" tvg-quality="576p",Nashe
-http://stream.mcquack.net/217/index.m3u8
-
-#EXTINF:-1 tvg-id="NasheLubimoeKino.ru" tvg-name="Nashe Lubimoe Kino" group-title="Movies" tvg-language="rus" tvg-quality="576p",Nashe Lubimoe Kino
-http://s7.merlive.am/lubimoekino/index.m3u8
-
 #EXTINF:-1 tvg-id="NasheNovoeKino.ru" tvg-name="Nashe Novoe Kino" group-title="Movies" tvg-language="rus" tvg-quality="576p",Nashe Novoe Kino
 http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
-
-#EXTINF:-1 tvg-id="NationalGeographic.ru" tvg-name="National Geographic" group-title="Documentary" tvg-language="rus" tvg-quality="576p",National Geographic
-http://s7.merlive.am/NationalGeographic/index.m3u8
-
-#EXTINF:-1 tvg-id="NationalGeographic.ru" tvg-name="National Geographic" group-title="Documentary" tvg-language="rus" tvg-quality="576p",National Geographic
-http://stream.mcquack.net/116/index.m3u8
 
 #EXTINF:-1 tvg-id="NationalGeographic.ru" tvg-name="National Geographic" group-title="Documentary" tvg-language="rus" tvg-quality="576p",National Geographic
 https://fs.uplink.kz/nat_geo/mono.m3u8?token=onlinetv
@@ -1184,23 +911,10 @@ https://fs.uplink.kz/nat_geo/mono.m3u8?token=onlinetv
 https://fs.uplink.kz/nat_geo_wild/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="Nauka.ru" tvg-name="Nauka" group-title="Documentary" tvg-language="rus" tvg-quality="576p",Nauka
-http://stream.mcquack.net/125/index.m3u8
-
-#EXTINF:-1 tvg-id="Nauka.ru" tvg-name="Nauka" group-title="Documentary" tvg-language="rus" tvg-quality="576p",Nauka
 https://vod.tuva.ru/nauka2/index.m3u8
-
-#EXTINF:-1 tvg-id="Nauka.ua" tvg-name="Nauka" group-title="Science" tvg-language="rus;ukr" tvg-quality="576p",Nauka
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/403/index.m3u8
-
-#EXTINF:-1 tvg-id="NickJr.ru" tvg-name="Nick Jr." group-title="Kids" tvg-language="rus" tvg-quality="576p",Nick Jr.
-http://stream.mcquack.net/220/index.m3u8
 
 #EXTINF:-1 tvg-id="NickJr.ru" tvg-name="Nick Jr." group-title="Kids" tvg-language="rus" tvg-quality="576p",Nick Jr.
 https://stream8.cinerama.uz/1501/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Nickelodeon.ru" tvg-name="Nickelodeon" group-title="Kids" tvg-language="eng;rus" tvg-quality="576p",Nickelodeon
-http://stream.mcquack.net/443/index.m3u8
 
 #EXTINF:-1 tvg-id="NikaTV.ru" tvg-name="Nika TV" group-title="General" tvg-language="rus" tvg-quality="576p",Nika TV
 https://live-nikatv.cdnvideo.ru/nikatv/nikatv.sdp/playlist.m3u8
@@ -1211,17 +925,8 @@ http://176.118.197.101/Nostalgiya/index.m3u8
 #EXTINF:-1 tvg-id="Nostalgia.ru" tvg-name="Nostalgia" group-title="Classic" tvg-language="rus" tvg-quality="576p",Nostalgia
 http://31.148.48.15/Nostalgiya/index.m3u8
 
-#EXTINF:-1 tvg-id="Nostalgia.ru" tvg-name="Nostalgia" group-title="Classic" tvg-language="rus" tvg-quality="576p",Nostalgia
-http://s7.merlive.am/Nostalgia/index.m3u8
-
-#EXTINF:-1 tvg-id="NST.ru" tvg-name="NST" group-title="Uncategorized" tvg-language="rus" tvg-quality="576p",NST
-http://stream.mcquack.net/207/index.m3u8
-
 #EXTINF:-1 tvg-id="NST.ru" tvg-name="NST" group-title="Uncategorized" tvg-language="rus" tvg-quality="576p",NST
 https://vod.tuva.ru/nst/index.m3u8
-
-#EXTINF:-1 tvg-id="NTK.kz" tvg-name="NTK" group-title="General" tvg-language="kaz;rus" tvg-quality="576p",NTK
-http://stream.mcquack.net/389/index.m3u8
 
 #EXTINF:-1 tvg-id="NTK.kz" tvg-name="NTK" group-title="General" tvg-language="kaz;rus" tvg-quality="576p",NTK
 https://fs.uplink.kz/ntk/mono.m3u8?token=onlinetv
@@ -1263,22 +968,10 @@ https://streaming.televizor-24-tochka.ru/live/7.m3u8
 https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8
 
 #EXTINF:-1 tvg-id="NTVLaw.ru" tvg-name="NTV Law" group-title="Uncategorized" tvg-language="rus" tvg-quality="576p",NTV Law
-http://s7.merlive.am/ntvpravo/index.m3u8
-
-#EXTINF:-1 tvg-id="NTVLaw.ru" tvg-name="NTV Law" group-title="Uncategorized" tvg-language="rus" tvg-quality="576p",NTV Law
 https://cdn.ntv.ru/th_pravo/playlist.m3u8
 
 #EXTINF:-1 tvg-id="NTVSeries.ru" tvg-name="NTV Series" group-title="Series" tvg-language="rus" tvg-quality="576p",NTV Series
-http://s7.merlive.am/NTVSerial/index.m3u8
-
-#EXTINF:-1 tvg-id="NTVSeries.ru" tvg-name="NTV Series" group-title="Series" tvg-language="rus" tvg-quality="576p",NTV Series
-http://stream.mcquack.net/301/index.m3u8
-
-#EXTINF:-1 tvg-id="NTVSeries.ru" tvg-name="NTV Series" group-title="Series" tvg-language="rus" tvg-quality="576p",NTV Series
 https://cdn.ntv.ru/th_serial/playlist.m3u8
-
-#EXTINF:-1 tvg-id="NTVStilzhizn.ru" tvg-name="NTV Stil zhizn" group-title="Lifestyle" tvg-language="rus" tvg-quality="576p",NTV Stil zhizn
-http://s7.merlive.am/ntvstil/index.m3u8
 
 #EXTINF:-1 tvg-id="NTVStyle.ru" tvg-name="NTV Style" group-title="Lifestyle" tvg-language="rus" tvg-quality="576p",NTV Style
 https://cdn.ntv.ru/th_style/playlist.m3u8
@@ -1287,19 +980,10 @@ https://cdn.ntv.ru/th_style/playlist.m3u8
 http://178.134.1.158:8081/ntvhit/index.m3u8
 
 #EXTINF:-1 tvg-id="NTVHit.ru" tvg-name="NTV-Hit" group-title="Series" tvg-language="rus" tvg-quality="576p",NTV-Hit
-http://s7.merlive.am/ntvxit/index.m3u8
-
-#EXTINF:-1 tvg-id="NTVHit.ru" tvg-name="NTV-Hit" group-title="Series" tvg-language="rus" tvg-quality="576p",NTV-Hit
 https://cdn.ntv.ru/th_hit/playlist.m3u8
-
-#EXTINF:-1 tvg-id="O.ru" tvg-name="O!" group-title="Kids" tvg-language="rus" tvg-quality="576p",O!
-http://stream.mcquack.net/60/index.m3u8
 
 #EXTINF:-1 tvg-id="Ozbekiston.uz" tvg-name="O'zbekiston" group-title="General" tvg-language="rus;uzb" tvg-quality="576p",O'zbekiston
 https://stream8.cinerama.uz/1001/tracks-v1a1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="o2tv.ru" tvg-name="o2tv" group-title="Music" tvg-language="rus" tvg-quality="576p",o2tv
-http://s7.merlive.am/o2tv/index.m3u8
 
 #EXTINF:-1 tvg-id="ObshchestvennoeNezavisimoeTelevidenie.ua" tvg-name="Obshchestvennoe Nezavisimoe Televidenie" group-title="News" tvg-language="rus" tvg-quality="576p",Obshchestvennoe Nezavisimoe Televidenie
 http://85.238.112.40:8810/hls_sec/239.33.75.33-.m3u8
@@ -1309,12 +993,6 @@ https://stream8.cinerama.uz/1413/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="Okhotairybalka.ru" tvg-name="Okhota i rybalka" group-title="Outdoor" tvg-language="eng;rus" tvg-quality="576p",Okhota i rybalka
 http://185.121.1.163:8083/OhotaRybalka/index.m3u8
-
-#EXTINF:-1 tvg-id="Okhotairybalka.ru" tvg-name="Okhota i rybalka" group-title="Outdoor" tvg-language="eng;rus" tvg-quality="576p",Okhota i rybalka
-http://s7.merlive.am/oxotairibalka/index.m3u8
-
-#EXTINF:-1 tvg-id="Okhotairybalka.ru" tvg-name="Okhota i rybalka" group-title="Outdoor" tvg-language="eng;rus" tvg-quality="576p",Okhota i rybalka
-http://stream.mcquack.net/155/index.m3u8
 
 #EXTINF:-1 tvg-id="OkkoFutbol.ru" tvg-name="Okko Futbol" group-title="Sports" tvg-language="rus" tvg-quality="576p",Okko Futbol
 http://178.124.179.122:8080/Setanta1/index.m3u8
@@ -1338,17 +1016,11 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_OTR/variant.m3u8
 #EXTINF:-1 tvg-id="OTV.ee" tvg-name="OTV" group-title="Entertainment" tvg-language="rus;ukr" tvg-quality="576i",OTV
 http://88.212.7.14/live/otv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="PeretzInternational.ru" tvg-name="Peretz International" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",Peretz International
-http://stream.mcquack.net/121/index.m3u8
-
 #EXTINF:-1 tvg-id="PervyygorodskoyOdessa.ua" tvg-name="Pervyy gorodskoy. Odessa" group-title="General" tvg-language="rus;ukr" tvg-quality="576p",Pervyy gorodskoy. Odessa
 http://91.194.79.46:8081/stream2/channel2/playlist.m3u8
 
 #EXTINF:-1 tvg-id="PervyyRespublikanskiy.ru" tvg-name="Pervyy Respublikanskiy" group-title="News" tvg-language="rus" tvg-quality="576p",Pervyy Respublikanskiy
 https://streaming.televizor-24-tochka.ru/live/27.m3u8
-
-#EXTINF:-1 tvg-id="Pobeda.ru" tvg-name="Pobeda" group-title="Uncategorized" tvg-language="rus" tvg-quality="576p",Pobeda
-http://s7.merlive.am/pobeda/index.m3u8
 
 #EXTINF:-1 tvg-id="Pobeda.ru" tvg-name="Pobeda" group-title="Uncategorized" tvg-language="rus" tvg-quality="576p",Pobeda
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
@@ -1379,9 +1051,6 @@ https://s.qonaevtv.kz/live/qonaev/playlist.m3u8
 http://31.148.48.15/Radost_moya/index.m3u8
 
 #EXTINF:-1 tvg-id="RadostMoya.ru" tvg-name="Radost Moya" group-title="Kids" tvg-language="rus" tvg-quality="576p",Radost Moya
-http://s7.merlive.am/Radostmoya/index.m3u8
-
-#EXTINF:-1 tvg-id="RadostMoya.ru" tvg-name="Radost Moya" group-title="Kids" tvg-language="rus" tvg-quality="576p",Radost Moya
 https://radm.mediacdn.ru/cdn/radost/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RadostMoya.ru" tvg-name="Radost Moya" group-title="Kids" tvg-language="rus" tvg-quality="576p",Radost Moya
@@ -1398,9 +1067,6 @@ http://31.148.48.15/RBK/index.m3u8
 
 #EXTINF:-1 tvg-id="RBKTV.ru" tvg-name="RBK-TV" group-title="Business" tvg-language="rus" tvg-quality="560p",RBK-TV
 http://92.50.128.180/utv/1358/index.m3u8
-
-#EXTINF:-1 tvg-id="RBKTV.ru" tvg-name="RBK-TV" group-title="Business" tvg-language="rus" tvg-quality="576p",RBK-TV
-http://s7.merlive.am/RBK/index.m3u8
 
 #EXTINF:-1 tvg-id="RBKTV.ru" tvg-name="RBK-TV" group-title="Business" tvg-language="rus" tvg-quality="576p",RBK-TV
 https://online-video.rbc.ru/spb/rbctv_spb.m3u8
@@ -1426,9 +1092,6 @@ http://31.148.5.241/kanal_11/index.m3u8
 #EXTINF:-1 tvg-id="RENTV.ru" tvg-name="REN TV" group-title="General" tvg-language="rus" tvg-quality="576p",REN TV
 http://flussonic.linkintel.ru/ren_tv/index.m3u8
 
-#EXTINF:-1 tvg-id="RENTV.ru" tvg-name="REN TV" group-title="General" tvg-language="rus" tvg-quality="576p",REN TV
-http://s7.merlive.am/RENTV/index.m3u8
-
 #EXTINF:-1 tvg-id="RENTV.ru" tvg-name="REN TV" group-title="General" tvg-language="rus" tvg-quality="540p",REN TV
 #EXTVLCOPT:http-user-agent=WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8
@@ -1436,20 +1099,11 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8
 #EXTINF:-1 tvg-id="Retro.ru" tvg-name="Retro" group-title="Classic" tvg-language="rus" tvg-quality="576p",Retro
 http://176.118.197.101/Retro/index.m3u8
 
-#EXTINF:-1 tvg-id="Retro.ru" tvg-name="Retro" group-title="Classic" tvg-language="rus" tvg-quality="576p",Retro
-http://stream.mcquack.net/191/index.m3u8
-
 #EXTINF:-1 tvg-id="RikaTV.kz" tvg-name="Rika TV" group-title="General" tvg-language="kaz;rus" tvg-quality="480p",Rika TV
 https://live-rikatv.cdnvideo.ru/rikatv/rikatv_tcode.sdp/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RodnoeKino.ru" tvg-name="Rodnoe Kino" group-title="Movies" tvg-language="rus" tvg-quality="576p",Rodnoe Kino
 http://31.148.48.15/Rodnoe_kino/index.m3u8
-
-#EXTINF:-1 tvg-id="RodnoeKino.ru" tvg-name="Rodnoe Kino" group-title="Movies" tvg-language="rus" tvg-quality="576p",Rodnoe Kino
-http://s7.merlive.am/rodnoekino/index.m3u8
-
-#EXTINF:-1 tvg-id="RodnoeKino.ru" tvg-name="Rodnoe Kino" group-title="Movies" tvg-language="rus" tvg-quality="576p",Rodnoe Kino
-http://stream.mcquack.net/242/index.m3u8
 
 #EXTINF:-1 tvg-id="Rossiya1Vainah.ru" tvg-name="Rossiya 1 Vainah" group-title="General" tvg-language="rus" tvg-quality="576i",Rossiya 1 Vainah
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 OPR/130.0.0.0 (Edition std-2)
@@ -1478,9 +1132,6 @@ http://185.121.1.163:8083/RuTV/index.m3u8
 #EXTINF:-1 tvg-id="RUTV.ru" tvg-name="RU.TV" group-title="Music" tvg-language="rus" tvg-quality="576p",RU.TV
 http://31.148.48.15/RU_TV/index.m3u8
 
-#EXTINF:-1 tvg-id="RUTV.ru" tvg-name="RU.TV" group-title="Music" tvg-language="rus" tvg-quality="576p",RU.TV
-http://stream.mcquack.net/109/index.m3u8
-
 #EXTINF:-1 tvg-id="Rus.ru" tvg-name="Rus" group-title="Uncategorized" tvg-language="rus" tvg-quality="576p",Rus
 http://31.148.5.241/kanal_21/index.m3u8
 
@@ -1492,9 +1143,6 @@ http://31.148.48.15/Rossiya_1/index.m3u8
 
 #EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" group-title="General" tvg-language="rus" tvg-quality="576p",Russia-1
 http://31.148.5.241/kanal_2/index.m3u8
-
-#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" group-title="General" tvg-language="rus" tvg-quality="576p",Russia-1
-http://s7.merlive.am/Rossia1/index.m3u8
 
 #EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Russia-1" group-title="General" tvg-language="rus" tvg-quality="576p",Russia-1
 https://live-gtrk.smotrim.ru/vgtrk/HO3gcQAHbok/russia1-sd/index.m3u8
@@ -1615,9 +1263,6 @@ http://31.148.5.241/kanal_7/index.m3u8
 
 #EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" group-title="News" tvg-language="rus" tvg-quality="576i",Russia-24
 http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA24_INT.m3u8
-
-#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" group-title="News" tvg-language="rus" tvg-quality="576p",Russia-24
-http://s7.merlive.am/Rossia24/index.m3u8
 
 #EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" group-title="News" tvg-language="rus" tvg-quality="450p",Russia-24
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
@@ -1886,9 +1531,6 @@ https://uiptv.do.am/1ufc/000000006/playlist.m3u8
 #EXTINF:-1 tvg-id="RussiaK.ru" tvg-name="Russia-K" group-title="Culture" tvg-language="rus" tvg-quality="576p",Russia-K
 http://31.148.5.241/kanal_6/index.m3u8
 
-#EXTINF:-1 tvg-id="RussiaK.ru" tvg-name="Russia-K" group-title="Culture" tvg-language="rus" tvg-quality="576p",Russia-K
-http://stream.mcquack.net/229/index.m3u8
-
 #EXTINF:-1 tvg-id="RussiaK.ru" tvg-name="Russia-K" group-title="Culture" tvg-language="rus" tvg-quality="450p",Russia-K
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK/variant.m3u8
@@ -1908,20 +1550,11 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK/variant.m3u8
 #EXTINF:-1 tvg-id="RussianExtreme.ru" tvg-name="Russian Extreme" group-title="Sports" tvg-language="rus" tvg-quality="576p",Russian Extreme
 http://31.148.48.15/Russkiy_Ekstrim/index.m3u8
 
-#EXTINF:-1 tvg-id="RussianMusicBox.ru" tvg-name="Russian MusicBox" group-title="Music" tvg-language="rus" tvg-quality="576p",Russian MusicBox
-http://stream.mcquack.net/319/index.m3u8
-
 #EXTINF:-1 tvg-id="RusskiyBestseller.ru" tvg-name="Russkiy Bestseller" group-title="Movies" tvg-language="rus" tvg-quality="576p",Russkiy Bestseller
 http://31.148.48.15/Russkiy_Bestseller/index.m3u8
 
-#EXTINF:-1 tvg-id="RusskiyBestseller.ru" tvg-name="Russkiy Bestseller" group-title="Movies" tvg-language="rus" tvg-quality="576p",Russkiy Bestseller
-http://stream.mcquack.net/208/index.m3u8
-
 #EXTINF:-1 tvg-id="RusskiyDetektiv.ru" tvg-name="Russkiy Detektiv" group-title="Movies" tvg-language="rus" tvg-quality="576p",Russkiy Detektiv
 http://31.148.48.15/Russkiy_Detektiv/index.m3u8
-
-#EXTINF:-1 tvg-id="RusskiyDetektiv.ru" tvg-name="Russkiy Detektiv" group-title="Movies" tvg-language="rus" tvg-quality="576p",Russkiy Detektiv
-http://stream.mcquack.net/204/index.m3u8
 
 #EXTINF:-1 tvg-id="RusskiyIllusion.ru" tvg-name="Russkiy Illusion" group-title="Movies" tvg-language="rus" tvg-quality="576p",Russkiy Illusion
 http://31.148.48.15/Russkiy_illusion/index.m3u8
@@ -1930,19 +1563,10 @@ http://31.148.48.15/Russkiy_illusion/index.m3u8
 http://31.148.48.15/Russkiy_Roman/index.m3u8
 
 #EXTINF:-1 tvg-id="Russkiyroman.ru" tvg-name="Russkiy roman" group-title="Movies" tvg-language="rus" tvg-quality="576p",Russkiy roman
-http://s7.merlive.am/ruskiroman/index.m3u8
-
-#EXTINF:-1 tvg-id="Russkiyroman.ru" tvg-name="Russkiy roman" group-title="Movies" tvg-language="rus" tvg-quality="576p",Russkiy roman
-http://stream.mcquack.net/266/index.m3u8
-
-#EXTINF:-1 tvg-id="Russkiyroman.ru" tvg-name="Russkiy roman" group-title="Movies" tvg-language="rus" tvg-quality="576p",Russkiy roman
 https://vod.tuva.ru/rusroman/index.m3u8
 
 #EXTINF:-1 tvg-id="Rybalkaiokhota.ru" tvg-name="Rybalka i okhota" group-title="Outdoor" tvg-language="rus" tvg-quality="576p",Rybalka i okhota
 https://fs.uplink.kz/ohota_i_ribalka/index.m3u8?token=onlinetv2
-
-#EXTINF:-1 tvg-id="Rybolov.ru" tvg-name="Rybolov" group-title="Outdoor" tvg-language="rus" tvg-quality="576p",Rybolov
-http://stream.mcquack.net/264/index.m3u8
 
 #EXTINF:-1 tvg-id="Ryzhiy.ru" tvg-name="Ryzhiy" group-title="Kids" tvg-language="rus" tvg-quality="576p",Ryzhiy
 http://31.148.48.15/Rizhiy/index.m3u8
@@ -1972,12 +1596,6 @@ http://31.148.48.15/Sapfir/index.m3u8
 #EXTINF:-1 tvg-id="Sarafan.ru" tvg-name="Sarafan" group-title="Uncategorized" tvg-language="rus" tvg-quality="576p",Sarafan
 http://31.148.48.15/Sarafan/index.m3u8
 
-#EXTINF:-1 tvg-id="Sarafan.ru" tvg-name="Sarafan" group-title="Uncategorized" tvg-language="rus" tvg-quality="576p",Sarafan
-http://s7.merlive.am/Sarafan/index.m3u8
-
-#EXTINF:-1 tvg-id="Sarafan.ru" tvg-name="Sarafan" group-title="Uncategorized" tvg-language="rus" tvg-quality="576p",Sarafan
-http://stream.mcquack.net/81/index.m3u8
-
 #EXTINF:-1 tvg-id="Seven.ru" tvg-name="Seven" group-title="Uncategorized" tvg-language="rus" tvg-quality="576p",Seven
 http://31.148.48.15/7TV/index.m3u8
 
@@ -2004,9 +1622,6 @@ http://stream0.tv41.ru/live.m3u8
 
 #EXTINF:-1 tvg-id="ShoppingLive.ru" tvg-name="Shopping Live" group-title="Shop" tvg-language="rus" tvg-quality="576p",Shopping Live
 http://serv30.vintera.tv:8081/shoppinglive/shoppinglive_stream/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ShotTV.ru" tvg-name="Shot TV" group-title="Movies" tvg-language="rus" tvg-quality="576p",Shot TV
-http://s7.merlive.am/SHOTTV/index.m3u8
 
 #EXTINF:-1 tvg-id="SilkWay.kz" tvg-name="Silk Way" group-title="General" tvg-language="eng;kaz;rus" tvg-quality="576i",Silk Way
 https://dash2.antik.sk/live/test_qazaq_tv_tizen/playlist.m3u8
@@ -2040,9 +1655,6 @@ http://31.148.48.15/Solnce/index.m3u8
 
 #EXTINF:-1 tvg-id="Solnce.ru" tvg-name="Solnce" group-title="Animation;Kids" tvg-language="rus" tvg-quality="576p",Solnce
 http://46.32.176.50/solnce/index.m3u8
-
-#EXTINF:-1 tvg-id="Solnce.ru" tvg-name="Solnce" group-title="Animation;Kids" tvg-language="rus" tvg-quality="576p",Solnce
-http://stream.mcquack.net/118/index.m3u8
 
 #EXTINF:-1 tvg-id="Solnce.ru" tvg-name="Solnce" group-title="Animation;Kids" tvg-language="rus" tvg-quality="576p",Solnce
 http://tv.mediacdn.ru/live/solntse/playlist.m3u8
@@ -2082,14 +1694,8 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_SPAS/variant.m3u8
 #EXTINF:-1 tvg-id="Sport.kg" tvg-name="Sport" group-title="Sports" tvg-language="eng;kir;rus" tvg-quality="480p",Sport
 https://st2.mediabay.tv/KG_KTRK-Sport/index.m3u8
 
-#EXTINF:-1 tvg-id="StarCinema.ru" tvg-name="Star Cinema" group-title="Movies" tvg-language="rus" tvg-quality="576p",Star Cinema
-http://s7.merlive.am/starsinema/index.m3u8
-
 #EXTINF:-1 tvg-id="StarCinema.ru" tvg-name="Star Cinema" group-title="Movies" tvg-language="rus" tvg-quality="576i",Star Cinema
 https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="STARTAir.ru" tvg-name="START Air" group-title="Movies" tvg-language="rus" tvg-quality="576p",START Air
-http://stream.mcquack.net/128/index.m3u8
 
 #EXTINF:-1 tvg-id="STARTWorld.ru" tvg-name="START World" group-title="Movies" tvg-language="rus" tvg-quality="576p",START World
 https://fs.uplink.kz/start_world/mono.m3u8?token=onlinetv
@@ -2127,17 +1733,8 @@ https://streaming.televizor-24-tochka.ru/live/296.m3u8
 #EXTVLCOPT:http-user-agent=WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8
 
-#EXTINF:-1 tvg-id="STSkids.ru" tvg-name="STS kids" group-title="Kids" tvg-language="rus" tvg-quality="576p",STS kids
-http://stream.mcquack.net/197/index.m3u8
-
 #EXTINF:-1 tvg-id="STSLove.ru" tvg-name="STS Love" group-title="Family" tvg-language="rus" tvg-quality="576p",STS Love
 http://31.148.48.15/STS_Love/index.m3u8
-
-#EXTINF:-1 tvg-id="STSLove.ru" tvg-name="STS Love" group-title="Family" tvg-language="rus" tvg-quality="576p",STS Love
-http://s7.merlive.am/stslove/index.m3u8
-
-#EXTINF:-1 tvg-id="STSLove.ru" tvg-name="STS Love" group-title="Family" tvg-language="rus" tvg-quality="576p",STS Love
-http://stream.mcquack.net/183/index.m3u8
 
 #EXTINF:-1 tvg-id="STSLove.ru" tvg-name="STS Love" group-title="Family" tvg-language="rus" tvg-quality="576i",STS Love
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
@@ -2173,16 +1770,10 @@ http://88.212.15.50/live/svoboda/index.m3u8
 http://178.134.1.158:8081/t24/index.m3u8
 
 #EXTINF:-1 tvg-id="T24.ru" tvg-name="T24" group-title="Uncategorized" tvg-language="rus" tvg-quality="576p",T24
-http://stream.mcquack.net/209/index.m3u8
-
-#EXTINF:-1 tvg-id="T24.ru" tvg-name="T24" group-title="Uncategorized" tvg-language="rus" tvg-quality="576p",T24
 https://fs.uplink.kz/tehno_24/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="Tavriya.ru" tvg-name="Tavriya" group-title="General" tvg-language="rus" tvg-quality="576p",Tavriya
 https://streaming.televizor-24-tochka.ru/live/24.m3u8
-
-#EXTINF:-1 tvg-id="TaynyGalaktiki.ru" tvg-name="Tayny Galaktiki" group-title="Documentary" tvg-language="rus" tvg-quality="576p",Tayny Galaktiki
-http://s7.merlive.am/tainigalaktiki/index.m3u8
 
 #EXTINF:-1 tvg-id="Teatr.ru" tvg-name="Teatr" group-title="Culture" tvg-language="rus" tvg-quality="576p",Teatr
 http://31.148.48.15/Sochi_HD/index.m3u8
@@ -2195,12 +1786,6 @@ http://31.148.48.15/Telekafe/index.m3u8
 
 #EXTINF:-1 tvg-id="Telecafe.ru" tvg-name="Telecafe" group-title="Cooking" tvg-language="rus" tvg-quality="576p",Telecafe
 http://88.212.15.50/live/test_telecafe_tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Telecafe.ru" tvg-name="Telecafe" group-title="Cooking" tvg-language="rus" tvg-quality="576p",Telecafe
-http://s7.merlive.am/telekafe/index.m3u8
-
-#EXTINF:-1 tvg-id="Telecafe.ru" tvg-name="Telecafe" group-title="Cooking" tvg-language="rus" tvg-quality="576p",Telecafe
-http://stream.mcquack.net/314/index.m3u8
 
 #EXTINF:-1 tvg-id="Telecafe.ru" tvg-name="Telecafe" group-title="Cooking" tvg-language="rus" tvg-quality="576p",Telecafe
 https://fs.uplink.kz/telecafe/mono.m3u8?token=onlinetv
@@ -2220,27 +1805,14 @@ https://streaming.astrakhan.ru/telplushd/playlist.m3u8
 #EXTINF:-1 tvg-id="TERRA.ru" tvg-name="TERRA" group-title="Documentary" tvg-language="rus" tvg-quality="576p",TERRA
 http://31.148.48.15/Terra/index.m3u8
 
-#EXTINF:-1 tvg-id="Terra.ua" tvg-name="Terra" group-title="Uncategorized" tvg-language="rus;ukr" tvg-quality="576p",Terra
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/402/index.m3u8
-
 #EXTINF:-1 tvg-id="TiJi.ru" tvg-name="TiJi" group-title="Kids" tvg-language="rus" tvg-quality="576p",TiJi
 http://flussonic.linkintel.ru/tiji/index.m3u8
-
-#EXTINF:-1 tvg-id="TiJi.ru" tvg-name="TiJi" group-title="Kids" tvg-language="rus" tvg-quality="576p",TiJi
-http://s7.merlive.am/TiJi/index.m3u8
-
-#EXTINF:-1 tvg-id="TiJi.ru" tvg-name="TiJi" group-title="Kids" tvg-language="rus" tvg-quality="576p",TiJi
-http://stream.mcquack.net/111/index.m3u8
 
 #EXTINF:-1 tvg-id="TiJi.ru" tvg-name="TiJi" group-title="Kids" tvg-language="rus" tvg-quality="576p",TiJi
 https://live-3.otcnet.ru/Tiji/index.m3u8
 
 #EXTINF:-1 tvg-id="TiJi.ru" tvg-name="TiJi" group-title="Kids" tvg-language="rus" tvg-quality="576p",TiJi
 https://stream8.cinerama.uz/1441/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-id="TLC.ru" tvg-name="TLC" group-title="Lifestyle" tvg-language="rus" tvg-quality="576p",TLC
-http://s7.merlive.am/tlc/index.m3u8
 
 #EXTINF:-1 tvg-id="TNT.ru" tvg-name="TNT" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",TNT
 http://176.118.197.101/THT/index.m3u8
@@ -2253,9 +1825,6 @@ http://31.148.5.241/kanal_19/index.m3u8
 
 #EXTINF:-1 tvg-id="TNT.ru" tvg-name="TNT" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",TNT
 http://flussonic.linkintel.ru/tnt/index.m3u8
-
-#EXTINF:-1 tvg-id="TNT.ru" tvg-name="TNT" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",TNT
-http://stream.mcquack.net/135/index.m3u8
 
 #EXTINF:-1 tvg-id="TNT.ru" tvg-name="TNT" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",TNT
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
@@ -2273,9 +1842,6 @@ https://streaming.thestream.cyou/live/38-req_offset_28000000-req_window_0k_v5.m3
 https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8
 
 #EXTINF:-1 tvg-id="TNTInternational.ru" tvg-name="TNT International" group-title="Entertainment" tvg-language="rus" tvg-quality="480p",TNT International
-http://91.228.35.249:8001/1:0:1:6a7:3138:13e:820000:0:0:0:
-
-#EXTINF:-1 tvg-id="TNTInternational.ru" tvg-name="TNT International" group-title="Entertainment" tvg-language="rus" tvg-quality="480p",TNT International
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/THT/HLSv3-FTA/THT.m3u8
 
@@ -2287,12 +1853,6 @@ http://31.148.48.15/TNT4/index.m3u8
 
 #EXTINF:-1 tvg-id="TNT4.ru" tvg-name="TNT4" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",TNT4
 http://flussonic.linkintel.ru/tnt4/index.m3u8
-
-#EXTINF:-1 tvg-id="TNT4.ru" tvg-name="TNT4" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",TNT4
-http://s7.merlive.am/TNT4/index.m3u8
-
-#EXTINF:-1 tvg-id="TNT4.ru" tvg-name="TNT4" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",TNT4
-http://stream.mcquack.net/106/index.m3u8
 
 #EXTINF:-1 tvg-id="TNT4.ru" tvg-name="TNT4" group-title="Entertainment" tvg-language="rus" tvg-quality="450p",TNT4
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
@@ -2306,9 +1866,6 @@ https://fs.uplink.kz/tnv/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="TNVPlanet.ru" tvg-name="TNV-Planet" group-title="Uncategorized" tvg-language="rus" tvg-quality="576p",TNV-Planet
 https://planeta.mediacdn.ru/cdn/tnvplanet/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Tochkaotryva.ru" tvg-name="Tochka otryva" group-title="Uncategorized" tvg-language="rus" tvg-quality="576p",Tochka otryva
-http://s7.merlive.am/tochkaotriva/index.m3u8
 
 #EXTINF:-1 tvg-id="Tochkaotryva.ru" tvg-name="Tochka otryva" group-title="Uncategorized" tvg-language="rus" tvg-quality="576p",Tochka otryva
 https://fs.uplink.kz/tochka_otriva/mono.m3u8?token=onlinetv
@@ -2325,9 +1882,6 @@ http://194.143.148.28:8080/Mir24/index.m3u8
 #EXTINF:-1 tvg-id="Tonus.ru" tvg-name="Tonus" group-title="Uncategorized" tvg-language="rus" tvg-quality="576p",Tonus
 http://31.148.48.15/Zdorovie/index.m3u8
 
-#EXTINF:-1 tvg-id="TopSecret.ru" tvg-name="Top Secret" group-title="Documentary" tvg-language="rus" tvg-quality="576p",Top Secret
-http://s7.merlive.am/sovershennosekretno/index.m3u8
-
 #EXTINF:-1 tvg-id="Turkmenistan.tm" tvg-name="Turkmenistan" group-title="General" tvg-language="ara;cmn;eng;fra;rus;tuk" tvg-quality="406p",Turkmenistan
 https://alpha.tv.online.tm/hls/ch007.m3u8
 
@@ -2338,13 +1892,7 @@ https://alpha.tv.online.tm/legacyhls/ch007.m3u8
 http://178.134.1.158:8081/TVXXI/index.m3u8
 
 #EXTINF:-1 tvg-id="TV21.ru" tvg-name="TV 21" group-title="Movies" tvg-language="rus" tvg-quality="576p",TV 21
-http://s7.merlive.am/21TV/index.m3u8
-
-#EXTINF:-1 tvg-id="TV21.ru" tvg-name="TV 21" group-title="Movies" tvg-language="rus" tvg-quality="576p",TV 21
 https://fs.uplink.kz/tvxxi/mono.m3u8?token=onlinetv
-
-#EXTINF:-1 tvg-id="TV21International.ru" tvg-name="TV 21 International" group-title="Movies" tvg-language="rus" tvg-quality="576p",TV 21 International
-http://stream.mcquack.net/152/index.m3u8
 
 #EXTINF:-1 tvg-id="TVCentr.ru" tvg-name="TV Centr" group-title="Uncategorized" tvg-language="rus" tvg-quality="576p",TV Centr
 http://185.71.81.6:8080/10/index.m3u8
@@ -2395,9 +1943,6 @@ http://31.148.5.241/kanal_15/index.m3u8
 http://flussonic.linkintel.ru/tv-3/index.m3u8
 
 #EXTINF:-1 tvg-id="TV3.ru" tvg-name="TV-3" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",TV-3
-http://s7.merlive.am/TV3International/index.m3u8
-
-#EXTINF:-1 tvg-id="TV3.ru" tvg-name="TV-3" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",TV-3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://televizor24tochka.ru/
 https://streaming.televizor-24-tochka.ru/live/18.m3u8
@@ -2425,9 +1970,6 @@ http://178.134.1.158:8081/U/index.m3u8
 #EXTINF:-1 tvg-id="U.ru" tvg-name="U" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",U
 http://31.148.48.15/U/index.m3u8
 
-#EXTINF:-1 tvg-id="U.ru" tvg-name="U" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",U
-http://stream.mcquack.net/230/index.m3u8
-
 #EXTINF:-1 tvg-id="U.ru" tvg-name="U" group-title="Entertainment" tvg-language="rus" tvg-quality="450p",U
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 http://zabava-htlive.cdn.ngenix.net/hls/CH_U/variant.m3u8
@@ -2439,16 +1981,7 @@ https://fs.uplink.kz/u/mono.m3u8?token=onlinetv
 http://31.148.48.15/Detskiy/index.m3u8
 
 #EXTINF:-1 tvg-id="Usadba.ru" tvg-name="Usadba" group-title="Uncategorized" tvg-language="rus" tvg-quality="576p",Usadba
-http://stream.mcquack.net/211/index.m3u8
-
-#EXTINF:-1 tvg-id="Usadba.ru" tvg-name="Usadba" group-title="Uncategorized" tvg-language="rus" tvg-quality="576p",Usadba
 https://stream8.cinerama.uz/1427/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-id="Vgostyakhuskazki.ru" tvg-name="V gostyakh u skazki" group-title="Kids" tvg-language="rus" tvg-quality="576p",V gostyakh u skazki
-http://s7.merlive.am/vgostyaxuskazki/index.m3u8
-
-#EXTINF:-1 tvg-id="Vgostyakhuskazki.ru" tvg-name="V gostyakh u skazki" group-title="Kids" tvg-language="rus" tvg-quality="576p",V gostyakh u skazki
-http://stream.mcquack.net/93/index.m3u8
 
 #EXTINF:-1 tvg-id="Vgostyakhuskazki.ru" tvg-name="V gostyakh u skazki" group-title="Kids" tvg-language="rus" tvg-quality="576p",V gostyakh u skazki
 https://fs.uplink.kz/v_gostyah_u_skazki/mono.m3u8?token=onlinetv
@@ -2479,16 +2012,10 @@ http://138.201.201.47/playlist.php?id=viasat_comedy
 http://138.201.201.47/playlist.php?id=viasat_world
 
 #EXTINF:-1 tvg-id="vijuExplore.ru" tvg-name="viju Explore" group-title="Documentary" tvg-language="rus" tvg-quality="576p",viju Explore
-http://stream.mcquack.net/239/index.m3u8
-
-#EXTINF:-1 tvg-id="vijuExplore.ru" tvg-name="viju Explore" group-title="Documentary" tvg-language="rus" tvg-quality="576p",viju Explore
 https://fs.uplink.kz/viju_explore/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="vijuHistory.ru" tvg-name="viju History" group-title="Documentary" tvg-language="rus" tvg-quality="576p",viju History
 http://178.124.179.122:8080/HistoryHD/index.m3u8
-
-#EXTINF:-1 tvg-id="vijuHistory.ru" tvg-name="viju History" group-title="Documentary" tvg-language="rus" tvg-quality="576p",viju History
-http://stream.mcquack.net/101/index.m3u8
 
 #EXTINF:-1 tvg-id="vijuHistory.ru" tvg-name="viju History" group-title="Documentary" tvg-language="rus" tvg-quality="576p",viju History
 https://fs.uplink.kz/viju_history/mono.m3u8?token=onlinetv
@@ -2500,13 +2027,7 @@ https://fs.uplink.kz/viju_nature/mono.m3u8?token=onlinetv
 http://185.121.1.163:8083/TV1000/index.m3u8
 
 #EXTINF:-1 tvg-id="vijuTV1000.ru" tvg-name="viju TV1000" group-title="Movies" tvg-language="rus" tvg-quality="576p",viju TV1000
-http://stream.mcquack.net/110/index.m3u8
-
-#EXTINF:-1 tvg-id="vijuTV1000.ru" tvg-name="viju TV1000" group-title="Movies" tvg-language="rus" tvg-quality="576p",viju TV1000
 https://fs.uplink.kz/viju_tv1000/mono.m3u8?token=onlinetv
-
-#EXTINF:-1 tvg-id="vijuTV1000action.ru" tvg-name="viju TV1000 action" group-title="Movies" tvg-language="rus" tvg-quality="576p",viju TV1000 action
-http://stream.mcquack.net/100/index.m3u8
 
 #EXTINF:-1 tvg-id="vijuTV1000action.ru" tvg-name="viju TV1000 action" group-title="Movies" tvg-language="rus" tvg-quality="576p",viju TV1000 action
 https://fs.uplink.kz/viju_tv1000_action/mono.m3u8?token=onlinetv
@@ -2524,9 +2045,6 @@ https://fs.uplink.kz/viju_tv1000_russkoe/mono.m3u8?token=onlinetv
 http://31.148.5.241/Viasat_Sport/index.m3u8
 
 #EXTINF:-1 tvg-id="vijuPlusSport.ru" tvg-name="viju+ Sport" group-title="Sports" tvg-language="rus" tvg-quality="576p",viju+ Sport
-http://stream.mcquack.net/333/index.m3u8
-
-#EXTINF:-1 tvg-id="vijuPlusSport.ru" tvg-name="viju+ Sport" group-title="Sports" tvg-language="rus" tvg-quality="576p",viju+ Sport
 https://fs.uplink.kz/viju_sport/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="VIVARussia.ru" tvg-name="VIVA Russia" group-title="Music" tvg-language="rus" tvg-quality="576i",VIVA Russia
@@ -2541,9 +2059,6 @@ https://streaming.thestream.cyou/live/7006.m3u8
 #EXTINF:-1 tvg-id="Volga.ru" tvg-name="Volga" group-title="Uncategorized" tvg-language="rus" tvg-quality="576i",Volga
 http://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Volga/hls/1920x1080@4504/playlist.m3u8
 
-#EXTINF:-1 tvg-id="VoprosyiOtvety.ru" tvg-name="Voprosy i Otvety" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",Voprosy i Otvety
-http://stream.mcquack.net/76/index.m3u8
-
 #EXTINF:-1 tvg-id="Vostok24.ru" tvg-name="Vostok 24" group-title="General" tvg-language="rus" tvg-quality="576i",Vostok 24
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 http://s91030.cdn.ngenix.net/hls/CH_R01_OTT_DV_VLD_VOSTOK24_OTT/variant.m3u8
@@ -2555,13 +2070,7 @@ http://31.148.48.15/Vremya/index.m3u8
 http://88.212.15.50/live/test_vremya/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Vremya.ru" tvg-name="Vremya" group-title="Uncategorized" tvg-language="rus" tvg-quality="576p",Vremya
-http://stream.mcquack.net/237/index.m3u8
-
-#EXTINF:-1 tvg-id="Vremya.ru" tvg-name="Vremya" group-title="Uncategorized" tvg-language="rus" tvg-quality="576p",Vremya
 https://fs.uplink.kz/vremya/mono.m3u8?token=onlinetv
-
-#EXTINF:-1 tvg-id="Yuvelirochka.ru" tvg-name="Yuvelirochka" group-title="Shop" tvg-language="rus" tvg-quality="576p",Yuvelirochka
-http://s7.merlive.am/uvelirochka/index.m3u8
 
 #EXTINF:-1 tvg-id="Yuvelirochka.ru" tvg-name="Yuvelirochka" group-title="Shop" tvg-language="rus" tvg-quality="576p",Yuvelirochka
 https://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8
@@ -2594,9 +2103,6 @@ https://stream8.cinerama.uz/1016/tracks-v1a1/mono.m3u8
 http://31.148.48.15/Zoo_TV/index.m3u8
 
 #EXTINF:-1 tvg-id="Zoopark.ru" tvg-name="Zoopark" group-title="Uncategorized" tvg-language="rus" tvg-quality="576p",Zoopark
-http://s7.merlive.am/zoopark/index.m3u8
-
-#EXTINF:-1 tvg-id="Zoopark.ru" tvg-name="Zoopark" group-title="Uncategorized" tvg-language="rus" tvg-quality="576p",Zoopark
 https://fs.uplink.kz/zoopark/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="Zoopark.ru" tvg-name="Zoopark" group-title="Uncategorized" tvg-language="rus" tvg-quality="576i",Zoopark
@@ -2610,9 +2116,6 @@ http://31.148.5.241/kanal_17/index.m3u8
 
 #EXTINF:-1 tvg-id="Zvezda.ru" tvg-name="Zvezda" group-title="General" tvg-language="rus" tvg-quality="576p",Zvezda
 http://flussonic.linkintel.ru/zvezda/index.m3u8
-
-#EXTINF:-1 tvg-id="Zvezda.ru" tvg-name="Zvezda" group-title="General" tvg-language="rus" tvg-quality="576p",Zvezda
-http://s7.merlive.am/Zvezda/index.m3u8
 
 #EXTINF:-1 tvg-id="Zvezda.ru" tvg-name="Zvezda" group-title="General" tvg-language="rus" tvg-quality="576p",Zvezda
 https://fs.uplink.kz/zvezda/mono.m3u8?token=onlinetv

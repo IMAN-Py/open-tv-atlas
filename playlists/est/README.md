@@ -4,7 +4,7 @@
 
 Find free Estonian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**10 channels · 10 stream entries**
+**9 channels · 9 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/est/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/est/all.m3u` |
-| HD | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/est/hd.m3u` |
+| All channels | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/est/all.m3u` |
+| HD | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/est/hd.m3u` |
 | SD / unknown | 0 | No matching streams |
 
 <a id="categories"></a>
@@ -25,7 +25,6 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/est/sports.m3u` |
 | Kids | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/est/kids.m3u` |
 | Entertainment | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/est/entertainment.m3u` |
 | Culture | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/est/culture.m3u` |
@@ -45,7 +44,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | ETV | ETV.ee | 720p | 1 |
 | ETV 2 | ETV2.ee | 720p | 1 |
 | ETV+ | ETVPlus.ee | 720p | 1 |
-| Go3 Sport 1 | Go3Sport1.ee | 1080p | 1 |
 | KidZone Max | KidZoneMax.ee | 1080p | 1 |
 | Riigikogu | Riigikogu.ee | 720p | 1 |
 | Taevas TV7 | TaevasTV7.fi | 720p | 1 |

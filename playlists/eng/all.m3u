@@ -190,9 +190,6 @@ http://31.148.48.15/A1/index.m3u8
 #EXTINF:-1 tvg-id="A1.ru" tvg-name="A1" group-title="Music" tvg-language="eng;rus" tvg-quality="576p",A1
 http://58.147.140.106:8000/play/a0ji/index.m3u8
 
-#EXTINF:-1 tvg-id="A1.ru" tvg-name="A1" group-title="Music" tvg-language="eng;rus" tvg-quality="576p",A1
-http://s7.merlive.am/Amedia1/index.m3u8
-
 #EXTINF:-1 tvg-id="A2iTV.it" tvg-name="A2i TV" group-title="General" tvg-language="eng;fra" tvg-quality="1080p",A2i TV
 https://stream.sen-gt.com/A2itv/myStream/playlist.m3u8
 
@@ -670,9 +667,6 @@ https://shls-live-enc.edgenextcdn.net/out/v1/07a6ab2d57b2453a91bbdd2d46b5865a/in
 
 #EXTINF:-1 tvg-id="AlJazeera.qa" tvg-name="Al Jazeera" group-title="News" tvg-language="eng" tvg-quality="720p",Al Jazeera
 http://170.83.16.50/ALJAZEERA/index.m3u8
-
-#EXTINF:-1 tvg-id="AlJazeera.qa" tvg-name="Al Jazeera" group-title="News" tvg-language="eng" tvg-quality="576p",Al Jazeera
-http://stream.mcquack.net/131/index.m3u8
 
 #EXTINF:-1 tvg-id="AlJazeera.qa" tvg-name="Al Jazeera" group-title="News" tvg-language="eng" tvg-quality="1080p",Al Jazeera
 https://amg00222-amg00222c4-amgplt0002.playout.now3.amagi.tv/aljazeera-noscte/playlist.m3u8
@@ -1374,9 +1368,6 @@ http://45.153.96.44:8001
 #EXTINF:-1 tvg-id="BBCNews.uk" tvg-name="BBC News" group-title="News" tvg-language="eng" tvg-quality="576p",BBC News
 http://46.32.176.50/bbcworld/index.m3u8
 
-#EXTINF:-1 tvg-id="BBCNews.uk" tvg-name="BBC News" group-title="News" tvg-language="eng" tvg-quality="576p",BBC News
-http://stream.mcquack.net/85/index.m3u8
-
 #EXTINF:-1 tvg-id="BBCNews.uk" tvg-name="BBC News" group-title="News" tvg-language="eng" tvg-quality="1080p",BBC News
 https://b638a299.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQkJDTmV3c19ITFM/playlist.m3u8
 
@@ -1833,6 +1824,15 @@ https://jmp2.uk/plu-672e1634e482950008c759a5.m3u8
 #EXTINF:-1 tvg-id="Becker.se" tvg-name="Becker" group-title="Classic;Series" tvg-language="eng;swe" tvg-quality="720p",Becker
 https://jmp2.uk/plu-672e16f5daad7f0008929a0d.m3u8
 
+#EXTINF:-1 tvg-id="beINSportsEnglish1.qa" tvg-name="beIN Sports English 1" group-title="Sports" tvg-language="eng" tvg-quality="576p",beIN Sports English 1
+http://27.124.71.27/beIN_Sports_1/index.m3u8
+
+#EXTINF:-1 tvg-id="beINSportsEnglish2.qa" tvg-name="beIN Sports English 2" group-title="Sports" tvg-language="eng" tvg-quality="576p",beIN Sports English 2
+http://27.124.71.27/beIN_Sports_2/index.m3u8
+
+#EXTINF:-1 tvg-id="beINSportsEnglish3.qa" tvg-name="beIN Sports English 3" group-title="Sports" tvg-language="eng" tvg-quality="576p",beIN Sports English 3
+http://27.124.71.27/beIN_Sports_3/index.m3u8
+
 #EXTINF:-1 tvg-id="beINSportsUSA.us" tvg-name="beIN Sports USA" group-title="Sports" tvg-language="eng" tvg-quality="576p",beIN Sports USA
 https://tvsen6.aynaott.com/beinsports/index.m3u8
 
@@ -2164,6 +2164,12 @@ http://212.5.144.156:8080/boomerang/index.m3u8
 
 #EXTINF:-1 tvg-id="Boomerang.us" tvg-name="Boomerang" group-title="Kids" tvg-language="eng;spa" tvg-quality="720p",Boomerang
 http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
+
+#EXTINF:-1 tvg-id="BotflixKids.us" tvg-name="Botflix Kids" group-title="Animation;Kids" tvg-language="eng" tvg-quality="1080p",Botflix Kids
+https://hls.botflix.tv/kids/index.m3u8
+
+#EXTINF:-1 tvg-id="BotflixNewsNetwork.us" tvg-name="Botflix News Network" group-title="News" tvg-language="eng" tvg-quality="1080p",Botflix News Network
+https://hls.botflix.tv/bnn/index.m3u8
 
 #EXTINF:-1 tvg-id="BotflixRadioo.us" tvg-name="Botflix Radioo" group-title="Music" tvg-language="eng" tvg-quality="1080p",Botflix Radioo
 https://hls.botflix.tv/radioo/index.m3u8
@@ -2983,10 +2989,6 @@ https://rpn.bozztv.com/gusa/gusa-chefrock/index.m3u8
 #EXTINF:-1 tvg-id="Chefiro.ro" tvg-name="Chefi.ro" group-title="Cooking" tvg-language="eng;ron" tvg-quality="1080i",Chefi.ro
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13_5000k.m3u8
 
-#EXTINF:-1 tvg-id="ChemodanTV.ua" tvg-name="Chemodan TV" group-title="Documentary;Education" tvg-language="eng;ukr" tvg-quality="1080p",Chemodan TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://stream.mcquack.net/399/index.m3u8
-
 #EXTINF:-1 tvg-id="ChileChannel.cl" tvg-name="Chile Channel" group-title="Entertainment;Travel" tvg-language="eng;spa" tvg-quality="720p",Chile Channel
 https://v2.tustreaming.cl/chilechannel/index.m3u8
 
@@ -3184,6 +3186,9 @@ https://a-cdn.klowdtv.com/live3/clubbingtv_720p/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ClubbingTV.us" tvg-name="Clubbing TV" group-title="Music" tvg-language="eng;fra" tvg-quality="576i",Clubbing TV
 https://d1j2csarxnwazk.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-uze1m6xh4fiyr-ssai-prd/master.m3u8
+
+#EXTINF:-1 tvg-id="ClublandTV.uk" tvg-name="Clubland TV" group-title="Music" tvg-language="eng" tvg-quality="576i",Clubland TV
+http://xu3echurojl5ncfywtv3g6bmzi.srv.us/play/a001
 
 #EXTINF:-1 tvg-id="CMAC1.us" tvg-name="CMAC 1" group-title="General" tvg-language="eng" tvg-quality="720p",CMAC 1
 https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-1/live.m3u8
@@ -4233,9 +4238,6 @@ https://dqi7ayt2o24fn.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="DW.de" tvg-name="DW" group-title="News" tvg-language="eng" tvg-quality="720p",DW
 http://170.83.16.50/DW/index.m3u8
 
-#EXTINF:-1 tvg-id="DW.de" tvg-name="DW" group-title="News" tvg-language="eng" tvg-quality="576p",DW
-http://stream.mcquack.net/440/index.m3u8
-
 #EXTINF:-1 tvg-id="DW.de" tvg-name="DW" group-title="News" tvg-language="eng" tvg-quality="1080p",DW
 https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8
 
@@ -4467,6 +4469,9 @@ http://45.228.234.9:8000/play/a06z/index.m3u8
 #EXTINF:-1 tvg-id="EuropaEuropa.ar" tvg-name="Europa Europa" group-title="Series" tvg-language="eng;spa" tvg-quality="1080p",Europa Europa
 https://iptv.bitred.cl/EUROPAEUROPA_HD/index.m3u8
 
+#EXTINF:-1 tvg-id="EuropeanRacingChannel.uk" tvg-name="European Racing Channel" group-title="Sports" tvg-language="eng" tvg-quality="576i",European Racing Channel
+http://144.2.90.144:8001/1:0:19:1F0E:2E:55:300000:0:0:0
+
 #EXTINF:-1 tvg-id="Eurosport.fr" tvg-name="Eurosport" group-title="Sports" tvg-language="eng" tvg-quality="576i",Eurosport
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://103.253.74.210:7070/stream/122/index.m3u8
@@ -4639,14 +4644,8 @@ https://jmp2.uk/plu-699c1c633d27d6da460bbcae.m3u8
 #EXTINF:-1 tvg-id="FashionFinds.us" tvg-name="Fashion Finds" group-title="Lifestyle;Shop" tvg-language="eng" tvg-quality="720p",Fashion Finds
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc5us/master.m3u8
 
-#EXTINF:-1 tvg-id="FashionTV.ua" tvg-name="Fashion TV" group-title="Lifestyle" tvg-language="eng" tvg-quality="1080p",Fashion TV
-http://stream.mcquack.net/287/index.m3u8
-
 #EXTINF:-1 tvg-id="FashionLifeStyle.ru" tvg-name="Fashion&LifeStyle" group-title="Lifestyle" tvg-language="eng" tvg-quality="1080p",Fashion&LifeStyle
 http://31.148.48.15/Fashion_One_HD/index.m3u8
-
-#EXTINF:-1 tvg-id="FashionLifeStyle.ru" tvg-name="Fashion&LifeStyle" group-title="Lifestyle" tvg-language="eng" tvg-quality="1080p",Fashion&LifeStyle
-http://stream.mcquack.net/119/index.m3u8
 
 #EXTINF:-1 tvg-id="FashionBox.nl" tvg-name="FashionBox" group-title="Lifestyle" tvg-language="eng" tvg-quality="576i",FashionBox
 https://dash2.antik.sk/live/test_fashionbox_medium_atk/playlist.m3u8
@@ -5198,12 +5197,6 @@ https://tvsen7.aynascope.net/fx/index.m3u8
 
 #EXTINF:-1 tvg-id="G10TV.us" tvg-name="G10TV" group-title="Legislative" tvg-language="eng" tvg-quality="1080p",G10TV
 https://reflect-jacksonville.cablecast.tv/live-8/live/live.m3u8
-
-#EXTINF:-1 tvg-id="Gagsnetwork.us" tvg-name="Gagsnetwork" group-title="Comedy" tvg-language="eng;rus" tvg-quality="576p",Gagsnetwork
-http://s7.merlive.am/gagsnetwork/index.m3u8
-
-#EXTINF:-1 tvg-id="Gagsnetwork.us" tvg-name="Gagsnetwork" group-title="Comedy" tvg-language="eng;rus" tvg-quality="576p",Gagsnetwork
-http://stream.mcquack.net/458/index.m3u8
 
 #EXTINF:-1 tvg-id="GalaxyTV.ug" tvg-name="Galaxy TV" group-title="Music" tvg-language="eng" tvg-quality="720p",Galaxy TV
 #EXTVLCOPT:http-referrer=https://player.castr.com/live_43351ad0f3b411ed81c78fcc31887c54
@@ -6102,6 +6095,9 @@ https://rpn.bozztv.com/ignitelive/ignitetv/ignitetv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="iHolyfieldTV.us" tvg-name="iHolyfield TV" group-title="Uncategorized" tvg-language="eng" tvg-quality="614p",iHolyfield TV
 https://f-tx-edge-87.christianworldmedia.com/313watkins/mp4:313watkins/playlist.m3u8
 
+#EXTINF:-1 tvg-id="iHypnosisTV.uk" tvg-name="iHypnosis TV" group-title="Education;Lifestyle;Music;Relax" tvg-language="ces;eng" tvg-quality="360p",iHypnosis TV
+https://tv.ihypnosis.org.uk/live/index.m3u8
+
 #EXTINF:-1 tvg-id="IIPCTV.ca" tvg-name="IIPC TV" group-title="Religious" tvg-language="eng" tvg-quality="720p",IIPC TV
 https://rpn.bozztv.com/dvrfl03/iipctv/index.m3u8
 
@@ -6182,9 +6178,6 @@ https://jmp2.uk/plu-655f2d713944b60008bc7e90.m3u8
 
 #EXTINF:-1 tvg-id="InooroTV.ke" tvg-name="Inooro TV" group-title="General" tvg-language="eng" tvg-quality="576i",Inooro TV
 https://live-onesignal.royalmedia.co.ke/live/T-MxRsFebq6zx7k2QFMbLw.m3u8
-
-#EXTINF:-1 tvg-id="InsaytTV.ru" tvg-name="Insayt TV" group-title="Uncategorized" tvg-language="eng" tvg-quality="1080p",Insayt TV
-http://stream.mcquack.net/361/index.m3u8
 
 #EXTINF:-1 tvg-id="InsaytTV.ru" tvg-name="Insayt TV" group-title="Uncategorized" tvg-language="eng" tvg-quality="2160p",Insayt TV
 https://stream8.cinerama.uz/1416/tracks-v1a1/mono.m3u8
@@ -6406,9 +6399,6 @@ http://158.160.149.81:8080/269/index.m3u8
 
 #EXTINF:-1 tvg-id="JimJamEurope.uk" tvg-name="JimJam Europe" group-title="Kids" tvg-language="ces;eng;heb;por;slk" tvg-quality="720p",JimJam Europe
 http://212.5.144.156:8080/jimjam/index.m3u8
-
-#EXTINF:-1 tvg-id="JimJamEurope.uk" tvg-name="JimJam Europe" group-title="Kids" tvg-language="ces;eng;heb;por;slk" tvg-quality="576p",JimJam Europe
-http://stream.mcquack.net/150/index.m3u8
 
 #EXTINF:-1 tvg-id="JoelOsteenNetwork.us" tvg-name="Joel Osteen Network" group-title="Religious" tvg-language="eng" tvg-quality="1080p",Joel Osteen Network
 https://linear-860.frequency.stream/dist/xumo/860/hls/master/playlist.m3u8
@@ -7215,9 +7205,6 @@ http://92.180.26.103/stream/62/index.m3u8
 #EXTINF:-1 tvg-id="MezzoLive.fr" tvg-name="Mezzo Live" group-title="Music" tvg-language="eng" tvg-quality="576i",Mezzo Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://45.84.187.172:3001/udp/239.10.10.76:5000
-
-#EXTINF:-1 tvg-id="MezzoLive.fr" tvg-name="Mezzo Live" group-title="Music" tvg-language="eng" tvg-quality="1080p",Mezzo Live
-http://stream.mcquack.net/276/index.m3u8
 
 #EXTINF:-1 tvg-id="MezzoLive.fr" tvg-name="Mezzo Live" group-title="Music" tvg-language="eng" tvg-quality="576i",Mezzo Live
 https://test.946985.filegear-sg.me/proxy/749755700e4ed9c6
@@ -8398,9 +8385,6 @@ http://185.77.12.179:9981/stream/channelid/788918401?profile=pass
 #EXTINF:-1 tvg-id="Nickelodeon.nl" tvg-name="Nickelodeon" group-title="Kids" tvg-language="eng;nld" tvg-quality="1080i",Nickelodeon
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3652339071
 
-#EXTINF:-1 tvg-id="Nickelodeon.ru" tvg-name="Nickelodeon" group-title="Kids" tvg-language="eng;rus" tvg-quality="576p",Nickelodeon
-http://stream.mcquack.net/443/index.m3u8
-
 #EXTINF:-1 tvg-id="Nickelodeon.us" tvg-name="Nickelodeon" group-title="Kids" tvg-language="eng" tvg-quality="480i",Nickelodeon
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://tvnow.st/
@@ -8549,6 +8533,9 @@ https://svs.itworkscdn.net/noursatenglive/noursateng.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Nove.it" tvg-name="Nove" group-title="General" tvg-language="eng;ita" tvg-quality="1080p",Nove
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/NOVE/CMAF/index.m3u8
 
+#EXTINF:-1 tvg-id="Now70s.uk" tvg-name="Now 70s" group-title="Music" tvg-language="eng" tvg-quality="576i",Now 70s
+http://xu3echurojl5ncfywtv3g6bmzi.srv.us/play/a006
+
 #EXTINF:-1 tvg-id="Now70s.uk" tvg-name="Now 70s" group-title="Music" tvg-language="eng" tvg-quality="720p",Now 70s
 https://amg01076-amg01076c1-samsung-gb-6682.playouts.now.amagi.tv/playlist.m3u8
 
@@ -8560,6 +8547,9 @@ https://lightning-now70s-samsungnz.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Now70s.uk" tvg-name="Now 70s" group-title="Music" tvg-language="eng" tvg-quality="720p",Now 70s
 https://lightningnow70-samsungau.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Now80s.uk" tvg-name="Now 80s" group-title="Music" tvg-language="eng" tvg-quality="576i",Now 80s
+http://xu3echurojl5ncfywtv3g6bmzi.srv.us/play/a005
 
 #EXTINF:-1 tvg-id="Now80s.uk" tvg-name="Now 80s" group-title="Music" tvg-language="eng" tvg-quality="720p",Now 80s
 https://lightning-now80s-rakuten.amagi.tv/playlist.m3u8
@@ -8579,6 +8569,9 @@ https://lightningnow80-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Now80s.uk" tvg-name="Now 80s" group-title="Music" tvg-language="eng" tvg-quality="1080p",Now 80s
 https://samsunguk-lightning-now80s-samsunguk-n908q.amagi.tv/playlist/samsunguk-lightning-now80s-samsunguk/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Now90s00s.uk" tvg-name="Now 90s00s" group-title="Music" tvg-language="eng" tvg-quality="576i",Now 90s00s
+http://xu3echurojl5ncfywtv3g6bmzi.srv.us/play/a002
+
 #EXTINF:-1 tvg-id="Now90s00s.uk" tvg-name="Now 90s00s" group-title="Music" tvg-language="eng" tvg-quality="1080p",Now 90s00s
 https://amg01076-amg01076c19-rakuten-gb-8653.playouts.now.amagi.tv/playlist/amg01076-lightning-now90s00s-rakutengb/playlist.m3u8
 
@@ -8596,6 +8589,9 @@ https://jmp2.uk/plu-660c209e19ca71000846cf38.m3u8
 
 #EXTINF:-1 tvg-id="Now90s00s.uk" tvg-name="Now 90s00s" group-title="Music" tvg-language="eng" tvg-quality="576p",Now 90s00s
 https://web-primeprimetv2026.onrender.com/playlist.m3u8
+
+#EXTINF:-1 tvg-id="NOWRock.uk" tvg-name="NOW Rock" group-title="Music" tvg-language="eng" tvg-quality="576i",NOW Rock
+http://xu3echurojl5ncfywtv3g6bmzi.srv.us/play/a007
 
 #EXTINF:-1 tvg-id="NOWRock.uk" tvg-name="NOW Rock" group-title="Music" tvg-language="eng" tvg-quality="720p",NOW Rock
 https://jmp2.uk/plu-6568a78d635c3c0008765f41.m3u8
@@ -8720,12 +8716,6 @@ https://d25tgymtnqzu8s.cloudfront.net/smil:okey/playlist.m3u8?id=3
 
 #EXTINF:-1 tvg-id="Okhotairybalka.ru" tvg-name="Okhota i rybalka" group-title="Outdoor" tvg-language="eng;rus" tvg-quality="576p",Okhota i rybalka
 http://185.121.1.163:8083/OhotaRybalka/index.m3u8
-
-#EXTINF:-1 tvg-id="Okhotairybalka.ru" tvg-name="Okhota i rybalka" group-title="Outdoor" tvg-language="eng;rus" tvg-quality="576p",Okhota i rybalka
-http://s7.merlive.am/oxotairibalka/index.m3u8
-
-#EXTINF:-1 tvg-id="Okhotairybalka.ru" tvg-name="Okhota i rybalka" group-title="Outdoor" tvg-language="eng;rus" tvg-quality="576p",Okhota i rybalka
-http://stream.mcquack.net/155/index.m3u8
 
 #EXTINF:-1 tvg-id="Okhotairybalka.ru" tvg-name="Okhota i rybalka" group-title="Outdoor" tvg-language="eng;rus" tvg-quality="1080p",Okhota i rybalka
 https://stream8.cinerama.uz/1038/tracks-v1a1/mono.m3u8
@@ -9188,6 +9178,9 @@ https://toy.vcdn.fyi/placid/index.m3u8
 
 #EXTINF:-1 tvg-id="PlanetFun.uk" tvg-name="Planet Fun" group-title="Comedy" tvg-language="eng" tvg-quality="1080p",Planet Fun
 http://66.102.126.10:8000/play/a02k/index.m3u8
+
+#EXTINF:-1 tvg-id="PleasantProgramming.us" tvg-name="Pleasant Programming" group-title="Music;Relax" tvg-language="eng" tvg-quality="1080p",Pleasant Programming
+https://hls.botflix.tv/pleasant-programming/index.m3u8
 
 #EXTINF:-1 tvg-id="PlousTV.ve" tvg-name="Plous TV" group-title="Lifestyle" tvg-language="eng;spa" tvg-quality="1080p",Plous TV
 https://vcp.myplaytv.com/glowtv/glowtv/playlist.m3u8
@@ -10531,18 +10524,6 @@ https://jmp2.uk/plu-5e9ed47c26ebb000074af566.m3u8
 #EXTINF:-1 tvg-id="SeraphimTV.za" tvg-name="Seraphim TV" group-title="Religious" tvg-language="eng" tvg-quality="576i",Seraphim TV
 https://restream.churchtv247.co.za/Apostle/Hggc@24/1.m3u8
 
-#EXTINF:-1 tvg-id="SetantaSports.uk" tvg-name="Setanta Sports" group-title="Sports" tvg-language="eng;ukr" tvg-quality="1080p",Setanta Sports
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://stream.mcquack.net/313/index.m3u8
-
-#EXTINF:-1 tvg-id="SetantaSports1Eurasia.ie" tvg-name="Setanta Sports 1 Eurasia" group-title="Sports" tvg-language="eng;rus" tvg-quality="1080p",Setanta Sports 1 Eurasia
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/234/index.m3u8
-
-#EXTINF:-1 tvg-id="SetantaSports2Eurasia.ie" tvg-name="Setanta Sports 2 Eurasia" group-title="Sports" tvg-language="eng;rus" tvg-quality="1080p",Setanta Sports 2 Eurasia
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/235/index.m3u8
-
 #EXTINF:-1 tvg-id="SetantaSportsPlusGeorgia.ge" tvg-name="Setanta Sports+ Georgia" group-title="Sports" tvg-language="eng;kat" tvg-quality="1080p",Setanta Sports+ Georgia
 http://85.117.61.84/setanta2/index.m3u8
 
@@ -10894,14 +10875,6 @@ https://jmp2.uk/plu-63f87d057533d80008ab9549.m3u8
 
 #EXTINF:-1 tvg-id="Sport.kg" tvg-name="Sport" group-title="Sports" tvg-language="eng;kir;rus" tvg-quality="480p",Sport
 https://st2.mediabay.tv/KG_KTRK-Sport/index.m3u8
-
-#EXTINF:-1 tvg-id="Sport1Baltic.ua" tvg-name="Sport 1 Baltic" group-title="Sports" tvg-language="eng;rus;ukr" tvg-quality="1080p",Sport 1 Baltic
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/461/index.m3u8
-
-#EXTINF:-1 tvg-id="Sport5.ua" tvg-name="Sport 5" group-title="Sports" tvg-language="eng" tvg-quality="1080p",Sport 5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://stream.mcquack.net/212/index.m3u8
 
 #EXTINF:-1 tvg-id="SportsFirstTV.us" tvg-name="Sports First TV" group-title="Sports" tvg-language="eng" tvg-quality="1080p",Sports First TV
 https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8
@@ -11260,9 +11233,6 @@ https://cast.talenttv.lk/hls/mcrlo1ygwpu8x4bj/index.m3u8
 #EXTINF:-1 tvg-id="TalkinLiveClassicsTV.us" tvg-name="Talkin Live Classics TV" group-title="Entertainment" tvg-language="eng" tvg-quality="480p",Talkin Live Classics TV
 https://2-fss-1.streamhoster.com/pl_122/206338-3120682-1/playlist.m3u8
 
-#EXTINF:-1 tvg-id="TalkingPicturesTV.uk" tvg-name="Talking Pictures TV" group-title="Uncategorized" tvg-language="eng" tvg-quality="576p",Talking Pictures TV
-http://92.114.85.72:8000/play/a0la
-
 #EXTINF:-1 tvg-id="talkSPORT.uk" tvg-name="talkSPORT" group-title="Sports" tvg-language="eng" tvg-quality="1080p",talkSPORT
 https://af7a8b4e.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfdGFsa1NQT1JUX0hMUw/playlist.m3u8
 
@@ -11381,7 +11351,7 @@ http://92.114.85.87:8010/play/a009/index.m3u8
 http://tvsen7.aynascope.net/teennick/index.m3u8
 
 #EXTINF:-1 tvg-id="TELE5.de" tvg-name="TELE 5" group-title="Uncategorized" tvg-language="deu;eng" tvg-quality="576p",TELE 5
-https://s6.hopslan.com/tele5X/index.m3u8
+https://wer.hopslan.com/tele5X/index.m3u8
 
 #EXTINF:-1 tvg-id="Tele7.es" tvg-name="Tele 7" group-title="General" tvg-language="eng" tvg-quality="720p",Tele 7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
@@ -11508,17 +11478,11 @@ https://d3i6upqaqzosi1.cloudfront.net/tg/jr_us/tg_jr_us.m3u8
 #EXTINF:-1 tvg-id="TG4.ie" tvg-name="TG4" group-title="Uncategorized" tvg-language="eng;gle" tvg-quality="1080p",TG4
 https://fastly.live.brightcove.com/6384196213112/eu-west-1/1555966122001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoieDl2YzlnLmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiMTU1NTk2NjEyMjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyIxNTU1OTY2MTIyMDAxIl0sImp0aSI6IjYzODQxOTYyMTMxMTIifQ.Co2xR3kmJBoxTaFTpwU0b37lJ05vNt-y32-SwfM26EA/chunklist.m3u8
 
-#EXTINF:-1 tvg-id="Thats70s.uk" tvg-name="That's 70s" group-title="Music" tvg-language="eng" tvg-quality="576p",That's 70s
-http://92.114.85.72:8000/play/a0lc
-
 #EXTINF:-1 tvg-id="Thats70s.uk" tvg-name="That's 70s" group-title="Music" tvg-language="eng" tvg-quality="720p",That's 70s
 https://jmp2.uk/plu-69ef53e12f4d2b4f9c582e76.m3u8
 
 #EXTINF:-1 tvg-id="Thats80s.uk" tvg-name="That's 80s" group-title="Music" tvg-language="eng" tvg-quality="720p",That's 80s
 https://jmp2.uk/plu-69ef54f3c700cf0140272def.m3u8
-
-#EXTINF:-1 tvg-id="ThatsTV.uk" tvg-name="That's TV" group-title="Uncategorized" tvg-language="eng" tvg-quality="576p",That's TV
-http://92.114.85.72:8000/play/a0lb
 
 #EXTINF:-1 tvg-id="TheAddamsFamily.us" tvg-name="The Addams Family" group-title="Series" tvg-language="eng" tvg-quality="480i",The Addams Family
 https://jmp2.uk/plu-5d81607ab737153ea3c1c80e.m3u8
@@ -11941,12 +11905,6 @@ https://jmp2.uk/plu-6540ff4f7312a40008297b59.m3u8
 #EXTINF:-1 tvg-id="TinyHouseNation.us" tvg-name="Tiny House Nation" group-title="Series" tvg-language="eng" tvg-quality="720p",Tiny House Nation
 https://pb-yxy31pwnm3mp2.akamaized.net/v1/aenetworks_tinyhousenation_1/samsungheadend_us/latest/main/hls/playlist.m3u8
 
-#EXTINF:-1 tvg-id="TinyPop.uk" tvg-name="Tiny Pop" group-title="Kids" tvg-language="eng" tvg-quality="576p",Tiny Pop
-http://92.114.85.72:8000/play/a08g
-
-#EXTINF:-1 tvg-id="TinyPop.uk" tvg-name="Tiny Pop" group-title="Kids" tvg-language="eng" tvg-quality="576p",Tiny Pop
-http://92.114.85.72:8000/play/a08p
-
 #EXTINF:-1 tvg-id="TinyPop.uk" tvg-name="Tiny Pop" group-title="Kids" tvg-language="eng" tvg-quality="1080p",Tiny Pop
 https://amg01753-narrativeentert-tinypop-samsunguk-hvvb7.amagi.tv/playlist/amg01753-narrativeentert-tinypop-samsunguk/playlist.m3u8
 
@@ -12021,9 +11979,6 @@ https://jmp2.uk/plu-5d695f7db53adf96b78e7ce3.m3u8
 
 #EXTINF:-1 tvg-id="TodayRadio.lu" tvg-name="Today Radio" group-title="Music" tvg-language="eng" tvg-quality="720p",Today Radio
 https://stream.rtl.lu/data/live/tele/rtltodayradio/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TogetherTV.uk" tvg-name="Together TV" group-title="Uncategorized" tvg-language="eng" tvg-quality="576p",Together TV
-http://92.114.85.72:8000/play/a0j8
 
 #EXTINF:-1 tvg-id="TOIGlobal.in" tvg-name="TOI Global" group-title="News" tvg-language="eng" tvg-quality="1080p",TOI Global
 https://live.sli.ke/live/npnhm84gz9/master.m3u8
@@ -12264,9 +12219,6 @@ http://31.148.48.15/Travel_Adventure_HD/index.m3u8
 #EXTINF:-1 tvg-id="TravelPlusAdventure.ru" tvg-name="Travel+Adventure" group-title="Travel" tvg-language="eng;rus" tvg-quality="1080p",Travel+Adventure
 http://77.232.131.211/TravelAdventureHD/index.m3u8
 
-#EXTINF:-1 tvg-id="TravelPlusAdventure.ru" tvg-name="Travel+Adventure" group-title="Travel" tvg-language="eng;rus" tvg-quality="1080p",Travel+Adventure
-http://stream.mcquack.net/206/index.m3u8
-
 #EXTINF:-1 tvg-id="Travelxp.in" tvg-name="Travelxp" group-title="Travel" tvg-language="ben;eng;hin;tam" tvg-quality="1080p",Travelxp
 https://amg00416-amg00416c9-samsung-in-4882.playouts.now.amagi.tv/playlist/amg00416-travelxp-travelxphd-samsungin/playlist.m3u8
 
@@ -12399,9 +12351,6 @@ https://lana.psm.mv/live/tvm.m3u8
 
 #EXTINF:-1 tvg-id="TVManaEnglish.pt" tvg-name="TV Mana English" group-title="Religious" tvg-language="eng" tvg-quality="1080p",TV Mana English
 https://w1.manasat.com/tvmana-english/smil:tvmana-english.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TVOne.uk" tvg-name="TV One" group-title="Uncategorized" tvg-language="eng" tvg-quality="576p",TV One
-http://92.114.85.72:8000/play/a070
 
 #EXTINF:-1 tvg-id="TVPaiEterno.br" tvg-name="TV Pai Eterno" group-title="Religious" tvg-language="eng;por" tvg-quality="720p",TV Pai Eterno
 http://186.219.52.187/pai_eterno/index.m3u8
@@ -12639,12 +12588,6 @@ https://stream.twoja.tv/ttv_hls/live_720p/index.m3u8
 
 #EXTINF:-1 tvg-id="TZiK.fr" tvg-name="TZiK" group-title="Music" tvg-language="eng" tvg-quality="576i",TZiK
 https://54627d4fc5996.streamlock.net/tzik/tzik/chunklist.m3u8
-
-#EXTINF:-1 tvg-id="UAlibi.uk" tvg-name="U&Alibi" group-title="Series" tvg-language="eng" tvg-quality="576p",U&Alibi
-http://92.114.85.72:8000/play/a0bi
-
-#EXTINF:-1 tvg-id="UW.uk" tvg-name="U&W" group-title="Uncategorized" tvg-language="eng" tvg-quality="576i",U&W
-http://92.114.85.72:8000/play/a0bj
 
 #EXTINF:-1 tvg-id="UCTV.us" tvg-name="UCTV" group-title="Education" tvg-language="eng" tvg-quality="720p",UCTV
 https://59e8e1c60a2b2.streamlock.net/509/509.stream/playlist.m3u8
@@ -12907,6 +12850,9 @@ https://d2hdqrshyzxswl.cloudfront.net/Vevo_Retro_Rock.m3u8
 
 #EXTINF:-1 tvg-id="VevoTrueSchoolHipHop.us" tvg-name="Vevo True School Hip-Hop" group-title="Music" tvg-language="eng" tvg-quality="480i",Vevo True School Hip-Hop
 https://jmp2.uk/plu-61d4c2817a823d00070ba53e.m3u8
+
+#EXTINF:-1 tvg-id="VH010.us" tvg-name="VH010" group-title="Music" tvg-language="eng" tvg-quality="1080p",VH010
+https://hls.botflix.tv/vh010/index.m3u8
 
 #EXTINF:-1 tvg-id="VH1.us" tvg-name="VH1" group-title="Music" tvg-language="eng" tvg-quality="1080p",VH1
 http://23.237.104.106:8080/USA_VH1/index.m3u8

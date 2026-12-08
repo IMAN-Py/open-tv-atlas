@@ -134,6 +134,9 @@ https://liveh34.vtvprime.vn/hls/HANOI1TV/index.m3u8
 #EXTINF:-1 tvg-id="HBOAsia.sg" tvg-name="HBO Asia" group-title="Movies" tvg-language="eng;vie" tvg-quality="720p",HBO Asia
 http://antm.dynu.net:14285/rtp/232.84.1.19:8088
 
+#EXTINF:-1 tvg-id="HiTV.vn" tvg-name="HiTV" group-title="Uncategorized" tvg-language="vie" tvg-quality="576i",HiTV
+https://freem3u.xyz/api/live/play.m3u8?vid=32
+
 #EXTINF:-1 tvg-id="HmongStarTV.us" tvg-name="Hmong Star TV" group-title="Culture" tvg-language="hmn;vie" tvg-quality="720p",Hmong Star TV
 https://livefta.malimarcdn.com/ftaedge00/hmongstartv.sdp/playlist.m3u8
 

@@ -4,7 +4,7 @@
 
 Find free Tamil live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**105 channels · 198 stream entries**
+**105 channels · 197 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/tam/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 198 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/all.m3u` |
+| All channels | 197 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/all.m3u` |
 | HD | 81 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/hd.m3u` |
-| SD / unknown | 117 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/sd.m3u` |
+| SD / unknown | 116 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -34,7 +34,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Entertainment | 20 | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/entertainment.m3u` |
 | Animation | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/animation.m3u` |
 | Comedy | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/comedy.m3u` |
-| Culture | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/culture.m3u` |
+| Culture | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/culture.m3u` |
 | Family | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/family.m3u` |
 | General | 8 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/general.m3u` |
 | Lifestyle | 1 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/lifestyle.m3u` |
@@ -70,7 +70,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Hosanna TV | HosannaTV.in | 720p | 2 |
 | IBC Bakthi | IBCBakthi.uk | 1080p | 1 |
 | IBC Tamil | IBCTamil.uk | 1080p | 1 |
-| Imai TV | ImaiTV.lk | 576i | 2 |
+| Imai TV | ImaiTV.lk | 576i | 1 |
 | Isai Aruvi | IsaiAruvi.in | 396p | 1 |
 | Joy TV | JoyTV.in | 1080p, 576p | 3 |
 | Kalaignar Murasu | KalaignarMurasu.in | 396p | 2 |

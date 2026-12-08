@@ -4,7 +4,7 @@
 
 Find free Slovenian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**17 channels · 22 stream entries**
+**13 channels · 18 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/slv/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 22 | `https://iman-py.github.io/open-tv-atlas/playlists/slv/all.m3u` |
+| All channels | 18 | `https://iman-py.github.io/open-tv-atlas/playlists/slv/all.m3u` |
 | HD | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/slv/hd.m3u` |
-| SD / unknown | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/slv/sd.m3u` |
+| SD / unknown | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/slv/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -26,9 +26,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/slv/sports.m3u` |
-| Movies | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/slv/movies.m3u` |
 | Documentary | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/slv/documentary.m3u` |
-| Series | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/slv/series.m3u` |
 | General | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/slv/general.m3u` |
 | Legislative | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/slv/legislative.m3u` |
 | Religious | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/slv/religious.m3u` |
@@ -46,10 +44,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | History | History.si | 1080p | 1 |
 | Kanal A | KanalA.si | 576i | 1 |
 | Rai 3 | Rai3.it | 408p | 1 |
-| Star Channel | StarChannel.si | 576i | 1 |
-| Star Crime | StarCrime.si | 576i | 1 |
-| Star Life | StarLife.si | 576i | 1 |
-| Star Movies | StarMovies.si | 576i | 1 |
 | Televizija Urslja | TelevizijaUrslja.si | 1080p | 1 |
 | Trzic TV | TrzicTV.si | 1080p | 1 |
 | TV SLO 1 | TVSLO1.si | 1080i, 1080p, 576i | 3 |

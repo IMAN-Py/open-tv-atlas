@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="AgroTV.tr" tvg-name="Agro TV" group-title="Education;Outdoor" tvg-language="tur" tvg-quality="1080p",Agro TV
+https://agro.fatihdemirsoy.com:8181/memfs/master.m3u8
+
 #EXTINF:-1 tvg-id="CiftciTV.tr" tvg-name="Ciftci TV" group-title="Culture;Education" tvg-language="tur" tvg-quality="720p",Ciftci TV
 https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8
 

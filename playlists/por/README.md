@@ -4,7 +4,7 @@
 
 Find free Portuguese live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**460 channels · 624 stream entries**
+**461 channels · 624 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -29,7 +29,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 37 | 41 | `https://iman-py.github.io/open-tv-atlas/playlists/por/movies.m3u` |
 | News | 32 | 49 | `https://iman-py.github.io/open-tv-atlas/playlists/por/news.m3u` |
 | Music | 18 | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/por/music.m3u` |
-| Kids | 32 | 53 | `https://iman-py.github.io/open-tv-atlas/playlists/por/kids.m3u` |
+| Kids | 33 | 53 | `https://iman-py.github.io/open-tv-atlas/playlists/por/kids.m3u` |
 | Documentary | 10 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/por/documentary.m3u` |
 | Series | 25 | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/por/series.m3u` |
 | Entertainment | 41 | 46 | `https://iman-py.github.io/open-tv-atlas/playlists/por/entertainment.m3u` |
@@ -181,7 +181,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | IMPD TV Worldwide | IMPDTVWorldwide.br | 1080p | 1 |
 | ISTV | ISTV.br | 720p | 1 |
 | J3NEWS TV | J3NEWSTV.br | 480i | 1 |
-| JimJam Europe | JimJamEurope.uk | 576p, 720p | 3 |
+| JimJam Europe | JimJamEurope.uk | 576p, 720p | 2 |
 | Jornada nas Estrelas: A Nova Geracao | JornadanasEstrelasANovaGeracao.us | 720p | 1 |
 | Jornada nas Estrelas: Deep Space Nine | JornadanasEstrelasDeepSpaceNine.us | 720p | 1 |
 | Jornada nas Estrelas: Voyager | JornadanasEstrelasVoyager.us | 720p | 1 |
@@ -391,6 +391,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TNT Latin America | TNTLatinAmerica.us | 720p | 1 |
 | Tokusato | Tokusato.us | 480i | 2 |
 | Tooncast | Tooncast.us | 1080p, 480p, 720p | 5 |
+| Tooncast Brasil | TooncastBrasil.br | 480p | 1 |
 | Trace Brazuca | TraceBrazuca.fr | 1080p, 1090p | 4 |
 | Trace Toca | TraceToca.fr | 1080p | 1 |
 | Trace Urban | TraceUrban.fr | 1080p, 720p | 10 |

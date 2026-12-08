@@ -96,6 +96,9 @@ https://stream3.srr.ro/live/radio-muresr/playlist.m3u8
 #EXTINF:-1 tvg-id="SensTV.ro" tvg-name="Sens TV" group-title="General" tvg-language="ron" tvg-quality="576i",Sens TV
 https://live.senstv.ro/live/senstv_1080p/chunklist.m3u8
 
+#EXTINF:-1 tvg-id="SmartTV.ro" tvg-name="Smart TV" group-title="General" tvg-language="ron" tvg-quality="576i",Smart TV
+https://stream-aleph.m.ro/live/Smartv.stream/playlist.m3u8
+
 #EXTINF:-1 tvg-id="TeleMBotosani.ro" tvg-name="TeleM Botosani" group-title="General" tvg-language="ron" tvg-quality="540p",TeleM Botosani
 http://89.137.197.15:8080/testing/pl5/playlist/ram/playlist.m3u8
 

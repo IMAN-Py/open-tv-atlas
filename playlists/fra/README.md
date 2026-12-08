@@ -4,7 +4,7 @@
 
 Find free French live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**470 channels · 623 stream entries**
+**470 channels · 622 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 623 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u` |
+| All channels | 622 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u` |
 | HD | 427 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/hd.m3u` |
-| SD / unknown | 196 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sd.m3u` |
+| SD / unknown | 195 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -27,8 +27,8 @@ Each list combines this language with a source category. Counts are stream entri
 | --- | ---: | ---: | --- |
 | Sports | 13 | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sports.m3u` |
 | Movies | 26 | 30 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/movies.m3u` |
-| News | 55 | 85 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/news.m3u` |
-| Music | 43 | 64 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/music.m3u` |
+| News | 56 | 86 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/news.m3u` |
+| Music | 43 | 63 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/music.m3u` |
 | Kids | 24 | 28 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/kids.m3u` |
 | Documentary | 11 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/documentary.m3u` |
 | Series | 24 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/series.m3u` |
@@ -41,7 +41,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 16 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/culture.m3u` |
 | Education | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/education.m3u` |
 | Family | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/family.m3u` |
-| General | 109 | 132 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/general.m3u` |
+| General | 108 | 131 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/general.m3u` |
 | Interactive | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/interactive.m3u` |
 | Legislative | 4 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/legislative.m3u` |
 | Lifestyle | 11 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/lifestyle.m3u` |
@@ -58,7 +58,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Channel | Channel ID | Reported quality | Streams |
 | --- | --- | --- | ---: |
 | 13eme Rue | 13emeRue.fr | 1080p | 1 |
-| 20 Minutes TV | 20MinutesTV.fr | 1080p | 1 |
 | 2M Monde | 2MMonde.ma | 1080i, 1080p, 360p | 3 |
 | 3ABN French | 3ABNFrench.us | 720p | 1 |
 | 6ter | 6ter.fr | 720p | 1 |
@@ -221,6 +220,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | FashionTV | FashionTV.ru | 1080p | 1 |
 | FashionTV Paris L&#x27;Original | FashionTVParisLOriginal.fr | 1080p | 1 |
 | FIFA+ | FIFAPlus.uk | 720p | 1 |
+| Filinfo TV | FilinfoTV.bf | 720p | 1 |
 | For You TV | ForYouTV.cm | 576i | 1 |
 | France 2 | France2.fr | 1080p | 1 |
 | France 24 | France24.fr | 1080p, 360p, 576i, 576p, 720p | 10 |
@@ -304,7 +304,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Max TV | MaxTV.ch | 1080p | 1 |
 | MCM Pop | MCMPop.fr | 576i | 1 |
 | MCM Top | MCMTop.fr | 576i | 1 |
-| MCM Top | MCMTop.ru | 576p | 2 |
+| MCM Top | MCMTop.ru | 576p | 1 |
 | MDL | MDL.fr | 720p | 1 |
 | Medi1TV Afrique | Medi1TVAfrique.ma | 1080p | 2 |
 | Medi1TV Maghreb | Medi1TVMaghreb.ma | 1080p | 2 |

@@ -18,10 +18,6 @@ http://138.201.201.47//playlist.php?id=avtoradio_fm
 #EXTINF:-1 tvg-id="BelsatTV.pl" tvg-name="Belsat TV" group-title="General" tvg-language="bel;rus;ukr" tvg-quality="576i",Belsat TV
 https://iptv.prosto.tv/ch171/index.m3u8
 
-#EXTINF:-1 tvg-id="Bigudi.ua" tvg-name="Bigudi" group-title="Uncategorized" tvg-language="ukr" tvg-quality="576p",Bigudi
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://stream.mcquack.net/340/index.m3u8
-
 #EXTINF:-1 tvg-id="BlackSeaTV.ua" tvg-name="Black Sea TV" group-title="General" tvg-language="rus;ukr" tvg-quality="576i",Black Sea TV
 #EXTVLCOPT:http-user-agent=curl/8.16.0
 https://ext.cdn.nashnet.tv/228.0.0.136/index.m3u8
@@ -36,18 +32,11 @@ http://edge3.iptv.macc.com.ua/life/magnolia_3/index.m3u8
 #EXTINF:-1 tvg-id="CTVDlaCiebieTV.ee" tvg-name="CTV Dla Ciebie TV" group-title="Series" tvg-language="pol;ukr" tvg-quality="576i",CTV Dla Ciebie TV
 http://90.183.52.46:4000/play/a065/index.m3u8
 
-#EXTINF:-1 tvg-id="DIM.ua" tvg-name="DIM" group-title="General" tvg-language="ukr" tvg-quality="576p",DIM
-http://stream.mcquack.net/383/index.m3u8
-
 #EXTINF:-1 tvg-id="DIM.ua" tvg-name="DIM" group-title="General" tvg-language="ukr" tvg-quality="576i",DIM
 https://dash2.antik.sk/live/telekanal_dim/playlist.m3u8
 
 #EXTINF:-1 tvg-id="EspresoTV.ua" tvg-name="Espreso TV" group-title="News" tvg-language="ukr" tvg-quality="576i",Espreso TV
 https://dash4.antik.sk/live/test_espresso/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Fauna.ua" tvg-name="Fauna" group-title="Education" tvg-language="rus;ukr" tvg-quality="576p",Fauna
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/401/index.m3u8
 
 #EXTINF:-1 tvg-id="FilmUALive.ua" tvg-name="FilmUA Live" group-title="Movies" tvg-language="ukr" tvg-quality="576i",FilmUA Live
 https://dash2.antik.sk/live/test_film_life_atktv/playlist.m3u8
@@ -109,16 +98,9 @@ http://93.78.206.172:8080/stream3/stream.m3u8
 #EXTINF:-1 tvg-id="MuzykaPervogo.ru" tvg-name="Muzyka Pervogo" group-title="Music" tvg-language="rus;ukr" tvg-quality="576p",Muzyka Pervogo
 http://88.212.15.50/live/test_muzyka_pervogo/playlist.m3u8
 
-#EXTINF:-1 tvg-id="MuzykaPervogo.ru" tvg-name="Muzyka Pervogo" group-title="Music" tvg-language="rus;ukr" tvg-quality="576p",Muzyka Pervogo
-http://stream.mcquack.net/153/index.m3u8
-
 #EXTINF:-1 tvg-id="MyUkrainaPlus.ua" tvg-name="My Ukraina+" group-title="General" tvg-language="ukr" tvg-quality="576i",My Ukraina+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://api-tv.ipnet.ua/api/v1/manifest/2118742680.m3u8
-
-#EXTINF:-1 tvg-id="Nauka.ua" tvg-name="Nauka" group-title="Science" tvg-language="rus;ukr" tvg-quality="576p",Nauka
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/403/index.m3u8
 
 #EXTINF:-1 tvg-id="Nickelodeon.pl" tvg-name="Nickelodeon" group-title="Kids" tvg-language="pol;ukr" tvg-quality="576i",Nickelodeon
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F5189779876700e71d303b
@@ -158,14 +140,6 @@ http://85.238.112.40:8810/hls_sec/online/list-renome.m3u8
 #EXTINF:-1 tvg-id="Sonce.ua" tvg-name="Sonce" group-title="Entertainment" tvg-language="ukr" tvg-quality="576i",Sonce
 #EXTVLCOPT:http-user-agent=curl/8.16.0
 https://ext.cdn.nashnet.tv/228.0.0.165/index.m3u8
-
-#EXTINF:-1 tvg-id="Sport1.ua" tvg-name="Sport 1" group-title="Sports" tvg-language="ukr" tvg-quality="576p",Sport 1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/391/index.m3u8
-
-#EXTINF:-1 tvg-id="Sport4.ua" tvg-name="Sport 4" group-title="Sports" tvg-language="ukr" tvg-quality="576p",Sport 4
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/394/index.m3u8
 
 #EXTINF:-1 tvg-id="SuperPlus.ua" tvg-name="Super+" group-title="Entertainment;General" tvg-language="ukr" tvg-quality="360p",Super+
 http://dtv.vol.net.ua/super_plus/index.m3u8
@@ -251,10 +225,6 @@ http://92.253.233.136/uploads/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TelekanalRAI.ua" tvg-name="Telekanal RAI" group-title="General" tvg-language="ukr" tvg-quality="480p",Telekanal RAI
 https://stream.rai.ua/rai/stream.m3u8
-
-#EXTINF:-1 tvg-id="Terra.ua" tvg-name="Terra" group-title="Uncategorized" tvg-language="rus;ukr" tvg-quality="576p",Terra
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/402/index.m3u8
 
 #EXTINF:-1 tvg-id="TRKAleks.ua" tvg-name="TRK Aleks" group-title="Uncategorized" tvg-language="ukr" tvg-quality="576p",TRK Aleks
 http://46.46.112.223/live/livestream1.m3u8

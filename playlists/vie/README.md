@@ -4,7 +4,7 @@
 
 Find free Vietnamese live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**118 channels · 152 stream entries**
+**119 channels · 153 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/vie/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 152 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/all.m3u` |
+| All channels | 153 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/all.m3u` |
 | HD | 139 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/hd.m3u` |
-| SD / unknown | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/sd.m3u` |
+| SD / unknown | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -85,6 +85,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Ha Tinh TV | HaTinhTV.vn | 720p | 1 |
 | HanoiTV1 | HanoiTV1.vn | 720p | 1 |
 | HBO Asia | HBOAsia.sg | 720p | 1 |
+| HiTV | HiTV.vn | 576i | 1 |
 | Hmong Star TV | HmongStarTV.us | 720p | 1 |
 | Hmong TV Network | HmongTVNetwork.us | 720p | 1 |
 | HTV Sports | HTVSports.vn | 1080i, 1080p | 2 |

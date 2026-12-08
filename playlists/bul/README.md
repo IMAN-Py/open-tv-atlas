@@ -4,7 +4,7 @@
 
 Find free Bulgarian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**94 channels · 113 stream entries**
+**93 channels · 112 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/bul/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 113 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/all.m3u` |
+| All channels | 112 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/all.m3u` |
 | HD | 35 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/hd.m3u` |
-| SD / unknown | 78 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/sd.m3u` |
+| SD / unknown | 77 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -26,7 +26,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 7 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/sports.m3u` |
-| Movies | 18 | 20 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/movies.m3u` |
+| Movies | 17 | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/movies.m3u` |
 | News | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/news.m3u` |
 | Music | 9 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/music.m3u` |
 | Kids | 7 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/kids.m3u` |
@@ -142,7 +142,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TV Shumen | TVShumen.bg | 576i | 1 |
 | TV Spravedliva Bulgariya | TVSpravedlivaBulgariya.bg | 576i | 1 |
 | TV Zagora | TVZagora.bg | 576p | 1 |
-| TV1000 | TV1000.bg | 576i | 1 |
 | Viasat Explore | ViasatExplore.bg | 1080p | 1 |
 | Viasat History | ViasatHistory.bg | 1080p | 1 |
 | Viasat Kino | ViasatKino.ua | 576i | 1 |

@@ -539,9 +539,6 @@ https://live.alissahost.net/hls/test.m3u8
 #EXTINF:-1 tvg-id="AlJazeera.qa" tvg-name="Al Jazeera" group-title="News" tvg-language="eng" tvg-quality="720p",Al Jazeera
 http://170.83.16.50/ALJAZEERA/index.m3u8
 
-#EXTINF:-1 tvg-id="AlJazeera.qa" tvg-name="Al Jazeera" group-title="News" tvg-language="eng" tvg-quality="576p",Al Jazeera
-http://stream.mcquack.net/131/index.m3u8
-
 #EXTINF:-1 tvg-id="AlJazeera.qa" tvg-name="Al Jazeera" group-title="News" tvg-language="eng" tvg-quality="1080p",Al Jazeera
 https://amg00222-amg00222c4-amgplt0002.playout.now3.amagi.tv/aljazeera-noscte/playlist.m3u8
 
@@ -1037,9 +1034,6 @@ http://45.153.96.44:8001
 #EXTINF:-1 tvg-id="BBCNews.uk" tvg-name="BBC News" group-title="News" tvg-language="eng" tvg-quality="576p",BBC News
 http://46.32.176.50/bbcworld/index.m3u8
 
-#EXTINF:-1 tvg-id="BBCNews.uk" tvg-name="BBC News" group-title="News" tvg-language="eng" tvg-quality="576p",BBC News
-http://stream.mcquack.net/85/index.m3u8
-
 #EXTINF:-1 tvg-id="BBCNews.uk" tvg-name="BBC News" group-title="News" tvg-language="eng" tvg-quality="1080p",BBC News
 https://b638a299.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQkJDTmV3c19ITFM/playlist.m3u8
 
@@ -1309,6 +1303,9 @@ http://175.158.57.130:8888/stream/channelid/1402218159
 #EXTINF:-1 tvg-id="BNChannel.id" tvg-name="BN Channel" group-title="News" tvg-language="ind" tvg-quality="720p",BN Channel
 #EXTVLCOPT:http-referrer=https://youtv.live/
 https://flv.intechmedia.net/live/ch112.m3u8
+
+#EXTINF:-1 tvg-id="BotflixNewsNetwork.us" tvg-name="Botflix News Network" group-title="News" tvg-language="eng" tvg-quality="1080p",Botflix News Network
+https://hls.botflix.tv/bnn/index.m3u8
 
 #EXTINF:-1 tvg-id="BR8TV.br" tvg-name="BR8 TV" group-title="News" tvg-language="por" tvg-quality="480i",BR8 TV
 https://cdn.live.br1.jmvstream.com/w/LVW-11668/ngrp:LVW11668_wiJpjbMrks_all/playlist.m3u8
@@ -1669,10 +1666,6 @@ https://h5cul1yar48um3t.wcetv.com/hls/cgtne.m3u8
 https://streamvideol1.luxnet.ua/news24/smil:news24.stream.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Channel5.ua" tvg-name="Channel 5" group-title="News" tvg-language="ukr" tvg-quality="1080p",Channel 5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://stream.mcquack.net/291/index.m3u8
-
-#EXTINF:-1 tvg-id="Channel5.ua" tvg-name="Channel 5" group-title="News" tvg-language="ukr" tvg-quality="1080p",Channel 5
 https://api-tv.ipnet.ua/api/v1/manifest/2118742539.m3u8
 
 #EXTINF:-1 tvg-id="Channel9.il" tvg-name="Channel 9" group-title="News" tvg-language="heb;rus" tvg-quality="1080p",Channel 9
@@ -1922,9 +1915,6 @@ https://live.legitpro.co.in/ctvnakdplus/index.m3u8
 #EXTINF:-1 tvg-id="CTVNAKDPlus.in" tvg-name="CTVN AKD Plus" group-title="News" tvg-language="ben" tvg-quality="576p",CTVN AKD Plus
 https://mumt03.tangotv.in/Dsly5z3HCTVNAKDPLUS/index.m3u8
 
-#EXTINF:-1 tvg-id="CurrentTimeTV.cz" tvg-name="Current Time TV" group-title="News" tvg-language="rus" tvg-quality="576p",Current Time TV
-http://stream.mcquack.net/384/index.m3u8
-
 #EXTINF:-1 tvg-id="CurrentTimeTV.cz" tvg-name="Current Time TV" group-title="News" tvg-language="rus" tvg-quality="576i",Current Time TV
 https://dash3.antik.sk/live/test_current_time_atktv/playlist.m3u8
 
@@ -2072,9 +2062,6 @@ http://170.83.16.50/DW/index.m3u8
 
 #EXTINF:-1 tvg-id="DW.de" tvg-name="DW" group-title="News" tvg-language="spa" tvg-quality="720p",DW
 http://45.162.231.38:7779/DW/index.m3u8
-
-#EXTINF:-1 tvg-id="DW.de" tvg-name="DW" group-title="News" tvg-language="eng" tvg-quality="576p",DW
-http://stream.mcquack.net/440/index.m3u8
 
 #EXTINF:-1 tvg-id="DW.de" tvg-name="DW" group-title="News" tvg-language="eng" tvg-quality="1080p",DW
 https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8
@@ -2391,6 +2378,9 @@ https://cdn0-03837-liveedge0.dna.ip-only.net/03837-liveedge0/smil:03837-tx2/play
 
 #EXTINF:-1 tvg-id="ExtraProNews.gr" tvg-name="Extra ProNews" group-title="Entertainment;News;Shop" tvg-language="ell" tvg-quality="576p",Extra ProNews
 http://62.1.176.18:8888/extra/index.m3u8
+
+#EXTINF:-1 tvg-id="FilinfoTV.bf" tvg-name="Filinfo TV" group-title="News" tvg-language="fra" tvg-quality="720p",Filinfo TV
+https://d3t1ss6x7vm1uz.cloudfront.net/hls/master.m3u8
 
 #EXTINF:-1 tvg-id="FinansTurkTV.tr" tvg-name="Finans Turk TV" group-title="News" tvg-language="tur" tvg-quality="720p",Finans Turk TV
 https://yayin30.haber100.com/live/finansturk/playlist.m3u8
@@ -3743,9 +3733,6 @@ http://5.188.159.128:8070/mir_24/index.m3u8
 #EXTINF:-1 tvg-id="Mir24.ru" tvg-name="Mir 24" group-title="News" tvg-language="rus" tvg-quality="1080p",Mir 24
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Mir24.ru" tvg-name="Mir 24" group-title="News" tvg-language="rus" tvg-quality="576p",Mir 24
-http://s7.merlive.am/Mir24/index.m3u8
-
 #EXTINF:-1 tvg-id="Mir24.ru" tvg-name="Mir 24" group-title="News" tvg-language="rus" tvg-quality="1080p",Mir 24
 https://stream8.cinerama.uz/1219/tracks-v1a1/mono.m3u8
 
@@ -3826,10 +3813,6 @@ https://samitaorigin.tangotv.in/MUNSIFTV/SAMITAORIGIN/index.m3u8
 
 #EXTINF:-1 tvg-id="MunsifTV.in" tvg-name="Munsif TV" group-title="News" tvg-language="urd" tvg-quality="1080p",Munsif TV
 https://stream.ottlive.co.in/munsiftv/index.m3u8
-
-#EXTINF:-1 tvg-id="MyUkrainaTV.ua" tvg-name="My-Ukraina TV" group-title="News" tvg-language="ukr" tvg-quality="1080p",My-Ukraina TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/442/index.m3u8
 
 #EXTINF:-1 tvg-id="NabaaTV.lb" tvg-name="Nabaa TV" group-title="News" tvg-language="ara" tvg-quality="720p",Nabaa TV
 http://31.14.40.237:1935/live/Nabaa/playlist.m3u8
@@ -4430,10 +4413,6 @@ https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
 https://newsmaxadria.mts-si.tv/newsmaxadria/index.m3u8
 
 #EXTINF:-1 tvg-id="NewsmaxPolska.pl" tvg-name="Newsmax Polska" group-title="News" tvg-language="pol" tvg-quality="576i",Newsmax Polska
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-http://91.228.35.249:8001/1:0:1:1C8A:1CE8:71:820000:0:0:0
-
-#EXTINF:-1 tvg-id="NewsmaxPolska.pl" tvg-name="Newsmax Polska" group-title="News" tvg-language="pol" tvg-quality="576i",Newsmax Polska
 http://92.114.85.87:8014/play/a006/index.m3u8
 
 #EXTINF:-1 tvg-id="NewsmaxSpanish.us" tvg-name="Newsmax Spanish" group-title="News" tvg-language="spa" tvg-quality="1080p",Newsmax Spanish
@@ -4710,10 +4689,6 @@ http://31.131.141.195:8000/play/a006/index.m3u8
 
 #EXTINF:-1 tvg-id="OraNews.al" tvg-name="Ora News" group-title="News" tvg-language="sqi" tvg-quality="720p",Ora News
 https://live1.mediadesk.al/oranews.m3u8
-
-#EXTINF:-1 tvg-id="OstWest24.de" tvg-name="Ost West 24" group-title="Culture;News" tvg-language="rus" tvg-quality="1080p",Ost West 24
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/455/index.m3u8
 
 #EXTINF:-1 tvg-id="OTV.hr" tvg-name="OTV" group-title="News" tvg-language="hrv" tvg-quality="720p",OTV
 https://stream.agatin.hr:3559/live/otvlive.m3u8
@@ -5243,6 +5218,9 @@ http://103.250.28.74:8000/play/a01k/index.m3u8
 http://190.93.224.42/RPP/index.m3u8
 
 #EXTINF:-1 tvg-id="RPPTV.pe" tvg-name="RPP TV" group-title="News" tvg-language="spa" tvg-quality="1080p",RPP TV
+http://38.250.174.39:8199/play/a03y/index.m3u8
+
+#EXTINF:-1 tvg-id="RPPTV.pe" tvg-name="RPP TV" group-title="News" tvg-language="spa" tvg-quality="1080p",RPP TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.131 Safari/537.36
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/RPP/playlist.m3u8
 
@@ -5386,9 +5364,6 @@ http://77.232.131.211/Rossiya24/index.m3u8
 
 #EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" group-title="News" tvg-language="rus" tvg-quality="576i",Russia-24
 http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA24_INT.m3u8
-
-#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" group-title="News" tvg-language="rus" tvg-quality="576p",Russia-24
-http://s7.merlive.am/Rossia24/index.m3u8
 
 #EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" group-title="News" tvg-language="rus" tvg-quality="450p",Russia-24
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer

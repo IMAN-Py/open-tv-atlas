@@ -62,6 +62,9 @@ https://jmp2.uk/plu-61c09b48d6d97900076e91c5.m3u8
 #EXTINF:-1 tvg-id="BBCFourCBeebies.uk" tvg-name="BBC Four/CBeebies" group-title="Animation;General;Kids" tvg-language="eng" tvg-quality="720p",BBC Four/CBeebies
 http://193.46.58.239:8080/CbeebiesHD/index.m3u8
 
+#EXTINF:-1 tvg-id="BotflixKids.us" tvg-name="Botflix Kids" group-title="Animation;Kids" tvg-language="eng" tvg-quality="1080p",Botflix Kids
+https://hls.botflix.tv/kids/index.m3u8
+
 #EXTINF:-1 tvg-id="BotflixTV.us" tvg-name="Botflix TV" group-title="Animation;Entertainment" tvg-language="eng" tvg-quality="1080p",Botflix TV
 https://hls.botflix.tv/tv/index.m3u8
 
@@ -287,9 +290,6 @@ https://627bb251f23c7.streamlock.net:444/ExtremaKids/ExtremaKids/playlist.m3u8
 #EXTINF:-1 tvg-id="FAN.ru" tvg-name="FAN" group-title="Animation;Movies" tvg-language="rus" tvg-quality="1080p",FAN
 http://31.148.48.15/Fan/index.m3u8
 
-#EXTINF:-1 tvg-id="FAN.ru" tvg-name="FAN" group-title="Animation;Movies" tvg-language="rus" tvg-quality="576p",FAN
-http://stream.mcquack.net/420/index.m3u8
-
 #EXTINF:-1 tvg-id="FreeStuff.us" tvg-name="Free Stuff" group-title="Animation" tvg-language="eng" tvg-quality="576p",Free Stuff
 https://31u.duckdns.org/hls/stream.m3u8
 
@@ -507,9 +507,6 @@ http://31.148.48.15/Solnce/index.m3u8
 
 #EXTINF:-1 tvg-id="Solnce.ru" tvg-name="Solnce" group-title="Animation;Kids" tvg-language="rus" tvg-quality="576p",Solnce
 http://46.32.176.50/solnce/index.m3u8
-
-#EXTINF:-1 tvg-id="Solnce.ru" tvg-name="Solnce" group-title="Animation;Kids" tvg-language="rus" tvg-quality="576p",Solnce
-http://stream.mcquack.net/118/index.m3u8
 
 #EXTINF:-1 tvg-id="Solnce.ru" tvg-name="Solnce" group-title="Animation;Kids" tvg-language="rus" tvg-quality="576p",Solnce
 http://tv.mediacdn.ru/live/solntse/playlist.m3u8

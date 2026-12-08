@@ -47,9 +47,6 @@ http://45.177.114.115/ARTE1/index.m3u8
 #EXTINF:-1 tvg-id="AsiriTV.pe" tvg-name="AsiriTV" group-title="Culture" tvg-language="spa" tvg-quality="720p",AsiriTV
 https://video2.lhdserver.es/asiritv/live.m3u8
 
-#EXTINF:-1 tvg-id="ATR.ua" tvg-name="ATR" group-title="Culture" tvg-language="rus;ukr" tvg-quality="1080p",ATR
-http://stream.mcquack.net/244/index.m3u8
-
 #EXTINF:-1 tvg-id="ATR.ua" tvg-name="ATR" group-title="Culture" tvg-language="rus;ukr" tvg-quality="720p",ATR
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:97.0) Gecko/20100101 Firefox/97.0
 https://atr-live.cdn-01.cosmonova.net.ua/hls/atr_ua_hi/index.m3u8
@@ -316,9 +313,6 @@ https://cdn.live247stream.com/hyder/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ImaiTV.lk" tvg-name="Imai TV" group-title="Culture" tvg-language="tam" tvg-quality="576i",Imai TV
 https://jalworldiptv.vercel.app/iptv/imaitv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ImaiTV.lk" tvg-name="Imai TV" group-title="Culture" tvg-language="tam" tvg-quality="576i",Imai TV
-https://live20.bozztv.com/akamaissh101/ssh101/imaitv/playlist.m3u8
-
 #EXTINF:-1 tvg-id="IndigenousTV.tw" tvg-name="Indigenous TV" group-title="Culture" tvg-language="zho" tvg-quality="720p",Indigenous TV
 http://streamipcf.akamaized.net/live/_definst_/smil:liveabr.smil/playlist.m3u8
 
@@ -399,9 +393,6 @@ http://193.225.32.62:8890/live.m3u8
 
 #EXTINF:-1 tvg-id="Live7TV.bg" tvg-name="Live 7 TV" group-title="Culture" tvg-language="bul" tvg-quality="720p",Live 7 TV
 https://cdn-eu-west-prod-ingest-infra-dacast-com.akamaized.net/df7ffb5d-c132-47c2-9bf4-3adaa96fdf5a/index.m3u8
-
-#EXTINF:-1 tvg-id="LRTPlius.lt" tvg-name="LRT Plius" group-title="Culture;Sports" tvg-language="lit" tvg-quality="1080p",LRT Plius
-http://stream.mcquack.net/353/index.m3u8
 
 #EXTINF:-1 tvg-id="LRTPlius.lt" tvg-name="LRT Plius" group-title="Culture;Sports" tvg-language="lit" tvg-quality="1080p",LRT Plius
 https://stream-live.lrt.lt/plius/master.m3u8
@@ -565,10 +556,6 @@ https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC022/022/playlist.m3
 #EXTINF:-1 tvg-id="OrlerTV.it" tvg-name="Orler TV" group-title="Culture" tvg-language="ita" tvg-quality="420p",Orler TV
 https://w1.mediastreaming.it/orlertv/livestream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="OstWest24.de" tvg-name="Ost West 24" group-title="Culture;News" tvg-language="rus" tvg-quality="1080p",Ost West 24
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/455/index.m3u8
-
 #EXTINF:-1 tvg-id="PaciContemporaryChannel.it" tvg-name="Paci Contemporary Channel" group-title="Culture" tvg-language="ita" tvg-quality="720p",Paci Contemporary Channel
 https://5f22d76e220e1.streamlock.net/pacicontemporarychannel/pacicontemporarychannel/playlist.m3u8
 
@@ -613,9 +600,6 @@ https://webtvstream.bhtelecom.ba/rts2.m3u8
 
 #EXTINF:-1 tvg-id="RussiaK.ru" tvg-name="Russia-K" group-title="Culture" tvg-language="rus" tvg-quality="576p",Russia-K
 http://31.148.5.241/kanal_6/index.m3u8
-
-#EXTINF:-1 tvg-id="RussiaK.ru" tvg-name="Russia-K" group-title="Culture" tvg-language="rus" tvg-quality="576p",Russia-K
-http://stream.mcquack.net/229/index.m3u8
 
 #EXTINF:-1 tvg-id="RussiaK.ru" tvg-name="Russia-K" group-title="Culture" tvg-language="rus" tvg-quality="450p",Russia-K
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer

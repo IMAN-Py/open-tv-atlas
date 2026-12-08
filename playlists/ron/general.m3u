@@ -150,6 +150,9 @@ https://twitch.n4ri.xyz/salajeanulnfo1/index.m3u8
 #EXTINF:-1 tvg-id="SensTV.ro" tvg-name="Sens TV" group-title="General" tvg-language="ron" tvg-quality="576i",Sens TV
 https://live.senstv.ro/live/senstv_1080p/chunklist.m3u8
 
+#EXTINF:-1 tvg-id="SmartTV.ro" tvg-name="Smart TV" group-title="General" tvg-language="ron" tvg-quality="576i",Smart TV
+https://stream-aleph.m.ro/live/Smartv.stream/playlist.m3u8
+
 #EXTINF:-1 tvg-id="SorTV.md" tvg-name="Sor TV" group-title="General" tvg-language="ron" tvg-quality="720p",Sor TV
 http://188.237.212.16:8888/live/cameraFeed.m3u8
 

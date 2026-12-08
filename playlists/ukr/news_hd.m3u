@@ -13,10 +13,6 @@ https://api-tv.ipnet.ua/api/v1/manifest/2118742632.m3u8
 https://streamvideol1.luxnet.ua/news24/smil:news24.stream.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Channel5.ua" tvg-name="Channel 5" group-title="News" tvg-language="ukr" tvg-quality="1080p",Channel 5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://stream.mcquack.net/291/index.m3u8
-
-#EXTINF:-1 tvg-id="Channel5.ua" tvg-name="Channel 5" group-title="News" tvg-language="ukr" tvg-quality="1080p",Channel 5
 https://api-tv.ipnet.ua/api/v1/manifest/2118742539.m3u8
 
 #EXTINF:-1 tvg-id="Cherniveckiypromin.ua" tvg-name="Cherniveckiy promin" group-title="News" tvg-language="ukr" tvg-quality="720p",Cherniveckiy promin
@@ -39,10 +35,6 @@ https://kie2.cdn.i-ua.tv/hlsme/iuatv.m3u8
 
 #EXTINF:-1 tvg-id="Kyiv.ua" tvg-name="Kyiv" group-title="News" tvg-language="ukr" tvg-quality="1080p",Kyiv
 https://api-tv.ipnet.ua/api/v1/manifest/1293296300.m3u8
-
-#EXTINF:-1 tvg-id="MyUkrainaTV.ua" tvg-name="My-Ukraina TV" group-title="News" tvg-language="ukr" tvg-quality="1080p",My-Ukraina TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/442/index.m3u8
 
 #EXTINF:-1 tvg-id="PTV.ua" tvg-name="PTV" group-title="News" tvg-language="ukr" tvg-quality="720p",PTV
 https://cdn15.live-tv.cloud/ua_infinitas_tv/hrpl-abr/playlist.m3u8

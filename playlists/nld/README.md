@@ -4,7 +4,7 @@
 
 Find free Dutch live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**184 channels · 223 stream entries**
+**185 channels · 224 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/nld/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 223 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/all.m3u` |
+| All channels | 224 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/all.m3u` |
 | HD | 179 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/hd.m3u` |
-| SD / unknown | 44 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/sd.m3u` |
+| SD / unknown | 45 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,11 +25,12 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Movies | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/movies.m3u` |
+| Movies | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/movies.m3u` |
 | News | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/news.m3u` |
 | Music | 26 | 37 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/music.m3u` |
 | Kids | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/kids.m3u` |
 | Documentary | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/documentary.m3u` |
+| Series | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/series.m3u` |
 | Entertainment | 11 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/entertainment.m3u` |
 | Business | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/business.m3u` |
 | Classic | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/classic.m3u` |
@@ -137,6 +138,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | OOG TV | OOGTV.nl | 720p | 1 |
 | OPEN Rotterdam TV | OPENRotterdamTV.nl | 480p | 1 |
 | ORTS TV | ORTSTV.nl | 480p | 1 |
+| Paramount Network | ParamountNetwork.nl | 576i | 1 |
 | Play Crime | PlayCrime.be | 1080p | 1 |
 | Podium.TV | PodiumTV.nl | 1080p | 1 |
 | Podium.TV 2 | PodiumTV2.nl | 1080p | 1 |

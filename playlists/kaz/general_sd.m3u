@@ -1,8 +1,5 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="31Kanal.kz" tvg-name="31 Kanal" group-title="General" tvg-language="kaz" tvg-quality="576p",31 Kanal
-http://stream.mcquack.net/388/index.m3u8
-
-#EXTINF:-1 tvg-id="31Kanal.kz" tvg-name="31 Kanal" group-title="General" tvg-language="kaz" tvg-quality="576p",31 Kanal
 https://fs.uplink.kz/31kanal/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="31Kanal.kz" tvg-name="31 Kanal" group-title="General" tvg-language="kaz" tvg-quality="576i",31 Kanal
@@ -19,13 +16,7 @@ https://stream.kaztrk.kz/regional/oraltv/index.m3u8
 https://stream.kaztrk.kz/regional/aktobetv/index.m3u8
 
 #EXTINF:-1 tvg-id="AstanaTV.kz" tvg-name="Astana TV" group-title="General" tvg-language="kaz" tvg-quality="576p",Astana TV
-http://stream.mcquack.net/28/index.m3u8
-
-#EXTINF:-1 tvg-id="AstanaTV.kz" tvg-name="Astana TV" group-title="General" tvg-language="kaz" tvg-quality="576p",Astana TV
 https://fs.uplink.kz/astana/mono.m3u8?token=onlinetv
-
-#EXTINF:-1 tvg-id="Channel7.kz" tvg-name="Channel 7" group-title="General" tvg-language="kaz;rus" tvg-quality="576p",Channel 7
-http://stream.mcquack.net/27/index.m3u8
 
 #EXTINF:-1 tvg-id="Channel7.kz" tvg-name="Channel 7" group-title="General" tvg-language="kaz;rus" tvg-quality="576p",Channel 7
 https://fs.uplink.kz/7_kanal/mono.m3u8?token=onlinetv
@@ -43,9 +34,6 @@ https://fs.uplink.kz/jibek_joly/mono.m3u8?token=onlinetv
 https://fs.uplink.kz/habar/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="KTK.kz" tvg-name="KTK" group-title="General" tvg-language="kaz;rus" tvg-quality="576p",KTK
-http://stream.mcquack.net/26/index.m3u8
-
-#EXTINF:-1 tvg-id="KTK.kz" tvg-name="KTK" group-title="General" tvg-language="kaz;rus" tvg-quality="576p",KTK
 https://fs.uplink.kz/ktk/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="Mangystay.kz" tvg-name="Mangystay" group-title="General" tvg-language="eng;kaz;rus" tvg-quality="540p",Mangystay
@@ -59,9 +47,6 @@ http://serv25.vintera.tv:8081/novoetv/nov_tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Novoetelevidenie.kz" tvg-name="Novoe televidenie" group-title="General" tvg-language="kaz" tvg-quality="576p",Novoe televidenie
 https://fs.uplink.kz/novoe_tv/mono.m3u8?token=onlinetv
-
-#EXTINF:-1 tvg-id="NTK.kz" tvg-name="NTK" group-title="General" tvg-language="kaz;rus" tvg-quality="576p",NTK
-http://stream.mcquack.net/389/index.m3u8
 
 #EXTINF:-1 tvg-id="NTK.kz" tvg-name="NTK" group-title="General" tvg-language="kaz;rus" tvg-quality="576p",NTK
 https://fs.uplink.kz/ntk/mono.m3u8?token=onlinetv

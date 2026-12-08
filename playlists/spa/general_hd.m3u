@@ -113,6 +113,9 @@ https://america-live.argosworkspace.com/america/index.m3u8
 http://190.93.224.42/AMERICA-TV/index.m3u8
 
 #EXTINF:-1 tvg-id="AmericaTelevision.pe" tvg-name="America Television" group-title="General" tvg-language="spa" tvg-quality="1080p",America Television
+http://38.250.174.39:8199/play/a017/index.m3u8
+
+#EXTINF:-1 tvg-id="AmericaTelevision.pe" tvg-name="America Television" group-title="General" tvg-language="spa" tvg-quality="1080p",America Television
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/america.stream/playlist.m3u8
 
@@ -189,6 +192,9 @@ http://187.102.210.46/ATV/index.m3u8
 
 #EXTINF:-1 tvg-id="ATV.pe" tvg-name="ATV" group-title="General" tvg-language="spa" tvg-quality="1080p",ATV
 http://190.93.224.42/ATV/index.m3u8
+
+#EXTINF:-1 tvg-id="ATV.pe" tvg-name="ATV" group-title="General" tvg-language="spa" tvg-quality="1080p",ATV
+http://38.250.174.39:8199/play/a03x/index.m3u8
 
 #EXTINF:-1 tvg-id="ATVSur.pe" tvg-name="ATV Sur" group-title="General" tvg-language="spa" tvg-quality="1080p",ATV Sur
 http://190.93.224.42/ATV-SUR/index.m3u8
@@ -575,6 +581,9 @@ https://amixtv.com:8081/talangavision/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal7TalangaVision.hn" tvg-name="Canal 7 Talanga Vision" group-title="General" tvg-language="spa" tvg-quality="720p",Canal 7 Talanga Vision
 https://stream.oursnetworktv.com/latin/talangatv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Canal70.do" tvg-name="Canal 70" group-title="General" tvg-language="spa" tvg-quality="1080p",Canal 70
+https://183.giatvcdn.com/giatv/giatv-cnal70tv/cnal70tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Canal8.cr" tvg-name="Canal 8" group-title="General" tvg-language="spa" tvg-quality="720p",Canal 8
 https://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8
@@ -1390,6 +1399,9 @@ http://187.102.210.46/GLOBAL/index.m3u8
 http://190.93.224.42/GLOBAL/index.m3u8
 
 #EXTINF:-1 tvg-id="GlobalTV.pe" tvg-name="Global TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Global TV
+http://38.250.174.39:8199/play/a03z/index.m3u8
+
+#EXTINF:-1 tvg-id="GlobalTV.pe" tvg-name="Global TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Global TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/global.stream/playlist.m3u8
 
@@ -1999,6 +2011,9 @@ http://181.224.200.5:2277/play/kkio/index.m3u8
 http://190.93.224.42/PANAMERICANA/index.m3u8
 
 #EXTINF:-1 tvg-id="PanamericanaTV.pe" tvg-name="Panamericana TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Panamericana TV
+http://38.250.174.39:8199/play/a03w/index.m3u8
+
+#EXTINF:-1 tvg-id="PanamericanaTV.pe" tvg-name="Panamericana TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Panamericana TV
 http://45.171.108.253:8888/PANAMERICANA/index.m3u8
 
 #EXTINF:-1 tvg-id="PanamericanaTV.pe" tvg-name="Panamericana TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Panamericana TV
@@ -2307,6 +2322,9 @@ https://183.giatvcdn.com/giatv/giatv-SilTvOnline/SilTvOnline/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SimavisionCanal18.do" tvg-name="Simavision Canal 18" group-title="General" tvg-language="spa" tvg-quality="720p",Simavision Canal 18
 https://soportedvb.click:3668/live/simavisiontvlive.m3u8
+
+#EXTINF:-1 tvg-id="SimavisionCanal18.do" tvg-name="Simavision Canal 18" group-title="General" tvg-language="spa" tvg-quality="1080p",Simavision Canal 18
+https://stream1.28tv.online/Simavision/index.m3u8
 
 #EXTINF:-1 tvg-id="SIPSETV81.mx" tvg-name="SIPSE TV 8.1" group-title="General" tvg-language="spa" tvg-quality="1080p",SIPSE TV 8.1
 https://webprod.sipse.com.mx:8080/show/merida.m3u8
@@ -2835,6 +2853,9 @@ https://59d39900ebfb8.streamlock.net/tv10sanjuan/tv10sanjuan/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TVAire.py" tvg-name="TV Aire" group-title="General" tvg-language="spa" tvg-quality="1080p",TV Aire
 http://190.128.214.97:64333/play/a05y/index.m3u8
+
+#EXTINF:-1 tvg-id="TVAlmassora.es" tvg-name="TV Almassora" group-title="General" tvg-language="cat;spa" tvg-quality="1080p",TV Almassora
+https://play.turesportmedia.com/hls/abr_tvalmassora/index.m3u8
 
 #EXTINF:-1 tvg-id="TVAndes.ve" tvg-name="TV Andes" group-title="General" tvg-language="spa" tvg-quality="720p",TV Andes
 https://vcp3.myplaytv.com/tvandes/tvandes/playlist.m3u8

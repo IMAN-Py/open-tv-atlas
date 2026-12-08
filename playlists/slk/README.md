@@ -4,7 +4,7 @@
 
 Find free Slovak live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**70 channels · 81 stream entries**
+**70 channels · 80 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/slk/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 81 | `https://iman-py.github.io/open-tv-atlas/playlists/slk/all.m3u` |
+| All channels | 80 | `https://iman-py.github.io/open-tv-atlas/playlists/slk/all.m3u` |
 | HD | 30 | `https://iman-py.github.io/open-tv-atlas/playlists/slk/hd.m3u` |
-| SD / unknown | 51 | `https://iman-py.github.io/open-tv-atlas/playlists/slk/sd.m3u` |
+| SD / unknown | 50 | `https://iman-py.github.io/open-tv-atlas/playlists/slk/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -28,7 +28,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Sports | 15 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/slk/sports.m3u` |
 | Movies | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/slk/movies.m3u` |
 | News | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/slk/news.m3u` |
-| Kids | 2 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/slk/kids.m3u` |
+| Kids | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/slk/kids.m3u` |
 | Documentary | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/slk/documentary.m3u` |
 | Entertainment | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/slk/entertainment.m3u` |
 | Comedy | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/slk/comedy.m3u` |
@@ -62,7 +62,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | EbS+ | EbSPlus.be | 1080p | 1 |
 | HAHA TV | HAHATV.sk | 576i | 1 |
 | Jednotka | Jednotka.sk | 1080p | 1 |
-| JimJam Europe | JimJamEurope.uk | 576p, 720p | 3 |
+| JimJam Europe | JimJamEurope.uk | 576p, 720p | 2 |
 | Kechnec TV | KechnecTV.sk | 576i | 1 |
 | LifeTv | LifeTv.sk | 1080p | 1 |
 | Mana Cirkev Online | ManaCirkevOnline.pt | 1080p | 1 |

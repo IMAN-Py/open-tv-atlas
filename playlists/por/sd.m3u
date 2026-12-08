@@ -139,9 +139,6 @@ https://video01.brascast.com/d92ebb4f/d92ebb4f/playlist.m3u8
 #EXTINF:-1 tvg-id="JimJamEurope.uk" tvg-name="JimJam Europe" group-title="Kids" tvg-language="ces;eng;heb;por;slk" tvg-quality="576p",JimJam Europe
 http://158.160.149.81:8080/269/index.m3u8
 
-#EXTINF:-1 tvg-id="JimJamEurope.uk" tvg-name="JimJam Europe" group-title="Kids" tvg-language="ces;eng;heb;por;slk" tvg-quality="576p",JimJam Europe
-http://stream.mcquack.net/150/index.m3u8
-
 #EXTINF:-1 tvg-id="KpopTVPlay.br" tvg-name="KpopTV Play" group-title="Music" tvg-language="kor;por" tvg-quality="576p",KpopTV Play
 https://giatv.bozztv.com/giatv/giatv-kpoptvplay/kpoptvplay/playlist.m3u8
 
@@ -327,6 +324,9 @@ https://jmp2.uk/plu-5ff609de50ab210008025c1b.m3u8
 
 #EXTINF:-1 tvg-id="Tooncast.us" tvg-name="Tooncast" group-title="Animation;Kids" tvg-language="eng;por;spa" tvg-quality="480p",Tooncast
 http://181.224.255.210:8001/play/a0ou/index.m3u8?hls
+
+#EXTINF:-1 tvg-id="TooncastBrasil.br" tvg-name="Tooncast Brasil" group-title="Kids" tvg-language="por" tvg-quality="480p",Tooncast Brasil
+https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TVAlternativa.br" tvg-name="TV Alternativa" group-title="General" tvg-language="por" tvg-quality="410p",TV Alternativa
 https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8

@@ -4,7 +4,7 @@
 
 Find free Hebrew live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**44 channels · 48 stream entries**
+**38 channels · 41 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/heb/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 48 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/all.m3u` |
-| HD | 38 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/hd.m3u` |
+| All channels | 41 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/all.m3u` |
+| HD | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/hd.m3u` |
 | SD / unknown | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/sd.m3u` |
 
 <a id="categories"></a>
@@ -26,16 +26,14 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 8 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/sports.m3u` |
-| Movies | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/movies.m3u` |
 | News | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/news.m3u` |
 | Music | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/music.m3u` |
-| Kids | 5 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/kids.m3u` |
-| Series | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/series.m3u` |
+| Kids | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/kids.m3u` |
+| Series | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/series.m3u` |
 | Entertainment | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/entertainment.m3u` |
 | Education | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/education.m3u` |
-| General | 8 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/general.m3u` |
+| General | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/general.m3u` |
 | Legislative | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/legislative.m3u` |
-| Lifestyle | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/lifestyle.m3u` |
 | Religious | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/religious.m3u` |
 
 ## Included channels
@@ -54,24 +52,21 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Angel TV | AngelTV.in | 720p | 1 |
 | Arutz HaYeladim | ArutzHaYeladim.il | 720p | 1 |
 | BabyFirst | BabyFirst.us | 720p | 1 |
-| Channel 13 | Channel13.il | 1080p, 720p | 2 |
+| Channel 13 | Channel13.il | 576i, 720p | 2 |
 | Channel 16 | Channel16.il | 1080p | 2 |
-| Channel 24 | Channel24.il | 1080p | 1 |
 | Channel 9 | Channel9.il | 1080p | 1 |
 | Comedy Channel | ComedyChannel.il | 1080p | 1 |
 | Economy Channel | EconomyChannel.il | 1080p | 1 |
 | Foody | Foody.il | 1080p | 1 |
-| Good Life | GoodLife.il | 576p | 1 |
 | Hidabroot | Hidabroot.il | 1080p | 1 |
-| HOT Drama | HOTDrama.il | 1080p | 1 |
-| HOT Zone | HOTZone.il | 1080p | 1 |
 | i24NEWS Hebrew | i24NEWSHebrew.il | 1080p | 1 |
-| JimJam Europe | JimJamEurope.uk | 576p, 720p | 3 |
+| JimJam Europe | JimJamEurope.uk | 576p, 720p | 2 |
 | Junior | Junior.il | 720p | 1 |
 | Kabbalah for the People Israel | KabbalahforthePeopleIsrael.il | 504p | 1 |
 | Kan 11 | Kan11.il | 1080p | 1 |
-| Kan Educational | KanEducational.il | 720p | 1 |
-| Knesset Channel | KnessetChannel.il | 576p | 1 |
+| Kan Educational | KanEducational.il | 576i | 1 |
+| Keshet 12 | Keshet12.il | 576i | 1 |
+| Knesset Channel | KnessetChannel.il | 576i | 1 |
 | Ma&#x27;an TV | MaanTV.ps | 720p | 1 |
 | Music IL | MusicIL.il | 720p | 1 |
 | Now 14 | Now14.il | 1080p | 1 |
@@ -84,7 +79,4 @@ Availability is not verified. Use your browser’s Find command to search this t
 | The Israeli Network | TheIsraeliNetwork.il | 540p | 1 |
 | Vacation Channel | VacationChannel.il | 576i | 1 |
 | Viva Istanbul | VivaIstanbul.il | 1080p | 1 |
-| Viva Premium | VivaPremium.il | 1080p | 1 |
 | Viva Telenovelas | VivaTelenovelas.il | 1080p | 1 |
-| Yes Movies Action | YesMoviesAction.il | 1080p | 1 |
-| Zoom | Zoom.il | 576p | 1 |

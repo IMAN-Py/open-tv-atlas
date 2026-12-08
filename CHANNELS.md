@@ -2,9 +2,9 @@
 
 [← Farsi playlists and categories](playlists/fas/README.md) · [Other languages](DIRECTORY.md)
 
-**216 languages · 29 categories**
+**213 languages · 29 categories**
 
-**English: 2495 channels · 4467 stream entries · 3435 HD · 1032 SD / unknown**
+**English: 2490 channels · 4451 stream entries · 3428 HD · 1023 SD / unknown**
 
 **Farsi: 192 channels · 219 stream entries · 115 HD · 104 SD / unknown**
 

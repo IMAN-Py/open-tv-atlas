@@ -4,7 +4,7 @@
 
 Find free Turkish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**187 channels · 235 stream entries**
+**188 channels · 237 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 235 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u` |
-| HD | 204 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/hd.m3u` |
+| All channels | 237 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u` |
+| HD | 206 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/hd.m3u` |
 | SD / unknown | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/sd.m3u` |
 
 <a id="categories"></a>
@@ -32,15 +32,15 @@ Each list combines this language with a source category. Counts are stream entri
 | Kids | 9 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/kids.m3u` |
 | Documentary | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/documentary.m3u` |
 | Series | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/series.m3u` |
-| Entertainment | 8 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/entertainment.m3u` |
+| Entertainment | 8 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/entertainment.m3u` |
 | Animation | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/animation.m3u` |
 | Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/auto.m3u` |
 | Business | 2 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/business.m3u` |
 | Culture | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/culture.m3u` |
-| Education | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/education.m3u` |
+| Education | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/education.m3u` |
 | General | 55 | 65 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/general.m3u` |
 | Lifestyle | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/lifestyle.m3u` |
-| Outdoor | 2 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/outdoor.m3u` |
+| Outdoor | 3 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/outdoor.m3u` |
 | Relax | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/relax.m3u` |
 | Religious | 7 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/religious.m3u` |
 | Science | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/science.m3u` |
@@ -59,6 +59,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | A Spor | ASpor.tr | 1080p | 1 |
 | A2TV | A2TV.tr | 1080p | 1 |
 | Ada TV | AdaTV.cy | 576i | 1 |
+| Agro TV | AgroTV.tr | 1080p | 1 |
 | Aksu TV | AksuTV.tr | 720p | 1 |
 | Al-Zahra TV Turkic | AlZahraTVTurkic.tr | 720p | 1 |
 | Alanya Posta TV | AlanyaPostaTV.tr | 1080p | 1 |
@@ -137,7 +138,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Kanal 7 | Kanal7.tr | 1080p, 720p | 2 |
 | Kanal 7 Avrupa | Kanal7Avrupa.tr | 720p | 1 |
 | Kanal D | KanalD.tr | 1080p | 1 |
-| Kanal D Drama | KanalDDrama.tr | 1080p | 4 |
+| Kanal D Drama | KanalDDrama.tr | 1080p | 5 |
 | Kanal Firat | KanalFirat.tr | 720p | 1 |
 | Kanal Hayat | KanalHayat.tr | 1080p | 1 |
 | Kanal V | KanalV.tr | 720p | 1 |

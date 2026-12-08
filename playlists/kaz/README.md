@@ -4,7 +4,7 @@
 
 Find free Kazakh live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**45 channels · 73 stream entries**
+**45 channels · 65 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/kaz/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 73 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/all.m3u` |
-| HD | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/hd.m3u` |
-| SD / unknown | 47 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/sd.m3u` |
+| All channels | 65 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/all.m3u` |
+| HD | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/hd.m3u` |
+| SD / unknown | 41 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,14 +25,14 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/sports.m3u` |
+| Sports | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/sports.m3u` |
 | Movies | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/movies.m3u` |
 | News | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/news.m3u` |
 | Music | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/music.m3u` |
-| Kids | 3 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/kids.m3u` |
+| Kids | 3 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/kids.m3u` |
 | Entertainment | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/entertainment.m3u` |
 | Culture | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/culture.m3u` |
-| General | 26 | 43 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/general.m3u` |
+| General | 26 | 37 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/general.m3u` |
 
 ## Included channels
 
@@ -41,17 +41,17 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Channel | Channel ID | Reported quality | Streams |
 | --- | --- | --- | ---: |
 | 24KZ | 24KZ.kz | 576p | 1 |
-| 31 Kanal | 31Kanal.kz | 576i, 576p | 3 |
+| 31 Kanal | 31Kanal.kz | 576i, 576p | 2 |
 | Abai TV | AbaiTV.kz | 576p, 720p | 2 |
 | Alau TV | AlauTV.kz | 576p | 1 |
 | Almaty TV | AlmatyTV.kz | 576p | 1 |
 | Aqjaiyq | Aqjaiyq.kz | 576p | 1 |
 | Aqtobe | Aqtobe.kz | 576p | 1 |
-| Astana TV | AstanaTV.kz | 576p | 2 |
+| Astana TV | AstanaTV.kz | 576p | 1 |
 | Atyray | Atyray.kz | 720p | 1 |
 | Balapan | Balapan.kz | 1080p, 576p | 2 |
 | Balapan International | BalapanInternational.kz | 1080p | 1 |
-| Channel 7 | Channel7.kz | 576p | 2 |
+| Channel 7 | Channel7.kz | 576p | 1 |
 | Channel One Eurasia | ChannelOneEurasia.kz | 576p | 1 |
 | Ertis | Ertis.kz | 1080p | 1 |
 | Friday! International | FridayInternational.ru | 576p | 1 |
@@ -60,17 +60,17 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Khabar | Khabar.kz | 576p | 1 |
 | KinoBoevik | KinoBoevik.kz | 1080p | 1 |
 | Kokshe | Kokshe.kz | 720p | 1 |
-| KTK | KTK.kz | 576p, 720p | 4 |
+| KTK | KTK.kz | 576p, 720p | 3 |
 | Mangystay | Mangystay.kz | 540p | 1 |
 | Mirovoe kino | Mirovoekino.kz | 1080p | 1 |
-| Mult | Mult.ru | 1080p, 576p | 5 |
+| Mult | Mult.ru | 1080p, 576p | 4 |
 | MuzzOne | MuzzOne.kz | 576i | 1 |
 | Novoe televidenie | Novoetelevidenie.kz | 576i, 576p, 720p | 4 |
-| NTK | NTK.kz | 576p | 2 |
+| NTK | NTK.kz | 576p | 1 |
 | Ontustik | Ontustik.kz | 360p | 1 |
-| Qazaqstan | Qazaqstan.kz | 1080p, 576i, 576p | 5 |
+| Qazaqstan | Qazaqstan.kz | 1080p, 576i, 576p | 4 |
 | Qazaqstan International | QazaqstanInternational.kz | 1080p | 1 |
-| QazSport | QazSport.kz | 1080p, 480p | 2 |
+| QazSport | QazSport.kz | 480p | 1 |
 | Qonaev Media | QonaevMedia.kz | 576i | 1 |
 | Qostanai | Qostanai.kz | 576p | 1 |
 | Qyzyljar | Qyzyljar.kz | 720p | 1 |

@@ -18,6 +18,9 @@ https://webtvstream.bhtelecom.ba/funbox.m3u8
 #EXTINF:-1 tvg-id="Home4K.ru" tvg-name="Home 4K" group-title="Relax" tvg-language="rus" tvg-quality="576i",Home 4K
 http://88.212.7.14/live/test_home_uhd_tizen/playlist.m3u8
 
+#EXTINF:-1 tvg-id="iHypnosisTV.uk" tvg-name="iHypnosis TV" group-title="Education;Lifestyle;Music;Relax" tvg-language="ces;eng" tvg-quality="360p",iHypnosis TV
+https://tv.ihypnosis.org.uk/live/index.m3u8
+
 #EXTINF:-1 tvg-id="M3UWorld4K.bd" tvg-name="M3U World 4K" group-title="Documentary;Relax" tvg-language="ben" tvg-quality="1080p",M3U World 4K
 https://m3uworld4k.paid4k.workers.dev/index.m3u8
 
@@ -26,6 +29,9 @@ https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01255-secomcofites-my-myzen-samsung
 
 #EXTINF:-1 tvg-id="MyZenTV.fr" tvg-name="MyZen TV" group-title="Relax" tvg-language="bul;eng;fra;rus;spa;tur" tvg-quality="720p",MyZen TV
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/myzen_tv/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="PleasantProgramming.us" tvg-name="Pleasant Programming" group-title="Music;Relax" tvg-language="eng" tvg-quality="1080p",Pleasant Programming
+https://hls.botflix.tv/pleasant-programming/index.m3u8
 
 #EXTINF:-1 tvg-id="ScreenDreams.us" tvg-name="Screen Dreams" group-title="Relax" tvg-language="eng" tvg-quality="720p",Screen Dreams
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2240

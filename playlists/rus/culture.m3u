@@ -5,9 +5,6 @@ http://185.23.80.23:8080/ART/index.m3u8
 #EXTINF:-1 tvg-id="ART.ru" tvg-name="ART" group-title="Culture" tvg-language="rus" tvg-quality="576p",ART
 http://89.104.114.24:8080/art/index.m3u8
 
-#EXTINF:-1 tvg-id="ATR.ua" tvg-name="ATR" group-title="Culture" tvg-language="rus;ukr" tvg-quality="1080p",ATR
-http://stream.mcquack.net/244/index.m3u8
-
 #EXTINF:-1 tvg-id="ATR.ua" tvg-name="ATR" group-title="Culture" tvg-language="rus;ukr" tvg-quality="720p",ATR
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:97.0) Gecko/20100101 Firefox/97.0
 https://atr-live.cdn-01.cosmonova.net.ua/hls/atr_ua_hi/index.m3u8
@@ -18,18 +15,11 @@ https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus3.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Ministerstvoidey.ru" tvg-name="Ministerstvo idey" group-title="Culture" tvg-language="rus" tvg-quality="1080p",Ministerstvo idey
 https://live-minidey.cdnvideo.ru/minidey-srt/minidey/playlist.m3u8
 
-#EXTINF:-1 tvg-id="OstWest24.de" tvg-name="Ost West 24" group-title="Culture;News" tvg-language="rus" tvg-quality="1080p",Ost West 24
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/455/index.m3u8
-
 #EXTINF:-1 tvg-id="PatefonaTV.il" tvg-name="Patefona TV" group-title="Classic;Culture" tvg-language="eng;rus" tvg-quality="720p",Patefona TV
 https://tv.patefona.com/tv/live.m3u8
 
 #EXTINF:-1 tvg-id="RussiaK.ru" tvg-name="Russia-K" group-title="Culture" tvg-language="rus" tvg-quality="576p",Russia-K
 http://31.148.5.241/kanal_6/index.m3u8
-
-#EXTINF:-1 tvg-id="RussiaK.ru" tvg-name="Russia-K" group-title="Culture" tvg-language="rus" tvg-quality="576p",Russia-K
-http://stream.mcquack.net/229/index.m3u8
 
 #EXTINF:-1 tvg-id="RussiaK.ru" tvg-name="Russia-K" group-title="Culture" tvg-language="rus" tvg-quality="450p",Russia-K
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer

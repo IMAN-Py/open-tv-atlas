@@ -4,7 +4,7 @@
 
 Find free Wolof live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**4 channels · 4 stream entries**
+**5 channels · 5 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/wol/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/wol/all.m3u` |
+| All channels | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/wol/all.m3u` |
 | HD | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/wol/hd.m3u` |
-| SD / unknown | 0 | No matching streams |
+| SD / unknown | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/wol/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -28,7 +28,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Music | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/wol/music.m3u` |
 | Education | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/wol/education.m3u` |
 | General | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/wol/general.m3u` |
-| Religious | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/wol/religious.m3u` |
+| Religious | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/wol/religious.m3u` |
 
 ## Included channels
 
@@ -39,4 +39,5 @@ Availability is not verified. Use your browser’s Find command to search this t
 | A2i Music | A2iMusic.sn | 720p | 1 |
 | A2i Naija | A2iNaija.sn | 720p | 1 |
 | A2i Religion | A2iReligion.sn | 720p | 1 |
+| Ahlou Sunnah TV | AhlouSunnahTV.sn | 576i | 1 |
 | QTV Gambia | QTVGambia.gm | 720p | 1 |

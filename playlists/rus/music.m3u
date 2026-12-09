@@ -33,9 +33,6 @@ http://58.147.140.106:8000/play/a0hw/index.m3u8
 http://31.148.48.15/Bridge_TV_Classic/index.m3u8
 
 #EXTINF:-1 tvg-id="BRIDGEClassic.ru" tvg-name="BRIDGE Classic" group-title="Classic;Music" tvg-language="rus" tvg-quality="576p",BRIDGE Classic
-http://5.188.159.128:8070/Bridge_TV_Classic/index.m3u8
-
-#EXTINF:-1 tvg-id="BRIDGEClassic.ru" tvg-name="BRIDGE Classic" group-title="Classic;Music" tvg-language="rus" tvg-quality="576p",BRIDGE Classic
 https://fs.uplink.kz/bridge_classic/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="BRIDGEDance.ru" tvg-name="BRIDGE Dance" group-title="Music" tvg-language="rus" tvg-quality="720p",BRIDGE Dance
@@ -46,9 +43,6 @@ http://31.148.48.15/Bridge_TV_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="BRIDGEHits.ru" tvg-name="BRIDGE Hits" group-title="Music" tvg-language="rus" tvg-quality="576p",BRIDGE Hits
 http://31.148.48.15/Bridge_TV_Dance/index.m3u8
-
-#EXTINF:-1 tvg-id="BRIDGEHits.ru" tvg-name="BRIDGE Hits" group-title="Music" tvg-language="rus" tvg-quality="576p",BRIDGE Hits
-http://5.188.159.128:8070/Bridge_TV_Hits/index.m3u8
 
 #EXTINF:-1 tvg-id="BRIDGEJazz.ru" tvg-name="BRIDGE Jazz" group-title="Music" tvg-language="rus" tvg-quality="720p",BRIDGE Jazz
 https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0a0390affe00013a80aa/720p.m3u8

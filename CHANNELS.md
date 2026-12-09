@@ -4,7 +4,7 @@
 
 **213 languages · 29 categories**
 
-**English: 2490 channels · 4451 stream entries · 3428 HD · 1023 SD / unknown**
+**English: 2493 channels · 4454 stream entries · 3431 HD · 1023 SD / unknown**
 
 **Farsi: 192 channels · 219 stream entries · 115 HD · 104 SD / unknown**
 

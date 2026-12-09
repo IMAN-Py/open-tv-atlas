@@ -15,8 +15,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/ukr/all.m3u
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
 | All channels | 153 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/all.m3u` |
-| HD | 68 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/hd.m3u` |
-| SD / unknown | 85 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/sd.m3u` |
+| HD | 67 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/hd.m3u` |
+| SD / unknown | 86 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -106,7 +106,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | M1 | M1.ua | 1080p | 1 |
 | Mega | Mega.ua | 1080p, 720p | 2 |
 | Megogo Music | MegogoMusic.ua | 576i | 1 |
-| MEGOGO Sport | MEGOGOSport.ua | 1080p | 1 |
+| MEGOGO Sport | MEGOGOSport.ua | 576i | 1 |
 | Misto+ | MistoPlus.ua | 360p | 1 |
 | Muzvar | Muzvar.ua | 1080p | 1 |
 | Muzyka Pervogo | MuzykaPervogo.ru | 1080p, 576p | 2 |

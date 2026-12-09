@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="MEGOGOSport.ua" tvg-name="MEGOGO Sport" group-title="Sports" tvg-language="ukr" tvg-quality="576i",MEGOGO Sport
+http://194.213.121.1:4321/udp/228.0.0.19:1234
+
 #EXTINF:-1 tvg-id="SuspilneSport.ua" tvg-name="Suspilne. Sport" group-title="Sports" tvg-language="ukr" tvg-quality="576i",Suspilne. Sport
 https://cdn15.live-tv.cloud/suspilne/sport-abr/playlist.m3u8
 

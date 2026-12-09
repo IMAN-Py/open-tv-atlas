@@ -16,7 +16,8 @@ https://avers.pp.ua/hls/efir.m3u8
 http://138.201.201.47//playlist.php?id=avtoradio_fm
 
 #EXTINF:-1 tvg-id="BelsatTV.pl" tvg-name="Belsat TV" group-title="General" tvg-language="bel;rus;ukr" tvg-quality="576i",Belsat TV
-https://iptv.prosto.tv/ch171/index.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+http://138.201.201.47/playlist.php?id=belsattv
 
 #EXTINF:-1 tvg-id="BlackSeaTV.ua" tvg-name="Black Sea TV" group-title="General" tvg-language="rus;ukr" tvg-quality="576i",Black Sea TV
 #EXTVLCOPT:http-user-agent=curl/8.16.0
@@ -91,6 +92,9 @@ https://ext.cdn.nashnet.tv/228.0.0.50/index.m3u8
 #EXTINF:-1 tvg-id="MegogoMusic.ua" tvg-name="Megogo Music" group-title="Music" tvg-language="ukr" tvg-quality="576i",Megogo Music
 #EXTVLCOPT:http-user-agent=curl/8.16.0
 https://ext.cdn.nashnet.tv/228.0.2.214/index.m3u8
+
+#EXTINF:-1 tvg-id="MEGOGOSport.ua" tvg-name="MEGOGO Sport" group-title="Sports" tvg-language="ukr" tvg-quality="576i",MEGOGO Sport
+http://194.213.121.1:4321/udp/228.0.0.19:1234
 
 #EXTINF:-1 tvg-id="MistoPlus.ua" tvg-name="Misto+" group-title="General" tvg-language="ukr" tvg-quality="360p",Misto+
 http://93.78.206.172:8080/stream3/stream.m3u8

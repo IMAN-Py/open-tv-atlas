@@ -4,7 +4,7 @@
 
 Find free Korean live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**80 channels · 92 stream entries**
+**81 channels · 92 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -33,7 +33,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Entertainment | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/entertainment.m3u` |
 | Culture | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/culture.m3u` |
 | Education | 8 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/education.m3u` |
-| General | 30 | 40 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/general.m3u` |
+| General | 30 | 39 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/general.m3u` |
 | Legislative | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/legislative.m3u` |
 | Religious | 7 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/religious.m3u` |
 | Shop | 15 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/shop.m3u` |
@@ -92,7 +92,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Hyundai Home Shopping | HyundaiHomeShopping.kr | 720p | 1 |
 | Hyundai Home Shopping + Shop | HyundaiHomeShoppingPlusShop.kr | 720p | 1 |
 | K Shopping | KShopping.kr | 1080p | 1 |
-| KBS World | KBSWorld.kr | 576p, 720p | 2 |
+| KBS World | KBSWorld.kr | 576p | 1 |
 | KCTV | KCTV.kr | 720p | 1 |
 | Korean Central Television | KoreanCentralTelevision.kp | 1080p, 576p | 5 |
 | KpopTV Play | KpopTVPlay.br | 576p, 720p | 2 |
@@ -123,4 +123,5 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TV Chosun | TVChosun.kr | 720p | 1 |
 | TV Chosun 2 | TVChosun2.kr | 720p | 1 |
 | W Shopping | WShopping.kr | 720p | 1 |
+| WBC TV | WBCTV.kr | 1080p | 1 |
 | YTN | YTN.kr | 720p | 2 |

@@ -103,11 +103,11 @@ https://rds3.desdeparaguay.net/dismartv/dismartv/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://www.estacion40.com.py/
 https://copacotf.desdeparaguay.net/e40tv/e40tv_py_alta/playlist.m3u8?admin=tvaccion
 
+#EXTINF:-1 tvg-id="EcuaStereoRadioTV.ec" tvg-name="Ecua Stereo Radio TV" group-title="Music" tvg-language="spa" tvg-quality="720p",Ecua Stereo Radio TV
+https://video.misistemareseller.com:3027/live/ecuastereotvlive.m3u8
+
 #EXTINF:-1 tvg-id="EcuaMundoRadioTV.ec" tvg-name="EcuaMundo Radio TV" group-title="Music" tvg-language="spa" tvg-quality="720p",EcuaMundo Radio TV
 https://pacific.direcnode.com:3353/live/ecuamundotvlive.m3u8
-
-#EXTINF:-1 tvg-id="ElSolNetworkTV.ec" tvg-name="El Sol Network TV" group-title="Music" tvg-language="spa" tvg-quality="1080p",El Sol Network TV
-https://tv.wracanal10.com:3025/live/elsoltvlive.m3u8
 
 #EXTINF:-1 tvg-id="EnerGeekRadio.cl" tvg-name="EnerGeek Radio" group-title="Music" tvg-language="spa" tvg-quality="720p",EnerGeek Radio
 https://cl-2.backend.energeek.cl/bkp/egradio/mobile/index.m3u8?token=IPTVgh26
@@ -269,6 +269,9 @@ https://live.obslivestream.com/makaomux/tracks-v2a1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="MasFM.ar" tvg-name="Mas FM" group-title="Music" tvg-language="spa" tvg-quality="720p",Mas FM
 https://vivo.solumedia.com:19360/masfm/masfm.m3u8
+
+#EXTINF:-1 tvg-id="MasNetworkTelevision.ve" tvg-name="Mas Network Television" group-title="Entertainment;Music" tvg-language="spa" tvg-quality="720p",Mas Network Television
+https://vs20.live.opencaster.com/masnetwork_695ba32a/index.m3u8
 
 #EXTINF:-1 tvg-id="Mas23TV.pa" tvg-name="Mas23 TV" group-title="Music" tvg-language="spa" tvg-quality="480i",Mas23 TV
 https://movil.ejeserver.com/live/mas23tv.m3u8
@@ -439,11 +442,17 @@ https://cloud37.ecuatel.com/monumentaltv/live/manifest.m3u8
 #EXTINF:-1 tvg-id="RadioOndaDigital.pe" tvg-name="Radio Onda Digital" group-title="Music" tvg-language="spa" tvg-quality="1080p",Radio Onda Digital
 https://live.ondadigitaltv.com/RADIOODTV/index.m3u8
 
+#EXTINF:-1 tvg-id="RadioOnlineEC.ec" tvg-name="Radio Online EC" group-title="Music" tvg-language="spa" tvg-quality="720p",Radio Online EC
+https://video.compuwebecuador.com:3672/live/onlineeclive.m3u8
+
 #EXTINF:-1 tvg-id="RadioPudahuel.cl" tvg-name="Radio Pudahuel" group-title="Music" tvg-language="spa" tvg-quality="720p",Radio Pudahuel
 https://unlimited2-cl-isp.dps.live/pudahueltv/pudahueltv.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RadioRealpolitik.ar" tvg-name="Radio Realpolitik" group-title="Music" tvg-language="spa" tvg-quality="720p",Radio Realpolitik
 https://vivo.solumedia.com:19360/realpolitik/realpolitik.m3u8
+
+#EXTINF:-1 tvg-id="RadioRocafuerteTV.ec" tvg-name="Radio Rocafuerte TV" group-title="Music" tvg-language="spa" tvg-quality="1080p",Radio Rocafuerte TV
+https://online.hechosecuador.com:5443/WebRTCApp/streams/Rocafuerte.m3u8
 
 #EXTINF:-1 tvg-id="RadioRumbaTV.pe" tvg-name="Radio Rumba TV" group-title="Music" tvg-language="spa" tvg-quality="720p",Radio Rumba TV
 https://live-evg7.tv360.bitel.com.pe/bitel/rumba/playlist.m3u8

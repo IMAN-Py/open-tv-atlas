@@ -163,6 +163,9 @@ https://jmp2.uk/plu-65244c403fd33c0008ffff31.m3u8
 #EXTINF:-1 tvg-id="CBSenespanol.us" tvg-name="CBS en espanol" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",CBS en espanol
 https://jmp2.uk/plu-668c5cb4f01dbe0008dd4082.m3u8
 
+#EXTINF:-1 tvg-id="CelebTVUK.uk" tvg-name="Celeb TV UK" group-title="Entertainment;Music" tvg-language="eng" tvg-quality="1080p",Celeb TV UK
+https://tv.phil.rocks/live/stream.m3u8
+
 #EXTINF:-1 tvg-id="ChannelU.sg" tvg-name="Channel U" group-title="Entertainment" tvg-language="eng;kor;tha;zho" tvg-quality="720p",Channel U
 https://cdn.qd.je/163189/chu
 
@@ -240,6 +243,9 @@ http://85.237.89.159:3342/ar-s/Discovery-HD/index.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryChannelSoutheastAsia.sg" tvg-name="Discovery Channel Southeast Asia" group-title="Entertainment" tvg-language="eng;kor;vie;zho" tvg-quality="720p",Discovery Channel Southeast Asia
 http://antm.dynu.net:14285/rtp/232.84.1.47:8262
+
+#EXTINF:-1 tvg-id="Diva.ro" tvg-name="Diva" group-title="Entertainment" tvg-language="eng;ron" tvg-quality="1080i",Diva
+http://92.83.151.161:8808/play/a052/index.m3u8
 
 #EXTINF:-1 tvg-id="E.us" tvg-name="E!" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",E!
 http://23.237.104.106:8080/USA_E/index.m3u8

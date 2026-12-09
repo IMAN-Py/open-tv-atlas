@@ -4,7 +4,7 @@
 
 Find free Portuguese live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**461 channels · 624 stream entries**
+**461 channels · 626 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 624 | `https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u` |
-| HD | 485 | `https://iman-py.github.io/open-tv-atlas/playlists/por/hd.m3u` |
+| All channels | 626 | `https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u` |
+| HD | 487 | `https://iman-py.github.io/open-tv-atlas/playlists/por/hd.m3u` |
 | SD / unknown | 139 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sd.m3u` |
 
 <a id="categories"></a>
@@ -42,7 +42,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 8 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/por/culture.m3u` |
 | Education | 23 | 30 | `https://iman-py.github.io/open-tv-atlas/playlists/por/education.m3u` |
 | Family | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/por/family.m3u` |
-| General | 98 | 119 | `https://iman-py.github.io/open-tv-atlas/playlists/por/general.m3u` |
+| General | 98 | 121 | `https://iman-py.github.io/open-tv-atlas/playlists/por/general.m3u` |
 | Legislative | 9 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/por/legislative.m3u` |
 | Lifestyle | 7 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/por/lifestyle.m3u` |
 | Outdoor | 7 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/por/outdoor.m3u` |
@@ -156,7 +156,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Euronews Portuguese | EuronewsPortuguese.fr | 720p | 3 |
 | Eurosport 1 | Eurosport1.fr | 576i | 1 |
 | Eurosport 2 | Eurosport2.fr | 576i | 1 |
-| EUTV | EUTV.br | 480i, 720p | 2 |
+| EUTV | EUTV.br | 1080p, 480i, 720p | 3 |
 | FailArmy | FailArmy.us | 480i | 1 |
 | Fala Litoral | FalaLitoral.br | 480p | 1 |
 | Famatv | Famatv.pt | 1080p | 1 |
@@ -413,7 +413,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TV Brasil Oeste | TVBrasilOeste.br | 720p | 1 |
 | TV BRICS Portuguese | TVBRICSPortuguese.br | 1080p | 1 |
 | TV Brusque | TVBrusque.br | 720p | 1 |
-| TV CAJUI WEB | TVCAJUIWEB.br | 720p | 1 |
+| TV CAJUI WEB | TVCAJUIWEB.br | 1080p, 720p | 2 |
 | TV Camara | TVCamara.br | 1080p, 720p | 3 |
 | TV Camara 2 | TVCamara2.br | 1080p | 1 |
 | TV Camara Salvador | TVCamaraSalvador.br | 288p | 1 |

@@ -961,6 +961,9 @@ https://aweencore-vizio.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Awkward.se" tvg-name="Awkward" group-title="Comedy" tvg-language="dan;eng" tvg-quality="720p",Awkward
 https://jmp2.uk/plu-61c0925c738ecd000882450a.m3u8
 
+#EXTINF:-1 tvg-id="AXNCEE.es" tvg-name="AXN CEE" group-title="Movies" tvg-language="eng" tvg-quality="1080i",AXN CEE
+http://92.83.151.161:8808/play/a049/index.m3u8
+
 #EXTINF:-1 tvg-id="BabySharkTV.us" tvg-name="Baby Shark TV" group-title="Kids" tvg-language="eng" tvg-quality="1080p",Baby Shark TV
 https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=US17000208H&channel_id=newid_346&tp=samsung_tvplus
 
@@ -2188,6 +2191,9 @@ http://74.91.26.218:82/live/cctv4hd.m3u8
 #EXTINF:-1 tvg-id="CCX1.us" tvg-name="CCX1" group-title="General" tvg-language="eng" tvg-quality="1080p",CCX1
 http://reflect-ccx.cablecast.tv/live-9/live/stream-1/live.m3u8
 
+#EXTINF:-1 tvg-id="CelebTVUK.uk" tvg-name="Celeb TV UK" group-title="Entertainment;Music" tvg-language="eng" tvg-quality="1080p",Celeb TV UK
+https://tv.phil.rocks/live/stream.m3u8
+
 #EXTINF:-1 tvg-id="CelebrityNameGame.us" tvg-name="Celebrity Name Game" group-title="Series" tvg-language="eng" tvg-quality="1080p",Celebrity Name Game
 https://amg00353-amg00353c19-xumo-us-2608.playouts.now.amagi.tv/lionsgate-clbng/playlist.m3u8
 
@@ -3001,6 +3007,9 @@ http://45.5.57.58:8000/play/a07n/index.m3u8
 #EXTINF:-1 tvg-id="DistritoComedia.mx" tvg-name="Distrito Comedia" group-title="Comedy" tvg-language="eng;spa" tvg-quality="1080p",Distrito Comedia
 https://cdnbarinas.tvzamora.com/distritocomedia/index.m3u8
 
+#EXTINF:-1 tvg-id="Diva.ro" tvg-name="Diva" group-title="Entertainment" tvg-language="eng;ron" tvg-quality="1080i",Diva
+http://92.83.151.161:8808/play/a052/index.m3u8
+
 #EXTINF:-1 tvg-id="DiyaTV.us" tvg-name="Diya TV" group-title="General" tvg-language="eng;hin;pan" tvg-quality="1080p",Diya TV
 https://stream.diyatvinc.com/diya.m3u8
 
@@ -3697,6 +3706,9 @@ https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playl
 
 #EXTINF:-1 tvg-id="FNX.us" tvg-name="FNX" group-title="Culture" tvg-language="eng" tvg-quality="1080p",FNX
 https://fnx.lls.pbs.org/index.m3u8
+
+#EXTINF:-1 tvg-id="FoodNetwork.ro" tvg-name="Food Network" group-title="Cooking" tvg-language="eng" tvg-quality="1080i",Food Network
+http://92.83.151.161:8808/play/a050/index.m3u8
 
 #EXTINF:-1 tvg-id="FoodNetwork.us" tvg-name="Food Network" group-title="Cooking" tvg-language="eng" tvg-quality="720p",Food Network
 http://212.5.144.156:8080/foodnetwork/index.m3u8
@@ -4614,9 +4626,6 @@ http://68.183.41.209:8080/live/5d9a537c64b9c/index.m3u8
 #EXTINF:-1 tvg-id="iCarly.us" tvg-name="iCarly" group-title="Series" tvg-language="eng" tvg-quality="720p",iCarly
 https://jmp2.uk/plu-6450209d939a5900084dba1d.m3u8
 
-#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="Uncategorized" tvg-language="eng" tvg-quality="720p",Ici Radio-Canada Tele
-https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8
-
 #EXTINF:-1 tvg-id="IFC.us" tvg-name="IFC" group-title="Movies" tvg-language="eng" tvg-quality="1080p",IFC
 http://23.237.104.106:8080/USA_IFC/index.m3u8
 
@@ -4991,10 +5000,6 @@ https://brightonco.cablecast.tv/live-4/live/live.m3u8
 
 #EXTINF:-1 tvg-id="KBSTV.ug" tvg-name="KBS TV" group-title="General" tvg-language="eng" tvg-quality="1080p",KBS TV
 https://kbstv.co.ug/live/abr/master.m3u8
-
-#EXTINF:-1 tvg-id="KBSWorld.kr" tvg-name="KBS World" group-title="General" tvg-language="eng;kor" tvg-quality="720p",KBS World
-#EXTVLCOPT:http-referrer=https://cinerama.uz/
-https://stream8.cinerama.uz/1448/playlist.m3u8
 
 #EXTINF:-1 tvg-id="KBSV231.us" tvg-name="KBSV 23.1" group-title="General;Religious" tvg-language="aii;eng" tvg-quality="720p",KBSV 23.1
 http://66.242.170.53/hls/live/temp/index.m3u8
@@ -5941,6 +5946,9 @@ https://livestream.telvue.com/natickpegasus3/f7b44cfafd5c52223d5498196c8a2e7b.sd
 
 #EXTINF:-1 tvg-id="NatickPublicAccessChannel.us" tvg-name="Natick Public Access Channel" group-title="General" tvg-language="eng" tvg-quality="720p",Natick Public Access Channel
 https://livestream.telvue.com/natickpegasus2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+
+#EXTINF:-1 tvg-id="NationalGeographic.ro" tvg-name="National Geographic" group-title="Documentary" tvg-language="eng;ron" tvg-quality="1080i",National Geographic
+http://92.83.151.161:8808/play/a042/index.m3u8
 
 #EXTINF:-1 tvg-id="NationalGeographic.us" tvg-name="National Geographic" group-title="Documentary" tvg-language="eng" tvg-quality="720p",National Geographic
 http://212.5.144.156:8080/natgeo/index.m3u8
@@ -7724,6 +7732,9 @@ https://linear-43.frequency.stream/dist/galxy/43/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="RevryQueer.us" tvg-name="Revry Queer" group-title="Lifestyle" tvg-language="eng" tvg-quality="720p",Revry Queer
 https://linear-43.frequency.stream/mt/galxy/43/hls/master/playlist.m3u8
 
+#EXTINF:-1 tvg-id="RiahTV.us" tvg-name="Riah TV" group-title="Classic;Comedy;Movies" tvg-language="eng" tvg-quality="720p",Riah TV
+https://tv.riahstudio.com/live.m3u8
+
 #EXTINF:-1 tvg-id="RiddimHopeTV.tt" tvg-name="Riddim & Hope TV" group-title="Religious" tvg-language="eng" tvg-quality="720p",Riddim & Hope TV
 https://6zklxwavdw9b-hls-live.5centscdn.com/RIDDIMNHOPE/0954119dc19d9003dd5f4bb37b3f559e.sdp/playlist.m3u8
 
@@ -8874,9 +8885,6 @@ https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg1
 
 #EXTINF:-1 tvg-id="TheCW.us" tvg-name="The CW" group-title="General" tvg-language="eng" tvg-quality="1080p",The CW
 https://amg00312-amg00312c35-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c35-amgplt0022/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TheCW.us" tvg-name="The CW" group-title="General" tvg-language="eng" tvg-quality="1080p",The CW
-https://amg00312-amg00312c39-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c39-amgplt0022/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TheDailyShow.se" tvg-name="The Daily Show" group-title="Entertainment" tvg-language="dan;eng" tvg-quality="720p",The Daily Show
 https://jmp2.uk/plu-65c096d23ba51e0008305a75.m3u8

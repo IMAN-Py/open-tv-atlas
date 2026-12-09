@@ -4,7 +4,7 @@
 
 Find free French live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**470 channels · 622 stream entries**
+**472 channels · 624 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 622 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u` |
-| HD | 427 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/hd.m3u` |
-| SD / unknown | 195 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sd.m3u` |
+| All channels | 624 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u` |
+| HD | 428 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/hd.m3u` |
+| SD / unknown | 196 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -47,7 +47,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Lifestyle | 11 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/lifestyle.m3u` |
 | Outdoor | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/outdoor.m3u` |
 | Relax | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/relax.m3u` |
-| Religious | 42 | 44 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/religious.m3u` |
+| Religious | 43 | 45 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/religious.m3u` |
 | Science | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/science.m3u` |
 | Travel | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/travel.m3u` |
 
@@ -82,6 +82,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Afro Magic Channel | AfroMagicChannel.ci | 576i | 2 |
 | Afroculture TV | AfrocultureTV.ci | 576i | 1 |
 | Afroturk TV | AfroturkTV.tr | 1080p | 1 |
+| Ahlou Sunnah TV | AhlouSunnahTV.sn | 576i | 1 |
 | Air Connect TV | AirConnectTV.fr | 576p | 1 |
 | AL24 News | AL24News.dz | 576i | 1 |
 | Alerte a Malibu | AlerteaMalibu.us | 576i | 1 |
@@ -432,6 +433,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Speedline TV | SpeedlineTV.bj | 576i | 1 |
 | Stingray Classica | StingrayClassica.ca | 1080p, 480i | 2 |
 | StoryChannel TV | StoryChannelTV.ma | 720p | 1 |
+| Sud1ere | Sud1ere.fr | 1080p | 1 |
 | SunuLabel TV | SunuLabelTV.sn | 480p | 1 |
 | Syfy | Syfy.fr | 576i | 1 |
 | T18 | T18.fr | 1080p, 720p | 2 |

@@ -4,7 +4,7 @@
 
 Find free Russian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**562 channels · 1242 stream entries**
+**562 channels · 1237 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 1242 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u` |
+| All channels | 1237 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u` |
 | HD | 559 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/hd.m3u` |
-| SD / unknown | 683 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/sd.m3u` |
+| SD / unknown | 678 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -26,17 +26,17 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 26 | 47 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/sports.m3u` |
-| Movies | 97 | 147 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/movies.m3u` |
-| News | 31 | 148 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/news.m3u` |
-| Music | 44 | 78 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/music.m3u` |
+| Movies | 97 | 146 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/movies.m3u` |
+| News | 31 | 147 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/news.m3u` |
+| Music | 44 | 76 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/music.m3u` |
 | Kids | 36 | 72 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/kids.m3u` |
 | Documentary | 16 | 30 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/documentary.m3u` |
 | Series | 26 | 37 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/series.m3u` |
-| Entertainment | 28 | 73 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/entertainment.m3u` |
+| Entertainment | 28 | 72 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/entertainment.m3u` |
 | Animation | 7 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/animation.m3u` |
 | Auto | 4 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/auto.m3u` |
 | Business | 4 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/business.m3u` |
-| Classic | 12 | 18 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/classic.m3u` |
+| Classic | 12 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/classic.m3u` |
 | Comedy | 11 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/comedy.m3u` |
 | Cooking | 4 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/cooking.m3u` |
 | Culture | 7 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/culture.m3u` |
@@ -59,7 +59,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Channel | Channel ID | Reported quality | Streams |
 | --- | --- | --- | ---: |
 | +TV | PlusTV.by | 576p | 1 |
-| .red | red.ru | 1080p, 576p | 2 |
+| .red | red.ru | 1080p | 1 |
 | .sci-fi | scifi.ru | 576p | 1 |
 | 100% NEWS | 100NEWS.ua | 576p | 1 |
 | 15+ Music | 15PlusMusic.ru | 1080p | 1 |
@@ -154,10 +154,10 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Bollywood | Bollywood.ru | 1080p, 576p | 2 |
 | Bollywood HD | BollywoodHD.ro | 576p | 1 |
 | BRIDGE | BRIDGE.ru | 576p | 4 |
-| BRIDGE Classic | BRIDGEClassic.ru | 576p | 3 |
+| BRIDGE Classic | BRIDGEClassic.ru | 576p | 2 |
 | BRIDGE Dance | BRIDGEDance.ru | 720p | 1 |
 | BRIDGE Deluxe | BRIDGEDeluxe.ru | 1080p | 1 |
-| BRIDGE Hits | BRIDGEHits.ru | 576p | 2 |
+| BRIDGE Hits | BRIDGEHits.ru | 576p | 1 |
 | BRIDGE Jazz | BRIDGEJazz.ru | 720p | 1 |
 | BRIDGE Rap | BRIDGERap.ru | 720p | 1 |
 | BRIDGE RNB | BRIDGERNB.ru | 720p | 1 |
@@ -294,7 +294,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | KinoSat | KinoSat.ru | 576p | 1 |
 | Kinosemja | Kinosemja.ru | 576p | 2 |
 | Kinoseriya | Kinoseriya.ru | 576p | 1 |
-| Kinosvidanie | Kinosvidanie.ru | 1080p, 576p | 3 |
+| Kinosvidanie | Kinosvidanie.ru | 1080p, 576p | 2 |
 | Kinouzhas | Kinouzhas.ru | 576p | 2 |
 | Klukva TV | KlukvaTV.ru | 1080p | 1 |
 | Komedia | Komedia.ru | 576p | 1 |
@@ -333,7 +333,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Mini Disco | MiniDisco.ru | 720p | 1 |
 | Ministerstvo idey | Ministerstvoidey.ru | 1080p | 1 |
 | Mir | Mir.ru | 1080p, 450p, 540p, 576p, 720p | 15 |
-| Mir 24 | Mir24.ru | 1080p, 576p | 4 |
+| Mir 24 | Mir24.ru | 1080p, 576p | 3 |
 | Mir Belogorya | MirBelogorya.ru | 720p | 2 |
 | Mir Seriala | MirSeriala.ru | 576p | 2 |
 | Mirovoe kino | Mirovoekino.kz | 1080p | 1 |

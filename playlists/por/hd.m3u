@@ -348,6 +348,9 @@ https://jmp2.uk/plu-619e6614c9d9650007a2b171.m3u8
 #EXTINF:-1 tvg-id="EUTV.br" tvg-name="EUTV" group-title="General" tvg-language="por" tvg-quality="720p",EUTV
 https://cdn.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8
 
+#EXTINF:-1 tvg-id="EUTV.br" tvg-name="EUTV" group-title="General" tvg-language="por" tvg-quality="1080p",EUTV
+https://srt01.logicahost.com.br/kc_eutv/index.m3u8
+
 #EXTINF:-1 tvg-id="Famatv.pt" tvg-name="Famatv" group-title="Music" tvg-language="por" tvg-quality="1080p",Famatv
 https://tv2.fastcast4u.com:3310/live/famatvlive.m3u8
 
@@ -1177,6 +1180,9 @@ https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8
 
 #EXTINF:-1 tvg-id="TVCAJUIWEB.br" tvg-name="TV CAJUI WEB" group-title="General" tvg-language="por" tvg-quality="720p",TV CAJUI WEB
 https://cdn.live.br1.jmvstream.com/webtv/tvcajui/playlist/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVCAJUIWEB.br" tvg-name="TV CAJUI WEB" group-title="General" tvg-language="por" tvg-quality="1080p",TV CAJUI WEB
+https://stmv2.srvif.com/tvcajui/tvcajui/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TVCamara.br" tvg-name="TV Camara" group-title="Legislative" tvg-language="por" tvg-quality="720p",TV Camara
 http://170.83.49.66:8083/TVCAMARAHD/index.m3u8

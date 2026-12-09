@@ -450,6 +450,9 @@ http://iptv.makrodigitaltv.makrodigital.com:8081/makrodigitaltelevision/iptv/pla
 #EXTVLCOPT:http-referrer=https://makrodigitaltelevision.com
 https://makrodigitaltv.makrodigital.com/makrodigitaltelevision/iptv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="MasNetworkTelevision.ve" tvg-name="Mas Network Television" group-title="Entertainment;Music" tvg-language="spa" tvg-quality="720p",Mas Network Television
+https://vs20.live.opencaster.com/masnetwork_695ba32a/index.m3u8
+
 #EXTINF:-1 tvg-id="MasTalk.ve" tvg-name="Mas Talk" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Mas Talk
 https://vod2live.univtec.com/manifest/89290956-94ab-4950-accb-a54bbd7e176f.m3u8
 
@@ -470,9 +473,6 @@ https://ignac16.github.io/voxel-tv-streams/mega.mpd
 
 #EXTINF:-1 tvg-id="MegaTVYacuiba.bo" tvg-name="MegaTV Yacuiba" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",MegaTV Yacuiba
 https://edge.enhdtv.com/8220/index.m3u8
-
-#EXTINF:-1 tvg-id="MelRadioTV.ec" tvg-name="Mel Radio TV" group-title="Entertainment" tvg-language="spa" tvg-quality="360p",Mel Radio TV
-https://eu1.servers10.com:8081/8334/index.m3u8
 
 #EXTINF:-1 tvg-id="MetroTV.ar" tvg-name="Metro TV" group-title="Entertainment" tvg-language="spa" tvg-quality="576i",Metro TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36

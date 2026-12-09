@@ -4,7 +4,7 @@
 
 Find free Romanian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**247 channels · 283 stream entries**
+**246 channels · 287 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/ron/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 283 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/all.m3u` |
-| HD | 109 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/hd.m3u` |
-| SD / unknown | 174 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/sd.m3u` |
+| All channels | 287 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/all.m3u` |
+| HD | 114 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/hd.m3u` |
+| SD / unknown | 173 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,22 +25,22 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 20 | 29 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/sports.m3u` |
+| Sports | 18 | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/sports.m3u` |
 | Movies | 17 | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/movies.m3u` |
 | News | 19 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/news.m3u` |
 | Music | 42 | 45 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/music.m3u` |
 | Kids | 11 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/kids.m3u` |
-| Documentary | 7 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/documentary.m3u` |
+| Documentary | 7 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/documentary.m3u` |
 | Series | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/series.m3u` |
-| Entertainment | 11 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/entertainment.m3u` |
+| Entertainment | 12 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/entertainment.m3u` |
 | Animation | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/animation.m3u` |
 | Business | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/business.m3u` |
 | Classic | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/classic.m3u` |
 | Comedy | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/comedy.m3u` |
 | Cooking | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/cooking.m3u` |
-| Culture | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/culture.m3u` |
+| Culture | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/culture.m3u` |
 | Education | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/education.m3u` |
-| General | 67 | 74 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/general.m3u` |
+| General | 67 | 78 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/general.m3u` |
 | Legislative | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/legislative.m3u` |
 | Lifestyle | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/lifestyle.m3u` |
 | Outdoor | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/outdoor.m3u` |
@@ -107,11 +107,14 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Digi 24 | Digi24.ro | 720p | 1 |
 | Digi Animal World | DigiAnimalWorld.ro | 576i | 1 |
 | Digi Life | DigiLife.ro | 576i | 1 |
-| Digi Sport 3 | DigiSport3.ro | 576i | 1 |
-| Digi Sport 4 | DigiSport4.ro | 576i | 1 |
+| Digi Sport 1 | DigiSport1.ro | 1080i | 1 |
+| Digi Sport 2 | DigiSport2.ro | 1080i | 1 |
+| Digi Sport 3 | DigiSport3.ro | 1080i, 576i | 2 |
+| Digi Sport 4 | DigiSport4.ro | 1080i | 1 |
 | Digi World | DigiWorld.ro | 576i | 1 |
 | Discovery Channel | DiscoveryChannel.ro | 576i | 1 |
 | Disney Channel | DisneyChannel.ro | 576i | 2 |
+| Diva | Diva.ro | 1080i | 1 |
 | Dotto TV | DottoTV.ro | 1080p | 1 |
 | Drochia TV | DrochiaTV.md | 1080p | 1 |
 | Duck TV | DuckTV.ro | 576i | 1 |
@@ -126,7 +129,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Film Now | FilmNow.ro | 576i | 1 |
 | FILMBOX+ Hits | FILMBOXPlusHits.pl | 576p | 1 |
 | FILMBOX+ One | FILMBOXPlusOne.pl | 576p | 1 |
-| Formula 2 AntenaPlay | Formula2AntenaPlay.ro | 576p | 1 |
 | Gorj TV | GorjTV.ro | 720p | 1 |
 | H!t Music Channel | HtMusicChannel.ro | 576i | 1 |
 | Happy Channel | HappyChannel.ro | 1080i | 1 |
@@ -179,7 +181,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Music Channel | MusicChannel.ro | 576i | 1 |
 | Nasul TV | NasulTV.ro | 720p | 1 |
 | National 24 Plus | National24Plus.ro | 576i | 1 |
-| National Geographic | NationalGeographic.ro | 576i | 1 |
+| National Geographic | NationalGeographic.ro | 1080i, 576i | 2 |
 | National Geographic Wild | NationalGeographicWild.ro | 1080i, 576i | 2 |
 | National TV | NationalTV.ro | 576i | 1 |
 | National TV2 | NationalTV2.ro | 1080i | 1 |
@@ -194,13 +196,10 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Prima Comedy | PrimaComedy.ro | 576i | 1 |
 | Prima News | PrimaNews.ro | 576i | 1 |
 | Prima PPV 3 | PrimaPPV3.ro | 576p | 1 |
-| Prima Sport 1 | PrimaSport1.ro | 1080i, 576p | 2 |
-| Prima Sport 2 | PrimaSport2.ro | 1080i, 576p | 2 |
-| Prima Sport 3 | PrimaSport3.ro | 1080i, 576p | 2 |
+| Prima Sport 1 | PrimaSport1.ro | 576p | 1 |
+| Prima Sport 2 | PrimaSport2.ro | 576p | 1 |
+| Prima Sport 3 | PrimaSport3.ro | 576p | 1 |
 | Prima Sport 4 | PrimaSport4.ro | 1080i, 576p | 2 |
-| Prima Sport 5 | PrimaSport5.ro | 1080i | 1 |
-| Prima Sport PPV 1 | PrimaSportPPV1.ro | 720p | 1 |
-| Prima Sport PPV 2 | PrimaSportPPV2.ro | 720p | 1 |
 | Prima TV | PrimaTV.ro | 576i | 1 |
 | Privesc.Eu TV | PrivescEuTV.md | 2160p | 1 |
 | Pro Arena | ProArena.ro | 1080p | 1 |
@@ -274,23 +273,23 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TV SUD | TVSUD.ro | 1080p | 1 |
 | TV1 | TV1.ro | 576i | 1 |
 | TVPlus Suceava | TVPlusSuceava.ro | 576p | 2 |
-| TVR 1 | TVR1.ro | 1440p | 1 |
-| TVR 2 | TVR2.ro | 1440p | 1 |
-| TVR 3 | TVR3.ro | 1440p | 1 |
+| TVR 1 | TVR1.ro | 1080i, 1440p | 2 |
+| TVR 2 | TVR2.ro | 1080i, 1440p | 2 |
+| TVR 3 | TVR3.ro | 1080i, 1440p | 2 |
 | TVR Cluj | TVRCluj.ro | 1440p | 1 |
 | TVR Craiova | TVRCraiova.ro | 1440p | 1 |
-| TVR Cultural | TVRCultural.ro | 1440p | 1 |
+| TVR Cultural | TVRCultural.ro | 1440p, 576i | 2 |
 | TVR Folclor | TVRFolclor.ro | 1440p | 1 |
 | TVR Iasi | TVRIasi.ro | 1080p, 1440p | 3 |
 | TVR Info | TVRInfo.ro | 1440p | 1 |
 | TVR International | TVRInternational.ro | 1440p, 540p | 2 |
 | TVR Moldova | TVRMoldova.md | 1080p, 1440p, 720p | 3 |
-| TVR Sport | TVRSport.ro | 1440p | 1 |
+| TVR Sport | TVRSport.ro | 1080i, 1440p | 2 |
 | TVR Targu-Mures | TVRTarguMures.ro | 1440p | 1 |
 | TVR Timisoara | TVRTimisoara.ro | 1440p | 1 |
 | TVSat | TVSat.ro | 576p | 1 |
 | UNU TV | UNUTV.md | 1080p | 1 |
-| UTV | UTV.ro | 576i | 1 |
+| UTV | UTV.ro | 1080i, 576i | 2 |
 | Viasat Epic Drama | ViasatEpicDrama.uk | 576i | 1 |
 | Viasat Explore | ViasatExplore.ro | 576i | 1 |
 | Viasat History | ViasatHistory.ro | 576i | 1 |

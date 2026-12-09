@@ -4,7 +4,7 @@
 
 Find free Malayalam live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**83 channels · 162 stream entries**
+**84 channels · 163 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/mal/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 162 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/all.m3u` |
+| All channels | 163 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/all.m3u` |
 | HD | 56 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/hd.m3u` |
-| SD / unknown | 106 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/sd.m3u` |
+| SD / unknown | 107 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -90,6 +90,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Mathrubhumi News | MathrubhumiNews.in | 240p, 576p, 720p | 4 |
 | Mazhavil Manorama | MazhavilManorama.in | 1080p, 396p, 576p | 9 |
 | Media One | MediaOne.in | 576p, 720p | 3 |
+| Mediavision TV | MediavisionTV.in | 576i | 1 |
 | meWATCH LIVE 1 | meWATCHLIVE1.sg | 1080p | 1 |
 | MTA7 Asia | MTA7Asia.uk | 1080p | 1 |
 | N Vision | NVision.in | 1080p | 1 |

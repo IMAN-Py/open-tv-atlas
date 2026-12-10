@@ -488,9 +488,6 @@ https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
 #EXTINF:-1 tvg-id="DW.de" tvg-name="DW" group-title="News" tvg-language="eng" tvg-quality="1080p",DW
 https://freem3u.xyz/api/live/play.m3u8?vid=109
 
-#EXTINF:-1 tvg-id="DW.de" tvg-name="DW" group-title="News" tvg-language="eng" tvg-quality="720p",DW
-https://stream8.cinerama.uz/1418/tracks-v1a1/mono.m3u8
-
 #EXTINF:-1 tvg-id="EntertainmentTonight.us" tvg-name="Entertainment Tonight" group-title="Entertainment;News" tvg-language="eng" tvg-quality="1080p",Entertainment Tonight
 https://enterbcef94b.airspace-cdn.cbsivideo.com/master.m3u8
 
@@ -1081,9 +1078,6 @@ https://usatodaynews-samsungus-tsv2-ghkcu.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="USATODAY.us" tvg-name="USA TODAY" group-title="News" tvg-language="eng" tvg-quality="1080p",USA TODAY
 https://usatodaynews-xumo.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="UzReportTV.uz" tvg-name="UzReport TV" group-title="News" tvg-language="eng;rus;uzb" tvg-quality="1080p",UzReport TV
-https://stream8.cinerama.uz/1015/tracks-v1a1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="VoATV.us" tvg-name="VoA TV" group-title="News" tvg-language="eng" tvg-quality="1080p",VoA TV
 https://voa-ingest.akamaized.net/hls/live/2033874/tvmc06/playlist.m3u8

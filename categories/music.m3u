@@ -293,9 +293,6 @@ http://178.134.1.158:8081/babytime/index.m3u8
 #EXTINF:-1 tvg-id="BabyTime.ru" tvg-name="Baby Time" group-title="Kids;Music" tvg-language="rus" tvg-quality="576p",Baby Time
 https://fs.uplink.kz/baby_time/mono.m3u8?token=onlinetv
 
-#EXTINF:-1 tvg-id="BalcanMusicTV.ro" tvg-name="Balcan Music TV" group-title="Music" tvg-language="ron" tvg-quality="1080i",Balcan Music TV
-https://rundle.tv/proxy5.php?src=https://arwen1.panaka001.cfd/balkmus/usergenko4x0g.m3u8
-
 #EXTINF:-1 tvg-id="BalleBalle.in" tvg-name="Balle Balle" group-title="Music" tvg-language="hin" tvg-quality="576p",Balle Balle
 https://cdn.pishow.tv/ott/live/987/master.m3u8
 
@@ -356,9 +353,6 @@ https://bibeltv03.iptv-playoutcenter.de/bibeltv03/bibeltv03.stream_1/playlist.m3
 
 #EXTINF:-1 tvg-id="BIZMusic.uz" tvg-name="BIZ Music" group-title="Music" tvg-language="uzb" tvg-quality="1080p",BIZ Music
 https://fl.biztv.media/music_720_QAKpGmVUjaPApCNjpsgBxrdqNihAkl/index.m3u8
-
-#EXTINF:-1 tvg-id="BIZMusic.uz" tvg-name="BIZ Music" group-title="Music" tvg-language="uzb" tvg-quality="1080p",BIZ Music
-https://stream8.cinerama.uz/1212/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="BOKTV.za" tvg-name="BOKTV" group-title="Music" tvg-language="afr;eng" tvg-quality="720p",BOKTV
 https://livestream2.bokradio.co.za/hls/Bok5c.m3u8
@@ -836,12 +830,6 @@ https://stream.fomixmedia.nl/FomixTV/video.m3u8
 
 #EXTINF:-1 tvg-id="FONMusic.ru" tvg-name="FON Music" group-title="Music" tvg-language="rus" tvg-quality="576p",FON Music
 http://185.121.1.163:8083/THTMusic/index.m3u8
-
-#EXTINF:-1 tvg-id="FONMusic.ru" tvg-name="FON Music" group-title="Music" tvg-language="rus" tvg-quality="576p",FON Music
-https://stream8.cinerama.uz/1272/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-id="FTV.uz" tvg-name="FTV" group-title="Music" tvg-language="uzb" tvg-quality="576p",FTV
-https://stream8.cinerama.uz/1018/playlist.m3u8
 
 #EXTINF:-1 tvg-id="FuegoTV.do" tvg-name="Fuego TV" group-title="Music" tvg-language="spa" tvg-quality="480i",Fuego TV
 https://streamunoapp.com:3553/live/cromtvlive.m3u8
@@ -1399,7 +1387,7 @@ https://live.vrtcdn.be/groupa/live/1718328a-5c53-410d-87ec-d8db68124cfc/live.ism
 https://d2ow8h651gs7dx.cloudfront.net/out/v1/371fb663da604e659a2fb99bf89d92d4/index.m3u8
 
 #EXTINF:-1 tvg-id="MolahitsTV.es" tvg-name="Molahits TV" group-title="Music" tvg-language="cat" tvg-quality="720p",Molahits TV
-http://ventdelnord.tv:8080/mola/directe.m3u8
+https://ventdelnord.tv:8080/mola/directe.m3u8
 
 #EXTINF:-1 tvg-id="MontonesTV.do" tvg-name="Montones TV" group-title="Music" tvg-language="spa" tvg-quality="720p",Montones TV
 https://183.giatvcdn.com/ssh101/ssh101/montonestv1/playlist.m3u8
@@ -1519,9 +1507,6 @@ https://stream-gtlc.telecentro.net.ar/hls/musictophls/0/playlist.m3u8
 #EXTINF:-1 tvg-id="MuzSoyuz.ru" tvg-name="Muz Soyuz" group-title="Music;Religious" tvg-language="rus" tvg-quality="576p",Muz Soyuz
 https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8
 
-#EXTINF:-1 tvg-id="MuzTVUzbekistan.uz" tvg-name="Muz TV Uzbekistan" group-title="Music" tvg-language="uzb" tvg-quality="1080p",Muz TV Uzbekistan
-https://stream8.cinerama.uz/1063/tracks-v1a1/mono.m3u8
-
 #EXTINF:-1 tvg-id="MuzTV.ru" tvg-name="Muz-TV" group-title="Music" tvg-language="rus" tvg-quality="576p",Muz-TV
 http://185.121.1.163:8083/MUZTV/index.m3u8
 
@@ -1536,9 +1521,6 @@ http://46.32.176.50/muztv/index.m3u8
 
 #EXTINF:-1 tvg-id="MuzTV.ru" tvg-name="Muz-TV" group-title="Music" tvg-language="rus" tvg-quality="576p",Muz-TV
 https://fs.uplink.kz/muz_tv/mono.m3u8?token=onlinetv
-
-#EXTINF:-1 tvg-id="MuzTV.ru" tvg-name="Muz-TV" group-title="Music" tvg-language="rus" tvg-quality="1080p",Muz-TV
-https://stream8.cinerama.uz/1200/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="MuzTV.ru" tvg-name="Muz-TV" group-title="Music" tvg-language="rus" tvg-quality="576p",Muz-TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
@@ -1573,9 +1555,6 @@ https://kino-1.catcast.tv/content/37739/index.m3u8
 
 #EXTINF:-1 tvg-id="MuzykaPervogo.ru" tvg-name="Muzyka Pervogo" group-title="Music" tvg-language="rus;ukr" tvg-quality="576p",Muzyka Pervogo
 http://88.212.15.50/live/test_muzyka_pervogo/playlist.m3u8
-
-#EXTINF:-1 tvg-id="MuzykaPervogo.ru" tvg-name="Muzyka Pervogo" group-title="Music" tvg-language="rus;ukr" tvg-quality="1080p",Muzyka Pervogo
-https://stream8.cinerama.uz/1201/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="MuzzOne.kz" tvg-name="MuzzOne" group-title="Music" tvg-language="eng;kaz;rus" tvg-quality="576i",MuzzOne
 #EXTVLCOPT:http-referrer=https://muzzone.tv/
@@ -1743,9 +1722,6 @@ https://5ce9406b73c33.streamlock.net/ONFM/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="ONMusic.vn" tvg-name="ON Music" group-title="Music" tvg-language="vie" tvg-quality="1080p",ON Music
 https://freem3u.xyz/api/live/play.m3u8?vid=185
 
-#EXTINF:-1 tvg-id="Onda15TV.es" tvg-name="Onda 15 TV" group-title="Music;News" tvg-language="spa" tvg-quality="224p",Onda 15 TV
-https://cloudvideo.servers10.com:8081/8034/index.m3u8
-
 #EXTINF:-1 tvg-id="OndaValenciaTV.es" tvg-name="Onda Valencia TV" group-title="Music;News" tvg-language="spa" tvg-quality="720p",Onda Valencia TV
 https://cloudvideo.servers10.com:8081/8116/index.m3u8
 
@@ -1823,9 +1799,6 @@ https://d1msejlow1t3l4.cloudfront.net/fta/peppers/playlist.m3u8
 
 #EXTINF:-1 tvg-id="PeppersTV.in" tvg-name="Peppers TV" group-title="Music" tvg-language="tam" tvg-quality="576p",Peppers TV
 https://mumt07.tangotv.in/zHjX9OFlPEPPERS/index.m3u8
-
-#EXTINF:-1 tvg-id="Pequeradio.es" tvg-name="Pequeradio" group-title="Music" tvg-language="spa" tvg-quality="720p",Pequeradio
-https://canadaremar2.todostreaming.es/live/peque-pequetv.m3u8
 
 #EXTINF:-1 tvg-id="PersianaFolk.fr" tvg-name="Persiana Folk" group-title="Music" tvg-language="fas" tvg-quality="720p",Persiana Folk
 https://sonhls.persiana.live/hls/stream.m3u8
@@ -2298,9 +2271,6 @@ http://31.148.48.15/RU_TV/index.m3u8
 #EXTINF:-1 tvg-id="RUTV.ru" tvg-name="RU.TV" group-title="Music" tvg-language="rus" tvg-quality="1080p",RU.TV
 https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
 
-#EXTINF:-1 tvg-id="RUTV.ru" tvg-name="RU.TV" group-title="Music" tvg-language="rus" tvg-quality="1080p",RU.TV
-https://stream8.cinerama.uz/1202/tracks-v1a1/mono.m3u8
-
 #EXTINF:-1 tvg-id="RumbaTV.co" tvg-name="Rumba TV" group-title="Music" tvg-language="spa" tvg-quality="1080p",Rumba TV
 http://138.94.3.106:8000/play/a04r/index.m3u8
 
@@ -2324,6 +2294,9 @@ https://v1.tustreaming.cl/sabortv/index.m3u8
 
 #EXTINF:-1 tvg-id="SalsaGordaTelevision.co" tvg-name="Salsa Gorda Television" group-title="Music" tvg-language="spa" tvg-quality="1080p",Salsa Gorda Television
 https://stmv1.voxtvhd.com.br/salsagorda/salsagorda/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SalsaLatinaFM.co" tvg-name="Salsa Latina FM" group-title="Music" tvg-language="spa" tvg-quality="720p",Salsa Latina FM
+https://tv.streamingmedia.com.co/live/salsa-latina-fm/index.m3u8
 
 #EXTINF:-1 tvg-id="SaltoBrasaMusic.nl" tvg-name="Salto Brasa Music" group-title="Music" tvg-language="nld" tvg-quality="1080p",Salto Brasa Music
 https://salto-streams.nl/hls/sotv1.m3u8
@@ -3274,9 +3247,6 @@ https://zfmzoetermeer.nl/live/master.m3u8
 
 #EXTINF:-1 tvg-id="ZICOTV.rs" tvg-name="ZICO TV" group-title="Music" tvg-language="sqi" tvg-quality="720p",ZICO TV
 https://gjirafa-video-live.gjirafa.net/gjvideo-live/j3a-n14-2pf-g3s/index.m3u8
-
-#EXTINF:-1 tvg-id="ZorTV.uz" tvg-name="Zo'r TV" group-title="Entertainment;Music" tvg-language="rus;uzb" tvg-quality="576p",Zo'r TV
-https://stream8.cinerama.uz/1016/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="ZonaMusicTV.cr" tvg-name="Zona Music TV" group-title="Music" tvg-language="spa" tvg-quality="1080p",Zona Music TV
 https://acceso.radiosportstv.online:3022/stream/play.m3u8

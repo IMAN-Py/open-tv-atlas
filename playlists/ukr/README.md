@@ -4,7 +4,7 @@
 
 Find free Ukrainian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**135 channels · 153 stream entries**
+**135 channels · 152 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/ukr/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 153 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/all.m3u` |
-| HD | 67 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/hd.m3u` |
+| All channels | 152 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/all.m3u` |
+| HD | 66 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/hd.m3u` |
 | SD / unknown | 86 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/sd.m3u` |
 
 <a id="categories"></a>
@@ -28,7 +28,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Sports | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/sports.m3u` |
 | Movies | 7 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/movies.m3u` |
 | News | 19 | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/news.m3u` |
-| Music | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/music.m3u` |
+| Music | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/music.m3u` |
 | Kids | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/kids.m3u` |
 | Documentary | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/documentary.m3u` |
 | Series | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/series.m3u` |
@@ -109,7 +109,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | MEGOGO Sport | MEGOGOSport.ua | 576i | 1 |
 | Misto+ | MistoPlus.ua | 360p | 1 |
 | Muzvar | Muzvar.ua | 1080p | 1 |
-| Muzyka Pervogo | MuzykaPervogo.ru | 1080p, 576p | 2 |
+| Muzyka Pervogo | MuzykaPervogo.ru | 576p | 1 |
 | My Ukraina+ | MyUkrainaPlus.ua | 576i | 1 |
 | NASHE Music | NASHEMusic.ua | 720p | 1 |
 | National Geographic Wild | NationalGeographicWild.ua | 1080p, 720p | 2 |

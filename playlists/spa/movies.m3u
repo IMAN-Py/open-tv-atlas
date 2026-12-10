@@ -50,9 +50,6 @@ https://streaming.onnethn.com/AXN_HD/playlist.m3u8
 http://15.204.196.147:22880/CABLE-MAGES-AZCINEMA/video.m3u8
 
 #EXTINF:-1 tvg-id="BomCine.es" tvg-name="Bom Cine" group-title="Movies" tvg-language="spa" tvg-quality="576p",Bom Cine
-https://cdn78-at.azotosolutions.com/cdnedge39/Canale3/master.m3u8
-
-#EXTINF:-1 tvg-id="BomCine.es" tvg-name="Bom Cine" group-title="Movies" tvg-language="spa" tvg-quality="576p",Bom Cine
 https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
 
 #EXTINF:-1 tvg-id="Boreal.do" tvg-name="Boreal" group-title="Movies" tvg-language="spa" tvg-quality="720p",Boreal
@@ -400,9 +397,6 @@ https://cdn-5.nxplay.com.br/SONY_MOVIES/index.m3u8
 https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8
 
 #EXTINF:-1 tvg-id="Squirrel.es" tvg-name="Squirrel" group-title="Movies;Series" tvg-language="spa" tvg-quality="576p",Squirrel
-https://cdn78-at.azotosolutions.com/cdnedge39/Canale1/master.m3u8
-
-#EXTINF:-1 tvg-id="Squirrel.es" tvg-name="Squirrel" group-title="Movies;Series" tvg-language="spa" tvg-quality="576p",Squirrel
 https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8
 
 #EXTINF:-1 tvg-id="StarChannel.cl" tvg-name="Star Channel" group-title="Movies;Series" tvg-language="spa" tvg-quality="720p",Star Channel
@@ -426,9 +420,6 @@ http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/StarChannel.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="StarChannelLatinAmerica.us" tvg-name="Star Channel Latin America" group-title="Movies;Series" tvg-language="spa" tvg-quality="1080p",Star Channel Latin America
 https://cdnbarinas.tvzamora.com/starchannel/index.m3u8
-
-#EXTINF:-1 tvg-id="SundanceTV.es" tvg-name="Sundance TV" group-title="Movies" tvg-language="spa" tvg-quality="576i",Sundance TV
-https://cdn.stmify.com/zapitv/stream/SUNDANCE_TV/sundance_hd.mpd
 
 #EXTINF:-1 tvg-id="WarnerChannel.us" tvg-name="Warner Channel" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Warner Channel
 http://15.204.246.24:8080/WarnerChannelHD/index.m3u8

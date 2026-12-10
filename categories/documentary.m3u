@@ -8,9 +8,6 @@ http://31.148.48.15/365_dney/index.m3u8
 #EXTINF:-1 tvg-id="365daysTV.ru" tvg-name="365 days TV" group-title="Documentary" tvg-language="rus" tvg-quality="576p",365 days TV
 https://fs.uplink.kz/365_dney/mono.m3u8?token=onlinetv
 
-#EXTINF:-1 tvg-id="365daysTV.ru" tvg-name="365 days TV" group-title="Documentary" tvg-language="rus" tvg-quality="576p",365 days TV
-https://stream8.cinerama.uz/1242/tracks-v1a1/mono.m3u8
-
 #EXTINF:-1 tvg-id="6eren.dk" tvg-name="6'eren" group-title="Documentary" tvg-language="dan" tvg-quality="576i",6'eren
 https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=2746922057
 
@@ -61,9 +58,6 @@ https://jmp2.uk/plu-5efb8c19b2678b000780d032.m3u8
 
 #EXTINF:-1 tvg-id="ArchivosForenses.us" tvg-name="Archivos Forenses" group-title="Documentary" tvg-language="spa" tvg-quality="576i",Archivos Forenses
 https://jmp2.uk/plu-5f984f4a09e92d0007d74647.m3u8
-
-#EXTINF:-1 tvg-id="Arsenal.ru" tvg-name="Arsenal" group-title="Documentary" tvg-language="rus" tvg-quality="576p",Arsenal
-https://stream8.cinerama.uz/1414/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="AsharqDiscovery.sa" tvg-name="Asharq Discovery" group-title="Documentary;Education" tvg-language="ara" tvg-quality="1080p",Asharq Discovery
 https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8
@@ -117,9 +111,6 @@ https://nord.ayakkabiparti.lol/bbc/index.m3u8
 
 #EXTINF:-1 tvg-id="BBCEarth.uk" tvg-name="BBC Earth" group-title="Documentary" tvg-language="eng" tvg-quality="1080p",BBC Earth
 https://pb-zjy36qhp8e8cz.akamaized.net/BBC_Earth_US.m3u8
-
-#EXTINF:-1 tvg-id="BBCEarth.uk" tvg-name="BBC Earth" group-title="Documentary" tvg-language="eng" tvg-quality="576i",BBC Earth
-https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/ert/usergenrx8ofzq1kr.m3u8
 
 #EXTINF:-1 tvg-id="BBCFour.uk" tvg-name="BBC Four" group-title="Culture;Documentary" tvg-language="eng" tvg-quality="576i",BBC Four
 https://cdn.stmify.com/bbc/stream/BBC_FOUR/hevc_iptv_mse_v0.mpd
@@ -798,9 +789,6 @@ http://31.148.48.15/Nauka_2.0/index.m3u8
 #EXTINF:-1 tvg-id="Nauka.ru" tvg-name="Nauka" group-title="Documentary" tvg-language="rus" tvg-quality="576p",Nauka
 https://vod.tuva.ru/nauka2/index.m3u8
 
-#EXTINF:-1 tvg-id="OzbekistonTarixi.uz" tvg-name="O'zbekiston Tarixi" group-title="Documentary" tvg-language="uzb" tvg-quality="1080p",O'zbekiston Tarixi
-https://stream8.cinerama.uz/1209/tracks-v1a1/playlist.m3u8
-
 #EXTINF:-1 tvg-id="OnTheCase.us" tvg-name="On The Case" group-title="Documentary" tvg-language="eng" tvg-quality="576i",On The Case
 https://jmp2.uk/plu-615af74dfe3d8e0007524511.m3u8
 
@@ -1080,9 +1068,6 @@ http://88.212.15.50/live/test_viasat_explore_atk_tv/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://205.237.104.26:8080/stream/345/index.m3u8
 
-#EXTINF:-1 tvg-id="ViasatExplore.ro" tvg-name="Viasat Explore" group-title="Documentary" tvg-language="ron" tvg-quality="576i",Viasat Explore
-https://rundle.tv/proxy5.php?src=https://arwen1.panaka001.cfd/vexplr/usergenrnd7ke5lgt.m3u8
-
 #EXTINF:-1 tvg-id="ViasatHistory.bg" tvg-name="Viasat History" group-title="Documentary" tvg-language="bul" tvg-quality="1080p",Viasat History
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://shift03.isp.bg/ViasatHistory_HD/index.m3u8
@@ -1093,9 +1078,6 @@ http://88.212.15.50/live/test_viasat_history_atk_tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ViasatHistory.hu" tvg-name="Viasat History" group-title="Documentary" tvg-language="hun" tvg-quality="576i",Viasat History
 http://193.33.39.108:9007/play/a00p
-
-#EXTINF:-1 tvg-id="ViasatHistory.ro" tvg-name="Viasat History" group-title="Documentary" tvg-language="ron" tvg-quality="576i",Viasat History
-https://rundle.tv/proxy5.php?src=https://arwen1.panaka001.cfd/vhis/usergenrnd4v6g8eigt.m3u8
 
 #EXTINF:-1 tvg-id="ViasatHistory.tr" tvg-name="Viasat History" group-title="Documentary" tvg-language="tur" tvg-quality="720p",Viasat History
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
@@ -1112,9 +1094,6 @@ http://88.212.15.50/live/test_viasat_nature_atk_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ViasatNature.hu" tvg-name="Viasat Nature" group-title="Documentary" tvg-language="hun" tvg-quality="576i",Viasat Nature
 http://193.33.39.108:9000/play/a05r
 
-#EXTINF:-1 tvg-id="ViasatNature.ro" tvg-name="Viasat Nature" group-title="Documentary" tvg-language="ron" tvg-quality="576i",Viasat Nature
-https://rundle.tv/proxy5.php?src=https://arwen1.panaka001.cfd/vnature/usergenrnd2g9eqk.m3u8
-
 #EXTINF:-1 tvg-id="vijuExplore.ru" tvg-name="viju Explore" group-title="Documentary" tvg-language="rus" tvg-quality="576p",viju Explore
 https://fs.uplink.kz/viju_explore/mono.m3u8?token=onlinetv
 
@@ -1126,9 +1105,6 @@ https://fs.uplink.kz/viju_history/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="vijuNature.ru" tvg-name="viju Nature" group-title="Documentary" tvg-language="rus" tvg-quality="576p",viju Nature
 https://fs.uplink.kz/viju_nature/mono.m3u8?token=onlinetv
-
-#EXTINF:-1 tvg-id="vijuNature.ru" tvg-name="viju Nature" group-title="Documentary" tvg-language="rus" tvg-quality="1080p",viju Nature
-https://stream8.cinerama.uz/1228/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="WaterBear.ch" tvg-name="WaterBear" group-title="Documentary;Outdoor" tvg-language="eng" tvg-quality="1080p",WaterBear
 https://amg01415-waterbearnetwor-waterbear-samsunguk-1h0y8.amagi.tv/playlist/amg01415-waterbearnetwor-waterbear-samsunguk/playlist.m3u8

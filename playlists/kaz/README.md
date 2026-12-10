@@ -4,7 +4,7 @@
 
 Find free Kazakh live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**45 channels · 65 stream entries**
+**44 channels · 63 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/kaz/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 65 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/all.m3u` |
-| HD | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/hd.m3u` |
-| SD / unknown | 41 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/sd.m3u` |
+| All channels | 63 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/all.m3u` |
+| HD | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/hd.m3u` |
+| SD / unknown | 40 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -29,10 +29,10 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/movies.m3u` |
 | News | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/news.m3u` |
 | Music | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/music.m3u` |
-| Kids | 3 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/kids.m3u` |
+| Kids | 3 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/kids.m3u` |
 | Entertainment | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/entertainment.m3u` |
 | Culture | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/culture.m3u` |
-| General | 26 | 37 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/general.m3u` |
+| General | 25 | 36 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/general.m3u` |
 
 ## Included channels
 
@@ -63,13 +63,12 @@ Availability is not verified. Use your browser’s Find command to search this t
 | KTK | KTK.kz | 576p, 720p | 3 |
 | Mangystay | Mangystay.kz | 540p | 1 |
 | Mirovoe kino | Mirovoekino.kz | 1080p | 1 |
-| Mult | Mult.ru | 1080p, 576p | 4 |
+| Mult | Mult.ru | 1080p, 576p | 3 |
 | MuzzOne | MuzzOne.kz | 576i | 1 |
 | Novoe televidenie | Novoetelevidenie.kz | 576i, 576p, 720p | 4 |
 | NTK | NTK.kz | 576p | 1 |
 | Ontustik | Ontustik.kz | 360p | 1 |
 | Qazaqstan | Qazaqstan.kz | 1080p, 576i, 576p | 4 |
-| Qazaqstan International | QazaqstanInternational.kz | 1080p | 1 |
 | QazSport | QazSport.kz | 480p | 1 |
 | Qonaev Media | QonaevMedia.kz | 576i | 1 |
 | Qostanai | Qostanai.kz | 576p | 1 |

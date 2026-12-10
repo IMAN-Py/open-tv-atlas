@@ -149,11 +149,6 @@ https://9now-livestreams.akamaized.net/hls/live/2008313/life-syd/master.m3u8
 #EXTINF:-1 tvg-id="ANews.tr" tvg-name="A News" group-title="News" tvg-language="eng" tvg-quality="1080p",A News
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8
 
-#EXTINF:-1 tvg-id="AE.us" tvg-name="A&E" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",A&E
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36 Edge/12.246
-#EXTVLCOPT:http-referrer=https://tvnow.st
-https://cache0.wonvt.st/live/0c4r73315dt0we0fitn3j/master.m3u8
-
 #EXTINF:-1 tvg-id="A2iTV.it" tvg-name="A2i TV" group-title="General" tvg-language="eng;fra" tvg-quality="1080p",A2i TV
 https://stream.sen-gt.com/A2itv/myStream/playlist.m3u8
 
@@ -801,9 +796,6 @@ https://live.approvaltv.com/approvaltv/index.m3u8
 
 #EXTINF:-1 tvg-id="ApprovalTV.ng" tvg-name="Approval TV" group-title="General;Religious" tvg-language="eng" tvg-quality="720p",Approval TV
 https://tv.bigicloud.com/hls/approvaltv/approvaltv.m3u8
-
-#EXTINF:-1 tvg-id="Aqlvoy.uz" tvg-name="Aqlvoy" group-title="Kids" tvg-language="eng;rus;uzb" tvg-quality="1080p",Aqlvoy
-https://stream8.cinerama.uz/1205/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="AreWeThereYet.us" tvg-name="Are We There Yet?" group-title="Series" tvg-language="eng" tvg-quality="1080p",Are We There Yet?
 https://amg00353-lionsgatestudio-arewethereyet-samsunguk-6h2ju.amagi.tv/playlist/amg00353-lionsgatestudio-arewethereyet-samsunguk/playlist.m3u8
@@ -3253,9 +3245,6 @@ https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
 #EXTINF:-1 tvg-id="DW.de" tvg-name="DW" group-title="News" tvg-language="eng" tvg-quality="1080p",DW
 https://freem3u.xyz/api/live/play.m3u8?vid=109
 
-#EXTINF:-1 tvg-id="DW.de" tvg-name="DW" group-title="News" tvg-language="eng" tvg-quality="720p",DW
-https://stream8.cinerama.uz/1418/tracks-v1a1/mono.m3u8
-
 #EXTINF:-1 tvg-id="Dynasty.us" tvg-name="Dynasty" group-title="Series" tvg-language="eng" tvg-quality="720p",Dynasty
 https://jmp2.uk/plu-64d1606b4c5ed80008e3b8b9.m3u8
 
@@ -4698,9 +4687,6 @@ https://lifestyle-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="InkMaster.us" tvg-name="Ink Master" group-title="Documentary" tvg-language="eng" tvg-quality="720p",Ink Master
 https://jmp2.uk/plu-655f2d713944b60008bc7e90.m3u8
 
-#EXTINF:-1 tvg-id="InsaytTV.ru" tvg-name="Insayt TV" group-title="Uncategorized" tvg-language="eng" tvg-quality="2160p",Insayt TV
-https://stream8.cinerama.uz/1416/tracks-v1a1/mono.m3u8
-
 #EXTINF:-1 tvg-id="InsideCrime.us" tvg-name="Inside Crime" group-title="Series" tvg-language="eng" tvg-quality="1080p",Inside Crime
 https://aenetworks-insidecrime-rakuten.amagi.tv/playlist.m3u8
 
@@ -4964,6 +4950,9 @@ https://livecdn.premiumfree.tv/afxpstr/K24Backup/index.m3u8
 
 #EXTINF:-1 tvg-id="KaloopyTV.us" tvg-name="Kaloopy TV" group-title="Lifestyle" tvg-language="eng" tvg-quality="1080p",Kaloopy TV
 https://streamingserver000.viewtv.cloud/VIEWTVNETWORK-KALOOPY/index.m3u8
+
+#EXTINF:-1 tvg-id="KamemeTV.ke" tvg-name="Kameme TV" group-title="General" tvg-language="eng" tvg-quality="1080p",Kameme TV
+https://kamemetv.co.ke/hls/ktv.m3u8
 
 #EXTINF:-1 tvg-id="KantipurTV.np" tvg-name="Kantipur TV" group-title="General" tvg-language="eng;mai;nep" tvg-quality="1080i",Kantipur TV
 https://ktvhdsg.ekantipur.com:8443/high_quality_85840165/hd/kantipurtv/hd_1080/chunks.m3u8
@@ -5602,9 +5591,6 @@ https://jmp2.uk/plu-5e66968a70f34c0007d050be.m3u8
 
 #EXTINF:-1 tvg-id="MLB.us" tvg-name="MLB" group-title="Sports" tvg-language="eng" tvg-quality="1080p",MLB
 https://pb-2y9ox4r1fy550.akamaized.net/playlist.m3u8
-
-#EXTINF:-1 tvg-id="MMATVcom.ru" tvg-name="MMA-TV.com" group-title="Sports" tvg-language="eng;rus" tvg-quality="1080p",MMA-TV.com
-https://stream8.cinerama.uz/1226/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="MMATVcom.ru" tvg-name="MMA-TV.com" group-title="Sports" tvg-language="eng;rus" tvg-quality="1080p",MMA-TV.com
 https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
@@ -6598,9 +6584,6 @@ https://d33zah5htxvoxb.cloudfront.net/el/live/seanad/hls.m3u8
 #EXTVLCOPT:http-referrer=https://rtm-player.glueapi.io/
 https://d25tgymtnqzu8s.cloudfront.net/smil:okey/playlist.m3u8?id=3
 
-#EXTINF:-1 tvg-id="Okhotairybalka.ru" tvg-name="Okhota i rybalka" group-title="Outdoor" tvg-language="eng;rus" tvg-quality="1080p",Okhota i rybalka
-https://stream8.cinerama.uz/1038/tracks-v1a1/mono.m3u8
-
 #EXTINF:-1 tvg-id="Olelo49.us" tvg-name="Olelo 49" group-title="Legislative" tvg-language="eng" tvg-quality="720p",Olelo 49
 https://cdn3.wowza.com/5/V2Y2VmhqMEFDTUkx/olelo/G0125_009/playlist.m3u8
 
@@ -7450,9 +7433,6 @@ https://jmp2.uk/plu-696e61287d2afdec4ff2cb75.m3u8
 
 #EXTINF:-1 tvg-id="QausainTV.ng" tvg-name="Qausain TV" group-title="Culture" tvg-language="eng" tvg-quality="720p",Qausain TV
 https://acasmedia3.acangroup.org/qausaintv/qausaintv_output/playlist.m3u8
-
-#EXTINF:-1 tvg-id="QazaqstanInternational.kz" tvg-name="Qazaqstan International" group-title="General" tvg-language="eng;kaz;rus" tvg-quality="1080p",Qazaqstan International
-https://stream8.cinerama.uz/1431/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="QelloConcertsbyStingray.ca" tvg-name="Qello Concerts by Stingray" group-title="Music" tvg-language="eng" tvg-quality="1080p",Qello Concerts by Stingray
 https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8
@@ -9738,9 +9718,6 @@ https://oqgdro3xd4rm-hls-live.5centscdn.com/tfmediacastlivestreamUTV/8f263182c36
 #EXTINF:-1 tvg-id="UvagutTV.ca" tvg-name="Uvagut TV" group-title="Uncategorized" tvg-language="eng;iku" tvg-quality="1080p",Uvagut TV
 #EXTVLCOPT:http-referrer=https://www.uvagut.tv/
 https://hls.uvagut.tv/hls/uvagut/playlist.m3u8
-
-#EXTINF:-1 tvg-id="UzReportTV.uz" tvg-name="UzReport TV" group-title="News" tvg-language="eng;rus;uzb" tvg-quality="1080p",UzReport TV
-https://stream8.cinerama.uz/1015/tracks-v1a1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="VAMTV.cw" tvg-name="VAM TV" group-title="Music" tvg-language="eng;nld;pap" tvg-quality="720p",VAM TV
 https://sincerecloud.stream/loadbalancer/public/J9EmQQGf.m3u8

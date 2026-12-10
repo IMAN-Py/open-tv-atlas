@@ -4,7 +4,7 @@
 
 Browse live news channels from the iptv-org collection. Use the worldwide M3U playlist or choose a language below. English appears first, followed by Farsi, then the other available languages.
 
-**1027 channels · 2173 stream entries**
+**1024 channels · 2165 stream entries**
 
 ## All languages
 
@@ -18,7 +18,7 @@ https://iman-py.github.io/open-tv-atlas/categories/news.m3u
 
 | Language | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| [English](../playlists/eng/README.md) | 200 | 498 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/news.m3u` |
+| [English](../playlists/eng/README.md) | 199 | 495 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/news.m3u` |
 | [فارسی · Farsi / Persian](../playlists/fas/README.md) | 11 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/news.m3u` |
 | [Afrikaans](../playlists/afr/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/afr/news.m3u` |
 | [Ahom](../playlists/aho/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/aho/news.m3u` |
@@ -82,13 +82,13 @@ https://iman-py.github.io/open-tv-atlas/categories/news.m3u
 | [Polish](../playlists/pol/README.md) | 8 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/news.m3u` |
 | [Portuguese](../playlists/por/README.md) | 32 | 49 | `https://iman-py.github.io/open-tv-atlas/playlists/por/news.m3u` |
 | [Romanian](../playlists/ron/README.md) | 19 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/news.m3u` |
-| [Russian](../playlists/rus/README.md) | 31 | 147 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/news.m3u` |
+| [Russian](../playlists/rus/README.md) | 30 | 143 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/news.m3u` |
 | [Serbian](../playlists/srp/README.md) | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/srp/news.m3u` |
 | [Sindhi](../playlists/snd/README.md) | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/snd/news.m3u` |
 | [Slovak](../playlists/slk/README.md) | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/slk/news.m3u` |
 | [South African Sign Language](../playlists/sfs/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/sfs/news.m3u` |
 | [South Ndebele](../playlists/nbl/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nbl/news.m3u` |
-| [Spanish](../playlists/spa/README.md) | 128 | 219 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/news.m3u` |
+| [Spanish](../playlists/spa/README.md) | 127 | 218 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/news.m3u` |
 | [Swati](../playlists/ssw/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ssw/news.m3u` |
 | [Swedish](../playlists/swe/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/news.m3u` |
 | [Tamil](../playlists/tam/README.md) | 19 | 49 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/news.m3u` |
@@ -99,7 +99,6 @@ https://iman-py.github.io/open-tv-atlas/categories/news.m3u
 | [Ukrainian](../playlists/ukr/README.md) | 19 | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/news.m3u` |
 | [Undetermined](../playlists/und/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/und/news.m3u` |
 | [Urdu](../playlists/urd/README.md) | 31 | 47 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/news.m3u` |
-| [Uzbek](../playlists/uzb/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/uzb/news.m3u` |
 | [Venda](../playlists/ven/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ven/news.m3u` |
 | [Vietnamese](../playlists/vie/README.md) | 5 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/news.m3u` |
 | [Xhosa](../playlists/xho/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/xho/news.m3u` |

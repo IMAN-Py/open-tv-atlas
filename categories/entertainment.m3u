@@ -82,11 +82,6 @@ https://9now-livestreams.akamaized.net/hls/live/2008311/gem-syd/master.m3u8
 #EXTINF:-1 tvg-id="9Go.au" tvg-name="9Go!" group-title="Entertainment;Kids" tvg-language="eng" tvg-quality="720p",9Go!
 https://9now-livestreams.akamaized.net/hls/live/2008312/go-syd/master.m3u8
 
-#EXTINF:-1 tvg-id="AE.us" tvg-name="A&E" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",A&E
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36 Edge/12.246
-#EXTVLCOPT:http-referrer=https://tvnow.st
-https://cache0.wonvt.st/live/0c4r73315dt0we0fitn3j/master.m3u8
-
 #EXTINF:-1 tvg-id="AELatinAmerica.us" tvg-name="A&E Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",A&E Latin America
 http://138.121.15.230:9002/A&E/index.m3u8
 
@@ -527,9 +522,6 @@ https://cablered.iptvperu.tv:1936/cablered/bitme_new/playlist.m3u8
 #EXTINF:-1 tvg-id="BIZTV.uz" tvg-name="BIZ TV" group-title="Entertainment" tvg-language="uzb" tvg-quality="1080p",BIZ TV
 https://fl.biztv.media/biz_tv_720_uni8jhub4h8fub4idejswh8dh3j94finbu4nidj39inwsj92in3d/index.m3u8
 
-#EXTINF:-1 tvg-id="BIZTV.uz" tvg-name="BIZ TV" group-title="Entertainment" tvg-language="uzb" tvg-quality="1080p",BIZ TV
-https://stream8.cinerama.uz/1211/tracks-v1a1/mono.m3u8
-
 #EXTINF:-1 tvg-id="Blaze.uk" tvg-name="Blaze" group-title="Entertainment" tvg-language="eng" tvg-quality="576p",Blaze
 https://live-blaze-ssai.simplestreamcdn.com/v1/master/774d979dd66704abea7c5b62cb34c6815fda0d35/blaze-live-broadcast-scte/index.m3u8
 
@@ -635,9 +627,6 @@ https://liveingesta118.cdnmedia.tv/canaltro2live/smil:troplus.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CanalWomtv.co" tvg-name="Canal Womtv" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",Canal Womtv
 https://live.amelbatv.co:81/womtvlive/index.m3u8
-
-#EXTINF:-1 tvg-id="CanalPlus.fr" tvg-name="Canal+" group-title="Entertainment" tvg-language="fra" tvg-quality="1080p",Canal+
-https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/4177424223ffc540a587de
 
 #EXTINF:-1 tvg-id="Canale5.it" tvg-name="Canale 5" group-title="Entertainment" tvg-language="ita" tvg-quality="1080i",Canale 5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -976,10 +965,6 @@ http://213.91.179.28:8000/play/a044
 #EXTINF:-1 tvg-id="DiscoveryChannel.dk" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="dan" tvg-quality="576i",Discovery Channel
 https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3051100732
 
-#EXTINF:-1 tvg-id="DiscoveryChannel.fr" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="fra" tvg-quality="576i",Discovery Channel
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://192.99.186.30/stream/68/index.m3u8
-
 #EXTINF:-1 tvg-id="DiscoveryChannel.hu" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="hun" tvg-quality="576i",Discovery Channel
 http://88.212.7.14/live/discovery_hungary/index.m3u8
 
@@ -991,9 +976,6 @@ https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out
 
 #EXTINF:-1 tvg-id="DiscoveryChannel.pl" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="pol" tvg-quality="576i",Discovery Channel
 http://46.149.222.219:18002/discoverychannel
-
-#EXTINF:-1 tvg-id="DiscoveryChannel.ro" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="ron" tvg-quality="576i",Discovery Channel
-https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/disco/usergenrxljmx9su.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryChannel.us" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Discovery Channel
 http://212.5.144.156:8080/discovery/index.m3u8
@@ -2069,9 +2051,6 @@ https://mumt03.tangotv.in/Dsly5z3HMAHAAMAX/index.m3u8
 #EXTINF:-1 tvg-id="MahaaMax.in" tvg-name="Mahaa Max" group-title="Entertainment" tvg-language="tel" tvg-quality="576p",Mahaa Max
 https://samitaorigin.tangotv.in/MAHAAMAX/SAMITAORIGIN/index.m3u8
 
-#EXTINF:-1 tvg-id="MakonTV.uz" tvg-name="Makon TV" group-title="Entertainment" tvg-language="rus;uzb" tvg-quality="576i",Makon TV
-https://stream8.cinerama.uz/1497/tracks-v1a1/mono.m3u8
-
 #EXTINF:-1 tvg-id="MakroDigitalTelevision.ec" tvg-name="MakroDigital Television" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",MakroDigital Television
 http://205.235.6.29:8000/play/a0wp/index.m3u8
 
@@ -2220,12 +2199,6 @@ https://d18fcxaqfnwjhj.cloudfront.net/CDN_Ingest/MCN6_MAIN.smil/Playlist.m3u8
 
 #EXTINF:-1 tvg-id="MediaTodayNewsHD.in" tvg-name="Media Today News HD" group-title="Entertainment" tvg-language="und" tvg-quality="1080p",Media Today News HD
 https://live.skystream.in/live/mediatday/index.m3u8
-
-#EXTINF:-1 tvg-id="Mega.es" tvg-name="Mega" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Mega
-https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/mega.mpd
-
-#EXTINF:-1 tvg-id="Mega.es" tvg-name="Mega" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Mega
-https://ignac16.github.io/voxel-tv-streams/mega.mpd
 
 #EXTINF:-1 tvg-id="MegaTVYacuiba.bo" tvg-name="MegaTV Yacuiba" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",MegaTV Yacuiba
 https://edge.enhdtv.com/8220/index.m3u8
@@ -2461,9 +2434,6 @@ http://203.81.84.130/hls/mwd_variety/index.m3u8
 
 #EXTINF:-1 tvg-id="MyTV.kh" tvg-name="My TV" group-title="Entertainment" tvg-language="khm" tvg-quality="576p",My TV
 https://live.happywatch99.com/mytvhdtv/c83cc584a878608f6b36a9717bd7a8ab.sdp/playlist.m3u8
-
-#EXTINF:-1 tvg-id="MY5.uz" tvg-name="MY5" group-title="Entertainment" tvg-language="uzb" tvg-quality="576p",MY5
-https://stream8.cinerama.uz/1217/tracks-v1a1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="MysteryTV.us" tvg-name="Mystery TV" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Mystery TV
 https://aenetworks-mysterytv-rakuten.amagi.tv/playlist.m3u8
@@ -3160,10 +3130,6 @@ https://cdn.streamhispanatv.net:3390/live/sastvgtlive.m3u8
 
 #EXTINF:-1 tvg-id="SBS6Classics.nl" tvg-name="SBS6 Classics" group-title="Entertainment" tvg-language="nld" tvg-quality="1080p",SBS6 Classics
 https://sbs6classic.prd1.talpatvcdn.nl/v1/master/8ada1ed2ae3b9c3db6fc5e604cfa78fc7d2d745e/sbs6classic_ssai/fea54560ba684701a2143f33a9cf4489/index.m3u8
-
-#EXTINF:-1 tvg-id="SciFi.fr" tvg-name="SciFi" group-title="Entertainment" tvg-language="fra" tvg-quality="1080p",SciFi
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://192.99.186.30/stream/250/index.m3u8
 
 #EXTINF:-1 tvg-id="Shabakeh7.us" tvg-name="Shabakeh 7" group-title="Entertainment" tvg-language="fas" tvg-quality="480i",Shabakeh 7
 https://sh7hls.wns.live/hls/stream.m3u8
@@ -4035,9 +4001,6 @@ https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main
 
 #EXTINF:-1 tvg-id="Zingabad.in" tvg-name="Zingabad" group-title="Entertainment" tvg-language="hin" tvg-quality="1080p",Zingabad
 https://stream.ottlive.co.in/zingabad/index.m3u8
-
-#EXTINF:-1 tvg-id="ZorTV.uz" tvg-name="Zo'r TV" group-title="Entertainment;Music" tvg-language="rus;uzb" tvg-quality="576p",Zo'r TV
-https://stream8.cinerama.uz/1016/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="ZodiakTV.in" tvg-name="Zodiak TV" group-title="Entertainment" tvg-language="ben" tvg-quality="1080p",Zodiak TV
 https://ranacable.duckdns.org/ZodiakTv/index.m3u8

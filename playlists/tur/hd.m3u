@@ -68,6 +68,9 @@ http://185.234.111.229:8000/play/a05u
 #EXTINF:-1 tvg-id="BenguturkTV.tr" tvg-name="Benguturk TV" group-title="General" tvg-language="tur" tvg-quality="720p",Benguturk TV
 https://tv.ensonhaber.com/benguturk/benguturk.m3u8
 
+#EXTINF:-1 tvg-id="BeyazTV.tr" tvg-name="Beyaz TV" group-title="Uncategorized" tvg-language="tur" tvg-quality="1080p",Beyaz TV
+https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8
+
 #EXTINF:-1 tvg-id="BeyazTV.tr" tvg-name="Beyaz TV" group-title="Uncategorized" tvg-language="tur" tvg-quality="720p",Beyaz TV
 https://mn-nl.mncdn.com/blutv_beyaztv2/live.m3u8
 
@@ -512,6 +515,9 @@ https://tjktv-live.tjk.org/tjktv2/tjktv2.m3u8
 
 #EXTINF:-1 tvg-id="TonTV.tr" tvg-name="Ton TV" group-title="Uncategorized" tvg-language="tur" tvg-quality="720p",Ton TV
 https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TrabzonBuyuksehirBelediyesiTV.tr" tvg-name="Trabzon Buyuksehir Belediyesi TV" group-title="Uncategorized" tvg-language="tur" tvg-quality="1080p",Trabzon Buyuksehir Belediyesi TV
+https://tv191.radyotelekom.com.tr:3612/stream/play.m3u8
 
 #EXTINF:-1 tvg-id="TRT1.tr" tvg-name="TRT 1" group-title="Uncategorized" tvg-language="tur" tvg-quality="1440p",TRT 1
 https://tv-trt1.medya.trt.com.tr/master.m3u8

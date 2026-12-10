@@ -188,6 +188,9 @@ https://securestream11.champds.com/LIVE/AtlantaGALIVE/AtlantaGALIVE.m3u8
 #EXTVLCOPT:http-referrer=https://www.atv.pe/
 https://alba-pe-atv-atv.stream.mediatiquestream.com/index.m3u8
 
+#EXTINF:-1 tvg-id="ATVColombia.co" tvg-name="ATV Colombia" group-title="General" tvg-language="spa" tvg-quality="480i",ATV Colombia
+https://movil.ejeserver.com/live/atvcol.m3u8
+
 #EXTINF:-1 tvg-id="ATVPlus.pe" tvg-name="ATV+" group-title="News" tvg-language="spa" tvg-quality="480i",ATV+
 #EXTVLCOPT:http-referrer=https://www.atv.pe/
 https://alba-pe-atv-atvmas.stream.mediatiquestream.com/index.m3u8
@@ -236,9 +239,6 @@ http://digisat.ddns.net:4022/udp/239.0.5.177:8208
 
 #EXTINF:-1 tvg-id="BoliviaTV.bo" tvg-name="Bolivia TV" group-title="General" tvg-language="spa" tvg-quality="576p",Bolivia TV
 http://190.181.61.93:8000/play/a00u/index.m3u8
-
-#EXTINF:-1 tvg-id="BomCine.es" tvg-name="Bom Cine" group-title="Movies" tvg-language="spa" tvg-quality="576p",Bom Cine
-https://cdn78-at.azotosolutions.com/cdnedge39/Canale3/master.m3u8
 
 #EXTINF:-1 tvg-id="BomCine.es" tvg-name="Bom Cine" group-title="Movies" tvg-language="spa" tvg-quality="576p",Bom Cine
 https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
@@ -1303,9 +1303,6 @@ https://video.wilohosting.com:19360/occidentaltv/occidentaltv.m3u8
 #EXTINF:-1 tvg-id="OlympicChannel.es" tvg-name="Olympic Channel" group-title="Sports" tvg-language="spa" tvg-quality="576i",Olympic Channel
 https://ocshls-2-olympicchannel.akamaized.net/ocshls/OCTV_32.m3u8
 
-#EXTINF:-1 tvg-id="Onda15TV.es" tvg-name="Onda 15 TV" group-title="Music;News" tvg-language="spa" tvg-quality="224p",Onda 15 TV
-https://cloudvideo.servers10.com:8081/8034/index.m3u8
-
 #EXTINF:-1 tvg-id="OndaAlgeciras.es" tvg-name="Onda Algeciras" group-title="General" tvg-language="spa" tvg-quality="576p",Onda Algeciras
 https://cloudtv.provideo.es/live/algecirastv-livestream.m3u8
 
@@ -1589,6 +1586,9 @@ https://stream.lamegatv.com/hls/sanvitotelevision/index.m3u8
 #EXTINF:-1 tvg-id="SantelTV.co" tvg-name="Santel TV" group-title="Religious" tvg-language="spa" tvg-quality="480i",Santel TV
 https://tv3.bitstreaming.net:3540/live/santeltvlive.m3u8
 
+#EXTINF:-1 tvg-id="SatelCanal4.co" tvg-name="Satel Canal 4" group-title="General" tvg-language="spa" tvg-quality="480i",Satel Canal 4
+https://server.asilivehd.com/live/canal4tv.m3u8
+
 #EXTINF:-1 tvg-id="SemillitasTV.us" tvg-name="Semillitas TV" group-title="Uncategorized" tvg-language="spa" tvg-quality="576p",Semillitas TV
 http://45.5.117.99:8000/play/a0g3/index.m3u8
 
@@ -1606,9 +1606,6 @@ https://live.dionelysterrero.com/senalestv/stream.m3u8
 
 #EXTINF:-1 tvg-id="SenillosaTV.ar" tvg-name="Senillosa TV" group-title="Uncategorized" tvg-language="spa" tvg-quality="360p",Senillosa TV
 https://player.videohost.click/senillosatv/senillosatv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="SevillaFCTV.es" tvg-name="Sevilla FC TV" group-title="Uncategorized" tvg-language="spa" tvg-quality="360p",Sevilla FC TV
-https://open.http.mp.streamamg.com/p/3001314/sp/300131400/playManifest/entryId/0_ye0b8tc0/format/applehttp/protocol/https/uiConfId/30026292/a.m3u8
 
 #EXTINF:-1 tvg-id="ShowVenTV.ve" tvg-name="ShowVen TV" group-title="Culture;Music" tvg-language="spa" tvg-quality="480p",ShowVen TV
 http://200.59.191.177:8000/play/a0lf/index.m3u8
@@ -1647,9 +1644,6 @@ https://a89829b8dca2471ab52ea9a57bc28a35.mediatailor.us-east-1.amazonaws.com/v1/
 https://vs20.live.opencaster.com/soonatv_a1a564a9/index.m3u8
 
 #EXTINF:-1 tvg-id="Squirrel.es" tvg-name="Squirrel" group-title="Movies;Series" tvg-language="spa" tvg-quality="576p",Squirrel
-https://cdn78-at.azotosolutions.com/cdnedge39/Canale1/master.m3u8
-
-#EXTINF:-1 tvg-id="Squirrel.es" tvg-name="Squirrel" group-title="Movies;Series" tvg-language="spa" tvg-quality="576p",Squirrel
 https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8
 
 #EXTINF:-1 tvg-id="Squirrel2.es" tvg-name="Squirrel 2" group-title="Series" tvg-language="spa" tvg-quality="576p",Squirrel 2
@@ -1665,9 +1659,6 @@ https://op-group1-swiftservehd-1.dens.tv/h/h229/index2.m3u8
 
 #EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us" tvg-name="Studio Universal Latin America" group-title="Uncategorized" tvg-language="spa" tvg-quality="480i",Studio Universal Latin America
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/53.m3u8
-
-#EXTINF:-1 tvg-id="SundanceTV.es" tvg-name="Sundance TV" group-title="Movies" tvg-language="spa" tvg-quality="576i",Sundance TV
-https://cdn.stmify.com/zapitv/stream/SUNDANCE_TV/sundance_hd.mpd
 
 #EXTINF:-1 tvg-id="SuperCable.cr" tvg-name="Super Cable" group-title="Entertainment" tvg-language="spa" tvg-quality="480i",Super Cable
 http://191.102.39.254:5000/live/5up3r5/playlist.m3u8
@@ -2001,6 +1992,9 @@ https://vs20.live.opencaster.com/diego_57244803/index.m3u8
 #EXTINF:-1 tvg-id="TVMElSalvador.sv" tvg-name="TVM El Salvador" group-title="News" tvg-language="spa" tvg-quality="480i",TVM El Salvador
 http://201.247.102.189/tmp_hls/stream/index.m3u8
 
+#EXTINF:-1 tvg-id="TVNGlobal.co" tvg-name="TVN Global" group-title="General" tvg-language="spa" tvg-quality="480i",TVN Global
+https://videostreaming2.vsgtech.co:3470/live/canaltvnlive.m3u8
+
 #EXTINF:-1 tvg-id="TVOCanal23.sv" tvg-name="TVO Canal 23" group-title="General" tvg-language="spa" tvg-quality="480p",TVO Canal 23
 http://168.196.127.137:6001/play/a080/index.m3u8
 
@@ -2066,8 +2060,11 @@ https://venevision-ioriver-cdn.encoders.immergo.tv/3/streamPlaylist.m3u8
 #EXTINF:-1 tvg-id="VenezolanadeTelevision.ve" tvg-name="Venezolana de Television" group-title="General" tvg-language="spa" tvg-quality="480p",Venezolana de Television
 http://200.59.191.177:8000/play/a0l5/index.m3u8
 
-#EXTINF:-1 tvg-id="VentdelnordTV.es" tvg-name="Ventdelnord TV" group-title="Uncategorized" tvg-language="spa" tvg-quality="404p",Ventdelnord TV
-http://ventdelnord.tv:8080/hls/directe.m3u8
+#EXTINF:-1 tvg-id="VentdelnordTV.es" tvg-name="Ventdelnord TV" group-title="Uncategorized" tvg-language="spa" tvg-quality="480p",Ventdelnord TV
+https://ventdelnord.tv:8080/hls/directe.m3u8
+
+#EXTINF:-1 tvg-id="VeoTelevision.co" tvg-name="Veo Television" group-title="General" tvg-language="spa" tvg-quality="480i",Veo Television
+https://movil.ejeserver.com/live/veotv.m3u8
 
 #EXTINF:-1 tvg-id="VepacoTV.ve" tvg-name="Vepaco TV" group-title="General" tvg-language="spa" tvg-quality="480p",Vepaco TV
 https://cloud.fastchannel.es/manifiest/hls/prog9/vepacotv.m3u8

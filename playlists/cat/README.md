@@ -15,8 +15,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/cat/all.m3u
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
 | All channels | 62 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/all.m3u` |
-| HD | 56 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/hd.m3u` |
-| SD / unknown | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/sd.m3u` |
+| HD | 55 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/hd.m3u` |
+| SD / unknown | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -34,7 +34,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Classic | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/classic.m3u` |
 | Comedy | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/comedy.m3u` |
 | Culture | 1 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/culture.m3u` |
-| General | 21 | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/general.m3u` |
+| General | 22 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/general.m3u` |
 | Legislative | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/legislative.m3u` |
 | Public | 14 | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/public.m3u` |
 | Weather | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/weather.m3u` |
@@ -77,6 +77,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Molahits TV | MolahitsTV.es | 720p | 1 |
 | Penedes Televisio | PenedesTelevisio.es | 1080p | 1 |
 | Piera TV | PieraTV.es | 720p | 1 |
+| Pirineus TV | PirineusTV.es | 576i | 1 |
 | Radio Bocairent TV | RadioBocairentTV.es | 1080p | 1 |
 | Ribera TV | RiberaTV.es | 576p | 1 |
 | RTVC Cardedeu | RTVCCardedeu.es | 1080p | 1 |
@@ -85,7 +86,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TEF | TEF.es | 576i | 1 |
 | TV Almassora | TVAlmassora.es | 1080p | 1 |
 | TV Costa Brava | TVCostaBrava.es | 1080p | 1 |
-| TV Girona | TVGirona.es | 1080p | 1 |
 | TV L&#x27;Hospitalet | TVLHospitalet.es | 1080p | 1 |
 | TV Sabadell-Valles | TVSabadellValles.es | 1080p | 1 |
 | TV3 | TV3.es | 1080p | 2 |

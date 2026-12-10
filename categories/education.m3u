@@ -154,9 +154,6 @@ https://dlttx48mxf9m3.cloudfront.net/vod_clients/bolton/live/ch2/video.m3u8
 #EXTINF:-1 tvg-id="DaVinci.ru" tvg-name="Da Vinci" group-title="Education" tvg-language="rus" tvg-quality="576p",Da Vinci
 https://fs.uplink.kz/da_vinci/mono.m3u8?token=onlinetv
 
-#EXTINF:-1 tvg-id="DaVinci.ru" tvg-name="Da Vinci" group-title="Education" tvg-language="rus" tvg-quality="1080p",Da Vinci
-https://stream8.cinerama.uz/1231/tracks-v1a1/mono.m3u8
-
 #EXTINF:-1 tvg-id="DaVinciAsia.de" tvg-name="Da Vinci Asia" group-title="Education" tvg-language="eng;vie" tvg-quality="1080p",Da Vinci Asia
 https://freem3u.xyz/api/live/play.m3u8?vid=214
 
@@ -250,9 +247,6 @@ http://178.134.1.158:8081/doktor/index.m3u8
 #EXTINF:-1 tvg-id="Doctor.ru" tvg-name="Doctor" group-title="Education;Lifestyle" tvg-language="rus" tvg-quality="1080p",Doctor
 http://31.148.48.15/Doktor/index.m3u8
 
-#EXTINF:-1 tvg-id="Doctor.ru" tvg-name="Doctor" group-title="Education;Lifestyle" tvg-language="rus" tvg-quality="576i",Doctor
-https://stream8.cinerama.uz/1409/tracks-v1a1/mono.m3u8
-
 #EXTINF:-1 tvg-id="EBCGeneralEducation.kh" tvg-name="EBC General Education" group-title="Education" tvg-language="khm" tvg-quality="720p",EBC General Education
 https://iptv.ebc.edu.kh/iptv/channel/1.m3u8
 
@@ -299,9 +293,6 @@ http://31.148.48.15/English_club_TV_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="EnglishClubTV.uk" tvg-name="English Club TV" group-title="Education" tvg-language="eng" tvg-quality="576i",English Club TV
 https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
-
-#EXTINF:-1 tvg-id="EnglishClubTV.uk" tvg-name="English Club TV" group-title="Education" tvg-language="eng" tvg-quality="576i",English Club TV
-https://stream8.cinerama.uz/1442/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="ETV.th" tvg-name="ETV" group-title="Education" tvg-language="tha" tvg-quality="1080p",ETV
 http://150.95.66.20:1935/live/livestream/playlist.m3u8

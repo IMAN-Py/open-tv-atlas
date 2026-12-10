@@ -4,7 +4,7 @@
 
 Find free Hindi live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**323 channels · 798 stream entries**
+**323 channels · 794 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/hin/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 798 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/all.m3u` |
-| HD | 299 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/hd.m3u` |
-| SD / unknown | 499 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/sd.m3u` |
+| All channels | 794 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/all.m3u` |
+| HD | 297 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/hd.m3u` |
+| SD / unknown | 497 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -26,7 +26,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 3 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/sports.m3u` |
-| Movies | 30 | 71 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/movies.m3u` |
+| Movies | 30 | 67 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/movies.m3u` |
 | News | 117 | 303 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/news.m3u` |
 | Music | 21 | 58 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/music.m3u` |
 | Kids | 7 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/kids.m3u` |
@@ -87,8 +87,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Awaaz India TV | AwaazIndiaTV.in | 720p | 1 |
 | Awakening TV | AwakeningTV.in | 576p | 3 |
 | Ayush Next Communication Network | AyushNextCommunicationNetwork.in | 576p | 1 |
-| B4U Kadak | B4UKadak.in | 1080p, 576p | 7 |
-| B4U Movies | B4UMovies.in | 1080p, 576p | 7 |
+| B4U Kadak | B4UKadak.in | 576p | 5 |
+| B4U Movies | B4UMovies.in | 576p | 5 |
 | B4U Music | B4UMusic.in | 576p | 8 |
 | Balle Balle | BalleBalle.in | 1080p, 576p, 720p | 9 |
 | Bansal News | BansalNews.in | 1080p, 576p, 720p | 5 |

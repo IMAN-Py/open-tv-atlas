@@ -130,7 +130,7 @@ https://liveingesta318.cdnmedia.tv/lleidatvlive/smil:live.smil/playlist.m3u8?DVR
 https://liveingesta318.cdnmedia.tv/m1tvlive/smil:live.smil/playlist.m3u8?DVR=
 
 #EXTINF:-1 tvg-id="MolahitsTV.es" tvg-name="Molahits TV" group-title="Music" tvg-language="cat" tvg-quality="720p",Molahits TV
-http://ventdelnord.tv:8080/mola/directe.m3u8
+https://ventdelnord.tv:8080/mola/directe.m3u8
 
 #EXTINF:-1 tvg-id="PenedesTelevisio.es" tvg-name="Penedes Televisio" group-title="General" tvg-language="cat" tvg-quality="1080p",Penedes Televisio
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
@@ -138,6 +138,9 @@ https://liveingesta318.cdnmedia.tv/rtvvilafrancalive/smil:live.smil/playlist.m3u
 
 #EXTINF:-1 tvg-id="PieraTV.es" tvg-name="Piera TV" group-title="Uncategorized" tvg-language="cat" tvg-quality="720p",Piera TV
 http://51.254.47.72:1935/piera/smil:piera.smil/master.m3u8
+
+#EXTINF:-1 tvg-id="PirineusTV.es" tvg-name="Pirineus TV" group-title="General" tvg-language="cat" tvg-quality="576i",Pirineus TV
+https://s121.ipcamlive.com/streams/79kaqwjr2vmz4enfw/stream.m3u8
 
 #EXTINF:-1 tvg-id="RadioBocairentTV.es" tvg-name="Radio Bocairent TV" group-title="General" tvg-language="cat;spa" tvg-quality="1080p",Radio Bocairent TV
 http://185.81.77.4/BocairentTV/index.m3u8
@@ -167,9 +170,6 @@ https://play.turesportmedia.com/hls/abr_tvalmassora/index.m3u8
 #EXTINF:-1 tvg-id="TVCostaBrava.es" tvg-name="TV Costa Brava" group-title="Uncategorized" tvg-language="cat" tvg-quality="1080p",TV Costa Brava
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 https://liveingesta318.cdnmedia.tv/costabravatvlive/smil:live.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TVGirona.es" tvg-name="TV Girona" group-title="Uncategorized" tvg-language="cat" tvg-quality="1080p",TV Girona
-http://ventdelnord.tv:8080/girona/directe.m3u8
 
 #EXTINF:-1 tvg-id="TVLHospitalet.es" tvg-name="TV L'Hospitalet" group-title="Uncategorized" tvg-language="cat" tvg-quality="1080p",TV L'Hospitalet
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160

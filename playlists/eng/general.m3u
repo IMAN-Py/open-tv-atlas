@@ -1038,6 +1038,9 @@ https://fs.uplink.kz/jibek_joly/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="K24.ke" tvg-name="K24" group-title="General" tvg-language="eng" tvg-quality="1080p",K24
 https://livecdn.premiumfree.tv/afxpstr/K24Backup/index.m3u8
 
+#EXTINF:-1 tvg-id="KamemeTV.ke" tvg-name="Kameme TV" group-title="General" tvg-language="eng" tvg-quality="1080p",Kameme TV
+https://kamemetv.co.ke/hls/ktv.m3u8
+
 #EXTINF:-1 tvg-id="KantipurTV.np" tvg-name="Kantipur TV" group-title="General" tvg-language="eng;mai;nep" tvg-quality="1080i",Kantipur TV
 https://ktvhdsg.ekantipur.com:8443/high_quality_85840165/hd/kantipurtv/hd_1080/chunks.m3u8
 
@@ -1398,9 +1401,6 @@ https://livestream.telvue.com/phillycam1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/pl
 
 #EXTINF:-1 tvg-id="PointeTV.ag" tvg-name="Pointe TV" group-title="General" tvg-language="eng" tvg-quality="480i",Pointe TV
 https://tv.pointville.ag/hls/mystream.m3u8
-
-#EXTINF:-1 tvg-id="QazaqstanInternational.kz" tvg-name="Qazaqstan International" group-title="General" tvg-language="eng;kaz;rus" tvg-quality="1080p",Qazaqstan International
-https://stream8.cinerama.uz/1431/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="QTVGambia.gm" tvg-name="QTV Gambia" group-title="General" tvg-language="eng;fuc;mnk;wol" tvg-quality="720p",QTV Gambia
 https://player.qtv.gm/hls/live.stream.m3u8

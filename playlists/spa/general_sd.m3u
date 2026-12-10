@@ -99,6 +99,9 @@ https://5eff35271151c.streamlock.net:1936/8002/8002/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://www.atv.pe/
 https://alba-pe-atv-atv.stream.mediatiquestream.com/index.m3u8
 
+#EXTINF:-1 tvg-id="ATVColombia.co" tvg-name="ATV Colombia" group-title="General" tvg-language="spa" tvg-quality="480i",ATV Colombia
+https://movil.ejeserver.com/live/atvcol.m3u8
+
 #EXTINF:-1 tvg-id="BoliviaTV.bo" tvg-name="Bolivia TV" group-title="General" tvg-language="spa" tvg-quality="576p",Bolivia TV
 http://190.181.61.93:8000/play/a00u/index.m3u8
 
@@ -514,6 +517,9 @@ https://rtp.noxun.net/hls720/stream3.m3u8
 #EXTINF:-1 tvg-id="SanLuisPlus.ar" tvg-name="San Luis +" group-title="General" tvg-language="spa" tvg-quality="576i",San Luis +
 https://stream.radiosmundiales.com/hls/sanluismas/sanluismas.m3u8
 
+#EXTINF:-1 tvg-id="SatelCanal4.co" tvg-name="Satel Canal 4" group-title="General" tvg-language="spa" tvg-quality="480i",Satel Canal 4
+https://server.asilivehd.com/live/canal4tv.m3u8
+
 #EXTINF:-1 tvg-id="SigloXXITV.bo" tvg-name="Siglo XXI TV" group-title="General" tvg-language="spa" tvg-quality="576p",Siglo XXI TV
 http://190.181.61.93:8000/play/a00b/index.m3u8
 
@@ -656,6 +662,9 @@ http://45.235.0.78/TV5_Monde/index.m3u8
 #EXTINF:-1 tvg-id="TVGE.gq" tvg-name="TVGE" group-title="General" tvg-language="spa" tvg-quality="576i",TVGE
 http://rtmp.ott.mx1.com/tvge1/tvge1/playlist.m3u8
 
+#EXTINF:-1 tvg-id="TVNGlobal.co" tvg-name="TVN Global" group-title="General" tvg-language="spa" tvg-quality="480i",TVN Global
+https://videostreaming2.vsgtech.co:3470/live/canaltvnlive.m3u8
+
 #EXTINF:-1 tvg-id="TVOCanal23.sv" tvg-name="TVO Canal 23" group-title="General" tvg-language="spa" tvg-quality="480p",TVO Canal 23
 http://168.196.127.137:6001/play/a080/index.m3u8
 
@@ -685,6 +694,9 @@ https://venevision-ioriver-cdn.encoders.immergo.tv/3/streamPlaylist.m3u8
 
 #EXTINF:-1 tvg-id="VenezolanadeTelevision.ve" tvg-name="Venezolana de Television" group-title="General" tvg-language="spa" tvg-quality="480p",Venezolana de Television
 http://200.59.191.177:8000/play/a0l5/index.m3u8
+
+#EXTINF:-1 tvg-id="VeoTelevision.co" tvg-name="Veo Television" group-title="General" tvg-language="spa" tvg-quality="480i",Veo Television
+https://movil.ejeserver.com/live/veotv.m3u8
 
 #EXTINF:-1 tvg-id="VepacoTV.ve" tvg-name="Vepaco TV" group-title="General" tvg-language="spa" tvg-quality="480p",Vepaco TV
 https://cloud.fastchannel.es/manifiest/hls/prog9/vepacotv.m3u8

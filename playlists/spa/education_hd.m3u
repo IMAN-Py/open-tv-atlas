@@ -56,6 +56,9 @@ https://stv4.janus.cl/playlist/stream.m3u8
 #EXTINF:-1 tvg-id="UAATV.mx" tvg-name="UAA TV" group-title="Culture;Education;Public" tvg-language="spa" tvg-quality="1080p",UAA TV
 https://5fe2654d6127d.streamlock.net/uaa2/videouaa2/playlist.m3u8
 
+#EXTINF:-1 tvg-id="UCSGTV.ec" tvg-name="UCSG TV" group-title="Education" tvg-language="spa" tvg-quality="1080p",UCSG TV
+https://webcato.laouy.win/canal/index.m3u8
+
 #EXTINF:-1 tvg-id="UEBITVOnline.ec" tvg-name="UEBI TV Online" group-title="Education" tvg-language="spa" tvg-quality="720p",UEBI TV Online
 https://ventaxtv.com:3575/live/uebilive.m3u8
 
@@ -90,6 +93,9 @@ https://stream.unison.mx/hls/unisontvatem.m3u8
 
 #EXTINF:-1 tvg-id="UTalcaTV.cl" tvg-name="UTalca TV" group-title="Education" tvg-language="spa" tvg-quality="1080p",UTalca TV
 https://unlimited1-us.dps.live/campustv/campustv.smil/campustv/livestream1/chunks.m3u8
+
+#EXTINF:-1 tvg-id="UTV.ec" tvg-name="UTV" group-title="Education" tvg-language="spa" tvg-quality="1080p",UTV
+https://streaming.utn.edu.ec/hls/canal1.m3u8
 
 #EXTINF:-1 tvg-id="XHUNESTDT.mx" tvg-name="XHUNES-TDT" group-title="Education" tvg-language="spa" tvg-quality="720p",XHUNES-TDT
 https://tv91.hostingnuclear.com:19360/xhunestv/xhunestv.m3u8

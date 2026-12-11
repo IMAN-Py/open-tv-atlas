@@ -380,6 +380,12 @@ https://live.tv1.rw/index.m3u8
 #EXTINF:-1 tvg-id="TV2.dz" tvg-name="TV2" group-title="General" tvg-language="ara;eng;fra" tvg-quality="576i",TV2
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/canal_algerie/live.livx/playlist.m3u8
 
+#EXTINF:-1 tvg-id="TVEInternacionalEurope.es" tvg-name="TVE Internacional Europe" group-title="General;Public" tvg-language="eng;spa" tvg-quality="576p",TVE Internacional Europe
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tve/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVEInternacionalEurope.es" tvg-name="TVE Internacional Europe" group-title="General;Public" tvg-language="eng;spa" tvg-quality="576p",TVE Internacional Europe
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_eu_main_576.m3u8
+
 #EXTINF:-1 tvg-id="TVM.mt" tvg-name="TVM" group-title="General" tvg-language="eng;mlt" tvg-quality="576i",TVM
 http://80.79.6.221:25461/smash/public/19
 

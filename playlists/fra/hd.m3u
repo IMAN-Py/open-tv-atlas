@@ -559,9 +559,6 @@ https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a
 #EXTINF:-1 tvg-id="LEquipe.fr" tvg-name="L'Equipe" group-title="Sports" tvg-language="fra" tvg-quality="1080p",L'Equipe
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/l_equipe/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-id="LaUne.be" tvg-name="La Une" group-title="Entertainment" tvg-language="fra" tvg-quality="1080p",La Une
-http://41.205.93.154/LA-UNE/index.m3u8
-
 #EXTINF:-1 tvg-id="LauraDaveMediaTV.cm" tvg-name="Laura Dave Media TV" group-title="General" tvg-language="fra" tvg-quality="720p",Laura Dave Media TV
 https://streaming.lauradavemedia.com/ldm/index.m3u8
 
@@ -885,9 +882,6 @@ https://video1.getstreamhosting.com:1936/8336/8336/playlist.m3u8
 #EXTINF:-1 tvg-id="RTLZwee.lu" tvg-name="RTL Zwee" group-title="General" tvg-language="deu;fra;ltz" tvg-quality="1080p",RTL Zwee
 https://live-edge.rtl.lu/channel2/smil:channel2/playlist.m3u8
 
-#EXTINF:-1 tvg-id="RTLTVI.be" tvg-name="RTL-TVI" group-title="Uncategorized" tvg-language="fra" tvg-quality="1080p",RTL-TVI
-https://tvi-live-hls.akamaized.net/hls/live/2038650/TVI-Live-HLS/master.m3u8
-
 #EXTINF:-1 tvg-id="RTL9.lu" tvg-name="RTL9" group-title="Entertainment" tvg-language="fra" tvg-quality="720p",RTL9
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtl_9/live.livx/playlist.m3u8
 
@@ -905,6 +899,9 @@ https://cdn140m.panaccess.com/HLS/RTVC/index.m3u8
 
 #EXTINF:-1 tvg-id="ScienceVieTV.fr" tvg-name="Science & Vie TV" group-title="Science" tvg-language="fra;tur" tvg-quality="720p",Science & Vie TV
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/science_et_vie/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SciFi.fr" tvg-name="SciFi" group-title="Entertainment" tvg-language="fra" tvg-quality="1080p",SciFi
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/syfy/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ScreamIN.fr" tvg-name="ScreamIN" group-title="Movies" tvg-language="fra" tvg-quality="1080p",ScreamIN
 https://rakutenaa-zylo-screamin-rakuten-p11ej.amagi.tv/playlist/rakutenAA-zylo-screamin-rakuten/playlist.m3u8
@@ -944,6 +941,9 @@ https://d3nvxupr08boay.cloudfront.net/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SophiaTVFrancais.de" tvg-name="Sophia TV Francais" group-title="Religious" tvg-language="fra" tvg-quality="720p",Sophia TV Francais
 https://bild-und-ton.stream/sophiatv-fr/smil:sophia-tv-fr.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SouthParkEnFrancais.us" tvg-name="South Park En Francais" group-title="Animation;Comedy" tvg-language="fra" tvg-quality="720p",South Park En Francais
+https://jmp2.uk/plu-62bdb919d36cbd0007e6ab8a.m3u8
 
 #EXTINF:-1 tvg-id="StingrayClassica.ca" tvg-name="Stingray Classica" group-title="Music" tvg-language="deu;eng;fra;spa" tvg-quality="1080p",Stingray Classica
 https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8
@@ -1181,7 +1181,7 @@ https://jmp2.uk/plu-5f914f4b36d67d0007a91a04.m3u8
 https://jmp2.uk/plu-66f55c3955567d0008ef9b68.m3u8
 
 #EXTINF:-1 tvg-id="TVAlsace.fr" tvg-name="TV Alsace" group-title="General" tvg-language="fra" tvg-quality="1080p",TV Alsace
-http://194.163.157.137:8080/hls/radioalsace.m3u8
+https://tvs.kasumay.international:8080/hls/radioalsace.m3u8
 
 #EXTINF:-1 tvg-id="TVBreizh.fr" tvg-name="TV Breizh" group-title="Uncategorized" tvg-language="fra" tvg-quality="720p",TV Breizh
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tv_breizh/live.livx/playlist.m3u8
@@ -1196,7 +1196,7 @@ https://tvlocales-live.freecaster.com/tvlux/95d2f632-0780-4ac1-9895-9e50212dd3b6
 https://production-fast-mcrtv.content.okast.tv/channels/2116dc08-1959-465d-857f-3619daefb66b/b702b2b9-aebd-436c-be69-2118f56f3d86/master.m3u8
 
 #EXTINF:-1 tvg-id="TVMulhouse.fr" tvg-name="TV Mulhouse" group-title="General" tvg-language="fra" tvg-quality="1080p",TV Mulhouse
-http://194.163.157.137:8080/hls/radiomulhouse.m3u8
+https://tvs.kasumay.international:8080/hls/radiomulhouse.m3u8
 
 #EXTINF:-1 tvg-id="TV2.dz" tvg-name="TV2" group-title="General" tvg-language="ara;eng;fra" tvg-quality="1080p",TV2
 http://185.9.2.18/chid_347/index.m3u8

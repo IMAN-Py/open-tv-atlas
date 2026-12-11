@@ -250,6 +250,9 @@ https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/HBO_Xtreme/chunks.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 https://cdnbarinas.tvzamora.com/hboxtreme/index.m3u8
 
+#EXTINF:-1 tvg-id="LifetimeMovies.us" tvg-name="Lifetime Movies" group-title="Movies" tvg-language="eng;spa" tvg-quality="1080p",Lifetime Movies
+https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzODkiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5NV82M18zXzYzXzEzMzkiLCJ0cyI6MTc5NjkzMzY5NTk4MX0
+
 #EXTINF:-1 tvg-id="Maxcine.us" tvg-name="Maxcine" group-title="Movies" tvg-language="spa" tvg-quality="720p",Maxcine
 https://183.giatvcdn.com/giatvplayout7/giatv-208138/playlist.m3u8
 
@@ -279,6 +282,9 @@ https://cnn.hostlagarto.com/megacinetv/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://vaughn.live/
 https://stream-cdn-iad3.vaughnsoft.net/play/live_mega_extremo.flv
 
+#EXTINF:-1 tvg-id="MemoriasTVFilm.co" tvg-name="Memorias TV Film" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Memorias TV Film
+http://190.60.41.52:25000/play/a052/index.m3u8
+
 #EXTINF:-1 tvg-id="MultiPremier.mx" tvg-name="MultiPremier" group-title="Movies" tvg-language="spa" tvg-quality="1080p",MultiPremier
 http://168.196.127.137:6001/play/a08n/index.m3u8
 
@@ -290,9 +296,6 @@ https://appletree-mytime-samsungmexico.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="NextHD.py" tvg-name="Next HD" group-title="Movies;Music" tvg-language="spa" tvg-quality="480p",Next HD
 https://live.enhdtv.com:19360/nexthd/nexthd.m3u8
-
-#EXTINF:-1 tvg-id="PantallaClasicaEC.ec" tvg-name="Pantalla Clasica EC" group-title="Movies;Series" tvg-language="spa" tvg-quality="512p",Pantalla Clasica EC
-https://live21.bozztv.com/akamaissh101/ssh101/pantallaclasics/playlist.m3u8
 
 #EXTINF:-1 tvg-id="PersianaLatino.fr" tvg-name="Persiana Latino" group-title="Movies" tvg-language="fas;spa" tvg-quality="576i",Persiana Latino
 https://latinohls.persiana.live/hls/stream.m3u8
@@ -377,6 +380,9 @@ https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8
 
 #EXTINF:-1 tvg-id="Primired.ar" tvg-name="Primired" group-title="Entertainment;Movies;Series" tvg-language="spa" tvg-quality="1080p",Primired
 https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8
+
+#EXTINF:-1 tvg-id="Primired.ar" tvg-name="Primired" group-title="Entertainment;Movies;Series" tvg-language="spa" tvg-quality="1080p",Primired
+https://cdn.kift.live/webtv/Primired/index.m3u8
 
 #EXTINF:-1 tvg-id="RuntimeEspanol.us" tvg-name="Runtime Espanol" group-title="Movies" tvg-language="spa" tvg-quality="720p",Runtime Espanol
 https://run-rt-uh-roku.otteravision.com/run/rt_uh/rt_uh.m3u8

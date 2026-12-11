@@ -8,8 +8,14 @@ https://ardbtv.ardb.com.kh:8443/tv-live/tv-online.m3u8
 #EXTINF:-1 tvg-id="BayonTV.kh" tvg-name="Bayon TV" group-title="General" tvg-language="khm" tvg-quality="720p",Bayon TV
 https://live-evg2.tv360.metfone.com.kh/livebayontv/bayontvhd.stream/playlist.m3u8
 
+#EXTINF:-1 tvg-id="BayonTV.kh" tvg-name="Bayon TV" group-title="General" tvg-language="khm" tvg-quality="1080p",Bayon TV
+https://live.krongkhmernews.com.kh/livebayontv/bayontvhd.stream/playlist.m3u8
+
 #EXTINF:-1 tvg-id="BTVNews.kh" tvg-name="BTV News" group-title="News" tvg-language="khm" tvg-quality="720p",BTV News
 https://live-evg2.tv360.metfone.com.kh/livetest/bayontest.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BTVNews.kh" tvg-name="BTV News" group-title="News" tvg-language="khm" tvg-quality="1080p",BTV News
+https://live.krongkhmernews.com.kh/livebayontv/btvhd.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CTV9.kh" tvg-name="CTV 9" group-title="Uncategorized" tvg-language="khm" tvg-quality="1080p",CTV 9
 http://43.252.18.195:5080/live/streams/ctv9_hd_playlist.m3u8

@@ -402,9 +402,6 @@ http://158.172.155.130:8000/play/a09y/index.m3u8
 #EXTINF:-1 tvg-id="DiemaSport.bg" tvg-name="Diema Sport" group-title="Sports" tvg-language="bul" tvg-quality="1080p",Diema Sport
 https://cdn.bulgariatv.workers.dev/diemasport.m3u8
 
-#EXTINF:-1 tvg-id="DigiSport1.ro" tvg-name="Digi Sport 1" group-title="Sports" tvg-language="ron" tvg-quality="1080i",Digi Sport 1
-http://92.83.151.161:8808/play/a041/index.m3u8
-
 #EXTINF:-1 tvg-id="DigiSport2.ro" tvg-name="Digi Sport 2" group-title="Sports" tvg-language="ron" tvg-quality="1080i",Digi Sport 2
 http://92.83.151.161:8808/play/a046/index.m3u8
 
@@ -1184,6 +1181,9 @@ http://194.213.121.1:4321/udp/228.0.0.19:1234
 #EXTINF:-1 tvg-id="MeridianoTV.ve" tvg-name="Meridiano TV" group-title="Sports" tvg-language="spa" tvg-quality="576p",Meridiano TV
 http://181.78.8.199:8000/play/a0fr/index.m3u8
 
+#EXTINF:-1 tvg-id="MGGTV.fr" tvg-name="MGG TV" group-title="Sports" tvg-language="fra" tvg-quality="576i",MGG TV
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mgg_tv/live.livx/playlist.m3u8
+
 #EXTINF:-1 tvg-id="MilanTV.it" tvg-name="Milan TV" group-title="Sports" tvg-language="ita" tvg-quality="720p",Milan TV
 http://team-tv.co:81/milan/index.m3u8
 
@@ -1309,9 +1309,6 @@ https://jmp2.uk/plu-5ced7d5df64be98e07ed47b6.m3u8
 
 #EXTINF:-1 tvg-id="NFLChannel.us" tvg-name="NFL Channel" group-title="Sports" tvg-language="eng" tvg-quality="1080p",NFL Channel
 https://pb-we3ltka9xobj6.akamaized.net/master.m3u8
-
-#EXTINF:-1 tvg-id="NFLNetwork.us" tvg-name="NFL Network" group-title="Sports" tvg-language="eng" tvg-quality="576p",NFL Network
-https://tvsen6.aynaott.com/nfl/index.m3u8
 
 #EXTINF:-1 tvg-id="NHLAntenaPlay.ro" tvg-name="NHL AntenaPlay" group-title="Sports" tvg-language="eng" tvg-quality="576i",NHL AntenaPlay
 https://stream1.antenaplay.ro/promo/nhl-12-1312/chunklist.m3u8
@@ -2269,6 +2266,9 @@ https://tv.a21network.ru/stream/37909/index.m3u8
 
 #EXTINF:-1 tvg-id="Volleyball.ru" tvg-name="Volleyball" group-title="Sports" tvg-language="rus" tvg-quality="1080p",Volleyball
 https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8
+
+#EXTINF:-1 tvg-id="VTVPlus.uy" tvg-name="VTV Plus" group-title="Sports" tvg-language="spa" tvg-quality="1080p",VTV Plus
+http://186.33.57.100:8000/play/a1st/index.m3u8
 
 #EXTINF:-1 tvg-id="VTV6.vn" tvg-name="VTV6" group-title="Sports" tvg-language="vie" tvg-quality="720p",VTV6
 https://dethich.pw/vtv6/index.m3u8

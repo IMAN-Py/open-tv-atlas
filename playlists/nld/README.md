@@ -4,7 +4,7 @@
 
 Find free Dutch live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**184 channels · 223 stream entries**
+**182 channels · 221 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/nld/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 223 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/all.m3u` |
-| HD | 178 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/hd.m3u` |
+| All channels | 221 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/all.m3u` |
+| HD | 176 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/hd.m3u` |
 | SD / unknown | 45 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/sd.m3u` |
 
 <a id="categories"></a>
@@ -139,7 +139,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | OPEN Rotterdam TV | OPENRotterdamTV.nl | 480p | 1 |
 | ORTS TV | ORTSTV.nl | 480p | 1 |
 | Paramount Network | ParamountNetwork.nl | 576i | 1 |
-| Play Crime | PlayCrime.be | 1080p | 1 |
 | Podium.TV | PodiumTV.nl | 1080p | 1 |
 | Podium.TV 2 | PodiumTV2.nl | 1080p | 1 |
 | Podium.TV 3 | PodiumTV3.nl | 1080p | 1 |
@@ -226,7 +225,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Wavez FM | WavezFM.aw | 576i | 1 |
 | WeertFM TV | WeertFMTV.nl | 720p | 1 |
 | WOS | WOS.nl | 1080p | 3 |
-| WTV | WTV.be | 1080p | 1 |
 | XON | XON.nl | 480p | 2 |
 | ZFM Zoetermeer TV | ZFMZoetermeerTV.nl | 720p | 1 |
 | ZO!34 | ZO34.nl | 720p | 1 |

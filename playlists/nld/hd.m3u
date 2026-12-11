@@ -236,9 +236,6 @@ https://s-d15f8b0b.b.cdn.bluebillywig.com/live/omropfryslan/f8f68bd5/index.m3u8
 #EXTINF:-1 tvg-id="OOGTV.nl" tvg-name="OOG TV" group-title="General" tvg-language="nld" tvg-quality="720p",OOG TV
 https://d1xcc1603wntzx.cloudfront.net/nlpo/clr-nlpo/oogtv/index.m3u8
 
-#EXTINF:-1 tvg-id="PlayCrime.be" tvg-name="Play Crime" group-title="Uncategorized" tvg-language="nld" tvg-quality="1080p",Play Crime
-https://playmedia-playcrime-goplay-dash.amagi.tv/master.mpd
-
 #EXTINF:-1 tvg-id="PodiumTV.nl" tvg-name="Podium.TV" group-title="Uncategorized" tvg-language="nld" tvg-quality="1080p",Podium.TV
 https://rrr.sz.xlcdn.com/?account=ndc_mediagroep&file=NDC1&output=playlist.m3u8&service=wowza&type=live
 
@@ -527,9 +524,6 @@ https://ms7.mx-cd.net/dtv-11/99-660295/WOS.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="WOS.nl" tvg-name="WOS" group-title="Uncategorized" tvg-language="nld" tvg-quality="1080p",WOS
 https://ms7.mx-cd.net/tv/99-660295/WOS.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="WTV.be" tvg-name="WTV" group-title="Uncategorized" tvg-language="nld" tvg-quality="1080p",WTV
-https://wtvlive.b-cdn.net/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ZFMZoetermeerTV.nl" tvg-name="ZFM Zoetermeer TV" group-title="Music" tvg-language="nld" tvg-quality="720p",ZFM Zoetermeer TV
 https://zfmzoetermeer.nl/live/master.m3u8

@@ -207,9 +207,6 @@ https://jmp2.uk/plu-6400bf66dff38e00083f4ee8.m3u8
 #EXTINF:-1 tvg-id="CarChase.us" tvg-name="Car Chase" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",Car Chase
 https://jmp2.uk/plu-65244c403fd33c0008ffff31.m3u8
 
-#EXTINF:-1 tvg-id="CBSenespanol.us" tvg-name="CBS en espanol" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",CBS en espanol
-https://jmp2.uk/plu-668c5cb4f01dbe0008dd4082.m3u8
-
 #EXTINF:-1 tvg-id="CelebTVUK.uk" tvg-name="Celeb TV UK" group-title="Entertainment;Music" tvg-language="eng" tvg-quality="1080p",Celeb TV UK
 https://tv.phil.rocks/live/stream.m3u8
 
@@ -227,9 +224,6 @@ https://v2.tustreaming.cl/chilechannel/index.m3u8
 
 #EXTINF:-1 tvg-id="Cineaventura.us" tvg-name="Cine aventura" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",Cine aventura
 https://jmp2.uk/plu-60fb2f47c133270007327375.m3u8
-
-#EXTINF:-1 tvg-id="Cineenespanol.us" tvg-name="Cine en espanol" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",Cine en espanol
-https://jmp2.uk/plu-5cf96b1c4f1ca3f0629f4bf0.m3u8
 
 #EXTINF:-1 tvg-id="Circle.us" tvg-name="Circle" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Circle
 https://amg00432-circletvfast-amg00432c1-cineverse-us-1112.playouts.now.amagi.tv/playlist/amg00432-circletv-circletv-cineverseus/playlist.m3u8
@@ -260,12 +254,6 @@ https://cdn09jtedge.indihometv.com/joss/133/crimeinvestigation/index.m3u8
 
 #EXTINF:-1 tvg-id="CrimePlusInvestigationCEE.uk" tvg-name="Crime + Investigation CEE" group-title="Entertainment" tvg-language="eng" tvg-quality="576i",Crime + Investigation CEE
 http://88.212.7.14/live/test_cai_hevc/playlist.m3u8
-
-#EXTINF:-1 tvg-id="CSIMiamienespanol.us" tvg-name="CSI: Miami en espanol" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",CSI: Miami en espanol
-https://jmp2.uk/plu-632b5950b515b000079e6b81.m3u8
-
-#EXTINF:-1 tvg-id="CSINYenespanol.us" tvg-name="CSI: NY en espanol" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",CSI: NY en espanol
-https://jmp2.uk/plu-632b606e12a67b0007c9e371.m3u8
 
 #EXTINF:-1 tvg-id="DatingDisasters.us" tvg-name="Dating Disasters" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",Dating Disasters
 https://jmp2.uk/plu-651f239d9c7aeb0008286823.m3u8
@@ -359,6 +347,9 @@ http://23.237.104.106:8080/USA_FUSE/index.m3u8
 
 #EXTINF:-1 tvg-id="FX.us" tvg-name="FX" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",FX
 https://tvsen7.aynascope.net/fx/index.m3u8
+
+#EXTINF:-1 tvg-id="FXX.us" tvg-name="FXX" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",FXX
+https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIyOTgiLCJjaGFpbiI6InIyIiwiZWdyZXNzSWQiOiIxOTVfNjNfMTlfMjUwXzEzMzkiLCJ0cyI6MTc5NjkzMzAxOTc3NH0
 
 #EXTINF:-1 tvg-id="GalxyTV.us" tvg-name="Galxy TV" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",Galxy TV
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2230

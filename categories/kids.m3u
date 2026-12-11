@@ -669,6 +669,9 @@ https://wer.hopslan.com/disneyX/index.m3u8
 #EXTINF:-1 tvg-id="DisneyXD.pl" tvg-name="Disney XD" group-title="Kids" tvg-language="pol" tvg-quality="576p",Disney XD
 http://185.227.34.179:8080/disney-xd/index.m3u8
 
+#EXTINF:-1 tvg-id="DisneyXD.us" tvg-name="Disney XD" group-title="Kids" tvg-language="eng;spa" tvg-quality="1080p",Disney XD
+https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5MjgzNDQ3OTB9
+
 #EXTINF:-1 tvg-id="DoraTV.us" tvg-name="Dora TV" group-title="Kids" tvg-language="eng" tvg-quality="720p",Dora TV
 https://jmp2.uk/plu-62e951258a26d40007b3034c.m3u8
 
@@ -969,6 +972,9 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f
 #EXTINF:-1 tvg-id="MCN6MusicChannel.us" tvg-name="MCN6 Music Channel" group-title="Animation;Kids;Music" tvg-language="eng" tvg-quality="1080p",MCN6 Music Channel
 https://d18fcxaqfnwjhj.cloudfront.net/CDN_Ingest/MCN6_MUSIC.smil/Playlist.m3u8
 
+#EXTINF:-1 tvg-id="MemoriasTVToons.co" tvg-name="Memorias TV Toons" group-title="Kids" tvg-language="spa" tvg-quality="1080p",Memorias TV Toons
+http://190.60.41.52:25000/play/a054/index.m3u8
+
 #EXTINF:-1 tvg-id="MeTVToons.us" tvg-name="MeTV Toons" group-title="Animation;Kids" tvg-language="eng" tvg-quality="576i",MeTV Toons
 https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8
 
@@ -1096,6 +1102,9 @@ http://5.175.174.49:1234/stream/maxtvhr/nickjrhr/master.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/nick_junior_hun/index.m3u8
 
+#EXTINF:-1 tvg-id="NickJr.il" tvg-name="Nick Jr." group-title="Kids" tvg-language="eng" tvg-quality="576i",Nick Jr.
+https://allinonereborn2.online/xc/index.php?id=260738
+
 #EXTINF:-1 tvg-id="NickJr.it" tvg-name="Nick Jr." group-title="Kids" tvg-language="eng;ita" tvg-quality="720p",Nick Jr.
 http://102.129.186.182:81/nick/index.m3u8
 
@@ -1179,6 +1188,9 @@ http://193.33.39.108:9011/play/a017
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/test_nickelodeon_hu_1200_atk/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Nickelodeon.il" tvg-name="Nickelodeon" group-title="Kids" tvg-language="heb" tvg-quality="576i",Nickelodeon
+https://allinonereborn2.online/xc/index.php?id=260737
+
 #EXTINF:-1 tvg-id="Nickelodeon.in" tvg-name="Nickelodeon" group-title="Kids" tvg-language="ben;hin;kan;mal;mar;tam;tel" tvg-quality="576i",Nickelodeon
 http://103.148.210.190:8000/play/a0zu
 
@@ -1233,7 +1245,7 @@ https://jmp2.uk/plu-6824ce10c5d53e1351ceb8d1.m3u8
 #EXTINF:-1 tvg-id="NickelodeonClassics.de" tvg-name="Nickelodeon Classics" group-title="Kids" tvg-language="deu" tvg-quality="720p",Nickelodeon Classics
 https://jmp2.uk/plu-67f3eb800a1beb98767ca748.m3u8
 
-#EXTINF:-1 tvg-id="Nickelodeonenespanol.us" tvg-name="Nickelodeon en espanol" group-title="Kids" tvg-language="eng" tvg-quality="720p",Nickelodeon en espanol
+#EXTINF:-1 tvg-id="Nickelodeonenespanol.us" tvg-name="Nickelodeon en espanol" group-title="Kids" tvg-language="spa" tvg-quality="720p",Nickelodeon en espanol
 https://jmp2.uk/plu-5d8d08395f39465da6fb3ec4.m3u8
 
 #EXTINF:-1 tvg-id="NickelodeonFlanders.be" tvg-name="Nickelodeon Flanders" group-title="Kids" tvg-language="nld" tvg-quality="576i",Nickelodeon Flanders
@@ -1693,8 +1705,14 @@ https://bsttv.bonus-tv.ru/cdn/tamyr/playlist.m3u8
 #EXTINF:-1 tvg-id="TeenageMutantNinjaTurtles.de" tvg-name="Teenage Mutant Ninja Turtles" group-title="Animation;Kids" tvg-language="ita" tvg-quality="720p",Teenage Mutant Ninja Turtles
 https://jmp2.uk/plu-62619405c733e8000732d1fe.m3u8
 
+#EXTINF:-1 tvg-id="TeenNick.il" tvg-name="TeenNick" group-title="Kids" tvg-language="eng" tvg-quality="576i",TeenNick
+https://allinonereborn2.online/xc/index.php?id=812449
+
 #EXTINF:-1 tvg-id="TeenNick.pl" tvg-name="TeenNick" group-title="Kids" tvg-language="eng" tvg-quality="576i",TeenNick
 http://92.114.85.87:8010/play/a009/index.m3u8
+
+#EXTINF:-1 tvg-id="TeenNick.pl" tvg-name="TeenNick" group-title="Kids" tvg-language="eng" tvg-quality="1080p",TeenNick
+https://allinonereborn2.online/xc/index.php?id=689741
 
 #EXTINF:-1 tvg-id="TeenNick.us" tvg-name="TeenNick" group-title="Kids" tvg-language="eng" tvg-quality="432p",TeenNick
 http://tvsen7.aynascope.net/teennick/index.m3u8
@@ -1826,6 +1844,9 @@ https://cdn.mycloudstream.io/hls/live/broadcast/nro19k2h/index.m3u8
 
 #EXTINF:-1 tvg-id="TVGCativos.es" tvg-name="TVG Cativos" group-title="Kids" tvg-language="glg" tvg-quality="576i",TVG Cativos
 https://crtvg-xabarinr2-schlive.flumotion.cloud/crtvglive/smil:channel7PRG.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVGInfantil.es" tvg-name="TVG Infantil" group-title="Kids" tvg-language="glg" tvg-quality="1080p",TVG Infantil
+https://crtvg-infantil-schlive.flumotion.cloud/crtvglive/smil:channel5PRG.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TVGMocinos.es" tvg-name="TVG Mocinos" group-title="Kids" tvg-language="glg" tvg-quality="576i",TVG Mocinos
 https://crtvg-xabarinr3-schlive.flumotion.cloud/crtvglive/smil:channel8PRG.smil/playlist.m3u8

@@ -4,7 +4,7 @@
 
 Find free Russian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**537 channels · 1161 stream entries**
+**539 channels · 1163 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 1161 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u` |
+| All channels | 1163 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u` |
 | HD | 514 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/hd.m3u` |
-| SD / unknown | 647 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/sd.m3u` |
+| SD / unknown | 649 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -26,7 +26,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 25 | 44 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/sports.m3u` |
-| Movies | 96 | 133 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/movies.m3u` |
+| Movies | 97 | 134 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/movies.m3u` |
 | News | 30 | 143 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/news.m3u` |
 | Music | 43 | 71 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/music.m3u` |
 | Kids | 30 | 59 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/kids.m3u` |
@@ -72,6 +72,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | 360° News | 360News.ru | 1080p | 2 |
 | 365 days TV | 365daysTV.ru | 576p | 2 |
 | 3ABN Russia | 3ABNRussia.ru | 720p | 2 |
+| 4Y | 4Y.lv | 576i | 1 |
 | 5 minut tishiny | 5minuttishiny.ru | 1080p | 1 |
 | 555 | 555.ru | 720p | 1 |
 | 6 TV Gorlovka | 6TVGorlovka.ru | 720p | 1 |
@@ -509,6 +510,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TERRA | TERRA.ru | 576p, 720p | 2 |
 | The Explorers | TheExplorers.ru | 1080p | 1 |
 | TiJi | TiJi.ru | 576p | 2 |
+| Timeless Dizi Channel | TimelessDiziChannel.ru | 576i | 1 |
 | TKR | TKR.ru | 1080p | 1 |
 | TNT | TNT.ru | 1080p, 540p, 576p | 9 |
 | TNT International | TNTInternational.ru | 480p | 1 |

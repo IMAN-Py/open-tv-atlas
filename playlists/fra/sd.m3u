@@ -254,6 +254,9 @@ https://rcavlive.akamaized.net/hls/live/704018/cancbwft/master.m3u8
 https://rcavlive.akamaized.net/hls/live/704019/cancbkft/master.m3u8
 
 #EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="Uncategorized" tvg-language="fra" tvg-quality="480i",Ici Radio-Canada Tele
+https://rcavlive.akamaized.net/hls/live/704020/cancbxft/master.m3u8
+
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="Uncategorized" tvg-language="fra" tvg-quality="480i",Ici Radio-Canada Tele
 https://rcavlive.akamaized.net/hls/live/704021/cancktm/master.m3u8
 
 #EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="Uncategorized" tvg-language="fra" tvg-quality="480i",Ici Radio-Canada Tele
@@ -341,6 +344,9 @@ https://stream.sen-gt.com/Mbacke/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="LouisLaBrocante.us" tvg-name="Louis La Brocante" group-title="Series" tvg-language="fra" tvg-quality="576i",Louis La Brocante
 https://jmp2.uk/plu-5f8ed6d569d2d4000864a976.m3u8
 
+#EXTINF:-1 tvg-id="M6International.fr" tvg-name="M6 International" group-title="Entertainment" tvg-language="fra" tvg-quality="576i",M6 International
+https://allinonereborn2.online/xc/index.php?id=356133
+
 #EXTINF:-1 tvg-id="M6Music.fr" tvg-name="M6 Music" group-title="Music" tvg-language="fra" tvg-quality="576i",M6 Music
 https://test.946985.filegear-sg.me/proxy/803c517b325bfafc
 
@@ -352,6 +358,20 @@ http://185.228.163.146:8000/play/a00g/index.m3u8
 
 #EXTINF:-1 tvg-id="MCMTop.ru" tvg-name="MCM Top" group-title="Music" tvg-language="fra" tvg-quality="576p",MCM Top
 http://46.32.176.50/mcmtop/index.m3u8
+
+#EXTINF:-1 tvg-id="Mezzo.fr" tvg-name="Mezzo" group-title="Music" tvg-language="eng;fra" tvg-quality="576i",Mezzo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://92.180.26.103/stream/62/index.m3u8
+
+#EXTINF:-1 tvg-id="MezzoLive.fr" tvg-name="Mezzo Live" group-title="Music" tvg-language="eng;fra" tvg-quality="576i",Mezzo Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://45.84.187.172:3001/udp/239.10.10.76:5000
+
+#EXTINF:-1 tvg-id="MezzoLive.fr" tvg-name="Mezzo Live" group-title="Music" tvg-language="eng;fra" tvg-quality="576i",Mezzo Live
+https://test.946985.filegear-sg.me/proxy/749755700e4ed9c6
+
+#EXTINF:-1 tvg-id="MGGTV.fr" tvg-name="MGG TV" group-title="Sports" tvg-language="fra" tvg-quality="576i",MGG TV
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mgg_tv/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="MikubaTV.cd" tvg-name="Mikuba TV" group-title="General" tvg-language="fra;swa" tvg-quality="480p",Mikuba TV
 http://51.254.199.122:8080/MIKUBATV/index.m3u8

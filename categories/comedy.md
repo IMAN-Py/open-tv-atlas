@@ -18,13 +18,13 @@ https://iman-py.github.io/open-tv-atlas/categories/comedy.m3u
 
 | Language | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| [English](../playlists/eng/README.md) | 79 | 168 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/comedy.m3u` |
+| [English](../playlists/eng/README.md) | 78 | 167 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/comedy.m3u` |
 | [فارسی · Farsi / Persian](../playlists/fas/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/comedy.m3u` |
 | [Arabic](../playlists/ara/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/comedy.m3u` |
 | [Bulgarian](../playlists/bul/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/comedy.m3u` |
 | [Catalan](../playlists/cat/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/comedy.m3u` |
 | [Danish](../playlists/dan/README.md) | 16 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/comedy.m3u` |
-| [French](../playlists/fra/README.md) | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/comedy.m3u` |
+| [French](../playlists/fra/README.md) | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/comedy.m3u` |
 | [German](../playlists/deu/README.md) | 13 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/comedy.m3u` |
 | [Hindi](../playlists/hin/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/comedy.m3u` |
 | [Hungarian](../playlists/hun/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/comedy.m3u` |

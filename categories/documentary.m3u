@@ -498,6 +498,9 @@ http://dtv.vol.net.ua/History_HD/index.m3u8
 #EXTINF:-1 tvg-id="History2Ukraine.ua" tvg-name="History2 Ukraine" group-title="Documentary" tvg-language="ukr" tvg-quality="360p",History2 Ukraine
 http://dtv.vol.net.ua/H2-HD/index.m3u8
 
+#EXTINF:-1 tvg-id="HorizonsWild.us" tvg-name="Horizons Wild" group-title="Documentary" tvg-language="spa" tvg-quality="1080p",Horizons Wild
+http://190.60.41.52:25000/play/a05m/index.m3u8
+
 #EXTINF:-1 tvg-id="HRT3.hr" tvg-name="HRT 3" group-title="Culture;Documentary" tvg-language="hrv" tvg-quality="720p",HRT 3
 https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/HRT3/default/index.mpd
 

@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="Canal10Emporda.es" tvg-name="Canal 10 Emporda" group-title="General" tvg-language="cat" tvg-quality="360p",Canal 10 Emporda
+https://ventdelnord.tv:8080/escala/directe.m3u8
+
 #EXTINF:-1 tvg-id="Canal3TVBiar.es" tvg-name="Canal 3 TV Biar" group-title="General" tvg-language="cat" tvg-quality="480p",Canal 3 TV Biar
 https://avantstreaming.es/hls/canal3.m3u8
 

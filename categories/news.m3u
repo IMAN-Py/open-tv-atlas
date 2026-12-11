@@ -707,6 +707,9 @@ https://jmc-live.ercdn.net/altaghier/altaghier.m3u8
 #EXTINF:-1 tvg-id="ALWifakNewsTV.lb" tvg-name="ALWifak News TV" group-title="News" tvg-language="ara" tvg-quality="720p",ALWifak News TV
 http://alwifaklive.info:1935/live/myStream/playlist.m3u8
 
+#EXTINF:-1 tvg-id="AlzargaTV.sd" tvg-name="Alzarga TV" group-title="News" tvg-language="ara" tvg-quality="1080p",Alzarga TV
+https://dark-shape-0af9.maburahma21.workers.dev/live/8181.m3u8
+
 #EXTINF:-1 tvg-id="AmericasVoice.us" tvg-name="America's Voice" group-title="News" tvg-language="eng" tvg-quality="720p",America's Voice
 https://content.uplynk.com/channel/26bd482ffe364a1282bc3df28bd3c21f.m3u8
 
@@ -1103,10 +1106,6 @@ https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_persia
 #EXTINF:-1 tvg-id="BBCPersian.uk" tvg-name="BBC Persian" group-title="News" tvg-language="fas" tvg-quality="540p",BBC Persian
 https://vs-hls-pushb-ww.live.cf.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_persian_tv/pc_hd_abr_v2.m3u8
 
-#EXTINF:-1 tvg-id="BDN.es" tvg-name="BDN" group-title="News" tvg-language="cat" tvg-quality="1080p",BDN
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
-https://liveingesta318.cdnmedia.tv/badalonatvlive/smil:live.smil/playlist.m3u8
-
 #EXTINF:-1 tvg-id="BEKNews.us" tvg-name="BEK News" group-title="News" tvg-language="eng" tvg-quality="720p",BEK News
 https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEeast.smil/playlist.m3u8
 
@@ -1355,6 +1354,9 @@ https://op-group1-swiftservehd-1.dens.tv/h/h210/index.m3u8
 
 #EXTINF:-1 tvg-id="BTVNews.kh" tvg-name="BTV News" group-title="News" tvg-language="khm" tvg-quality="720p",BTV News
 https://live-evg2.tv360.metfone.com.kh/livetest/bayontest.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BTVNews.kh" tvg-name="BTV News" group-title="News" tvg-language="khm" tvg-quality="1080p",BTV News
+https://live.krongkhmernews.com.kh/livebayontv/btvhd.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="BTVNews.kh" tvg-name="BTV News" group-title="News" tvg-language="khm" tvg-quality="576i",BTV News
 https://server.dtvhd.com/memfs/cf0911cf-4ccc-47b1-8996-e5d705442b89.m3u8
@@ -2129,6 +2131,9 @@ http://seb.sason.top/sc/dscjxw_fhd.m3u8
 #EXTINF:-1 tvg-id="EBCNews.tw" tvg-name="EBC News" group-title="News" tvg-language="zho" tvg-quality="1080p",EBC News
 http://seb.sason.top/sc/dsxw_fhd.m3u8
 
+#EXTINF:-1 tvg-id="EchoroukNews.dz" tvg-name="Echorouk News" group-title="News" tvg-language="ara" tvg-quality="1080p",Echorouk News
+http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk_news/index.m3u8
+
 #EXTINF:-1 tvg-id="EcotelTV.ec" tvg-name="Ecotel TV" group-title="News" tvg-language="spa" tvg-quality="720p",Ecotel TV
 https://ecoteltv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8
 
@@ -2577,6 +2582,9 @@ http://seb.sason.top/ptv/ftv.php?id=tw
 #EXTINF:-1 tvg-id="FuegoTV.pe" tvg-name="FuegoTV" group-title="News" tvg-language="spa" tvg-quality="1080p",FuegoTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/fuegotv.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="GalaxyTV.ng" tvg-name="Galaxy TV" group-title="News" tvg-language="eng" tvg-quality="1080p",Galaxy TV
+https://www.galaxytvonline.com/hls/flip/master.m3u8
 
 #EXTINF:-1 tvg-id="GBNews.uk" tvg-name="GB News" group-title="News" tvg-language="eng" tvg-quality="720p",GB News
 https://a-cdn.klowdtv.com/live3/gbnews_720p/playlist.m3u8
@@ -4502,6 +4510,12 @@ https://virta2.nopolanews.fi:8443/live/smil:Stream1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="NorteInformativoTV.cr" tvg-name="Norte Informativo TV" group-title="News" tvg-language="spa" tvg-quality="240p",Norte Informativo TV
 https://videohd.live:19360/8076/8076.m3u8
 
+#EXTINF:-1 tvg-id="Nortevision.es" tvg-name="Nortevision" group-title="News" tvg-language="spa" tvg-quality="1080p",Nortevision
+http://amaru.dyndns.org:8870/0.m3u8
+
+#EXTINF:-1 tvg-id="Nortevision.es" tvg-name="Nortevision" group-title="News" tvg-language="spa" tvg-quality="1080p",Nortevision
+http://amaru.dyndns.org:8870/1.m3u8
+
 #EXTINF:-1 tvg-id="NortheastLive.in" tvg-name="Northeast Live" group-title="News" tvg-language="eng;hin" tvg-quality="576p",Northeast Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/674/master.m3u8
@@ -4624,6 +4638,9 @@ https://live77cdn2.antenaplay.ro/live_ObservatorNews/live_ObservatorNews.m3u8
 
 #EXTINF:-1 tvg-id="ObshchestvennoeNezavisimoeTelevidenie.ua" tvg-name="Obshchestvennoe Nezavisimoe Televidenie" group-title="News" tvg-language="rus" tvg-quality="576p",Obshchestvennoe Nezavisimoe Televidenie
 http://85.238.112.40:8810/hls_sec/239.33.75.33-.m3u8
+
+#EXTINF:-1 tvg-id="OcioNewsTV.es" tvg-name="OcioNews TV" group-title="General;News" tvg-language="spa" tvg-quality="1080p",OcioNews TV
+https://stream.ocionews.com/ocionews/index.m3u8
 
 #EXTINF:-1 tvg-id="OlayTurkTV.tr" tvg-name="OlayTurk TV" group-title="News" tvg-language="tur" tvg-quality="720p",OlayTurk TV
 https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8
@@ -6029,6 +6046,9 @@ https://amg01220-amg01220c1-firetv-us-5111.playouts.now.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TheYoungTurks.us" tvg-name="The Young Turks" group-title="News" tvg-language="eng" tvg-quality="720p",The Young Turks
 https://tyt-samsungus.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ThePOINT.gu" tvg-name="ThePOINT" group-title="News" tvg-language="eng" tvg-quality="1080p",ThePOINT
+https://live2.tensila.com/kusg-v-1.choice/hls/master.m3u8
 
 #EXTINF:-1 tvg-id="tickerNews.au" tvg-name="ticker News" group-title="News" tvg-language="eng" tvg-quality="1080p",ticker News
 https://live-hls-7agy.livepush.io/live_abr_cdn/nsitWAl1pTZtwca/emnmZbKZcO8RfwJR/index.m3u8

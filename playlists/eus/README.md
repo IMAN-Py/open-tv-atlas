@@ -15,8 +15,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/eus/all.m3u
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
 | All channels | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/eus/all.m3u` |
-| HD | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/eus/hd.m3u` |
-| SD / unknown | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/eus/sd.m3u` |
+| HD | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/eus/hd.m3u` |
+| SD / unknown | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/eus/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -35,7 +35,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 
 | Channel | Channel ID | Reported quality | Streams |
 | --- | --- | --- | ---: |
-| 28 kanala | 28kanala.es | 576i | 1 |
 | Durangaldeko Telebista | DurangaldekoTelebista.es | 576p | 1 |
 | ETB 1 | ETB1.es | 1080p | 1 |
 | ETB Events 1 | ETBEvents1.es | 1080p | 1 |
@@ -43,3 +42,4 @@ Availability is not verified. Use your browser’s Find command to search this t
 | ETB2 On | ETB2On.es | 1080p | 2 |
 | Goierri Irrati Telebista | GoierriIrratiTelebista.es | 576i | 1 |
 | Urola Telebista | UrolaTelebista.es | 416p | 1 |
+| Xaloa Telebista | XaloaTelebista.es | 1080p | 1 |

@@ -4,7 +4,7 @@
 
 Find free Khmer live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**24 channels · 34 stream entries**
+**24 channels · 36 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/khm/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 34 | `https://iman-py.github.io/open-tv-atlas/playlists/khm/all.m3u` |
-| HD | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/khm/hd.m3u` |
+| All channels | 36 | `https://iman-py.github.io/open-tv-atlas/playlists/khm/all.m3u` |
+| HD | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/khm/hd.m3u` |
 | SD / unknown | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/khm/sd.m3u` |
 
 <a id="categories"></a>
@@ -26,11 +26,11 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Movies | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/khm/movies.m3u` |
-| News | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/khm/news.m3u` |
+| News | 2 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/khm/news.m3u` |
 | Music | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/khm/music.m3u` |
 | Entertainment | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/khm/entertainment.m3u` |
 | Education | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/khm/education.m3u` |
-| General | 5 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/khm/general.m3u` |
+| General | 5 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/khm/general.m3u` |
 | Outdoor | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/khm/outdoor.m3u` |
 | Religious | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/khm/religious.m3u` |
 
@@ -42,8 +42,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | --- | --- | --- | ---: |
 | Apsara TV11 | ApsaraTV11.kh | 720p | 1 |
 | ARDB TV | ARDBTV.kh | 1080p | 1 |
-| Bayon TV | BayonTV.kh | 576i, 720p | 2 |
-| BTV News | BTVNews.kh | 576i, 720p | 2 |
+| Bayon TV | BayonTV.kh | 1080p, 576i, 720p | 3 |
+| BTV News | BTVNews.kh | 1080p, 576i, 720p | 3 |
 | CTN | CTN.kh | 576i, 576p | 2 |
 | CTV 9 | CTV9.kh | 1080p, 576i | 2 |
 | CTV8 HD | CTV8HD.kh | 576i | 2 |

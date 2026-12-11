@@ -436,6 +436,9 @@ https://stream.addresses-sat.com/Alwesam/index.m3u8
 #EXTINF:-1 tvg-id="ALWifakNewsTV.lb" tvg-name="ALWifak News TV" group-title="News" tvg-language="ara" tvg-quality="720p",ALWifak News TV
 http://alwifaklive.info:1935/live/myStream/playlist.m3u8
 
+#EXTINF:-1 tvg-id="AlzargaTV.sd" tvg-name="Alzarga TV" group-title="News" tvg-language="ara" tvg-quality="1080p",Alzarga TV
+https://dark-shape-0af9.maburahma21.workers.dev/live/8181.m3u8
+
 #EXTINF:-1 tvg-id="AmmanTV.jo" tvg-name="Amman TV" group-title="General" tvg-language="ara" tvg-quality="720p",Amman TV
 https://ammantv-live.ercdn.net/ammantvhd/ammantvhd.m3u8
 
@@ -598,6 +601,9 @@ http://185.9.2.18/chid_139/index.m3u8
 
 #EXTINF:-1 tvg-id="DW.de" tvg-name="DW" group-title="News" tvg-language="ara" tvg-quality="1080p",DW
 https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8
+
+#EXTINF:-1 tvg-id="EchoroukNews.dz" tvg-name="Echorouk News" group-title="News" tvg-language="ara" tvg-quality="1080p",Echorouk News
+http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk_news/index.m3u8
 
 #EXTINF:-1 tvg-id="EchoroukTV.dz" tvg-name="Echorouk TV" group-title="General" tvg-language="ara;fra" tvg-quality="1080p",Echorouk TV
 http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8

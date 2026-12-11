@@ -138,6 +138,9 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-fm/3f36f7db6086acf058dc51
 #EXTINF:-1 tvg-id="MCN6MusicChannel.us" tvg-name="MCN6 Music Channel" group-title="Animation;Kids;Music" tvg-language="eng" tvg-quality="1080p",MCN6 Music Channel
 https://d18fcxaqfnwjhj.cloudfront.net/CDN_Ingest/MCN6_MUSIC.smil/Playlist.m3u8
 
+#EXTINF:-1 tvg-id="MemoriasTVClassic.co" tvg-name="Memorias TV Classic" group-title="Music" tvg-language="eng;spa" tvg-quality="1080p",Memorias TV Classic
+http://190.60.41.52:25000/play/a050/index.m3u8
+
 #EXTINF:-1 tvg-id="MovieMusicbyStingray.ca" tvg-name="Movie Music by Stingray" group-title="Music" tvg-language="eng" tvg-quality="1080p",Movie Music by Stingray
 https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8
 

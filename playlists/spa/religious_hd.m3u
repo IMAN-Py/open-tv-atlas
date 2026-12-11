@@ -482,6 +482,9 @@ https://s.emisoras.tv:8081/tve/index.m3u8
 #EXTINF:-1 tvg-id="TVGetsemani.sv" tvg-name="TV Getsemani" group-title="Religious" tvg-language="spa" tvg-quality="720p",TV Getsemani
 https://serversv.com:8080/hls/tvgetsemani.m3u8
 
+#EXTINF:-1 tvg-id="TVIpiales.co" tvg-name="TV Ipiales" group-title="Religious" tvg-language="spa" tvg-quality="720p",TV Ipiales
+https://server.asilivehd.com/live/tvipiale.m3u8
+
 #EXTINF:-1 tvg-id="TVLeondeJuda.sv" tvg-name="TV Leon de Juda" group-title="Religious" tvg-language="spa" tvg-quality="720p",TV Leon de Juda
 https://6110f70ea8d0e.streamlock.net/1838/1838/playlist.m3u8
 
@@ -496,6 +499,9 @@ https://cdn.mycloudstream.io/hls/live/broadcast/uwcedjt2/index.m3u8
 
 #EXTINF:-1 tvg-id="TVCa.sv" tvg-name="TVCa" group-title="Religious" tvg-language="spa" tvg-quality="720p",TVCa
 https://live20.bozztv.com/akamaissh101/ssh101/tvcaelsalvador/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVOJesus.es" tvg-name="TVO Jesus" group-title="Religious" tvg-language="spa" tvg-quality="720p",TVO Jesus
+https://cloud.tvomix.com/TVOJESUS/index.m3u8
 
 #EXTINF:-1 tvg-id="UncionTV.hn" tvg-name="Uncion TV" group-title="Religious" tvg-language="spa" tvg-quality="1080p",Uncion TV
 #EXTVLCOPT:http-referrer=https://multicablemas.com/

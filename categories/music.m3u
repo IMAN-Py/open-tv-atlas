@@ -431,9 +431,6 @@ https://canal.mediaserver.com.co/live/buenisimatv.m3u8
 #EXTINF:-1 tvg-id="BusuiocTV.md" tvg-name="Busuioc TV" group-title="Music" tvg-language="ron" tvg-quality="1080p",Busuioc TV
 https://live.busuioctv.md/hls/busuioctv/index.m3u8
 
-#EXTINF:-1 tvg-id="CadenaElite.es" tvg-name="Cadena Elite" group-title="Music" tvg-language="spa" tvg-quality="720p",Cadena Elite
-https://cloudvideo.servers10.com:8081/8004/index.m3u8
-
 #EXTINF:-1 tvg-id="CaliforniaMusicChannel.us" tvg-name="California Music Channel" group-title="Music" tvg-language="eng" tvg-quality="1080p",California Music Channel
 https://cmc-cmctv-cineverse.amagi.tv/playlist.m3u8
 
@@ -664,11 +661,11 @@ https://rpn.bozztv.com/ebstv/ebsmusika/index.m3u8
 #EXTINF:-1 tvg-id="EcuaStereoRadioTV.ec" tvg-name="Ecua Stereo Radio TV" group-title="Music" tvg-language="spa" tvg-quality="720p",Ecua Stereo Radio TV
 https://video.misistemareseller.com:3027/live/ecuastereotvlive.m3u8
 
-#EXTINF:-1 tvg-id="EcuaMundoRadioTV.ec" tvg-name="EcuaMundo Radio TV" group-title="Music" tvg-language="spa" tvg-quality="720p",EcuaMundo Radio TV
-https://pacific.direcnode.com:3353/live/ecuamundotvlive.m3u8
-
 #EXTINF:-1 tvg-id="ElRadio9090FM.eg" tvg-name="El Radio 9090 FM" group-title="Music" tvg-language="ara" tvg-quality="480p",El Radio 9090 FM
 https://9090video.mobtada.com/hls/stream.m3u8
+
+#EXTINF:-1 tvg-id="ElSolNetworkTV.ec" tvg-name="El Sol Network TV" group-title="Music" tvg-language="spa" tvg-quality="480i",El Sol Network TV
+https://streamtv.wnetwork.app/elsolnetworktv.m3u8
 
 #EXTINF:-1 tvg-id="EllinikosFM.gr" tvg-name="Ellinikos FM" group-title="Music" tvg-language="ell" tvg-quality="720p",Ellinikos FM
 https://rtmp.win:3603/live/ellinikosfmlive.m3u8
@@ -770,9 +767,6 @@ https://stream.farra.com.py/live/farra_low.m3u8
 #EXTINF:-1 tvg-id="FavoritTV2.ro" tvg-name="Favorit TV2" group-title="Music" tvg-language="ron" tvg-quality="1080i",Favorit TV2
 http://91.235.165.117:8002/play/a00o/index.m3u8
 
-#EXTINF:-1 tvg-id="FiestaTV.co" tvg-name="Fiesta TV" group-title="Music" tvg-language="spa" tvg-quality="576i",Fiesta TV
-https://panelvideo1.intermediahost.co:3286/live/ruzfpkqklive.m3u8
-
 #EXTINF:-1 tvg-id="FinestTV.de" tvg-name="Finest TV" group-title="Music" tvg-language="deu;tur" tvg-quality="288p",Finest TV
 https://media.finest.tv/hls/live.m3u8
 
@@ -799,9 +793,6 @@ https://live20.bozztv.com/akamaissh101/ssh101/fsradiotv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="FMITALIA.it" tvg-name="FM ITALIA" group-title="Music" tvg-language="ita" tvg-quality="1080p",FM ITALIA
 https://stream2.xdevel.com/video0s975817-1183/stream/playlist.m3u8
-
-#EXTINF:-1 tvg-id="FMMundo.ec" tvg-name="FM Mundo" group-title="Music" tvg-language="spa" tvg-quality="1080p",FM Mundo
-https://video2.makrodigital.com/fmmundo/fmmundo/playlist.m3u8
 
 #EXTINF:-1 tvg-id="FMPlusTV.cl" tvg-name="FM Plus TV" group-title="Music" tvg-language="spa" tvg-quality="720p",FM Plus TV
 https://v2.tustreaming.cl/fmplus/index.m3u8
@@ -1119,15 +1110,6 @@ https://eu1.servers10.com:8081/8004/index.m3u8
 #EXTINF:-1 tvg-id="LaGranjaTV.cl" tvg-name="La Granja TV" group-title="Music" tvg-language="spa" tvg-quality="1080p",La Granja TV
 https://oracle.streaminghd.cl/8126/8126/playlist.m3u8
 
-#EXTINF:-1 tvg-id="LaHermandadSalsera.co" tvg-name="La Hermandad Salsera" group-title="Music" tvg-language="spa" tvg-quality="1080p",La Hermandad Salsera
-https://streamlov.alsolnet.com/hermandadsalsera/live/playlist.m3u8
-
-#EXTINF:-1 tvg-id="LaKalle.co" tvg-name="La Kalle" group-title="Music" tvg-language="spa" tvg-quality="1080p",La Kalle
-http://200.122.223.13:55000/play/la-kalle-tdt/index.m3u8
-
-#EXTINF:-1 tvg-id="LaKalle.co" tvg-name="La Kalle" group-title="Music" tvg-language="spa" tvg-quality="720p",La Kalle
-https://mdstrm.com/live-stream-playlist/58d191f07290fbb058025843.m3u8
-
 #EXTINF:-1 tvg-id="LaMoradaRadioTV.co" tvg-name="La Morada Radio TV" group-title="Music" tvg-language="spa" tvg-quality="720p",La Morada Radio TV
 https://movil.ejeserver.com/live/lamoradatv.m3u8
 
@@ -1309,6 +1291,15 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/melody/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="MelodyFM.jo" tvg-name="Melody FM" group-title="Music" tvg-language="ara" tvg-quality="720p",Melody FM
 https://cdn3.wowza.com/1/OVRrOWxXUEswS2Yv/eGVxSWZy/hls/live/playlist.m3u8
 
+#EXTINF:-1 tvg-id="MemoriasdelCorazon.co" tvg-name="Memorias del Corazon" group-title="Music" tvg-language="spa" tvg-quality="1080p",Memorias del Corazon
+http://190.60.41.52:25000/play/a051/index.m3u8
+
+#EXTINF:-1 tvg-id="MemoriasTVClassic.co" tvg-name="Memorias TV Classic" group-title="Music" tvg-language="eng;spa" tvg-quality="1080p",Memorias TV Classic
+http://190.60.41.52:25000/play/a050/index.m3u8
+
+#EXTINF:-1 tvg-id="MemoriasTVTropical.co" tvg-name="Memorias TV Tropical" group-title="Music" tvg-language="spa" tvg-quality="1080p",Memorias TV Tropical
+http://190.60.41.52:25000/play/a055/index.m3u8
+
 #EXTINF:-1 tvg-id="MessatidaTV.gr" tvg-name="Messatida TV" group-title="Music" tvg-language="ell" tvg-quality="720p",Messatida TV
 https://rtmp.streams.ovh:8081/mtv/index.m3u8
 
@@ -1321,15 +1312,15 @@ https://eu1.servers10.com:8081/8214/index.m3u8
 #EXTINF:-1 tvg-id="MetropolitanadelCuzco.pe" tvg-name="Metropolitana del Cuzco" group-title="Music" tvg-language="spa" tvg-quality="480i",Metropolitana del Cuzco
 https://video1.earthcam.com/myearthcam/075ff02f78c35af55564cf3af3b3f750.flv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Mezzo.fr" tvg-name="Mezzo" group-title="Music" tvg-language="eng" tvg-quality="576i",Mezzo
+#EXTINF:-1 tvg-id="Mezzo.fr" tvg-name="Mezzo" group-title="Music" tvg-language="eng;fra" tvg-quality="576i",Mezzo
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://92.180.26.103/stream/62/index.m3u8
 
-#EXTINF:-1 tvg-id="MezzoLive.fr" tvg-name="Mezzo Live" group-title="Music" tvg-language="eng" tvg-quality="576i",Mezzo Live
+#EXTINF:-1 tvg-id="MezzoLive.fr" tvg-name="Mezzo Live" group-title="Music" tvg-language="eng;fra" tvg-quality="576i",Mezzo Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://45.84.187.172:3001/udp/239.10.10.76:5000
 
-#EXTINF:-1 tvg-id="MezzoLive.fr" tvg-name="Mezzo Live" group-title="Music" tvg-language="eng" tvg-quality="576i",Mezzo Live
+#EXTINF:-1 tvg-id="MezzoLive.fr" tvg-name="Mezzo Live" group-title="Music" tvg-language="eng;fra" tvg-quality="576i",Mezzo Live
 https://test.946985.filegear-sg.me/proxy/749755700e4ed9c6
 
 #EXTINF:-1 tvg-id="mfm.lb" tvg-name="mfm" group-title="Music" tvg-language="ara" tvg-quality="1080p",mfm
@@ -1953,8 +1944,8 @@ https://shd-amg-fast.edgenextcdn.net/tx004/playlist.m3u8
 #EXTINF:-1 tvg-id="Radio21TV.de" tvg-name="Radio 21 TV" group-title="Music" tvg-language="deu" tvg-quality="720p",Radio 21 TV
 https://live.creacast.com/radio21/smil:radio21.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="RadioBonita1067.ec" tvg-name="Radio Bonita 106.7" group-title="Music" tvg-language="spa" tvg-quality="720p",Radio Bonita 106.7
-https://cloudvideo.servers10.com:8081/8154/index.m3u8
+#EXTINF:-1 tvg-id="RadioAlegria985FM.ec" tvg-name="Radio Alegria 98.5 FM" group-title="Music" tvg-language="spa" tvg-quality="480i",Radio Alegria 98.5 FM
+https://video.compuwebecuador.com:3844/stream/play.m3u8
 
 #EXTINF:-1 tvg-id="RadioBrunoTV.it" tvg-name="Radio Bruno TV" group-title="Music" tvg-language="ita" tvg-quality="720p",Radio Bruno TV
 http://stream7.xdevel.com/video0s975758-1051/stream/playlist.m3u8
@@ -2002,9 +1993,6 @@ https://stmv5.voxtvhd.com.br/edelweisstv/edelweisstv/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioEdelweiss.cl" tvg-name="Radio Edelweiss" group-title="Music" tvg-language="spa" tvg-quality="720p",Radio Edelweiss
 https://vmix.dyndns.biz/Edelweiss/index.m3u8
 
-#EXTINF:-1 tvg-id="RadioFantastica989FM.ec" tvg-name="Radio Fantastica 98.9 FM" group-title="Music" tvg-language="spa" tvg-quality="1080p",Radio Fantastica 98.9 FM
-http://190.107.232.9:8082/livestream/stream.m3u8
-
 #EXTINF:-1 tvg-id="RadioFxNet.ro" tvg-name="Radio Fx Net" group-title="Music" tvg-language="eng;ron" tvg-quality="720p",Radio Fx Net
 https://streamlov.alsolnet.com/radiofxnet/live/playlist.m3u8
 
@@ -2031,9 +2019,6 @@ https://videoserver.tmcreativos.com:19360/radiomaster/radiomaster.m3u8
 
 #EXTINF:-1 tvg-id="RadioMoldovaMuzical.md" tvg-name="Radio Moldova Muzical" group-title="Music" tvg-language="ron" tvg-quality="576i",Radio Moldova Muzical
 https://radiolive.trm.md:8001/hls_rmm/muzical.m3u8
-
-#EXTINF:-1 tvg-id="RadioMonumentalTV.ec" tvg-name="Radio Monumental TV" group-title="Music" tvg-language="spa" tvg-quality="720p",Radio Monumental TV
-https://cloud37.ecuatel.com/monumentaltv/live/manifest.m3u8
 
 #EXTINF:-1 tvg-id="RadioOndaDigital.pe" tvg-name="Radio Onda Digital" group-title="Music" tvg-language="spa" tvg-quality="1080p",Radio Onda Digital
 https://live.ondadigitaltv.com/RADIOODTV/index.m3u8
@@ -2136,6 +2121,9 @@ https://streamcdnb1-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tu
 
 #EXTINF:-1 tvg-id="RadiolaTV.co" tvg-name="Radiola TV" group-title="Music" tvg-language="spa" tvg-quality="1080p",Radiola TV
 http://158.172.217.18:8000/play/a01k/index.m3u8
+
+#EXTINF:-1 tvg-id="Radionica.co" tvg-name="Radionica" group-title="Music" tvg-language="spa" tvg-quality="720p",Radionica
+https://streaming.rtvc.gov.co/TV_Radionica_live/live-750/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RadioNLTV.nl" tvg-name="RadioNL TV" group-title="Music" tvg-language="nld" tvg-quality="1080p",RadioNL TV
 https://stream.radionl.tv/radionltv/radionltv/playlist.m3u8
@@ -2677,6 +2665,9 @@ https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=9999252
 
 #EXTINF:-1 tvg-id="TikTokRadioBrasil.br" tvg-name="TikTok Radio Brasil" group-title="Music" tvg-language="por" tvg-quality="720p",TikTok Radio Brasil
 https://jmp2.uk/plu-63dac32bda711800088a2ba3.m3u8
+
+#EXTINF:-1 tvg-id="TitoTV.es" tvg-name="Tito TV" group-title="Music" tvg-language="spa" tvg-quality="720p",Tito TV
+https://cloud.tvomix.com/TITOTV/index.m3u8
 
 #EXTINF:-1 tvg-id="TjilTV.na" tvg-name="Tjil TV" group-title="Music" tvg-language="afr;eng" tvg-quality="720p",Tjil TV
 https://hls-1zdhtxpm-livepush.akamaized.net/live_cdn/nsM12Xw0C1xXdJ/em0Wx71z-ec6EWJb/rewind-3600.m3u8

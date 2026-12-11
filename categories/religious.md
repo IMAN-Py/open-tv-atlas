@@ -4,7 +4,7 @@
 
 Browse live religious channels from the iptv-org collection. Use the worldwide M3U playlist or choose a language below. English appears first, followed by Farsi, then the other available languages.
 
-**790 channels · 1108 stream entries**
+**792 channels · 1108 stream entries**
 
 ## All languages
 
@@ -19,7 +19,7 @@ https://iman-py.github.io/open-tv-atlas/categories/religious.m3u
 | Language | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | [English](../playlists/eng/README.md) | 220 | 280 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/religious.m3u` |
-| [فارسی · Farsi / Persian](../playlists/fas/README.md) | 21 | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/religious.m3u` |
+| [فارسی · Farsi / Persian](../playlists/fas/README.md) | 20 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/religious.m3u` |
 | [Afrikaans](../playlists/afr/README.md) | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/afr/religious.m3u` |
 | [Albanian](../playlists/sqi/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/sqi/religious.m3u` |
 | [Amharic](../playlists/amh/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/amh/religious.m3u` |
@@ -76,7 +76,7 @@ https://iman-py.github.io/open-tv-atlas/categories/religious.m3u
 | [Slovak](../playlists/slk/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/slk/religious.m3u` |
 | [Slovenian](../playlists/slv/README.md) | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/slv/religious.m3u` |
 | [Somali](../playlists/som/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/som/religious.m3u` |
-| [Spanish](../playlists/spa/README.md) | 192 | 235 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/religious.m3u` |
+| [Spanish](../playlists/spa/README.md) | 195 | 237 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/religious.m3u` |
 | [Standard Arabic](../playlists/arb/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/arb/religious.m3u` |
 | [Swahili](../playlists/swa/README.md) | 9 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/swa/religious.m3u` |
 | [Swedish](../playlists/swe/README.md) | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/religious.m3u` |

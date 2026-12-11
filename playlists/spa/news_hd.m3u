@@ -320,6 +320,12 @@ https://live.nowtelly.com/now_spanish/live/playlist.m3u8
 #EXTINF:-1 tvg-id="NewsmaxSpanish.us" tvg-name="Newsmax Spanish" group-title="News" tvg-language="spa" tvg-quality="1080p",Newsmax Spanish
 https://n1ottesorkatv.akamaized.net/hls/live/2113795/Live_1/index.m3u8
 
+#EXTINF:-1 tvg-id="Nortevision.es" tvg-name="Nortevision" group-title="News" tvg-language="spa" tvg-quality="1080p",Nortevision
+http://amaru.dyndns.org:8870/0.m3u8
+
+#EXTINF:-1 tvg-id="Nortevision.es" tvg-name="Nortevision" group-title="News" tvg-language="spa" tvg-quality="1080p",Nortevision
+http://amaru.dyndns.org:8870/1.m3u8
+
 #EXTINF:-1 tvg-id="Noticias16.do" tvg-name="Noticias 16" group-title="News" tvg-language="spa" tvg-quality="720p",Noticias 16
 https://edge.essastream.com/noticias16/playlist.m3u8
 
@@ -344,6 +350,9 @@ http://181.78.12.119:16123/play/ch80/index.m3u8
 
 #EXTINF:-1 tvg-id="NTN24.co" tvg-name="NTN24" group-title="News" tvg-language="spa" tvg-quality="1080p",NTN24
 https://stream1.bitred.cl/ntn24/index.m3u8
+
+#EXTINF:-1 tvg-id="OcioNewsTV.es" tvg-name="OcioNews TV" group-title="General;News" tvg-language="spa" tvg-quality="1080p",OcioNews TV
+https://stream.ocionews.com/ocionews/index.m3u8
 
 #EXTINF:-1 tvg-id="OndaValenciaTV.es" tvg-name="Onda Valencia TV" group-title="Music;News" tvg-language="spa" tvg-quality="720p",Onda Valencia TV
 https://cloudvideo.servers10.com:8081/8116/index.m3u8

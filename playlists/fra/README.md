@@ -4,7 +4,7 @@
 
 Find free French live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**467 channels · 619 stream entries**
+**471 channels · 625 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 619 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u` |
+| All channels | 625 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u` |
 | HD | 424 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/hd.m3u` |
-| SD / unknown | 195 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sd.m3u` |
+| SD / unknown | 201 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,18 +25,18 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 13 | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sports.m3u` |
+| Sports | 14 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sports.m3u` |
 | Movies | 25 | 29 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/movies.m3u` |
 | News | 56 | 86 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/news.m3u` |
-| Music | 43 | 63 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/music.m3u` |
+| Music | 45 | 66 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/music.m3u` |
 | Kids | 24 | 28 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/kids.m3u` |
 | Documentary | 11 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/documentary.m3u` |
 | Series | 24 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/series.m3u` |
-| Entertainment | 38 | 48 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/entertainment.m3u` |
-| Animation | 8 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/animation.m3u` |
+| Entertainment | 39 | 49 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/entertainment.m3u` |
+| Animation | 9 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/animation.m3u` |
 | Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/auto.m3u` |
 | Business | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/business.m3u` |
-| Comedy | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/comedy.m3u` |
+| Comedy | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/comedy.m3u` |
 | Cooking | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/cooking.m3u` |
 | Culture | 16 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/culture.m3u` |
 | Education | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/education.m3u` |
@@ -247,7 +247,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | HMI PROMZ NEWS | HMIPROMZNEWS.us | 720p | 1 |
 | i24NEWS French | i24NEWSFrench.il | 1080p | 1 |
 | IBM Soul TV | IBMSoulTV.gn | 1080p | 1 |
-| Ici Radio-Canada Tele | IciRadioCanadaTele.ca | 1080p, 480i | 12 |
+| Ici Radio-Canada Tele | IciRadioCanadaTele.ca | 1080p, 480i | 13 |
 | Ici RDI | IciRDI.ca | 720p | 1 |
 | ICONE TV | ICONETV.bj | 1080p, 576i | 2 |
 | Identite Tele Caraibes | IdentiteTeleCaraibes.mq | 548p | 1 |
@@ -272,7 +272,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Kozoom TV | KozoomTV.fr | 1080p | 1 |
 | KTO | KTO.fr | 404p | 1 |
 | L&#x27;Equipe | LEquipe.fr | 1080p | 2 |
-| La Une | LaUne.be | 1080p | 1 |
 | Laura Dave Media TV | LauraDaveMediaTV.cm | 720p | 1 |
 | LBFD RTV | LBFDRTV.cd | 1080p | 1 |
 | LCI | LCI.fr | 1080p | 2 |
@@ -294,6 +293,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Louis La Brocante | LouisLaBrocante.us | 576i | 1 |
 | Luxe TV | LuxeTV.lu | 1080p | 1 |
 | M6 | M6.fr | 1080p | 2 |
+| M6 International | M6International.fr | 576i | 1 |
 | M6 Music | M6Music.fr | 1080p, 576i | 2 |
 | Madras FM TV | MadrasFMTV.gp | 1080p | 1 |
 | Mana Eglise Online | ManaEgliseOnline.pt | 1080p | 1 |
@@ -307,6 +307,9 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Medi1TV Afrique | Medi1TVAfrique.ma | 1080p | 2 |
 | Medi1TV Maghreb | Medi1TVMaghreb.ma | 1080p | 2 |
 | Melody | Melody.fr | 720p | 1 |
+| Mezzo | Mezzo.fr | 576i | 1 |
+| Mezzo Live | MezzoLive.fr | 576i | 2 |
+| MGG TV | MGGTV.fr | 576i | 1 |
 | Mikuba TV | MikubaTV.cd | 480p | 1 |
 | Miracle TV+ | MiracleTVPlus.ci | 720p | 1 |
 | Monaco Info | MonacoInfo.mc | 1080p | 1 |
@@ -399,7 +402,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | RTH-TV2 Gospel | RTHTV2Gospel.us | 720p | 1 |
 | RTI 1 | RTI1.ci | 1080p, 720p | 2 |
 | RTL Zwee | RTLZwee.lu | 1080p | 1 |
-| RTL-TVI | RTLTVI.be | 1080p | 1 |
 | RTL9 | RTL9.lu | 720p | 1 |
 | RTNB Divertissement | RTNBDivertissement.bi | 576i | 1 |
 | RTNB TV | RTNBTV.bi | 576i | 1 |
@@ -414,6 +416,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Savane TV | SavaneTV.bf | 576i | 1 |
 | Savoir media | Savoirmedia.ca | 360p | 1 |
 | Science &amp; Vie TV | ScienceVieTV.fr | 720p | 1 |
+| SciFi | SciFi.fr | 1080p | 1 |
 | ScreamIN | ScreamIN.fr | 1080p | 1 |
 | Seneweb TV | SenewebTV.sn | 576i | 1 |
 | SenJeunes TV | SenJeunesTV.sn | 480p | 1 |
@@ -426,6 +429,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Sony One Hits Comedie | SonyOneHitsComedie.fr | 1080p | 2 |
 | Sophia TV Francais | SophiaTVFrancais.de | 720p | 1 |
 | SOS Docteur TV | SOSDocteurTV.tg | 480p | 1 |
+| South Park En Francais | SouthParkEnFrancais.us | 720p | 1 |
 | Speedline TV | SpeedlineTV.bj | 576i | 1 |
 | Stingray Classica | StingrayClassica.ca | 1080p, 480i | 2 |
 | StoryChannel TV | StoryChannelTV.ma | 720p | 1 |

@@ -1120,9 +1120,6 @@ https://video.ejeserver.com/live/mcitelevision.m3u8
 #EXTINF:-1 tvg-id="MCN6MainChannel.us" tvg-name="MCN6 Main Channel" group-title="Entertainment;General" tvg-language="eng" tvg-quality="1080p",MCN6 Main Channel
 https://d18fcxaqfnwjhj.cloudfront.net/CDN_Ingest/MCN6_MAIN.smil/Playlist.m3u8
 
-#EXTINF:-1 tvg-id="MegaTV.us" tvg-name="Mega TV" group-title="General" tvg-language="eng" tvg-quality="1080p",Mega TV
-https://mdstrm.com/live-stream-playlist/67ed74e8af482ba71d47fd7b.m3u8
-
 #EXTINF:-1 tvg-id="MERUTV.ke" tvg-name="MERU TV" group-title="General" tvg-language="eng" tvg-quality="720p",MERU TV
 https://goliveafrica.media:9998/live/628e5c1991061/index.m3u8
 
@@ -1504,10 +1501,6 @@ https://turnerlive.warnermediacdn.com/hls/live/2023172/tbseast/slate/VIDEO_0_356
 #EXTINF:-1 tvg-id="TBS.us" tvg-name="TBS" group-title="General" tvg-language="eng;por;spa" tvg-quality="720p",TBS
 https://turnerlive.warnermediacdn.com/hls/live/2023174/tbswest/slate/VIDEO_0_3564000.m3u8
 
-#EXTINF:-1 tvg-id="Tele7.es" tvg-name="Tele 7" group-title="General" tvg-language="eng" tvg-quality="720p",Tele 7
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
-https://ingest2-video.streaming-pro.com/tele7_ABR/stream/playlist.m3u8
-
 #EXTINF:-1 tvg-id="TeleHaiti.ht" tvg-name="Tele Haiti" group-title="General" tvg-language="eng;fra;hat" tvg-quality="1088p",Tele Haiti
 http://66.175.238.147:1935/live/myStream/playlist.m3u8
 
@@ -1615,6 +1608,15 @@ https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/playlist.m3u8?id=2
 
 #EXTINF:-1 tvg-id="TV3.ws" tvg-name="TV3" group-title="General" tvg-language="eng;smo" tvg-quality="720p",TV3
 https://customer-ezarl905qqr949qs.cloudflarestream.com/856e914abd09e036ce9ce4fa649278b2/manifest/video.m3u8
+
+#EXTINF:-1 tvg-id="TVEInternacionalEurope.es" tvg-name="TVE Internacional Europe" group-title="General;Public" tvg-language="eng;spa" tvg-quality="576p",TVE Internacional Europe
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tve/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVEInternacionalEurope.es" tvg-name="TVE Internacional Europe" group-title="General;Public" tvg-language="eng;spa" tvg-quality="1080p",TVE Internacional Europe
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_eu_main_1080.m3u8
+
+#EXTINF:-1 tvg-id="TVEInternacionalEurope.es" tvg-name="TVE Internacional Europe" group-title="General;Public" tvg-language="eng;spa" tvg-quality="576p",TVE Internacional Europe
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_eu_main_576.m3u8
 
 #EXTINF:-1 tvg-id="TVJ.jm" tvg-name="TVJ" group-title="General" tvg-language="eng" tvg-quality="720p",TVJ
 https://vod2live.univtec.com/manifest/a99a1804-dc83-411f-8c1c-b62f08cdfa59.m3u8

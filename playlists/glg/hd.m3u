@@ -5,6 +5,9 @@ https://crtvg-europa.flumotion.cloud/playlist.m3u8
 #EXTINF:-1 tvg-id="Telemino.es" tvg-name="Telemino" group-title="General" tvg-language="glg;spa" tvg-quality="1080p",Telemino
 https://laregionlive.flumotion.cloud/laregionlive/smil:channel1.smil/playlist.m3u8
 
+#EXTINF:-1 tvg-id="TVGInfantil.es" tvg-name="TVG Infantil" group-title="Kids" tvg-language="glg" tvg-quality="1080p",TVG Infantil
+https://crtvg-infantil-schlive.flumotion.cloud/crtvglive/smil:channel5PRG.smil/playlist.m3u8
+
 #EXTINF:-1 tvg-id="TVG2.es" tvg-name="TVG2" group-title="General" tvg-language="glg" tvg-quality="720p",TVG2
 https://crtvg-tvg2.flumotion.cloud/playlist.m3u8
 

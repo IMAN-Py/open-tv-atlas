@@ -38,6 +38,9 @@ https://livestream.palitra.ge/hls/palitratv/index.m3u8
 #EXTINF:-1 tvg-id="RioniTV.ge" tvg-name="Rioni TV" group-title="Uncategorized" tvg-language="kat" tvg-quality="720p",Rioni TV
 https://video.rionitv.com/hls/live/rioni.m3u8
 
+#EXTINF:-1 tvg-id="RioniTV2.ge" tvg-name="Rioni TV 2" group-title="Uncategorized" tvg-language="kat" tvg-quality="1080p",Rioni TV 2
+https://video.rionitv.com/hls/live2/rioni2.m3u8
+
 #EXTINF:-1 tvg-id="Rustavi2.ge" tvg-name="Rustavi 2" group-title="Uncategorized" tvg-language="kat" tvg-quality="576i",Rustavi 2
 http://nue01-edge01.itdc.ge/rustavi2hqnew/mpegts
 

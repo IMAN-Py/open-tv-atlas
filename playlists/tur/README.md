@@ -4,7 +4,7 @@
 
 Find free Turkish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**189 channels · 239 stream entries**
+**189 channels · 240 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 239 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u` |
-| HD | 208 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/hd.m3u` |
+| All channels | 240 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u` |
+| HD | 209 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/hd.m3u` |
 | SD / unknown | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/sd.m3u` |
 
 <a id="categories"></a>
@@ -38,7 +38,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Business | 2 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/business.m3u` |
 | Culture | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/culture.m3u` |
 | Education | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/education.m3u` |
-| General | 55 | 65 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/general.m3u` |
+| General | 55 | 66 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/general.m3u` |
 | Lifestyle | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/lifestyle.m3u` |
 | Outdoor | 3 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/outdoor.m3u` |
 | Relax | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/relax.m3u` |
@@ -173,7 +173,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Number 1 Dance | Number1Dance.tr | 720p | 1 |
 | Number 1 TV | Number1TV.tr | 720p | 2 |
 | OlayTurk TV | OlayTurkTV.tr | 720p | 1 |
-| On4 TV | On4TV.tr | 1080p | 1 |
+| On4 TV | On4TV.tr | 1080p | 2 |
 | Pati TV | PatiTV.tr | 1080p | 1 |
 | Persiana Turkiye | PersianaTurkiye.fr | 576i | 1 |
 | Power Dance | PowerDance.tr | 1080p | 1 |

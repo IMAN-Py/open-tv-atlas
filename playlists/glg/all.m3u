@@ -14,6 +14,9 @@ https://laregionlive.flumotion.cloud/laregionlive/smil:channel1.smil/playlist.m3
 #EXTINF:-1 tvg-id="TVGCativos.es" tvg-name="TVG Cativos" group-title="Kids" tvg-language="glg" tvg-quality="576i",TVG Cativos
 https://crtvg-xabarinr2-schlive.flumotion.cloud/crtvglive/smil:channel7PRG.smil/playlist.m3u8
 
+#EXTINF:-1 tvg-id="TVGInfantil.es" tvg-name="TVG Infantil" group-title="Kids" tvg-language="glg" tvg-quality="1080p",TVG Infantil
+https://crtvg-infantil-schlive.flumotion.cloud/crtvglive/smil:channel5PRG.smil/playlist.m3u8
+
 #EXTINF:-1 tvg-id="TVGMiraRadioGalega.es" tvg-name="TVG Mira Radio Galega" group-title="General" tvg-language="glg" tvg-quality="576i",TVG Mira Radio Galega
 https://crtvg-mirarg-schlive.flumotion.cloud/crtvglive/smil:channel1PRG.smil/playlist.m3u8
 

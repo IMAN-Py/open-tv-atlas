@@ -648,6 +648,9 @@ https://5fe2654d6127d.streamlock.net/uaa2/videouaa2/playlist.m3u8
 #EXTINF:-1 tvg-id="UACJTV.mx" tvg-name="UACJ-TV" group-title="Education" tvg-language="spa" tvg-quality="480i",UACJ-TV
 https://5ca3e84a76d30.streamlock.net/uacj/videouacj/playlist.m3u8
 
+#EXTINF:-1 tvg-id="UCSGTV.ec" tvg-name="UCSG TV" group-title="Education" tvg-language="spa" tvg-quality="1080p",UCSG TV
+https://webcato.laouy.win/canal/index.m3u8
+
 #EXTINF:-1 tvg-id="UCTV.us" tvg-name="UCTV" group-title="Education" tvg-language="eng" tvg-quality="720p",UCTV
 https://59e8e1c60a2b2.streamlock.net/509/509.stream/playlist.m3u8
 
@@ -694,6 +697,9 @@ http://unitvaovivo.ufrgs.br:8080/live.ogg
 
 #EXTINF:-1 tvg-id="UTalcaTV.cl" tvg-name="UTalca TV" group-title="Education" tvg-language="spa" tvg-quality="1080p",UTalca TV
 https://unlimited1-us.dps.live/campustv/campustv.smil/campustv/livestream1/chunks.m3u8
+
+#EXTINF:-1 tvg-id="UTV.ec" tvg-name="UTV" group-title="Education" tvg-language="spa" tvg-quality="1080p",UTV
+https://streaming.utn.edu.ec/hls/canal1.m3u8
 
 #EXTINF:-1 tvg-id="Vive.ve" tvg-name="Vive" group-title="Education" tvg-language="spa" tvg-quality="576p",Vive
 http://200.59.191.177:8000/play/a0l6/index.m3u8

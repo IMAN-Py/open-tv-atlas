@@ -148,6 +148,9 @@ https://jmp2.uk/plu-6578808014fbe400086e21bc.m3u8
 #EXTINF:-1 tvg-id="MegaFiccion.cl" tvg-name="Mega Ficcion" group-title="Series" tvg-language="spa" tvg-quality="1080p",Mega Ficcion
 http://15.204.196.147:22880/MEGAFICCION-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
 
+#EXTINF:-1 tvg-id="MemoriasTVSeries.co" tvg-name="Memorias TV Series" group-title="Series" tvg-language="spa" tvg-quality="1080p",Memorias TV Series
+http://190.60.41.52:25000/play/a053/index.m3u8
+
 #EXTINF:-1 tvg-id="Misteriossinresolver.us" tvg-name="Misterios sin resolver" group-title="Series" tvg-language="spa" tvg-quality="480i",Misterios sin resolver
 https://jmp2.uk/plu-5f4d882d5233170007ee880e.m3u8
 
@@ -171,9 +174,6 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=2380
 
 #EXTINF:-1 tvg-id="Numeros.us" tvg-name="Numeros" group-title="Series" tvg-language="spa" tvg-quality="720p",Numeros
 https://jmp2.uk/plu-67f960680072d6b187a0682e.m3u8
-
-#EXTINF:-1 tvg-id="PantallaClasicaEC.ec" tvg-name="Pantalla Clasica EC" group-title="Movies;Series" tvg-language="spa" tvg-quality="512p",Pantalla Clasica EC
-https://live21.bozztv.com/akamaissh101/ssh101/pantallaclasics/playlist.m3u8
 
 #EXTINF:-1 tvg-id="PlutoTVAventura.us" tvg-name="Pluto TV Aventura" group-title="Series" tvg-language="spa" tvg-quality="720p",Pluto TV Aventura
 https://jmp2.uk/plu-5ddc266f80e3550009136843.m3u8
@@ -252,6 +252,9 @@ https://jmp2.uk/plu-65786888b228b7000843ad9a.m3u8
 
 #EXTINF:-1 tvg-id="Primired.ar" tvg-name="Primired" group-title="Entertainment;Movies;Series" tvg-language="spa" tvg-quality="1080p",Primired
 https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8
+
+#EXTINF:-1 tvg-id="Primired.ar" tvg-name="Primired" group-title="Entertainment;Movies;Series" tvg-language="spa" tvg-quality="1080p",Primired
+https://cdn.kift.live/webtv/Primired/index.m3u8
 
 #EXTINF:-1 tvg-id="Sintetasnohayparaiso.us" tvg-name="Sin tetas no hay paraiso" group-title="Series" tvg-language="spa" tvg-quality="576i",Sin tetas no hay paraiso
 https://jmp2.uk/plu-604bdf4e6d0abc0007ba77ad.m3u8

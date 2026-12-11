@@ -134,6 +134,9 @@ https://jmc-live.ercdn.net/altaghier/altaghier.m3u8
 #EXTINF:-1 tvg-id="ALWifakNewsTV.lb" tvg-name="ALWifak News TV" group-title="News" tvg-language="ara" tvg-quality="720p",ALWifak News TV
 http://alwifaklive.info:1935/live/myStream/playlist.m3u8
 
+#EXTINF:-1 tvg-id="AlzargaTV.sd" tvg-name="Alzarga TV" group-title="News" tvg-language="ara" tvg-quality="1080p",Alzarga TV
+https://dark-shape-0af9.maburahma21.workers.dev/live/8181.m3u8
+
 #EXTINF:-1 tvg-id="AnwarTV2.iq" tvg-name="Anwar TV2" group-title="News" tvg-language="ara" tvg-quality="720p",Anwar TV2
 #EXTVLCOPT:http-referrer=https://odysee.com/
 https://cloud.odysee.live/content/f92670235a1ce2bce4cf77671cc4dcc2188baa1d/master.m3u8
@@ -185,6 +188,9 @@ https://ghaasiflu.online/Dijlah/index.m3u8
 
 #EXTINF:-1 tvg-id="DW.de" tvg-name="DW" group-title="News" tvg-language="ara" tvg-quality="1080p",DW
 https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8
+
+#EXTINF:-1 tvg-id="EchoroukNews.dz" tvg-name="Echorouk News" group-title="News" tvg-language="ara" tvg-quality="1080p",Echorouk News
+http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk_news/index.m3u8
 
 #EXTINF:-1 tvg-id="ElyssaTV.tn" tvg-name="Elyssa TV" group-title="News" tvg-language="ara" tvg-quality="1080p",Elyssa TV
 https://tv.elyssatv.com/live/master.m3u8

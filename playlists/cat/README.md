@@ -4,7 +4,7 @@
 
 Find free Catalan live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**47 channels · 62 stream entries**
+**45 channels · 60 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/cat/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 62 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/all.m3u` |
-| HD | 55 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/hd.m3u` |
-| SD / unknown | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/sd.m3u` |
+| All channels | 60 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/all.m3u` |
+| HD | 54 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/hd.m3u` |
+| SD / unknown | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -26,7 +26,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 1 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/sports.m3u` |
-| News | 6 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/news.m3u` |
+| News | 5 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/news.m3u` |
 | Music | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/music.m3u` |
 | Kids | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/kids.m3u` |
 | Series | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/series.m3u` |
@@ -34,9 +34,9 @@ Each list combines this language with a source category. Counts are stream entri
 | Classic | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/classic.m3u` |
 | Comedy | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/comedy.m3u` |
 | Culture | 1 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/culture.m3u` |
-| General | 22 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/general.m3u` |
+| General | 33 | 37 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/general.m3u` |
 | Legislative | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/legislative.m3u` |
-| Public | 14 | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/public.m3u` |
+| Public | 16 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/public.m3u` |
 | Weather | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/weather.m3u` |
 
 ## Included channels
@@ -54,12 +54,13 @@ Availability is not verified. Use your browser’s Find command to search this t
 | 3CatInfo | 3CatInfo.es | 1080p | 1 |
 | A Punt | APunt.es | 720p | 1 |
 | Andorra TV | AndorraTV.ad | 1080p | 1 |
-| BDN | BDN.es | 1080p | 1 |
 | Beteve | Beteve.es | 1080p | 1 |
 | Bon Dia TV | BonDiaTV.es | 1080p | 2 |
 | BurrianaTeVe | BurrianaTeVe.es | 1080p | 1 |
 | Canal 10 Emporda | Canal10Emporda.es | 360p | 1 |
 | Canal 3 TV Biar | Canal3TVBiar.es | 480p | 1 |
+| Canal 4 Catalunya | Canal4Catalunya.es | 1080p | 1 |
+| Canal 4 Mallorca | Canal4Mallorca.es | 1080p | 1 |
 | Canal 7 TeleValencia | Canal7TeleValencia.es | 576p | 1 |
 | Canal Taronja Anoia | CanalTaronjaAnoia.es | 1080p | 1 |
 | Canal Taronja Comarques Centrals | CanalTaronjaComarquesCentrals.es | 1080p | 1 |
@@ -82,8 +83,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Ribera TV | RiberaTV.es | 576p | 1 |
 | RTVC Cardedeu | RTVCCardedeu.es | 1080p | 1 |
 | SX3 | SX3.es | 1080p | 2 |
-| Tac12 | Tac12.es | 1080p | 1 |
-| TEF | TEF.es | 576i | 1 |
 | TV Almassora | TVAlmassora.es | 1080p | 1 |
 | TV Costa Brava | TVCostaBrava.es | 1080p | 1 |
 | TV L&#x27;Hospitalet | TVLHospitalet.es | 1080p | 1 |
@@ -91,4 +90,3 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TV3 | TV3.es | 1080p | 2 |
 | TV3CAT | TV3CAT.es | 1080p | 2 |
 | TVReus | TVReus.es | 720p | 1 |
-| VOTV | VOTV.es | 1080p | 1 |

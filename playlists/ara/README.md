@@ -4,7 +4,7 @@
 
 Find free Arabic live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**357 channels · 477 stream entries**
+**359 channels · 479 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 477 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u` |
-| HD | 380 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/hd.m3u` |
+| All channels | 479 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u` |
+| HD | 382 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/hd.m3u` |
 | SD / unknown | 97 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/sd.m3u` |
 
 <a id="categories"></a>
@@ -27,7 +27,7 @@ Each list combines this language with a source category. Counts are stream entri
 | --- | ---: | ---: | --- |
 | Sports | 11 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/sports.m3u` |
 | Movies | 10 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/movies.m3u` |
-| News | 77 | 135 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/news.m3u` |
+| News | 79 | 137 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/news.m3u` |
 | Music | 27 | 29 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/music.m3u` |
 | Kids | 12 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/kids.m3u` |
 | Documentary | 6 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/documentary.m3u` |
@@ -149,6 +149,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Althania | Althania.sy | 1080p, 576i | 2 |
 | Alwesam TV | AlwesamTV.sa | 1080p | 1 |
 | ALWifak News TV | ALWifakNewsTV.lb | 720p | 1 |
+| Alzarga TV | AlzargaTV.sd | 1080p | 1 |
 | Amman TV | AmmanTV.jo | 720p | 2 |
 | Amou Yazid TV | AmouYazidTV.dz | 576p | 1 |
 | Anwar TV2 | AnwarTV2.iq | 720p | 1 |
@@ -188,6 +189,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Dr Pal TV | DrPalTV.sa | 720p | 1 |
 | Dubai TV International | DubaiTVInternational.ae | 1080p | 1 |
 | DW | DW.de | 1080p | 1 |
+| Echorouk News | EchoroukNews.dz | 1080p | 1 |
 | Echorouk TV | EchoroukTV.dz | 1080p | 1 |
 | El Bilad TV | ElBiladTV.dz | 1080p | 1 |
 | El Radio 9090 FM | ElRadio9090FM.eg | 480p | 1 |

@@ -638,6 +638,9 @@ https://panel.streamingtv-mediacp.online:1936/tv65/tv65/playlist.m3u8
 #EXTINF:-1 tvg-id="CanaldelaFe.us" tvg-name="Canal de la Fe" group-title="Religious" tvg-language="spa" tvg-quality="720p",Canal de la Fe
 https://cdn-cloudfront.us-east-1.prod.ingest.aws-infra.dacast.com/live/dad6a736-9efb-40ce-89b6-81d1d54f92bd/master.m3u8
 
+#EXTINF:-1 tvg-id="CanalDiocesano.es" tvg-name="Canal Diocesano" group-title="Religious" tvg-language="spa" tvg-quality="576p",Canal Diocesano
+https://nlb2-live.emitstream.com/hls/5i3pxfuz4az356yu22ij/master.m3u8
+
 #EXTINF:-1 tvg-id="CanalIglesiaLuzyVerdad.gt" tvg-name="Canal Iglesia Luz y Verdad" group-title="Religious" tvg-language="spa" tvg-quality="1080p",Canal Iglesia Luz y Verdad
 https://stream.oursnetworktv.com/latin/IglesialuzyVerdad/playlist.m3u8
 
@@ -857,9 +860,6 @@ https://stream.oursnetworktv.com/latin/CristoTV/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CristoVisionCanal31.cr" tvg-name="Cristo Vision Canal 31" group-title="Religious" tvg-language="spa" tvg-quality="480i",Cristo Vision Canal 31
 https://3a310f6ec721e6b362fcd22772b57f36a2fe6bb2.tabeelcr.com:8080/cristovision31/iptv.m3u8
-
-#EXTINF:-1 tvg-id="Cristovision.co" tvg-name="Cristovision" group-title="Religious" tvg-language="spa" tvg-quality="480i",Cristovision
-http://186.148.196.82:8001/play/a0c3
 
 #EXTINF:-1 tvg-id="Cristovision.co" tvg-name="Cristovision" group-title="Religious" tvg-language="spa" tvg-quality="576i",Cristovision
 http://200.122.223.13:55000/play/cristovision-ses-6/index.m3u8
@@ -1629,12 +1629,6 @@ https://rpn.bozztv.com/dvrfl03/iipctv/index.m3u8
 
 #EXTINF:-1 tvg-id="IIPCTV.ca" tvg-name="IIPC TV" group-title="Religious" tvg-language="eng" tvg-quality="480p",IIPC TV
 https://uni10rtmp.tulix.tv/iipctv/iipctv.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ImamHusseinTV1.iq" tvg-name="Imam Hussein TV 1" group-title="Religious" tvg-language="fas" tvg-quality="1080p",Imam Hussein TV 1
-http://fa.imamhossaintv.com/live/ih1.m3u8
-
-#EXTINF:-1 tvg-id="ImamHusseinTV1.iq" tvg-name="Imam Hussein TV 1" group-title="Religious" tvg-language="fas" tvg-quality="1080p",Imam Hussein TV 1
-https://live.imamhossaintv.com/live/ih1.m3u8
 
 #EXTINF:-1 tvg-id="ImamHusseinTV2.iq" tvg-name="Imam Hussein TV 2" group-title="Religious" tvg-language="ara" tvg-quality="1080p",Imam Hussein TV 2
 http://ar.imamhossaintv.com/live/ih2.m3u8
@@ -3196,6 +3190,9 @@ https://streaming01.zas.media/gideoes/programacao/playlist.m3u8
 #EXTINF:-1 tvg-id="TVHram.rs" tvg-name="TV Hram" group-title="Religious" tvg-language="srp" tvg-quality="576p",TV Hram
 https://vod1.laki.eu/live/hram/index.m3u8
 
+#EXTINF:-1 tvg-id="TVIpiales.co" tvg-name="TV Ipiales" group-title="Religious" tvg-language="spa" tvg-quality="720p",TV Ipiales
+https://server.asilivehd.com/live/tvipiale.m3u8
+
 #EXTINF:-1 tvg-id="TVLeondeJuda.sv" tvg-name="TV Leon de Juda" group-title="Religious" tvg-language="spa" tvg-quality="720p",TV Leon de Juda
 https://6110f70ea8d0e.streamlock.net/1838/1838/playlist.m3u8
 
@@ -3276,6 +3273,9 @@ https://cdn.mycloudstream.io/hls/live/broadcast/wokrhjkd/index.m3u8
 
 #EXTINF:-1 tvg-id="TVGracia.co" tvg-name="TVGracia" group-title="Religious" tvg-language="spa" tvg-quality="480i",TVGracia
 https://vs20.live.opencaster.com/diego_57244803/index.m3u8
+
+#EXTINF:-1 tvg-id="TVOJesus.es" tvg-name="TVO Jesus" group-title="Religious" tvg-language="spa" tvg-quality="720p",TVO Jesus
+https://cloud.tvomix.com/TVOJESUS/index.m3u8
 
 #EXTINF:-1 tvg-id="UncionTV.hn" tvg-name="Uncion TV" group-title="Religious" tvg-language="spa" tvg-quality="1080p",Uncion TV
 #EXTVLCOPT:http-referrer=https://multicablemas.com/

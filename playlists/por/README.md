@@ -29,11 +29,11 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 37 | 41 | `https://iman-py.github.io/open-tv-atlas/playlists/por/movies.m3u` |
 | News | 32 | 49 | `https://iman-py.github.io/open-tv-atlas/playlists/por/news.m3u` |
 | Music | 18 | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/por/music.m3u` |
-| Kids | 33 | 53 | `https://iman-py.github.io/open-tv-atlas/playlists/por/kids.m3u` |
-| Documentary | 10 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/por/documentary.m3u` |
+| Kids | 33 | 54 | `https://iman-py.github.io/open-tv-atlas/playlists/por/kids.m3u` |
+| Documentary | 11 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/por/documentary.m3u` |
 | Series | 25 | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/por/series.m3u` |
 | Entertainment | 41 | 46 | `https://iman-py.github.io/open-tv-atlas/playlists/por/entertainment.m3u` |
-| Animation | 18 | 36 | `https://iman-py.github.io/open-tv-atlas/playlists/por/animation.m3u` |
+| Animation | 18 | 37 | `https://iman-py.github.io/open-tv-atlas/playlists/por/animation.m3u` |
 | Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/por/auto.m3u` |
 | Business | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/por/business.m3u` |
 | Classic | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/por/classic.m3u` |
@@ -42,7 +42,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 8 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/por/culture.m3u` |
 | Education | 23 | 30 | `https://iman-py.github.io/open-tv-atlas/playlists/por/education.m3u` |
 | Family | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/por/family.m3u` |
-| General | 98 | 121 | `https://iman-py.github.io/open-tv-atlas/playlists/por/general.m3u` |
+| General | 97 | 119 | `https://iman-py.github.io/open-tv-atlas/playlists/por/general.m3u` |
 | Legislative | 9 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/por/legislative.m3u` |
 | Lifestyle | 7 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/por/lifestyle.m3u` |
 | Outdoor | 7 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/por/outdoor.m3u` |
@@ -221,6 +221,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | MyTime Movie Network | MyTimeMovieNetwork.br | 720p | 1 |
 | N Sports | NSports.br | 1080p | 1 |
 | Naruto | Naruto.us | 480i | 1 |
+| NatureTime | NatureTime.ca | 720p | 1 |
 | NCIS | NCIS.us | 720p | 1 |
 | Nick Jr. Club | NickJrClub.us | 720p | 1 |
 | Nickelodeon | Nickelodeon.br | 480p | 1 |
@@ -228,7 +229,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Nickelodeon Classico | NickelodeonClassico.us | 720p | 1 |
 | Nickelodeon Teen | NickelodeonTeen.us | 720p | 1 |
 | Nickelodeon Toons | NickelodeonToons.us | 720p | 1 |
-| NickOnline | NickOnline.br | 720p | 1 |
+| NickOnline | NickOnline.br | 720p | 2 |
 | NickOnline Bob Esponja | NickOnlineBobEsponja.br | 720p | 1 |
 | Nova Era TV | NovaEraTV.br | 1080p | 1 |
 | Novo Tempo | NovoTempo.br | 720p | 1 |
@@ -413,7 +414,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TV Brasil Oeste | TVBrasilOeste.br | 720p | 1 |
 | TV BRICS Portuguese | TVBRICSPortuguese.br | 1080p | 1 |
 | TV Brusque | TVBrusque.br | 720p | 1 |
-| TV CAJUI WEB | TVCAJUIWEB.br | 1080p, 720p | 2 |
 | TV Camara | TVCamara.br | 1080p, 720p | 3 |
 | TV Camara 2 | TVCamara2.br | 1080p | 1 |
 | TV Camara Salvador | TVCamaraSalvador.br | 288p | 1 |

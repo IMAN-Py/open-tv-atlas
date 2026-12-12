@@ -18,7 +18,7 @@ https://iman-py.github.io/open-tv-atlas/categories/animation.m3u
 
 | Language | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| [English](../playlists/eng/README.md) | 56 | 92 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/animation.m3u` |
+| [English](../playlists/eng/README.md) | 56 | 91 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/animation.m3u` |
 | [Arabic](../playlists/ara/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/animation.m3u` |
 | [Bulgarian](../playlists/bul/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/animation.m3u` |
 | [Catalan](../playlists/cat/README.md) | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/animation.m3u` |
@@ -32,18 +32,18 @@ https://iman-py.github.io/open-tv-atlas/categories/animation.m3u
 | [Hungarian](../playlists/hun/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/animation.m3u` |
 | [Italian](../playlists/ita/README.md) | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/animation.m3u` |
 | [jap](../playlists/jap/README.md) | 4 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/jap/animation.m3u` |
-| [Japanese](../playlists/jpn/README.md) | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/jpn/animation.m3u` |
+| [Japanese](../playlists/jpn/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/jpn/animation.m3u` |
 | [Latvian](../playlists/lav/README.md) | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/lav/animation.m3u` |
 | [Norwegian](../playlists/nor/README.md) | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/animation.m3u` |
 | [Polish](../playlists/pol/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/animation.m3u` |
-| [Portuguese](../playlists/por/README.md) | 18 | 36 | `https://iman-py.github.io/open-tv-atlas/playlists/por/animation.m3u` |
+| [Portuguese](../playlists/por/README.md) | 18 | 37 | `https://iman-py.github.io/open-tv-atlas/playlists/por/animation.m3u` |
 | [Romanian](../playlists/ron/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/animation.m3u` |
 | [Russian](../playlists/rus/README.md) | 7 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/animation.m3u` |
 | [Spanish](../playlists/spa/README.md) | 37 | 70 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/animation.m3u` |
 | [Swedish](../playlists/swe/README.md) | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/animation.m3u` |
 | [Tamil](../playlists/tam/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/animation.m3u` |
 | [Telugu](../playlists/tel/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/animation.m3u` |
-| [Thai](../playlists/tha/README.md) | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/tha/animation.m3u` |
+| [Thai](../playlists/tha/README.md) | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tha/animation.m3u` |
 | [Turkish](../playlists/tur/README.md) | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/animation.m3u` |
 | [Urdu](../playlists/urd/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/animation.m3u` |
 | [Vietnamese](../playlists/vie/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/animation.m3u` |

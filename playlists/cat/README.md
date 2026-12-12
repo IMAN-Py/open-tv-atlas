@@ -4,7 +4,7 @@
 
 Find free Catalan live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**45 channels · 60 stream entries**
+**44 channels · 59 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/cat/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 60 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/all.m3u` |
+| All channels | 59 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/all.m3u` |
 | HD | 54 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/hd.m3u` |
-| SD / unknown | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/sd.m3u` |
+| SD / unknown | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -34,7 +34,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Classic | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/classic.m3u` |
 | Comedy | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/comedy.m3u` |
 | Culture | 1 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/culture.m3u` |
-| General | 33 | 37 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/general.m3u` |
+| General | 32 | 36 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/general.m3u` |
 | Legislative | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/legislative.m3u` |
 | Public | 16 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/public.m3u` |
 | Weather | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/weather.m3u` |
@@ -78,7 +78,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Molahits TV | MolahitsTV.es | 720p | 1 |
 | Penedes Televisio | PenedesTelevisio.es | 1080p | 1 |
 | Piera TV | PieraTV.es | 720p | 1 |
-| Pirineus TV | PirineusTV.es | 576i | 1 |
 | Radio Bocairent TV | RadioBocairentTV.es | 1080p | 1 |
 | Ribera TV | RiberaTV.es | 576p | 1 |
 | RTVC Cardedeu | RTVCCardedeu.es | 1080p | 1 |

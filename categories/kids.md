@@ -4,7 +4,7 @@
 
 Browse live kids channels from the iptv-org collection. Use the worldwide M3U playlist or choose a language below. English appears first, followed by Farsi, then the other available languages.
 
-**378 channels · 622 stream entries**
+**378 channels · 623 stream entries**
 
 ## All languages
 
@@ -57,7 +57,7 @@ https://iman-py.github.io/open-tv-atlas/categories/kids.m3u
 | [Marathi](../playlists/mar/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/mar/kids.m3u` |
 | [Norwegian](../playlists/nor/README.md) | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/kids.m3u` |
 | [Polish](../playlists/pol/README.md) | 12 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/kids.m3u` |
-| [Portuguese](../playlists/por/README.md) | 33 | 53 | `https://iman-py.github.io/open-tv-atlas/playlists/por/kids.m3u` |
+| [Portuguese](../playlists/por/README.md) | 33 | 54 | `https://iman-py.github.io/open-tv-atlas/playlists/por/kids.m3u` |
 | [Romanian](../playlists/ron/README.md) | 8 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/kids.m3u` |
 | [Russian](../playlists/rus/README.md) | 30 | 59 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/kids.m3u` |
 | [Slovak](../playlists/slk/README.md) | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/slk/kids.m3u` |

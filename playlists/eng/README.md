@@ -4,7 +4,7 @@
 
 Find free English live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**2480 channels · 4430 stream entries**
+**2480 channels · 4429 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/eng/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 4430 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/all.m3u` |
+| All channels | 4429 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/all.m3u` |
 | HD | 3415 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/hd.m3u` |
-| SD / unknown | 1015 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/sd.m3u` |
+| SD / unknown | 1014 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -33,7 +33,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Documentary | 81 | 171 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/documentary.m3u` |
 | Series | 193 | 451 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/series.m3u` |
 | Entertainment | 219 | 347 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/entertainment.m3u` |
-| Animation | 56 | 92 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/animation.m3u` |
+| Animation | 56 | 91 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/animation.m3u` |
 | Auto | 17 | 49 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/auto.m3u` |
 | Business | 26 | 65 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/business.m3u` |
 | Classic | 44 | 54 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/classic.m3u` |
@@ -232,7 +232,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | ANIMAL KINGDOM | ANIMALKINGDOM.de | 720p | 1 |
 | Animal Planet | AnimalPlanet.us | 720p | 1 |
 | Animation+ | AnimationPlus.us | 1080p | 1 |
-| Animax Asia | AnimaxAsia.sg | 1080p, 480i | 2 |
+| Animax Asia | AnimaxAsia.sg | 1080p | 1 |
 | Anime x HIDIVE | AnimexHIDIVE.us | 1080p, 720p | 2 |
 | Aniplus Asia | AniplusAsia.sg | 720p | 1 |
 | Antena 3 Constanta | Antena3Constanta.ro | 576p | 1 |

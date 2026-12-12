@@ -14,6 +14,9 @@ http://andong.webcasting.co.kr/live/mbc/playlist.m3u8
 #EXTINF:-1 tvg-id="HLCGDTV.kr" tvg-name="HLCG-DTV" group-title="General" tvg-language="kor" tvg-quality="360p",HLCG-DTV
 http://61.82.49.4:1935/live/_definst_/tv.stream/playlist.m3u8
 
+#EXTINF:-1 tvg-id="HLCGDTV.kr" tvg-name="HLCG-DTV" group-title="General" tvg-language="kor" tvg-quality="480i",HLCG-DTV
+https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8
+
 #EXTINF:-1 tvg-id="HLCTDTV.kr" tvg-name="HLCT-DTV" group-title="General" tvg-language="kor" tvg-quality="480p",HLCT-DTV
 https://5ee1ec6f32118.streamlock.net/live/livetv/playlist.m3u8
 

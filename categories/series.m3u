@@ -752,6 +752,9 @@ http://185.227.34.179:8080/hbo-2-hd/index.m3u8
 #EXTINF:-1 tvg-id="HBO2.ro" tvg-name="HBO 2" group-title="Movies;Series" tvg-language="ron" tvg-quality="576i",HBO 2
 https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/h2/usergendxn430rnd.m3u8
 
+#EXTINF:-1 tvg-id="HBO2CentralEurope.hu" tvg-name="HBO 2 Central Europe" group-title="Movies;Series" tvg-language="eng" tvg-quality="1080p",HBO 2 Central Europe
+http://141.94.193.53/HBO2_HD/index.m3u8
+
 #EXTINF:-1 tvg-id="HBO2LatinAmerica.us" tvg-name="HBO 2 Latin America" group-title="Movies;Series" tvg-language="spa" tvg-quality="720p",HBO 2 Latin America
 http://15.204.246.24:8080/HBO2HD/index.m3u8
 
@@ -765,6 +768,9 @@ https://bantel-cdn1.iptvperu.tv:1936/Bantel_new/hbo2/chunks.m3u8
 #EXTINF:-1 tvg-id="HBO2LatinAmerica.us" tvg-name="HBO 2 Latin America" group-title="Movies;Series" tvg-language="spa" tvg-quality="1080p",HBO 2 Latin America
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 https://cdnbarinas.tvzamora.com/hbo2/index.m3u8
+
+#EXTINF:-1 tvg-id="HBO3CentralEurope.hu" tvg-name="HBO 3 Central Europe" group-title="Movies;Series" tvg-language="hun" tvg-quality="1080p",HBO 3 Central Europe
+http://141.94.193.53/HBO3_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="HBOHits.us" tvg-name="HBO Hits" group-title="Movies;Series" tvg-language="eng;spa" tvg-quality="720p",HBO Hits
 http://tvsen7.aynascope.net/hbo2/index.m3u8
@@ -1622,6 +1628,9 @@ https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8
 
 #EXTINF:-1 tvg-id="Primired.ar" tvg-name="Primired" group-title="Entertainment;Movies;Series" tvg-language="spa" tvg-quality="1080p",Primired
 https://cdn.kift.live/webtv/Primired/index.m3u8
+
+#EXTINF:-1 tvg-id="Quantum.sv" tvg-name="Quantum" group-title="Animation;Entertainment;General;Series" tvg-language="spa" tvg-quality="1080p",Quantum
+https://cdn.kift.live/live/quantumtvla/index.m3u8
 
 #EXTINF:-1 tvg-id="RakutenViki.us" tvg-name="Rakuten Viki" group-title="Entertainment;Series" tvg-language="eng" tvg-quality="720p",Rakuten Viki
 https://fd18f1cadd404894a31a3362c5f319bd.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_RakutenViki-1/playlist.m3u8

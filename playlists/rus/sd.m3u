@@ -48,9 +48,6 @@ http://31.148.48.15/365_dney/index.m3u8
 #EXTINF:-1 tvg-id="365daysTV.ru" tvg-name="365 days TV" group-title="Documentary" tvg-language="rus" tvg-quality="576p",365 days TV
 https://fs.uplink.kz/365_dney/mono.m3u8?token=onlinetv
 
-#EXTINF:-1 tvg-id="4Y.lv" tvg-name="4Y" group-title="Movies" tvg-language="rus" tvg-quality="576i",4Y
-https://allinonereborn2.online/xc/index.php?id=293545
-
 #EXTINF:-1 tvg-id="A1.ru" tvg-name="A1" group-title="Music" tvg-language="eng;rus" tvg-quality="576p",A1
 http://31.148.48.15/A1/index.m3u8
 
@@ -211,9 +208,6 @@ http://88.218.242.237:8001/Cartoon_Classics
 
 #EXTINF:-1 tvg-id="CartoonNetworkCEE.uk" tvg-name="Cartoon Network CEE" group-title="Animation;Kids" tvg-language="rus" tvg-quality="576p",Cartoon Network CEE
 http://45.132.87.69:8080/cartoon_network/index.m3u8
-
-#EXTINF:-1 tvg-id="CartoonitoCEE.uk" tvg-name="Cartoonito CEE" group-title="Kids" tvg-language="bul;ell;eng;hun;pol;ron;rus" tvg-quality="576i",Cartoonito CEE
-http://193.33.39.108:9019/play/a00t
 
 #EXTINF:-1 tvg-id="CGTNRussian.cn" tvg-name="CGTN Russian" group-title="News" tvg-language="rus" tvg-quality="576i",CGTN Russian
 https://dash3.antik.sk/live/test_cgtn_rus_tizen/playlist.m3u8
@@ -1733,9 +1727,6 @@ http://flussonic.linkintel.ru/tiji/index.m3u8
 
 #EXTINF:-1 tvg-id="TiJi.ru" tvg-name="TiJi" group-title="Kids" tvg-language="rus" tvg-quality="576p",TiJi
 https://live-3.otcnet.ru/Tiji/index.m3u8
-
-#EXTINF:-1 tvg-id="TimelessDiziChannel.ru" tvg-name="Timeless Dizi Channel" group-title="Uncategorized" tvg-language="rus" tvg-quality="576i",Timeless Dizi Channel
-https://allinonereborn2.online/xc/index.php?id=293310
 
 #EXTINF:-1 tvg-id="TNT.ru" tvg-name="TNT" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",TNT
 http://176.118.197.101/THT/index.m3u8

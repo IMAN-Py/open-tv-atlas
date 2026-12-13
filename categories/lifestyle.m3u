@@ -83,6 +83,9 @@ https://jmp2.uk/plu-60e4519e6873180007d3cddb.m3u8
 #EXTINF:-1 tvg-id="BeautyON.ro" tvg-name="Beauty ON" group-title="Lifestyle" tvg-language="ron" tvg-quality="576i",Beauty ON
 http://91.235.165.117:8002/play/bautyon_hd/index.m3u8
 
+#EXTINF:-1 tvg-id="Beautyz.il" tvg-name="Beautyz" group-title="Lifestyle" tvg-language="heb" tvg-quality="1080p",Beautyz
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/beautyz/live.livx/playlist.m3u8
+
 #EXTINF:-1 tvg-id="BetterHealthTV.us" tvg-name="Better Health TV" group-title="Lifestyle" tvg-language="eng" tvg-quality="480p",Better Health TV
 https://tgn.bozztv.com/betterlife/betterhealth/betterhealth/index.m3u8
 
@@ -145,6 +148,9 @@ https://cdn2.invivo.bg/Codefashion_5500/index.m3u8
 
 #EXTINF:-1 tvg-id="CodeHealthTV.bg" tvg-name="Code Health TV" group-title="Lifestyle" tvg-language="bul" tvg-quality="1080p",Code Health TV
 https://cdn2.invivo.bg/codehealth_test/index.m3u8
+
+#EXTINF:-1 tvg-id="CoolTV.hu" tvg-name="Cool TV" group-title="Lifestyle" tvg-language="hun" tvg-quality="1080p",Cool TV
+http://141.94.193.53/Cool_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="CottageLife.ca" tvg-name="Cottage Life" group-title="Lifestyle;Outdoor" tvg-language="eng" tvg-quality="720p",Cottage Life
 http://185.246.209.113/CottageLife/index.m3u8
@@ -245,9 +251,6 @@ http://31.148.48.15/Fashion_One_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="FashionBox.nl" tvg-name="FashionBox" group-title="Lifestyle" tvg-language="eng" tvg-quality="576i",FashionBox
 https://dash2.antik.sk/live/test_fashionbox_medium_atk/playlist.m3u8
-
-#EXTINF:-1 tvg-id="FashionTV.in" tvg-name="FashionTV" group-title="Lifestyle" tvg-language="fra" tvg-quality="576p",FashionTV
-http://163.61.226.31:9981/stream/channelid/943090988?profile=pass
 
 #EXTINF:-1 tvg-id="FashionTV.in" tvg-name="FashionTV" group-title="Lifestyle" tvg-language="fra" tvg-quality="576p",FashionTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36

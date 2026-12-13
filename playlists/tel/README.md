@@ -4,7 +4,7 @@
 
 Find free Telugu live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**67 channels · 194 stream entries**
+**65 channels · 191 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/tel/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 194 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/all.m3u` |
-| HD | 80 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/hd.m3u` |
-| SD / unknown | 114 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/sd.m3u` |
+| All channels | 191 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/all.m3u` |
+| HD | 78 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/hd.m3u` |
+| SD / unknown | 113 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -29,10 +29,8 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 4 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/movies.m3u` |
 | News | 25 | 84 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/news.m3u` |
 | Music | 3 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/music.m3u` |
-| Kids | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/kids.m3u` |
 | Documentary | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/documentary.m3u` |
 | Entertainment | 11 | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/entertainment.m3u` |
-| Animation | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/animation.m3u` |
 | Comedy | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/comedy.m3u` |
 | General | 4 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/general.m3u` |
 | Lifestyle | 2 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/lifestyle.m3u` |
@@ -54,7 +52,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Bhakthi TV | BhakthiTV.in | 576p, 720p | 3 |
 | BIG TV | BIGTV.in | 1080p, 576p, 720p | 4 |
 | BRK News | BRKNews.in | 576p | 3 |
-| Calvary TV | CalvaryTV.in | 1080p, 576p | 3 |
+| Calvary TV | CalvaryTV.in | 576p | 2 |
 | Chhaya Chitram Telugu | ChhayaChitramTelugu.in | 360p | 1 |
 | CVR Health | CVRHealth.in | 576p | 3 |
 | CVR News | CVRNews.in | 576p | 2 |
@@ -84,7 +82,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Mango Mobile TV | MangoMobileTV.in | 1080p | 1 |
 | Metro TV | MetroTV.in | 1080p | 2 |
 | Mojo TV | MojoTV.in | 576p | 1 |
-| Nickelodeon | Nickelodeon.in | 576i | 1 |
 | Nireekshana TV | NireekshanaTV.in | 576p | 3 |
 | NTV Telugu | NTVTelugu.in | 1080p, 576p | 4 |
 | PMC Telugu | PMCTelugu.in | 1080p | 1 |
@@ -107,7 +104,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | V6 News | V6News.in | 576p | 7 |
 | Vanitha TV | VanithaTV.in | 576p | 2 |
 | Vissa TV | VissaTV.in | 576p | 1 |
-| WOW Kidz | WOWKidz.in | 720p | 1 |
 | YuppTV Veda | YuppTVVeda.in | 720p | 1 |
 | Zee Telugu | ZeeTelugu.in | 576p | 1 |
 | Zee Telugu News | ZeeTeluguNews.in | 720p | 1 |

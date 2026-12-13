@@ -132,6 +132,9 @@ https://channels.trace.plus/Traceprod/GOSPEL_FR_hd/index.m3u8
 #EXTVLCOPT:http-referrer=https://trace.plus
 https://channels.trace.plus/Traceprod/GOSPEL_SA_hd/index.m3u8
 
+#EXTINF:-1 tvg-id="TVAlBayane.ci" tvg-name="TV Al Bayane" group-title="Religious" tvg-language="fra" tvg-quality="1080p",TV Al Bayane
+https://api.albayane.ci/streams/tv/playlist.m3u8
+
 #EXTINF:-1 tvg-id="TVFamille.mq" tvg-name="TV Famille" group-title="Family;Religious" tvg-language="fra" tvg-quality="720p",TV Famille
 https://streamer1.streamhost.org/salive/GMItvfh/playlist.m3u8
 

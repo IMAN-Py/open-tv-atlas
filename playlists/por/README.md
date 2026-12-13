@@ -29,11 +29,11 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 37 | 41 | `https://iman-py.github.io/open-tv-atlas/playlists/por/movies.m3u` |
 | News | 32 | 49 | `https://iman-py.github.io/open-tv-atlas/playlists/por/news.m3u` |
 | Music | 18 | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/por/music.m3u` |
-| Kids | 33 | 54 | `https://iman-py.github.io/open-tv-atlas/playlists/por/kids.m3u` |
+| Kids | 33 | 55 | `https://iman-py.github.io/open-tv-atlas/playlists/por/kids.m3u` |
 | Documentary | 11 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/por/documentary.m3u` |
 | Series | 25 | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/por/series.m3u` |
 | Entertainment | 41 | 46 | `https://iman-py.github.io/open-tv-atlas/playlists/por/entertainment.m3u` |
-| Animation | 18 | 37 | `https://iman-py.github.io/open-tv-atlas/playlists/por/animation.m3u` |
+| Animation | 18 | 38 | `https://iman-py.github.io/open-tv-atlas/playlists/por/animation.m3u` |
 | Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/por/auto.m3u` |
 | Business | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/por/business.m3u` |
 | Classic | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/por/classic.m3u` |
@@ -45,7 +45,7 @@ Each list combines this language with a source category. Counts are stream entri
 | General | 97 | 119 | `https://iman-py.github.io/open-tv-atlas/playlists/por/general.m3u` |
 | Legislative | 9 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/por/legislative.m3u` |
 | Lifestyle | 7 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/por/lifestyle.m3u` |
-| Outdoor | 7 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/por/outdoor.m3u` |
+| Outdoor | 7 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/por/outdoor.m3u` |
 | Public | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/por/public.m3u` |
 | Religious | 32 | 50 | `https://iman-py.github.io/open-tv-atlas/playlists/por/religious.m3u` |
 | Shop | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/por/shop.m3u` |
@@ -162,7 +162,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Famatv | Famatv.pt | 1080p | 1 |
 | FIFA+ | FIFAPlus.uk | 720p | 1 |
 | Filmes Suspense | FilmesSuspense.us | 720p | 1 |
-| Fish TV | FishTV.br | 1080p, 720p | 2 |
+| Fish TV | FishTV.br | 720p | 1 |
 | Fonte TV | FonteTV.br | 1080p, 480i | 2 |
 | Fora Tedio TV | ForaTedioTV.br | 720p | 1 |
 | Futura | Futura.br | 720p | 1 |
@@ -230,7 +230,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Nickelodeon Teen | NickelodeonTeen.us | 720p | 1 |
 | Nickelodeon Toons | NickelodeonToons.us | 720p | 1 |
 | NickOnline | NickOnline.br | 720p | 2 |
-| NickOnline Bob Esponja | NickOnlineBobEsponja.br | 720p | 1 |
+| NickOnline Bob Esponja | NickOnlineBobEsponja.br | 720p | 2 |
 | Nova Era TV | NovaEraTV.br | 1080p | 1 |
 | Novo Tempo | NovoTempo.br | 720p | 1 |
 | NPC Radio e TV | NPCRadioeTV.pt | 720p | 1 |

@@ -4,7 +4,7 @@
 
 Find free Turkish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**189 channels · 240 stream entries**
+**192 channels · 244 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 240 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u` |
-| HD | 209 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/hd.m3u` |
-| SD / unknown | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/sd.m3u` |
+| All channels | 244 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u` |
+| HD | 212 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/hd.m3u` |
+| SD / unknown | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -26,13 +26,13 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 11 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/sports.m3u` |
-| Movies | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/movies.m3u` |
+| Movies | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/movies.m3u` |
 | News | 21 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/news.m3u` |
 | Music | 14 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/music.m3u` |
 | Kids | 9 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/kids.m3u` |
 | Documentary | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/documentary.m3u` |
 | Series | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/series.m3u` |
-| Entertainment | 8 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/entertainment.m3u` |
+| Entertainment | 9 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/entertainment.m3u` |
 | Animation | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/animation.m3u` |
 | Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/auto.m3u` |
 | Business | 2 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/business.m3u` |
@@ -52,8 +52,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 
 | Channel | Channel ID | Reported quality | Streams |
 | --- | --- | --- | ---: |
-| 24 TV | 24TV.tr | 720p | 2 |
-| 360 | 360.tr | 720p | 1 |
+| 24 TV | 24TV.tr | 1080p, 720p | 2 |
+| 360 | 360.tr | 1080p | 1 |
 | A Haber | AHaber.tr | 1080p | 1 |
 | A Para | APara.tr | 1080p | 1 |
 | A Spor | ASpor.tr | 1080p | 1 |
@@ -109,6 +109,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Euro D | EuroD.tr | 720p | 1 |
 | Eurosport 1 | Eurosport1.fr | 1080p, 576i | 2 |
 | Eurosport 2 | Eurosport2.fr | 576i | 1 |
+| EuroStar | EuroStar.tr | 1080p | 1 |
 | FB TV | FBTV.tr | 720p | 1 |
 | Finans Turk TV | FinansTurkTV.tr | 720p | 1 |
 | Finest TV | FinestTV.de | 288p | 1 |
@@ -166,12 +167,13 @@ Availability is not verified. Use your browser’s Find command to search this t
 | MTurk TV | MTurkTV.tr | 1080p | 1 |
 | MyZen TV | MyZenTV.fr | 1080p, 720p | 2 |
 | National Geographic Wild | NationalGeographicWild.tr | 1080p | 1 |
-| NOW | NOW.tr | 720p | 1 |
+| NOW | NOW.tr | 720p | 2 |
 | NTV | NTV.tr | 1080p | 1 |
 | Number 1 Ask | Number1Ask.tr | 720p | 1 |
 | Number 1 Damar | Number1Damar.tr | 720p | 1 |
 | Number 1 Dance | Number1Dance.tr | 720p | 1 |
 | Number 1 TV | Number1TV.tr | 720p | 2 |
+| OBB TV | OBBTV.tr | 480p | 1 |
 | OlayTurk TV | OlayTurkTV.tr | 720p | 1 |
 | On4 TV | On4TV.tr | 1080p | 2 |
 | Pati TV | PatiTV.tr | 1080p | 1 |
@@ -184,6 +186,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | PowerTurk Taptaze | PowerTurkTaptaze.tr | 1080p | 1 |
 | PowerTurk TV | PowerTurkTV.tr | 1080p, 576i, 720p | 4 |
 | RTG TV | RTGTV.ru | 576p, 720p | 2 |
+| Saban TV | SabanTV.tr | 720p | 1 |
 | Sat 7 Turk | Sat7Turk.cy | 1080p, 720p | 3 |
 | Science &amp; Vie TV | ScienceVieTV.fr | 720p | 1 |
 | Semerkand TV | SemerkandTV.tr | 1080p | 1 |
@@ -227,7 +230,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Turksat Tanitim | TurksatTanitim.tr | 1080p | 1 |
 | TV 1 | TV1.tr | 720p | 1 |
 | TV 264 | TV264.tr | 1080p | 1 |
-| TV 4 | TV4.tr | 720p | 1 |
+| TV 4 | TV4.tr | 1080p | 1 |
 | TV 41 | TV41.tr | 720p | 3 |
 | TV 42 | TV42.tr | 1080p, 576i | 2 |
 | TV 52 | TV52.tr | 720p | 1 |

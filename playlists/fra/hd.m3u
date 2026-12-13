@@ -11,8 +11,14 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/2m_monde/live.livx/playlist.m3u
 #EXTINF:-1 tvg-id="3ABNFrench.us" tvg-name="3ABN French" group-title="Religious" tvg-language="fra" tvg-quality="720p",3ABN French
 https://3abn.bozztv.com/3abn2/Fre_live/smil:Fre_live.smil/playlist.m3u8
 
+#EXTINF:-1 tvg-id="4KidsTV.dz" tvg-name="4Kids TV" group-title="Kids" tvg-language="ara;eng;fra" tvg-quality="1080p",4Kids TV
+http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8
+
 #EXTINF:-1 tvg-id="6ter.fr" tvg-name="6ter" group-title="Entertainment" tvg-language="fra" tvg-quality="720p",6ter
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="7Info.ci" tvg-name="7 Info" group-title="News" tvg-language="fra" tvg-quality="1080p",7 Info
+https://stream.7info.net/live/7info/index.m3u8
 
 #EXTINF:-1 tvg-id="A2iMusic.sn" tvg-name="A2i Music" group-title="Music" tvg-language="fra;wol" tvg-quality="720p",A2i Music
 https://stream.sen-gt.com/A2iMusic/myStream/playlist.m3u8
@@ -448,6 +454,9 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_info/live.livx/playlist.
 
 #EXTINF:-1 tvg-id="Francophonie24.fr" tvg-name="Francophonie24" group-title="Documentary" tvg-language="fra" tvg-quality="1080p",Francophonie24
 https://5421175365ea3.streamlock.net/live/smil:switch.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FreeTVMoviesFeelGood.il" tvg-name="FreeTV Movies Feel Good" group-title="Movies" tvg-language="eng;fra;heb" tvg-quality="1080p",FreeTV Movies Feel Good
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="FrequenceNovelas.fr" tvg-name="Frequence Novelas" group-title="Series" tvg-language="fra" tvg-quality="1080p",Frequence Novelas
 https://d20oth1416y9a1.cloudfront.net/playlist/amg00711-zylofast-frequencenovelas-rakutenus/playlist.m3u8
@@ -957,6 +966,9 @@ https://edge20.vedge.infomaniak.com/livecast/ik:33dm08/manifest.m3u8
 #EXTINF:-1 tvg-id="T18.fr" tvg-name="T18" group-title="General" tvg-language="fra" tvg-quality="720p",T18
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/t18/live.livx/playlist.m3u8
 
+#EXTINF:-1 tvg-id="T18.fr" tvg-name="T18" group-title="General" tvg-language="fra" tvg-quality="720p",T18
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/t18/live.livx/playlist.m3u8
+
 #EXTINF:-1 tvg-id="T18.fr" tvg-name="T18" group-title="General" tvg-language="fra" tvg-quality="1080p",T18
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/t18/t18-dm.m3u8
 
@@ -1179,6 +1191,9 @@ https://jmp2.uk/plu-5f914f4b36d67d0007a91a04.m3u8
 
 #EXTINF:-1 tvg-id="Turbo.de" tvg-name="Turbo" group-title="Entertainment" tvg-language="fra" tvg-quality="720p",Turbo
 https://jmp2.uk/plu-66f55c3955567d0008ef9b68.m3u8
+
+#EXTINF:-1 tvg-id="TVAlBayane.ci" tvg-name="TV Al Bayane" group-title="Religious" tvg-language="fra" tvg-quality="1080p",TV Al Bayane
+https://api.albayane.ci/streams/tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TVAlsace.fr" tvg-name="TV Alsace" group-title="General" tvg-language="fra" tvg-quality="1080p",TV Alsace
 https://tvs.kasumay.international/hls/radioalsace.m3u8

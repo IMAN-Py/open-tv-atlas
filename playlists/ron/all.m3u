@@ -131,9 +131,6 @@ https://www.bucovinatv.ro/proxy/video/playlist.m3u8
 #EXTINF:-1 tvg-id="BusuiocTV.md" tvg-name="Busuioc TV" group-title="Music" tvg-language="ron" tvg-quality="1080p",Busuioc TV
 https://live.busuioctv.md/hls/busuioctv/index.m3u8
 
-#EXTINF:-1 tvg-id="CartoonitoCEE.uk" tvg-name="Cartoonito CEE" group-title="Kids" tvg-language="bul;ell;eng;hun;pol;ron;rus" tvg-quality="576i",Cartoonito CEE
-http://193.33.39.108:9019/play/a00t
-
 #EXTINF:-1 tvg-id="CartoonitoCEE.uk" tvg-name="Cartoonito CEE" group-title="Kids" tvg-language="ron" tvg-quality="576i",Cartoonito CEE
 https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/bomer/usergenrx2c86jey.m3u8
 
@@ -145,6 +142,9 @@ https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13.m3u8
 
 #EXTINF:-1 tvg-id="Chefiro.ro" tvg-name="Chefi.ro" group-title="Cooking" tvg-language="eng;ron" tvg-quality="1080i",Chefi.ro
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13_5000k.m3u8
+
+#EXTINF:-1 tvg-id="CineMaraton.ro" tvg-name="CineMaraton" group-title="Movies" tvg-language="ron" tvg-quality="480p",CineMaraton
+https://live.colatvromania.com/cinemaraton/manifest
 
 #EXTINF:-1 tvg-id="CinemaratonPlus.ro" tvg-name="Cinemaraton Plus" group-title="Movies" tvg-language="ron" tvg-quality="1080i",Cinemaraton Plus
 https://hls02ns.antenaplay.ro/hls/cinemaraton-plus-hd/index.m3u8
@@ -182,6 +182,12 @@ https://live77cdn2.antenaplay.ro/live2_fast/ch4/stream.m3u8
 #EXTINF:-1 tvg-id="Digi24.ro" tvg-name="Digi 24" group-title="News" tvg-language="ron" tvg-quality="720p",Digi 24
 https://edge-ar.rcs-rds.ro/digi24ar/index.m3u8
 
+#EXTINF:-1 tvg-id="DigiAnimalWorld.ro" tvg-name="Digi Animal World" group-title="Outdoor" tvg-language="ron" tvg-quality="480p",Digi Animal World
+https://live.colatvromania.com/digianimalw/manifest
+
+#EXTINF:-1 tvg-id="DigiLife.ro" tvg-name="Digi Life" group-title="Uncategorized" tvg-language="ron" tvg-quality="480p",Digi Life
+https://live.colatvromania.com/digilife/manifest
+
 #EXTINF:-1 tvg-id="DigiSport2.ro" tvg-name="Digi Sport 2" group-title="Sports" tvg-language="ron" tvg-quality="1080i",Digi Sport 2
 http://92.83.151.161:8808/play/a046/index.m3u8
 
@@ -193,6 +199,9 @@ https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk3%2Fu
 
 #EXTINF:-1 tvg-id="DigiSport4.ro" tvg-name="Digi Sport 4" group-title="Sports" tvg-language="ron" tvg-quality="1080i",Digi Sport 4
 http://92.83.151.161:8808/play/a04d/index.m3u8
+
+#EXTINF:-1 tvg-id="DigiWorld.ro" tvg-name="Digi World" group-title="General" tvg-language="ron" tvg-quality="480p",Digi World
+https://live.colatvromania.com/digiworld/manifest
 
 #EXTINF:-1 tvg-id="DisneyChannel.ro" tvg-name="Disney Channel" group-title="Kids" tvg-language="ron" tvg-quality="576i",Disney Channel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
@@ -237,6 +246,9 @@ https://hls02ns.antenaplay.ro/hls/favorit-sd/index.m3u8
 
 #EXTINF:-1 tvg-id="FavoritTV2.ro" tvg-name="Favorit TV2" group-title="Music" tvg-language="ron" tvg-quality="1080i",Favorit TV2
 http://91.235.165.117:8002/play/a00o/index.m3u8
+
+#EXTINF:-1 tvg-id="FilmMania.hu" tvg-name="Film Mania" group-title="Movies" tvg-language="ron" tvg-quality="480p",Film Mania
+https://live.colatvromania.com/filmmania/manifest
 
 #EXTINF:-1 tvg-id="FilmNow.ro" tvg-name="Film Now" group-title="Movies" tvg-language="ron" tvg-quality="576i",Film Now
 https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/df/usergendlg1ks0t2n.m3u8
@@ -458,6 +470,9 @@ https://live77cdn2.antenaplay.ro/live_ObservatorNews/live_ObservatorNews.m3u8
 #EXTINF:-1 tvg-id="OrizontTV.ro" tvg-name="Orizont TV" group-title="Music" tvg-language="ron" tvg-quality="576i",Orizont TV
 https://hls01ns.antenaplay.ro/hls/orizont-tv-sd/index.m3u8
 
+#EXTINF:-1 tvg-id="PrimaComedy.ro" tvg-name="Prima Comedy" group-title="Comedy" tvg-language="ron" tvg-quality="480p",Prima Comedy
+https://live.colatvromania.com/primacomedy/manifest
+
 #EXTINF:-1 tvg-id="PrimaNews.ro" tvg-name="Prima News" group-title="News" tvg-language="ron" tvg-quality="576i",Prima News
 https://hls02ns.antenaplay.ro/hls/prima-news-hd/index.m3u8
 
@@ -487,6 +502,9 @@ https://cachestar.privesc.eu/liniar/moldova/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ProArena.ro" tvg-name="Pro Arena" group-title="Uncategorized" tvg-language="ron" tvg-quality="1080p",Pro Arena
 http://91.235.165.117:8001/play/a082/index.m3u8
+
+#EXTINF:-1 tvg-id="ProCinema.ro" tvg-name="Pro Cinema" group-title="Movies" tvg-language="ron" tvg-quality="480p",Pro Cinema
+https://live.colatvromania.com/procinema/manifest
 
 #EXTINF:-1 tvg-id="PROTV.ro" tvg-name="PRO TV" group-title="Uncategorized" tvg-language="eng;ron" tvg-quality="1080p",PRO TV
 http://91.235.165.117:8001/play/a08s/index.m3u8

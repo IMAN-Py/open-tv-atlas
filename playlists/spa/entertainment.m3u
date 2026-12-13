@@ -493,9 +493,6 @@ https://streamtv12.ddns.net:5443/LiveApp/streams/193945633734205616732920.m3u8
 #EXTINF:-1 tvg-id="MetroTV.hn" tvg-name="Metro TV" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",Metro TV
 https://s.emisoras.tv:8081/metrotv/index.m3u8
 
-#EXTINF:-1 tvg-id="MiTV.py" tvg-name="MiTV" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",MiTV
-http://190.128.214.97:64333/play/a02w/index.m3u8
-
 #EXTINF:-1 tvg-id="MiTV.py" tvg-name="MiTV" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",MiTV
 https://rds3.desdeparaguay.net/mitv/mitv/playlist.m3u8
 
@@ -636,11 +633,17 @@ https://fox.hostlagarto.com:8081/pronemstv/playlist.m3u8
 #EXTINF:-1 tvg-id="PSN.mx" tvg-name="PSN" group-title="Entertainment;News" tvg-language="spa" tvg-quality="288p",PSN
 https://srspsn.live/live/livestream.m3u8
 
+#EXTINF:-1 tvg-id="Quantum.sv" tvg-name="Quantum" group-title="Animation;Entertainment;General;Series" tvg-language="spa" tvg-quality="1080p",Quantum
+https://cdn.kift.live/live/quantumtvla/index.m3u8
+
 #EXTINF:-1 tvg-id="RETV.do" tvg-name="R&E TV" group-title="Entertainment" tvg-language="spa" tvg-quality="480p",R&E TV
 https://cloud2.streaminglivehd.com:1936/8072/8072/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RadioCarnavalTV.es" tvg-name="Radio Carnaval TV" group-title="Entertainment;Music" tvg-language="spa" tvg-quality="720p",Radio Carnaval TV
 https://eu1.servers10.com:8081/8116/index.m3u8
+
+#EXTINF:-1 tvg-id="RadioLaNueva977FMTulcan.ec" tvg-name="Radio La Nueva 97.7 FM Tulcan" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Radio La Nueva 97.7 FM Tulcan
+https://sv72.ecuaradiotv.net/lanuevatv/live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RadioOmegaTV.hn" tvg-name="Radio Omega TV" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",Radio Omega TV
 https://5caf24a595d94.streamlock.net:1937/8142/8142/playlist.m3u8
@@ -650,9 +653,6 @@ https://edge.enhdtv.com/8054/index.m3u8
 
 #EXTINF:-1 tvg-id="RadioYguazuTV.ar" tvg-name="Radio Yguazu TV" group-title="Entertainment" tvg-language="spa" tvg-quality="480p",Radio Yguazu TV
 https://live.enhdtv.com:8081/radioiguazutv/index.m3u8
-
-#EXTINF:-1 tvg-id="RCNMas.co" tvg-name="RCN Mas" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",RCN Mas
-http://190.128.214.97:64333/play/a04v/index.m3u8
 
 #EXTINF:-1 tvg-id="RCNMas.co" tvg-name="RCN Mas" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",RCN Mas
 http://45.224.96.220:18000/play/a098/index.m3u8

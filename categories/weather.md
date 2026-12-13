@@ -4,7 +4,7 @@
 
 Browse live weather channels from the iptv-org collection. Use the worldwide M3U playlist or choose a language below. English appears first, followed by Farsi, then the other available languages.
 
-**17 channels · 33 stream entries**
+**18 channels · 34 stream entries**
 
 ## All languages
 
@@ -24,7 +24,7 @@ https://iman-py.github.io/open-tv-atlas/categories/weather.m3u
 | [German](../playlists/deu/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/weather.m3u` |
 | [Hindi](../playlists/hin/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/weather.m3u` |
 | [Japanese](../playlists/jpn/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/jpn/weather.m3u` |
-| [Spanish](../playlists/spa/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/weather.m3u` |
+| [Spanish](../playlists/spa/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/weather.m3u` |
 
 ## How to use this playlist
 

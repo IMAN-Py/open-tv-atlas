@@ -66,6 +66,9 @@ https://mmtvs.exliatycl.online/5plus/stream.m3u8
 #EXTINF:-1 tvg-id="5AABTV.ca" tvg-name="5AAB TV" group-title="Entertainment" tvg-language="pan" tvg-quality="720p",5AAB TV
 http://158.69.124.9:1935/5aabtv/5aabtv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="60DaysInbyAE.us" tvg-name="60 Days In by A&E" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",60 Days In by A&E
+https://jmp2.uk/stvp-USBD42000073E
+
 #EXTINF:-1 tvg-id="6ter.fr" tvg-name="6ter" group-title="Entertainment" tvg-language="fra" tvg-quality="720p",6ter
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8
 
@@ -864,6 +867,9 @@ https://lbgo.bozztv.com/ssh101/ssh101/d3tvnet/playlist.m3u8
 #EXTINF:-1 tvg-id="D3TV.ml" tvg-name="D3 TV" group-title="Entertainment" tvg-language="fra" tvg-quality="480p",D3 TV
 https://live20.bozztv.com/akamaissh101/ssh101/d3tvnet/playlist.m3u8
 
+#EXTINF:-1 tvg-id="DailyDramaChannel.il" tvg-name="Daily Drama Channel" group-title="Entertainment" tvg-language="eng;heb" tvg-quality="1080p",Daily Drama Channel
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/daily_drama/live.livx/playlist.m3u8
+
 #EXTINF:-1 tvg-id="Dangal2.in" tvg-name="Dangal 2" group-title="Entertainment" tvg-language="hin" tvg-quality="576p",Dangal 2
 http://107.167.16.138/Dangal2/index.m3u8?token=test
 
@@ -1241,6 +1247,9 @@ https://mumbai-edge.smartplaytv.in/ETVHD/index.m3u8
 
 #EXTINF:-1 tvg-id="ETVPlus.ee" tvg-name="ETV+" group-title="Entertainment" tvg-language="est;rus" tvg-quality="720p",ETV+
 https://sb.err.ee/live/etvpluss.m3u8
+
+#EXTINF:-1 tvg-id="EuroStar.tr" tvg-name="EuroStar" group-title="Entertainment" tvg-language="tur" tvg-quality="1080p",EuroStar
+https://parsa-tv.ya267961.workers.dev/Euro-Star
 
 #EXTINF:-1 tvg-id="EventyrligOppussing.se" tvg-name="Eventyrlig Oppussing" group-title="Entertainment" tvg-language="eng;nor" tvg-quality="720p",Eventyrlig Oppussing
 https://jmp2.uk/plu-61c1de93244e500007581d69.m3u8
@@ -2004,9 +2013,6 @@ http://99.27.51.147:8080/M6/index.m3u8
 #EXTINF:-1 tvg-id="M6.fr" tvg-name="M6" group-title="Entertainment" tvg-language="fra" tvg-quality="1080p",M6
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-id="M6International.fr" tvg-name="M6 International" group-title="Entertainment" tvg-language="fra" tvg-quality="576i",M6 International
-https://allinonereborn2.online/xc/index.php?id=356133
-
 #EXTINF:-1 tvg-id="MaasrangaTV.bd" tvg-name="Maasranga TV" group-title="Entertainment" tvg-language="ben" tvg-quality="720p",Maasranga TV
 http://tvsen5.aynascope.net/maasrangatv/index.m3u8
 
@@ -2249,9 +2255,6 @@ https://live77cdn2.antenaplay.ro/live2_mireasadoi/live2_mireasadoi.m3u8
 
 #EXTINF:-1 tvg-id="Mitplastikmareridt.se" tvg-name="Mit plastikmareridt" group-title="Entertainment" tvg-language="dan;eng" tvg-quality="720p",Mit plastikmareridt
 https://jmp2.uk/plu-643814ef479f6400086ff043.m3u8
-
-#EXTINF:-1 tvg-id="MiTV.py" tvg-name="MiTV" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",MiTV
-http://190.128.214.97:64333/play/a02w/index.m3u8
 
 #EXTINF:-1 tvg-id="MiTV.py" tvg-name="MiTV" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",MiTV
 https://rds3.desdeparaguay.net/mitv/mitv/playlist.m3u8
@@ -2561,6 +2564,9 @@ https://cdn01.setar.aw/Canal23/canal23/playlist.m3u8
 https://5f86a49aedff6.streamlock.net/nos_pais_24_7/nos_pais_24_7/playlist.m3u8
 
 #EXTINF:-1 tvg-id="NOW.tr" tvg-name="NOW" group-title="Entertainment" tvg-language="tur" tvg-quality="720p",NOW
+https://now-tv-m3u8.onrender.com/stream/nowtv.m3u8
+
+#EXTINF:-1 tvg-id="NOW.tr" tvg-name="NOW" group-title="Entertainment" tvg-language="tur" tvg-quality="720p",NOW
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
 
 #EXTINF:-1 tvg-id="NRK3.no" tvg-name="NRK3" group-title="Entertainment" tvg-language="nor" tvg-quality="1080i",NRK3
@@ -2622,6 +2628,9 @@ https://tv.vietanhtv.top/vieon/vieon.php?id=vie-giai-tri-hd
 
 #EXTINF:-1 tvg-id="OnePaschima.in" tvg-name="One Paschima" group-title="Entertainment" tvg-language="ory" tvg-quality="400p",One Paschima
 https://live.ekamraott.com/onepaschima/onepaschima/index.m3u8
+
+#EXTINF:-1 tvg-id="OneTV.dz" tvg-name="One TV" group-title="Entertainment" tvg-language="ara" tvg-quality="1080p",One TV
+http://edge01.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8
 
 #EXTINF:-1 tvg-id="OTV.ee" tvg-name="OTV" group-title="Entertainment" tvg-language="rus;ukr" tvg-quality="576i",OTV
 http://88.212.7.14/live/otv/playlist.m3u8
@@ -2936,6 +2945,9 @@ https://tvsen6.aynaott.com/3PjZZahm/index.m3u8
 #EXTINF:-1 tvg-id="QonaevMedia.kz" tvg-name="Qonaev Media" group-title="Entertainment" tvg-language="kaz;rus" tvg-quality="576i",Qonaev Media
 https://s.qonaevtv.kz/live/qonaev/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Quantum.sv" tvg-name="Quantum" group-title="Animation;Entertainment;General;Series" tvg-language="spa" tvg-quality="1080p",Quantum
+https://cdn.kift.live/live/quantumtvla/index.m3u8
+
 #EXTINF:-1 tvg-id="RETV.do" tvg-name="R&E TV" group-title="Entertainment" tvg-language="spa" tvg-quality="480p",R&E TV
 https://cloud2.streaminglivehd.com:1936/8072/8072/playlist.m3u8
 
@@ -2944,6 +2956,9 @@ https://jmp2.uk/plu-698ddf5a8c21a5f2d64c14a8.m3u8
 
 #EXTINF:-1 tvg-id="RadioCarnavalTV.es" tvg-name="Radio Carnaval TV" group-title="Entertainment;Music" tvg-language="spa" tvg-quality="720p",Radio Carnaval TV
 https://eu1.servers10.com:8081/8116/index.m3u8
+
+#EXTINF:-1 tvg-id="RadioLaNueva977FMTulcan.ec" tvg-name="Radio La Nueva 97.7 FM Tulcan" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Radio La Nueva 97.7 FM Tulcan
+https://sv72.ecuaradiotv.net/lanuevatv/live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RadioMoldovaTineret.md" tvg-name="Radio Moldova Tineret" group-title="Entertainment" tvg-language="ron" tvg-quality="1080p",Radio Moldova Tineret
 https://radiolive.trm.md:8001/hls_rmt/tineret.m3u8
@@ -2974,9 +2989,6 @@ https://streaming.tvnepal.com:19360/raynewsdaily/480p.m3u8
 
 #EXTINF:-1 tvg-id="RayTVHD.np" tvg-name="Ray TV HD" group-title="Entertainment;General" tvg-language="mai;nep" tvg-quality="1080p",Ray TV HD
 https://streaming.tvnepal.com:19360/raynewsdaily/720p.m3u8
-
-#EXTINF:-1 tvg-id="RCNMas.co" tvg-name="RCN Mas" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",RCN Mas
-http://190.128.214.97:64333/play/a04v/index.m3u8
 
 #EXTINF:-1 tvg-id="RCNMas.co" tvg-name="RCN Mas" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",RCN Mas
 http://45.224.96.220:18000/play/a098/index.m3u8

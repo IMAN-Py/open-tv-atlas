@@ -4,7 +4,7 @@
 
 Find free Basque live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**8 channels · 10 stream entries**
+**9 channels · 11 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/eus/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/eus/all.m3u` |
+| All channels | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/eus/all.m3u` |
 | HD | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/eus/hd.m3u` |
-| SD / unknown | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/eus/sd.m3u` |
+| SD / unknown | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/eus/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -26,7 +26,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Entertainment | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/eus/entertainment.m3u` |
-| General | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/eus/general.m3u` |
+| General | 7 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/eus/general.m3u` |
 | Public | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/eus/public.m3u` |
 
 ## Included channels
@@ -35,6 +35,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 
 | Channel | Channel ID | Reported quality | Streams |
 | --- | --- | --- | ---: |
+| 28 Kanala Tolosa | 28KanalaTolosa.es | 576i | 1 |
 | Durangaldeko Telebista | DurangaldekoTelebista.es | 576p | 1 |
 | ETB 1 | ETB1.es | 1080p | 1 |
 | ETB Events 1 | ETBEvents1.es | 1080p | 1 |

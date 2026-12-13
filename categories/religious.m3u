@@ -328,6 +328,9 @@ https://627bb251f23c7.streamlock.net:444/Alientoenvivo/Alientoenvivo/playlist.m3
 #EXTINF:-1 tvg-id="AlistiqamaTV.om" tvg-name="Alistiqama TV" group-title="Religious" tvg-language="ara" tvg-quality="576p",Alistiqama TV
 https://jmc-live.ercdn.net/alistiqama/alistiqama.m3u8
 
+#EXTINF:-1 tvg-id="AlkalemaTV.us" tvg-name="Alkalema TV" group-title="Religious" tvg-language="ara" tvg-quality="1080p",Alkalema TV
+https://ca1.buximedia.com/coa/alkalema/index.m3u8
+
 #EXTINF:-1 tvg-id="AlkarmaTVAustralia.us" tvg-name="Alkarma TV Australia" group-title="Religious" tvg-language="ara" tvg-quality="1080p",Alkarma TV Australia
 https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmaau.smil/playlist.m3u8
 
@@ -803,6 +806,9 @@ http://media.smc-host.com:1935/cycnow.com/cyc2/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ChristianYouthChannelCYC.us" tvg-name="Christian Youth Channel CYC" group-title="Kids;Religious" tvg-language="eng" tvg-quality="1080p",Christian Youth Channel CYC
 http://media3.smc-host.com:1935/cycnow.com/smil:cyc.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ChristianYouthChannelCYC.us" tvg-name="Christian Youth Channel CYC" group-title="Kids;Religious" tvg-language="eng" tvg-quality="1080p",Christian Youth Channel CYC
+https://m1.livecdn.io/redirect/cycnow.com/cyc.smil?type=m3u8
 
 #EXTINF:-1 tvg-id="CieloTV.do" tvg-name="Cielo TV" group-title="Religious" tvg-language="spa" tvg-quality="1080p",Cielo TV
 https://streaming.servervideo.net:1936/cielotv/cielotv/playlist.m3u8
@@ -3145,6 +3151,9 @@ https://hdbox.chunklistv.com/live?stream=3abn-nicaragua
 #EXTINF:-1 tvg-id="TV7Albania.al" tvg-name="TV 7 Albania" group-title="Religious" tvg-language="sqi" tvg-quality="576i",TV 7 Albania
 https://vs.sednastream.com:1936/tv7/tv7/playlist.m3u8
 
+#EXTINF:-1 tvg-id="TVAlBayane.ci" tvg-name="TV Al Bayane" group-title="Religious" tvg-language="fra" tvg-quality="1080p",TV Al Bayane
+https://api.albayane.ci/streams/tv/playlist.m3u8
+
 #EXTINF:-1 tvg-id="TVAparecida.br" tvg-name="TV Aparecida" group-title="Religious" tvg-language="por" tvg-quality="720p",TV Aparecida
 http://170.83.16.50/TV_APARECIDA/index.m3u8
 
@@ -3277,6 +3286,9 @@ https://cloud.tvomix.com/TVOJESUS/index.m3u8
 #EXTINF:-1 tvg-id="UncionTV.hn" tvg-name="Uncion TV" group-title="Religious" tvg-language="spa" tvg-quality="1080p",Uncion TV
 #EXTVLCOPT:http-referrer=https://multicablemas.com/
 https://restreamer.multicable.hn/memfs/2846d90c-9817-4032-bf07-c1f8f4e54c4f.m3u8
+
+#EXTINF:-1 tvg-id="UncionTV.us" tvg-name="Uncion TV" group-title="Religious" tvg-language="spa" tvg-quality="1080p",Uncion TV
+https://edge.enhdtv.com/unciontv/index.m3u8
 
 #EXTINF:-1 tvg-id="UnifeTV.ar" tvg-name="Unife TV" group-title="Religious" tvg-language="spa" tvg-quality="720p",Unife TV
 https://cdn.mycloudstream.io/hls/live/broadcast/pgv5kerk/index.m3u8

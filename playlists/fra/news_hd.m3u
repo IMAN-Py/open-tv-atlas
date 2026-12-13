@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="7Info.ci" tvg-name="7 Info" group-title="News" tvg-language="fra" tvg-quality="1080p",7 Info
+https://stream.7info.net/live/7info/index.m3u8
+
 #EXTINF:-1 tvg-id="Africa24.fr" tvg-name="Africa 24" group-title="News" tvg-language="fra" tvg-quality="1080p",Africa 24
 https://africa24.vedge.infomaniak.com/livecast/ik:africa24/manifest.m3u8
 

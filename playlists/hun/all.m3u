@@ -60,17 +60,11 @@ https://cloudfront44.lexanetwork.com:1344/freerelay/babolnatv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="BudapestEuropaTelevizio.hu" tvg-name="Budapest Europa Televizio" group-title="General" tvg-language="hun" tvg-quality="576p",Budapest Europa Televizio
 https://cloudfront44.lexanetwork.com:1344/freerelay/bpetv.sdp/playlist.m3u8
 
-#EXTINF:-1 tvg-id="CanalPlusActionEurope.nl" tvg-name="Canal+ Action Europe" group-title="Movies" tvg-language="hun" tvg-quality="576i",Canal+ Action Europe
-http://193.33.39.108:9016/play/a02n
-
-#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk" tvg-name="Cartoon Network CEE" group-title="Animation;Kids" tvg-language="hun" tvg-quality="576i",Cartoon Network CEE
-http://193.33.39.108:9007/play/a00l
-
-#EXTINF:-1 tvg-id="CartoonitoCEE.uk" tvg-name="Cartoonito CEE" group-title="Kids" tvg-language="bul;ell;eng;hun;pol;ron;rus" tvg-quality="576i",Cartoonito CEE
-http://193.33.39.108:9019/play/a00t
-
 #EXTINF:-1 tvg-id="CityTV.hu" tvg-name="City TV" group-title="General" tvg-language="hun" tvg-quality="576i",City TV
 https://citytv.hu/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CoolTV.hu" tvg-name="Cool TV" group-title="Lifestyle" tvg-language="hun" tvg-quality="1080p",Cool TV
+http://141.94.193.53/Cool_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="CsurgoTV.hu" tvg-name="Csurgo TV" group-title="General" tvg-language="hun" tvg-quality="720p",Csurgo TV
 http://79.120.178.90:1935/csurgotv/csurgolive/playlist.m3u8
@@ -153,10 +147,6 @@ http://88.212.7.14/live/test_fem3_atktv/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/film_cafe/index.m3u8
 
-#EXTINF:-1 tvg-id="FilmMania.hu" tvg-name="Film Mania" group-title="Movies" tvg-language="hun" tvg-quality="576i",Film Mania
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://205.237.104.26:8080/stream/340/index.m3u8
-
 #EXTINF:-1 tvg-id="FilmPlus.hu" tvg-name="Film+" group-title="Movies" tvg-language="hun" tvg-quality="576i",Film+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/film_plus_hun_atk/index.m3u8
@@ -206,6 +196,9 @@ https://cloudfront44.lexanetwork.com:1344/relay44_1/HDE043.sdp/playlist.m3u8
 
 #EXTINF:-1 tvg-id="HangulatTV.hu" tvg-name="Hangulat TV" group-title="Lifestyle" tvg-language="hun" tvg-quality="720p",Hangulat TV
 https://iptv01.eurocable.co.hu/EC-HANGULATTV/index.m3u8
+
+#EXTINF:-1 tvg-id="HBO3CentralEurope.hu" tvg-name="HBO 3 Central Europe" group-title="Movies;Series" tvg-language="hun" tvg-quality="1080p",HBO 3 Central Europe
+http://141.94.193.53/HBO3_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="HegyvidekTV.hu" tvg-name="Hegyvidek TV" group-title="General" tvg-language="hun" tvg-quality="576i",Hegyvidek TV
 https://iptv02.eurocable.co.hu:15400/EC-HEGYVIDEKTV-FTA/index.m3u8
@@ -584,10 +577,6 @@ http://88.212.7.14/live/viasat3/index.m3u8
 #EXTINF:-1 tvg-id="Viasat6.hu" tvg-name="Viasat 6" group-title="Uncategorized" tvg-language="eng;hun" tvg-quality="576i",Viasat 6
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/viasat6/index.m3u8
-
-#EXTINF:-1 tvg-id="ViasatExplore.hu" tvg-name="Viasat Explore" group-title="Documentary" tvg-language="hun" tvg-quality="576i",Viasat Explore
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://205.237.104.26:8080/stream/345/index.m3u8
 
 #EXTINF:-1 tvg-id="ViasatHistory.hu" tvg-name="Viasat History" group-title="Documentary" tvg-language="hun" tvg-quality="576i",Viasat History
 http://193.33.39.108:9007/play/a00p

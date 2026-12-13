@@ -4,7 +4,7 @@
 
 Find free Bengali live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**94 channels · 163 stream entries**
+**92 channels · 161 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/ben/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 163 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/all.m3u` |
-| HD | 90 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/hd.m3u` |
-| SD / unknown | 73 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/sd.m3u` |
+| All channels | 161 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/all.m3u` |
+| HD | 89 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/hd.m3u` |
+| SD / unknown | 72 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -26,10 +26,10 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 2 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/sports.m3u` |
-| Movies | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/movies.m3u` |
+| Movies | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/movies.m3u` |
 | News | 26 | 46 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/news.m3u` |
 | Music | 5 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/music.m3u` |
-| Kids | 3 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/kids.m3u` |
+| Kids | 2 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/kids.m3u` |
 | Documentary | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/documentary.m3u` |
 | Entertainment | 13 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/entertainment.m3u` |
 | Business | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/business.m3u` |
@@ -86,7 +86,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | High News | HighNews.in | 480p | 1 |
 | Ion TV | IonTV.uk | 576p | 1 |
 | Iqra Bangla | IqraBangla.uk | 576p | 1 |
-| Jalsha Movies | JalshaMovies.in | 1080p | 1 |
 | JonmoBhumi TV | JonmoBhumiTV.au | 720p | 1 |
 | JTBS Classic | JTBSClassic.in | 480p | 1 |
 | Khushboo Bangla | KhushbooBangla.in | 576p, 720p | 4 |
@@ -107,7 +106,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | News Live Bangla | NewsLiveBangla.in | 576p | 3 |
 | News18 Bangla | News18Bangla.in | 1080p | 2 |
 | Nexus TV | NexusTV.bd | 576p | 1 |
-| Nickelodeon | Nickelodeon.in | 576i | 1 |
 | NK TV Bangla | NKTVBangla.in | 576p | 1 |
 | NTV | NTV.bd | 720p | 1 |
 | Onkar News | OnkarNews.in | 1080p | 1 |

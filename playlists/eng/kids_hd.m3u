@@ -2,6 +2,9 @@
 #EXTINF:-1 tvg-id="3ABNKids.us" tvg-name="3ABN Kids" group-title="Animation;Kids;Religious" tvg-language="eng" tvg-quality="720p",3ABN Kids
 https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8
 
+#EXTINF:-1 tvg-id="4KidsTV.dz" tvg-name="4Kids TV" group-title="Kids" tvg-language="ara;eng;fra" tvg-quality="1080p",4Kids TV
+http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8
+
 #EXTINF:-1 tvg-id="90sKids.us" tvg-name="90's Kids" group-title="Kids" tvg-language="eng" tvg-quality="720p",90's Kids
 https://jmp2.uk/plu-6452c814939a590008567a3b.m3u8
 
@@ -126,6 +129,9 @@ http://media.smc-host.com:1935/cycnow.com/cyc2/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ChristianYouthChannelCYC.us" tvg-name="Christian Youth Channel CYC" group-title="Kids;Religious" tvg-language="eng" tvg-quality="1080p",Christian Youth Channel CYC
 http://media3.smc-host.com:1935/cycnow.com/smil:cyc.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ChristianYouthChannelCYC.us" tvg-name="Christian Youth Channel CYC" group-title="Kids;Religious" tvg-language="eng" tvg-quality="1080p",Christian Youth Channel CYC
+https://m1.livecdn.io/redirect/cycnow.com/cyc.smil?type=m3u8
 
 #EXTINF:-1 tvg-id="DisneyChannel.us" tvg-name="Disney Channel" group-title="Kids" tvg-language="eng;spa" tvg-quality="720p",Disney Channel
 http://4.30.180.36:8420/disneychannel/index.m3u8?token=test
@@ -412,9 +418,6 @@ https://jmp2.uk/plu-61c09ac98a80a4000703f992.m3u8
 
 #EXTINF:-1 tvg-id="SvampeBobFirkant.se" tvg-name="SvampeBob Firkant" group-title="Kids" tvg-language="eng;nor" tvg-quality="720p",SvampeBob Firkant
 https://jmp2.uk/plu-61c1d59a244e500007581861.m3u8
-
-#EXTINF:-1 tvg-id="TeenNick.pl" tvg-name="TeenNick" group-title="Kids" tvg-language="eng" tvg-quality="1080p",TeenNick
-https://allinonereborn2.online/xc/index.php?id=689741
 
 #EXTINF:-1 tvg-id="Teletubbies.uk" tvg-name="Teletubbies" group-title="Kids" tvg-language="eng" tvg-quality="720p",Teletubbies
 https://dv8lsrd8fecw9.cloudfront.net/master.m3u8

@@ -274,9 +274,6 @@ https://ebsonair.ebs.co.kr/plus2familypc/familypc1m/playlist.m3u8
 #EXTINF:-1 tvg-id="EducaTV.ec" tvg-name="Educa TV" group-title="Education" tvg-language="spa" tvg-quality="720p",Educa TV
 https://avm.ecuamedia.net/educatv/live/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Educanal.py" tvg-name="Educanal" group-title="Education" tvg-language="spa" tvg-quality="1080p",Educanal
-http://190.128.214.97:64333/play/a011/index.m3u8
-
 #EXTINF:-1 tvg-id="EdutainmentTV.mn" tvg-name="Edutainment TV" group-title="Education;Entertainment" tvg-language="mon" tvg-quality="1080p",Edutainment TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/Education/DASH-FTA/Education.mpd

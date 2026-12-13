@@ -378,6 +378,9 @@ https://hls1.wtnet.de/noa4hh/apple/wifi6500.m3u8
 #EXTINF:-1 tvg-id="noa4Norderstedt.de" tvg-name="noa4 Norderstedt" group-title="General" tvg-language="deu" tvg-quality="1080p",noa4 Norderstedt
 https://hls1.wtnet.de/noa4/apple/wifi6500.m3u8
 
+#EXTINF:-1 tvg-id="NordTV24.de" tvg-name="NordTV24" group-title="General" tvg-language="deu" tvg-quality="1080p",NordTV24
+https://live.nordtv24.eu/live_ntv24_b08e4fc321864e90/index.m3u8
+
 #EXTINF:-1 tvg-id="NRWision.de" tvg-name="NRWision" group-title="Education" tvg-language="deu" tvg-quality="1080p",NRWision
 https://fms.nrwision.de/live/ngrp:livestreamHD.stream/playlist.m3u8
 

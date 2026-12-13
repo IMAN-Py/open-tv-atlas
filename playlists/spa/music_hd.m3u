@@ -38,6 +38,9 @@ https://streaming.onnethn.com/Bandamax/index.m3u8
 #EXTINF:-1 tvg-id="BTATV.ve" tvg-name="BTA TV" group-title="Music" tvg-language="spa" tvg-quality="720p",BTA TV
 https://cloud.fastchannel.es/manifiest/hls/prog9/btatv.m3u8
 
+#EXTINF:-1 tvg-id="CadenaEliteGranada.es" tvg-name="Cadena Elite Granada" group-title="Music" tvg-language="spa" tvg-quality="720p",Cadena Elite Granada
+https://cloudvideo.servers10.com:8081/8004/index.m3u8
+
 #EXTINF:-1 tvg-id="Canal3KMKTV.cr" tvg-name="Canal 3 KMK TV" group-title="Music" tvg-language="spa" tvg-quality="720p",Canal 3 KMK TV
 https://live20.bozztv.com/giatv/giatv-KMKTV/KMKTV/chunks.m3u8
 
@@ -242,9 +245,6 @@ https://jmp2.uk/plu-62b218fc511d4b00070ddc0c.m3u8
 https://cloudvideo.servers10.com:8081/8032/index.m3u8
 
 #EXTINF:-1 tvg-id="MusicTop.ar" tvg-name="MusicTop" group-title="Music" tvg-language="spa" tvg-quality="1080p",MusicTop
-http://190.128.214.97:64333/play/a06o/index.m3u8
-
-#EXTINF:-1 tvg-id="MusicTop.ar" tvg-name="MusicTop" group-title="Music" tvg-language="spa" tvg-quality="1080p",MusicTop
 https://stream-gtlc.telecentro.net.ar/hls/musictophls/0/playlist.m3u8
 
 #EXTINF:-1 tvg-id="OndaValenciaTV.es" tvg-name="Onda Valencia TV" group-title="Music;News" tvg-language="spa" tvg-quality="720p",Onda Valencia TV
@@ -275,6 +275,9 @@ https://183.bozztv.com/ssh101/ssh101/pratteltvperu/playlist.m3u8
 #EXTINF:-1 tvg-id="QuieroMusicaenmiIdioma.ar" tvg-name="Quiero Musica en mi Idioma" group-title="Music" tvg-language="spa" tvg-quality="1080p",Quiero Musica en mi Idioma
 http://158.172.155.130:8000/play/a00a/index.m3u8
 
+#EXTINF:-1 tvg-id="RadioBonita1067FMLaMana.ec" tvg-name="Radio Bonita 106.7 FM La Mana" group-title="Music" tvg-language="spa" tvg-quality="720p",Radio Bonita 106.7 FM La Mana
+https://cloudvideo.servers10.com:8081/8154/index.m3u8
+
 #EXTINF:-1 tvg-id="RadioCarnavalTV.es" tvg-name="Radio Carnaval TV" group-title="Entertainment;Music" tvg-language="spa" tvg-quality="720p",Radio Carnaval TV
 https://eu1.servers10.com:8081/8116/index.m3u8
 
@@ -296,8 +299,20 @@ https://stmv5.voxtvhd.com.br/edelweisstv/edelweisstv/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioEdelweiss.cl" tvg-name="Radio Edelweiss" group-title="Music" tvg-language="spa" tvg-quality="720p",Radio Edelweiss
 https://vmix.dyndns.biz/Edelweiss/index.m3u8
 
+#EXTINF:-1 tvg-id="RadioFantastica989FMTulcan.ec" tvg-name="Radio Fantastica 98.9 FM Tulcan" group-title="Music" tvg-language="spa" tvg-quality="1080p",Radio Fantastica 98.9 FM Tulcan
+http://190.107.232.9:8082/livestream/stream.m3u8
+
+#EXTINF:-1 tvg-id="RadioFMMundoQuito.ec" tvg-name="Radio FM Mundo Quito" group-title="Music" tvg-language="spa" tvg-quality="1080p",Radio FM Mundo Quito
+https://video2.makrodigital.com/fmmundo/fmmundo/playlist.m3u8
+
 #EXTINF:-1 tvg-id="RadioIdeal.hn" tvg-name="Radio Ideal" group-title="Music" tvg-language="spa" tvg-quality="720p",Radio Ideal
 https://www.idealfm104-7.com/hls/0/stream.m3u8
+
+#EXTINF:-1 tvg-id="RadioLaKalle969FMBogota.co" tvg-name="Radio La Kalle 96.9 FM Bogota" group-title="Music" tvg-language="spa" tvg-quality="1080p",Radio La Kalle 96.9 FM Bogota
+http://200.122.223.13:55000/play/la-kalle-tdt/index.m3u8
+
+#EXTINF:-1 tvg-id="RadioLaKalle969FMBogota.co" tvg-name="Radio La Kalle 96.9 FM Bogota" group-title="Music" tvg-language="spa" tvg-quality="720p",Radio La Kalle 96.9 FM Bogota
+https://mdstrm.com/live-stream-playlist/58d191f07290fbb058025843.m3u8
 
 #EXTINF:-1 tvg-id="RadioLaSerenaTV.cl" tvg-name="Radio La Serena TV" group-title="Music" tvg-language="spa" tvg-quality="720p",Radio La Serena TV
 https://5ff3d9babae13.streamlock.net/chrgkqgkyb/chrgkqgkyb/playlist.m3u8
@@ -313,6 +328,9 @@ https://video.compuwebecuador.com:3672/live/onlineeclive.m3u8
 
 #EXTINF:-1 tvg-id="RadioPudahuel.cl" tvg-name="Radio Pudahuel" group-title="Music" tvg-language="spa" tvg-quality="720p",Radio Pudahuel
 https://unlimited2-cl-isp.dps.live/pudahueltv/pudahueltv.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RadioPuntoRojo897FMGuayaquil.ec" tvg-name="Radio Punto Rojo 89.7 FM Guayaquil" group-title="Music" tvg-language="spa" tvg-quality="1080p",Radio Punto Rojo 89.7 FM Guayaquil
+https://video.makrodigital.com/radiopuntorojo/radiopuntorojo/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RadioRealpolitik.ar" tvg-name="Radio Realpolitik" group-title="Music" tvg-language="spa" tvg-quality="720p",Radio Realpolitik
 https://vivo.solumedia.com:19360/realpolitik/realpolitik.m3u8
@@ -361,9 +379,6 @@ https://streaming.purum.cl/ritoquetv/index.m3u8
 
 #EXTINF:-1 tvg-id="RitoqueTV.cl" tvg-name="Ritoque TV" group-title="Music" tvg-language="spa" tvg-quality="720p",Ritoque TV
 https://v2.tustreaming.cl/unetev/index.m3u8
-
-#EXTINF:-1 tvg-id="RockPop.ar" tvg-name="Rock & Pop" group-title="Music" tvg-language="spa" tvg-quality="1080p",Rock & Pop
-http://190.128.214.97:64333/play/a032/index.m3u8
 
 #EXTINF:-1 tvg-id="RTVVida.es" tvg-name="RTV Vida" group-title="Music" tvg-language="spa" tvg-quality="1080p",RTV Vida
 https://vidartv2.todostreaming.es/live/radiovida-emisiontvhd.m3u8

@@ -4,7 +4,7 @@
 
 Find free Panjabi live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**72 channels · 177 stream entries**
+**72 channels · 176 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/pan/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 177 | `https://iman-py.github.io/open-tv-atlas/playlists/pan/all.m3u` |
+| All channels | 176 | `https://iman-py.github.io/open-tv-atlas/playlists/pan/all.m3u` |
 | HD | 96 | `https://iman-py.github.io/open-tv-atlas/playlists/pan/hd.m3u` |
-| SD / unknown | 81 | `https://iman-py.github.io/open-tv-atlas/playlists/pan/sd.m3u` |
+| SD / unknown | 80 | `https://iman-py.github.io/open-tv-atlas/playlists/pan/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -30,7 +30,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Music | 9 | 30 | `https://iman-py.github.io/open-tv-atlas/playlists/pan/music.m3u` |
 | Entertainment | 11 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/pan/entertainment.m3u` |
 | Comedy | 1 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/pan/comedy.m3u` |
-| Culture | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/pan/culture.m3u` |
+| Culture | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/pan/culture.m3u` |
 | General | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/pan/general.m3u` |
 | Religious | 14 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/pan/religious.m3u` |
 
@@ -53,7 +53,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Chintpurni Live | ChintpurniLive.in | 360p, 720p | 2 |
 | D5 Channel Punjabi | D5ChannelPunjabi.in | 1080p | 2 |
 | Daily Post TV | DailyPostTV.in | 1080p, 576p | 3 |
-| DD Punjabi | DDPunjabi.in | 504p, 576p | 2 |
+| DD Punjabi | DDPunjabi.in | 504p | 1 |
 | Desi Channel | DesiChannel.in | 1080p, 720p | 2 |
 | Divya Bhajan | DivyaBhajan.in | 1080p | 1 |
 | Diya TV | DiyaTV.us | 1080p | 1 |

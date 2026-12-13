@@ -2,6 +2,9 @@
 #EXTINF:-1 tvg-id="EdessaTV.tr" tvg-name="Edessa TV" group-title="Entertainment" tvg-language="tur" tvg-quality="1080p",Edessa TV
 https://canli.edessatv.com/hls/stream.m3u8
 
+#EXTINF:-1 tvg-id="EuroStar.tr" tvg-name="EuroStar" group-title="Entertainment" tvg-language="tur" tvg-quality="1080p",EuroStar
+https://parsa-tv.ya267961.workers.dev/Euro-Star
+
 #EXTINF:-1 tvg-id="Kanal7.tr" tvg-name="Kanal 7" group-title="Entertainment" tvg-language="tur" tvg-quality="1080p",Kanal 7
 https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8
 
@@ -36,6 +39,9 @@ http://212.42.111.152:8080/hls/manas.m3u8
 
 #EXTINF:-1 tvg-id="MCTV.de" tvg-name="MC TV" group-title="Entertainment" tvg-language="deu;tur" tvg-quality="720p",MC TV
 https://rrr.sz.xlcdn.com/?account=mceutv&file=mc2&output=playlist.m3u8&protocol=https&service=wowza&type=live
+
+#EXTINF:-1 tvg-id="NOW.tr" tvg-name="NOW" group-title="Entertainment" tvg-language="tur" tvg-quality="720p",NOW
+https://now-tv-m3u8.onrender.com/stream/nowtv.m3u8
 
 #EXTINF:-1 tvg-id="NOW.tr" tvg-name="NOW" group-title="Entertainment" tvg-language="tur" tvg-quality="720p",NOW
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8

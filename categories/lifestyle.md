@@ -4,7 +4,7 @@
 
 Browse live lifestyle channels from the iptv-org collection. Use the worldwide M3U playlist or choose a language below. English appears first, followed by Farsi, then the other available languages.
 
-**148 channels · 223 stream entries**
+**150 channels · 224 stream entries**
 
 ## All languages
 
@@ -25,10 +25,11 @@ https://iman-py.github.io/open-tv-atlas/categories/lifestyle.m3u
 | [Chinese](../playlists/zho/README.md) | 10 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/lifestyle.m3u` |
 | [Czech](../playlists/ces/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/lifestyle.m3u` |
 | [Danish](../playlists/dan/README.md) | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/lifestyle.m3u` |
-| [French](../playlists/fra/README.md) | 11 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/lifestyle.m3u` |
+| [French](../playlists/fra/README.md) | 11 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/lifestyle.m3u` |
 | [German](../playlists/deu/README.md) | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/lifestyle.m3u` |
+| [Hebrew](../playlists/heb/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/lifestyle.m3u` |
 | [Hindi](../playlists/hin/README.md) | 3 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/lifestyle.m3u` |
-| [Hungarian](../playlists/hun/README.md) | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/lifestyle.m3u` |
+| [Hungarian](../playlists/hun/README.md) | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/lifestyle.m3u` |
 | [Indonesian](../playlists/ind/README.md) | 4 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/lifestyle.m3u` |
 | [Italian](../playlists/ita/README.md) | 8 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/lifestyle.m3u` |
 | [Kannada](../playlists/kan/README.md) | 1 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/kan/lifestyle.m3u` |

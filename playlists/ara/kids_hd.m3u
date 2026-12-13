@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="4KidsTV.dz" tvg-name="4Kids TV" group-title="Kids" tvg-language="ara;eng;fra" tvg-quality="1080p",4Kids TV
+http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8
+
 #EXTINF:-1 tvg-id="AtfalMawahebTV.sa" tvg-name="Atfal & Mawaheb TV" group-title="Kids" tvg-language="ara" tvg-quality="1080p",Atfal & Mawaheb TV
 https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8
 
@@ -10,6 +13,9 @@ https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
 
 #EXTINF:-1 tvg-id="KoogiTV.eg" tvg-name="Koogi TV" group-title="Kids;Religious" tvg-language="ara" tvg-quality="1080p",Koogi TV
 https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MBC3.ae" tvg-name="MBC 3" group-title="Kids" tvg-language="ara" tvg-quality="1080p",MBC 3
+http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8
 
 #EXTINF:-1 tvg-id="MBC3USA.us" tvg-name="MBC 3 USA" group-title="Kids" tvg-language="ara;eng" tvg-quality="1080p",MBC 3 USA
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8

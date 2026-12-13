@@ -14,6 +14,9 @@ https://stream.4fun.tv:8889/hd/kids_hd_high.m3u8
 #EXTINF:-1 tvg-id="4FunKids.pl" tvg-name="4 Fun Kids" group-title="Kids" tvg-language="pol" tvg-quality="576i",4 Fun Kids
 https://stream.4fun.tv:8889/hls/4fk.m3u8
 
+#EXTINF:-1 tvg-id="4KidsTV.dz" tvg-name="4Kids TV" group-title="Kids" tvg-language="ara;eng;fra" tvg-quality="1080p",4Kids TV
+http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8
+
 #EXTINF:-1 tvg-id="90sKids.us" tvg-name="90's Kids" group-title="Kids" tvg-language="eng" tvg-quality="720p",90's Kids
 https://jmp2.uk/plu-6452c814939a590008567a3b.m3u8
 
@@ -22,6 +25,9 @@ https://jmp2.uk/plu-6452c77ed3fdde00080eb3a8.m3u8
 
 #EXTINF:-1 tvg-id="9Go.au" tvg-name="9Go!" group-title="Entertainment;Kids" tvg-language="eng" tvg-quality="720p",9Go!
 https://9now-livestreams.akamaized.net/hls/live/2008312/go-syd/master.m3u8
+
+#EXTINF:-1 tvg-id="APlusKids.il" tvg-name="A+ Kids" group-title="Kids" tvg-language="heb" tvg-quality="1080p",A+ Kids
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/a_plus/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ABCEntertains.au" tvg-name="ABC Entertains" group-title="Education;Kids" tvg-language="eng" tvg-quality="720p",ABC Entertains
 https://c.mjh.nz/abc-me.m3u8
@@ -308,9 +314,6 @@ http://antm.dynu.net:14285/rtp/232.84.1.16:8070
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
 
-#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk" tvg-name="Cartoon Network CEE" group-title="Animation;Kids" tvg-language="hun" tvg-quality="576i",Cartoon Network CEE
-http://193.33.39.108:9007/play/a00l
-
 #EXTINF:-1 tvg-id="CartoonNetworkCEE.uk" tvg-name="Cartoon Network CEE" group-title="Animation;Kids" tvg-language="bul" tvg-quality="576i",Cartoon Network CEE
 http://213.91.179.28:8000/play/a08g
 
@@ -368,9 +371,6 @@ https://boing.akamaized.net/6380673432112/eu-central-1/6284318116001/eyJhbGciOiJ
 #EXTINF:-1 tvg-id="CartoonitoAsia.sg" tvg-name="Cartoonito Asia" group-title="Animation;Kids" tvg-language="eng" tvg-quality="720p",Cartoonito Asia
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8
-
-#EXTINF:-1 tvg-id="CartoonitoCEE.uk" tvg-name="Cartoonito CEE" group-title="Kids" tvg-language="bul;ell;eng;hun;pol;ron;rus" tvg-quality="576i",Cartoonito CEE
-http://193.33.39.108:9019/play/a00t
 
 #EXTINF:-1 tvg-id="CartoonitoCEE.uk" tvg-name="Cartoonito CEE" group-title="Kids" tvg-language="bul" tvg-quality="576i",Cartoonito CEE
 http://213.91.179.28:8000/play/a0c7
@@ -450,6 +450,9 @@ http://media.smc-host.com:1935/cycnow.com/cyc2/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ChristianYouthChannelCYC.us" tvg-name="Christian Youth Channel CYC" group-title="Kids;Religious" tvg-language="eng" tvg-quality="1080p",Christian Youth Channel CYC
 http://media3.smc-host.com:1935/cycnow.com/smil:cyc.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ChristianYouthChannelCYC.us" tvg-name="Christian Youth Channel CYC" group-title="Kids;Religious" tvg-language="eng" tvg-quality="1080p",Christian Youth Channel CYC
+https://m1.livecdn.io/redirect/cycnow.com/cyc.smil?type=m3u8
 
 #EXTINF:-1 tvg-id="Clan.es" tvg-name="Clan" group-title="Kids;Public" tvg-language="spa" tvg-quality="1080p",Clan
 https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8
@@ -742,6 +745,9 @@ https://627bb251f23c7.streamlock.net:444/ExtremaKids/ExtremaKids/playlist.m3u8
 #EXTINF:-1 tvg-id="FMHKids.us" tvg-name="FMH Kids" group-title="Kids" tvg-language="spa" tvg-quality="720p",FMH Kids
 http://38.87.224.19:2220/play/a03u/index.m3u8
 
+#EXTINF:-1 tvg-id="FOMO.il" tvg-name="FOMO" group-title="Kids" tvg-language="heb" tvg-quality="1080p",FOMO
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/fomo/live.livx/playlist.m3u8
+
 #EXTINF:-1 tvg-id="ForeverKids.us" tvg-name="Forever Kids" group-title="Kids" tvg-language="eng" tvg-quality="480i",Forever Kids
 https://jmp2.uk/plu-56171fafada51f8004c4b40f.m3u8
 
@@ -951,6 +957,9 @@ https://jmp2.uk/plu-60fb01a24795a6000762fe83.m3u8
 #EXTINF:-1 tvg-id="LittleStarsUniverse.us" tvg-name="Little Stars Universe" group-title="Kids" tvg-language="eng" tvg-quality="480i",Little Stars Universe
 https://jmp2.uk/plu-51c75f7bb6f26ba1cd00002f.m3u8
 
+#EXTINF:-1 tvg-id="Logi.il" tvg-name="Logi" group-title="Kids" tvg-language="heb" tvg-quality="720p",Logi
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/logi/live.livx/playlist.m3u8
+
 #EXTINF:-1 tvg-id="LogosTVKids.es" tvg-name="Logos TV Kids" group-title="Kids;Religious" tvg-language="spa" tvg-quality="720p",Logos TV Kids
 https://streamer1.streamhost.org/salive/logoskidsH/playlist.m3u8
 
@@ -965,6 +974,9 @@ http://31.148.48.15/Mama/index.m3u8
 
 #EXTINF:-1 tvg-id="Mama.ru" tvg-name="Mama" group-title="Kids" tvg-language="rus" tvg-quality="576p",Mama
 http://flussonic.linkintel.ru/mama/index.m3u8
+
+#EXTINF:-1 tvg-id="MBC3.ae" tvg-name="MBC 3" group-title="Kids" tvg-language="ara" tvg-quality="1080p",MBC 3
+http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8
 
 #EXTINF:-1 tvg-id="MBC3USA.us" tvg-name="MBC 3 USA" group-title="Kids" tvg-language="ara;eng" tvg-quality="1080p",MBC 3 USA
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8
@@ -1102,9 +1114,6 @@ http://5.175.174.49:1234/stream/maxtvhr/nickjrhr/master.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/nick_junior_hun/index.m3u8
 
-#EXTINF:-1 tvg-id="NickJr.il" tvg-name="Nick Jr." group-title="Kids" tvg-language="eng" tvg-quality="576i",Nick Jr.
-https://allinonereborn2.online/xc/index.php?id=260738
-
 #EXTINF:-1 tvg-id="NickJr.it" tvg-name="Nick Jr." group-title="Kids" tvg-language="eng;ita" tvg-quality="720p",Nick Jr.
 http://102.129.186.182:81/nick/index.m3u8
 
@@ -1187,12 +1196,6 @@ http://193.33.39.108:9011/play/a017
 #EXTINF:-1 tvg-id="Nickelodeon.hu" tvg-name="Nickelodeon" group-title="Kids" tvg-language="hun" tvg-quality="576i",Nickelodeon
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/test_nickelodeon_hu_1200_atk/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Nickelodeon.il" tvg-name="Nickelodeon" group-title="Kids" tvg-language="heb" tvg-quality="576i",Nickelodeon
-https://allinonereborn2.online/xc/index.php?id=260737
-
-#EXTINF:-1 tvg-id="Nickelodeon.in" tvg-name="Nickelodeon" group-title="Kids" tvg-language="ben;hin;kan;mal;mar;tam;tel" tvg-quality="576i",Nickelodeon
-http://103.148.210.190:8000/play/a0zu
 
 #EXTINF:-1 tvg-id="Nickelodeon.it" tvg-name="Nickelodeon" group-title="Kids" tvg-language="ita" tvg-quality="576i",Nickelodeon
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -1294,6 +1297,9 @@ https://x1co.com.br/hls/stream.m3u8
 https://x1colegal.com/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="NickOnlineBobEsponja.br" tvg-name="NickOnline Bob Esponja" group-title="Animation;Kids" tvg-language="por" tvg-quality="720p",NickOnline Bob Esponja
+https://bob.x1co.com.br/hls/stream.m3u8
+
+#EXTINF:-1 tvg-id="NickOnlineBobEsponja.br" tvg-name="NickOnline Bob Esponja" group-title="Animation;Kids" tvg-language="por" tvg-quality="720p",NickOnline Bob Esponja
 https://bob.x1colegal.com/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="NickToons.au" tvg-name="NickToons" group-title="Kids" tvg-language="eng" tvg-quality="720p",NickToons
@@ -1372,9 +1378,6 @@ https://web12.mdn.ors.at/orf/web12/qxa/manifest.mpd
 #EXTINF:-1 tvg-id="Pakapaka.ar" tvg-name="Pakapaka" group-title="Kids" tvg-language="spa" tvg-quality="1080p",Pakapaka
 http://138.59.227.20:8000/play/a05t/index.m3u8
 
-#EXTINF:-1 tvg-id="Pakapaka.ar" tvg-name="Pakapaka" group-title="Kids" tvg-language="spa" tvg-quality="576p",Pakapaka
-http://190.128.214.97:64333/play/a02r/index.m3u8
-
 #EXTINF:-1 tvg-id="PBSKids.us" tvg-name="PBS Kids" group-title="Education;Kids" tvg-language="eng" tvg-quality="720p",PBS Kids
 https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
 
@@ -1398,6 +1401,9 @@ https://livestream.pbskids.org/out/v1/11f2e6b73eaa4887b3746cb863960e79/pst.m3u8
 
 #EXTINF:-1 tvg-id="PBSRetro.us" tvg-name="PBS Retro" group-title="Classic;Kids" tvg-language="eng" tvg-quality="1080p",PBS Retro
 https://amg02333-pbs-amg02333c6-vizio-us-4416.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Pele.il" tvg-name="Pele" group-title="Kids" tvg-language="heb" tvg-quality="1080p",Pele
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/hop_pele/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="PeppaPig.us" tvg-name="Peppa Pig" group-title="Kids" tvg-language="eng" tvg-quality="720p",Peppa Pig
 https://jmp2.uk/plu-5d14fb6c84dd37df3b4290c5.m3u8
@@ -1432,6 +1438,9 @@ http://38.250.174.39:8199/play/a03l/index.m3u8
 
 #EXTINF:-1 tvg-id="PlimPlim.ar" tvg-name="Plim Plim" group-title="Animation;Kids" tvg-language="spa" tvg-quality="1080p",Plim Plim
 http://45.70.168.162:1503/play/a02a/index.m3u8
+
+#EXTINF:-1 tvg-id="PLUSPLUS.ua" tvg-name="PLUSPLUS" group-title="Kids" tvg-language="ukr" tvg-quality="576i",PLUSPLUS
+http://194.213.121.1:4321/udp/228.0.3.61:1234
 
 #EXTINF:-1 tvg-id="PlutoTVJunior.us" tvg-name="Pluto TV Junior" group-title="Kids" tvg-language="spa" tvg-quality="720p",Pluto TV Junior
 https://jmp2.uk/plu-5dcde2ac4bc6c500094ab45b.m3u8
@@ -1708,14 +1717,8 @@ https://bsttv.bonus-tv.ru/cdn/tamyr/playlist.m3u8
 #EXTINF:-1 tvg-id="TeenageMutantNinjaTurtles.de" tvg-name="Teenage Mutant Ninja Turtles" group-title="Animation;Kids" tvg-language="ita" tvg-quality="720p",Teenage Mutant Ninja Turtles
 https://jmp2.uk/plu-62619405c733e8000732d1fe.m3u8
 
-#EXTINF:-1 tvg-id="TeenNick.il" tvg-name="TeenNick" group-title="Kids" tvg-language="eng" tvg-quality="576i",TeenNick
-https://allinonereborn2.online/xc/index.php?id=812449
-
 #EXTINF:-1 tvg-id="TeenNick.pl" tvg-name="TeenNick" group-title="Kids" tvg-language="eng" tvg-quality="576i",TeenNick
 http://92.114.85.87:8010/play/a009/index.m3u8
-
-#EXTINF:-1 tvg-id="TeenNick.pl" tvg-name="TeenNick" group-title="Kids" tvg-language="eng" tvg-quality="1080p",TeenNick
-https://allinonereborn2.online/xc/index.php?id=689741
 
 #EXTINF:-1 tvg-id="TeenNick.us" tvg-name="TeenNick" group-title="Kids" tvg-language="eng" tvg-quality="432p",TeenNick
 http://tvsen7.aynascope.net/teennick/index.m3u8
@@ -1889,24 +1892,24 @@ https://flv.intechmedia.net/live/ch107.m3u8
 #EXTINF:-1 tvg-id="WatchitKID.us" tvg-name="Watch it KID!" group-title="Kids" tvg-language="eng" tvg-quality="720p",Watch it KID!
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2245
 
-#EXTINF:-1 tvg-id="WOWKidz.in" tvg-name="WOW Kidz" group-title="Animation;Kids" tvg-language="hin" tvg-quality="720p",WOW Kidz
-https://yuppparoriglin.akamaized.net/181224/smil:wowkidzhindi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-
-#EXTINF:-1 tvg-id="WOWKidz.in" tvg-name="WOW Kidz" group-title="Animation;Kids" tvg-language="tam" tvg-quality="720p",WOW Kidz
-https://yuppparoriglin.akamaized.net/181224/smil:wowkidztam.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-
-#EXTINF:-1 tvg-id="WOWKidz.in" tvg-name="WOW Kidz" group-title="Animation;Kids" tvg-language="tel" tvg-quality="720p",WOW Kidz
-https://yuppparoriglin.akamaized.net/181224/smil:wowkidztelgu.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-
 #EXTINF:-1 tvg-id="XtremaCartoons.ar" tvg-name="Xtrema Cartoons" group-title="Animation;Kids" tvg-language="spa" tvg-quality="576i",Xtrema Cartoons
 #EXTVLCOPT:http-referrer=https://xtrematv.com/?p=1390
 https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Yalduti.il" tvg-name="Yalduti" group-title="Kids" tvg-language="heb" tvg-quality="720p",Yalduti
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/yalduti/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="YaldutiSongs.il" tvg-name="Yalduti Songs" group-title="Kids" tvg-language="heb" tvg-quality="1080p",Yalduti Songs
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/yalduti_songs/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="YouManCartoonChannel.cn" tvg-name="You Man Cartoon Channel" group-title="Animation;Kids" tvg-language="zho" tvg-quality="576p",You Man Cartoon Channel
 http://183.207.249.15/PLTV/4/224/3221225933/index.m3u8
 
 #EXTINF:-1 tvg-id="YouManCartoonChannel.cn" tvg-name="You Man Cartoon Channel" group-title="Animation;Kids" tvg-language="zho" tvg-quality="576p",You Man Cartoon Channel
 http://223.110.243.171/PLTV/3/224/3221226982/index.m3u8
+
+#EXTINF:-1 tvg-id="Yoyo.il" tvg-name="Yoyo" group-title="Kids" tvg-language="heb" tvg-quality="720p",Yoyo
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/yoyo/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ZBCartoon.in" tvg-name="ZB Cartoon" group-title="Kids" tvg-language="ben" tvg-quality="1080p",ZB Cartoon
 https://server.zillarbarta.com/zbcatun/video.m3u8

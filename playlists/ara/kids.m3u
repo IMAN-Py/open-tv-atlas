@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="4KidsTV.dz" tvg-name="4Kids TV" group-title="Kids" tvg-language="ara;eng;fra" tvg-quality="1080p",4Kids TV
+http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8
+
 #EXTINF:-1 tvg-id="AmouYazidTV.dz" tvg-name="Amou Yazid TV" group-title="Kids" tvg-language="ara;fra" tvg-quality="576p",Amou Yazid TV
 http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
 
@@ -22,6 +25,9 @@ https://online.godstands.tv:5443/WebRTCApp/streams/KidsArabic.m3u8
 
 #EXTINF:-1 tvg-id="KoogiTV.eg" tvg-name="Koogi TV" group-title="Kids;Religious" tvg-language="ara" tvg-quality="1080p",Koogi TV
 https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MBC3.ae" tvg-name="MBC 3" group-title="Kids" tvg-language="ara" tvg-quality="1080p",MBC 3
+http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8
 
 #EXTINF:-1 tvg-id="MBC3USA.us" tvg-name="MBC 3 USA" group-title="Kids" tvg-language="ara;eng" tvg-quality="1080p",MBC 3 USA
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8

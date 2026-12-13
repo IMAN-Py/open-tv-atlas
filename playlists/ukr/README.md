@@ -26,10 +26,10 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/sports.m3u` |
-| Movies | 8 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/movies.m3u` |
+| Movies | 7 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/movies.m3u` |
 | News | 19 | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/news.m3u` |
 | Music | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/music.m3u` |
-| Kids | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/kids.m3u` |
+| Kids | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/kids.m3u` |
 | Documentary | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/documentary.m3u` |
 | Series | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/series.m3u` |
 | Entertainment | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/entertainment.m3u` |
@@ -57,7 +57,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | 24 Kanal | 24Kanal.ua | 720p | 1 |
 | 36.6 TV | 366TV.ua | 576i | 1 |
 | 6 TV Gorlovka | 6TVGorlovka.ru | 720p | 1 |
-| AMC Europe | AMCEurope.uk | 576i | 1 |
 | Apostrophe TV | ApostropheTV.ua | 1080p | 1 |
 | Army TV | ArmyTV.ua | 1080p, 576p | 2 |
 | ATR | ATR.ua | 720p | 1 |
@@ -126,6 +125,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Pershyi | Pershyi.ua | 1080p | 1 |
 | Pervyy gorodskoy. Odessa | PervyygorodskoyOdessa.ua | 1080p, 576p | 2 |
 | Pixel TV | PixelTV.ua | 720p | 1 |
+| PLUSPLUS | PLUSPLUS.ua | 576i | 1 |
 | PravdaTUT | PravdaTUT.ua | 720p | 1 |
 | PravdaTUT Lviv | PravdaTUTLviv.ua | 576i | 1 |
 | Prokino | Prokino.ua | 360p | 1 |

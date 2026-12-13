@@ -1562,6 +1562,9 @@ https://alpha.tv.online.tm/hls/ch007.m3u8
 #EXTINF:-1 tvg-id="Turkmenistan.tm" tvg-name="Turkmenistan" group-title="General" tvg-language="ara;cmn;eng;fra;rus;tuk" tvg-quality="406p",Turkmenistan
 https://alpha.tv.online.tm/legacyhls/ch007.m3u8
 
+#EXTINF:-1 tvg-id="TVAlsaceInternational.fr" tvg-name="TV Alsace International" group-title="General" tvg-language="eng" tvg-quality="1080p",TV Alsace International
+https://tvs.kasumay.international/hls/radioalsaceintl.m3u8
+
 #EXTINF:-1 tvg-id="TVBRICSAfrica.za" tvg-name="TV BRICS Africa" group-title="General" tvg-language="eng" tvg-quality="1080p",TV BRICS Africa
 https://cdn.freevisiontv.co.za/sttv/smil:brics.stream.smil/playlist.m3u8
 

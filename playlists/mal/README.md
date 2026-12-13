@@ -4,7 +4,7 @@
 
 Find free Malayalam live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**84 channels · 163 stream entries**
+**82 channels · 161 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/mal/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 163 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/all.m3u` |
+| All channels | 161 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/all.m3u` |
 | HD | 56 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/hd.m3u` |
-| SD / unknown | 107 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/sd.m3u` |
+| SD / unknown | 105 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -27,8 +27,7 @@ Each list combines this language with a source category. Counts are stream entri
 | --- | ---: | ---: | --- |
 | Movies | 3 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/movies.m3u` |
 | News | 16 | 46 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/news.m3u` |
-| Music | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/music.m3u` |
-| Kids | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/kids.m3u` |
+| Music | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/music.m3u` |
 | Documentary | 1 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/documentary.m3u` |
 | Entertainment | 36 | 60 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/entertainment.m3u` |
 | Culture | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/culture.m3u` |
@@ -74,7 +73,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Kairali News | KairaliNews.in | 576p, 720p | 2 |
 | Kairali TV | KairaliTV.in | 576p | 2 |
 | Kairali We | KairaliWe.in | 576p | 3 |
-| Kalika TV | KalikaTV.in | 576p | 1 |
 | Kannur Vision | KannurVision.in | 1080p | 1 |
 | Kappa TV | KappaTV.in | 576p | 4 |
 | Kasargod Vision | KasargodVision.in | 576p | 1 |
@@ -98,7 +96,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | New Vision HD | NewVisionHD.in | 576p | 1 |
 | News Malayalam 24x7 | NewsMalayalam24x7.in | 1080p, 576p | 3 |
 | News18 Kerala | News18Kerala.in | 1080p | 2 |
-| Nickelodeon | Nickelodeon.in | 576i | 1 |
 | NM Media Channel HD | NMMediaChannelHD.in | 1080p | 1 |
 | NTV UAE HD | NTVUAEHD.ae | 720p | 1 |
 | Periyar Vision | PeriyarVision.in | 1080p | 1 |

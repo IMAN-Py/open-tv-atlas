@@ -8,6 +8,9 @@ https://wowza.jejumbc.com/live/tv_jejumbc/playlist.m3u8
 #EXTINF:-1 tvg-id="HLANDTV.kr" tvg-name="HLAN-DTV" group-title="General" tvg-language="kor" tvg-quality="480p",HLAN-DTV
 https://stream.chmbc.co.kr/TV/myStream/playlist.m3u8
 
+#EXTINF:-1 tvg-id="HLAODTV.kr" tvg-name="HLAO-DTV" group-title="General" tvg-language="kor" tvg-quality="480i",HLAO-DTV
+https://mbccbp.coreit.co.kr/cj_live/myStream.sdp/playlist.m3u8
+
 #EXTINF:-1 tvg-id="HLAWDTV.kr" tvg-name="HLAW-DTV" group-title="General" tvg-language="kor" tvg-quality="360p",HLAW-DTV
 http://andong.webcasting.co.kr/live/mbc/playlist.m3u8
 
@@ -34,6 +37,9 @@ http://61.85.197.53:1935/jtv_live/myStream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="HLDRDTV.kr" tvg-name="HLDR-DTV" group-title="General" tvg-language="kor" tvg-quality="540p",HLDR-DTV
 http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="HLKJDTV.kr" tvg-name="HLKJ-DTV" group-title="General" tvg-language="kor" tvg-quality="480i",HLKJ-DTV
+https://media.jibs.co.kr/stream/1/play.m3u8
 
 #EXTINF:-1 tvg-id="HLKUDTV.kr" tvg-name="HLKU-DTV" group-title="General" tvg-language="kor" tvg-quality="360p",HLKU-DTV
 https://stream.bsmbc.com/livetv/BusanMBC_TV_onairstream/playlist.m3u8

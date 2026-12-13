@@ -86,6 +86,10 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/chasse_et_peche/live.livx/playl
 #EXTINF:-1 tvg-id="CiudadMagica.ar" tvg-name="Ciudad Magica" group-title="Outdoor" tvg-language="spa" tvg-quality="720p",Ciudad Magica
 https://lbgo.bozztv.com/ssh101/ssh101/verycoolfgr/playlist.m3u8
 
+#EXTINF:-1 tvg-id="CNMNoticias.ar" tvg-name="CNM Noticias" group-title="News;Outdoor;Weather" tvg-language="spa" tvg-quality="720p",CNM Noticias
+#EXTVLCOPT:http-referrer=https://www.centraldenoticiasmadariaga.com
+https://vivo.solumedia.com:19360/moreno953/moreno953.m3u8
+
 #EXTINF:-1 tvg-id="CottageLife.ca" tvg-name="Cottage Life" group-title="Lifestyle;Outdoor" tvg-language="eng" tvg-quality="720p",Cottage Life
 http://185.246.209.113/CottageLife/index.m3u8
 
@@ -105,6 +109,9 @@ https://fta.ektv.in/live/148/148_0.m3u8
 #EXTINF:-1 tvg-id="DDKisan.in" tvg-name="DD Kisan" group-title="Education;Outdoor" tvg-language="hin" tvg-quality="1080p",DD Kisan
 https://mumbai-edge.smartplaytv.in/DDKisan/index.m3u8
 
+#EXTINF:-1 tvg-id="DigiAnimalWorld.ro" tvg-name="Digi Animal World" group-title="Outdoor" tvg-language="ron" tvg-quality="480p",Digi Animal World
+https://live.colatvromania.com/digianimalw/manifest
+
 #EXTINF:-1 tvg-id="DuckHuntingTV.us" tvg-name="Duck Hunting TV" group-title="Outdoor" tvg-language="eng" tvg-quality="1080p",Duck Hunting TV
 https://main.duckhunting.playout.vju.tv/duckhuntingtv/main.m3u8
 
@@ -116,9 +123,6 @@ https://movil.ejeserver.com/live/elmundodelcampo.m3u8
 
 #EXTINF:-1 tvg-id="FishTV.br" tvg-name="Fish TV" group-title="Outdoor" tvg-language="por" tvg-quality="720p",Fish TV
 http://170.83.16.50/FISH_TV/index.m3u8
-
-#EXTINF:-1 tvg-id="FishTV.br" tvg-name="Fish TV" group-title="Outdoor" tvg-language="por" tvg-quality="1080p",Fish TV
-http://190.128.214.97:64333/play/a006/index.m3u8
 
 #EXTINF:-1 tvg-id="HorseCountryTV.uk" tvg-name="Horse & Country TV" group-title="Outdoor" tvg-language="eng" tvg-quality="720p",Horse & Country TV
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00810-horsecountrytvl-hncfreenz-samsungnz/playlist.m3u8
@@ -254,9 +258,6 @@ http://31.148.48.15/Poehali/index.m3u8
 
 #EXTINF:-1 tvg-id="Poehali.ru" tvg-name="Poehali!" group-title="Entertainment;Outdoor" tvg-language="rus" tvg-quality="576p",Poehali!
 http://88.212.15.50/live/test_poehali/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ProductivaTV.py" tvg-name="Productiva TV" group-title="Outdoor" tvg-language="spa" tvg-quality="1080p",Productiva TV
-http://190.128.214.97:64333/play/a04i/index.m3u8
 
 #EXTINF:-1 tvg-id="ProductivaTV.py" tvg-name="Productiva TV" group-title="Outdoor" tvg-language="spa" tvg-quality="720p",Productiva TV
 https://copacoradios.desdeparaguay.net/productivatv/productivatv_baja/playlist.m3u8?admin=nacion

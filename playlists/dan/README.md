@@ -4,7 +4,7 @@
 
 Find free Danish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**122 channels · 125 stream entries**
+**121 channels · 124 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/dan/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 125 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/all.m3u` |
+| All channels | 124 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/all.m3u` |
 | HD | 111 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/hd.m3u` |
-| SD / unknown | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/sd.m3u` |
+| SD / unknown | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -29,7 +29,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 15 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/movies.m3u` |
 | News | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/news.m3u` |
 | Kids | 7 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/kids.m3u` |
-| Documentary | 7 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/documentary.m3u` |
+| Documentary | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/documentary.m3u` |
 | Series | 23 | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/series.m3u` |
 | Entertainment | 25 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/entertainment.m3u` |
 | Animation | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/animation.m3u` |
@@ -109,7 +109,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Mit plastikmareridt | Mitplastikmareridt.se | 720p | 1 |
 | MTV Ex On The Beach | MTVExOnTheBeach.se | 720p | 1 |
 | MTV The Hills | MTVTheHills.se | 720p | 1 |
-| National Geographic | NationalGeographic.dk | 576i | 1 |
 | NCIS: Det bedste med Gibbs | NCISDetbedstemedGibbs.se | 720p | 1 |
 | NCIS: Det bedste med Tony &amp; Ziva | NCISDetbedstemedTonyZiva.se | 720p | 1 |
 | NonStop Kung Fu | NonStopKungFu.se | 720p | 1 |

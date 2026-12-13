@@ -20,6 +20,9 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/pl
 #EXTINF:-1 tvg-id="5Stars.il" tvg-name="5Stars" group-title="Sports" tvg-language="heb" tvg-quality="1080p",5Stars
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8
 
+#EXTINF:-1 tvg-id="APlusKids.il" tvg-name="A+ Kids" group-title="Kids" tvg-language="heb" tvg-quality="1080p",A+ Kids
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/a_plus/live.livx/playlist.m3u8
+
 #EXTINF:-1 tvg-id="AngelTV.in" tvg-name="Angel TV" group-title="Religious" tvg-language="heb" tvg-quality="720p",Angel TV
 https://janya-digimix.akamaized.net/vglive-sk-150533/hebrew/ngrp:angelhebrew_all/playlist.m3u8
 
@@ -28,6 +31,9 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/kids_channel/live.livx/play
 
 #EXTINF:-1 tvg-id="BabyFirst.us" tvg-name="BabyFirst" group-title="Kids" tvg-language="ara;deu;eng;fra;heb;hun;jpn;kor;pol;por;ron;rus;spa;tur;zho" tvg-quality="720p",BabyFirst
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
+
+#EXTINF:-1 tvg-id="Beautyz.il" tvg-name="Beautyz" group-title="Lifestyle" tvg-language="heb" tvg-quality="1080p",Beautyz
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/beautyz/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Channel13.il" tvg-name="Channel 13" group-title="General" tvg-language="heb" tvg-quality="720p",Channel 13
 https://d2xg1g9o5vns8m.cloudfront.net/out/v1/0855d703f7d5436fae6a9c7ce8ca5075/index.m3u8
@@ -41,17 +47,29 @@ https://ch16israel-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8
 #EXTINF:-1 tvg-id="Channel16.il" tvg-name="Channel 16" group-title="Uncategorized" tvg-language="heb" tvg-quality="1080p",Channel 16
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/channel16/live.livx/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Channel24.il" tvg-name="Channel 24" group-title="General" tvg-language="heb" tvg-quality="576i",Channel 24
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/music24/live.livx/playlist.m3u8
+
 #EXTINF:-1 tvg-id="Channel9.il" tvg-name="Channel 9" group-title="News" tvg-language="heb;rus" tvg-quality="1080p",Channel 9
 https://contact.gostreaming.tv/Con-11/index.m3u8
 
 #EXTINF:-1 tvg-id="ComedyChannel.il" tvg-name="Comedy Channel" group-title="Uncategorized" tvg-language="heb" tvg-quality="1080p",Comedy Channel
 https://d15ds134q59udk.cloudfront.net/out/v1/fbba879221d045598540ee783b140fe2/index.m3u8
 
+#EXTINF:-1 tvg-id="DailyDramaChannel.il" tvg-name="Daily Drama Channel" group-title="Entertainment" tvg-language="eng;heb" tvg-quality="1080p",Daily Drama Channel
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/daily_drama/live.livx/playlist.m3u8
+
 #EXTINF:-1 tvg-id="EconomyChannel.il" tvg-name="Economy Channel" group-title="Uncategorized" tvg-language="heb" tvg-quality="1080p",Economy Channel
 https://r.il.cdn-redge.media/livehls/oil/calcala-live/live/channel10/live.livx/playlist.m3u8
 
+#EXTINF:-1 tvg-id="FOMO.il" tvg-name="FOMO" group-title="Kids" tvg-language="heb" tvg-quality="1080p",FOMO
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/fomo/live.livx/playlist.m3u8
+
 #EXTINF:-1 tvg-id="Foody.il" tvg-name="Foody" group-title="Cooking" tvg-language="heb" tvg-quality="1080p",Foody
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/foody/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FreeTVMoviesFeelGood.il" tvg-name="FreeTV Movies Feel Good" group-title="Movies" tvg-language="eng;fra;heb" tvg-quality="1080p",FreeTV Movies Feel Good
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Hidabroot.il" tvg-name="Hidabroot" group-title="Religious" tvg-language="heb" tvg-quality="1080p",Hidabroot
 https://cdn.cybercdn.live/HidabrootIL/Live97/playlist.m3u8
@@ -77,20 +95,23 @@ https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playli
 #EXTINF:-1 tvg-id="KanEducational.il" tvg-name="Kan Educational" group-title="Education" tvg-language="heb" tvg-quality="576i",Kan Educational
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan_edu/live.livx/playlist.m3u8
 
+#EXTINF:-1 tvg-id="KaraokeChannel.il" tvg-name="Karaoke Channel" group-title="Music" tvg-language="eng;heb" tvg-quality="1080p",Karaoke Channel
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/karaoke/live.livx/playlist.m3u8
+
 #EXTINF:-1 tvg-id="Keshet12.il" tvg-name="Keshet 12" group-title="General" tvg-language="heb" tvg-quality="576i",Keshet 12
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/keshet_12/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="KnessetChannel.il" tvg-name="Knesset Channel" group-title="Legislative" tvg-language="heb" tvg-quality="576i",Knesset Channel
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/kneset/live.livx/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Logi.il" tvg-name="Logi" group-title="Kids" tvg-language="heb" tvg-quality="720p",Logi
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/logi/live.livx/playlist.m3u8
+
 #EXTINF:-1 tvg-id="MaanTV.ps" tvg-name="Ma'an TV" group-title="News" tvg-language="ara;eng;heb" tvg-quality="720p",Ma'an TV
 https://htvmada.mada.ps:4443/maannews/index.m3u8
 
 #EXTINF:-1 tvg-id="MusicIL.il" tvg-name="Music IL" group-title="Music" tvg-language="heb" tvg-quality="720p",Music IL
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/music_il/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Nickelodeon.il" tvg-name="Nickelodeon" group-title="Kids" tvg-language="heb" tvg-quality="576i",Nickelodeon
-https://allinonereborn2.online/xc/index.php?id=260737
 
 #EXTINF:-1 tvg-id="Now14.il" tvg-name="Now 14" group-title="General" tvg-language="heb" tvg-quality="1080p",Now 14
 https://r.il.cdn-redge.media/livehls/oil/ch14/live/ch14/live.livx/playlist.m3u8
@@ -106,6 +127,9 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_doco/live.livx/playlist
 
 #EXTINF:-1 tvg-id="OneEdge.il" tvg-name="One Edge" group-title="Uncategorized" tvg-language="heb" tvg-quality="1080p",One Edge
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_edge/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Pele.il" tvg-name="Pele" group-title="Kids" tvg-language="heb" tvg-quality="1080p",Pele
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/hop_pele/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RealityChannel.il" tvg-name="Reality Channel" group-title="Entertainment" tvg-language="heb" tvg-quality="576i",Reality Channel
 https://d2dffl3588mvfk.cloudfront.net/out/v1/d8e15050ca4148aab0ee387a5e2eb46b/index_1.m3u8
@@ -124,4 +148,13 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva_plus/live.livx/playlis
 
 #EXTINF:-1 tvg-id="VivaTelenovelas.il" tvg-name="Viva Telenovelas" group-title="Series" tvg-language="heb" tvg-quality="1080p",Viva Telenovelas
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Yalduti.il" tvg-name="Yalduti" group-title="Kids" tvg-language="heb" tvg-quality="720p",Yalduti
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/yalduti/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="YaldutiSongs.il" tvg-name="Yalduti Songs" group-title="Kids" tvg-language="heb" tvg-quality="1080p",Yalduti Songs
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/yalduti_songs/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Yoyo.il" tvg-name="Yoyo" group-title="Kids" tvg-language="heb" tvg-quality="720p",Yoyo
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/yoyo/live.livx/playlist.m3u8
 

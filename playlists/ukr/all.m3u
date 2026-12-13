@@ -17,9 +17,6 @@ https://dash2.antik.sk/live/test_tridsatsest_hd_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="6TVGorlovka.ru" tvg-name="6 TV Gorlovka" group-title="General" tvg-language="rus;ukr" tvg-quality="720p",6 TV Gorlovka
 http://91.214.48.158:4022/udp/224.2.2.4:10000
 
-#EXTINF:-1 tvg-id="AMCEurope.uk" tvg-name="AMC Europe" group-title="Movies" tvg-language="ukr" tvg-quality="576i",AMC Europe
-https://allinonereborn2.online/xc/index.php?id=293286
-
 #EXTINF:-1 tvg-id="ApostropheTV.ua" tvg-name="Apostrophe TV" group-title="News" tvg-language="ukr" tvg-quality="1080p",Apostrophe TV
 #EXTVLCOPT:http-user-agent=curl/8.16.0
 https://ext.cdn.nashnet.tv/228.0.2.165/index.m3u8
@@ -275,6 +272,9 @@ http://91.194.79.46:8081/stream2/channel2/playlist.m3u8
 
 #EXTINF:-1 tvg-id="PixelTV.ua" tvg-name="Pixel TV" group-title="Kids" tvg-language="ukr" tvg-quality="720p",Pixel TV
 https://cdn15.live-tv.cloud/ua_infinitas_tv/pixel-abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="PLUSPLUS.ua" tvg-name="PLUSPLUS" group-title="Kids" tvg-language="ukr" tvg-quality="576i",PLUSPLUS
+http://194.213.121.1:4321/udp/228.0.3.61:1234
 
 #EXTINF:-1 tvg-id="PravdaTUT.ua" tvg-name="PravdaTUT" group-title="Uncategorized" tvg-language="ukr" tvg-quality="720p",PravdaTUT
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:97.0) Gecko/20100101 Firefox/97.0

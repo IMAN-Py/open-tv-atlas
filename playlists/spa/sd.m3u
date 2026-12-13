@@ -66,6 +66,9 @@ https://jmp2.uk/plu-67517fae5534bb0008187997.m3u8
 #EXTINF:-1 tvg-id="AdultSwim.us" tvg-name="Adult Swim" group-title="Entertainment" tvg-language="eng;spa" tvg-quality="480i",Adult Swim
 https://turnerlive.warnermediacdn.com/hls/live/2023185/aswest/noslate/VIDEO_1_5128000.m3u8
 
+#EXTINF:-1 tvg-id="AhoraTVTenerife.es" tvg-name="Ahora TV Tenerife" group-title="General" tvg-language="spa" tvg-quality="576i",Ahora TV Tenerife
+https://tv.mediacp.eu/hls/ahoratv/ahoratv.m3u8
+
 #EXTINF:-1 tvg-id="AlacantiTV.es" tvg-name="Alacanti TV" group-title="General" tvg-language="spa" tvg-quality="576p",Alacanti TV
 https://streaming01.gestec-video.com/hls/artequatreAlacanti.m3u8
 
@@ -258,9 +261,6 @@ https://stream.giostreaming.app/canal11/canal11.m3u8
 #EXTINF:-1 tvg-id="Canal12.ni" tvg-name="Canal 12" group-title="General" tvg-language="spa" tvg-quality="576p",Canal 12
 http://45.228.234.9:8000/play/a06s/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal12.sv" tvg-name="Canal 12" group-title="General" tvg-language="spa" tvg-quality="576p",Canal 12
-http://186.33.26.18:8000/play/a0nw/index.m3u8
-
 #EXTINF:-1 tvg-id="Canal12Web.ar" tvg-name="Canal 12 Web" group-title="Uncategorized" tvg-language="spa" tvg-quality="576i",Canal 12 Web
 https://nd106.republicaservers.com:4433/c7827.mp4
 
@@ -309,6 +309,9 @@ https://stmvideo6.livecastv.com/canal4/canal4/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal4VillaDolores.ar" tvg-name="Canal 4 Villa Dolores" group-title="General" tvg-language="spa" tvg-quality="576i",Canal 4 Villa Dolores
 https://stmvideo3.livecastv.com/canal4vd/canal4vd/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Canal45Andujar.es" tvg-name="Canal 45 Andujar" group-title="General" tvg-language="spa" tvg-quality="576p",Canal 45 Andujar
+https://nlb1-live.emitstream.com/hls/625csn5et2iszm9oze65/master.m3u8
+
 #EXTINF:-1 tvg-id="Canal5.mx" tvg-name="Canal 5" group-title="General" tvg-language="spa" tvg-quality="576p",Canal 5
 http://206.135.11.174:8010/play/a0fl/index.m3u8
 
@@ -326,6 +329,9 @@ https://online.coopmorteros.coop/canal50/vivo.m3u8
 
 #EXTINF:-1 tvg-id="Canal51.hn" tvg-name="Canal 51" group-title="General" tvg-language="spa" tvg-quality="480i",Canal 51
 https://live.cn51hn.com/live/cn51.m3u8
+
+#EXTINF:-1 tvg-id="Canal56Castellon.es" tvg-name="Canal 56 Castellon" group-title="General" tvg-language="spa" tvg-quality="576p",Canal 56 Castellon
+https://videos.canal56.com/directe/stream/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal6.ni" tvg-name="Canal 6" group-title="General" tvg-language="spa" tvg-quality="480p",Canal 6
 http://138.117.4.70:8075/Canal06_CooTel/playlist.m3u8
@@ -958,6 +964,9 @@ https://imagenuniversaltv.net:3771/live/iutvlive.m3u8
 #EXTINF:-1 tvg-id="ImpactoTelevision.pe" tvg-name="Impacto Television" group-title="Entertainment" tvg-language="spa" tvg-quality="360p",Impacto Television
 https://cloudvideo.servers10.com:8081/impactotv/index.m3u8
 
+#EXTINF:-1 tvg-id="IntercomarcalTVAlicante.es" tvg-name="Intercomarcal TV Alicante" group-title="General" tvg-language="spa" tvg-quality="576p",Intercomarcal TV Alicante
+https://streamingtvi.gestec-video.com/hls/tvixa.m3u8
+
 #EXTINF:-1 tvg-id="InvestigationDiscoveryLatinAmerica.us" tvg-name="Investigation Discovery Latin America" group-title="Documentary" tvg-language="spa" tvg-quality="480i",Investigation Discovery Latin America
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/41.m3u8
 
@@ -1027,6 +1036,9 @@ http://181.78.8.199:8000/play/a0fs/index.m3u8
 
 #EXTINF:-1 tvg-id="LaVozdelTropico.do" tvg-name="La Voz del Tropico" group-title="Music" tvg-language="spa" tvg-quality="480p",La Voz del Tropico
 https://ss2.tvrdomi.com:1936/lavozdeltropico/lavozdeltropico/playlist.m3u8
+
+#EXTINF:-1 tvg-id="LancelotTVLanzarote.es" tvg-name="Lancelot TV Lanzarote" group-title="General" tvg-language="spa" tvg-quality="404p",Lancelot TV Lanzarote
+https://5c0956165db0b.streamlock.net:8090/directo/_definst_/lancelot.television/master.m3u8
 
 #EXTINF:-1 tvg-id="LaPuraCremaTelevision.ve" tvg-name="LaPuraCrema Television" group-title="Music" tvg-language="spa" tvg-quality="576i",LaPuraCrema Television
 https://streamlov.alsolnet.com/lapuracrema/live/playlist.m3u8
@@ -1246,6 +1258,9 @@ https://stmv4.voxtvhd.com.br/ondastereo/ondastereo/playlist.m3u8
 #EXTINF:-1 tvg-id="OnzaTV.ve" tvg-name="Onza TV" group-title="General" tvg-language="spa" tvg-quality="480i",Onza TV
 https://live20.bozztv.com/giatv/giatv-onzatv1234/onzatv1234/chunks.m3u8
 
+#EXTINF:-1 tvg-id="OptiradioFM.ve" tvg-name="Optiradio FM" group-title="Music" tvg-language="spa" tvg-quality="480i",Optiradio FM
+https://cdn.kift.live/live/optiradiotv/index.m3u8
+
 #EXTINF:-1 tvg-id="OviedoTV.py" tvg-name="Oviedo TV" group-title="General" tvg-language="spa" tvg-quality="576i",Oviedo TV
 https://video.wilohosting.com:19360/oviedotv/oviedotv.m3u8
 
@@ -1254,9 +1269,6 @@ https://vcp.myplaytv.com/oxigenotv/oxigenotv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="OzonoTV.pe" tvg-name="Ozono TV" group-title="General" tvg-language="spa" tvg-quality="576i",Ozono TV
 http://vps.chasquirouter.com/salida/ozono.m3u8
-
-#EXTINF:-1 tvg-id="Pakapaka.ar" tvg-name="Pakapaka" group-title="Kids" tvg-language="spa" tvg-quality="576p",Pakapaka
-http://190.128.214.97:64333/play/a02r/index.m3u8
 
 #EXTINF:-1 tvg-id="PalenqueTV.bo" tvg-name="Palenque TV" group-title="General" tvg-language="spa" tvg-quality="576p",Palenque TV
 http://15.204.246.24:8080/PalenqueTVSD/index.m3u8
@@ -1394,6 +1406,15 @@ https://cloud2.streaminglivehd.com:1936/8072/8072/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioAlegria985FM.ec" tvg-name="Radio Alegria 98.5 FM" group-title="Music" tvg-language="spa" tvg-quality="480i",Radio Alegria 98.5 FM
 https://video.compuwebecuador.com:3844/stream/play.m3u8
 
+#EXTINF:-1 tvg-id="RadioAmericaEstereoGuayaquil.ec" tvg-name="Radio America Estereo Guayaquil" group-title="General" tvg-language="spa" tvg-quality="360p",Radio America Estereo Guayaquil
+https://video.makrodigital.com/americaestereoguayaquil/americaestereoguayaquil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RadioAmericaEstereoTulcan.ec" tvg-name="Radio America Estereo Tulcan" group-title="General" tvg-language="spa" tvg-quality="614p",Radio America Estereo Tulcan
+https://video.makrodigital.com/americaestereotulcan/americaestereotulcan/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RadioAntenaUnoCuenca.ec" tvg-name="Radio Antena Uno Cuenca" group-title="Uncategorized" tvg-language="spa" tvg-quality="360p",Radio Antena Uno Cuenca
+https://tvdatta.com:3578/live/antenaunolive.m3u8
+
 #EXTINF:-1 tvg-id="RadioChalaca.pe" tvg-name="Radio Chalaca" group-title="Music" tvg-language="spa" tvg-quality="480i",Radio Chalaca
 https://servilive.com:3414/hybrid/play.m3u8
 
@@ -1492,6 +1513,9 @@ https://rtp.noxun.net/hls480/stream2.m3u8
 
 #EXTINF:-1 tvg-id="RTP.bo" tvg-name="RTP" group-title="General" tvg-language="spa" tvg-quality="576p",RTP
 https://rtp.noxun.net/hls720/stream3.m3u8
+
+#EXTINF:-1 tvg-id="SalTelevisionCadiz.es" tvg-name="Sal Television Cadiz" group-title="General" tvg-language="spa" tvg-quality="576i",Sal Television Cadiz
+https://nimble.tuyapro.es/saltv/tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SanLuisPlus.ar" tvg-name="San Luis +" group-title="General" tvg-language="spa" tvg-quality="576i",San Luis +
 https://stream.radiosmundiales.com/hls/sanluismas/sanluismas.m3u8
@@ -1614,6 +1638,9 @@ http://177.234.218.66:8084/play/a089/index.m3u8
 
 #EXTINF:-1 tvg-id="TDVTV.hn" tvg-name="TDV TV" group-title="Religious" tvg-language="spa" tvg-quality="240p",TDV TV
 https://stream.oursnetworktv.com/latin/TierraDeValientes/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TEFEivissaiFormentera.es" tvg-name="TEF Eivissa i Formentera" group-title="General" tvg-language="cat;spa" tvg-quality="576i",TEF Eivissa i Formentera
+https://tef.servertv.online:3268/live/teflive.m3u8
 
 #EXTINF:-1 tvg-id="TeleAmiga.co" tvg-name="Tele Amiga" group-title="Culture" tvg-language="spa" tvg-quality="480p",Tele Amiga
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
@@ -1757,6 +1784,9 @@ http://38.87.224.20:2220/play/a02b/index.m3u8
 
 #EXTINF:-1 tvg-id="TopTV.pe" tvg-name="Top TV" group-title="General" tvg-language="spa" tvg-quality="240p",Top TV
 https://tvdatta.com:3084/live/toptvaguaytialive.m3u8
+
+#EXTINF:-1 tvg-id="TorrevisionAlhaurindelaTorre.es" tvg-name="Torrevision Alhaurin de la Torre" group-title="General" tvg-language="spa" tvg-quality="576i",Torrevision Alhaurin de la Torre
+https://cdnlivevlc.codev8.net/canaltorremolinoslive/smil:channel1.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Totovision.gt" tvg-name="Totovision" group-title="Music" tvg-language="spa" tvg-quality="480i",Totovision
 https://cdn.streamhispanatv.net:3652/live/totovisiongtlive.m3u8
@@ -1904,6 +1934,9 @@ https://videostreaming2.vsgtech.co:3470/live/canaltvnlive.m3u8
 
 #EXTINF:-1 tvg-id="TVOCanal23.sv" tvg-name="TVO Canal 23" group-title="General" tvg-language="spa" tvg-quality="480p",TVO Canal 23
 http://168.196.127.137:6001/play/a080/index.m3u8
+
+#EXTINF:-1 tvg-id="TVRLaRioja.es" tvg-name="TVR La Rioja" group-title="General" tvg-language="spa" tvg-quality="360p",TVR La Rioja
+https://5924d3ad0efcf.streamlock.net/riojatv/riojatvlive/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TVS.do" tvg-name="TVS" group-title="Entertainment" tvg-language="spa" tvg-quality="540p",TVS
 https://imagenuniversaltv.net:3741/live/tvslive.m3u8

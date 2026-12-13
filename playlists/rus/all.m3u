@@ -75,9 +75,6 @@ https://3abn.bozztv.com/3abn2/Rus_live/smil:Rus_live.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="3ABNRussia.ru" tvg-name="3ABN Russia" group-title="Religious" tvg-language="rus" tvg-quality="720p",3ABN Russia
 https://hls.tv.3angels.ru/stream.m3u8
 
-#EXTINF:-1 tvg-id="4Y.lv" tvg-name="4Y" group-title="Movies" tvg-language="rus" tvg-quality="576i",4Y
-https://allinonereborn2.online/xc/index.php?id=293545
-
 #EXTINF:-1 tvg-id="5minuttishiny.ru" tvg-name="5 minut tishiny" group-title="Series" tvg-language="rus" tvg-quality="1080p",5 minut tishiny
 https://cdn-dvr.ntv.ru/5_minut_tishiny/index.m3u8
 
@@ -479,9 +476,6 @@ http://88.218.242.237:8001/Cartoon_Classics
 
 #EXTINF:-1 tvg-id="CartoonNetworkCEE.uk" tvg-name="Cartoon Network CEE" group-title="Animation;Kids" tvg-language="rus" tvg-quality="576p",Cartoon Network CEE
 http://45.132.87.69:8080/cartoon_network/index.m3u8
-
-#EXTINF:-1 tvg-id="CartoonitoCEE.uk" tvg-name="Cartoonito CEE" group-title="Kids" tvg-language="bul;ell;eng;hun;pol;ron;rus" tvg-quality="576i",Cartoonito CEE
-http://193.33.39.108:9019/play/a00t
 
 #EXTINF:-1 tvg-id="CGTNRussian.cn" tvg-name="CGTN Russian" group-title="News" tvg-language="rus" tvg-quality="576i",CGTN Russian
 https://dash3.antik.sk/live/test_cgtn_rus_tizen/playlist.m3u8
@@ -2879,6 +2873,9 @@ https://stream.smotrim.ru/hls/fasttv04/playlist_3.m3u8
 #EXTINF:-1 tvg-id="Smotrim100Prazdnik.ru" tvg-name="Smotrim 100% Prazdnik" group-title="Entertainment" tvg-language="rus" tvg-quality="1080p",Smotrim 100% Prazdnik
 https://stream.smotrim.ru/hls2/fasttv04/playlist_3.m3u8
 
+#EXTINF:-1 tvg-id="Smotrim100Serial.ru" tvg-name="Smotrim 100% Serial" group-title="Uncategorized" tvg-language="rus" tvg-quality="1080p",Smotrim 100% Serial
+https://stream.smotrim.ru/hls3/fasttv10/playlist_1.m3u8
+
 #EXTINF:-1 tvg-id="Smotrim100Talkshow.ru" tvg-name="Smotrim 100% Talk-show" group-title="Entertainment" tvg-language="rus" tvg-quality="1080p",Smotrim 100% Talk-show
 https://stream.smotrim.ru/hls2/fasttv09/playlist_3.m3u8
 
@@ -3112,9 +3109,6 @@ http://flussonic.linkintel.ru/tiji/index.m3u8
 
 #EXTINF:-1 tvg-id="TiJi.ru" tvg-name="TiJi" group-title="Kids" tvg-language="rus" tvg-quality="576p",TiJi
 https://live-3.otcnet.ru/Tiji/index.m3u8
-
-#EXTINF:-1 tvg-id="TimelessDiziChannel.ru" tvg-name="Timeless Dizi Channel" group-title="Uncategorized" tvg-language="rus" tvg-quality="576i",Timeless Dizi Channel
-https://allinonereborn2.online/xc/index.php?id=293310
 
 #EXTINF:-1 tvg-id="TKR.ru" tvg-name="TKR" group-title="Uncategorized" tvg-language="rus" tvg-quality="1080p",TKR
 http://live.tkr.cdnvideo.ru/tkr/tkr.sdp/playlist.m3u8

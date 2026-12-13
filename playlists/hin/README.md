@@ -4,7 +4,7 @@
 
 Find free Hindi live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**323 channels · 794 stream entries**
+**321 channels · 790 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/hin/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 794 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/all.m3u` |
-| HD | 297 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/hd.m3u` |
-| SD / unknown | 497 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/sd.m3u` |
+| All channels | 790 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/all.m3u` |
+| HD | 296 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/hd.m3u` |
+| SD / unknown | 494 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -26,13 +26,13 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 3 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/sports.m3u` |
-| Movies | 30 | 67 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/movies.m3u` |
+| Movies | 30 | 66 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/movies.m3u` |
 | News | 117 | 303 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/news.m3u` |
-| Music | 21 | 58 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/music.m3u` |
-| Kids | 7 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/kids.m3u` |
+| Music | 21 | 57 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/music.m3u` |
+| Kids | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/kids.m3u` |
 | Documentary | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/documentary.m3u` |
 | Entertainment | 29 | 70 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/entertainment.m3u` |
-| Animation | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/animation.m3u` |
+| Animation | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/animation.m3u` |
 | Business | 3 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/business.m3u` |
 | Classic | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/classic.m3u` |
 | Comedy | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/comedy.m3u` |
@@ -88,8 +88,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Awakening TV | AwakeningTV.in | 576p | 3 |
 | Ayush Next Communication Network | AyushNextCommunicationNetwork.in | 576p | 1 |
 | B4U Kadak | B4UKadak.in | 576p | 5 |
-| B4U Movies | B4UMovies.in | 576p | 5 |
-| B4U Music | B4UMusic.in | 576p | 8 |
+| B4U Movies | B4UMovies.in | 576p | 4 |
+| B4U Music | B4UMusic.in | 576p | 7 |
 | Balle Balle | BalleBalle.in | 1080p, 576p, 720p | 9 |
 | Bansal News | BansalNews.in | 1080p, 576p, 720p | 5 |
 | Bhakti Dhara | BhaktiDhara.in | 720p | 1 |
@@ -260,7 +260,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | News18 Uttar Pradesh Uttarakhand | News18UttarPradeshUttarakhand.in | 1080p | 1 |
 | NH BollyFlix | NHBollyFlix.in | 1080p | 1 |
 | NH BollyRaga | NHBollyRaga.in | 1080p | 1 |
-| Nickelodeon | Nickelodeon.in | 576i | 1 |
 | Non Stop Bharat | NonStopBharat.in | 576p | 2 |
 | Northeast Live | NortheastLive.in | 576p, 720p | 3 |
 | NSC9 News | NSC9News.in | 1080p | 1 |
@@ -358,7 +357,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Vision Beats | VisionBeats.in | 720p | 1 |
 | Vistaar News | VistaarNews.in | 1080p, 576p | 3 |
 | WeatherSpy | WeatherSpy.in | 720p | 1 |
-| WOW Kidz | WOWKidz.in | 720p | 1 |
 | YRF Music | YRFMusic.in | 1080p, 576i | 2 |
 | Zee Action | ZeeAction.in | 576p | 1 |
 | Zee Bharat | ZeeBharat.in | 576p, 720p | 3 |

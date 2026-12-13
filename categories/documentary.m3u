@@ -48,9 +48,6 @@ http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
 http://15.204.246.24:8080/AnimalPlanetHD/index.m3u8
 
 #EXTINF:-1 tvg-id="AnimalPlanetLatinAmerica.us" tvg-name="Animal Planet Latin America" group-title="Documentary" tvg-language="spa" tvg-quality="1080p",Animal Planet Latin America
-http://190.128.214.97:64333/play/a01n/index.m3u8
-
-#EXTINF:-1 tvg-id="AnimalPlanetLatinAmerica.us" tvg-name="Animal Planet Latin America" group-title="Documentary" tvg-language="spa" tvg-quality="1080p",Animal Planet Latin America
 https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8
 
 #EXTINF:-1 tvg-id="ArchivosForenses.us" tvg-name="Archivos Forenses" group-title="Documentary" tvg-language="spa" tvg-quality="576i",Archivos Forenses
@@ -649,9 +646,6 @@ http://213.91.179.28:8000/play/a0ct
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.15.50/live/test_ngc/playlist.m3u8
 
-#EXTINF:-1 tvg-id="NationalGeographic.dk" tvg-name="National Geographic" group-title="Documentary" tvg-language="dan" tvg-quality="576i",National Geographic
-https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=31467150
-
 #EXTINF:-1 tvg-id="NationalGeographic.fi" tvg-name="National Geographic" group-title="Documentary" tvg-language="fin" tvg-quality="720p",National Geographic
 https://live-fi.tvkaista.net/national-geographic/live.m3u8?hd=true
 
@@ -1057,10 +1051,6 @@ https://shift03.isp.bg/ViasatExplorer_HD/index.m3u8
 #EXTINF:-1 tvg-id="ViasatExplore.cz" tvg-name="Viasat Explore" group-title="Documentary" tvg-language="ces" tvg-quality="576i",Viasat Explore
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.15.50/live/test_viasat_explore_atk_tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ViasatExplore.hu" tvg-name="Viasat Explore" group-title="Documentary" tvg-language="hun" tvg-quality="576i",Viasat Explore
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://205.237.104.26:8080/stream/345/index.m3u8
 
 #EXTINF:-1 tvg-id="ViasatHistory.bg" tvg-name="Viasat History" group-title="Documentary" tvg-language="bul" tvg-quality="1080p",Viasat History
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36

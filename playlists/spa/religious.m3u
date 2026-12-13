@@ -681,6 +681,9 @@ https://cloud.tvomix.com/TVOJESUS/index.m3u8
 #EXTVLCOPT:http-referrer=https://multicablemas.com/
 https://restreamer.multicable.hn/memfs/2846d90c-9817-4032-bf07-c1f8f4e54c4f.m3u8
 
+#EXTINF:-1 tvg-id="UncionTV.us" tvg-name="Uncion TV" group-title="Religious" tvg-language="spa" tvg-quality="1080p",Uncion TV
+https://edge.enhdtv.com/unciontv/index.m3u8
+
 #EXTINF:-1 tvg-id="UnifeTV.ar" tvg-name="Unife TV" group-title="Religious" tvg-language="spa" tvg-quality="720p",Unife TV
 https://cdn.mycloudstream.io/hls/live/broadcast/pgv5kerk/index.m3u8
 

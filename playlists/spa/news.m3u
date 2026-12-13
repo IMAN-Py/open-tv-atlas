@@ -185,6 +185,10 @@ http://audiotvserver.net:1935/livemedia/cholusat/playlist.m3u8
 #EXTINF:-1 tvg-id="CitricoTV.do" tvg-name="Citrico TV" group-title="News" tvg-language="spa" tvg-quality="480p",Citrico TV
 https://edge.essastream.com/citricotv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="CNMNoticias.ar" tvg-name="CNM Noticias" group-title="News;Outdoor;Weather" tvg-language="spa" tvg-quality="720p",CNM Noticias
+#EXTVLCOPT:http-referrer=https://www.centraldenoticiasmadariaga.com
+https://vivo.solumedia.com:19360/moreno953/moreno953.m3u8
+
 #EXTINF:-1 tvg-id="CNNenEspanol.us" tvg-name="CNN en Espanol" group-title="News" tvg-language="spa" tvg-quality="1080p",CNN en Espanol
 https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8
 
@@ -412,9 +416,6 @@ https://backupmaxmedia.hvmultiplay.com/hls/stream2/momento24.m3u8
 
 #EXTINF:-1 tvg-id="MultivisionFederal.ar" tvg-name="Multivision Federal" group-title="News" tvg-language="spa" tvg-quality="576i",Multivision Federal
 https://videostream.shockmedia.com.ar/hls/multivisionfederal/multivisionfederal.m3u8
-
-#EXTINF:-1 tvg-id="Nanduti.py" tvg-name="Nanduti" group-title="News" tvg-language="spa" tvg-quality="1080p",Nanduti
-http://190.128.214.97:64333/play/a02d/index.m3u8
 
 #EXTINF:-1 tvg-id="Nanduti.py" tvg-name="Nanduti" group-title="News" tvg-language="spa" tvg-quality="720p",Nanduti
 https://nanduti.b-cdn.net/720p.m3u8

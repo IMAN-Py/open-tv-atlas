@@ -11,9 +11,6 @@ https://dlttx48mxf9m3.cloudfront.net/vod_clients/amp/live/ch2/video.m3u8
 #EXTINF:-1 tvg-id="AsiriTV.pe" tvg-name="AsiriTV" group-title="Culture" tvg-language="spa" tvg-quality="720p",AsiriTV
 https://video2.lhdserver.es/asiritv/live.m3u8
 
-#EXTINF:-1 tvg-id="Aunar.ar" tvg-name="Aunar" group-title="Culture;Travel" tvg-language="spa" tvg-quality="1080p",Aunar
-http://190.128.214.97:64333/play/a057/index.m3u8
-
 #EXTINF:-1 tvg-id="Canal17RTVD.do" tvg-name="Canal 17 RTVD" group-title="Culture" tvg-language="spa" tvg-quality="1080p",Canal 17 RTVD
 https://cdn.protvradiostream.com/rtvd17/ngrp:rtvd17_all/playlist.m3u8
 
@@ -43,9 +40,6 @@ https://s5.mexside.net:1936/elsonorense/elsonorense/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Encuentro.ar" tvg-name="Encuentro" group-title="Culture" tvg-language="spa" tvg-quality="720p",Encuentro
 http://138.59.227.20:8000/play/a05s/index.m3u8
-
-#EXTINF:-1 tvg-id="Encuentro.ar" tvg-name="Encuentro" group-title="Culture" tvg-language="spa" tvg-quality="720p",Encuentro
-http://190.128.214.97:64333/play/a014/index.m3u8
 
 #EXTINF:-1 tvg-id="GikTVMX.mx" tvg-name="GikTVMX" group-title="Animation;Culture;Entertainment" tvg-language="spa" tvg-quality="720p",GikTVMX
 https://pistream.ddns.net/hls/stream.m3u8

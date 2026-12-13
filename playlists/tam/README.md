@@ -4,7 +4,7 @@
 
 Find free Tamil live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**105 channels · 197 stream entries**
+**102 channels · 194 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/tam/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 197 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/all.m3u` |
-| HD | 81 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/hd.m3u` |
-| SD / unknown | 116 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/sd.m3u` |
+| All channels | 194 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/all.m3u` |
+| HD | 80 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/hd.m3u` |
+| SD / unknown | 114 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -29,10 +29,9 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 6 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/movies.m3u` |
 | News | 19 | 49 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/news.m3u` |
 | Music | 11 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/music.m3u` |
-| Kids | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/kids.m3u` |
+| Kids | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/kids.m3u` |
 | Documentary | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/documentary.m3u` |
 | Entertainment | 20 | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/entertainment.m3u` |
-| Animation | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/animation.m3u` |
 | Comedy | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/comedy.m3u` |
 | Culture | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/culture.m3u` |
 | Family | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/family.m3u` |
@@ -100,7 +99,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | News Tamil 24x7 | NewsTamil24x7.in | 1080p, 576p | 4 |
 | News18 Tamil Nadu | News18TamilNadu.in | 1080p | 1 |
 | NH Tamil Gold | NHTamilGold.in | 1080p | 1 |
-| Nickelodeon | Nickelodeon.in | 576i | 1 |
 | Nijam TV | NijamTV.in | 1080p | 1 |
 | NTC TV | NTCTV.in | 720p | 1 |
 | Okey | Okey.my | 1080p | 1 |
@@ -150,5 +148,3 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Verbum TV | VerbumTV.lk | 1080p, 480p | 2 |
 | Vijay Takkar | VijayTakkar.in | 1080p | 1 |
 | Village TV | VillageTV.in | 1080p, 576p | 2 |
-| Win TV | WinTV.in | 576p | 1 |
-| WOW Kidz | WOWKidz.in | 720p | 1 |

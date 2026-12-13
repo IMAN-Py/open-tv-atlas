@@ -266,9 +266,6 @@ https://streamyes.alsolnet.com/azaharesfm/live/playlist.m3u8
 http://163.61.226.31:9981/stream/channelid/494430938?profile=pass
 
 #EXTINF:-1 tvg-id="B4UMusic.in" tvg-name="B4U Music" group-title="Music" tvg-language="hin" tvg-quality="576p",B4U Music
-http://66.102.126.10:8000/play/a01e/index.m3u8
-
-#EXTINF:-1 tvg-id="B4UMusic.in" tvg-name="B4U Music" group-title="Music" tvg-language="hin" tvg-quality="576p",B4U Music
 https://cdn.pishow.tv/ott/live/415/master.m3u8
 
 #EXTINF:-1 tvg-id="B4UMusic.in" tvg-name="B4U Music" group-title="Music" tvg-language="hin" tvg-quality="576p",B4U Music
@@ -430,6 +427,9 @@ https://canal.mediaserver.com.co/live/buenisimatv.m3u8
 
 #EXTINF:-1 tvg-id="BusuiocTV.md" tvg-name="Busuioc TV" group-title="Music" tvg-language="ron" tvg-quality="1080p",Busuioc TV
 https://live.busuioctv.md/hls/busuioctv/index.m3u8
+
+#EXTINF:-1 tvg-id="CadenaEliteGranada.es" tvg-name="Cadena Elite Granada" group-title="Music" tvg-language="spa" tvg-quality="720p",Cadena Elite Granada
+https://cloudvideo.servers10.com:8081/8004/index.m3u8
 
 #EXTINF:-1 tvg-id="CaliforniaMusicChannel.us" tvg-name="California Music Channel" group-title="Music" tvg-language="eng" tvg-quality="1080p",California Music Channel
 https://cmc-cmctv-cineverse.amagi.tv/playlist.m3u8
@@ -1022,11 +1022,11 @@ https://juicex.nz/hls/mystream.m3u8
 #EXTINF:-1 tvg-id="K100.is" tvg-name="K100" group-title="Music" tvg-language="isl" tvg-quality="1080p",K100
 https://k100streymi.mbl.is/beint/k100/index.m3u8
 
-#EXTINF:-1 tvg-id="KalikaTV.in" tvg-name="Kalika TV" group-title="Music" tvg-language="mal" tvg-quality="576p",Kalika TV
-http://server.applelive.in/kalikatv/kalikatv.m3u8
-
 #EXTINF:-1 tvg-id="KandelaTV.ve" tvg-name="KandelaTV" group-title="Music" tvg-language="spa" tvg-quality="480p",KandelaTV
 https://streamtv.intervenhosting.net:3718/live/kandelamedioslive.m3u8
+
+#EXTINF:-1 tvg-id="KaraokeChannel.il" tvg-name="Karaoke Channel" group-title="Music" tvg-language="eng;heb" tvg-quality="1080p",Karaoke Channel
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/karaoke/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Karibena.pe" tvg-name="Karibena" group-title="Music" tvg-language="spa" tvg-quality="720p",Karibena
 http://187.102.210.46/KARIBENA/index.m3u8
@@ -1269,6 +1269,9 @@ http://176.65.153.78:8201/play/a070/index.m3u8
 #EXTINF:-1 tvg-id="MCMTop.fr" tvg-name="MCM Top" group-title="Music" tvg-language="fra" tvg-quality="576i",MCM Top
 http://185.228.163.146:8000/play/a00g/index.m3u8
 
+#EXTINF:-1 tvg-id="MCMTop.fr" tvg-name="MCM Top" group-title="Music" tvg-language="fra" tvg-quality="576p",MCM Top
+http://edge01.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
+
 #EXTINF:-1 tvg-id="MCMTop.ru" tvg-name="MCM Top" group-title="Music" tvg-language="fra" tvg-quality="576p",MCM Top
 http://46.32.176.50/mcmtop/index.m3u8
 
@@ -1488,9 +1491,6 @@ https://mic.siar.us/mic/live/mic.m3u8
 
 #EXTINF:-1 tvg-id="MusicTVGranada.es" tvg-name="Music TV Granada" group-title="Music" tvg-language="spa" tvg-quality="1080p",Music TV Granada
 https://cloudvideo.servers10.com:8081/8032/index.m3u8
-
-#EXTINF:-1 tvg-id="MusicTop.ar" tvg-name="MusicTop" group-title="Music" tvg-language="spa" tvg-quality="1080p",MusicTop
-http://190.128.214.97:64333/play/a06o/index.m3u8
 
 #EXTINF:-1 tvg-id="MusicTop.ar" tvg-name="MusicTop" group-title="Music" tvg-language="spa" tvg-quality="1080p",MusicTop
 https://stream-gtlc.telecentro.net.ar/hls/musictophls/0/playlist.m3u8
@@ -1734,6 +1734,9 @@ https://hms.pfs.gdn/v1/broadcast/onefm/playlist.m3u8
 #EXTINF:-1 tvg-id="OnlineTVNusantara.id" tvg-name="Online TV Nusantara" group-title="Culture;General;Music;News" tvg-language="ind" tvg-quality="720p",Online TV Nusantara
 https://5bf7b725107e5.streamlock.net/onlinetvnusantara/onlinetvnusantara/playlist.m3u8
 
+#EXTINF:-1 tvg-id="OptiradioFM.ve" tvg-name="Optiradio FM" group-title="Music" tvg-language="spa" tvg-quality="480i",Optiradio FM
+https://cdn.kift.live/live/optiradiotv/index.m3u8
+
 #EXTINF:-1 tvg-id="OrangeBanglaTV.in" tvg-name="Orange Bangla TV" group-title="Music" tvg-language="ben" tvg-quality="720p",Orange Bangla TV
 https://cdn.pishow.tv/ott/live/1499/master.m3u8
 
@@ -1947,6 +1950,9 @@ https://live.creacast.com/radio21/smil:radio21.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioAlegria985FM.ec" tvg-name="Radio Alegria 98.5 FM" group-title="Music" tvg-language="spa" tvg-quality="480i",Radio Alegria 98.5 FM
 https://video.compuwebecuador.com:3844/stream/play.m3u8
 
+#EXTINF:-1 tvg-id="RadioBonita1067FMLaMana.ec" tvg-name="Radio Bonita 106.7 FM La Mana" group-title="Music" tvg-language="spa" tvg-quality="720p",Radio Bonita 106.7 FM La Mana
+https://cloudvideo.servers10.com:8081/8154/index.m3u8
+
 #EXTINF:-1 tvg-id="RadioBrunoTV.it" tvg-name="Radio Bruno TV" group-title="Music" tvg-language="ita" tvg-quality="720p",Radio Bruno TV
 http://stream7.xdevel.com/video0s975758-1051/stream/playlist.m3u8
 
@@ -1993,6 +1999,12 @@ https://stmv5.voxtvhd.com.br/edelweisstv/edelweisstv/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioEdelweiss.cl" tvg-name="Radio Edelweiss" group-title="Music" tvg-language="spa" tvg-quality="720p",Radio Edelweiss
 https://vmix.dyndns.biz/Edelweiss/index.m3u8
 
+#EXTINF:-1 tvg-id="RadioFantastica989FMTulcan.ec" tvg-name="Radio Fantastica 98.9 FM Tulcan" group-title="Music" tvg-language="spa" tvg-quality="1080p",Radio Fantastica 98.9 FM Tulcan
+http://190.107.232.9:8082/livestream/stream.m3u8
+
+#EXTINF:-1 tvg-id="RadioFMMundoQuito.ec" tvg-name="Radio FM Mundo Quito" group-title="Music" tvg-language="spa" tvg-quality="1080p",Radio FM Mundo Quito
+https://video2.makrodigital.com/fmmundo/fmmundo/playlist.m3u8
+
 #EXTINF:-1 tvg-id="RadioFxNet.ro" tvg-name="Radio Fx Net" group-title="Music" tvg-language="eng;ron" tvg-quality="720p",Radio Fx Net
 https://streamlov.alsolnet.com/radiofxnet/live/playlist.m3u8
 
@@ -2007,6 +2019,12 @@ https://radiojnd.cdn.hostin.cc/radiojnd/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RadioKarolinaTV.rs" tvg-name="Radio Karolina TV" group-title="Music" tvg-language="srp" tvg-quality="720p",Radio Karolina TV
 https://peer2.tdiradio.com/static/streaming-playlists/hls/4207de1d-52e8-4591-ad9e-218069b864d1/0.m3u8
+
+#EXTINF:-1 tvg-id="RadioLaKalle969FMBogota.co" tvg-name="Radio La Kalle 96.9 FM Bogota" group-title="Music" tvg-language="spa" tvg-quality="1080p",Radio La Kalle 96.9 FM Bogota
+http://200.122.223.13:55000/play/la-kalle-tdt/index.m3u8
+
+#EXTINF:-1 tvg-id="RadioLaKalle969FMBogota.co" tvg-name="Radio La Kalle 96.9 FM Bogota" group-title="Music" tvg-language="spa" tvg-quality="720p",Radio La Kalle 96.9 FM Bogota
+https://mdstrm.com/live-stream-playlist/58d191f07290fbb058025843.m3u8
 
 #EXTINF:-1 tvg-id="RadioLaSerenaTV.cl" tvg-name="Radio La Serena TV" group-title="Music" tvg-language="spa" tvg-quality="720p",Radio La Serena TV
 https://5ff3d9babae13.streamlock.net/chrgkqgkyb/chrgkqgkyb/playlist.m3u8
@@ -2031,6 +2049,9 @@ https://58d921499d3d3.streamlock.net/RadioPiterpanTV/livestream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RadioPudahuel.cl" tvg-name="Radio Pudahuel" group-title="Music" tvg-language="spa" tvg-quality="720p",Radio Pudahuel
 https://unlimited2-cl-isp.dps.live/pudahueltv/pudahueltv.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RadioPuntoRojo897FMGuayaquil.ec" tvg-name="Radio Punto Rojo 89.7 FM Guayaquil" group-title="Music" tvg-language="spa" tvg-quality="1080p",Radio Punto Rojo 89.7 FM Guayaquil
+https://video.makrodigital.com/radiopuntorojo/radiopuntorojo/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RadioRAM.pl" tvg-name="Radio RAM" group-title="Music" tvg-language="pol" tvg-quality="1080p",Radio RAM
 https://1888165924.rsc.cdn77.org/live/RadioRAM/playlist.m3u8
@@ -2196,9 +2217,6 @@ https://v2.tustreaming.cl/unetev/index.m3u8
 
 #EXTINF:-1 tvg-id="RJTV.us" tvg-name="RJTV" group-title="Music" tvg-language="fas" tvg-quality="1080p",RJTV
 https://rjtvhls.wns.live/hls/stream.m3u8
-
-#EXTINF:-1 tvg-id="RockPop.ar" tvg-name="Rock & Pop" group-title="Music" tvg-language="spa" tvg-quality="1080p",Rock & Pop
-http://190.128.214.97:64333/play/a032/index.m3u8
 
 #EXTINF:-1 tvg-id="RockTV.mk" tvg-name="Rock TV" group-title="Music" tvg-language="mkd" tvg-quality="1080p",Rock TV
 https://stream.nasatv.com.mk/rocktv/hls/rocktv_live.m3u8

@@ -88,6 +88,12 @@ https://common01.todostreaming.es/live/ribera-livestream.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 https://liveingesta118.cdnmedia.tv/cardedeutvlive/smil:live.smil/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Tac12CampdeTarragona.es" tvg-name="Tac12 Camp de Tarragona" group-title="General" tvg-language="cat" tvg-quality="1080p",Tac12 Camp de Tarragona
+https://ingest3-video.streaming-pro.com/tac12_ABR/stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TEFEivissaiFormentera.es" tvg-name="TEF Eivissa i Formentera" group-title="General" tvg-language="cat;spa" tvg-quality="576i",TEF Eivissa i Formentera
+https://tef.servertv.online:3268/live/teflive.m3u8
+
 #EXTINF:-1 tvg-id="TVAlmassora.es" tvg-name="TV Almassora" group-title="General" tvg-language="cat;spa" tvg-quality="1080p",TV Almassora
 https://play.turesportmedia.com/hls/abr_tvalmassora/index.m3u8
 
@@ -117,4 +123,8 @@ https://directes3-tv-es.3catdirectes.cat/live-content/tvc-hls/master.m3u8
 
 #EXTINF:-1 tvg-id="TVReus.es" tvg-name="TVReus" group-title="General" tvg-language="cat" tvg-quality="720p",TVReus
 https://eu1.servers10.com:8081/8166/index.m3u8
+
+#EXTINF:-1 tvg-id="VOTVVallesOriental.es" tvg-name="VOTV Valles Oriental" group-title="General" tvg-language="cat" tvg-quality="1080p",VOTV Valles Oriental
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
+https://ingest2-video.streaming-pro.com/votv/streaming_web/playlist.m3u8
 

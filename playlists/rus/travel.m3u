@@ -11,6 +11,9 @@ http://31.148.48.15/RTG_HD/index.m3u8
 #EXTINF:-1 tvg-id="Teleputeshestviya.ru" tvg-name="Teleputeshestviya" group-title="Travel" tvg-language="rus" tvg-quality="576p",Teleputeshestviya
 http://31.148.48.15/Teleputeshestviya/index.m3u8
 
+#EXTINF:-1 tvg-id="TravelChannelEMEA.uk" tvg-name="Travel Channel EMEA" group-title="Travel" tvg-language="bul;ces;ell;eng;hun;rus;ukr" tvg-quality="720p",Travel Channel EMEA
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8
+
 #EXTINF:-1 tvg-id="TravelPlusAdventure.ru" tvg-name="Travel+Adventure" group-title="Travel" tvg-language="eng;rus" tvg-quality="1080p",Travel+Adventure
 http://31.148.48.15/Travel_Adventure_HD/index.m3u8
 

@@ -4,7 +4,7 @@
 
 Find free French live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**473 channels · 629 stream entries**
+**476 channels · 633 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 629 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u` |
-| HD | 429 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/hd.m3u` |
-| SD / unknown | 200 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sd.m3u` |
+| All channels | 633 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u` |
+| HD | 430 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/hd.m3u` |
+| SD / unknown | 203 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,14 +25,14 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 14 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sports.m3u` |
+| Sports | 15 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sports.m3u` |
 | Movies | 26 | 30 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/movies.m3u` |
 | News | 56 | 87 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/news.m3u` |
 | Music | 45 | 67 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/music.m3u` |
 | Kids | 25 | 29 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/kids.m3u` |
 | Documentary | 11 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/documentary.m3u` |
 | Series | 24 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/series.m3u` |
-| Entertainment | 38 | 48 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/entertainment.m3u` |
+| Entertainment | 39 | 49 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/entertainment.m3u` |
 | Animation | 9 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/animation.m3u` |
 | Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/auto.m3u` |
 | Business | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/business.m3u` |
@@ -41,7 +41,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 16 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/culture.m3u` |
 | Education | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/education.m3u` |
 | Family | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/family.m3u` |
-| General | 108 | 132 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/general.m3u` |
+| General | 108 | 133 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/general.m3u` |
 | Interactive | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/interactive.m3u` |
 | Legislative | 4 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/legislative.m3u` |
 | Lifestyle | 11 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/lifestyle.m3u` |
@@ -101,7 +101,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | BAM-TV | BAMTV.be | 1080p, 576i | 2 |
 | Baraka Television | BarakaTelevision.cd | 720p | 1 |
 | Beb TV | BebTV.cg | 720p | 1 |
-| beIN Sports 1 | beINSports1.qa | 720p | 1 |
+| beIN Sports 1 | beINSports1.qa | 1080p | 1 |
+| beIN Sports 2 | beINSports2.qa | 576i | 1 |
 | Bel RTL | BelRTL.be | 1080p | 1 |
 | Benie TV | BenieTV.ci | 720p | 1 |
 | Benin TV Junior | BeninTVJunior.bj | 720p | 1 |
@@ -295,6 +296,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Louis La Brocante | LouisLaBrocante.us | 576i | 1 |
 | Luxe TV | LuxeTV.lu | 1080p | 1 |
 | M6 | M6.fr | 1080p | 2 |
+| M6 International | M6International.fr | 576i | 1 |
 | M6 Music | M6Music.fr | 1080p, 576i | 2 |
 | Madras FM TV | MadrasFMTV.gp | 1080p | 1 |
 | Mana Eglise Online | ManaEgliseOnline.pt | 1080p | 1 |
@@ -349,6 +351,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | P2M TV | P2MTV.fr | 720p | 1 |
 | Panafrican Media TV | PanafricanMediaTV.cm | 480p | 1 |
 | Paris Premiere | ParisPremiere.fr | 720p | 1 |
+| Planete+ Canada | PlanetePlusCanada.ca | 480i | 1 |
 | Play TV | PlayTV.cm | 720p | 1 |
 | PLEX TV | PLEXTV.cm | 720p | 1 |
 | Pluto TV 90&#x27;s Classics | PlutoTV90sClassics.de | 720p | 1 |
@@ -492,7 +495,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TV Lux | TVLux.be | 1080p, 504p | 2 |
 | TV Monaco | TVMonaco.mc | 1080p | 1 |
 | TV Mulhouse | TVMulhouse.fr | 1080p | 1 |
-| TV2 | TV2.dz | 1080p, 576i | 2 |
+| TV2 | TV2.dz | 1080p, 576i | 3 |
 | TV3V | TV3V.fr | 720p | 1 |
 | TV5 Quebec Canada | TV5QuebecCanada.ca | 1080p, 480i | 2 |
 | TV5 Unis | TV5Unis.ca | 1080p | 1 |

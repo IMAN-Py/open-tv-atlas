@@ -4,7 +4,7 @@
 
 Browse live family channels from the iptv-org collection. Use the worldwide M3U playlist or choose a language below. English appears first, followed by Farsi, then the other available languages.
 
-**51 channels · 99 stream entries**
+**52 channels · 100 stream entries**
 
 ## All languages
 
@@ -29,7 +29,7 @@ https://iman-py.github.io/open-tv-atlas/categories/family.m3u
 | [Italian](../playlists/ita/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/family.m3u` |
 | [Kurdish](../playlists/kur/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/kur/family.m3u` |
 | [Polish](../playlists/pol/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/family.m3u` |
-| [Portuguese](../playlists/por/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/por/family.m3u` |
+| [Portuguese](../playlists/por/README.md) | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/por/family.m3u` |
 | [Russian](../playlists/rus/README.md) | 9 | 20 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/family.m3u` |
 | [Sinhala](../playlists/sin/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/sin/family.m3u` |
 | [Spanish](../playlists/spa/README.md) | 12 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/family.m3u` |

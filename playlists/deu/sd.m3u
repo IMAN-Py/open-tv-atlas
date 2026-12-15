@@ -198,10 +198,6 @@ https://live.creacast.com/rockland-radio/smil:rockland-radio.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="RTL.de" tvg-name="RTL" group-title="Uncategorized" tvg-language="deu" tvg-quality="576i",RTL
 https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8
 
-#EXTINF:-1 tvg-id="RTLSuper.de" tvg-name="RTL Super" group-title="Uncategorized" tvg-language="deu" tvg-quality="576i",RTL Super
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
-https://dash4.antik.sk/live/test_super_rtl_tizen/playlist.m3u8
-
 #EXTINF:-1 tvg-id="RTLSuper.de" tvg-name="RTL Super" group-title="Uncategorized" tvg-language="deu" tvg-quality="576p",RTL Super
 https://wer.hopslan.com/superX/index.m3u8
 

@@ -4,7 +4,7 @@
 
 Find free Polish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**155 channels · 191 stream entries**
+**157 channels · 193 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/pol/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 191 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/all.m3u` |
+| All channels | 193 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/all.m3u` |
 | HD | 116 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/hd.m3u` |
-| SD / unknown | 75 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/sd.m3u` |
+| SD / unknown | 77 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -39,7 +39,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Cooking | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/cooking.m3u` |
 | Culture | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/culture.m3u` |
 | Family | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/family.m3u` |
-| General | 22 | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/general.m3u` |
+| General | 24 | 29 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/general.m3u` |
 | Legislative | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/legislative.m3u` |
 | Religious | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/religious.m3u` |
 | Shop | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/shop.m3u` |
@@ -109,6 +109,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | HBO 2 | HBO2.pl | 1080p | 1 |
 | HBO 3 | HBO3.pl | 1080p | 1 |
 | Home TV | HomeTV.pl | 576i | 1 |
+| ITVN Europe | ITVNEurope.pl | 576i | 1 |
+| ITVN Extra | ITVNExtra.pl | 576i | 1 |
 | Mango | Mango.pl | 1080p | 1 |
 | Moconomy | Moconomy.pl | 720p | 1 |
 | MTV | MTV.pl | 576i | 1 |

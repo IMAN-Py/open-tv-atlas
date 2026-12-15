@@ -27,6 +27,12 @@ https://rtmp.elektrika.cz/live/myStream.sdp/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.15.50/live/esp_4k_atk/playlist.m3u8
 
+#EXTINF:-1 tvg-id="FoodNetworkEMEA.us" tvg-name="Food Network EMEA" group-title="Cooking" tvg-language="bul;ces;eng;hun;por;rus" tvg-quality="720p",Food Network EMEA
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_food_network_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="InvestigationDiscoveryEurope.us" tvg-name="Investigation Discovery Europe" group-title="Documentary" tvg-language="ara;bul;ces;eng;hun;por;rus;tur" tvg-quality="720p",Investigation Discovery Europe
+http://edge01.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8
+
 #EXTINF:-1 tvg-id="JC1.cz" tvg-name="JC1" group-title="General" tvg-language="ces" tvg-quality="1080p",JC1
 https://stream.jc1.cz/hls/jc1.m3u8
 
@@ -89,6 +95,9 @@ http://88.212.15.50/live/test_seznam_hevc_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="TheFishingHuntingChannel.hu" tvg-name="The Fishing & Hunting Channel" group-title="Outdoor" tvg-language="bul;ces;hun;ron" tvg-quality="1080i",The Fishing & Hunting Channel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/fishing_hun/index.m3u8
+
+#EXTINF:-1 tvg-id="TravelChannelEMEA.uk" tvg-name="Travel Channel EMEA" group-title="Travel" tvg-language="bul;ces;ell;eng;hun;rus;ukr" tvg-quality="720p",Travel Channel EMEA
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="TVBrno1.cz" tvg-name="TV Brno 1" group-title="General" tvg-language="ces" tvg-quality="1080p",TV Brno 1
 https://stream.polar.cz/tvbrno1/tvbrno1live-1/playlist.m3u8

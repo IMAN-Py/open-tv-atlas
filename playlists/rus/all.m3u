@@ -852,6 +852,9 @@ https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8
 #EXTINF:-1 tvg-id="FONTV.ru" tvg-name="FON TV" group-title="Sports" tvg-language="rus" tvg-quality="1080p",FON TV
 https://fontvlive.mediacdn.ru/stream/fontv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="FoodNetworkEMEA.us" tvg-name="Food Network EMEA" group-title="Cooking" tvg-language="bul;ces;eng;hun;por;rus" tvg-quality="720p",Food Network EMEA
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_food_network_hd/index.m3u8
+
 #EXTINF:-1 tvg-id="FREEDOM.ua" tvg-name="FREEDOM" group-title="News" tvg-language="rus" tvg-quality="576i",FREEDOM
 https://dash2.antik.sk/live/test_uatv/playlist.m3u8
 
@@ -958,6 +961,9 @@ https://ingushetia.mediacdn.ru/cdn/ingushetia/playlist.m3u8
 #EXTINF:-1 tvg-id="InterPlus.ua" tvg-name="Inter+" group-title="General" tvg-language="rus;ukr" tvg-quality="576i",Inter+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 https://op-flashcon-digdayahd-1.dens.tv/h/h305/stream.m3u8
+
+#EXTINF:-1 tvg-id="InvestigationDiscoveryEurope.us" tvg-name="Investigation Discovery Europe" group-title="Documentary" tvg-language="ara;bul;ces;eng;hun;por;rus;tur" tvg-quality="720p",Investigation Discovery Europe
+http://edge01.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8
 
 #EXTINF:-1 tvg-id="Istoki.ru" tvg-name="Istoki" group-title="General" tvg-language="rus" tvg-quality="1080p",Istoki
 https://istoki.tv/live/stream1/playlist.m3u8
@@ -3192,6 +3198,9 @@ http://31.148.48.15/Zdorovie/index.m3u8
 
 #EXTINF:-1 tvg-id="Tooku.ru" tvg-name="Tooku" group-title="Animation;Kids" tvg-language="rus" tvg-quality="1080p",Tooku
 http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TravelChannelEMEA.uk" tvg-name="Travel Channel EMEA" group-title="Travel" tvg-language="bul;ces;ell;eng;hun;rus;ukr" tvg-quality="720p",Travel Channel EMEA
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="TravelPlusAdventure.ru" tvg-name="Travel+Adventure" group-title="Travel" tvg-language="eng;rus" tvg-quality="1080p",Travel+Adventure
 http://31.148.48.15/Travel_Adventure_HD/index.m3u8

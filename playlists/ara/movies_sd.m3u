@@ -1,4 +1,10 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="Cinema1.ae" tvg-name="Cinema 1" group-title="Movies" tvg-language="ara" tvg-quality="540p",Cinema 1
+http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8
+
+#EXTINF:-1 tvg-id="Cinema2.ae" tvg-name="Cinema 2" group-title="Movies" tvg-language="ara" tvg-quality="540p",Cinema 2
+http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8
+
 #EXTINF:-1 tvg-id="iFilmArabic.ir" tvg-name="iFilm Arabic" group-title="Movies" tvg-language="ara" tvg-quality="576i",iFilm Arabic
 https://live.presstv.co.uk/hls/ifilmar.m3u8
 

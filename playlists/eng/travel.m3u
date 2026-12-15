@@ -141,6 +141,9 @@ https://stream-134630.castr.net/5fe35eae8c53540cab83659a/live_31dabe40323511f08b
 #EXTINF:-1 tvg-id="TravelChannel.pl" tvg-name="Travel Channel" group-title="Travel" tvg-language="eng" tvg-quality="576i",Travel Channel
 http://92.114.85.87:8011/play/a00d/index.m3u8
 
+#EXTINF:-1 tvg-id="TravelChannelEMEA.uk" tvg-name="Travel Channel EMEA" group-title="Travel" tvg-language="bul;ces;ell;eng;hun;rus;ukr" tvg-quality="720p",Travel Channel EMEA
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8
+
 #EXTINF:-1 tvg-id="TravelPlusAdventure.ru" tvg-name="Travel+Adventure" group-title="Travel" tvg-language="eng;rus" tvg-quality="1080p",Travel+Adventure
 http://31.148.48.15/Travel_Adventure_HD/index.m3u8
 

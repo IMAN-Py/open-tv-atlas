@@ -4,7 +4,7 @@
 
 Find free Turkish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**192 channels · 244 stream entries**
+**192 channels · 243 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 244 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u` |
+| All channels | 243 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u` |
 | HD | 212 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/hd.m3u` |
-| SD / unknown | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/sd.m3u` |
+| SD / unknown | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,12 +25,12 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 11 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/sports.m3u` |
+| Sports | 10 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/sports.m3u` |
 | Movies | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/movies.m3u` |
 | News | 21 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/news.m3u` |
 | Music | 14 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/music.m3u` |
 | Kids | 9 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/kids.m3u` |
-| Documentary | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/documentary.m3u` |
+| Documentary | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/documentary.m3u` |
 | Series | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/series.m3u` |
 | Entertainment | 9 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/entertainment.m3u` |
 | Animation | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/animation.m3u` |
@@ -73,7 +73,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Automoto la chaine | Automotolachaine.fr | 720p | 1 |
 | BabyFirst | BabyFirst.us | 720p | 1 |
 | BabyTV | BabyTV.uk | 576i | 1 |
-| beIN Sports 1 Turk | beINSports1Turk.tr | 1080p, 576i | 2 |
 | Benguturk TV | BenguturkTV.tr | 1080p, 720p | 2 |
 | Beyaz TV | BeyazTV.tr | 1080p, 720p | 2 |
 | Bi Kanal | BiKanal.tr | 1080p | 1 |
@@ -127,6 +126,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Icel TV | IcelTV.tr | 720p | 1 |
 | Ilke TV | IlkeTV.tr | 1080p | 1 |
 | Imam Hussein TV 5 | ImamHusseinTV5.iq | 720p | 1 |
+| Investigation Discovery Europe | InvestigationDiscoveryEurope.us | 720p | 1 |
 | Kanal 12 | Kanal12.tr | 720p | 1 |
 | Kanal 15 | Kanal15.tr | 720p | 1 |
 | Kanal 23 | Kanal23.tr | 1080p, 720p | 2 |

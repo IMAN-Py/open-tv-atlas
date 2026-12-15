@@ -8,6 +8,12 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/reshet_13/live.livx/playlis
 #EXTINF:-1 tvg-id="Channel24.il" tvg-name="Channel 24" group-title="General" tvg-language="heb" tvg-quality="576i",Channel 24
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/music24/live.livx/playlist.m3u8
 
+#EXTINF:-1 tvg-id="EretzNehederet.il" tvg-name="Eretz Nehederet" group-title="Entertainment" tvg-language="heb" tvg-quality="576i",Eretz Nehederet
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/erez_nehederet/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FreeTVMovies10Stars.il" tvg-name="FreeTV Movies 10 Stars" group-title="Movies" tvg-language="eng;heb" tvg-quality="576i",FreeTV Movies 10 Stars
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_10/live.livx/playlist.m3u8
+
 #EXTINF:-1 tvg-id="JimJamEurope.uk" tvg-name="JimJam Europe" group-title="Kids" tvg-language="ces;eng;heb;por;slk" tvg-quality="576p",JimJam Europe
 http://158.160.149.81:8080/269/index.m3u8
 
@@ -26,9 +32,15 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/kneset/live.livx/playlist.m
 #EXTINF:-1 tvg-id="RealityChannel.il" tvg-name="Reality Channel" group-title="Entertainment" tvg-language="heb" tvg-quality="576i",Reality Channel
 https://d2dffl3588mvfk.cloudfront.net/out/v1/d8e15050ca4148aab0ee387a5e2eb46b/index_1.m3u8
 
+#EXTINF:-1 tvg-id="SavriMaranan.il" tvg-name="Savri Maranan" group-title="Series" tvg-language="heb" tvg-quality="576i",Savri Maranan
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/savri/live.livx/playlist.m3u8
+
 #EXTINF:-1 tvg-id="TheIsraeliNetwork.il" tvg-name="The Israeli Network" group-title="Uncategorized" tvg-language="heb" tvg-quality="540p",The Israeli Network
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/the_israeli_network/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="VacationChannel.il" tvg-name="Vacation Channel" group-title="Entertainment" tvg-language="heb" tvg-quality="576i",Vacation Channel
 https://d1yd8hohnldm33.cloudfront.net/out/v1/19dee23c2cc24f689bd4e1288661ee0c/index_2.m3u8
+
+#EXTINF:-1 tvg-id="Vamos.il" tvg-name="Vamos" group-title="Entertainment" tvg-language="heb" tvg-quality="576i",Vamos
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/vamos/live.livx/playlist.m3u8
 

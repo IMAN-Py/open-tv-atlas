@@ -56,6 +56,9 @@ https://iptv02.eurocable.co.hu:15400/EC-HEGYVIDEKTV-FTA/index.m3u8
 #EXTINF:-1 tvg-id="HegyvidekTV.hu" tvg-name="Hegyvidek TV" group-title="General" tvg-language="hun" tvg-quality="576p",Hegyvidek TV
 https://tv.hegyvidek.hu/stream_mpeg.flv
 
+#EXTINF:-1 tvg-id="HetiTV.hu" tvg-name="Heti TV" group-title="General" tvg-language="hun" tvg-quality="576i",Heti TV
+http://213.163.13.122:1559/udp/239.1.10.54:2000
+
 #EXTINF:-1 tvg-id="JaszsagiTersegiTV.hu" tvg-name="Jaszsagi Tersegi TV" group-title="General" tvg-language="hun" tvg-quality="440p",Jaszsagi Tersegi TV
 https://cloudfront44.lexanetwork.com:1344/relay01/broadcast007.sdp/playlist.m3u8
 

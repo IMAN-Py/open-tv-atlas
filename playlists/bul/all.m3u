@@ -183,6 +183,9 @@ http://213.91.179.28:8000/play/a066
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a06i
 
+#EXTINF:-1 tvg-id="FoodNetworkEMEA.us" tvg-name="Food Network EMEA" group-title="Cooking" tvg-language="bul;ces;eng;hun;por;rus" tvg-quality="720p",Food Network EMEA
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_food_network_hd/index.m3u8
+
 #EXTINF:-1 tvg-id="H2.bg" tvg-name="H2" group-title="Documentary" tvg-language="bul;eng" tvg-quality="576i",H2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a03r
@@ -203,6 +206,9 @@ http://213.91.179.28:8000/play/a0c0
 
 #EXTINF:-1 tvg-id="ID.bg" tvg-name="ID" group-title="Documentary" tvg-language="bul" tvg-quality="576i",ID
 http://213.91.179.28:8000/play/a0cf
+
+#EXTINF:-1 tvg-id="InvestigationDiscoveryEurope.us" tvg-name="Investigation Discovery Europe" group-title="Documentary" tvg-language="ara;bul;ces;eng;hun;por;rus;tur" tvg-quality="720p",Investigation Discovery Europe
+http://edge01.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8
 
 #EXTINF:-1 tvg-id="Kanal0.bg" tvg-name="Kanal 0" group-title="General" tvg-language="bul" tvg-quality="576i",Kanal 0
 https://old.rn-tv.com/k0/stream.m3u8
@@ -344,6 +350,9 @@ https://streamer103.neterra.tv/tiankov-folk/live.m3u8
 
 #EXTINF:-1 tvg-id="TiankovOrientFolk.bg" tvg-name="Tiankov Orient Folk" group-title="Music" tvg-language="bul" tvg-quality="576p",Tiankov Orient Folk
 https://streamer103.neterra.tv/tiankov-orient/live.m3u8
+
+#EXTINF:-1 tvg-id="TravelChannelEMEA.uk" tvg-name="Travel Channel EMEA" group-title="Travel" tvg-language="bul;ces;ell;eng;hun;rus;ukr" tvg-quality="720p",Travel Channel EMEA
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="TravelTV.bg" tvg-name="Travel TV" group-title="Travel" tvg-language="bul" tvg-quality="576p",Travel TV
 https://streamer103.neterra.tv/travel/live.m3u8

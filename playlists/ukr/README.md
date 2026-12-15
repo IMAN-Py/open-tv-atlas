@@ -4,7 +4,7 @@
 
 Find free Ukrainian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**136 channels · 153 stream entries**
+**137 channels · 154 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/ukr/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 153 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/all.m3u` |
-| HD | 66 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/hd.m3u` |
+| All channels | 154 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/all.m3u` |
+| HD | 67 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/hd.m3u` |
 | SD / unknown | 87 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/sd.m3u` |
 
 <a id="categories"></a>
@@ -43,7 +43,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Religious | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/religious.m3u` |
 | Science | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/science.m3u` |
 | Shop | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/shop.m3u` |
-| Travel | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/travel.m3u` |
+| Travel | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/travel.m3u` |
 
 ## Included channels
 
@@ -172,6 +172,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Televsesvit | Televsesvit.ua | 1080p | 1 |
 | Ternopil 1 | Ternopil1.ua | 720p | 1 |
 | TIS TV | TISTV.ua | 720p | 1 |
+| Travel Channel EMEA | TravelChannelEMEA.uk | 720p | 1 |
 | TRK Aleks | TRKAleks.ua | 576p | 1 |
 | TRK Ildana | TRKIldana.ua | 720p | 1 |
 | TUSO | TUSO.ua | 720p | 1 |

@@ -574,6 +574,9 @@ https://d3k8wzt41aflvx.cloudfront.net/RAIStoria/Live.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://d3k8wzt41aflvx.cloudfront.net/RAIP/Live.m3u8
 
+#EXTINF:-1 tvg-id="RaiYoyo.it" tvg-name="Rai Yoyo" group-title="Kids" tvg-language="ita" tvg-quality="720p",Rai Yoyo
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_yoyo/live.livx/playlist.m3u8
+
 #EXTINF:-1 tvg-id="RDSSocialTV.it" tvg-name="RDS Social TV" group-title="Uncategorized" tvg-language="ita" tvg-quality="720p",RDS Social TV
 https://stream.rdstv.radio/out/v1/ec85f72b87f04555aa41d616d5be41dc/index.m3u8
 

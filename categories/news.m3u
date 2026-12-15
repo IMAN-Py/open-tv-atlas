@@ -117,6 +117,21 @@ https://directes-tv-cat.3catdirectes.cat/live-content/oca3-hls/master.m3u8
 https://directes-tv-cat.3catdirectes.cat/live-origin/oca3-hls/master.m3u8
 
 #EXTINF:-1 tvg-id="3CatInfo.es" tvg-name="3CatInfo" group-title="News;Public" tvg-language="cat" tvg-quality="1080p",3CatInfo
+https://directes-tv-cat.3catdirectes.cat/live-content/canal324-hls/master.m3u8
+
+#EXTINF:-1 tvg-id="3CatInfo.es" tvg-name="3CatInfo" group-title="News;Public" tvg-language="cat" tvg-quality="576i",3CatInfo
+https://directes-tv-cat.3catdirectes.cat/live-origin/canal324-hls/master.m3u8
+
+#EXTINF:-1 tvg-id="3CatInfo.es" tvg-name="3CatInfo" group-title="News;Public" tvg-language="cat" tvg-quality="576i",3CatInfo
+https://directes-tv-es.3catdirectes.cat/live-content/canal324-hls/master.m3u8
+
+#EXTINF:-1 tvg-id="3CatInfo.es" tvg-name="3CatInfo" group-title="News;Public" tvg-language="cat" tvg-quality="576i",3CatInfo
+https://directes-tv-es.3catdirectes.cat/live-origin/canal324-hls/master.m3u8
+
+#EXTINF:-1 tvg-id="3CatInfo.es" tvg-name="3CatInfo" group-title="News;Public" tvg-language="cat" tvg-quality="1080p",3CatInfo
+https://directes-tv-int.3catdirectes.cat/live-content/canal324-hls/master.m3u8
+
+#EXTINF:-1 tvg-id="3CatInfo.es" tvg-name="3CatInfo" group-title="News;Public" tvg-language="cat" tvg-quality="1080p",3CatInfo
 https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8
 
 #EXTINF:-1 tvg-id="4DmasNoticiasTV.py" tvg-name="4Dmas Noticias TV" group-title="News" tvg-language="spa" tvg-quality="1080p",4Dmas Noticias TV
@@ -984,6 +999,9 @@ http://45.177.114.115/BAND_NEWS/index.m3u8
 
 #EXTINF:-1 tvg-id="BandNews.br" tvg-name="BandNews" group-title="News" tvg-language="por" tvg-quality="1080p",BandNews
 https://cdn-5.nxplay.com.br/BAND_NEWS/index.m3u8
+
+#EXTINF:-1 tvg-id="BandNews.br" tvg-name="BandNews" group-title="News" tvg-language="por" tvg-quality="720p",BandNews
+https://streaming.sattvgo.com.br/BAND_NEWS_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-id="BanglaJago.in" tvg-name="Bangla Jago" group-title="News" tvg-language="ben" tvg-quality="720p",Bangla Jago
 https://banglajagotv.livebox.co.in/banglajagohls/24x7.m3u8
@@ -2163,9 +2181,16 @@ https://ekusheyserver.com/etvlivesn.m3u8
 #EXTINF:-1 tvg-id="ElCentroTV.cl" tvg-name="El Centro TV" group-title="News" tvg-language="spa" tvg-quality="720p",El Centro TV
 https://v1.tustreaming.cl/diarioelcentrotv/index.m3u8
 
+#EXTINF:-1 tvg-id="ElConfidencialTV.es" tvg-name="El Confidencial TV" group-title="News" tvg-language="spa" tvg-quality="1080p",El Confidencial TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-bmo0niz694whx.m3u8
+
 #EXTINF:-1 tvg-id="ElNuevoDiarioTV.do" tvg-name="El Nuevo Diario TV" group-title="News" tvg-language="spa" tvg-quality="480p",El Nuevo Diario TV
 #EXTVLCOPT:http-referrer=https://nuevodiario01.streamprolive.com/i/cp/hls/player.html
 https://nuevodiario01.streamprolive.com/hls/live.m3u8
+
+#EXTINF:-1 tvg-id="ElPaisTV.es" tvg-name="El Pais TV" group-title="News" tvg-language="spa" tvg-quality="1080p",El Pais TV
+https://d2epgk1fomaa1g.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-9n8y4tw0bk3an/live/fast-channel-el-pais/fast-channel-el-pais.m3u8
 
 #EXTINF:-1 tvg-id="ElPinguinoTV.cl" tvg-name="El Pinguino TV" group-title="News" tvg-language="spa" tvg-quality="720p",El Pinguino TV
 https://redirector.dps.live/hls/pinguinotv/playlist.m3u8
@@ -2352,6 +2377,9 @@ http://tmptv.sunduk.tv/CH31/index.m3u8
 
 #EXTINF:-1 tvg-id="EuronewsRussian.fr" tvg-name="Euronews Russian" group-title="News" tvg-language="rus" tvg-quality="720p",Euronews Russian
 https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8
+
+#EXTINF:-1 tvg-id="EuronewsSpanish.fr" tvg-name="Euronews Spanish" group-title="News" tvg-language="spa" tvg-quality="1080p",Euronews Spanish
+https://69c8e7fb.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/WGlhb21pLWV1X0V1cm9uZXdzU3BhbmlzaF9ITFM/playlist.m3u8
 
 #EXTINF:-1 tvg-id="EuronewsSpanish.fr" tvg-name="Euronews Spanish" group-title="News" tvg-language="spa" tvg-quality="720p",Euronews Spanish
 https://cdn-euronews.akamaized.net/live/eds/euronews-es/25053/index.m3u8
@@ -2830,7 +2858,7 @@ https://video11.videa.hu/static/live/8.3754346.2530409.1.0.1.1/index.m3u8
 #EXTINF:-1 tvg-id="HispanTV.ir" tvg-name="Hispan TV" group-title="News" tvg-language="spa" tvg-quality="576i",Hispan TV
 https://cdnlive.presstv.ir/live/smil:live.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="HLN.us" tvg-name="HLN" group-title="News" tvg-language="eng;spa" tvg-quality="720p",HLN
+#EXTINF:-1 tvg-id="HLN.us" tvg-name="HLN" group-title="News" tvg-language="eng;spa" tvg-quality="1080p",HLN
 http://23.237.104.106:8080/USA_HLN/index.m3u8
 
 #EXTINF:-1 tvg-id="HLNLive.be" tvg-name="HLN Live" group-title="News" tvg-language="nld" tvg-quality="720p",HLN Live

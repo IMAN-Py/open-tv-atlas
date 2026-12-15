@@ -4,7 +4,7 @@
 
 Find free Italian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**335 channels · 427 stream entries**
+**336 channels · 429 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/ita/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 427 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/all.m3u` |
-| HD | 287 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/hd.m3u` |
-| SD / unknown | 140 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/sd.m3u` |
+| All channels | 429 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/all.m3u` |
+| HD | 288 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/hd.m3u` |
+| SD / unknown | 141 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -29,10 +29,10 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 24 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/movies.m3u` |
 | News | 17 | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/news.m3u` |
 | Music | 24 | 29 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/music.m3u` |
-| Kids | 17 | 20 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/kids.m3u` |
+| Kids | 17 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/kids.m3u` |
 | Documentary | 7 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/documentary.m3u` |
 | Series | 9 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/series.m3u` |
-| Entertainment | 16 | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/entertainment.m3u` |
+| Entertainment | 17 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/entertainment.m3u` |
 | Animation | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/animation.m3u` |
 | Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/auto.m3u` |
 | Business | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/business.m3u` |
@@ -179,6 +179,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Milan TV | MilanTV.it | 720p | 1 |
 | Minformo TV | MinformoTV.it | 720p | 1 |
 | Mr Bean Animated | MrBeanAnimated.uk | 1080p | 1 |
+| MTV | MTV.it | 576i | 1 |
 | Nautical Channel | NauticalChannel.it | 576p, 720p | 4 |
 | Nick Jr. | NickJr.it | 576i, 720p | 2 |
 | Nickelodeon | Nickelodeon.it | 576i | 2 |
@@ -260,7 +261,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Rai Scuola | RaiScuola.it | 576p | 1 |
 | Rai Storia | RaiStoria.it | 1080p, 576p | 3 |
 | Rai World Premium | RaiWorldPremium.it | 1080p | 1 |
-| Rai Yoyo | RaiYoyo.it | 576i | 1 |
+| Rai Yoyo | RaiYoyo.it | 576i, 720p | 2 |
 | RDS Social TV | RDSSocialTV.it | 720p | 1 |
 | Real Time | RealTime.it | 1080p, 720p | 2 |
 | ReggioTV | ReggioTV.it | 480p | 1 |

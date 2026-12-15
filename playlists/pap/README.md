@@ -4,7 +4,7 @@
 
 Find free Papiamento live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**20 channels · 26 stream entries**
+**21 channels · 27 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/pap/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/pap/all.m3u` |
-| HD | 18 | `https://iman-py.github.io/open-tv-atlas/playlists/pap/hd.m3u` |
+| All channels | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/pap/all.m3u` |
+| HD | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/pap/hd.m3u` |
 | SD / unknown | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/pap/sd.m3u` |
 
 <a id="categories"></a>
@@ -25,7 +25,7 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Music | 8 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/pap/music.m3u` |
+| Music | 9 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/pap/music.m3u` |
 | Entertainment | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/pap/entertainment.m3u` |
 | Culture | 2 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/pap/culture.m3u` |
 | General | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/pap/general.m3u` |
@@ -43,6 +43,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Cool FM 98.9 | CoolFM989.aw | 720p | 1 |
 | Energia TV | EnergiaTV.bq | 720p | 1 |
 | Heart Radio Aruba | HeartRadioAruba.aw | 480i | 1 |
+| Hype Radio TV | HypeRadioTV.cw | 1080p | 1 |
 | Live99FM | Live99FM.bq | 1080p | 1 |
 | Nos Isla TV | NosIslaTV.aw | 1080p | 2 |
 | Nos Pais | NosPais.cw | 720p | 1 |

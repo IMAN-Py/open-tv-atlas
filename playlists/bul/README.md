@@ -4,7 +4,7 @@
 
 Find free Bulgarian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**93 channels · 111 stream entries**
+**96 channels · 114 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/bul/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 111 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/all.m3u` |
-| HD | 35 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/hd.m3u` |
+| All channels | 114 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/all.m3u` |
+| HD | 38 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/hd.m3u` |
 | SD / unknown | 76 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/sd.m3u` |
 
 <a id="categories"></a>
@@ -30,7 +30,7 @@ Each list combines this language with a source category. Counts are stream entri
 | News | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/news.m3u` |
 | Music | 9 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/music.m3u` |
 | Kids | 7 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/kids.m3u` |
-| Documentary | 8 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/documentary.m3u` |
+| Documentary | 9 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/documentary.m3u` |
 | Series | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/series.m3u` |
 | Entertainment | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/entertainment.m3u` |
 | Animation | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/animation.m3u` |
@@ -38,6 +38,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Business | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/business.m3u` |
 | Classic | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/classic.m3u` |
 | Comedy | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/comedy.m3u` |
+| Cooking | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/cooking.m3u` |
 | Culture | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/culture.m3u` |
 | Family | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/family.m3u` |
 | General | 12 | 18 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/general.m3u` |
@@ -46,7 +47,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Outdoor | 4 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/outdoor.m3u` |
 | Relax | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/relax.m3u` |
 | Religious | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/religious.m3u` |
-| Travel | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/travel.m3u` |
+| Travel | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/travel.m3u` |
 
 ## Included channels
 
@@ -99,11 +100,13 @@ Availability is not verified. Use your browser’s Find command to search this t
 | FILMBOX+ Emotion | FILMBOXPlusEmotion.pl | 576i | 1 |
 | FILMBOX+ Love &amp; Crime | FILMBOXPlusLoveCrime.pl | 576i | 1 |
 | FILMBOX+ One | FILMBOXPlusOne.pl | 576i | 1 |
+| Food Network EMEA | FoodNetworkEMEA.us | 720p | 1 |
 | H2 | H2.bg | 576i | 1 |
 | History | History.bg | 576i | 1 |
 | Hit Mix Music | HitMixMusic.bg | 576i | 1 |
 | Hope Channel Bulgaria | HopeChannelBulgaria.bg | 576i | 1 |
 | ID | ID.bg | 576i | 2 |
+| Investigation Discovery Europe | InvestigationDiscoveryEurope.us | 720p | 1 |
 | Kanal 0 | Kanal0.bg | 576i | 1 |
 | Kino Nova | KinoNova.bg | 576i | 1 |
 | Light Channel | LightChannel.bg | 480p | 1 |
@@ -136,6 +139,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | This is Bulgaria HD | ThisisBulgariaHD.bg | 1080p | 1 |
 | Tiankov Folk | TiankovFolk.bg | 576p | 1 |
 | Tiankov Orient Folk | TiankovOrientFolk.bg | 576p | 1 |
+| Travel Channel EMEA | TravelChannelEMEA.uk | 720p | 1 |
 | Travel TV | TravelTV.bg | 576p | 1 |
 | TV 1 | TV1.bg | 720p | 1 |
 | TV Rodina | TVRodina.bg | 1080p | 1 |

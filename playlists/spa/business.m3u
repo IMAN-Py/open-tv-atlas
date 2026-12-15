@@ -7,6 +7,9 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/13.m3u8
 https://www.desde-paraguay.com/pro.m3u8
 
 #EXTINF:-1 tvg-id="NegociosTV.es" tvg-name="Negocios TV" group-title="Business" tvg-language="spa" tvg-quality="1080p",Negocios TV
+https://negociostv-negociostv-samsunges.amagi.tv/hls/amagi_hls_data_negociost-negociostv-samsunges/CDN/playlist.m3u8
+
+#EXTINF:-1 tvg-id="NegociosTV.es" tvg-name="Negocios TV" group-title="Business" tvg-language="spa" tvg-quality="1080p",Negocios TV
 https://streaming013.gestec-video.com/hls/negociostv.m3u8
 
 #EXTINF:-1 tvg-id="Tevex.cl" tvg-name="Tevex" group-title="Business" tvg-language="spa" tvg-quality="1080p",Tevex

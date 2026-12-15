@@ -466,17 +466,8 @@ https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_no
 #EXTINF:-1 tvg-id="BCSStarCrossTV.ng" tvg-name="BCS StarCross TV" group-title="General" tvg-language="eng" tvg-quality="576p",BCS StarCross TV
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_001/Stream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="beINSportsEnglish1.qa" tvg-name="beIN Sports English 1" group-title="Sports" tvg-language="eng" tvg-quality="576p",beIN Sports English 1
-http://27.124.71.27/beIN_Sports_1/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSportsEnglish2.qa" tvg-name="beIN Sports English 2" group-title="Sports" tvg-language="eng" tvg-quality="576p",beIN Sports English 2
-http://27.124.71.27/beIN_Sports_2/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSportsEnglish3.qa" tvg-name="beIN Sports English 3" group-title="Sports" tvg-language="eng" tvg-quality="576p",beIN Sports English 3
-http://27.124.71.27/beIN_Sports_3/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSportsUSA.us" tvg-name="beIN Sports USA" group-title="Sports" tvg-language="eng" tvg-quality="576p",beIN Sports USA
-https://tvsen6.aynaott.com/beinsports/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsEnglish2.qa" tvg-name="beIN Sports English 2" group-title="Sports" tvg-language="eng" tvg-quality="576i",beIN Sports English 2
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540
 
 #EXTINF:-1 tvg-id="Belarus24.by" tvg-name="Belarus-24" group-title="News" tvg-language="bel;eng;rus" tvg-quality="576p",Belarus-24
 http://31.148.48.15/Belarus_24/index.m3u8
@@ -1198,6 +1189,9 @@ https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_900.m3u8
 #EXTINF:-1 tvg-id="FreeStuff.us" tvg-name="Free Stuff" group-title="Animation" tvg-language="eng" tvg-quality="576p",Free Stuff
 https://31u.duckdns.org/hls/stream.m3u8
 
+#EXTINF:-1 tvg-id="FreeTVMovies10Stars.il" tvg-name="FreeTV Movies 10 Stars" group-title="Movies" tvg-language="eng;heb" tvg-quality="576i",FreeTV Movies 10 Stars
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_10/live.livx/playlist.m3u8
+
 #EXTINF:-1 tvg-id="FunRoads.us" tvg-name="Fun Roads" group-title="Auto;Travel" tvg-language="eng" tvg-quality="404p",Fun Roads
 http://104.143.4.5:2080/funroads.m3u8
 
@@ -1878,6 +1872,9 @@ http://92.114.85.87:8006/play/a00a/index.m3u8
 #EXTINF:-1 tvg-id="NationalGeographic.ro" tvg-name="National Geographic" group-title="Documentary" tvg-language="eng;ron" tvg-quality="576i",National Geographic
 https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8
 
+#EXTINF:-1 tvg-id="NationalGeographicMiddleEast.uk" tvg-name="National Geographic Middle East" group-title="Documentary" tvg-language="ara;eng" tvg-quality="540p",National Geographic Middle East
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8
+
 #EXTINF:-1 tvg-id="NauticalChannel.it" tvg-name="Nautical Channel" group-title="Sports" tvg-language="eng;fra;ita" tvg-quality="576p",Nautical Channel
 https://cdn78-at.azotosolutions.com/cdnedge39/Canale2/master.m3u8
 
@@ -1966,8 +1963,8 @@ https://fta.ektv.in/live/417/master.m3u8
 #EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-name="NHK World-Japan" group-title="Culture;News" tvg-language="eng;jpn" tvg-quality="576p",NHK World-Japan
 https://mumt07.tangotv.in/zHjX9OFlNHKWORLD/index.m3u8
 
-#EXTINF:-1 tvg-id="NHLAntenaPlay.ro" tvg-name="NHL AntenaPlay" group-title="Sports" tvg-language="eng" tvg-quality="576i",NHL AntenaPlay
-https://stream1.antenaplay.ro/promo/nhl-12-1312/chunklist.m3u8
+#EXTINF:-1 tvg-id="NHLAntenaPlay.ro" tvg-name="NHL AntenaPlay" group-title="Sports" tvg-language="eng" tvg-quality="576p",NHL AntenaPlay
+https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8
 
 #EXTINF:-1 tvg-id="NickJr.cz" tvg-name="Nick Jr." group-title="Kids" tvg-language="eng" tvg-quality="576i",Nick Jr.
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36

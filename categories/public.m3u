@@ -48,6 +48,21 @@ https://directes-tv-cat.3catdirectes.cat/live-origin/oca3-hls/master.m3u8
 https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8
 
 #EXTINF:-1 tvg-id="3CatInfo.es" tvg-name="3CatInfo" group-title="News;Public" tvg-language="cat" tvg-quality="1080p",3CatInfo
+https://directes-tv-cat.3catdirectes.cat/live-content/canal324-hls/master.m3u8
+
+#EXTINF:-1 tvg-id="3CatInfo.es" tvg-name="3CatInfo" group-title="News;Public" tvg-language="cat" tvg-quality="576i",3CatInfo
+https://directes-tv-cat.3catdirectes.cat/live-origin/canal324-hls/master.m3u8
+
+#EXTINF:-1 tvg-id="3CatInfo.es" tvg-name="3CatInfo" group-title="News;Public" tvg-language="cat" tvg-quality="576i",3CatInfo
+https://directes-tv-es.3catdirectes.cat/live-content/canal324-hls/master.m3u8
+
+#EXTINF:-1 tvg-id="3CatInfo.es" tvg-name="3CatInfo" group-title="News;Public" tvg-language="cat" tvg-quality="576i",3CatInfo
+https://directes-tv-es.3catdirectes.cat/live-origin/canal324-hls/master.m3u8
+
+#EXTINF:-1 tvg-id="3CatInfo.es" tvg-name="3CatInfo" group-title="News;Public" tvg-language="cat" tvg-quality="1080p",3CatInfo
+https://directes-tv-int.3catdirectes.cat/live-content/canal324-hls/master.m3u8
+
+#EXTINF:-1 tvg-id="3CatInfo.es" tvg-name="3CatInfo" group-title="News;Public" tvg-language="cat" tvg-quality="1080p",3CatInfo
 https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8
 
 #EXTINF:-1 tvg-id="APunt.es" tvg-name="A Punt" group-title="General;Public" tvg-language="cat;spa" tvg-quality="720p",A Punt
@@ -79,6 +94,9 @@ https://rtvelivestream.rtve.es/rtvesec/clan/clan_main.m3u8
 
 #EXTINF:-1 tvg-id="Clan.es" tvg-name="Clan" group-title="Kids;Public" tvg-language="spa" tvg-quality="720p",Clan
 https://rtvelivestream.rtve.es/rtvesec/clan/clan_main_dvr.m3u8
+
+#EXTINF:-1 tvg-id="Clan.es" tvg-name="Clan" group-title="Kids;Public" tvg-language="spa" tvg-quality="1080p",Clan
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=15620
 
 #EXTINF:-1 tvg-id="Clan.es" tvg-name="Clan" group-title="Kids;Public" tvg-language="spa" tvg-quality="1080p",Clan
 https://ztnr.rtve.es/ztnr/5466990.m3u8
@@ -144,6 +162,9 @@ https://rtvelivestream.rtve.es/rtvesec/la1/la1_main.m3u8
 #EXTINF:-1 tvg-id="La1.es" tvg-name="La 1" group-title="General;Public" tvg-language="spa" tvg-quality="1080p",La 1
 https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8
 
+#EXTINF:-1 tvg-id="La1.es" tvg-name="La 1" group-title="General;Public" tvg-language="spa" tvg-quality="1080p",La 1
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619&avod=1&coppa=0&td=6&is_lat=%5BLMT%5D&dnt=%5BDNS%5D&us_privacy=%5BUS_PRIVACY%5D&did=%5BDEVICE_ID%5D&ip=%5BIP%5D&ua=%5BUA%5D&ifa_type=%5BIFA_TYPE%5D&app_bundle=%5BAPP_BUNDLE%5D
+
 #EXTINF:-1 tvg-id="La1Canarias.es" tvg-name="La 1 Canarias" group-title="General;Public" tvg-language="spa" tvg-quality="720p",La 1 Canarias
 https://rtvelivestream.rtve.es/rtvesec/can/la1_can_main.m3u8
 
@@ -173,6 +194,12 @@ https://directes-tv-cat.3catdirectes.cat/live-content/super3-hls/master.m3u8
 
 #EXTINF:-1 tvg-id="SX3.es" tvg-name="SX3" group-title="Animation;Kids;Public" tvg-language="cat" tvg-quality="1080p",SX3
 https://directes-tv-cat.3catdirectes.cat/live-origin/super3-hls/master.m3u8
+
+#EXTINF:-1 tvg-id="SX3.es" tvg-name="SX3" group-title="Animation;Kids;Public" tvg-language="cat" tvg-quality="576i",SX3
+https://directes-tv-es.3catdirectes.cat/live-content/super3-hls/master.m3u8
+
+#EXTINF:-1 tvg-id="SX3.es" tvg-name="SX3" group-title="Animation;Kids;Public" tvg-language="cat" tvg-quality="576i",SX3
+https://directes-tv-es.3catdirectes.cat/live-origin/super3-hls/master.m3u8
 
 #EXTINF:-1 tvg-id="Telemadrid.es" tvg-name="Telemadrid" group-title="General;Public" tvg-language="spa" tvg-quality="1080p",Telemadrid
 https://live.telemadrid.cross-media.es/6389770581112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzcwNTgxMTEyIn0.kqriAMUkHT6m0V6wkCHJum_EUyL4PAi1zJMKlfmYHEU/playlist-hls.m3u8

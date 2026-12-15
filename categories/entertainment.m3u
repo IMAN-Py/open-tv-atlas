@@ -103,6 +103,9 @@ http://79.127.238.228:14551
 #EXTINF:-1 tvg-id="AELatinAmerica.us" tvg-name="A&E Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",A&E Latin America
 https://cdnbarinas.tvzamora.com/aye/index.m3u8
 
+#EXTINF:-1 tvg-id="AELatinAmerica.us" tvg-name="A&E Latin America" group-title="Entertainment" tvg-language="por" tvg-quality="720p",A&E Latin America
+https://streaming.sattvgo.com.br/AE_HD/playlist.m3u8
+
 #EXTINF:-1 tvg-id="APlusTV.pk" tvg-name="A-Plus TV" group-title="Entertainment" tvg-language="urd" tvg-quality="576i",A-Plus TV
 http://103.86.135.164:9981/stream/channelid/1522598263?profile=pass&ticket=8F210F02E7EF3471D45EFD9B293E0E07CE3532BF
 
@@ -995,6 +998,9 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/20.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannelLatinAmerica.us" tvg-name="Discovery Channel Latin America" group-title="Entertainment" tvg-language="eng;spa" tvg-quality="1080p",Discovery Channel Latin America
 https://cdnbarinas.tvzamora.com/discoverychannel/index.m3u8
 
+#EXTINF:-1 tvg-id="DiscoveryChannelLatinAmerica.us" tvg-name="Discovery Channel Latin America" group-title="Entertainment" tvg-language="por" tvg-quality="720p",Discovery Channel Latin America
+https://streaming.sattvgo.com.br/DISCOVERY_HD/playlist.m3u8
+
 #EXTINF:-1 tvg-id="DiscoveryChannelMiddleEastAfrica.us" tvg-name="Discovery Channel Middle East & Africa" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",Discovery Channel Middle East & Africa
 http://85.237.89.159:3342/ar-s/Discovery-HD/index.m3u8
 
@@ -1012,6 +1018,9 @@ http://209.61.12.77:9000/play/a08v/index.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryWorld.us" tvg-name="Discovery World" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Discovery World
 http://38.250.174.39:8199/play/a01i/index.m3u8
+
+#EXTINF:-1 tvg-id="DiscoveryWorld.us" tvg-name="Discovery World" group-title="Entertainment" tvg-language="por" tvg-quality="720p",Discovery World
+https://streaming.sattvgo.com.br/DISCOVERY_WORLD_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Diva.ro" tvg-name="Diva" group-title="Entertainment" tvg-language="eng;ron" tvg-quality="1080i",Diva
 http://92.83.151.161:8808/play/a052/index.m3u8
@@ -1155,6 +1164,9 @@ https://mumt06.tangotv.in/qYyB8fXVEPICTV/index.m3u8
 #EXTINF:-1 tvg-id="EpicTV.in" tvg-name="Epic TV" group-title="Entertainment" tvg-language="hin" tvg-quality="1080p",Epic TV
 https://d1fodel5fjpe8b.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-68r9vf9490xt2/master.m3u8?ads.ads_cdn=cf&ads.cdn=cf
 
+#EXTINF:-1 tvg-id="EretzNehederet.il" tvg-name="Eretz Nehederet" group-title="Entertainment" tvg-language="heb" tvg-quality="576i",Eretz Nehederet
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/erez_nehederet/live.livx/playlist.m3u8
+
 #EXTINF:-1 tvg-id="ESTV.us" tvg-name="ES.TV" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",ES.TV
 https://a-cdn.klowdtv.com/live2/estv_720p/playlist.m3u8
 
@@ -1278,6 +1290,9 @@ https://falak.rst.ae/index.m3u8
 
 #EXTINF:-1 tvg-id="FamilienfraBryggen.se" tvg-name="Familien fra Bryggen" group-title="Entertainment" tvg-language="dan;eng" tvg-quality="720p",Familien fra Bryggen
 https://jmp2.uk/plu-61c19c8c9863900007acaa57.m3u8
+
+#EXTINF:-1 tvg-id="Fann.ae" tvg-name="Fann" group-title="Entertainment" tvg-language="ara" tvg-quality="1080p",Fann
+http://edge01.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8
 
 #EXTINF:-1 tvg-id="FEM3.hu" tvg-name="FEM3" group-title="Entertainment" tvg-language="hun" tvg-quality="576i",FEM3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
@@ -1939,6 +1954,9 @@ https://amg00779-latv-amg00779c1-klowdtv-us-2135.playouts.now.amagi.tv/playlist/
 #EXTINF:-1 tvg-id="LemarTV.af" tvg-name="Lemar TV" group-title="Entertainment" tvg-language="pus" tvg-quality="720p",Lemar TV
 https://tgn.bozztv.com/eshgtv-dvrfl05/gin-lemar/index.m3u8
 
+#EXTINF:-1 tvg-id="LibelulaChileTV.cl" tvg-name="LibelulaChile TV" group-title="Entertainment;Music" tvg-language="spa" tvg-quality="720p",LibelulaChile TV
+https://radio.libelulachile.cl:8443/memfs/cc535559-8b6e-4149-9e93-837d8aeeb91f.m3u8
+
 #EXTINF:-1 tvg-id="LietuvosRytasTV.lt" tvg-name="Lietuvos Rytas TV" group-title="Entertainment" tvg-language="lit" tvg-quality="1080p",Lietuvos Rytas TV
 https://live.lietuvosryto.tv/live/hls/eteris.m3u8
 
@@ -2012,6 +2030,9 @@ http://99.27.51.147:8080/M6/index.m3u8
 
 #EXTINF:-1 tvg-id="M6.fr" tvg-name="M6" group-title="Entertainment" tvg-language="fra" tvg-quality="1080p",M6
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="M6International.fr" tvg-name="M6 International" group-title="Entertainment" tvg-language="fra" tvg-quality="576i",M6 International
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=936778
 
 #EXTINF:-1 tvg-id="MaasrangaTV.bd" tvg-name="Maasranga TV" group-title="Entertainment" tvg-language="ben" tvg-quality="720p",Maasranga TV
 http://tvsen5.aynascope.net/maasrangatv/index.m3u8
@@ -2194,6 +2215,9 @@ https://hls.mbcpersia.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="MBCPersia.ae" tvg-name="MBC Persia" group-title="Entertainment" tvg-language="fas" tvg-quality="1080p",MBC Persia
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8
 
+#EXTINF:-1 tvg-id="MBCPlusVariety.ae" tvg-name="MBC+ Variety" group-title="Entertainment" tvg-language="ara;eng" tvg-quality="1080p",MBC+ Variety
+http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8
+
 #EXTINF:-1 tvg-id="MCTV.de" tvg-name="MC TV" group-title="Entertainment" tvg-language="deu;tur" tvg-quality="720p",MC TV
 https://rrr.sz.xlcdn.com/?account=mceutv&file=mc2&output=playlist.m3u8&protocol=https&service=wowza&type=live
 
@@ -2307,6 +2331,9 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://bhoomtv.org/
 https://yupp-music.keralive.workers.dev/out/v1/a797c00cba954265ba781f92a57e2cf5/index.m3u8
+
+#EXTINF:-1 tvg-id="MTV.it" tvg-name="MTV" group-title="Entertainment" tvg-language="ita" tvg-quality="576i",MTV
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=177622
 
 #EXTINF:-1 tvg-id="MTV.jp" tvg-name="MTV" group-title="Entertainment" tvg-language="eng;jpn" tvg-quality="480i",MTV
 http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun
@@ -2686,9 +2713,6 @@ http://15.204.246.24:8080/PasionesHD/index.m3u8
 
 #EXTINF:-1 tvg-id="PasionesLatinAmerica.us" tvg-name="Pasiones Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Pasiones Latin America
 http://190.93.224.42/PASIONES/index.m3u8
-
-#EXTINF:-1 tvg-id="PasionesLatinAmerica.us" tvg-name="Pasiones Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Pasiones Latin America
-http://45.173.231.22:8000/play/a06n/index.m3u8
 
 #EXTINF:-1 tvg-id="PasionesLatinAmerica.us" tvg-name="Pasiones Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Pasiones Latin America
 http://45.224.97.181:9999/Pasiones/index.m3u8
@@ -3789,6 +3813,9 @@ https://em4qj6nedyvg-hls-live.wmncdn.net/utv/ab2de115318ae40bdd434e193a2f2e7f.sd
 
 #EXTINF:-1 tvg-id="VacationChannel.il" tvg-name="Vacation Channel" group-title="Entertainment" tvg-language="heb" tvg-quality="576i",Vacation Channel
 https://d1yd8hohnldm33.cloudfront.net/out/v1/19dee23c2cc24f689bd4e1288661ee0c/index_2.m3u8
+
+#EXTINF:-1 tvg-id="Vamos.il" tvg-name="Vamos" group-title="Entertainment" tvg-language="heb" tvg-quality="576i",Vamos
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/vamos/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="VanithaTV.in" tvg-name="Vanitha TV" group-title="Entertainment" tvg-language="tel" tvg-quality="576p",Vanitha TV
 https://cdn.pishow.tv/ott/live/393/master.m3u8

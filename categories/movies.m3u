@@ -224,6 +224,9 @@ http://170.83.16.50/AXN/index.m3u8
 #EXTINF:-1 tvg-id="AXN.br" tvg-name="AXN" group-title="Movies" tvg-language="por" tvg-quality="720p",AXN
 http://170.83.49.66:8083/AXNHD/index.m3u8
 
+#EXTINF:-1 tvg-id="AXN.br" tvg-name="AXN" group-title="Movies" tvg-language="por" tvg-quality="720p",AXN
+https://streaming.sattvgo.com.br/AXN_HD/playlist.m3u8
+
 #EXTINF:-1 tvg-id="AXN.pt" tvg-name="AXN" group-title="Movies" tvg-language="por" tvg-quality="1080p",AXN
 http://188.115.15.121:8000/play/a02z
 
@@ -377,6 +380,18 @@ https://streams.tangotv.in/B4UMOVIES/ORIGIN/index.m3u8
 
 #EXTINF:-1 tvg-id="BattlestarGalactica.us" tvg-name="Battlestar Galactica" group-title="Movies;Series" tvg-language="eng" tvg-quality="720p",Battlestar Galactica
 https://jmp2.uk/plu-69d7ebff029c431826bd328e.m3u8
+
+#EXTINF:-1 tvg-id="beINMovies1Premiere.qa" tvg-name="beIN Movies 1 Premiere" group-title="Movies" tvg-language="ara" tvg-quality="720p",beIN Movies 1 Premiere
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8
+
+#EXTINF:-1 tvg-id="beINMovies2Action.qa" tvg-name="beIN Movies 2 Action" group-title="Movies" tvg-language="ara" tvg-quality="720p",beIN Movies 2 Action
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8
+
+#EXTINF:-1 tvg-id="beINMovies3Drama.qa" tvg-name="beIN Movies 3 Drama" group-title="Movies" tvg-language="ara" tvg-quality="720p",beIN Movies 3 Drama
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8
+
+#EXTINF:-1 tvg-id="beINMovies4Family.qa" tvg-name="beIN Movies 4 Family" group-title="Movies" tvg-language="ara" tvg-quality="720p",beIN Movies 4 Family
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8
 
 #EXTINF:-1 tvg-id="BETCinema.us" tvg-name="BET Cinema" group-title="Movies" tvg-language="eng" tvg-quality="720p",BET Cinema
 https://jmp2.uk/plu-58af4c093a41ca9d4ecabe96.m3u8
@@ -659,6 +674,12 @@ http://catchup.videoline.ru/cinema/playlist.m3u8
 #EXTINF:-1 tvg-id="Cinema.ru" tvg-name="Cinema" group-title="Movies" tvg-language="rus" tvg-quality="576p",Cinema
 http://flussonic.linkintel.ru/cinema/index.m3u8
 
+#EXTINF:-1 tvg-id="Cinema1.ae" tvg-name="Cinema 1" group-title="Movies" tvg-language="ara" tvg-quality="540p",Cinema 1
+http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8
+
+#EXTINF:-1 tvg-id="Cinema2.ae" tvg-name="Cinema 2" group-title="Movies" tvg-language="ara" tvg-quality="540p",Cinema 2
+http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8
+
 #EXTINF:-1 tvg-id="CineMaraton.ro" tvg-name="CineMaraton" group-title="Movies" tvg-language="ron" tvg-quality="480p",CineMaraton
 https://live.colatvromania.com/cinemaraton/manifest
 
@@ -667,6 +688,9 @@ https://hls02ns.antenaplay.ro/hls/cinemaraton-plus-hd/index.m3u8
 
 #EXTINF:-1 tvg-id="CinemaWorld.my" tvg-name="CinemaWorld" group-title="Movies" tvg-language="eng;vie" tvg-quality="720p",CinemaWorld
 http://antm.dynu.net:14285/rtp/232.84.1.44:8244
+
+#EXTINF:-1 tvg-id="Cinemax.br" tvg-name="Cinemax" group-title="Movies" tvg-language="por" tvg-quality="720p",Cinemax
+https://streaming.sattvgo.com.br/CINEMAX/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Cinemax.cz" tvg-name="Cinemax" group-title="Movies" tvg-language="ces" tvg-quality="576i",Cinemax
 http://88.212.15.50/live/test_cinemax_hd_hevc/playlist.m3u8
@@ -691,6 +715,9 @@ http://125.227.210.55:1001/VideoInput/play.ts
 
 #EXTINF:-1 tvg-id="CinemaxAsia.sg" tvg-name="Cinemax Asia" group-title="Movies" tvg-language="eng;vie" tvg-quality="720p",Cinemax Asia
 http://antm.dynu.net:14285/rtp/232.84.1.20:8094
+
+#EXTINF:-1 tvg-id="CinemaxAsia.sg" tvg-name="Cinemax Asia" group-title="Movies" tvg-language="eng" tvg-quality="1080p",Cinemax Asia
+https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/107/107.mpd
 
 #EXTINF:-1 tvg-id="CinemaxAsia.sg" tvg-name="Cinemax Asia" group-title="Movies" tvg-language="eng" tvg-quality="720p",Cinemax Asia
 https://tinyurl.com/44efw2rx
@@ -1087,6 +1114,9 @@ https://jmp2.uk/plu-58e55b14ad8e9c364d55f717.m3u8
 #EXTINF:-1 tvg-id="FMHMovies.us" tvg-name="FMH Movies" group-title="Movies" tvg-language="spa" tvg-quality="1080p",FMH Movies
 http://45.186.254.75:8000/play/a07j/index.m3u8
 
+#EXTINF:-1 tvg-id="FreeTVMovies10Stars.il" tvg-name="FreeTV Movies 10 Stars" group-title="Movies" tvg-language="eng;heb" tvg-quality="576i",FreeTV Movies 10 Stars
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_10/live.livx/playlist.m3u8
+
 #EXTINF:-1 tvg-id="FreeTVMoviesFeelGood.il" tvg-name="FreeTV Movies Feel Good" group-title="Movies" tvg-language="eng;fra;heb" tvg-quality="1080p",FreeTV Movies Feel Good
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8
 
@@ -1261,6 +1291,9 @@ http://41.205.93.154/HALLMARK/index.m3u8
 #EXTINF:-1 tvg-id="HarbinMovieChannel.cn" tvg-name="Harbin Movie Channel" group-title="Movies" tvg-language="zho" tvg-quality="576i",Harbin Movie Channel
 https://stream.hrbtv.net/yspd/playlist.m3u8
 
+#EXTINF:-1 tvg-id="HBO.br" tvg-name="HBO" group-title="Movies;Series" tvg-language="por" tvg-quality="720p",HBO
+https://streaming.sattvgo.com.br/HBO/playlist.m3u8
+
 #EXTINF:-1 tvg-id="HBO.cz" tvg-name="HBO" group-title="Movies" tvg-language="ces" tvg-quality="576i",HBO
 http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8
 
@@ -1269,6 +1302,9 @@ https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/h1/usergendx172s9r
 
 #EXTINF:-1 tvg-id="HBO.us" tvg-name="HBO" group-title="Movies;Series" tvg-language="eng;spa" tvg-quality="720p",HBO
 http://tvsen7.aynascope.net/hbo/index.m3u8
+
+#EXTINF:-1 tvg-id="HBO2.br" tvg-name="HBO 2" group-title="Movies;Series" tvg-language="por" tvg-quality="720p",HBO 2
+https://streaming.sattvgo.com.br/HBO2/playlist.m3u8
 
 #EXTINF:-1 tvg-id="HBO2.cz" tvg-name="HBO 2" group-title="Movies" tvg-language="ces" tvg-quality="576i",HBO 2
 http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8
@@ -1311,6 +1347,9 @@ http://125.227.210.55:1003/VideoInput/play.ts
 #EXTINF:-1 tvg-id="HBOAsia.sg" tvg-name="HBO Asia" group-title="Movies" tvg-language="eng;vie" tvg-quality="720p",HBO Asia
 http://antm.dynu.net:14285/rtp/232.84.1.19:8088
 
+#EXTINF:-1 tvg-id="HBOAsia.sg" tvg-name="HBO Asia" group-title="Movies" tvg-language="eng" tvg-quality="1080p",HBO Asia
+https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/103/103.mpd
+
 #EXTINF:-1 tvg-id="HBOAsia.sg" tvg-name="HBO Asia" group-title="Movies" tvg-language="eng" tvg-quality="720p",HBO Asia
 https://tinyurl.com/yn3d3rmd
 
@@ -1320,9 +1359,18 @@ http://141.94.193.53/HBO_HD/index.m3u8
 #EXTINF:-1 tvg-id="HBOHits.us" tvg-name="HBO Hits" group-title="Movies;Series" tvg-language="eng;spa" tvg-quality="720p",HBO Hits
 http://tvsen7.aynascope.net/hbo2/index.m3u8
 
+#EXTINF:-1 tvg-id="HBOMundi.br" tvg-name="HBO Mundi" group-title="Movies" tvg-language="por" tvg-quality="720p",HBO Mundi
+https://streaming.sattvgo.com.br/HBO_MUNDI_HD/playlist.m3u8
+
 #EXTINF:-1 tvg-id="HBOMundiLatinAmerica.us" tvg-name="HBO Mundi Latin America" group-title="Movies" tvg-language="spa" tvg-quality="480i",HBO Mundi Latin America
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/cinemax.stream/chunks.m3u8
+
+#EXTINF:-1 tvg-id="HBOPop.br" tvg-name="HBO Pop" group-title="Movies" tvg-language="por" tvg-quality="720p",HBO Pop
+https://streaming.sattvgo.com.br/HBO_POP_HD/playlist.m3u8
+
+#EXTINF:-1 tvg-id="HBOSignature.br" tvg-name="HBO Signature" group-title="Movies" tvg-language="por" tvg-quality="720p",HBO Signature
+https://streaming.sattvgo.com.br/HBO_SIGNATURE/playlist.m3u8
 
 #EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us" tvg-name="HBO Xtreme Latin America" group-title="Movies;Series" tvg-language="spa" tvg-quality="1080p",HBO Xtreme Latin America
 http://15.204.246.24:8080/HBOXTREMEHD/index.m3u8
@@ -1634,6 +1682,9 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a2
 
 #EXTINF:-1 tvg-id="MBCMax.sa" tvg-name="MBC Max" group-title="Movies" tvg-language="ara;eng" tvg-quality="1080p",MBC Max
 http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8
+
+#EXTINF:-1 tvg-id="MBCPlusDrama.sa" tvg-name="MBC+ Drama" group-title="Movies" tvg-language="ara" tvg-quality="1080p",MBC+ Drama
+http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_drama_plus/index.m3u8
 
 #EXTINF:-1 tvg-id="MBCPlusDrama.sa" tvg-name="MBC+ Drama" group-title="Movies" tvg-language="ara" tvg-quality="1080p",MBC+ Drama
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8
@@ -2665,6 +2716,9 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b262
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://znty.dyndns.org:5010/hls/foxm.m3u8
 
+#EXTINF:-1 tvg-id="StarMoviesMiddleEast.ae" tvg-name="Star Movies Middle East" group-title="Movies" tvg-language="ara" tvg-quality="720p",Star Movies Middle East
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8
+
 #EXTINF:-1 tvg-id="StarTamilTelevision.lk" tvg-name="Star Tamil Television" group-title="Movies" tvg-language="tam" tvg-quality="360p",Star Tamil Television
 https://edge4-moblive.yuppcdn.net/trans1sd/smil:strtml19.smil/playlist.m3u8?dvr=
 
@@ -2940,6 +2994,9 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/68.m3u8
 
 #EXTINF:-1 tvg-id="WarnerChannel.us" tvg-name="Warner Channel" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Warner Channel
 https://cdnbarinas.tvzamora.com/warner/index.m3u8
+
+#EXTINF:-1 tvg-id="WarnerChannel.us" tvg-name="Warner Channel" group-title="Movies" tvg-language="por" tvg-quality="720p",Warner Channel
+https://streaming.sattvgo.com.br/WARNER_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-id="WarnerChannel.us" tvg-name="Warner Channel" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Warner Channel
 https://tinyurl.com/COLwarnerchannel

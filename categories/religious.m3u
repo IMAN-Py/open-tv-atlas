@@ -2435,6 +2435,9 @@ https://mumt04.tangotv.in/m18aqlK4PARASGOLD/index.m3u8
 #EXTINF:-1 tvg-id="ParolediVita.it" tvg-name="Parole di Vita" group-title="Religious" tvg-language="ita" tvg-quality="1080p",Parole di Vita
 https://stream.paroledivita.org/paroledivita.m3u8
 
+#EXTINF:-1 tvg-id="PaxTV.hu" tvg-name="Pax TV" group-title="Religious" tvg-language="hun" tvg-quality="576i",Pax TV
+http://213.163.13.122:1559/udp/239.1.10.10:2000
+
 #EXTINF:-1 tvg-id="PayameArameshTV.us" tvg-name="Payame Aramesh TV" group-title="Religious" tvg-language="fas" tvg-quality="720p",Payame Aramesh TV
 https://hls.keshishhamid.live/hls/stream.m3u8
 
@@ -3129,6 +3132,9 @@ https://channels.trace.plus/Traceprod/GOSPEL_ROA_hd/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://trace.plus
 https://channels.trace.plus/Traceprod/GOSPEL_SA_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="Trece.es" tvg-name="Trece" group-title="Religious" tvg-language="spa" tvg-quality="1080p",Trece
+https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/021/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Trece.es" tvg-name="Trece" group-title="Religious" tvg-language="spa" tvg-quality="576p",Trece
 https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/live.smil/playlist.m3u8

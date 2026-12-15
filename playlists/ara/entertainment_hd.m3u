@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="Fann.ae" tvg-name="Fann" group-title="Entertainment" tvg-language="ara" tvg-quality="1080p",Fann
+http://edge01.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8
+
 #EXTINF:-1 tvg-id="FujairahTV.ae" tvg-name="Fujairah TV" group-title="Entertainment" tvg-language="ara" tvg-quality="720p",Fujairah TV
 https://live.kwikmotion.com/fujairahlive/fujairah.smil/playlist.m3u8
 
@@ -13,6 +16,9 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e9
 
 #EXTINF:-1 tvg-id="MBCDrama.ae" tvg-name="MBC Drama" group-title="Entertainment" tvg-language="ara" tvg-quality="1080p",MBC Drama
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8
+
+#EXTINF:-1 tvg-id="MBCPlusVariety.ae" tvg-name="MBC+ Variety" group-title="Entertainment" tvg-language="ara;eng" tvg-quality="1080p",MBC+ Variety
+http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8
 
 #EXTINF:-1 tvg-id="OneTV.dz" tvg-name="One TV" group-title="Entertainment" tvg-language="ara" tvg-quality="1080p",One TV
 http://edge01.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8

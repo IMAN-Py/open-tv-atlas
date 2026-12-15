@@ -4,7 +4,7 @@
 
 Find free Czech live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**88 channels · 108 stream entries**
+**91 channels · 111 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/ces/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 108 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/all.m3u` |
-| HD | 34 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/hd.m3u` |
+| All channels | 111 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/all.m3u` |
+| HD | 37 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/hd.m3u` |
 | SD / unknown | 74 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/sd.m3u` |
 
 <a id="categories"></a>
@@ -30,9 +30,10 @@ Each list combines this language with a source category. Counts are stream entri
 | News | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/news.m3u` |
 | Music | 9 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/music.m3u` |
 | Kids | 9 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/kids.m3u` |
-| Documentary | 9 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/documentary.m3u` |
+| Documentary | 10 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/documentary.m3u` |
 | Entertainment | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/entertainment.m3u` |
 | Animation | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/animation.m3u` |
+| Cooking | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/cooking.m3u` |
 | Education | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/education.m3u` |
 | General | 9 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/general.m3u` |
 | Legislative | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/legislative.m3u` |
@@ -40,7 +41,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Outdoor | 2 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/outdoor.m3u` |
 | Relax | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/relax.m3u` |
 | Religious | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/religious.m3u` |
-| Travel | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/travel.m3u` |
+| Travel | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/travel.m3u` |
 
 ## Included channels
 
@@ -74,6 +75,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Eurosport 4K Czechia | Eurosport4KCzechia.cz | 2160p | 1 |
 | Film+ | FilmPlus.cz | 576i | 1 |
 | Food Network | FoodNetwork.cz | 576i | 1 |
+| Food Network EMEA | FoodNetworkEMEA.us | 720p | 1 |
 | Golf Channel | GolfChannel.cz | 576i | 1 |
 | HBO | HBO.cz | 576i | 1 |
 | HBO 2 | HBO2.cz | 576i | 1 |
@@ -83,6 +85,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | iHypnosis TV | iHypnosisTV.uk | 360p | 1 |
 | Investigation Discovery | InvestigationDiscovery.cz | 576i | 1 |
 | Investigation Discovery | InvestigationDiscovery.hu | 576i | 1 |
+| Investigation Discovery Europe | InvestigationDiscoveryEurope.us | 720p | 1 |
 | JC1 | JC1.cz | 1080p | 1 |
 | Jihoceska televize | Jihoceskatelevize.cz | 1080p | 1 |
 | JimJam Europe | JimJamEurope.uk | 576p, 720p | 2 |
@@ -123,6 +126,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | The Fishing &amp; Hunting Channel | TheFishingHuntingChannel.hu | 1080i, 576i | 2 |
 | TLC | TLC.cz | 576i | 1 |
 | Travel Channel | TravelChannel.cz | 576i | 1 |
+| Travel Channel EMEA | TravelChannelEMEA.uk | 720p | 1 |
 | Travelxp | Travelxp.in | 576i | 2 |
 | TV Barrandov | TVBarrandov.cz | 576i | 1 |
 | TV Brno 1 | TVBrno1.cz | 1080p | 1 |

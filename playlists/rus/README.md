@@ -4,7 +4,7 @@
 
 Find free Russian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**537 channels · 1161 stream entries**
+**540 channels · 1164 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 1161 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u` |
-| HD | 515 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/hd.m3u` |
+| All channels | 1164 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u` |
+| HD | 518 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/hd.m3u` |
 | SD / unknown | 646 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/sd.m3u` |
 
 <a id="categories"></a>
@@ -30,7 +30,7 @@ Each list combines this language with a source category. Counts are stream entri
 | News | 30 | 143 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/news.m3u` |
 | Music | 43 | 71 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/music.m3u` |
 | Kids | 29 | 58 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/kids.m3u` |
-| Documentary | 15 | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/documentary.m3u` |
+| Documentary | 16 | 28 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/documentary.m3u` |
 | Series | 26 | 37 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/series.m3u` |
 | Entertainment | 26 | 70 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/entertainment.m3u` |
 | Animation | 7 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/animation.m3u` |
@@ -38,7 +38,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Business | 4 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/business.m3u` |
 | Classic | 12 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/classic.m3u` |
 | Comedy | 11 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/comedy.m3u` |
-| Cooking | 3 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/cooking.m3u` |
+| Cooking | 4 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/cooking.m3u` |
 | Culture | 7 | 20 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/culture.m3u` |
 | Education | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/education.m3u` |
 | Family | 9 | 20 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/family.m3u` |
@@ -50,7 +50,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Religious | 14 | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/religious.m3u` |
 | Science | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/science.m3u` |
 | Shop | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/shop.m3u` |
-| Travel | 5 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/travel.m3u` |
+| Travel | 6 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/travel.m3u` |
 
 ## Included channels
 
@@ -242,6 +242,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | First Music Channel Russia | FirstMusicChannelRussia.by | 1080p, 576p | 2 |
 | FON Music | FONMusic.ru | 576p | 1 |
 | FON TV | FONTV.ru | 1080p | 2 |
+| Food Network EMEA | FoodNetworkEMEA.us | 720p | 1 |
 | FREEDOM | FREEDOM.ua | 1080p, 576i, 720p | 3 |
 | Friday! | Friday.ru | 540p, 576p | 6 |
 | Friday! International | FridayInternational.ru | 576p | 1 |
@@ -262,6 +263,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Indiyskoye Kino | IndiyskoyeKino.ru | 576p | 3 |
 | Ingushetia | Ingushetia.ru | 1080p | 1 |
 | Inter+ | InterPlus.ua | 576i | 1 |
+| Investigation Discovery Europe | InvestigationDiscoveryEurope.us | 720p | 1 |
 | Istoki | Istoki.ru | 1080p | 1 |
 | Istoriya | Istoriya.ru | 576p | 2 |
 | Izvestia | Izvestia.ru | 1080p | 1 |
@@ -521,6 +523,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Tolk | Tolk.ru | 720p | 2 |
 | Tonus | Tonus.ru | 576p | 2 |
 | Tooku | Tooku.ru | 1080p | 1 |
+| Travel Channel EMEA | TravelChannelEMEA.uk | 720p | 1 |
 | Travel+Adventure | TravelPlusAdventure.ru | 1080p | 2 |
 | Tsargrad TV | TsargradTV.ru | 1080p | 1 |
 | TSV | TSV.md | 1080p | 1 |

@@ -4,7 +4,7 @@
 
 Find free Dutch live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**182 channels · 221 stream entries**
+**183 channels · 222 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/nld/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 221 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/all.m3u` |
-| HD | 176 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/hd.m3u` |
+| All channels | 222 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/all.m3u` |
+| HD | 177 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/hd.m3u` |
 | SD / unknown | 45 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/sd.m3u` |
 
 <a id="categories"></a>
@@ -27,7 +27,7 @@ Each list combines this language with a source category. Counts are stream entri
 | --- | ---: | ---: | --- |
 | Movies | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/movies.m3u` |
 | News | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/news.m3u` |
-| Music | 26 | 37 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/music.m3u` |
+| Music | 27 | 38 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/music.m3u` |
 | Kids | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/kids.m3u` |
 | Documentary | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/documentary.m3u` |
 | Series | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/series.m3u` |
@@ -81,6 +81,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Heart Radio Aruba | HeartRadioAruba.aw | 480i | 1 |
 | HLN Live | HLNLive.be | 720p | 1 |
 | HTR TV | HTRTV.nl | 720p | 1 |
+| Hype Radio TV | HypeRadioTV.cw | 1080p | 1 |
 | Hype Visual Radio | HypeVisualRadio.nl | 1080p | 1 |
 | Ideaal TV | IdeaalTV.nl | 480p | 1 |
 | Joe FM | JoeFM.be | 720p | 1 |

@@ -18,6 +18,12 @@ https://especial7tv.gestec-video.com/hls/7TVSEVILLA.m3u8
 https://especial7tv.gestec-video.com/hls/regional.m3u8
 
 #EXTINF:-1 tvg-id="7TV.es" tvg-name="7TV" group-title="General" tvg-language="spa" tvg-quality="576i",7TV
+https://streaming004.gestec-video.com/hls/7TVARCOS.m3u8
+
+#EXTINF:-1 tvg-id="7TV.es" tvg-name="7TV" group-title="General" tvg-language="spa" tvg-quality="576i",7TV
+https://streaming004.gestec-video.com/hls/7TVCADIZ.m3u8
+
+#EXTINF:-1 tvg-id="7TV.es" tvg-name="7TV" group-title="General" tvg-language="spa" tvg-quality="576i",7TV
 https://streaming004.gestec-video.com/hls/7TVCORDOBA.m3u8
 
 #EXTINF:-1 tvg-id="7TV.es" tvg-name="7TV" group-title="General" tvg-language="spa" tvg-quality="576i",7TV
@@ -28,6 +34,9 @@ https://streaming004.gestec-video.com/hls/7TVJEREZ.m3u8
 
 #EXTINF:-1 tvg-id="7TV.es" tvg-name="7TV" group-title="General" tvg-language="spa" tvg-quality="576i",7TV
 https://streaming004.gestec-video.com/hls/7TVMALAGA.m3u8
+
+#EXTINF:-1 tvg-id="7TV.es" tvg-name="7TV" group-title="General" tvg-language="spa" tvg-quality="576i",7TV
+https://streaming004.gestec-video.com/hls/7TVROTA.m3u8
 
 #EXTINF:-1 tvg-id="8LaMarinaTV.es" tvg-name="8 La Marina TV" group-title="General" tvg-language="spa" tvg-quality="576p",8 La Marina TV
 https://streaming005.gestec-video.com/hls/canal24.m3u8
@@ -193,6 +202,9 @@ https://vivo.solumedia.com:19360/cardinal/cardinal.m3u8
 #EXTVLCOPT:http-referrer=https://canalalma.tv
 https://stmv1.voxtvhd.com.br/canalalmatv/canalalmatv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="CanalCapital.co" tvg-name="Canal Capital" group-title="General" tvg-language="spa" tvg-quality="480p",Canal Capital
+https://cdnbarinas.tvzamora.com/canalcapital/index.m3u8
+
 #EXTINF:-1 tvg-id="CanalCHD.co" tvg-name="Canal CHD" group-title="General" tvg-language="spa" tvg-quality="576i",Canal CHD
 https://vs20.live.opencaster.com/canalchd2025_8d99626c/index.m3u8
 
@@ -240,6 +252,9 @@ http://187.245.231.226:8000/play/a0ss/index.m3u8
 
 #EXTINF:-1 tvg-id="CerritosTV3.us" tvg-name="Cerritos TV3" group-title="General" tvg-language="eng;spa" tvg-quality="360p",Cerritos TV3
 https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/cerritos/G0010_002/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CitytvBogota.co" tvg-name="Citytv Bogota" group-title="General" tvg-language="spa" tvg-quality="480p",Citytv Bogota
+https://cdnbarinas.tvzamora.com/citytv/index.m3u8
 
 #EXTINF:-1 tvg-id="ClaroTelevisionDominicana.do" tvg-name="Claro Television Dominicana" group-title="General" tvg-language="spa" tvg-quality="360p",Claro Television Dominicana
 https://streamunoapp.com:3960/live/claroteledomlive.m3u8

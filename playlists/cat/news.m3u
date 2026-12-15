@@ -24,6 +24,21 @@ https://directes-tv-cat.3catdirectes.cat/live-content/oca3-hls/master.m3u8
 https://directes-tv-cat.3catdirectes.cat/live-origin/oca3-hls/master.m3u8
 
 #EXTINF:-1 tvg-id="3CatInfo.es" tvg-name="3CatInfo" group-title="News;Public" tvg-language="cat" tvg-quality="1080p",3CatInfo
+https://directes-tv-cat.3catdirectes.cat/live-content/canal324-hls/master.m3u8
+
+#EXTINF:-1 tvg-id="3CatInfo.es" tvg-name="3CatInfo" group-title="News;Public" tvg-language="cat" tvg-quality="576i",3CatInfo
+https://directes-tv-cat.3catdirectes.cat/live-origin/canal324-hls/master.m3u8
+
+#EXTINF:-1 tvg-id="3CatInfo.es" tvg-name="3CatInfo" group-title="News;Public" tvg-language="cat" tvg-quality="576i",3CatInfo
+https://directes-tv-es.3catdirectes.cat/live-content/canal324-hls/master.m3u8
+
+#EXTINF:-1 tvg-id="3CatInfo.es" tvg-name="3CatInfo" group-title="News;Public" tvg-language="cat" tvg-quality="576i",3CatInfo
+https://directes-tv-es.3catdirectes.cat/live-origin/canal324-hls/master.m3u8
+
+#EXTINF:-1 tvg-id="3CatInfo.es" tvg-name="3CatInfo" group-title="News;Public" tvg-language="cat" tvg-quality="1080p",3CatInfo
+https://directes-tv-int.3catdirectes.cat/live-content/canal324-hls/master.m3u8
+
+#EXTINF:-1 tvg-id="3CatInfo.es" tvg-name="3CatInfo" group-title="News;Public" tvg-language="cat" tvg-quality="1080p",3CatInfo
 https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8
 
 #EXTINF:-1 tvg-id="BDNBadalona.es" tvg-name="BDN Badalona" group-title="News" tvg-language="cat" tvg-quality="1080p",BDN Badalona

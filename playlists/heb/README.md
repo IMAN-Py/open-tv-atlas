@@ -4,7 +4,7 @@
 
 Find free Hebrew live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**50 channels · 53 stream entries**
+**55 channels · 59 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/heb/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 53 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/all.m3u` |
-| HD | 42 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/hd.m3u` |
-| SD / unknown | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/sd.m3u` |
+| All channels | 59 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/all.m3u` |
+| HD | 44 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/hd.m3u` |
+| SD / unknown | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -26,12 +26,12 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 8 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/sports.m3u` |
-| Movies | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/movies.m3u` |
+| Movies | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/movies.m3u` |
 | News | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/news.m3u` |
 | Music | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/music.m3u` |
 | Kids | 11 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/kids.m3u` |
-| Series | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/series.m3u` |
-| Entertainment | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/entertainment.m3u` |
+| Series | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/series.m3u` |
+| Entertainment | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/entertainment.m3u` |
 | Cooking | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/cooking.m3u` |
 | Education | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/education.m3u` |
 | General | 7 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/general.m3u` |
@@ -55,17 +55,20 @@ Availability is not verified. Use your browser’s Find command to search this t
 | A+ Kids | APlusKids.il | 1080p | 1 |
 | Angel TV | AngelTV.in | 720p | 1 |
 | Arutz HaYeladim | ArutzHaYeladim.il | 720p | 1 |
+| Baby | Baby.il | 1080p | 1 |
 | BabyFirst | BabyFirst.us | 720p | 1 |
 | Beautyz | Beautyz.il | 1080p | 1 |
 | Channel 13 | Channel13.il | 576i, 720p | 2 |
-| Channel 16 | Channel16.il | 1080p | 2 |
+| Channel 16 | Channel16.il | 1080p | 3 |
 | Channel 24 | Channel24.il | 576i | 1 |
 | Channel 9 | Channel9.il | 1080p | 1 |
 | Comedy Channel | ComedyChannel.il | 1080p | 1 |
 | Daily Drama Channel | DailyDramaChannel.il | 1080p | 1 |
 | Economy Channel | EconomyChannel.il | 1080p | 1 |
+| Eretz Nehederet | EretzNehederet.il | 576i | 1 |
 | FOMO | FOMO.il | 1080p | 1 |
 | Foody | Foody.il | 1080p | 1 |
+| FreeTV Movies 10 Stars | FreeTVMovies10Stars.il | 576i | 1 |
 | FreeTV Movies Feel Good | FreeTVMoviesFeelGood.il | 1080p | 1 |
 | Hidabroot | Hidabroot.il | 1080p | 1 |
 | i24NEWS Hebrew | i24NEWSHebrew.il | 1080p | 1 |
@@ -87,9 +90,11 @@ Availability is not verified. Use your browser’s Find command to search this t
 | One Edge | OneEdge.il | 1080p | 1 |
 | Pele | Pele.il | 1080p | 1 |
 | Reality Channel | RealityChannel.il | 576i | 1 |
+| Savri Maranan | SavriMaranan.il | 576i | 1 |
 | Shelanu.TV | ShelanuTV.il | 720p | 1 |
 | The Israeli Network | TheIsraeliNetwork.il | 540p | 1 |
 | Vacation Channel | VacationChannel.il | 576i | 1 |
+| Vamos | Vamos.il | 576i | 1 |
 | Viva Istanbul | VivaIstanbul.il | 1080p | 1 |
 | Viva Telenovelas | VivaTelenovelas.il | 1080p | 1 |
 | Yalduti | Yalduti.il | 720p | 1 |

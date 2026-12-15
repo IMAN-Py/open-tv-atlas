@@ -23,6 +23,9 @@ http://45.177.114.115/BAND_NEWS/index.m3u8
 #EXTINF:-1 tvg-id="BandNews.br" tvg-name="BandNews" group-title="News" tvg-language="por" tvg-quality="1080p",BandNews
 https://cdn-5.nxplay.com.br/BAND_NEWS/index.m3u8
 
+#EXTINF:-1 tvg-id="BandNews.br" tvg-name="BandNews" group-title="News" tvg-language="por" tvg-quality="720p",BandNews
+https://streaming.sattvgo.com.br/BAND_NEWS_HD/playlist.m3u8
+
 #EXTINF:-1 tvg-id="BMCNews.br" tvg-name="BM&C News" group-title="News" tvg-language="por" tvg-quality="720p",BM&C News
 https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8
 

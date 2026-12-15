@@ -28,6 +28,9 @@ https://cdn.fastocloud.com/leonel.m3u8
 #EXTINF:-1 tvg-id="36TVHuacho.pe" tvg-name="36 TV Huacho" group-title="General" tvg-language="spa" tvg-quality="720p",36 TV Huacho
 https://live-evg10.tv360.bitel.com.pe/bitel/36tvSRT/playlist.m3u8
 
+#EXTINF:-1 tvg-id="8TVCadiz.es" tvg-name="8 TV Cadiz" group-title="General" tvg-language="spa" tvg-quality="1080p",8 TV Cadiz
+https://s.emisoras.tv:8081/sierradecadiz/index.m3u8
+
 #EXTINF:-1 tvg-id="8NTV.mx" tvg-name="8NTV" group-title="General" tvg-language="spa" tvg-quality="1080p",8NTV
 https://60417ddeaf0d9.streamlock.net/ntv/videontv/playlist.m3u8
 
@@ -351,6 +354,9 @@ http://38.134.250.110:8000/play/a014/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal1.co" tvg-name="Canal 1" group-title="General" tvg-language="spa" tvg-quality="720p",Canal 1
 https://barinaslive1.boldmss.com/CANAL1/CANAL1.isml/CANAL1.m3u8
+
+#EXTINF:-1 tvg-id="Canal1.co" tvg-name="Canal 1" group-title="General" tvg-language="spa" tvg-quality="1080p",Canal 1
+https://cdnbarinas.tvzamora.com/canaluno/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal1.co" tvg-name="Canal 1" group-title="General" tvg-language="spa" tvg-quality="1080p",Canal 1
 https://mdstrm.com/live-stream-playlist/5a5e1c2568b1910913db5fe2.m3u8
@@ -736,16 +742,10 @@ http://200.59.191.177:8000/play/a004/index.m3u8
 http://38.134.250.110:8000/play/a00i/index.m3u8
 
 #EXTINF:-1 tvg-id="CanalRCN.co" tvg-name="Canal RCN" group-title="General" tvg-language="spa" tvg-quality="1080p",Canal RCN
-http://45.173.231.22:8000/play/a00a/index.m3u8
-
-#EXTINF:-1 tvg-id="CanalRCN.co" tvg-name="Canal RCN" group-title="General" tvg-language="spa" tvg-quality="1080p",Canal RCN
 https://barinaslive1.boldmss.com/RCN/RCN.isml/RCN.m3u8
 
 #EXTINF:-1 tvg-id="CanalSanRoque.es" tvg-name="Canal San Roque" group-title="General" tvg-language="spa" tvg-quality="1080p",Canal San Roque
 https://cdnlivevlc.codev8.net/aytosanroquelive/smil:channel1.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="CanalSierradeCadiz.es" tvg-name="Canal Sierra de Cadiz" group-title="General" tvg-language="spa" tvg-quality="1080p",Canal Sierra de Cadiz
-https://s.emisoras.tv:8081/sierradecadiz/index.m3u8
 
 #EXTINF:-1 tvg-id="CanalSur.ec" tvg-name="Canal Sur" group-title="General" tvg-language="spa" tvg-quality="1080p",Canal Sur
 https://canalsur.streamseguro.com/hls/canalsur-master.m3u8
@@ -938,9 +938,6 @@ http://45.166.93.156:9999/play/a0f5/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co" tvg-name="Caracol TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Caracol TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 http://45.173.12.70:8000/play/a0f9
-
-#EXTINF:-1 tvg-id="CaracolTV.co" tvg-name="Caracol TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Caracol TV
-http://45.173.231.22:8000/play/a009/index.m3u8
 
 #EXTINF:-1 tvg-id="CaracolTV.co" tvg-name="Caracol TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Caracol TV
 http://45.188.229.33:8000/play/a0vh/index.m3u8
@@ -1262,6 +1259,12 @@ https://stream.elseis.do/canal6/live_1080.m3u8
 #EXTINF:-1 tvg-id="ElSiete.ar" tvg-name="El Siete" group-title="General" tvg-language="spa" tvg-quality="1080p",El Siete
 https://edgectc.com/CANAL7_MZA/index.m3u8
 
+#EXTINF:-1 tvg-id="ElToroTV.es" tvg-name="El Toro TV" group-title="General" tvg-language="spa" tvg-quality="1080p",El Toro TV
+https://edge-nodo-002.streaming.hitcloser.net/eltorotv-streaming-web/index.m3u8
+
+#EXTINF:-1 tvg-id="ElToroTV.es" tvg-name="El Toro TV" group-title="General" tvg-language="spa" tvg-quality="1080p",El Toro TV
+https://edge-nodo-003.streaming.hitcloser.net/eltorotv-streaming-web/index.m3u8
+
 #EXTINF:-1 tvg-id="ElToroTV.es" tvg-name="El Toro TV" group-title="General" tvg-language="spa" tvg-quality="720p",El Toro TV
 https://streaming-1.eltorotv.com/lb0/eltorotv-streaming-web/index.m3u8
 
@@ -1531,6 +1534,9 @@ https://rtvelivestream.rtve.es/rtvesec/la1/la1_main.m3u8
 
 #EXTINF:-1 tvg-id="La1.es" tvg-name="La 1" group-title="General;Public" tvg-language="spa" tvg-quality="1080p",La 1
 https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8
+
+#EXTINF:-1 tvg-id="La1.es" tvg-name="La 1" group-title="General;Public" tvg-language="spa" tvg-quality="1080p",La 1
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619&avod=1&coppa=0&td=6&is_lat=%5BLMT%5D&dnt=%5BDNS%5D&us_privacy=%5BUS_PRIVACY%5D&did=%5BDEVICE_ID%5D&ip=%5BIP%5D&ua=%5BUA%5D&ifa_type=%5BIFA_TYPE%5D&app_bundle=%5BAPP_BUNDLE%5D
 
 #EXTINF:-1 tvg-id="La1Canarias.es" tvg-name="La 1 Canarias" group-title="General;Public" tvg-language="spa" tvg-quality="720p",La 1 Canarias
 https://rtvelivestream.rtve.es/rtvesec/can/la1_can_main.m3u8
@@ -1922,9 +1928,6 @@ https://live.tvcontrolcp.com:1936/tvnitelevision/tvnitelevision/playlist.m3u8
 
 #EXTINF:-1 tvg-id="NuestraTeleInternacional.co" tvg-name="Nuestra Tele Internacional" group-title="General" tvg-language="spa" tvg-quality="720p",Nuestra Tele Internacional
 http://170.238.200.199/nuestra-tele/index.m3u8
-
-#EXTINF:-1 tvg-id="NuestraTeleInternacional.co" tvg-name="Nuestra Tele Internacional" group-title="General" tvg-language="spa" tvg-quality="1080p",Nuestra Tele Internacional
-http://45.173.231.22:8000/play/a0cr/index.m3u8
 
 #EXTINF:-1 tvg-id="NuestraTeleInternacional.co" tvg-name="Nuestra Tele Internacional" group-title="General" tvg-language="spa" tvg-quality="1080p",Nuestra Tele Internacional
 https://stream1.bitred.cl/nuestra-tele/index.m3u8
@@ -2700,12 +2703,6 @@ http://190.60.46.156:8089/TELEMUNDO/index.m3u8
 http://190.93.224.42/TELEMUNDO/index.m3u8
 
 #EXTINF:-1 tvg-id="TelemundoInternacional.us" tvg-name="Telemundo Internacional" group-title="General" tvg-language="spa" tvg-quality="1080p",Telemundo Internacional
-http://45.173.231.22:8000/play/a01h/index.m3u8
-
-#EXTINF:-1 tvg-id="TelemundoInternacional.us" tvg-name="Telemundo Internacional" group-title="General" tvg-language="spa" tvg-quality="1080p",Telemundo Internacional
-http://45.173.231.22:8000/play/a097/index.m3u8
-
-#EXTINF:-1 tvg-id="TelemundoInternacional.us" tvg-name="Telemundo Internacional" group-title="General" tvg-language="spa" tvg-quality="1080p",Telemundo Internacional
 https://cdnbarinas.tvzamora.com/telemundo/index.m3u8
 
 #EXTINF:-1 tvg-id="Telenord10.do" tvg-name="Telenord 10" group-title="General" tvg-language="spa" tvg-quality="720p",Telenord 10
@@ -3046,6 +3043,9 @@ https://srt.tvdatta.com/tvenlinea/index.m3u8
 #EXTINF:-1 tvg-id="TVes.ve" tvg-name="TVes" group-title="General" tvg-language="spa" tvg-quality="1080p",TVes
 http://45.226.205.96:48000/play/a0dn/index.m3u8
 
+#EXTINF:-1 tvg-id="TVes.ve" tvg-name="TVes" group-title="General" tvg-language="spa" tvg-quality="720p",TVes
+https://cdnbarinas.tvzamora.com/tves/index.m3u8
+
 #EXTINF:-1 tvg-id="TVes.ve" tvg-name="TVes" group-title="General" tvg-language="spa" tvg-quality="1080p",TVes
 https://vs20.live.opencaster.com/tves_5fd18b1e/index.m3u8
 
@@ -3072,9 +3072,6 @@ http://186.33.57.100:8000/play/a10b/index.m3u8
 
 #EXTINF:-1 tvg-id="TVN.cl" tvg-name="TVN" group-title="General" tvg-language="spa" tvg-quality="1080p",TVN
 http://38.44.109.41:8003/play/a0gz/index.m3u8
-
-#EXTINF:-1 tvg-id="TVN.cl" tvg-name="TVN" group-title="General" tvg-language="spa" tvg-quality="1080p",TVN
-http://45.173.231.22:8000/play/a06l/index.m3u8
 
 #EXTINF:-1 tvg-id="TVN.cl" tvg-name="TVN" group-title="General" tvg-language="spa" tvg-quality="1080p",TVN
 https://iptv.bitred.cl/tvn/index.m3u8
@@ -3160,6 +3157,9 @@ https://eu1.servers10.com:8081/8162/index.m3u8
 #EXTINF:-1 tvg-id="UVATV.do" tvg-name="UVA TV" group-title="General" tvg-language="spa" tvg-quality="720p",UVA TV
 https://www.uvatvhd.com/hls.php?file=live.m3u8
 
+#EXTINF:-1 tvg-id="ValleNuevoTV.do" tvg-name="Valle Nuevo TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Valle Nuevo TV
+https://vtm2.msinteractiva.com/vallenuevotv2/vallenuevotv2/playlist.m3u8
+
 #EXTINF:-1 tvg-id="Vallevision.do" tvg-name="Vallevision" group-title="General" tvg-language="spa" tvg-quality="720p",Vallevision
 https://streaming.telecablecentral.com.do/Vallevision/ValleHD/playlist.m3u8
 
@@ -3171,6 +3171,9 @@ https://fox.hostlagarto.com:8081/canal26/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="VenevisionInternacional.ve" tvg-name="Venevision Internacional" group-title="General" tvg-language="spa" tvg-quality="720p",Venevision Internacional
 https://vod2live.univtec.com/manifest/4c41c0d8-e2e4-43cc-bd43-79afe715e1b3.m3u8
+
+#EXTINF:-1 tvg-id="VenezolanadeTelevision.ve" tvg-name="Venezolana de Television" group-title="General" tvg-language="spa" tvg-quality="1080p",Venezolana de Television
+https://cdnbarinas.tvzamora.com/vtv/index.m3u8
 
 #EXTINF:-1 tvg-id="ViaAltomayo.pe" tvg-name="Via Altomayo" group-title="General" tvg-language="spa" tvg-quality="720p",Via Altomayo
 https://live.obslivestream.com/viaaltomayomux/index.m3u8

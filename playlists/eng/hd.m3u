@@ -1470,7 +1470,7 @@ https://reflect-brookline-interactive-group.cablecast.tv/live-5/live/stream-2/li
 #EXTINF:-1 tvg-id="BIGCommunityChannel.us" tvg-name="BIG Community Channel" group-title="General" tvg-language="eng" tvg-quality="1080p",BIG Community Channel
 https://reflect-brookline-interactive-group.cablecast.tv/live-4/live/stream-1/live.m3u8
 
-#EXTINF:-1 tvg-id="BigTenNetwork.us" tvg-name="Big Ten Network" group-title="Uncategorized" tvg-language="eng" tvg-quality="720p",Big Ten Network
+#EXTINF:-1 tvg-id="BigTenNetwork.us" tvg-name="Big Ten Network" group-title="Sports" tvg-language="eng" tvg-quality="720p",Big Ten Network
 http://23.237.104.106:8080/USA_BTN/index.m3u8
 
 #EXTINF:-1 tvg-id="BilliardTV.us" tvg-name="Billiard TV" group-title="Sports" tvg-language="eng" tvg-quality="1080p",Billiard TV
@@ -4350,7 +4350,7 @@ http://141.94.193.53/HBO_HD/index.m3u8
 #EXTINF:-1 tvg-id="HBOHits.us" tvg-name="HBO Hits" group-title="Movies;Series" tvg-language="eng;spa" tvg-quality="720p",HBO Hits
 http://tvsen7.aynascope.net/hbo2/index.m3u8
 
-#EXTINF:-1 tvg-id="HBOSignatureLatinAmerica.us" tvg-name="HBO Signature Latin America" group-title="Uncategorized" tvg-language="eng" tvg-quality="1080p",HBO Signature Latin America
+#EXTINF:-1 tvg-id="HBOSignatureLatinAmerica.us" tvg-name="HBO Signature Latin America" group-title="Movies" tvg-language="eng" tvg-quality="1080p",HBO Signature Latin America
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 https://cdnbarinas.tvzamora.com/hbosignature/index.m3u8
 
@@ -8082,13 +8082,13 @@ http://92.114.85.87:8003/play/a007/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 https://webtvstream.bhtelecom.ba/sci-fi.m3u8
 
-#EXTINF:-1 tvg-id="ScientologyNetwork.us" tvg-name="Scientology Network" group-title="Uncategorized" tvg-language="eng" tvg-quality="1080p",Scientology Network
+#EXTINF:-1 tvg-id="ScientologyNetwork.us" tvg-name="Scientology Network" group-title="Religious" tvg-language="eng" tvg-quality="1080p",Scientology Network
 https://stream-losangeles.scientology.org/master.m3u8
 
-#EXTINF:-1 tvg-id="ScientologyNetwork.us" tvg-name="Scientology Network" group-title="Uncategorized" tvg-language="eng" tvg-quality="1080p",Scientology Network
+#EXTINF:-1 tvg-id="ScientologyNetwork.us" tvg-name="Scientology Network" group-title="Religious" tvg-language="eng" tvg-quality="1080p",Scientology Network
 https://stream-tampa.scientology.org/master.m3u8
 
-#EXTINF:-1 tvg-id="ScientologyNetwork.us" tvg-name="Scientology Network" group-title="Uncategorized" tvg-language="eng" tvg-quality="1080p",Scientology Network
+#EXTINF:-1 tvg-id="ScientologyNetwork.us" tvg-name="Scientology Network" group-title="Religious" tvg-language="eng" tvg-quality="1080p",Scientology Network
 https://stream6.scientology.org/master.m3u8
 
 #EXTINF:-1 tvg-id="ScorchTV.tt" tvg-name="Scorch TV" group-title="Music" tvg-language="eng" tvg-quality="1080p",Scorch TV
@@ -8479,7 +8479,7 @@ https://jmp2.uk/plu-634dacf51d90320007fcd5fa.m3u8
 #EXTINF:-1 tvg-id="StarWorldMiddleEast.ae" tvg-name="Star World Middle East" group-title="Uncategorized" tvg-language="eng" tvg-quality="720p",Star World Middle East
 http://85.237.89.159:3342/ar-s/STAR-World-HD/index.m3u8
 
-#EXTINF:-1 tvg-id="Starz.us" tvg-name="Starz" group-title="Uncategorized" tvg-language="eng;spa" tvg-quality="720p",Starz
+#EXTINF:-1 tvg-id="Starz.us" tvg-name="Starz" group-title="Movies" tvg-language="eng;spa" tvg-quality="720p",Starz
 http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
 
 #EXTINF:-1 tvg-id="StarzComedy.us" tvg-name="Starz Comedy" group-title="Comedy" tvg-language="eng;spa" tvg-quality="1080p",Starz Comedy

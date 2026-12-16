@@ -87,6 +87,10 @@ https://jmp2.uk/plu-66ba1e4446762a000855cd87.m3u8
 #EXTINF:-1 tvg-id="HBOAsia.sg" tvg-name="HBO Asia" group-title="Movies" tvg-language="eng" tvg-quality="576p",HBO Asia
 http://103.148.210.190:8000/play/a0s8/index.m3u8
 
+#EXTINF:-1 tvg-id="HBOSignatureLatinAmerica.us" tvg-name="HBO Signature Latin America" group-title="Movies" tvg-language="eng" tvg-quality="480i",HBO Signature Latin America
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
+https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/hbosignature.stream/chunks.m3u8
+
 #EXTINF:-1 tvg-id="iFilmEnglish.ir" tvg-name="iFilm English" group-title="Movies" tvg-language="eng" tvg-quality="576i",iFilm English
 https://live.presstv.co.uk/hls/ifilmen.m3u8
 

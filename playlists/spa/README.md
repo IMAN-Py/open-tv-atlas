@@ -26,7 +26,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 77 | 136 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/sports.m3u` |
-| Movies | 97 | 150 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/movies.m3u` |
+| Movies | 101 | 159 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/movies.m3u` |
 | News | 132 | 224 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/news.m3u` |
 | Music | 206 | 241 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/music.m3u` |
 | Kids | 53 | 112 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/kids.m3u` |

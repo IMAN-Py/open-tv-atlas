@@ -80,6 +80,9 @@ http://45.167.1.138:8000/play/a01m
 #EXTINF:-1 tvg-id="EWTN.us" tvg-name="EWTN" group-title="Religious" tvg-language="spa" tvg-quality="480p",EWTN
 http://45.228.234.9:8000/play/a06v/index.m3u8
 
+#EXTINF:-1 tvg-id="EWTN.us" tvg-name="EWTN" group-title="Religious" tvg-language="spa" tvg-quality="480p",EWTN
+https://streaming.sattvgo.com.br/EWTN/playlist.m3u8
+
 #EXTINF:-1 tvg-id="FeViviente.gt" tvg-name="Fe Viviente" group-title="Religious" tvg-language="spa" tvg-quality="480p",Fe Viviente
 https://stream.oursnetworktv.com/latin/feVivienteGtm/playlist.m3u8
 

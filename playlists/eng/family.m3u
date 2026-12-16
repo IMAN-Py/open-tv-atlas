@@ -37,6 +37,9 @@ https://video.ejeserver.com/live/mcitelevision.m3u8
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 https://op-group1-swiftservehd-1.dens.tv/h/h194/index.m3u8
 
+#EXTINF:-1 tvg-id="OSNFamily.ae" tvg-name="OSN Family" group-title="Family" tvg-language="ara;eng" tvg-quality="1080p",OSN Family
+http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8
+
 #EXTINF:-1 tvg-id="PositivTV.us" tvg-name="Positiv TV" group-title="Family" tvg-language="eng" tvg-quality="636p",Positiv TV
 http://trn03.bozztv.com/gin-positiv/index.m3u8
 

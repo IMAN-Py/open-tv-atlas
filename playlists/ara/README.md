@@ -4,7 +4,7 @@
 
 Find free Arabic live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**412 channels · 534 stream entries**
+**421 channels · 545 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 534 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u` |
-| HD | 434 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/hd.m3u` |
-| SD / unknown | 100 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/sd.m3u` |
+| All channels | 545 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u` |
+| HD | 443 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/hd.m3u` |
+| SD / unknown | 102 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -27,21 +27,21 @@ Each list combines this language with a source category. Counts are stream entri
 | --- | ---: | ---: | --- |
 | Sports | 35 | 35 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/sports.m3u` |
 | Movies | 18 | 20 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/movies.m3u` |
-| News | 79 | 137 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/news.m3u` |
+| News | 79 | 138 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/news.m3u` |
 | Music | 27 | 29 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/music.m3u` |
-| Kids | 19 | 20 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/kids.m3u` |
+| Kids | 20 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/kids.m3u` |
 | Documentary | 8 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/documentary.m3u` |
-| Series | 8 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/series.m3u` |
-| Entertainment | 9 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/entertainment.m3u` |
+| Series | 9 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/series.m3u` |
+| Entertainment | 10 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/entertainment.m3u` |
 | Animation | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/animation.m3u` |
 | Business | 5 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/business.m3u` |
 | Classic | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/classic.m3u` |
 | Comedy | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/comedy.m3u` |
 | Cooking | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/cooking.m3u` |
 | Culture | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/culture.m3u` |
-| Education | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/education.m3u` |
-| Family | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/family.m3u` |
-| General | 85 | 124 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/general.m3u` |
+| Education | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/education.m3u` |
+| Family | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/family.m3u` |
+| General | 89 | 128 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/general.m3u` |
 | Religious | 78 | 90 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/religious.m3u` |
 
 ## Included channels
@@ -180,6 +180,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | ATVSat | ATVSat.us | 1080p | 1 |
 | Bab Al Hara | BabAlHara.sa | 1080p | 1 |
 | BabyFirst | BabyFirst.us | 720p | 1 |
+| BabyTV | BabyTV.uk | 720p | 1 |
 | Bahia TV | BahiaTV.dz | 1080p | 1 |
 | Bahrain International | BahrainInternational.bh | 720p | 1 |
 | Bahrain Quran | BahrainQuran.bh | 720p | 1 |
@@ -224,15 +225,18 @@ Availability is not verified. Use your browser’s Find command to search this t
 | CNA | CNA.dz | 360p | 2 |
 | CNBC Arabiya | CNBCArabiya.ae | 1080p | 1 |
 | Coptic TV | CopticTV.eg | 720p | 1 |
-| Dabanga TV | DabangaTV.sd | 1080p | 1 |
+| Dabanga TV | DabangaTV.sd | 1080p | 2 |
 | Dijlah TV | DijlahTV.iq | 1080p | 1 |
 | Disney Channel EMEA | DisneyChannelEMEA.uk | 576p | 1 |
+| DMC | DMC.eg | 720p | 1 |
+| DMC Drama | DMCDrama.eg | 720p | 1 |
 | Dr Pal TV | DrPalTV.sa | 720p | 1 |
 | Dubai TV International | DubaiTVInternational.ae | 1080p | 1 |
 | DW | DW.de | 1080p | 1 |
 | Echorouk News | EchoroukNews.dz | 1080p | 1 |
 | Echorouk TV | EchoroukTV.dz | 1080p | 1 |
 | El Bilad TV | ElBiladTV.dz | 1080p | 1 |
+| El Hayat TV | ElHayatTV.dz | 1080p | 1 |
 | El Radio 9090 FM | ElRadio9090FM.eg | 480p | 1 |
 | El Watania 1 | ElWatania1.tn | 1080i, 1080p | 3 |
 | El Watania 2 | ElWatania2.tn | 1080p | 1 |
@@ -375,6 +379,9 @@ Availability is not verified. Use your browser’s Find command to search this t
 | One TV | OneTV.dz | 1080p | 1 |
 | One TV | OneTV.lb | 720p | 1 |
 | OneFM | OneFM.lb | 720p | 1 |
+| OSN Family | OSNFamily.ae | 1080p | 1 |
+| OSN Yahala | OSNYahala.ae | 1080p | 1 |
+| OSN Yahala Bil Arabi | OSNYahalaBilArabi.ae | 1080p | 1 |
 | OTV | OTV.lb | 1080p | 1 |
 | Palestine Al Yawm | PalestineAlYawm.lb | 720p | 1 |
 | Palestine Edu | PalestineEdu.ps | 1080p | 1 |
@@ -433,14 +440,16 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Sky News Arabia | SkyNewsArabia.ae | 1080p, 720p | 3 |
 | Sky News Arabia Vertical | SkyNewsArabiaVertical.ae | 1080p, 1280p | 2 |
 | Spacetoon Arabic | SpacetoonArabic.ae | 576p | 1 |
+| SSBC TV | SSBCTV.ss | 1080p | 1 |
 | Star Movies Middle East | StarMoviesMiddleEast.ae | 720p | 1 |
 | StoryChannel TV | StoryChannelTV.ma | 720p | 1 |
-| Sudan TV | SudanTV.sd | 360p | 1 |
+| Sudan TV | SudanTV.sd | 360p, 576p | 2 |
 | Syria TV | SyriaTV.sy | 1080p | 4 |
 | Taha TV | TahaTV.lb | 576p | 1 |
 | Takbeer TV | TakbeerTV.uk | 720p | 1 |
 | Tanasuh TV | TanasuhTV.ly | 1080p | 3 |
 | Tarab | Tarab.sa | 1080p | 1 |
+| Tayba TV | TaybaTV.sd | 576p | 1 |
 | Tele Liban | TeleLiban.lb | 720p | 1 |
 | Tele Tchad | TeleTchad.td | 1080p, 576i | 2 |
 | Thaqalayn TV | ThaqalaynTV.tr | 480p | 1 |

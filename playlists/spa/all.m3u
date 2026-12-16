@@ -440,8 +440,14 @@ https://america-live.argosworkspace.com/america/index.m3u8
 #EXTINF:-1 tvg-id="AmericaParaguay.py" tvg-name="America Paraguay" group-title="General" tvg-language="spa" tvg-quality="576i",America Paraguay
 https://tv.mitvparaguay.com/hls?id=americatv&type=hls
 
+#EXTINF:-1 tvg-id="AmericaSports.ar" tvg-name="America Sports" group-title="Sports" tvg-language="spa" tvg-quality="1080p",America Sports
+http://200.50.155.180:8010/play/a0h0d/index.m3u8
+
 #EXTINF:-1 tvg-id="AmericaTelevision.pe" tvg-name="America Television" group-title="General" tvg-language="spa" tvg-quality="1080p",America Television
 http://190.93.224.42/AMERICA-TV/index.m3u8
+
+#EXTINF:-1 tvg-id="AmericaTelevision.pe" tvg-name="America Television" group-title="General" tvg-language="spa" tvg-quality="1080p",America Television
+http://200.50.155.180:8010/play/PERU01/index.m3u8
 
 #EXTINF:-1 tvg-id="AmericaTelevision.pe" tvg-name="America Television" group-title="General" tvg-language="spa" tvg-quality="1080p",America Television
 http://38.250.174.39:8199/play/a017/index.m3u8
@@ -500,6 +506,9 @@ https://janya-digimix.akamaized.net/vglive-sk-351398/spanish/ngrp:angelspanish_a
 
 #EXTINF:-1 tvg-id="AnimalPlanetLatinAmerica.us" tvg-name="Animal Planet Latin America" group-title="Documentary" tvg-language="spa" tvg-quality="720p",Animal Planet Latin America
 http://15.204.246.24:8080/AnimalPlanetHD/index.m3u8
+
+#EXTINF:-1 tvg-id="AnimalPlanetLatinAmerica.us" tvg-name="Animal Planet Latin America" group-title="Documentary" tvg-language="spa" tvg-quality="1080p",Animal Planet Latin America
+http://200.50.155.180:8010/play/animal/index.m3u8
 
 #EXTINF:-1 tvg-id="AnimalPlanetLatinAmerica.us" tvg-name="Animal Planet Latin America" group-title="Documentary" tvg-language="spa" tvg-quality="1080p",Animal Planet Latin America
 https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8
@@ -561,6 +570,9 @@ https://unlimited6-cl.dps.live/atv/atv.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ANTV.ve" tvg-name="ANTV" group-title="Legislative" tvg-language="spa" tvg-quality="720p",ANTV
 http://181.78.8.199:8000/play/a0fo/index.m3u8
+
+#EXTINF:-1 tvg-id="ANTV.ve" tvg-name="ANTV" group-title="Legislative" tvg-language="spa" tvg-quality="480p",ANTV
+https://cdnbarinas.tvzamora.com/antv/index.m3u8
 
 #EXTINF:-1 tvg-id="AnzoateguiTV.ve" tvg-name="Anzoategui TV" group-title="General" tvg-language="spa" tvg-quality="360p",Anzoategui TV
 https://vcp2.myplaytv.com/anzoateguitv/anzoateguitv/playlist.m3u8
@@ -959,6 +971,9 @@ https://hls.tvabierta.net/hls/boliviatv.m3u8
 
 #EXTINF:-1 tvg-id="Bolivision.bo" tvg-name="Bolivision" group-title="General" tvg-language="spa" tvg-quality="1080p",Bolivision
 http://190.181.61.93:8000/play/a00j/index.m3u8
+
+#EXTINF:-1 tvg-id="Bolivision.bo" tvg-name="Bolivision" group-title="General" tvg-language="spa" tvg-quality="1080p",Bolivision
+http://200.50.155.180:8010/play/BOLIVISIONHD/index.m3u8
 
 #EXTINF:-1 tvg-id="BomCine.es" tvg-name="Bom Cine" group-title="Movies" tvg-language="spa" tvg-quality="576p",Bom Cine
 https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
@@ -2214,6 +2229,9 @@ https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/cartoonnetwork.stream/chunks.m3u8
 https://cdnbarinas.tvzamora.com/cartoon_network/index.m3u8
 
 #EXTINF:-1 tvg-id="CartoonitoLatinAmerica.us" tvg-name="Cartoonito Latin America" group-title="Animation;Kids" tvg-language="spa" tvg-quality="1080p",Cartoonito Latin America
+http://200.50.155.180:8010/play/cartoonito/index.m3u8
+
+#EXTINF:-1 tvg-id="CartoonitoLatinAmerica.us" tvg-name="Cartoonito Latin America" group-title="Animation;Kids" tvg-language="spa" tvg-quality="1080p",Cartoonito Latin America
 http://45.173.12.70:8000/play/a0hh
 
 #EXTINF:-1 tvg-id="CartoonitoLatinAmerica.us" tvg-name="Cartoonito Latin America" group-title="Animation;Kids" tvg-language="spa" tvg-quality="1080p",Cartoonito Latin America
@@ -2411,6 +2429,9 @@ https://amg00711-zylo-amg00711c9-rakuten-es-5783.playouts.now.amagi.tv/playlist/
 
 #EXTINF:-1 tvg-id="CineWestern.es" tvg-name="Cine Western" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Cine Western
 https://d2nq34q0i1r3la.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-awohw8g217ho8/CineWestern_ES.m3u8
+
+#EXTINF:-1 tvg-id="CineAr.ar" tvg-name="Cine.Ar" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Cine.Ar
+http://200.50.155.180:8010/play/a0h12/index.m3u8
 
 #EXTINF:-1 tvg-id="Cinecanal.us" tvg-name="Cinecanal" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Cinecanal
 http://138.121.15.230:9002/CINECANAL/index.m3u8
@@ -3768,6 +3789,9 @@ https://cdn3.wowza.com/1/SmVrQmZCUXZhVDgz/b3J3MFJv/hls/live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="EWTN.us" tvg-name="EWTN" group-title="Religious" tvg-language="spa" tvg-quality="720p",EWTN
 https://cdn3.wowza.com/1/TUI5dU5ucnUxdGFD/ZFlVeGRl/hls/live/playlist.m3u8
+
+#EXTINF:-1 tvg-id="EWTN.us" tvg-name="EWTN" group-title="Religious" tvg-language="spa" tvg-quality="480p",EWTN
+https://streaming.sattvgo.com.br/EWTN/playlist.m3u8
 
 #EXTINF:-1 tvg-id="EWTNEspana.es" tvg-name="EWTN Espana" group-title="Religious" tvg-language="spa" tvg-quality="1080p",EWTN Espana
 https://1211313014.rsc.cdn77.org/1211313014/index.m3u8
@@ -8143,6 +8167,9 @@ http://190.61.47.54:8000/play/a00z/index.m3u8
 #EXTINF:-1 tvg-id="Teleantioquia.co" tvg-name="Teleantioquia" group-title="General" tvg-language="spa" tvg-quality="1080p",Teleantioquia
 http://200.115.120.1:8000/play/ca246/index.m3u8
 
+#EXTINF:-1 tvg-id="Teleantioquia.co" tvg-name="Teleantioquia" group-title="General" tvg-language="spa" tvg-quality="1080p",Teleantioquia
+http://200.50.155.180:8010/play/TELEANTIOQUIA/index.m3u8
+
 #EXTINF:-1 tvg-id="Teleantioquia.co" tvg-name="Teleantioquia" group-title="General" tvg-language="spa" tvg-quality="720p",Teleantioquia
 http://38.134.250.110:8000/play/a012/index.m3u8
 
@@ -8278,9 +8305,6 @@ https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8
 
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-name="Telefe" group-title="General" tvg-language="spa" tvg-quality="720p",Telefe
 http://181.224.255.210:8001/play/a0q5
-
-#EXTINF:-1 tvg-id="Telefe.ar" tvg-name="Telefe" group-title="General" tvg-language="spa" tvg-quality="1080p",Telefe
-http://45.173.231.22:8000/play/a053/index.m3u8
 
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-name="Telefe" group-title="General" tvg-language="spa" tvg-quality="720p",Telefe
 https://cdnbarinas.tvzamora.com/telefe/index.m3u8
@@ -10039,6 +10063,9 @@ https://cloudvideo.servers10.com:8081/8198/index.m3u8
 
 #EXTINF:-1 tvg-id="Volver.ar" tvg-name="Volver" group-title="Uncategorized" tvg-language="spa" tvg-quality="576p",Volver
 http://138.121.113.175:8000/play/a04r/index.m3u8
+
+#EXTINF:-1 tvg-id="Volver.ar" tvg-name="Volver" group-title="Uncategorized" tvg-language="spa" tvg-quality="1080p",Volver
+http://200.50.155.180:8010/play/a0h0l/index.m3u8
 
 #EXTINF:-1 tvg-id="VosTV.bo" tvg-name="Vos TV" group-title="Uncategorized" tvg-language="spa" tvg-quality="720p",Vos TV
 http://15.204.246.24:8080/VOSTVHD/index.m3u8

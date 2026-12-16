@@ -188,6 +188,9 @@ https://tv.mitvparaguay.com/hls?id=americatv&type=hls
 http://190.93.224.42/AMERICA-TV/index.m3u8
 
 #EXTINF:-1 tvg-id="AmericaTelevision.pe" tvg-name="America Television" group-title="General" tvg-language="spa" tvg-quality="1080p",America Television
+http://200.50.155.180:8010/play/PERU01/index.m3u8
+
+#EXTINF:-1 tvg-id="AmericaTelevision.pe" tvg-name="America Television" group-title="General" tvg-language="spa" tvg-quality="1080p",America Television
 http://38.250.174.39:8199/play/a017/index.m3u8
 
 #EXTINF:-1 tvg-id="AmericaTelevision.pe" tvg-name="America Television" group-title="General" tvg-language="spa" tvg-quality="1080p",America Television
@@ -406,6 +409,9 @@ https://hls.tvabierta.net/hls/boliviatv.m3u8
 
 #EXTINF:-1 tvg-id="Bolivision.bo" tvg-name="Bolivision" group-title="General" tvg-language="spa" tvg-quality="1080p",Bolivision
 http://190.181.61.93:8000/play/a00j/index.m3u8
+
+#EXTINF:-1 tvg-id="Bolivision.bo" tvg-name="Bolivision" group-title="General" tvg-language="spa" tvg-quality="1080p",Bolivision
+http://200.50.155.180:8010/play/BOLIVISIONHD/index.m3u8
 
 #EXTINF:-1 tvg-id="BonaoTV.do" tvg-name="Bonao TV" group-title="General" tvg-language="spa" tvg-quality="720p",Bonao TV
 https://tele-stream.telecasa.net/live/st2/bonaotv-hd/index.m3u8
@@ -3105,6 +3111,9 @@ http://190.61.47.54:8000/play/a00z/index.m3u8
 #EXTINF:-1 tvg-id="Teleantioquia.co" tvg-name="Teleantioquia" group-title="General" tvg-language="spa" tvg-quality="1080p",Teleantioquia
 http://200.115.120.1:8000/play/ca246/index.m3u8
 
+#EXTINF:-1 tvg-id="Teleantioquia.co" tvg-name="Teleantioquia" group-title="General" tvg-language="spa" tvg-quality="1080p",Teleantioquia
+http://200.50.155.180:8010/play/TELEANTIOQUIA/index.m3u8
+
 #EXTINF:-1 tvg-id="Teleantioquia.co" tvg-name="Teleantioquia" group-title="General" tvg-language="spa" tvg-quality="720p",Teleantioquia
 http://38.134.250.110:8000/play/a012/index.m3u8
 
@@ -3210,9 +3219,6 @@ https://streaming.grupomediosdelnorte.com:19360/telecontacto/telecontacto.m3u8
 
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-name="Telefe" group-title="General" tvg-language="spa" tvg-quality="720p",Telefe
 http://181.224.255.210:8001/play/a0q5
-
-#EXTINF:-1 tvg-id="Telefe.ar" tvg-name="Telefe" group-title="General" tvg-language="spa" tvg-quality="1080p",Telefe
-http://45.173.231.22:8000/play/a053/index.m3u8
 
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-name="Telefe" group-title="General" tvg-language="spa" tvg-quality="720p",Telefe
 https://cdnbarinas.tvzamora.com/telefe/index.m3u8

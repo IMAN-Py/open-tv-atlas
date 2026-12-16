@@ -4,7 +4,7 @@
 
 Find free Turkish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**192 channels · 243 stream entries**
+**194 channels · 245 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 243 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u` |
-| HD | 212 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/hd.m3u` |
+| All channels | 245 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u` |
+| HD | 214 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/hd.m3u` |
 | SD / unknown | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/sd.m3u` |
 
 <a id="categories"></a>
@@ -32,7 +32,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Kids | 9 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/kids.m3u` |
 | Documentary | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/documentary.m3u` |
 | Series | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/series.m3u` |
-| Entertainment | 9 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/entertainment.m3u` |
+| Entertainment | 10 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/entertainment.m3u` |
 | Animation | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/animation.m3u` |
 | Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/auto.m3u` |
 | Business | 2 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/business.m3u` |
@@ -176,6 +176,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | OBB TV | OBBTV.tr | 480p | 1 |
 | OlayTurk TV | OlayTurkTV.tr | 720p | 1 |
 | On4 TV | On4TV.tr | 1080p | 2 |
+| OSN Yahala | OSNYahala.ae | 1080p | 1 |
+| OSN Yahala Bil Arabi | OSNYahalaBilArabi.ae | 1080p | 1 |
 | Pati TV | PatiTV.tr | 1080p | 1 |
 | Persiana Turkiye | PersianaTurkiye.fr | 576i | 1 |
 | Power Dance | PowerDance.tr | 1080p | 1 |

@@ -53,6 +53,9 @@ http://170.83.49.66:8083/AMCHD/index.m3u8
 #EXTINF:-1 tvg-id="AngelTV.in" tvg-name="Angel TV" group-title="Religious" tvg-language="por" tvg-quality="720p",Angel TV
 https://janya-digimix.akamaized.net/vglive-sk-382409/portuese/ngrp:angelportuguese_all/playlist.m3u8
 
+#EXTINF:-1 tvg-id="AnimalPlanet.br" tvg-name="Animal Planet" group-title="Documentary" tvg-language="por" tvg-quality="720p",Animal Planet
+https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8
+
 #EXTINF:-1 tvg-id="AratuOn.br" tvg-name="Aratu On" group-title="News" tvg-language="por" tvg-quality="1080p",Aratu On
 https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8
 
@@ -272,6 +275,9 @@ https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8
 #EXTINF:-1 tvg-id="ConexaoTV.br" tvg-name="Conexao TV" group-title="General" tvg-language="por" tvg-quality="720p",Conexao TV
 https://5a57bda70564a.streamlock.net/conexaotv/conexaotv.sdp/playlist.m3u8
 
+#EXTINF:-1 tvg-id="ConexaoTV.br" tvg-name="Conexao TV" group-title="General" tvg-language="por" tvg-quality="720p",Conexao TV
+https://5ffab78b24f94.streamlock.net/conexaotv/conexaotv/playlist.m3u8
+
 #EXTINF:-1 tvg-id="CSIMiami.us" tvg-name="CSI: Miami" group-title="Series" tvg-language="por" tvg-quality="720p",CSI: Miami
 https://jmp2.uk/plu-63eb9c5351f5d000085e8d7e.m3u8
 
@@ -413,6 +419,9 @@ https://jmp2.uk/plu-5f171d3442a0500007362f22.m3u8
 
 #EXTINF:-1 tvg-id="FishTV.br" tvg-name="Fish TV" group-title="Outdoor" tvg-language="por" tvg-quality="720p",Fish TV
 http://170.83.16.50/FISH_TV/index.m3u8
+
+#EXTINF:-1 tvg-id="FishTV.br" tvg-name="Fish TV" group-title="Outdoor" tvg-language="por" tvg-quality="720p",Fish TV
+https://streaming.sattvgo.com.br/FISH_TV_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-id="FonteTV.br" tvg-name="Fonte TV" group-title="Religious" tvg-language="por" tvg-quality="1080p",Fonte TV
 http://flash.softhost.com.br:1935/fonte/fontetv/live.m3u8
@@ -1347,6 +1356,9 @@ http://45.177.114.115/TV_CULTURA/index.m3u8
 https://jmp2.uk/plu-62e010e6cd663f0007e57dc8.m3u8
 
 #EXTINF:-1 tvg-id="TVCultura.br" tvg-name="TV Cultura" group-title="Uncategorized" tvg-language="por" tvg-quality="720p",TV Cultura
+https://streaming.sattvgo.com.br/TV_CULTURA_HD/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVCultura.br" tvg-name="TV Cultura" group-title="Uncategorized" tvg-language="por" tvg-quality="720p",TV Cultura
 https://v-us-01.wisestream.io/memfs/e8740862-7a1f-45f3-acb2-4f357e144059.m3u8
 
 #EXTINF:-1 tvg-id="TVDiarioMacapa.br" tvg-name="TV Diario Macapa" group-title="General" tvg-language="por" tvg-quality="1080p",TV Diario Macapa
@@ -1360,6 +1372,9 @@ https://stream.amsolution.net.br:8443/live/60d0a8ea6b884/index.m3u8
 
 #EXTINF:-1 tvg-id="TVEmpire.br" tvg-name="TV Empire" group-title="Entertainment" tvg-language="por" tvg-quality="720p",TV Empire
 https://5d82644094cc0.streamlock.net/empiremagazinetv/empiremagazinetv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVEscola.br" tvg-name="TV Escola" group-title="Uncategorized" tvg-language="por" tvg-quality="720p",TV Escola
+https://streaming.sattvgo.com.br/TV_ESCOLA/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TVEvangelizar.br" tvg-name="TV Evangelizar" group-title="Religious" tvg-language="por" tvg-quality="720p",TV Evangelizar
 http://170.83.16.50/TV_EVANGELIZAR/index.m3u8
@@ -1486,6 +1501,9 @@ http://186.219.52.187/ratimbum/index.m3u8
 #EXTINF:-1 tvg-id="TVRaTimBum.br" tvg-name="TV Ra Tim Bum" group-title="Uncategorized" tvg-language="por" tvg-quality="720p",TV Ra Tim Bum
 http://45.177.114.115/TV_RA_TIM_BUM/index.m3u8
 
+#EXTINF:-1 tvg-id="TVRaTimBum.br" tvg-name="TV Ra Tim Bum" group-title="Uncategorized" tvg-language="por" tvg-quality="720p",TV Ra Tim Bum
+https://streaming.sattvgo.com.br/RATIMBUM/playlist.m3u8
+
 #EXTINF:-1 tvg-id="TVSenado.br" tvg-name="TV Senado" group-title="Uncategorized" tvg-language="por" tvg-quality="720p",TV Senado
 http://170.83.16.50/TV_SENADO/index.m3u8
 
@@ -1581,6 +1599,12 @@ https://umatv.nuvemplay.live/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="UnisulTV.br" tvg-name="Unisul TV" group-title="Culture;Education" tvg-language="por" tvg-quality="720p",Unisul TV
 https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?token=
+
+#EXTINF:-1 tvg-id="UrbanDocs.br" tvg-name="Urban Docs" group-title="Documentary" tvg-language="por" tvg-quality="720p",Urban Docs
+https://streaming.sattvgo.com.br/URBAN_DOCS/playlist.m3u8
+
+#EXTINF:-1 tvg-id="UrbanKids.br" tvg-name="Urban Kids" group-title="Kids" tvg-language="por" tvg-quality="720p",Urban Kids
+https://streaming.sattvgo.com.br/URBAN_KIDS/playlist.m3u8
 
 #EXTINF:-1 tvg-id="VPlusTVI.pt" tvg-name="V+ TVI" group-title="General" tvg-language="por" tvg-quality="720p",V+ TVI
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/vmaistvi.m3u8

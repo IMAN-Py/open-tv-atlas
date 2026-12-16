@@ -8,6 +8,9 @@ https://castus-vod-dev.s3.amazonaws.com/vod_clients/athens/live/ch2/video.m3u8
 #EXTINF:-1 tvg-id="ANTV.ve" tvg-name="ANTV" group-title="Legislative" tvg-language="spa" tvg-quality="720p",ANTV
 http://181.78.8.199:8000/play/a0fo/index.m3u8
 
+#EXTINF:-1 tvg-id="ANTV.ve" tvg-name="ANTV" group-title="Legislative" tvg-language="spa" tvg-quality="480p",ANTV
+https://cdnbarinas.tvzamora.com/antv/index.m3u8
+
 #EXTINF:-1 tvg-id="ARTV.pt" tvg-name="ARTV" group-title="Legislative" tvg-language="por" tvg-quality="720p",ARTV
 https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/playlist.m3u8
 

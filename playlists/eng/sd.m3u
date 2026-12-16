@@ -152,6 +152,9 @@ https://jmp2.uk/plu-6964b77dff4f2148e520fa9b.m3u8
 #EXTINF:-1 tvg-id="AngerManagementChannel.us" tvg-name="Anger Management Channel" group-title="Comedy;Series" tvg-language="eng" tvg-quality="480i",Anger Management Channel
 https://jmp2.uk/plu-6964b7e007ea70192df28d43.m3u8
 
+#EXTINF:-1 tvg-id="AnimalPlanetEurope.uk" tvg-name="Animal Planet Europe" group-title="Documentary" tvg-language="eng" tvg-quality="540p",Animal Planet Europe
+http://edge01.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8
+
 #EXTINF:-1 tvg-id="Antena3Constanta.ro" tvg-name="Antena 3 Constanta" group-title="News" tvg-language="eng;ron" tvg-quality="576p",Antena 3 Constanta
 https://streaming.eforie.city/memfs/7223115a-4f22-4e2c-86f5-354552acab7f.m3u8
 
@@ -944,6 +947,9 @@ http://tvsen7.aynascope.net/disney/index.m3u8
 
 #EXTINF:-1 tvg-id="DisneyJunior.us" tvg-name="Disney Junior" group-title="Kids" tvg-language="eng;spa" tvg-quality="480p",Disney Junior
 http://tvsen7.aynascope.net/disneyjr/index.m3u8
+
+#EXTINF:-1 tvg-id="DMAX.uk" tvg-name="DMAX" group-title="Lifestyle" tvg-language="eng" tvg-quality="576p",DMAX
+http://85.237.89.70:9590/uk-s/Dmax/index.m3u8
 
 #EXTINF:-1 tvg-id="DocuBox.nl" tvg-name="DocuBox" group-title="Documentary" tvg-language="eng" tvg-quality="576i",DocuBox
 https://dash3.antik.sk/live/test_docubox_medium_atk/playlist.m3u8

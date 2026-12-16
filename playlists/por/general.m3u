@@ -62,6 +62,9 @@ https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8
 #EXTINF:-1 tvg-id="ConexaoTV.br" tvg-name="Conexao TV" group-title="General" tvg-language="por" tvg-quality="720p",Conexao TV
 https://5a57bda70564a.streamlock.net/conexaotv/conexaotv.sdp/playlist.m3u8
 
+#EXTINF:-1 tvg-id="ConexaoTV.br" tvg-name="Conexao TV" group-title="General" tvg-language="por" tvg-quality="720p",Conexao TV
+https://5ffab78b24f94.streamlock.net/conexaotv/conexaotv/playlist.m3u8
+
 #EXTINF:-1 tvg-id="CulturaFast.br" tvg-name="Cultura Fast" group-title="General" tvg-language="por" tvg-quality="720p",Cultura Fast
 https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8
 

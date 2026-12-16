@@ -4,7 +4,7 @@
 
 Find free Portuguese live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**483 channels · 668 stream entries**
+**486 channels · 675 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 668 | `https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u` |
-| HD | 529 | `https://iman-py.github.io/open-tv-atlas/playlists/por/hd.m3u` |
-| SD / unknown | 139 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sd.m3u` |
+| All channels | 675 | `https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u` |
+| HD | 537 | `https://iman-py.github.io/open-tv-atlas/playlists/por/hd.m3u` |
+| SD / unknown | 138 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -30,7 +30,7 @@ Each list combines this language with a source category. Counts are stream entri
 | News | 32 | 50 | `https://iman-py.github.io/open-tv-atlas/playlists/por/news.m3u` |
 | Music | 18 | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/por/music.m3u` |
 | Kids | 34 | 59 | `https://iman-py.github.io/open-tv-atlas/playlists/por/kids.m3u` |
-| Documentary | 13 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/por/documentary.m3u` |
+| Documentary | 15 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/por/documentary.m3u` |
 | Series | 29 | 30 | `https://iman-py.github.io/open-tv-atlas/playlists/por/series.m3u` |
 | Entertainment | 42 | 49 | `https://iman-py.github.io/open-tv-atlas/playlists/por/entertainment.m3u` |
 | Animation | 19 | 41 | `https://iman-py.github.io/open-tv-atlas/playlists/por/animation.m3u` |
@@ -42,10 +42,10 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 8 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/por/culture.m3u` |
 | Education | 23 | 30 | `https://iman-py.github.io/open-tv-atlas/playlists/por/education.m3u` |
 | Family | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/por/family.m3u` |
-| General | 97 | 122 | `https://iman-py.github.io/open-tv-atlas/playlists/por/general.m3u` |
+| General | 97 | 123 | `https://iman-py.github.io/open-tv-atlas/playlists/por/general.m3u` |
 | Legislative | 9 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/por/legislative.m3u` |
 | Lifestyle | 8 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/por/lifestyle.m3u` |
-| Outdoor | 7 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/por/outdoor.m3u` |
+| Outdoor | 7 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/por/outdoor.m3u` |
 | Public | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/por/public.m3u` |
 | Religious | 32 | 50 | `https://iman-py.github.io/open-tv-atlas/playlists/por/religious.m3u` |
 | Science | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/por/science.m3u` |
@@ -71,6 +71,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Amazon Sat | AmazonSat.br | 1080p | 1 |
 | AMC Latin America | AMCLatinAmerica.us | 720p | 1 |
 | Angel TV | AngelTV.in | 720p | 1 |
+| Animal Planet | AnimalPlanet.br | 720p | 1 |
 | Araruna TV | ArarunaTV.br | 614p | 1 |
 | Aratu On | AratuOn.br | 1080p | 1 |
 | Arte 1 | Arte1.br | 720p | 2 |
@@ -133,7 +134,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Comedy Central South Park | ComedyCentralSouthPark.us | 720p | 1 |
 | Conecta Mais TV | ConectaMaisTV.br | 720p | 2 |
 | ConecTV Brasil | ConecTVBrasil.br | 720p | 1 |
-| Conexao TV | ConexaoTV.br | 720p | 1 |
+| Conexao TV | ConexaoTV.br | 720p | 2 |
 | CSI: Miami | CSIMiami.us | 720p | 1 |
 | Cultura Fast | CulturaFast.br | 720p | 1 |
 | Cultura Para | CulturaPara.br | 480p, 720p | 2 |
@@ -169,7 +170,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Famatv | Famatv.pt | 1080p | 1 |
 | FIFA+ | FIFAPlus.uk | 720p | 1 |
 | Filmes Suspense | FilmesSuspense.us | 720p | 1 |
-| Fish TV | FishTV.br | 720p | 1 |
+| Fish TV | FishTV.br | 720p | 2 |
 | Fonte TV | FonteTV.br | 1080p, 480i | 2 |
 | Food Network EMEA | FoodNetworkEMEA.us | 720p | 1 |
 | Fora Tedio TV | ForaTedioTV.br | 720p | 1 |
@@ -414,7 +415,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TNT Series Latin America | TNTSeriesLatinAmerica.us | 720p | 1 |
 | Tokusato | Tokusato.us | 480i | 2 |
 | Tooncast | Tooncast.us | 1080p, 480p, 720p | 6 |
-| Tooncast Brasil | TooncastBrasil.br | 480p | 1 |
 | Trace Brazuca | TraceBrazuca.fr | 1080p, 1090p | 4 |
 | Trace Toca | TraceToca.fr | 1080p | 1 |
 | Trace Urban | TraceUrban.fr | 1080p, 720p | 10 |
@@ -446,7 +446,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TV Cidade Verde Cuiaba | TVCidadeVerdeCuiaba.br | 480i | 1 |
 | TV Clube | TVClube.br | 720p | 1 |
 | TV Comunitaria | TVComunitaria.br | 360p | 1 |
-| TV Cultura | TVCultura.br | 480i, 480p, 720p | 8 |
+| TV Cultura | TVCultura.br | 480i, 480p, 720p | 9 |
 | TV Curuca | TVCuruca.br | 360p | 1 |
 | TV das Artes | TVdasArtes.br | 360p | 1 |
 | TV Destak | TVDestak.br | 320p, 360p | 3 |
@@ -456,6 +456,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TV Digital Birigui | TVDigitalBirigui.br | 640p | 1 |
 | TV Empire | TVEmpire.br | 720p | 1 |
 | TV Encontro das Aguas | TVEncontrodasAguas.br | 480i | 1 |
+| TV Escola | TVEscola.br | 720p | 1 |
 | TV Evangelizar | TVEvangelizar.br | 480p, 720p | 4 |
 | TV Fronteira | TVFronteira.br | 480i | 1 |
 | TV Futuro | TVFuturo.br | 1080p | 1 |
@@ -491,7 +492,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TV Passo Fundo | TVPassoFundo.br | 720p | 1 |
 | TV Petropolis | TVPetropolis.br | 720p | 1 |
 | TV Profissao | TVProfissao.br | 480i | 1 |
-| TV Ra Tim Bum | TVRaTimBum.br | 720p | 3 |
+| TV Ra Tim Bum | TVRaTimBum.br | 720p | 4 |
 | TV Sao Raimundo | TVSaoRaimundo.br | 268p | 1 |
 | TV Senado | TVSenado.br | 720p | 3 |
 | TV Series | TVSeries.br | 480p | 1 |
@@ -534,6 +535,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | UMA TV | UMATV.br | 1080p | 1 |
 | Unisul TV | UnisulTV.br | 720p | 1 |
 | UniTV Porto Alegre | UniTVPortoAlegre.br | 480p | 1 |
+| Urban Docs | UrbanDocs.br | 720p | 1 |
+| Urban Kids | UrbanKids.br | 720p | 1 |
 | V+ TVI | VPlusTVI.pt | 720p | 1 |
 | VEJA+ TV | VEJAPlusTV.br | 1080p | 2 |
 | VRT Channel | VRTChannel.br | 720p | 1 |

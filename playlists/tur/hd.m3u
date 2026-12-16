@@ -415,6 +415,12 @@ https://edge1.socialsmart.tv/on4/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="On4TV.tr" tvg-name="On4 TV" group-title="General" tvg-language="tur" tvg-quality="1080p",On4 TV
 https://live.artidijitalmedya.com/artidijital_on4tv/on4tv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="OSNYahala.ae" tvg-name="OSN Yahala" group-title="Entertainment" tvg-language="ara;tur" tvg-quality="1080p",OSN Yahala
+http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8
+
+#EXTINF:-1 tvg-id="OSNYahalaBilArabi.ae" tvg-name="OSN Yahala Bil Arabi" group-title="Uncategorized" tvg-language="ara;tur" tvg-quality="1080p",OSN Yahala Bil Arabi
+http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8
+
 #EXTINF:-1 tvg-id="PatiTV.tr" tvg-name="Pati TV" group-title="General" tvg-language="tur" tvg-quality="1080p",Pati TV
 https://patitv.radyotelekomtv.com:3958/live/patitvlive.m3u8
 

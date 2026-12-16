@@ -672,6 +672,9 @@ https://tv.mitvparaguay.com/hls?id=americatv&type=hls
 http://190.93.224.42/AMERICA-TV/index.m3u8
 
 #EXTINF:-1 tvg-id="AmericaTelevision.pe" tvg-name="America Television" group-title="General" tvg-language="spa" tvg-quality="1080p",America Television
+http://200.50.155.180:8010/play/PERU01/index.m3u8
+
+#EXTINF:-1 tvg-id="AmericaTelevision.pe" tvg-name="America Television" group-title="General" tvg-language="spa" tvg-quality="1080p",America Television
 http://38.250.174.39:8199/play/a017/index.m3u8
 
 #EXTINF:-1 tvg-id="AmericaTelevision.pe" tvg-name="America Television" group-title="General" tvg-language="spa" tvg-quality="1080p",America Television
@@ -1645,6 +1648,9 @@ https://hls.tvabierta.net/hls/boliviatv.m3u8
 
 #EXTINF:-1 tvg-id="Bolivision.bo" tvg-name="Bolivision" group-title="General" tvg-language="spa" tvg-quality="1080p",Bolivision
 http://190.181.61.93:8000/play/a00j/index.m3u8
+
+#EXTINF:-1 tvg-id="Bolivision.bo" tvg-name="Bolivision" group-title="General" tvg-language="spa" tvg-quality="1080p",Bolivision
+http://200.50.155.180:8010/play/BOLIVISIONHD/index.m3u8
 
 #EXTINF:-1 tvg-id="BomChannel.it" tvg-name="Bom Channel" group-title="General" tvg-language="ita" tvg-quality="720p",Bom Channel
 https://5f22d76e220e1.streamlock.net/canale6/canale6/playlist.m3u8
@@ -3219,6 +3225,9 @@ https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8
 #EXTINF:-1 tvg-id="ConexaoTV.br" tvg-name="Conexao TV" group-title="General" tvg-language="por" tvg-quality="720p",Conexao TV
 https://5a57bda70564a.streamlock.net/conexaotv/conexaotv.sdp/playlist.m3u8
 
+#EXTINF:-1 tvg-id="ConexaoTV.br" tvg-name="Conexao TV" group-title="General" tvg-language="por" tvg-quality="720p",Conexao TV
+https://5ffab78b24f94.streamlock.net/conexaotv/conexaotv/playlist.m3u8
+
 #EXTINF:-1 tvg-id="CongoPlanetTelevision.cd" tvg-name="Congo Planet Television" group-title="General" tvg-language="fra" tvg-quality="1080p",Congo Planet Television
 https://radio.congoplanet.com/Congo_Planet_TV.sdp/Congo_Planet_TV/playlist.m3u8
 
@@ -3781,6 +3790,9 @@ https://stream.diyatvinc.com/diya.m3u8
 #EXTINF:-1 tvg-id="dlaCiebietv.pl" tvg-name="dlaCiebie.tv" group-title="General" tvg-language="pol" tvg-quality="1080p",dlaCiebie.tv
 https://6034e09794f07.streamlock.net/tv/dlaCiebieTv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="DMC.eg" tvg-name="DMC" group-title="General" tvg-language="ara" tvg-quality="720p",DMC
+http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc/index.m3u8
+
 #EXTINF:-1 tvg-id="DmodaChannel.bo" tvg-name="Dmoda Channel" group-title="General" tvg-language="spa" tvg-quality="1080p",Dmoda Channel
 https://master.tucableip.com/dmoda/index.m3u8
 
@@ -3972,6 +3984,9 @@ http://edge01.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8
 
 #EXTINF:-1 tvg-id="ELDEBER.bo" tvg-name="EL DEBER" group-title="General" tvg-language="spa" tvg-quality="1080p",EL DEBER
 https://master.tucableip.com/eldebertv/index.m3u8
+
+#EXTINF:-1 tvg-id="ElHayatTV.dz" tvg-name="El Hayat TV" group-title="General" tvg-language="ara" tvg-quality="1080p",El Hayat TV
+http://edge01.cdn.omxx.net/live/ar/dz/xx/el_hayat_algerie/index.m3u8
 
 #EXTINF:-1 tvg-id="ElNueve.ar" tvg-name="El Nueve" group-title="General" tvg-language="spa" tvg-quality="1080p",El Nueve
 http://15.204.246.24:8080/elnueveHD/index.m3u8
@@ -7656,6 +7671,9 @@ http://gohoski.fvds.ru:3000/mediabay/697/playlist.m3u8
 #EXTINF:-1 tvg-id="OSN.ru" tvg-name="OSN" group-title="General" tvg-language="rus" tvg-quality="1080p",OSN
 http://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8
 
+#EXTINF:-1 tvg-id="OSNShowcase.ae" tvg-name="OSN Showcase" group-title="General" tvg-language="eng" tvg-quality="720p",OSN Showcase
+http://edge01.cdn.omxx.net/live/ar/ae/osn/showcase/index.m3u8
+
 #EXTINF:-1 tvg-id="OsornoTV.cl" tvg-name="Osorno TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Osorno TV
 https://envivo.osornotv.cl/memfs/cb5800be-330b-40c9-8519-af788c7e29eb.m3u8
 
@@ -9571,6 +9589,9 @@ http://highvolume155.streampartner.nl/adminsrc/adminsrc/playlist.m3u8
 #EXTINF:-1 tvg-id="SRF.de" tvg-name="SRF" group-title="General" tvg-language="deu" tvg-quality="1080p",SRF
 https://58de7a369a9c4.streamlock.net/srf/stream_720p/playlist.m3u8
 
+#EXTINF:-1 tvg-id="SSBCTV.ss" tvg-name="SSBC TV" group-title="General" tvg-language="ara;eng;pga" tvg-quality="1080p",SSBC TV
+http://edge01.cdn.omxx.net/live/ar/sd/xx/ssbc/index.m3u8
+
 #EXTINF:-1 tvg-id="StarKentrikisElladas.gr" tvg-name="Star Kentrikis Elladas" group-title="General;News" tvg-language="ell" tvg-quality="1080p",Star Kentrikis Elladas
 https://telmaco-cdn.akamaized.net/starcgr/default/index.m3u8
 
@@ -9815,6 +9836,9 @@ https://live-hq.evgcdn.net/live/2851dc2c9af68834814a89e61db0faee561/chunklist.m3
 #EXTINF:-1 tvg-id="TayariWestTV.ug" tvg-name="Tayari West TV" group-title="General" tvg-language="cgg;lug" tvg-quality="1080p",Tayari West TV
 https://stream.hydeinnovations.com/tarari-west/index.m3u8
 
+#EXTINF:-1 tvg-id="TaybaTV.sd" tvg-name="Tayba TV" group-title="General" tvg-language="ara" tvg-quality="576p",Tayba TV
+http://edge01.cdn.omxx.net/live/ar/sd/xx/tayba_tv/index.m3u8
+
 #EXTINF:-1 tvg-id="TBC1.tz" tvg-name="TBC1" group-title="General" tvg-language="swa" tvg-quality="576i",TBC1
 https://tbc.maintek.co/LiveApp/streams/YF43nTzH0duMyUA2130641323343587.m3u8
 
@@ -9990,6 +10014,9 @@ http://190.61.47.54:8000/play/a00z/index.m3u8
 #EXTINF:-1 tvg-id="Teleantioquia.co" tvg-name="Teleantioquia" group-title="General" tvg-language="spa" tvg-quality="1080p",Teleantioquia
 http://200.115.120.1:8000/play/ca246/index.m3u8
 
+#EXTINF:-1 tvg-id="Teleantioquia.co" tvg-name="Teleantioquia" group-title="General" tvg-language="spa" tvg-quality="1080p",Teleantioquia
+http://200.50.155.180:8010/play/TELEANTIOQUIA/index.m3u8
+
 #EXTINF:-1 tvg-id="Teleantioquia.co" tvg-name="Teleantioquia" group-title="General" tvg-language="spa" tvg-quality="720p",Teleantioquia
 http://38.134.250.110:8000/play/a012/index.m3u8
 
@@ -10098,9 +10125,6 @@ https://streaming.grupomediosdelnorte.com:19360/telecontacto/telecontacto.m3u8
 
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-name="Telefe" group-title="General" tvg-language="spa" tvg-quality="720p",Telefe
 http://181.224.255.210:8001/play/a0q5
-
-#EXTINF:-1 tvg-id="Telefe.ar" tvg-name="Telefe" group-title="General" tvg-language="spa" tvg-quality="1080p",Telefe
-http://45.173.231.22:8000/play/a053/index.m3u8
 
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-name="Telefe" group-title="General" tvg-language="spa" tvg-quality="720p",Telefe
 https://cdnbarinas.tvzamora.com/telefe/index.m3u8

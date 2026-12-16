@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="AmericaSports.ar" tvg-name="America Sports" group-title="Sports" tvg-language="spa" tvg-quality="1080p",America Sports
+http://200.50.155.180:8010/play/a0h0d/index.m3u8
+
 #EXTINF:-1 tvg-id="AS3SportTV.ve" tvg-name="AS3 Sport TV" group-title="Sports" tvg-language="spa" tvg-quality="1080p",AS3 Sport TV
 https://streamtv.as3sport.online:3394/hybrid/play.m3u8
 

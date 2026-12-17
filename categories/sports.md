@@ -4,7 +4,7 @@
 
 Browse live sports channels from the iptv-org collection. Use the worldwide M3U playlist or choose a language below. English appears first, followed by Farsi, then the other available languages.
 
-**451 channels · 797 stream entries**
+**454 channels · 800 stream entries**
 
 ## All languages
 
@@ -19,9 +19,9 @@ https://iman-py.github.io/open-tv-atlas/categories/sports.m3u
 | Language | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | [English](../playlists/eng/README.md) | 146 | 321 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/sports.m3u` |
-| [فارسی · Farsi / Persian](../playlists/fas/README.md) | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/sports.m3u` |
+| [فارسی · Farsi / Persian](../playlists/fas/README.md) | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/sports.m3u` |
 | [Albanian](../playlists/sqi/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/sqi/sports.m3u` |
-| [Arabic](../playlists/ara/README.md) | 35 | 35 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/sports.m3u` |
+| [Arabic](../playlists/ara/README.md) | 39 | 39 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/sports.m3u` |
 | [Azerbaijani](../playlists/aze/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/aze/sports.m3u` |
 | [Belarusian](../playlists/bel/README.md) | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/bel/sports.m3u` |
 | [Bengali](../playlists/ben/README.md) | 2 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/sports.m3u` |
@@ -44,7 +44,7 @@ https://iman-py.github.io/open-tv-atlas/categories/sports.m3u
 | [Hindi](../playlists/hin/README.md) | 3 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/sports.m3u` |
 | [Hungarian](../playlists/hun/README.md) | 10 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/sports.m3u` |
 | [Indonesian](../playlists/ind/README.md) | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/sports.m3u` |
-| [Italian](../playlists/ita/README.md) | 20 | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/sports.m3u` |
+| [Italian](../playlists/ita/README.md) | 21 | 33 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/sports.m3u` |
 | [Kannada](../playlists/kan/README.md) | 1 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/kan/sports.m3u` |
 | [Kazakh](../playlists/kaz/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/sports.m3u` |
 | [Kirghiz](../playlists/kir/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/kir/sports.m3u` |
@@ -56,7 +56,7 @@ https://iman-py.github.io/open-tv-atlas/categories/sports.m3u
 | [Norwegian](../playlists/nor/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/sports.m3u` |
 | [Polish](../playlists/pol/README.md) | 9 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/sports.m3u` |
 | [Portuguese](../playlists/por/README.md) | 22 | 33 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sports.m3u` |
-| [Romanian](../playlists/ron/README.md) | 16 | 22 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/sports.m3u` |
+| [Romanian](../playlists/ron/README.md) | 15 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/sports.m3u` |
 | [Romany](../playlists/rom/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/rom/sports.m3u` |
 | [Russian](../playlists/rus/README.md) | 25 | 44 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/sports.m3u` |
 | [Serbian](../playlists/srp/README.md) | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/srp/sports.m3u` |

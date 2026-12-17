@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="FashionTV.br" tvg-name="FashionTV" group-title="Lifestyle" tvg-language="fra" tvg-quality="720p",FashionTV
+https://streaming.sattvgo.com.br/FASHION_TV_HD/playlist.m3u8
+
 #EXTINF:-1 tvg-id="FashionTV.ru" tvg-name="FashionTV" group-title="Lifestyle" tvg-language="fra" tvg-quality="1080p",FashionTV
 http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
 

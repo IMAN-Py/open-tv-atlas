@@ -4,7 +4,7 @@
 
 Find free French live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**476 channels · 633 stream entries**
+**476 channels · 632 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 633 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u` |
-| HD | 430 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/hd.m3u` |
+| All channels | 632 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u` |
+| HD | 429 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/hd.m3u` |
 | SD / unknown | 203 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sd.m3u` |
 
 <a id="categories"></a>
@@ -38,13 +38,13 @@ Each list combines this language with a source category. Counts are stream entri
 | Business | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/business.m3u` |
 | Comedy | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/comedy.m3u` |
 | Cooking | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/cooking.m3u` |
-| Culture | 16 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/culture.m3u` |
+| Culture | 15 | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/culture.m3u` |
 | Education | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/education.m3u` |
 | Family | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/family.m3u` |
 | General | 108 | 133 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/general.m3u` |
 | Interactive | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/interactive.m3u` |
 | Legislative | 4 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/legislative.m3u` |
-| Lifestyle | 11 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/lifestyle.m3u` |
+| Lifestyle | 12 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/lifestyle.m3u` |
 | Outdoor | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/outdoor.m3u` |
 | Relax | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/relax.m3u` |
 | Religious | 44 | 46 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/religious.m3u` |
@@ -216,6 +216,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | EVI TV | EVITV.cd | 720p | 1 |
 | EWTN | EWTN.us | 720p | 1 |
 | Exploits TV | ExploitsTV.ci | 576i | 1 |
+| FashionTV | FashionTV.br | 720p | 1 |
 | FashionTV | FashionTV.in | 576p | 4 |
 | FashionTV | FashionTV.ru | 1080p | 1 |
 | FashionTV Paris L&#x27;Original | FashionTVParisLOriginal.fr | 1080p | 1 |
@@ -328,7 +329,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Museum TV French | MuseumTVFrench.fr | 576i | 1 |
 | My TV Channel | MyTVChannel.cm | 720p | 1 |
 | MyZen TV | MyZenTV.fr | 1080p, 720p | 2 |
-| Natural TV | NaturalTV.tr | 720p | 2 |
 | NatureTime | NatureTime.ca | 1080p, 720p | 2 |
 | Nautical Channel | NauticalChannel.it | 576p, 720p | 4 |
 | Netalkole TV | NetalkoleTV.ht | 720p | 1 |

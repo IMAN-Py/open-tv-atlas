@@ -192,6 +192,12 @@ https://d1ik2p49apxqjf.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="AtHomewithFamilyHandyman.us" tvg-name="At Home with Family Handyman" group-title="Series" tvg-language="eng" tvg-quality="720p",At Home with Family Handyman
 https://linear-458.frequency.stream/dist/xumo/458/hls/master/playlist.m3u8
 
+#EXTINF:-1 tvg-id="AtreseriesInternacional.es" tvg-name="Atreseries Internacional" group-title="Series" tvg-language="spa" tvg-quality="576i",Atreseries Internacional
+http://200.115.120.1:8000/play/ca0101/index.m3u8
+
+#EXTINF:-1 tvg-id="AtreseriesInternacional.es" tvg-name="Atreseries Internacional" group-title="Series" tvg-language="spa" tvg-quality="1080i",Atreseries Internacional
+http://45.5.117.57:8999/play/a0gk/index.m3u8
+
 #EXTINF:-1 tvg-id="AuctionHunters.se" tvg-name="Auction Hunters" group-title="Series" tvg-language="eng;nor" tvg-quality="720p",Auction Hunters
 https://jmp2.uk/plu-62da7159ca8f220008032730.m3u8
 
@@ -677,9 +683,6 @@ https://jmp2.uk/plu-62f4f90e39183b000769f12b.m3u8
 #EXTINF:-1 tvg-id="FrequenceNovelas.fr" tvg-name="Frequence Novelas" group-title="Series" tvg-language="fra" tvg-quality="1080p",Frequence Novelas
 https://d20oth1416y9a1.cloudfront.net/playlist/amg00711-zylofast-frequencenovelas-rakutenus/playlist.m3u8
 
-#EXTINF:-1 tvg-id="GEMSeriesPlus.tr" tvg-name="GEM Series +" group-title="Series" tvg-language="fas" tvg-quality="480i",GEM Series +
-https://ca-rt.onetv.app/gemseriesplus/index-0.m3u8?token=onetv202
-
 #EXTINF:-1 tvg-id="GhostDimension.us" tvg-name="Ghost Dimension" group-title="Series" tvg-language="eng" tvg-quality="576i",Ghost Dimension
 https://jmp2.uk/plu-619e1bb3e9af5a0007f235ad.m3u8
 
@@ -712,9 +715,6 @@ https://jmp2.uk/plu-65cf8ace332fec00081e7ea2.m3u8
 
 #EXTINF:-1 tvg-id="Gunsmoke.us" tvg-name="Gunsmoke" group-title="Series" tvg-language="eng" tvg-quality="480i",Gunsmoke
 https://jmp2.uk/plu-60f75771dfc72a00071fd0e0.m3u8
-
-#EXTINF:-1 tvg-id="GZT.tr" tvg-name="GZT" group-title="Documentary;Series" tvg-language="eng;tur" tvg-quality="1080p",GZT
-https://gzttv-live.lg.mncdn.com/gzttv/gzttv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="HallmarkMystery.us" tvg-name="Hallmark Mystery" group-title="Movies;Series" tvg-language="eng" tvg-quality="720p",Hallmark Mystery
 http://41.205.93.154/HALLMARK/index.m3u8

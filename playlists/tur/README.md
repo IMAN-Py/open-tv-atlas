@@ -4,7 +4,7 @@
 
 Find free Turkish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**194 channels · 245 stream entries**
+**174 channels · 200 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 245 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u` |
-| HD | 214 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/hd.m3u` |
-| SD / unknown | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/sd.m3u` |
+| All channels | 200 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u` |
+| HD | 178 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/hd.m3u` |
+| SD / unknown | 22 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -26,23 +26,23 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 10 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/sports.m3u` |
-| Movies | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/movies.m3u` |
-| News | 21 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/news.m3u` |
-| Music | 14 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/music.m3u` |
+| Movies | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/movies.m3u` |
+| News | 21 | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/news.m3u` |
+| Music | 14 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/music.m3u` |
 | Kids | 9 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/kids.m3u` |
-| Documentary | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/documentary.m3u` |
-| Series | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/series.m3u` |
-| Entertainment | 10 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/entertainment.m3u` |
+| Documentary | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/documentary.m3u` |
+| Series | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/series.m3u` |
+| Entertainment | 10 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/entertainment.m3u` |
 | Animation | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/animation.m3u` |
 | Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/auto.m3u` |
-| Business | 2 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/business.m3u` |
+| Business | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/business.m3u` |
 | Culture | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/culture.m3u` |
-| Education | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/education.m3u` |
-| General | 55 | 66 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/general.m3u` |
+| Education | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/education.m3u` |
+| General | 47 | 49 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/general.m3u` |
 | Lifestyle | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/lifestyle.m3u` |
 | Outdoor | 3 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/outdoor.m3u` |
 | Relax | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/relax.m3u` |
-| Religious | 7 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/religious.m3u` |
+| Religious | 7 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/religious.m3u` |
 | Science | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/science.m3u` |
 | Travel | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/travel.m3u` |
 
@@ -62,29 +62,25 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Agro TV | AgroTV.tr | 1080p | 1 |
 | Aksu TV | AksuTV.tr | 720p | 1 |
 | Al-Zahra TV Turkic | AlZahraTVTurkic.tr | 720p | 1 |
-| Alanya Posta TV | AlanyaPostaTV.tr | 1080p | 1 |
-| Altas TV | AltasTV.tr | 1080p | 1 |
+| Altas TV | AltasTV.tr | 720p | 1 |
 | Anadolu Net TV | AnadoluNetTV.tr | 1080p | 1 |
 | Aras TV | ArasTV.tr | 576p | 1 |
-| AS TV | ASTV.tr | 720p, 900p | 2 |
+| AS TV | ASTV.tr | 900p | 1 |
 | ATV | ATV.tr | 1080p, 360p | 2 |
-| ATV Alanya | ATVAlanya.tr | 1080p, 720p | 2 |
-| ATV Avrupa | ATVAvrupa.tr | 576p | 1 |
+| ATV Alanya | ATVAlanya.tr | 1080p | 1 |
 | Automoto la chaine | Automotolachaine.fr | 720p | 1 |
 | BabyFirst | BabyFirst.us | 720p | 1 |
 | BabyTV | BabyTV.uk | 576i | 1 |
-| Benguturk TV | BenguturkTV.tr | 1080p, 720p | 2 |
-| Beyaz TV | BeyazTV.tr | 1080p, 720p | 2 |
+| Benguturk TV | BenguturkTV.tr | 720p | 1 |
+| Beyaz TV | BeyazTV.tr | 1080p | 1 |
 | Bi Kanal | BiKanal.tr | 1080p | 1 |
 | Bir TV | BirTV.tr | 720p | 1 |
-| Bloomberg HT | BloombergHT.tr | 576i, 720p | 3 |
+| Bloomberg HT | BloombergHT.tr | 720p | 2 |
 | Bric ve Satranc TV | BricveSatrancTV.tr | 480p | 1 |
 | BRT 1 | BRT1.cy | 1080p | 1 |
 | BRTV | BRTV.tr | 720p | 1 |
-| Bursa TV | BursaTV.tr | 720p | 1 |
 | Cartoon Network | CartoonNetwork.tr | 576i | 1 |
-| Cay TV | CayTV.tr | 1080i | 1 |
-| Cekmekoy TV | CekmekoyTV.tr | 1080p | 1 |
+| Cay TV | CayTV.tr | 720p | 1 |
 | Chasse &amp; Peche | ChassePeche.fr | 540p | 1 |
 | Ciftci TV | CiftciTV.tr | 720p | 1 |
 | Cine 1 | Cine1.tr | 1080p | 1 |
@@ -101,7 +97,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Edessa TV | EdessaTV.tr | 1080p | 1 |
 | Ekoturk | Ekoturk.tr | 720p | 1 |
 | ERTV | ERTV.tr | 1080p | 1 |
-| Erzurum Web TV | ErzurumWebTV.tr | 720p | 1 |
 | ES TV | ESTV.tr | 720p | 1 |
 | ETV Kayseri | ETVKayseri.tr | 720p | 1 |
 | ETV Manisa | ETVManisa.tr | 1080p | 1 |
@@ -113,17 +108,16 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Finans Turk TV | FinansTurkTV.tr | 720p | 1 |
 | Finest TV | FinestTV.de | 288p | 1 |
 | Flash Haber TV | FlashHaberTV.tr | 1080p | 1 |
-| Fortuna TV | FortunaTV.tr | 720p | 1 |
+| Fortuna TV | FortunaTV.tr | 1080p | 1 |
 | FX | FX.tr | 720p | 1 |
 | Guneydogu TV | GuneydoguTV.tr | 720p | 1 |
-| GZT | GZT.tr | 1080p | 1 |
 | Haber Global | HaberGlobal.tr | 720p | 1 |
 | Haber61 TV | Haber61TV.tr | 720p | 2 |
 | Haberturk TV | HaberturkTV.tr | 720p | 1 |
 | Halk TV | HalkTV.tr | 1080p | 1 |
 | HTSpor TV | HTSporTV.tr | 1080p | 1 |
-| Hunat TV | HunatTV.tr | 480p, 720p | 2 |
-| Icel TV | IcelTV.tr | 720p | 1 |
+| Hunat TV | HunatTV.tr | 720p | 1 |
+| Icel TV | IcelTV.tr | 1080p | 1 |
 | Ilke TV | IlkeTV.tr | 1080p | 1 |
 | Imam Hussein TV 5 | ImamHusseinTV5.iq | 720p | 1 |
 | Investigation Discovery Europe | InvestigationDiscoveryEurope.us | 720p | 1 |
@@ -131,27 +125,23 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Kanal 15 | Kanal15.tr | 720p | 1 |
 | Kanal 23 | Kanal23.tr | 1080p, 720p | 2 |
 | Kanal 26 | Kanal26.tr | 720p | 1 |
-| Kanal 3 | Kanal3.tr | 1080p, 720p | 4 |
 | Kanal 32 | Kanal32.tr | 720p | 1 |
-| Kanal 33 | Kanal33.tr | 720p | 1 |
-| Kanal 34 | Kanal34.tr | 720p | 1 |
 | Kanal 58 | Kanal58.tr | 720p | 1 |
-| Kanal 7 | Kanal7.tr | 1080p, 720p | 2 |
+| Kanal 7 | Kanal7.tr | 1080p | 1 |
 | Kanal 7 Avrupa | Kanal7Avrupa.tr | 720p | 1 |
 | Kanal D | KanalD.tr | 1080p | 1 |
-| Kanal D Drama | KanalDDrama.tr | 1080p | 5 |
+| Kanal D Drama | KanalDDrama.tr | 1080p | 3 |
 | Kanal Firat | KanalFirat.tr | 720p | 1 |
-| Kanal Hayat | KanalHayat.tr | 1080p | 1 |
 | Kanal V | KanalV.tr | 720p | 1 |
 | Kay TV | KayTV.tr | 576p | 1 |
 | Kayi TV | KayiTV.tr | 1080p | 1 |
-| Kent Turk | KentTurk.tr | 1080p, 720p | 2 |
+| Kent Turk | KentTurk.tr | 1080p | 1 |
 | Kocaeli TV | KocaeliTV.tr | 1080p | 1 |
 | Konya Olay TV | KonyaOlayTV.tr | 720p | 1 |
 | Kral Pop TV | KralPopTV.tr | 720p | 1 |
 | KRT | KRT.tr | 1080p | 1 |
 | Kurdistan TV | KurdistanTV.iq | 720p | 1 |
-| Lalegul TV | LalegulTV.tr | 1080p, 720p | 3 |
+| Lalegul TV | LalegulTV.tr | 1080p | 1 |
 | Life TV | LifeTV.tr | 720p | 1 |
 | Line TV | LineTV.tr | 720p | 1 |
 | Love Nature | LoveNature.ca | 1080p, 720p | 6 |
@@ -163,19 +153,17 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Mercan TV | MercanTV.tr | 576p | 1 |
 | Minika Cocuk | MinikaCocuk.tr | 576p, 720p | 2 |
 | Minika Go | MinikaGo.tr | 576p, 720p | 2 |
-| MovieSmart Turk | MovieSmartTurk.tr | 576p | 1 |
-| MTurk TV | MTurkTV.tr | 1080p | 1 |
+| MTurk TV | MTurkTV.tr | 720p | 1 |
 | MyZen TV | MyZenTV.fr | 1080p, 720p | 2 |
-| National Geographic Wild | NationalGeographicWild.tr | 1080p | 1 |
-| NOW | NOW.tr | 720p | 2 |
+| NOW | NOW.tr | 720p | 3 |
 | NTV | NTV.tr | 1080p | 1 |
 | Number 1 Ask | Number1Ask.tr | 720p | 1 |
 | Number 1 Damar | Number1Damar.tr | 720p | 1 |
 | Number 1 Dance | Number1Dance.tr | 720p | 1 |
-| Number 1 TV | Number1TV.tr | 720p | 2 |
+| Number 1 TV | Number1TV.tr | 720p | 1 |
 | OBB TV | OBBTV.tr | 480p | 1 |
 | OlayTurk TV | OlayTurkTV.tr | 720p | 1 |
-| On4 TV | On4TV.tr | 1080p | 2 |
+| On4 TV | On4TV.tr | 1080p | 1 |
 | OSN Yahala | OSNYahala.ae | 1080p | 1 |
 | OSN Yahala Bil Arabi | OSNYahalaBilArabi.ae | 1080p | 1 |
 | Pati TV | PatiTV.tr | 1080p | 1 |
@@ -186,7 +174,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | PowerTurk Akustik | PowerTurkAkustik.tr | 1080p | 1 |
 | PowerTurk Slow | PowerTurkSlow.tr | 1080p | 1 |
 | PowerTurk Taptaze | PowerTurkTaptaze.tr | 1080p | 1 |
-| PowerTurk TV | PowerTurkTV.tr | 1080p, 576i, 720p | 4 |
+| PowerTurk TV | PowerTurkTV.tr | 1080p, 720p | 2 |
 | RTG TV | RTGTV.ru | 576p, 720p | 2 |
 | Saban TV | SabanTV.tr | 720p | 1 |
 | Sat 7 Turk | Sat7Turk.cy | 1080p, 720p | 3 |
@@ -199,12 +187,11 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Spacetoon Turkey | SpacetoonTurkey.tr | 720p | 1 |
 | Star TV | StarTV.tr | 720p | 1 |
 | Stingray Naturescape | StingrayNaturescape.ca | 1080p, 720p | 2 |
-| Sun RTV | SunRTV.tr | 720p | 2 |
+| Sun RTV | SunRTV.tr | 720p | 1 |
 | TBMM TV | TBMMTV.tr | 720p | 1 |
 | Tele 1 | Tele1.tr | 1080p | 1 |
 | Tempo TV | TempoTV.tr | 720p | 1 |
-| TGRT Belgesel | TGRTBelgesel.tr | 576p | 1 |
-| TGRT Haber | TGRTHaber.tr | 360p, 720p | 2 |
+| TGRT Haber | TGRTHaber.tr | 720p | 1 |
 | Tivi 6 | Tivi6.tr | 720p | 1 |
 | Tivibu Spor | TivibuSpor.tr | 1080p | 1 |
 | TJK TV | TJKTV.tr | 1080p | 1 |
@@ -213,36 +200,29 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Trabzon Buyuksehir Belediyesi TV | TrabzonBuyuksehirBelediyesiTV.tr | 1080p | 1 |
 | TRT 1 | TRT1.tr | 1440p | 1 |
 | TRT 2 | TRT2.tr | 1440p | 1 |
-| TRT 3 | TRT3.tr | 1080p, 720p | 2 |
 | TRT Arabi | TRTArabi.tr | 1080p | 1 |
 | TRT Avaz | TRTAvaz.tr | 720p | 1 |
 | TRT Belgesel | TRTBelgesel.tr | 720p | 1 |
 | TRT Cocuk | TRTCocuk.tr | 1440p | 1 |
 | TRT Diyanet Cocuk | TRTDiyanetCocuk.tr | 720p | 1 |
 | TRT EBA | TRTEBA.tr | 720p | 1 |
-| TRT EBA Ilkokul | TRTEBAIlkokul.tr | 720p | 1 |
-| TRT EBA Lise | TRTEBALise.tr | 720p | 1 |
 | TRT Genc | TRTGenc.tr | 1440p | 1 |
 | TRT Haber | TRTHaber.tr | 720p | 1 |
 | TRT Muzik | TRTMuzik.tr | 720p | 1 |
-| TRT Spor | TRTSpor.tr | 720p | 1 |
+| TRT Spor | TRTSpor.tr | 1440p | 1 |
 | TRT Spor Yildiz | TRTSporYildiz.tr | 1440p | 1 |
 | TRT Turk | TRTTurk.tr | 540p, 720p | 2 |
-| TurkHaber TV | TurkHaberTV.tr | 720p | 1 |
-| Turksat Tanitim | TurksatTanitim.tr | 1080p | 1 |
+| TurkHaber TV | TurkHaberTV.tr | 1080p | 1 |
 | TV 1 | TV1.tr | 720p | 1 |
 | TV 264 | TV264.tr | 1080p | 1 |
 | TV 4 | TV4.tr | 1080p | 1 |
-| TV 41 | TV41.tr | 720p | 3 |
-| TV 42 | TV42.tr | 1080p, 576i | 2 |
+| TV 41 | TV41.tr | 720p | 1 |
+| TV 42 | TV42.tr | 1080p | 1 |
 | TV 52 | TV52.tr | 720p | 1 |
 | TV Den | TVDen.tr | 576p | 1 |
-| TV8 | TV8.tr | 1080p | 2 |
-| TVNET | TVNET.tr | 1080p | 1 |
-| Ulke TV | UlkeTV.tr | 576i | 1 |
+| TV8 | TV8.tr | 1080p | 1 |
 | Urfa Natik TV | UrfaNatikTV.tr | 720p | 1 |
 | Van 65 TV | Van65TV.tr | 720p | 1 |
 | Vav TV | VavTV.tr | 1080p | 1 |
-| Viasat History | ViasatHistory.tr | 720p | 1 |
 | West Azerbaijan TV | WestAzerbaijanTV.ir | 576p | 1 |
 | YOL TV | YOLTV.de | 720p | 1 |

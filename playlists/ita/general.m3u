@@ -50,6 +50,9 @@ http://wms.shared.streamshow.it/canale7/mp4:canale7/playlist.m3u8
 #EXTINF:-1 tvg-id="CanaleDieci.it" tvg-name="Canale Dieci" group-title="General" tvg-language="ita" tvg-quality="540p",Canale Dieci
 http://37.187.142.147:1935/ch10live/high.stream/playlist.m3u8
 
+#EXTINF:-1 tvg-id="CanaleItalia.it" tvg-name="Canale Italia" group-title="General" tvg-language="ita" tvg-quality="720p",Canale Italia
+https://liveac915ha.streamcloud.it/channel11/playlist.m3u8
+
 #EXTINF:-1 tvg-id="CusanoItaliaTV.it" tvg-name="Cusano Italia TV" group-title="General" tvg-language="ita" tvg-quality="720p",Cusano Italia TV
 https://router.xdevel.com/video0s975363-69/stream/playlist.m3u8
 
@@ -196,6 +199,9 @@ https://live.mariatvcdn.com/dialogos/171e41deedf405f10c7dd6311387fb43.sdp/playli
 #EXTINF:-1 tvg-id="RadioNorbaTV.it" tvg-name="Radio Norba TV" group-title="General" tvg-language="ita" tvg-quality="1080p",Radio Norba TV
 https://stream12.xdevel.com/video0s975885-2349/stream/playlist_dvr.m3u8
 
+#EXTINF:-1 tvg-id="ReiTV.it" tvg-name="Rei TV" group-title="General" tvg-language="ita" tvg-quality="1080p",Rei TV
+https://64b16f23efbee.streamlock.net/reitv/reitv/playlist.m3u8
+
 #EXTINF:-1 tvg-id="Rete8.it" tvg-name="Rete 8" group-title="General" tvg-language="ita" tvg-quality="1080p",Rete 8
 https://64b16f23efbee.streamlock.net/rete8/rete8/playlist.m3u8
 
@@ -273,4 +279,7 @@ https://eu1.servers10.com:8081/8032/index.m3u8
 
 #EXTINF:-1 tvg-id="Value24TV.it" tvg-name="Value 24 TV" group-title="General" tvg-language="ita" tvg-quality="1080p",Value 24 TV
 https://5f22d76e220e1.streamlock.net/canale1/canale1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="VideoMediterraneo.it" tvg-name="Video Mediterraneo" group-title="General" tvg-language="ita" tvg-quality="1080p",Video Mediterraneo
+https://vdnwndmsc1-bfbe5f347ac4424faf719dda285bc39e.msvdn.net/live/S54897858/4gWO7tTzpK3N/playlist.m3u8
 

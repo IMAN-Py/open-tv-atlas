@@ -32,6 +32,9 @@ https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8
 #EXTINF:-1 tvg-id="Canal38.br" tvg-name="Canal 38" group-title="News" tvg-language="por" tvg-quality="720p",Canal 38
 https://cdn.jmvstream.com/w/LVW-8503/LVW8503_d0V5oduFlK/playlist.m3u8
 
+#EXTINF:-1 tvg-id="CNNBrasil.br" tvg-name="CNN Brasil" group-title="News" tvg-language="por" tvg-quality="720p",CNN Brasil
+https://cdn-6.nxplay.com.br/CNN_BRASIL/index.m3u8
+
 #EXTINF:-1 tvg-id="CNNBrasil.br" tvg-name="CNN Brasil" group-title="News" tvg-language="por" tvg-quality="1080p",CNN Brasil
 https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8
 
@@ -85,6 +88,9 @@ http://45.177.114.115/RECORD_NEWS/index.m3u8
 
 #EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News" group-title="News" tvg-language="por" tvg-quality="720p",Record News
 https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8
+
+#EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News" group-title="News" tvg-language="por" tvg-quality="720p",Record News
+https://streaming.sattvgo.com.br/RECORD_NEWS_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RTPNoticias.pt" tvg-name="RTP Noticias" group-title="News" tvg-language="por" tvg-quality="720p",RTP Noticias
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0

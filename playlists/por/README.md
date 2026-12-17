@@ -4,7 +4,7 @@
 
 Find free Portuguese live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**486 channels · 675 stream entries**
+**490 channels · 686 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 675 | `https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u` |
-| HD | 537 | `https://iman-py.github.io/open-tv-atlas/playlists/por/hd.m3u` |
-| SD / unknown | 138 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sd.m3u` |
+| All channels | 686 | `https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u` |
+| HD | 547 | `https://iman-py.github.io/open-tv-atlas/playlists/por/hd.m3u` |
+| SD / unknown | 139 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -27,13 +27,13 @@ Each list combines this language with a source category. Counts are stream entri
 | --- | ---: | ---: | --- |
 | Sports | 22 | 33 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sports.m3u` |
 | Movies | 44 | 49 | `https://iman-py.github.io/open-tv-atlas/playlists/por/movies.m3u` |
-| News | 32 | 50 | `https://iman-py.github.io/open-tv-atlas/playlists/por/news.m3u` |
+| News | 32 | 52 | `https://iman-py.github.io/open-tv-atlas/playlists/por/news.m3u` |
 | Music | 18 | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/por/music.m3u` |
-| Kids | 34 | 59 | `https://iman-py.github.io/open-tv-atlas/playlists/por/kids.m3u` |
-| Documentary | 15 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/por/documentary.m3u` |
+| Kids | 35 | 60 | `https://iman-py.github.io/open-tv-atlas/playlists/por/kids.m3u` |
+| Documentary | 15 | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/por/documentary.m3u` |
 | Series | 29 | 30 | `https://iman-py.github.io/open-tv-atlas/playlists/por/series.m3u` |
 | Entertainment | 42 | 49 | `https://iman-py.github.io/open-tv-atlas/playlists/por/entertainment.m3u` |
-| Animation | 19 | 41 | `https://iman-py.github.io/open-tv-atlas/playlists/por/animation.m3u` |
+| Animation | 20 | 42 | `https://iman-py.github.io/open-tv-atlas/playlists/por/animation.m3u` |
 | Auto | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/por/auto.m3u` |
 | Business | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/por/business.m3u` |
 | Classic | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/por/classic.m3u` |
@@ -42,7 +42,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 8 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/por/culture.m3u` |
 | Education | 23 | 30 | `https://iman-py.github.io/open-tv-atlas/playlists/por/education.m3u` |
 | Family | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/por/family.m3u` |
-| General | 97 | 123 | `https://iman-py.github.io/open-tv-atlas/playlists/por/general.m3u` |
+| General | 99 | 125 | `https://iman-py.github.io/open-tv-atlas/playlists/por/general.m3u` |
 | Legislative | 9 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/por/legislative.m3u` |
 | Lifestyle | 8 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/por/lifestyle.m3u` |
 | Outdoor | 7 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/por/outdoor.m3u` |
@@ -84,6 +84,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | AXN White | AXNWhite.us | 480p, 576i, 576p | 3 |
 | BabyFirst | BabyFirst.us | 720p | 1 |
 | Band | Band.br | 576p, 720p | 3 |
+| Band RS | BandRS.br | 720p | 1 |
 | Band Sports | BandSports.br | 1080p, 720p | 4 |
 | BandNews | BandNews.br | 1080p, 720p | 5 |
 | Bem Mais TV | BemMaisTV.br | 1080p | 1 |
@@ -125,7 +126,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Cinemax | Cinemax.br | 720p | 1 |
 | Cinturao Verde | CinturaoVerde.br | 576i | 1 |
 | Classique TV | ClassiqueTV.br | 360p | 1 |
-| CNN Brasil | CNNBrasil.br | 1080p | 1 |
+| CNN Brasil | CNNBrasil.br | 1080p, 720p | 2 |
 | CNN Portugal | CNNPortugal.pt | 720p | 1 |
 | COM Brasil | COMBrasil.br | 1080p, 720p | 2 |
 | Combate | Combate.br | 480i, 720p | 2 |
@@ -151,6 +152,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Discovery World | DiscoveryWorld.us | 720p | 2 |
 | Disney Channel | DisneyChannel.pt | 1080p, 576i | 2 |
 | Disney Channel Latin America | DisneyChannelLatinAmerica.ar | 1080p, 720p | 10 |
+| DreamWorks Channel Latin America | DreamWorksChannelLatinAmerica.us | 720p | 1 |
 | DumDum | DumDum.br | 720p | 1 |
 | EbS | EbS.be | 1080p | 1 |
 | EbS+ | EbSPlus.be | 1080p | 1 |
@@ -192,8 +194,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | HBO Signature | HBOSignature.br | 720p | 1 |
 | HBO+ | HBOPlus.br | 720p | 1 |
 | HGTV Latin America | HGTVLatinAmerica.us | 720p | 1 |
-| History | History.br | 720p | 3 |
-| History 2 Latin America | History2LatinAmerica.us | 720p | 1 |
+| History | History.br | 720p | 4 |
+| History 2 Latin America | History2LatinAmerica.us | 720p | 2 |
 | iCarly | iCarly.us | 720p | 1 |
 | IMPD TV Worldwide | IMPDTVWorldwide.br | 1080p | 1 |
 | Investigation Discovery | InvestigationDiscovery.br | 720p | 1 |
@@ -320,8 +322,9 @@ Availability is not verified. Use your browser’s Find command to search this t
 | RBATV | RBATV.br | 720p | 1 |
 | RCTV Brasil | RCTVBrasil.br | 576i | 1 |
 | Record | Record.br | 480i, 576p, 720p | 4 |
-| Record News | RecordNews.br | 480i, 720p | 7 |
+| Record News | RecordNews.br | 480i, 720p | 8 |
 | RecordTV Interior SP | RecordTVInteriorSP.br | 480i | 1 |
+| RecordTV Sao Paulo | RecordTVSaoPaulo.br | 720p | 1 |
 | Red Bull TV | RedBullTV.at | 1080p, 720p | 2 |
 | Rede Brasil | RedeBrasil.br | 1080p, 720p | 2 |
 | Rede CNT Rio de Janeiro | RedeCNTRiodeJaneiro.br | 720p | 3 |
@@ -415,6 +418,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TNT Series Latin America | TNTSeriesLatinAmerica.us | 720p | 1 |
 | Tokusato | Tokusato.us | 480i | 2 |
 | Tooncast | Tooncast.us | 1080p, 480p, 720p | 6 |
+| Tooncast Brasil | TooncastBrasil.br | 480p | 1 |
 | Trace Brazuca | TraceBrazuca.fr | 1080p, 1090p | 4 |
 | Trace Toca | TraceToca.fr | 1080p | 1 |
 | Trace Urban | TraceUrban.fr | 1080p, 720p | 10 |
@@ -432,14 +436,14 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TV Assembleia Piaui | TVAssembleiaPiaui.br | 480i | 1 |
 | TV Bahia | TVBahia.br | 1080i | 1 |
 | TV Birigui | TVBirigui.br | 320p, 640p | 3 |
-| TV Brasil | TVBrasil.br | 720p | 5 |
+| TV Brasil | TVBrasil.br | 720p | 6 |
 | TV Brasil Oeste | TVBrasilOeste.br | 720p | 1 |
 | TV BRICS Portuguese | TVBRICSPortuguese.br | 1080p | 1 |
 | TV Brusque | TVBrusque.br | 720p | 1 |
 | TV Camara | TVCamara.br | 1080p, 720p | 3 |
 | TV Camara 2 | TVCamara2.br | 1080p | 1 |
 | TV Camara Salvador | TVCamaraSalvador.br | 288p | 1 |
-| TV Cancao Nova | TVCancaoNova.br | 720p | 2 |
+| TV Cancao Nova | TVCancaoNova.br | 720p | 3 |
 | TV Caravelas | TVCaravelas.br | 1080p | 1 |
 | TV Cidade | TVCidade.cv | 576i | 1 |
 | TV Cidade de Petropolis | TVCidadedePetropolis.br | 1080p | 1 |
@@ -463,7 +467,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TV Gazeta | TVGazeta.br | 720p | 2 |
 | TV Gideoes | TVGideoes.br | 1080p | 1 |
 | TV Globo Brasilia | TVGloboBrasilia.br | 1080p | 1 |
-| TV Globo Sao Paulo | TVGloboSaoPaulo.br | 720p | 3 |
+| TV Globo Sao Paulo | TVGloboSaoPaulo.br | 720p | 4 |
 | TV GRANDE NATAL HDTV BRASIL | TVGRANDENATALHDTVBRASIL.br | 1080p | 1 |
 | TV Grao Para | TVGraoPara.br | 720p | 1 |
 | TV Guara | TVGuara.br | 720p | 1 |

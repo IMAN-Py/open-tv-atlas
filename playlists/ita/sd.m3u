@@ -70,6 +70,9 @@ https://59d7d6f47d7fc.streamlock.net/pierstyle/pierstyle/playlist.m3u8
 #EXTINF:-1 tvg-id="DonnaTV.it" tvg-name="Donna TV" group-title="Series" tvg-language="ita" tvg-quality="480p",Donna TV
 https://streaming.softwarecreation.it/DonnaTv/DonnaTv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="EQUtv.it" tvg-name="EQUtv" group-title="Sports" tvg-language="ita" tvg-quality="576p",EQUtv
+https://livestream-epiqa.akamaized.net/hls/live/2039453/EQUTV/master.m3u8
+
 #EXTINF:-1 tvg-id="EspansioneTV.it" tvg-name="Espansione TV" group-title="General" tvg-language="ita" tvg-quality="576p",Espansione TV
 https://b53136fc0d724da78cac7754d601393d.msvdn.net/live/S13070333/lgUidxJCmpO3/playlist.m3u8
 
@@ -203,6 +206,9 @@ http://wms.shared.streamshow.it/visualradio/mp4:visualradio/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RadioIglesiasSardegna.it" tvg-name="Radio Iglesias Sardegna" group-title="Uncategorized" tvg-language="ita" tvg-quality="576p",Radio Iglesias Sardegna
 https://59d7d6f47d7fc.streamlock.net/visualradio/visualradio/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RadioItaliaTV.it" tvg-name="Radio Italia TV" group-title="Music" tvg-language="ita" tvg-quality="576p",Radio Italia TV
+https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/master.m3u8
 
 #EXTINF:-1 tvg-id="RadioMonteCarloTV.it" tvg-name="Radio Monte Carlo TV" group-title="Uncategorized" tvg-language="ita" tvg-quality="576i",Radio Monte Carlo TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36

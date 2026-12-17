@@ -438,9 +438,6 @@ http://49.156.33.114:5080/live/streams/elearning.playlist.m3u8
 #EXTINF:-1 tvg-id="OUN.kr" tvg-name="OUN" group-title="Education" tvg-language="kor" tvg-quality="1080p",OUN
 https://live.knou.ac.kr/knou1/live1/playlist.m3u8
 
-#EXTINF:-1 tvg-id="PaighanTV.pk" tvg-name="Paighan TV" group-title="Education;Religious" tvg-language="urd" tvg-quality="1080p",Paighan TV
-http://116.90.120.151:8000/play/a00h/index.m3u8
-
 #EXTINF:-1 tvg-id="PaighanTV.pk" tvg-name="Paighan TV" group-title="Education;Religious" tvg-language="urd" tvg-quality="576i",Paighan TV
 https://cdn4.mjunoon.tv:8087/streamtest/107M/chunks.m3u8
 
@@ -596,12 +593,6 @@ https://restreamer.indonusa.id:8443/d5f4ad43-1b5a-4b0f-8bef-5b37224ed221.m3u8
 
 #EXTINF:-1 tvg-id="TRTEBA.tr" tvg-name="TRT EBA" group-title="Education" tvg-language="tur" tvg-quality="720p",TRT EBA
 https://tv-e-okul01.medya.trt.com.tr/master.m3u8
-
-#EXTINF:-1 tvg-id="TRTEBAIlkokul.tr" tvg-name="TRT EBA Ilkokul" group-title="Education" tvg-language="tur" tvg-quality="720p",TRT EBA Ilkokul
-https://tv-e-okul00.medya.trt.com.tr/master.m3u8
-
-#EXTINF:-1 tvg-id="TRTEBALise.tr" tvg-name="TRT EBA Lise" group-title="Education" tvg-language="tur" tvg-quality="720p",TRT EBA Lise
-https://tv-e-okul02.medya.trt.com.tr/master.m3u8
 
 #EXTINF:-1 tvg-id="TUTV.us" tvg-name="TUTV" group-title="Education" tvg-language="eng" tvg-quality="1080p",TUTV
 https://livestream.telvue.com/templeuni1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8

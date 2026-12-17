@@ -44,6 +44,9 @@ http://23.237.104.106:8080/USA_AMERICAN_HEROES/index.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanet.br" tvg-name="Animal Planet" group-title="Documentary" tvg-language="por" tvg-quality="720p",Animal Planet
 https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8
 
+#EXTINF:-1 tvg-id="AnimalPlanet.uk" tvg-name="Animal Planet" group-title="Documentary" tvg-language="eng" tvg-quality="720p",Animal Planet
+http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
+
 #EXTINF:-1 tvg-id="AnimalPlanet.us" tvg-name="Animal Planet" group-title="Documentary" tvg-language="eng" tvg-quality="720p",Animal Planet
 http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
 
@@ -392,14 +395,8 @@ https://jmp2.uk/plu-64ec5cf50f73a800081310a5.m3u8
 #EXTINF:-1 tvg-id="Francophonie24.fr" tvg-name="Francophonie24" group-title="Documentary" tvg-language="fra" tvg-quality="1080p",Francophonie24
 https://5421175365ea3.streamlock.net/live/smil:switch.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="GEMNature.tr" tvg-name="GEM Nature" group-title="Documentary" tvg-language="fas" tvg-quality="480i",GEM Nature
-https://ca-rt.onetv.app/gemnature/index-0.m3u8?token=onetv202
-
 #EXTINF:-1 tvg-id="Getfactual.us" tvg-name="Get.factual" group-title="Documentary" tvg-language="eng" tvg-quality="720p",Get.factual
 https://d1nhni5l2n8hjt.cloudfront.net/gf.m3u8
-
-#EXTINF:-1 tvg-id="GZT.tr" tvg-name="GZT" group-title="Documentary;Series" tvg-language="eng;tur" tvg-quality="1080p",GZT
-https://gzttv-live.lg.mncdn.com/gzttv/gzttv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="H2.bg" tvg-name="H2" group-title="Documentary" tvg-language="bul;eng" tvg-quality="576i",H2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
@@ -420,6 +417,9 @@ http://170.83.16.50/HISTORY/index.m3u8
 
 #EXTINF:-1 tvg-id="History.br" tvg-name="History" group-title="Documentary" tvg-language="por" tvg-quality="720p",History
 http://45.177.114.114/HISTORY/index.m3u8
+
+#EXTINF:-1 tvg-id="History.br" tvg-name="History" group-title="Documentary" tvg-language="por" tvg-quality="720p",History
+https://cdn-6.nxplay.com.br/HISTORY/index.m3u8
 
 #EXTINF:-1 tvg-id="History.br" tvg-name="History" group-title="Documentary" tvg-language="por" tvg-quality="720p",History
 https://streaming.sattvgo.com.br/HISTORY_HD/playlist.m3u8
@@ -455,6 +455,9 @@ http://190.93.224.42/HISTORY-2/index.m3u8
 
 #EXTINF:-1 tvg-id="History2LatinAmerica.us" tvg-name="History 2 Latin America" group-title="Documentary" tvg-language="por" tvg-quality="720p",History 2 Latin America
 http://45.177.114.114/HISTORY_2/index.m3u8
+
+#EXTINF:-1 tvg-id="History2LatinAmerica.us" tvg-name="History 2 Latin America" group-title="Documentary" tvg-language="por" tvg-quality="720p",History 2 Latin America
+https://cdn-6.nxplay.com.br/HISTORY_2/index.m3u8
 
 #EXTINF:-1 tvg-id="History2LatinAmerica.us" tvg-name="History 2 Latin America" group-title="Documentary" tvg-language="spa" tvg-quality="1080p",History 2 Latin America
 https://cdnbarinas.tvzamora.com/history2/index.m3u8
@@ -751,9 +754,6 @@ http://178.76.68.60:7442/50/mpegts
 
 #EXTINF:-1 tvg-id="NationalGeographicWild.ru" tvg-name="National Geographic Wild" group-title="Documentary" tvg-language="rus" tvg-quality="576p",National Geographic Wild
 https://fs.uplink.kz/nat_geo_wild/mono.m3u8?token=onlinetv
-
-#EXTINF:-1 tvg-id="NationalGeographicWild.tr" tvg-name="National Geographic Wild" group-title="Documentary" tvg-language="tur" tvg-quality="1080p",National Geographic Wild
-https://saran-live.ercdn.net/natgeowild/index.m3u8
 
 #EXTINF:-1 tvg-id="NationalGeographicWild.ua" tvg-name="National Geographic Wild" group-title="Documentary" tvg-language="ukr" tvg-quality="720p",National Geographic Wild
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
@@ -1092,10 +1092,6 @@ http://88.212.15.50/live/test_viasat_history_atk_tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ViasatHistory.hu" tvg-name="Viasat History" group-title="Documentary" tvg-language="hun" tvg-quality="576i",Viasat History
 http://193.33.39.108:9007/play/a00p
-
-#EXTINF:-1 tvg-id="ViasatHistory.tr" tvg-name="Viasat History" group-title="Documentary" tvg-language="tur" tvg-quality="720p",Viasat History
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-https://nord.ayakkabiparti.lol/viasathistory/index.m3u8
 
 #EXTINF:-1 tvg-id="ViasatNature.bg" tvg-name="Viasat Nature" group-title="Documentary" tvg-language="bul" tvg-quality="1080p",Viasat Nature
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36

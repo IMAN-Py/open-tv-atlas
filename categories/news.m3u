@@ -534,6 +534,9 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=5617
 https://cdn-globecast.akamaized.net/live/eds/al_ekhbariya/hls_roku/index.m3u8
 
 #EXTINF:-1 tvg-id="AlEkhbariya.sa" tvg-name="Al Ekhbariya" group-title="News" tvg-language="ara" tvg-quality="1080p",Al Ekhbariya
+https://m3u8-byte.alwaysdata.net/live/4.m3u8
+
+#EXTINF:-1 tvg-id="AlEkhbariya.sa" tvg-name="Al Ekhbariya" group-title="News" tvg-language="ara" tvg-quality="1080p",Al Ekhbariya
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8
 
 #EXTINF:-1 tvg-id="AlGhadTV.eg" tvg-name="Al Ghad TV" group-title="News" tvg-language="ara" tvg-quality="1080p",Al Ghad TV
@@ -878,9 +881,6 @@ https://cdn07lhr.tamashaweb.com:8087/jazzauth/vsat-arynews-abr/live/vsat-arynews
 #EXTINF:-1 tvg-id="ASTV.tr" tvg-name="AS TV" group-title="News" tvg-language="tur" tvg-quality="900p",AS TV
 https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ASTV.tr" tvg-name="AS TV" group-title="News" tvg-language="tur" tvg-quality="720p",AS TV
-https://waw2.artiyerelmedya.net/astv/bant1/playlist.m3u8
-
 #EXTINF:-1 tvg-id="AsharqNews.sa" tvg-name="Asharq News" group-title="Business;News" tvg-language="ara" tvg-quality="1080p",Asharq News
 https://live-news.asharq.com/asharq.m3u8
 
@@ -976,7 +976,7 @@ https://awaazindia.livebox.co.in/AwaazIndaTVhls/Live.m3u8
 #EXTINF:-1 tvg-id="AznewsTV.se" tvg-name="Aznews TV" group-title="News" tvg-language="aze" tvg-quality="720p",Aznews TV
 https://edge1.socialsmart.tv/aznews/smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="B1.ro" tvg-name="B1" group-title="News" tvg-language="ron" tvg-quality="576i",B1
+#EXTINF:-1 tvg-id="B1.ro" tvg-name="B1" group-title="News" tvg-language="ron" tvg-quality="1080i",B1
 https://hls02ns.antenaplay.ro/hls/b1-tv-hd/index.m3u8
 
 #EXTINF:-1 tvg-id="BakuTV.az" tvg-name="Baku.TV" group-title="News" tvg-language="aze" tvg-quality="576i",Baku.TV
@@ -1844,6 +1844,9 @@ https://turnerlive.warnermediacdn.com/hls/live/2023181/toonwest/noslate/VIDEO_1_
 
 #EXTINF:-1 tvg-id="CNN.us" tvg-name="CNN" group-title="News" tvg-language="eng" tvg-quality="720p",CNN
 https://tvsen6.aynaott.com/cnn/index.m3u8
+
+#EXTINF:-1 tvg-id="CNNBrasil.br" tvg-name="CNN Brasil" group-title="News" tvg-language="por" tvg-quality="720p",CNN Brasil
+https://cdn-6.nxplay.com.br/CNN_BRASIL/index.m3u8
 
 #EXTINF:-1 tvg-id="CNNBrasil.br" tvg-name="CNN Brasil" group-title="News" tvg-language="por" tvg-quality="1080p",CNN Brasil
 https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8
@@ -2780,7 +2783,7 @@ https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/030a117c40d84ca99ac8927d3e2a1eec/in
 https://fta.ektv.in/live/427/master.m3u8
 
 #EXTINF:-1 tvg-id="GuneydoguTV.tr" tvg-name="Guneydogu TV" group-title="News" tvg-language="tur" tvg-quality="720p",Guneydogu TV
-https://edge1.socialsmart.tv/gtv/bant1/playlist.m3u8
+https://edge.taksimbilisim.com/gtv/bant1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="HaberGlobal.tr" tvg-name="Haber Global" group-title="News" tvg-language="tur" tvg-quality="720p",Haber Global
 https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
@@ -3525,6 +3528,9 @@ https://goliveafrica.media:9998/live/62580e144eb43/index.m3u8
 
 #EXTINF:-1 tvg-id="LRTRadijas.lt" tvg-name="LRT Radijas" group-title="News" tvg-language="lit" tvg-quality="1080p",LRT Radijas
 https://stream-live.lrt.lt/radijas/master.m3u8
+
+#EXTINF:-1 tvg-id="LuaLuaTV.uk" tvg-name="LuaLua TV" group-title="News" tvg-language="ara" tvg-quality="1080p",LuaLua TV
+http://edge01.cdn.omxx.net/live/ar/bh/xx/lualua/index.m3u8
 
 #EXTINF:-1 tvg-id="MNaduTV.in" tvg-name="M Nadu TV" group-title="News" tvg-language="tam" tvg-quality="576p",M Nadu TV
 https://cloudcdnplayer.mslivestream.net/mslivecdn/mnadu/index.m3u8
@@ -5129,6 +5135,9 @@ https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8
 #EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News" group-title="News" tvg-language="por" tvg-quality="480i",Record News
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=2116
 
+#EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News" group-title="News" tvg-language="por" tvg-quality="720p",Record News
+https://streaming.sattvgo.com.br/RECORD_NEWS_HD/playlist.m3u8
+
 #EXTINF:-1 tvg-id="RedTVLebanon.lb" tvg-name="Red TV Lebanon" group-title="News" tvg-language="ara" tvg-quality="1080p",Red TV Lebanon
 https://live.kwikmotion.com/redtvlive/redtv.smil/playlist.m3u8
 
@@ -5953,6 +5962,9 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=6017
 #EXTINF:-1 tvg-id="SyriaTV.sy" tvg-name="Syria TV" group-title="News" tvg-language="ara" tvg-quality="1080p",Syria TV
 https://svs.itworkscdn.net/syriatvlive/syriatv.smil/playlist_dvr.m3u8
 
+#EXTINF:-1 tvg-id="SyrianNewsChannel.sy" tvg-name="Syrian News Channel" group-title="News" tvg-language="ara" tvg-quality="1080p",Syrian News Channel
+http://edge01.cdn.omxx.net/live/ar/sy/xx/syria_news/index.m3u8
+
 #EXTINF:-1 tvg-id="TNews.in" tvg-name="T News" group-title="News" tvg-language="tel" tvg-quality="720p",T News
 https://cdn.pishow.tv/ott/live/385/master.m3u8
 
@@ -6043,9 +6055,6 @@ https://live2-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(kf)/
 
 #EXTINF:-1 tvg-id="TGCom24.it" tvg-name="TGCom24" group-title="News" tvg-language="ita" tvg-quality="720p",TGCom24
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/tgcom24/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TGRTHaber.tr" tvg-name="TGRT Haber" group-title="News" tvg-language="tur" tvg-quality="360p",TGRT Haber
-https://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fe4598be8e5d.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TGRTHaber.tr" tvg-name="TGRT Haber" group-title="News" tvg-language="tur" tvg-quality="720p",TGRT Haber
 https://canli.tgrthaber.com/tgrt.m3u8
@@ -6216,8 +6225,8 @@ https://59d8c0cee6f3d.streamlock.net/tsn/tsn_mobile/playlist.m3u8
 #EXTINF:-1 tvg-id="TTVNews.tw" tvg-name="TTV News" group-title="News" tvg-language="zho" tvg-quality="480i",TTV News
 https://live.wcetv.com/hls/master-ttvnews.m3u8
 
-#EXTINF:-1 tvg-id="TurkHaberTV.tr" tvg-name="TurkHaber TV" group-title="News" tvg-language="tur" tvg-quality="720p",TurkHaber TV
-https://edge1.socialsmart.tv/turkhaber/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="TurkHaberTV.tr" tvg-name="TurkHaber TV" group-title="News" tvg-language="tur" tvg-quality="1080p",TurkHaber TV
+https://edge.taksimbilisim.com/turkhaber/bant1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Turno.cl" tvg-name="Turno" group-title="News" tvg-language="spa" tvg-quality="720p",Turno
 https://redirector.dps.live/hls/turno/playlist.m3u8
@@ -6272,6 +6281,9 @@ https://mumt04.tangotv.in/m18aqlK4TV27/index.m3u8
 
 #EXTINF:-1 tvg-id="TV27News.in" tvg-name="TV27 News" group-title="News" tvg-language="hin" tvg-quality="1080p",TV27 News
 https://stream.ottlive.co.in/tv27/index.m3u8
+
+#EXTINF:-1 tvg-id="TV3.dz" tvg-name="TV3" group-title="News" tvg-language="ara" tvg-quality="1080p",TV3
+http://edge01.cdn.omxx.net/live/ar/dz/xx/a3/index.m3u8
 
 #EXTINF:-1 tvg-id="TV30India.in" tvg-name="TV30 India" group-title="News" tvg-language="hin" tvg-quality="1080p",TV30 India
 https://stream.tv30bharat.com/hls/shree/bhattji.m3u8

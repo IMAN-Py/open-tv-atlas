@@ -58,7 +58,7 @@ https://cloud.odysee.live/content/fe06b3cdc9412e359368b2455b6ea5e93856e382/maste
 https://video1.getstreamhosting.com:1936/8318/8318/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AfroturkTV.tr" tvg-name="Afroturk TV" group-title="General" tvg-language="eng;fra" tvg-quality="1080p",Afroturk TV
-https://edge.socialsmart.tv/naturaltv/bant1/playlist.m3u8
+https://edge.taksimbilisim.com/naturaltv/bant1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AlpedHuezTV.fr" tvg-name="Alpe d'Huez TV" group-title="General" tvg-language="fra" tvg-quality="720p",Alpe d'Huez TV
 https://edge13.vedge.infomaniak.com/livecast/ik:adhtv/manifest.m3u8
@@ -404,6 +404,9 @@ https://mistserver.evi-tv.com/hls/evi_tv_live/index.m3u8
 #EXTINF:-1 tvg-id="EWTN.us" tvg-name="EWTN" group-title="Religious" tvg-language="eng;fra" tvg-quality="720p",EWTN
 https://cdn3.wowza.com/1/YW5wSWZiRGd2eFlU/bGV0aVBq/hls/live/playlist.m3u8
 
+#EXTINF:-1 tvg-id="FashionTV.br" tvg-name="FashionTV" group-title="Lifestyle" tvg-language="fra" tvg-quality="720p",FashionTV
+https://streaming.sattvgo.com.br/FASHION_TV_HD/playlist.m3u8
+
 #EXTINF:-1 tvg-id="FashionTV.ru" tvg-name="FashionTV" group-title="Lifestyle" tvg-language="fra" tvg-quality="1080p",FashionTV
 http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
 
@@ -682,12 +685,6 @@ https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01255-secomcofites-my-myzen-samsung
 
 #EXTINF:-1 tvg-id="MyZenTV.fr" tvg-name="MyZen TV" group-title="Relax" tvg-language="bul;eng;fra;rus;spa;tur" tvg-quality="720p",MyZen TV
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/myzen_tv/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-id="NaturalTV.tr" tvg-name="Natural TV" group-title="Culture" tvg-language="eng;fra" tvg-quality="720p",Natural TV
-http://broadcasttr.com:1935/naturaltv/bant1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="NaturalTV.tr" tvg-name="Natural TV" group-title="Culture" tvg-language="eng;fra" tvg-quality="720p",Natural TV
-https://edge1.socialsmart.tv/naturaltv/bant1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="NatureTime.ca" tvg-name="NatureTime" group-title="Documentary" tvg-language="fra" tvg-quality="1080p",NatureTime
 https://bamusa-naturetime-emea-fra-rakuten.amagi.tv/playlist.m3u8

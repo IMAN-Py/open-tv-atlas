@@ -4,7 +4,7 @@
 
 Find free Spanish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**2379 channels · 3395 stream entries**
+**2381 channels · 3395 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -29,11 +29,11 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 101 | 159 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/movies.m3u` |
 | News | 132 | 224 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/news.m3u` |
 | Music | 206 | 241 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/music.m3u` |
-| Kids | 53 | 112 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/kids.m3u` |
+| Kids | 54 | 112 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/kids.m3u` |
 | Documentary | 21 | 45 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/documentary.m3u` |
-| Series | 73 | 106 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/series.m3u` |
-| Entertainment | 182 | 274 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/entertainment.m3u` |
-| Animation | 38 | 72 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/animation.m3u` |
+| Series | 74 | 108 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/series.m3u` |
+| Entertainment | 182 | 272 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/entertainment.m3u` |
+| Animation | 38 | 71 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/animation.m3u` |
 | Auto | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/auto.m3u` |
 | Business | 5 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/business.m3u` |
 | Classic | 8 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/classic.m3u` |
@@ -206,6 +206,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | ATL 26 | ATL26.us | 480i | 1 |
 | Atlantico Television | AtlanticoTelevision.es | 1080p | 1 |
 | Atlantis Radio TV | AtlantisRadioTV.pe | 720p | 1 |
+| Atreseries Internacional | AtreseriesInternacional.es | 1080i, 576i | 2 |
 | ATV | ATV.pe | 1080p, 480i, 720p | 4 |
 | ATV Colombia | ATVColombia.co | 480i | 1 |
 | ATV Sur | ATVSur.pe | 1080p, 720p | 3 |
@@ -913,6 +914,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | FuegoTV | FuegoTV.pe | 1080p | 1 |
 | Fuengirola TV | FuengirolaTV.es | 720p | 1 |
 | Fuerteventura TV | FuerteventuraTV.es | 1080p | 1 |
+| FunBox | FunBox.cl | 1080p | 1 |
 | FUTV | FUTV.cr | 1080p, 720p | 2 |
 | FX Latin America | FXLatinAmerica.us | 1080p, 480i | 7 |
 | Galactica TV | GalacticaTV.pe | 480i | 1 |
@@ -1057,7 +1059,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Justicia TV | JusticiaTV.mx | 720p | 1 |
 | Justicia TV | JusticiaTV.pe | 1080p | 2 |
 | Kalu TV | KaluTV.co | 1080p | 1 |
-| Kanal D Drama | KanalDDrama.tr | 1080p | 5 |
+| Kanal D Drama | KanalDDrama.tr | 1080p | 3 |
 | KandelaTV | KandelaTV.ve | 480p | 1 |
 | Karibena | Karibena.pe | 480i, 720p | 3 |
 | KBEV | KBEV.us | 1080p | 1 |
@@ -1458,7 +1460,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Planeta Channel | PlanetaChannel.ec | 480i | 1 |
 | Platzi TV | PlatziTV.es | 1080p | 1 |
 | Plenitud TV | PlenitudTV.gt | 360p | 1 |
-| Plim Plim | PlimPlim.ar | 1080p, 576p | 4 |
+| Plim Plim | PlimPlim.ar | 1080p | 3 |
 | Plous TV | PlousTV.ve | 1080p | 1 |
 | Plus TV | PlusTV.ec | 720p | 1 |
 | Plus TV | PlusTV.pa | 720p | 1 |

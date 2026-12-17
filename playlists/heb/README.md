@@ -4,7 +4,7 @@
 
 Find free Hebrew live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**55 channels · 59 stream entries**
+**55 channels · 60 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/heb/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 59 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/all.m3u` |
-| HD | 44 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/hd.m3u` |
+| All channels | 60 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/all.m3u` |
+| HD | 45 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/hd.m3u` |
 | SD / unknown | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/sd.m3u` |
 
 <a id="categories"></a>
@@ -55,7 +55,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | A+ Kids | APlusKids.il | 1080p | 1 |
 | Angel TV | AngelTV.in | 720p | 1 |
 | Arutz HaYeladim | ArutzHaYeladim.il | 720p | 1 |
-| Baby | Baby.il | 1080p | 1 |
+| Baby | Baby.il | 1080p | 2 |
 | BabyFirst | BabyFirst.us | 720p | 1 |
 | Beautyz | Beautyz.il | 1080p | 1 |
 | Channel 13 | Channel13.il | 576i, 720p | 2 |

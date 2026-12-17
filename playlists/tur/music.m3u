@@ -6,7 +6,7 @@ https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
 https://media.finest.tv/hls/live.m3u8
 
 #EXTINF:-1 tvg-id="KralPopTV.tr" tvg-name="Kral Pop TV" group-title="Music" tvg-language="tur" tvg-quality="720p",Kral Pop TV
-https://dogus-live.daioncdn.net/kralpoptv/playlist.m3u8
+https://dogus.daioncdn.net/kralpoptv/kralpoptv.m3u8?app=kralpoptv_web
 
 #EXTINF:-1 tvg-id="Number1Ask.tr" tvg-name="Number 1 Ask" group-title="Music" tvg-language="tur" tvg-quality="720p",Number 1 Ask
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8
@@ -19,9 +19,6 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa
 
 #EXTINF:-1 tvg-id="Number1TV.tr" tvg-name="Number 1 TV" group-title="Music" tvg-language="tur" tvg-quality="720p",Number 1 TV
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Number1TV.tr" tvg-name="Number 1 TV" group-title="Music" tvg-language="tur" tvg-quality="720p",Number 1 TV
-https://mn-nl.mncdn.com/blutv_nr12/live.m3u8
 
 #EXTINF:-1 tvg-id="PowerDance.tr" tvg-name="Power Dance" group-title="Music" tvg-language="tur" tvg-quality="1080p",Power Dance
 https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8

@@ -983,6 +983,9 @@ https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out
 #EXTINF:-1 tvg-id="DiscoveryChannel.pl" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="pol" tvg-quality="576i",Discovery Channel
 http://46.149.222.219:18002/discoverychannel
 
+#EXTINF:-1 tvg-id="DiscoveryChannel.uk" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",Discovery Channel
+http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8
+
 #EXTINF:-1 tvg-id="DiscoveryChannel.us" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Discovery Channel
 http://212.5.144.156:8080/discovery/index.m3u8
 
@@ -1440,15 +1443,6 @@ https://stream.oursnetworktv.com/latin/gardeniasTv/playlist.m3u8
 #EXTINF:-1 tvg-id="GaviotaTV.ec" tvg-name="Gaviota TV" group-title="Entertainment" tvg-language="spa" tvg-quality="480i",Gaviota TV
 https://gaviotatv.streamseguro.com:3195/live/gaviotatvlive.m3u8
 
-#EXTINF:-1 tvg-id="GEMEntertainment.tr" tvg-name="GEM Entertainment" group-title="Entertainment" tvg-language="fas" tvg-quality="576i",GEM Entertainment
-https://ca-rt.onetv.app/gementertainment/index-0.m3u8?token=onetv202
-
-#EXTINF:-1 tvg-id="GEMRiver.tr" tvg-name="GEM River" group-title="Entertainment" tvg-language="fas" tvg-quality="576i",GEM River
-https://ca-rt.onetv.app/gemriver/index-0.m3u8?token=onetv202
-
-#EXTINF:-1 tvg-id="GEMRiverPlus.tr" tvg-name="GEM River +" group-title="Entertainment" tvg-language="fas" tvg-quality="576i",GEM River +
-https://ca-rt.onetv.app/gemriverplus/index-0.m3u8?token=onetv202
-
 #EXTINF:-1 tvg-id="GeordieShore.de" tvg-name="Geordie Shore" group-title="Entertainment" tvg-language="ita" tvg-quality="720p",Geordie Shore
 https://jmp2.uk/plu-619263ee9541940007d20d60.m3u8
 
@@ -1743,6 +1737,9 @@ https://ip.pdtvhd.com/Khmer/streams/ITVHD.m3u8
 #EXTINF:-1 tvg-id="iTVHD.kh" tvg-name="iTV HD" group-title="Entertainment" tvg-language="khm" tvg-quality="576i",iTV HD
 https://live.eac-news.com/Khmer/streams/ITVHD.m3u8
 
+#EXTINF:-1 tvg-id="ITV3.uk" tvg-name="ITV3" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",ITV3
+http://85.237.89.70:9590/uk-s/ITV-3/index.m3u8
+
 #EXTINF:-1 tvg-id="IzauraTV.hu" tvg-name="Izaura TV" group-title="Entertainment" tvg-language="hun" tvg-quality="1080p",Izaura TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/izaura/index.m3u8
@@ -1821,9 +1818,6 @@ https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1022014852
 #EXTINF:-1 tvg-id="Kanal7.tr" tvg-name="Kanal 7" group-title="Entertainment" tvg-language="tur" tvg-quality="1080p",Kanal 7
 https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8
 
-#EXTINF:-1 tvg-id="Kanal7.tr" tvg-name="Kanal 7" group-title="Entertainment" tvg-language="tur" tvg-quality="720p",Kanal 7
-https://kanal7.blutv.com/blutv_kanal7_live/live.m3u8
-
 #EXTINF:-1 tvg-id="Kanal7Avrupa.tr" tvg-name="Kanal 7 Avrupa" group-title="Entertainment" tvg-language="tur" tvg-quality="720p",Kanal 7 Avrupa
 https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8
 
@@ -1832,14 +1826,6 @@ http://190.93.224.42/KANAL-D-DRAMA/index.m3u8
 
 #EXTINF:-1 tvg-id="KanalDDrama.tr" tvg-name="Kanal D Drama" group-title="Entertainment" tvg-language="spa;sqi;tur" tvg-quality="1080p",Kanal D Drama
 http://38.250.174.39:8199/play/a03r/index.m3u8
-
-#EXTINF:-1 tvg-id="KanalDDrama.tr" tvg-name="Kanal D Drama" group-title="Entertainment" tvg-language="spa;sqi;tur" tvg-quality="1080p",Kanal D Drama
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
-http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/KanalD.stream/playlist.m3u8
-
-#EXTINF:-1 tvg-id="KanalDDrama.tr" tvg-name="Kanal D Drama" group-title="Entertainment" tvg-language="spa;sqi;tur" tvg-quality="1080p",Kanal D Drama
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
-http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/KanalD_principal_SRT/playlist.m3u8
 
 #EXTINF:-1 tvg-id="KanalDDrama.tr" tvg-name="Kanal D Drama" group-title="Entertainment" tvg-language="spa;sqi;tur" tvg-quality="1080p",Kanal D Drama
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01602-themahqfrance-vivekanald-samsungspain/playlist.m3u8
@@ -1931,6 +1917,9 @@ https://cablered.iptvperu.tv:1936/cablered/la_tele.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="LaTeleTuya.ve" tvg-name="La Tele Tuya" group-title="Entertainment" tvg-language="spa" tvg-quality="576p",La Tele Tuya
 http://181.78.8.199:8000/play/a0fs/index.m3u8
+
+#EXTINF:-1 tvg-id="La5.it" tvg-name="La5" group-title="Entertainment" tvg-language="ita" tvg-quality="1080p",La5
+https://live02-seg.msf.cdn.mediaset.net/live/ch-ka/ka-clr.isml/index.m3u8
 
 #EXTINF:-1 tvg-id="LAMIL35TV.ar" tvg-name="LAMIL35 TV" group-title="Animation;Classic;Entertainment" tvg-language="spa" tvg-quality="720p",LAMIL35 TV
 #EXTVLCOPT:http-referrer=https://www.lamil35.com.ar/
@@ -2138,9 +2127,6 @@ https://streams.tangotv.in/MANORANJANTV/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="ManoranjanTV.in" tvg-name="Manoranjan TV" group-title="Entertainment" tvg-language="hin" tvg-quality="576p",Manoranjan TV
 https://tvsen6.aynaott.com/vhu6qz5Nsd/index.m3u8
 
-#EXTINF:-1 tvg-id="Manoto.uk" tvg-name="Manoto" group-title="Entertainment" tvg-language="fas" tvg-quality="576i",Manoto
-https://ca-rt.onetv.app/manototv/index-0.m3u8?token=onetv202
-
 #EXTINF:-1 tvg-id="MansudaeTelevision.kp" tvg-name="Mansudae Television" group-title="Entertainment" tvg-language="kor" tvg-quality="1080i",Mansudae Television
 https://live.koryocdn.org/mansudae/index.m3u8
 
@@ -2343,6 +2329,9 @@ https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavo
 
 #EXTINF:-1 tvg-id="MTV.pl" tvg-name="MTV" group-title="Entertainment" tvg-language="pol" tvg-quality="576i",MTV
 http://46.149.222.219:18002/mtvpolskahd
+
+#EXTINF:-1 tvg-id="MTV.uk" tvg-name="MTV" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",MTV
+http://85.237.89.70:9590/uk-s/MTV-Music/index.m3u8
 
 #EXTINF:-1 tvg-id="MTV.us" tvg-name="MTV" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",MTV
 http://23.237.104.106:8080/USA_MTV/index.m3u8
@@ -2592,6 +2581,9 @@ https://5f86a49aedff6.streamlock.net/nos_pais_24_7/nos_pais_24_7/playlist.m3u8
 
 #EXTINF:-1 tvg-id="NOW.tr" tvg-name="NOW" group-title="Entertainment" tvg-language="tur" tvg-quality="720p",NOW
 https://now-tv-m3u8.onrender.com/stream/nowtv.m3u8
+
+#EXTINF:-1 tvg-id="NOW.tr" tvg-name="NOW" group-title="Entertainment" tvg-language="tur" tvg-quality="720p",NOW
+https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
 
 #EXTINF:-1 tvg-id="NOW.tr" tvg-name="NOW" group-title="Entertainment" tvg-language="tur" tvg-quality="720p",NOW
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8

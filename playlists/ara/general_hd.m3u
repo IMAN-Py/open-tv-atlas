@@ -8,6 +8,9 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/2m_monde/live.livx/playlist.m3u
 #EXTINF:-1 tvg-id="316Channel.sa" tvg-name="3.16 Channel" group-title="General" tvg-language="ara;eng" tvg-quality="1080p",3.16 Channel
 https://316hls.wns.live/hls/stream.m3u8
 
+#EXTINF:-1 tvg-id="AdenTV.ye" tvg-name="Aden TV" group-title="General" tvg-language="ara" tvg-quality="1080p",Aden TV
+http://edge01.cdn.omxx.net/live/ar/ye/xx/aden/index.m3u8
+
 #EXTINF:-1 tvg-id="AjmanTV.ae" tvg-name="Ajman TV" group-title="General" tvg-language="ara;eng" tvg-quality="1080p",Ajman TV
 https://cdn1.logichost.in/ajmantv/live/playlist.m3u8
 
@@ -45,6 +48,9 @@ https://alrayyancdn.vidgyor.com/pub-noalrayy3pwz0l/liveabr/playlist_dvr.m3u8
 https://streamer7.qna.org.qa/148136749_live/148136749_296.sdp/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AlSaudiya.sa" tvg-name="Al Saudiya" group-title="General" tvg-language="ara" tvg-quality="1080p",Al Saudiya
+https://m3u8-byte.alwaysdata.net/live/2.m3u8
+
+#EXTINF:-1 tvg-id="AlSaudiya.sa" tvg-name="Al Saudiya" group-title="General" tvg-language="ara" tvg-quality="1080p",Al Saudiya
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8
 
 #EXTINF:-1 tvg-id="AlShallalTV.ae" tvg-name="Al Shallal TV" group-title="General" tvg-language="ara" tvg-quality="1080p",Al Shallal TV
@@ -65,9 +71,6 @@ https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlawlaTV.iq" tvg-name="Alawla TV" group-title="General" tvg-language="ara" tvg-quality="1080p",Alawla TV
 https://live.alawla.tv/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="Althania.sy" tvg-name="Althania" group-title="General" tvg-language="ara" tvg-quality="1080p",Althania
-https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8
-
 #EXTINF:-1 tvg-id="AmmanTV.jo" tvg-name="Amman TV" group-title="General" tvg-language="ara" tvg-quality="720p",Amman TV
 https://ammantv-live.ercdn.net/ammantvhd/ammantvhd.m3u8
 
@@ -77,8 +80,14 @@ https://htvnksdtmy.erbvr.com/ammantvhd/ammantvhd.m3u8
 #EXTINF:-1 tvg-id="BahiaTV.dz" tvg-name="Bahia TV" group-title="General" tvg-language="ara" tvg-quality="1080p",Bahia TV
 http://edge01.cdn.omxx.net/live/ar/dz/xx/bahia/index.m3u8
 
+#EXTINF:-1 tvg-id="BahrainInternational.bh" tvg-name="Bahrain International" group-title="General" tvg-language="ara;eng" tvg-quality="1080p",Bahrain International
+http://edge01.cdn.omxx.net/live/ar/bh/xx/bahrain_international/index.m3u8
+
 #EXTINF:-1 tvg-id="BahrainInternational.bh" tvg-name="Bahrain International" group-title="General" tvg-language="ara;eng" tvg-quality="720p",Bahrain International
 https://5c7b683162943.streamlock.net/live/ngrp:bahraininternational_all/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BahrainTV.bh" tvg-name="Bahrain TV" group-title="General" tvg-language="ara" tvg-quality="1080p",Bahrain TV
+http://edge01.cdn.omxx.net/live/ar/bh/xx/bahrain/index.m3u8
 
 #EXTINF:-1 tvg-id="BahrainTV.bh" tvg-name="Bahrain TV" group-title="General" tvg-language="ara" tvg-quality="720p",Bahrain TV
 https://5c7b683162943.streamlock.net/live/ngrp:bahraintvmain_all/playlist.m3u8
@@ -139,6 +148,9 @@ https://stream.panet.com/edge/halaTV/playlist.m3u8
 
 #EXTINF:-1 tvg-id="HolyQuranRadio.sa" tvg-name="Holy Quran Radio" group-title="General;Religious" tvg-language="ara" tvg-quality="1080p",Holy Quran Radio
 https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8
+
+#EXTINF:-1 tvg-id="HolyQuranRadio.sa" tvg-name="Holy Quran Radio" group-title="General;Religious" tvg-language="ara" tvg-quality="1080p",Holy Quran Radio
+https://m3u8-byte.alwaysdata.net/live/13.m3u8
 
 #EXTINF:-1 tvg-id="JordanTV.jo" tvg-name="Jordan TV" group-title="General" tvg-language="ara" tvg-quality="1080p",Jordan TV
 https://jrtv-live.ercdn.net/jordanhd/jordanhd.m3u8
@@ -242,6 +254,9 @@ https://hlspackager.akamaized.net/live/DB/ROJAVA_HD/HLS/ROJAVA_HD.m3u8
 
 #EXTINF:-1 tvg-id="RoyaTV.jo" tvg-name="Roya TV" group-title="General" tvg-language="ara" tvg-quality="1080p",Roya TV
 https://live.kwikmotion.com/royatvpublic/royatv.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SBC.sa" tvg-name="SBC" group-title="General" tvg-language="ara" tvg-quality="1080p",SBC
+https://m3u8-byte.alwaysdata.net/live/1.m3u8
 
 #EXTINF:-1 tvg-id="SBC.sa" tvg-name="SBC" group-title="General" tvg-language="ara" tvg-quality="1080p",SBC
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-sbc/90e09c0c28db26435799b4a14892a167/index.m3u8

@@ -8,14 +8,8 @@ http://1.rtmp.org/tv217/yayin.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="ATV.tr" tvg-name="ATV" group-title="General" tvg-language="tur" tvg-quality="360p",ATV
 http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8
 
-#EXTINF:-1 tvg-id="ATVAvrupa.tr" tvg-name="ATV Avrupa" group-title="Uncategorized" tvg-language="tur" tvg-quality="576p",ATV Avrupa
-https://flaskapihls-atv-avrupa-hd-trkvzlive.onrender.com/hls_stream/master.m3u8
-
 #EXTINF:-1 tvg-id="BabyTV.uk" tvg-name="BabyTV" group-title="Kids" tvg-language="tur" tvg-quality="576i",BabyTV
 https://saran-live.ercdn.net/babytv/index.m3u8
-
-#EXTINF:-1 tvg-id="BloombergHT.tr" tvg-name="Bloomberg HT" group-title="Business" tvg-language="tur" tvg-quality="576i",Bloomberg HT
-http://193.123.61.120:3000/kanal/bloomberght
 
 #EXTINF:-1 tvg-id="BricveSatrancTV.tr" tvg-name="Bric ve Satranc TV" group-title="Uncategorized" tvg-language="tur" tvg-quality="480p",Bric ve Satranc TV
 http://139.162.182.79/live/test/index.m3u8
@@ -38,9 +32,6 @@ https://andro.mangeinde4.lat/checklist/androstreamlivees2.m3u8
 #EXTINF:-1 tvg-id="FinestTV.de" tvg-name="Finest TV" group-title="Music" tvg-language="deu;tur" tvg-quality="288p",Finest TV
 https://media.finest.tv/hls/live.m3u8
 
-#EXTINF:-1 tvg-id="HunatTV.tr" tvg-name="Hunat TV" group-title="General" tvg-language="tur" tvg-quality="480p",Hunat TV
-https://59cba4d34b678.streamlock.net/canlitv/hunattv/playlist.m3u8
-
 #EXTINF:-1 tvg-id="KayTV.tr" tvg-name="Kay TV" group-title="General" tvg-language="tur" tvg-quality="576p",Kay TV
 https://live.artidijitalmedya.com/artidijital_kaytv/kaytv/playlist.m3u8
 
@@ -56,38 +47,20 @@ http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u
 #EXTINF:-1 tvg-id="MinikaGo.tr" tvg-name="Minika Go" group-title="Kids" tvg-language="eng;tur" tvg-quality="576p",Minika Go
 http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
 
-#EXTINF:-1 tvg-id="MovieSmartTurk.tr" tvg-name="MovieSmart Turk" group-title="Movies" tvg-language="tur" tvg-quality="576p",MovieSmart Turk
-http://playhdnewjj.xyz:8080/recc121412/KVqfhtdJ2nQ7/174
-
 #EXTINF:-1 tvg-id="OBBTV.tr" tvg-name="OBB TV" group-title="Uncategorized" tvg-language="tur" tvg-quality="480p",OBB TV
 https://api-tv33.yayin.com.tr/ordubeltv/video.m3u8
 
 #EXTINF:-1 tvg-id="PersianaTurkiye.fr" tvg-name="Persiana Turkiye" group-title="Entertainment" tvg-language="fas;tur" tvg-quality="576i",Persiana Turkiye
 https://turkhls.persiana.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="PowerTurkTV.tr" tvg-name="PowerTurk TV" group-title="Uncategorized" tvg-language="tur" tvg-quality="576i",PowerTurk TV
-https://powerturk.blutv.com/blutv_powerturk/powerturk_sd.smil/playlist.m3u8
-
 #EXTINF:-1 tvg-id="RTGTV.ru" tvg-name="RTG TV" group-title="Travel" tvg-language="eng;rus;tur" tvg-quality="576p",RTG TV
 http://31.148.48.15/RTG/index.m3u8
-
-#EXTINF:-1 tvg-id="TGRTBelgesel.tr" tvg-name="TGRT Belgesel" group-title="General" tvg-language="tur" tvg-quality="576p",TGRT Belgesel
-https://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fe462afc6a0e.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TGRTHaber.tr" tvg-name="TGRT Haber" group-title="News" tvg-language="tur" tvg-quality="360p",TGRT Haber
-https://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fe4598be8e5d.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TRTTurk.tr" tvg-name="TRT Turk" group-title="Uncategorized" tvg-language="tur" tvg-quality="540p",TRT Turk
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/trt_turk/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-id="TV42.tr" tvg-name="TV 42" group-title="Uncategorized" tvg-language="tur" tvg-quality="576i",TV 42
-https://canli.tv42.com.tr/memfs/d936e417-c4bd-4d42-89a2-02f289892d1d.m3u8
-
 #EXTINF:-1 tvg-id="TVDen.tr" tvg-name="TV Den" group-title="Uncategorized" tvg-language="tur" tvg-quality="576p",TV Den
 http://canli.tvden.com.tr/hls/live.m3u8
-
-#EXTINF:-1 tvg-id="UlkeTV.tr" tvg-name="Ulke TV" group-title="Uncategorized" tvg-language="tur" tvg-quality="576i",Ulke TV
-http://217.174.229.138:8000/play/a0el
 
 #EXTINF:-1 tvg-id="WestAzerbaijanTV.ir" tvg-name="West Azerbaijan TV" group-title="General" tvg-language="aze;fas;kur;tur" tvg-quality="576p",West Azerbaijan TV
 https://ncdn.telewebion.ir/azarbayjangharbi/live/playlist.m3u8

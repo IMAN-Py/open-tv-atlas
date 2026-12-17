@@ -4,9 +4,9 @@
 
 **214 languages · 29 categories**
 
-**English: 2510 channels · 4469 stream entries · 3457 HD · 1012 SD / unknown**
+**English: 2519 channels · 4477 stream entries · 3465 HD · 1012 SD / unknown**
 
-**Farsi: 191 channels · 217 stream entries · 113 HD · 104 SD / unknown**
+**Farsi: 163 channels · 188 stream entries · 112 HD · 76 SD / unknown**
 
 Counts describe playlist entries, not verified live streams.
 
@@ -45,7 +45,6 @@ Generated from the published Farsi playlist. Alternative stream URLs can belong 
 | Datis TV | DatisTV.ir | 720p | 1 |
 | Dena TV | DenaTV.ir | 576p | 1 |
 | Didgah TV | DidgahTV.us | 576p | 1 |
-| Ekran Movies | EkranMovies.ir | 576i | 1 |
 | Energy | Energy.ir | 1080p | 1 |
 | EPlanet TV | EPlanetTV.ir | 720p | 1 |
 | Erfan Halgheh TV | ErfanHalghehTV.ca | 720p | 1 |
@@ -54,31 +53,6 @@ Generated from the published Farsi playlist. Alternative stream URLs can belong 
 | FX 1 | FX1.ir | 576i | 1 |
 | FX 2 | FX2.ir | 576i | 1 |
 | Ganj e Hozour TV | GanjeHozourTV.us | 1080p | 1 |
-| GEM 24B | GEM24B.tr | 576i | 1 |
-| GEM Bollywood | GEMBollywood.tr | 480i | 1 |
-| GEM Classic | GEMClassic.tr | 480i | 1 |
-| GEM Comedy | GEMComedy.tr | 480i | 1 |
-| GEM Drama | GEMDrama.tr | 480i | 1 |
-| GEM Drama + | GEMDramaPlus.tr | 480i | 1 |
-| GEM Entertainment | GEMEntertainment.tr | 576i | 1 |
-| GEM Film | GEMFilm.tr | 480i | 1 |
-| GEM Fit | GEMFit.tr | 480i | 1 |
-| GEM Food | GEMFood.tr | 480i | 1 |
-| GEM Junior | GEMJunior.tr | 480i | 1 |
-| GEM Kids | GEMKids.tr | 480i | 1 |
-| GEM Life | GEMLife.tr | 480i | 1 |
-| GEM Mifa | GEMMifa.tr | 576i | 1 |
-| GEM Mifa + | GEMMifaPlus.tr | 576i | 1 |
-| GEM Nature | GEMNature.tr | 480i | 1 |
-| GEM Onyx | GEMOnyx.tr | 576i | 1 |
-| GEM Pixel | GEMPixel.tr | 576i | 2 |
-| GEM River | GEMRiver.tr | 576i | 1 |
-| GEM River + | GEMRiverPlus.tr | 576i | 1 |
-| GEM Rubix | GEMRubix.tr | 576i | 1 |
-| GEM Rubix + | GEMRubixPlus.tr | 576i | 1 |
-| GEM Series + | GEMSeriesPlus.tr | 480i | 1 |
-| GEM TV | GEMTV.tr | 480i | 1 |
-| GEM TV + | GEMTVPlus.tr | 480i | 1 |
 | Gold Star | GoldStar.ir | 720p | 1 |
 | Golkhane Tv | GolkhaneTv.ir | 720p | 1 |
 | Grand Cinema | GrandCinema.tr | 576i | 1 |
@@ -124,7 +98,6 @@ Generated from the published Farsi playlist. Alternative stream URLs can belong 
 | LoveWorld Persia | LoveWorldPersia.ng | 720p | 1 |
 | Maah TV | MaahTV.my | 720p | 1 |
 | Mahabad TV | MahabadTV.ir | 576p | 1 |
-| Manoto | Manoto.uk | 576i | 1 |
 | Marjaeyat TV Persian | MarjaeyatTVPersian.iq | 240p | 1 |
 | MBC Persia | MBCPersia.ae | 1080p, 720p | 2 |
 | Meta Film TV | MetaFilmTV.ir | 576i | 1 |
@@ -186,7 +159,6 @@ Generated from the published Farsi playlist. Alternative stream URLs can belong 
 | SL 1 | SL1.ir | 576i | 1 |
 | SL 2 | SL2.ir | 576i | 1 |
 | SNN TV | SNNTV.ir | 576i | 1 |
-| T2 Movies | T2Movies.ir | 720p | 1 |
 | T2 TV | T2TV.ir | 576i | 1 |
 | Tabarestan TV | TabarestanTV.ir | 576p | 1 |
 | Tamasha | Tamasha.ir | 1080p | 1 |

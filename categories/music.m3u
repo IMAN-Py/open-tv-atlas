@@ -838,15 +838,6 @@ https://stream.neux.site/memfs/e3f59eec-6b93-45e1-a2ab-c82381c2a9ec.m3u8
 #EXTVLCOPT:http-referrer=https://player.castr.com/live_43351ad0f3b411ed81c78fcc31887c54
 https://stream.castr.com/6463248048d6cd3e143655b2/live_43351ad0f3b411ed81c78fcc31887c54/index.fmp4.m3u8
 
-#EXTINF:-1 tvg-id="GEM24B.tr" tvg-name="GEM 24B" group-title="Music" tvg-language="fas" tvg-quality="576i",GEM 24B
-https://ca-rt.onetv.app/gem24b/index-0.m3u8?token=onetv202
-
-#EXTINF:-1 tvg-id="GEMMifa.tr" tvg-name="GEM Mifa" group-title="Music" tvg-language="fas" tvg-quality="576i",GEM Mifa
-https://ca-rt.onetv.app/gemmifa/index-0.m3u8?token=onetv202
-
-#EXTINF:-1 tvg-id="GEMMifaPlus.tr" tvg-name="GEM Mifa +" group-title="Music" tvg-language="fas" tvg-quality="576i",GEM Mifa +
-https://ca-rt.onetv.app/gemmifaplus/index-0.m3u8?token=onetv202
-
 #EXTINF:-1 tvg-id="GenialTV.cl" tvg-name="Genial TV" group-title="Music" tvg-language="spa" tvg-quality="720p",Genial TV
 https://v1.tustreaming.cl/genialtv/index.m3u8
 
@@ -1007,6 +998,9 @@ https://stream.nasatv.com.mk/jazztv/hls/jazztv_live.m3u8
 #EXTINF:-1 tvg-id="JeddahRadio.sa" tvg-name="Jeddah Radio" group-title="Music" tvg-language="ara" tvg-quality="1080p",Jeddah Radio
 https://live.kwikmotion.com/sbrksajeddahradiolive/srpksajeddahradio/chunks.m3u8
 
+#EXTINF:-1 tvg-id="JeddahRadio.sa" tvg-name="Jeddah Radio" group-title="Music" tvg-language="ara" tvg-quality="1080p",Jeddah Radio
+https://m3u8-byte.alwaysdata.net/live/15.m3u8
+
 #EXTINF:-1 tvg-id="JoeFM.be" tvg-name="Joe FM" group-title="Music" tvg-language="nld" tvg-quality="720p",Joe FM
 https://dpp-streamlive-plain.medialaancdn.be/joe_kijklive/plain/hls_hd.m3u8
 
@@ -1087,7 +1081,7 @@ https://giatv.bozztv.com/giatv/giatv-kpoptvplay/kpoptvplay/playlist.m3u8
 https://live.kpoptv.top/cdn/index.m3u8
 
 #EXTINF:-1 tvg-id="KralPopTV.tr" tvg-name="Kral Pop TV" group-title="Music" tvg-language="tur" tvg-quality="720p",Kral Pop TV
-https://dogus-live.daioncdn.net/kralpoptv/playlist.m3u8
+https://dogus.daioncdn.net/kralpoptv/kralpoptv.m3u8?app=kralpoptv_web
 
 #EXTINF:-1 tvg-id="Kronehit.at" tvg-name="Kronehit" group-title="Music" tvg-language="deu" tvg-quality="1080p",Kronehit
 https://bitcdn-kronehit.bitmovin.com/v2/hls/playlist.m3u8
@@ -1581,6 +1575,9 @@ https://jmp2.uk/stvp-IN460001373
 #EXTINF:-1 tvg-id="NidaeAlIslamRadio.sa" tvg-name="Nidae AlIslam Radio" group-title="Music" tvg-language="ara" tvg-quality="1080p",Nidae AlIslam Radio
 https://live.kwikmotion.com/sbrksanedaradiolive/srpksanedaradio/playlist.m3u8
 
+#EXTINF:-1 tvg-id="NidaeAlIslamRadio.sa" tvg-name="Nidae AlIslam Radio" group-title="Music" tvg-language="ara" tvg-quality="1080p",Nidae AlIslam Radio
+https://m3u8-byte.alwaysdata.net/live/14.m3u8
+
 #EXTINF:-1 tvg-id="NogoumFMTV.eg" tvg-name="NogoumFMTV" group-title="Music" tvg-language="ara" tvg-quality="672p",NogoumFMTV
 https://nogoumtv.nrpstream.com/hls/stream.m3u8
 
@@ -1685,9 +1682,6 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa
 
 #EXTINF:-1 tvg-id="Number1TV.tr" tvg-name="Number 1 TV" group-title="Music" tvg-language="tur" tvg-quality="720p",Number 1 TV
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Number1TV.tr" tvg-name="Number 1 TV" group-title="Music" tvg-language="tur" tvg-quality="720p",Number 1 TV
-https://mn-nl.mncdn.com/blutv_nr12/live.m3u8
 
 #EXTINF:-1 tvg-id="o2tv.ru" tvg-name="o2tv" group-title="Music" tvg-language="rus" tvg-quality="720p",o2tv
 http://31.148.48.15/O2_HD/index.m3u8
@@ -2022,6 +2016,9 @@ https://peer2.tdiradio.com/static/streaming-playlists/hls/bab99862-ec1c-474f-9a0
 
 #EXTINF:-1 tvg-id="RadioIdeal.hn" tvg-name="Radio Ideal" group-title="Music" tvg-language="spa" tvg-quality="720p",Radio Ideal
 https://www.idealfm104-7.com/hls/0/stream.m3u8
+
+#EXTINF:-1 tvg-id="RadioItaliaTV.it" tvg-name="Radio Italia TV" group-title="Music" tvg-language="ita" tvg-quality="576p",Radio Italia TV
+https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/master.m3u8
 
 #EXTINF:-1 tvg-id="RadioJND.nl" tvg-name="Radio JND" group-title="Music" tvg-language="nld" tvg-quality="1080p",Radio JND
 https://radiojnd.cdn.hostin.cc/radiojnd/playlist.m3u8

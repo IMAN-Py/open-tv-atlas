@@ -20,6 +20,9 @@ https://media.cdntvms.com.br/band_sat/index.m3u8
 #EXTINF:-1 tvg-id="Band.br" tvg-name="Band" group-title="General" tvg-language="por" tvg-quality="720p",Band
 https://streaming.sattvgo.com.br/BAND_HD/playlist.m3u8
 
+#EXTINF:-1 tvg-id="BandRS.br" tvg-name="Band RS" group-title="General" tvg-language="por" tvg-quality="720p",Band RS
+https://streaming.sattvgo.com.br/BAND_RS_HD/playlist.m3u8
+
 #EXTINF:-1 tvg-id="CanalFDR.br" tvg-name="Canal FDR" group-title="Education;General" tvg-language="por" tvg-quality="1080p",Canal FDR
 https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8
 
@@ -138,6 +141,9 @@ https://streaming.sattvgo.com.br/RECORD/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RecordTVInteriorSP.br" tvg-name="RecordTV Interior SP" group-title="General" tvg-language="por" tvg-quality="480i",RecordTV Interior SP
 http://200.77.176.130:8000/udp/224.0.0.4:49152
+
+#EXTINF:-1 tvg-id="RecordTVSaoPaulo.br" tvg-name="RecordTV Sao Paulo" group-title="General" tvg-language="por" tvg-quality="720p",RecordTV Sao Paulo
+https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8
 
 #EXTINF:-1 tvg-id="RedeBrasil.br" tvg-name="Rede Brasil" group-title="General" tvg-language="por" tvg-quality="720p",Rede Brasil
 http://170.84.165.204/REDEBRASIL/index.m3u8

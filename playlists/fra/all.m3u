@@ -93,7 +93,7 @@ https://video1.getstreamhosting.com:1936/8490/8490/playlist.m3u8
 https://streamtv.cmediahosthosting.net:3836/live/myafroculturelive.m3u8
 
 #EXTINF:-1 tvg-id="AfroturkTV.tr" tvg-name="Afroturk TV" group-title="General" tvg-language="eng;fra" tvg-quality="1080p",Afroturk TV
-https://edge.socialsmart.tv/naturaltv/bant1/playlist.m3u8
+https://edge.taksimbilisim.com/naturaltv/bant1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AhlouSunnahTV.sn" tvg-name="Ahlou Sunnah TV" group-title="Religious" tvg-language="arb;fra;wol" tvg-quality="576i",Ahlou Sunnah TV
 https://tv.sunnahmediagroupe.com/index.m3u8
@@ -585,6 +585,9 @@ https://cdn3.wowza.com/1/YW5wSWZiRGd2eFlU/bGV0aVBq/hls/live/playlist.m3u8
 #EXTINF:-1 tvg-id="ExploitsTV.ci" tvg-name="Exploits TV" group-title="Religious" tvg-language="fra" tvg-quality="576i",Exploits TV
 https://stream.berosat.live/hls/exploits-tv/exploits-tv.m3u8
 
+#EXTINF:-1 tvg-id="FashionTV.br" tvg-name="FashionTV" group-title="Lifestyle" tvg-language="fra" tvg-quality="720p",FashionTV
+https://streaming.sattvgo.com.br/FASHION_TV_HD/playlist.m3u8
+
 #EXTINF:-1 tvg-id="FashionTV.in" tvg-name="FashionTV" group-title="Lifestyle" tvg-language="fra" tvg-quality="576p",FashionTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/144/144_0.m3u8
@@ -1068,12 +1071,6 @@ https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01255-secomcofites-my-myzen-samsung
 
 #EXTINF:-1 tvg-id="MyZenTV.fr" tvg-name="MyZen TV" group-title="Relax" tvg-language="bul;eng;fra;rus;spa;tur" tvg-quality="720p",MyZen TV
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/myzen_tv/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-id="NaturalTV.tr" tvg-name="Natural TV" group-title="Culture" tvg-language="eng;fra" tvg-quality="720p",Natural TV
-http://broadcasttr.com:1935/naturaltv/bant1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="NaturalTV.tr" tvg-name="Natural TV" group-title="Culture" tvg-language="eng;fra" tvg-quality="720p",Natural TV
-https://edge1.socialsmart.tv/naturaltv/bant1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="NatureTime.ca" tvg-name="NatureTime" group-title="Documentary" tvg-language="fra" tvg-quality="1080p",NatureTime
 https://bamusa-naturetime-emea-fra-rakuten.amagi.tv/playlist.m3u8

@@ -176,7 +176,7 @@ https://live.acwugtv.com/hls/stream.m3u8
 https://stream.afaq.iq/live/channel/afaqtv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AfroturkTV.tr" tvg-name="Afroturk TV" group-title="General" tvg-language="eng;fra" tvg-quality="1080p",Afroturk TV
-https://edge.socialsmart.tv/naturaltv/bant1/playlist.m3u8
+https://edge.taksimbilisim.com/naturaltv/bant1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AFTV.us" tvg-name="AFTV" group-title="General" tvg-language="eng" tvg-quality="1080p",AFTV
 https://livestream.telvue.com/accframingham1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
@@ -286,6 +286,9 @@ https://a-cdn.klowdtv.com/live1/awee/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AWEPlus.us" tvg-name="AWE Plus" group-title="General" tvg-language="eng" tvg-quality="720p",AWE Plus
 https://aweencore-vizio.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BahrainInternational.bh" tvg-name="Bahrain International" group-title="General" tvg-language="ara;eng" tvg-quality="1080p",Bahrain International
+http://edge01.cdn.omxx.net/live/ar/bh/xx/bahrain_international/index.m3u8
 
 #EXTINF:-1 tvg-id="BahrainInternational.bh" tvg-name="Bahrain International" group-title="General" tvg-language="ara;eng" tvg-quality="720p",Bahrain International
 https://5c7b683162943.streamlock.net/live/ngrp:bahraininternational_all/playlist.m3u8
@@ -1028,6 +1031,15 @@ https://rpn.bozztv.com/ignitelive/ignitetv/ignitetv/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="InooroTV.ke" tvg-name="Inooro TV" group-title="General" tvg-language="eng" tvg-quality="576i",Inooro TV
 https://live-onesignal.royalmedia.co.ke/live/T-MxRsFebq6zx7k2QFMbLw.m3u8
+
+#EXTINF:-1 tvg-id="ITV1.uk" tvg-name="ITV1" group-title="General" tvg-language="eng" tvg-quality="1080p",ITV1
+http://85.237.89.70:9590/uk-s/ITV-1/index.m3u8
+
+#EXTINF:-1 tvg-id="ITV2.uk" tvg-name="ITV2" group-title="General" tvg-language="eng" tvg-quality="1080p",ITV2
+http://85.237.89.70:9590/uk-s/ITV-2/index.m3u8
+
+#EXTINF:-1 tvg-id="ITV4.uk" tvg-name="ITV4" group-title="General" tvg-language="eng" tvg-quality="720p",ITV4
+http://85.237.89.70:9590/uk-s/ITV-4/index.m3u8
 
 #EXTINF:-1 tvg-id="JamaicaOnlineTV.jm" tvg-name="Jamaica Online TV" group-title="General" tvg-language="eng" tvg-quality="1080p",Jamaica Online TV
 https://tvsw7-hls.secdn.net/tvsw7-chorigin/play/prod-bb11dd0e11ca45229a3f58aeff5213d8/playlist.m3u8

@@ -255,6 +255,9 @@ http://m.live.net.sa:1935/live/quran/playlist.m3u8
 #EXTINF:-1 tvg-id="AlQuranAlKareemTV.sa" tvg-name="Al Quran Al Kareem TV" group-title="Religious" tvg-language="ara" tvg-quality="360p",Al Quran Al Kareem TV
 https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8
 
+#EXTINF:-1 tvg-id="AlQuranAlKareemTV.sa" tvg-name="Al Quran Al Kareem TV" group-title="Religious" tvg-language="ara" tvg-quality="1080p",Al Quran Al Kareem TV
+https://m3u8-byte.alwaysdata.net/live/7.m3u8
+
 #EXTINF:-1 tvg-id="AlResalah.sa" tvg-name="Al Resalah" group-title="Religious" tvg-language="ara" tvg-quality="1080p",Al Resalah
 #EXTVLCOPT:http-referrer=https://rotana.net/
 https://rotana.hibridcdn.net/rotananet/risala_net-7Y83PP5adWixDF93/playlist.m3u8
@@ -267,6 +270,9 @@ http://m.live.net.sa:1935/live/sunnah/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AlSunnahAlNabawiyahTV.sa" tvg-name="Al Sunnah Al Nabawiyah TV" group-title="Religious" tvg-language="ara" tvg-quality="360p",Al Sunnah Al Nabawiyah TV
 https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8
+
+#EXTINF:-1 tvg-id="AlSunnahAlNabawiyahTV.sa" tvg-name="Al Sunnah Al Nabawiyah TV" group-title="Religious" tvg-language="ara" tvg-quality="1080p",Al Sunnah Al Nabawiyah TV
+https://m3u8-byte.alwaysdata.net/live/6.m3u8
 
 #EXTINF:-1 tvg-id="AlWafaTarim.id" tvg-name="Al Wafa Tarim" group-title="Religious" tvg-language="ind;msa" tvg-quality="720p",Al Wafa Tarim
 https://ammedia.siar.us/ammedia/live/playlist.m3u8
@@ -1510,6 +1516,9 @@ https://goliveafrica.media:9998/live/6593c35f9c090/index.m3u8
 #EXTINF:-1 tvg-id="HolyQuranRadio.sa" tvg-name="Holy Quran Radio" group-title="General;Religious" tvg-language="ara" tvg-quality="1080p",Holy Quran Radio
 https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8
 
+#EXTINF:-1 tvg-id="HolyQuranRadio.sa" tvg-name="Holy Quran Radio" group-title="General;Religious" tvg-language="ara" tvg-quality="1080p",Holy Quran Radio
+https://m3u8-byte.alwaysdata.net/live/13.m3u8
+
 #EXTINF:-1 tvg-id="HolyQuranRadioNablus.ps" tvg-name="Holy Quran Radio Nablus" group-title="Religious" tvg-language="ara" tvg-quality="720p",Holy Quran Radio Nablus
 http://streaming.zaytonatube.com:8080/holyquran/holyquran/video.m3u8
 
@@ -1904,12 +1913,6 @@ https://live.lavozdemaria.com:3436/live/lavozdemarialive.m3u8
 
 #EXTINF:-1 tvg-id="LakshyaTV.in" tvg-name="Lakshya TV" group-title="Religious" tvg-language="guj" tvg-quality="720p",Lakshya TV
 https://yuppnimrestreammum.akamaized.net/181224/smil:lakshyatv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-
-#EXTINF:-1 tvg-id="LalegulTV.tr" tvg-name="Lalegul TV" group-title="Religious" tvg-language="tur" tvg-quality="720p",Lalegul TV
-http://lalegultv.netmedya.net/hls/lalegultv.m3u8
-
-#EXTINF:-1 tvg-id="LalegulTV.tr" tvg-name="Lalegul TV" group-title="Religious" tvg-language="tur" tvg-quality="720p",Lalegul TV
-http://lalegultv.netmedya.net/lalegul-tv/lalegultv.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="LalegulTV.tr" tvg-name="Lalegul TV" group-title="Religious" tvg-language="tur" tvg-quality="1080p",Lalegul TV
 https://lbl.netmedya.net/hls/lalegultv.m3u8
@@ -2415,9 +2418,6 @@ http://80.79.6.221:25461/smash/public/8
 
 #EXTINF:-1 tvg-id="PadrePioTV.it" tvg-name="Padre Pio TV" group-title="Religious" tvg-language="ita" tvg-quality="1080p",Padre Pio TV
 https://600f07e114306.streamlock.net/PadrePioTV/livestream/playlist.m3u8
-
-#EXTINF:-1 tvg-id="PaighanTV.pk" tvg-name="Paighan TV" group-title="Education;Religious" tvg-language="urd" tvg-quality="1080p",Paighan TV
-http://116.90.120.151:8000/play/a00h/index.m3u8
 
 #EXTINF:-1 tvg-id="PaighanTV.pk" tvg-name="Paighan TV" group-title="Education;Religious" tvg-language="urd" tvg-quality="576i",Paighan TV
 https://cdn4.mjunoon.tv:8087/streamtest/107M/chunks.m3u8

@@ -100,6 +100,9 @@ http://170.84.165.204/BAND_HD/index.m3u8
 #EXTINF:-1 tvg-id="Band.br" tvg-name="Band" group-title="General" tvg-language="por" tvg-quality="720p",Band
 https://streaming.sattvgo.com.br/BAND_HD/playlist.m3u8
 
+#EXTINF:-1 tvg-id="BandRS.br" tvg-name="Band RS" group-title="General" tvg-language="por" tvg-quality="720p",Band RS
+https://streaming.sattvgo.com.br/BAND_RS_HD/playlist.m3u8
+
 #EXTINF:-1 tvg-id="BandSports.br" tvg-name="Band Sports" group-title="Sports" tvg-language="por" tvg-quality="720p",Band Sports
 http://170.83.16.50/BAND_SPORTS/index.m3u8
 
@@ -242,6 +245,9 @@ https://jmp2.uk/plu-5f12111c9e6c2c00078ef3bb.m3u8
 #EXTINF:-1 tvg-id="Cinemax.br" tvg-name="Cinemax" group-title="Movies" tvg-language="por" tvg-quality="720p",Cinemax
 https://streaming.sattvgo.com.br/CINEMAX/playlist.m3u8
 
+#EXTINF:-1 tvg-id="CNNBrasil.br" tvg-name="CNN Brasil" group-title="News" tvg-language="por" tvg-quality="720p",CNN Brasil
+https://cdn-6.nxplay.com.br/CNN_BRASIL/index.m3u8
+
 #EXTINF:-1 tvg-id="CNNBrasil.br" tvg-name="CNN Brasil" group-title="News" tvg-language="por" tvg-quality="1080p",CNN Brasil
 https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8
 
@@ -352,6 +358,9 @@ https://barinaslive1.boldmss.com/DISNEY/DISNEY.isml/DISNEY.m3u8
 
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar" tvg-name="Disney Channel Latin America" group-title="Animation;Kids" tvg-language="por;spa" tvg-quality="1080p",Disney Channel Latin America
 https://cdnbarinas.tvzamora.com/disneychannel/index.m3u8
+
+#EXTINF:-1 tvg-id="DreamWorksChannelLatinAmerica.us" tvg-name="DreamWorks Channel Latin America" group-title="Animation" tvg-language="por" tvg-quality="720p",DreamWorks Channel Latin America
+https://cdn-6.nxplay.com.br/DREAMWORKS/index.m3u8
 
 #EXTINF:-1 tvg-id="DumDum.br" tvg-name="DumDum" group-title="Kids" tvg-language="por" tvg-quality="720p",DumDum
 http://186.219.52.187/zoomoo/index.m3u8
@@ -485,10 +494,16 @@ http://170.83.16.50/HISTORY/index.m3u8
 http://45.177.114.114/HISTORY/index.m3u8
 
 #EXTINF:-1 tvg-id="History.br" tvg-name="History" group-title="Documentary" tvg-language="por" tvg-quality="720p",History
+https://cdn-6.nxplay.com.br/HISTORY/index.m3u8
+
+#EXTINF:-1 tvg-id="History.br" tvg-name="History" group-title="Documentary" tvg-language="por" tvg-quality="720p",History
 https://streaming.sattvgo.com.br/HISTORY_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-id="History2LatinAmerica.us" tvg-name="History 2 Latin America" group-title="Documentary" tvg-language="por" tvg-quality="720p",History 2 Latin America
 http://45.177.114.114/HISTORY_2/index.m3u8
+
+#EXTINF:-1 tvg-id="History2LatinAmerica.us" tvg-name="History 2 Latin America" group-title="Documentary" tvg-language="por" tvg-quality="720p",History 2 Latin America
+https://cdn-6.nxplay.com.br/HISTORY_2/index.m3u8
 
 #EXTINF:-1 tvg-id="iCarly.us" tvg-name="iCarly" group-title="Series" tvg-language="por" tvg-quality="720p",iCarly
 https://jmp2.uk/plu-620ff46e0a576e0007dc2f89.m3u8
@@ -868,6 +883,12 @@ http://45.177.114.115/RECORD_NEWS/index.m3u8
 
 #EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News" group-title="News" tvg-language="por" tvg-quality="720p",Record News
 https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8
+
+#EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News" group-title="News" tvg-language="por" tvg-quality="720p",Record News
+https://streaming.sattvgo.com.br/RECORD_NEWS_HD/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RecordTVSaoPaulo.br" tvg-name="RecordTV Sao Paulo" group-title="General" tvg-language="por" tvg-quality="720p",RecordTV Sao Paulo
+https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8
 
 #EXTINF:-1 tvg-id="RedBullTV.at" tvg-name="Red Bull TV" group-title="Outdoor;Sports" tvg-language="por" tvg-quality="1080p",Red Bull TV
 https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8
@@ -1302,6 +1323,9 @@ http://186.219.52.187/tv_brasil/index.m3u8
 http://45.177.114.115/TV_BRASIL/index.m3u8
 
 #EXTINF:-1 tvg-id="TVBrasil.br" tvg-name="TV Brasil" group-title="Uncategorized" tvg-language="por" tvg-quality="720p",TV Brasil
+https://cdn-6.nxplay.com.br/TV_BRASIL/index.m3u8
+
+#EXTINF:-1 tvg-id="TVBrasil.br" tvg-name="TV Brasil" group-title="Uncategorized" tvg-language="por" tvg-quality="720p",TV Brasil
 https://tvbrasil-stream.ebc.com.br/index.m3u8
 
 #EXTINF:-1 tvg-id="TVBrasilOeste.br" tvg-name="TV Brasil Oeste" group-title="General" tvg-language="por" tvg-quality="720p",TV Brasil Oeste
@@ -1330,6 +1354,9 @@ http://170.83.16.50/CANCAO_NOVA/index.m3u8
 
 #EXTINF:-1 tvg-id="TVCancaoNova.br" tvg-name="TV Cancao Nova" group-title="Uncategorized" tvg-language="por" tvg-quality="720p",TV Cancao Nova
 http://186.219.52.187/cancao_nova/index.m3u8
+
+#EXTINF:-1 tvg-id="TVCancaoNova.br" tvg-name="TV Cancao Nova" group-title="Uncategorized" tvg-language="por" tvg-quality="720p",TV Cancao Nova
+https://streaming.sattvgo.com.br/CANCAO_NOVA_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TVCaravelas.br" tvg-name="TV Caravelas" group-title="General" tvg-language="por" tvg-quality="1080p",TV Caravelas
 https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8
@@ -1405,6 +1432,9 @@ http://170.84.165.204/Globo_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="TVGloboSaoPaulo.br" tvg-name="TV Globo Sao Paulo" group-title="Uncategorized" tvg-language="por" tvg-quality="720p",TV Globo Sao Paulo
 https://cdn-5.nxplay.com.br/GLOBO_SP_TK/index.m3u8
+
+#EXTINF:-1 tvg-id="TVGloboSaoPaulo.br" tvg-name="TV Globo Sao Paulo" group-title="Uncategorized" tvg-language="por" tvg-quality="720p",TV Globo Sao Paulo
+https://cdn-6.nxplay.com.br/GLOBO_SP_TK/index.m3u8
 
 #EXTINF:-1 tvg-id="TVGloboSaoPaulo.br" tvg-name="TV Globo Sao Paulo" group-title="Uncategorized" tvg-language="por" tvg-quality="720p",TV Globo Sao Paulo
 https://streaming.sattvgo.com.br/GLOBO_HD/playlist.m3u8

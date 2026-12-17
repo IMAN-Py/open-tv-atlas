@@ -4,7 +4,7 @@
 
 Find free Italian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**336 channels · 429 stream entries**
+**343 channels · 437 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/ita/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 429 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/all.m3u` |
-| HD | 288 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/hd.m3u` |
-| SD / unknown | 141 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/sd.m3u` |
+| All channels | 437 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/all.m3u` |
+| HD | 294 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/hd.m3u` |
+| SD / unknown | 143 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,26 +25,26 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 20 | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/sports.m3u` |
+| Sports | 21 | 33 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/sports.m3u` |
 | Movies | 24 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/movies.m3u` |
 | News | 17 | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/news.m3u` |
-| Music | 24 | 29 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/music.m3u` |
+| Music | 25 | 30 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/music.m3u` |
 | Kids | 17 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/kids.m3u` |
 | Documentary | 7 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/documentary.m3u` |
 | Series | 9 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/series.m3u` |
-| Entertainment | 17 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/entertainment.m3u` |
+| Entertainment | 18 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/entertainment.m3u` |
 | Animation | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/animation.m3u` |
 | Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/auto.m3u` |
 | Business | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/business.m3u` |
 | Classic | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/classic.m3u` |
 | Comedy | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/comedy.m3u` |
-| Cooking | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/cooking.m3u` |
+| Cooking | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/cooking.m3u` |
 | Culture | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/culture.m3u` |
 | Education | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/education.m3u` |
 | Family | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/family.m3u` |
-| General | 75 | 90 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/general.m3u` |
+| General | 78 | 93 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/general.m3u` |
 | Legislative | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/legislative.m3u` |
-| Lifestyle | 8 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/lifestyle.m3u` |
+| Lifestyle | 8 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/lifestyle.m3u` |
 | Outdoor | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/outdoor.m3u` |
 | Religious | 11 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/religious.m3u` |
 | Shop | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/shop.m3u` |
@@ -92,6 +92,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Canale 7 | Canale7.it | 480p | 2 |
 | Canale 8 | Canale8.it | 480p | 2 |
 | Canale Dieci | CanaleDieci.it | 540p | 1 |
+| Canale Italia | CanaleItalia.it | 720p | 1 |
 | Cartoon Network | CartoonNetwork.it | 576i | 1 |
 | Cartoonito | Cartoonito.it | 720p | 1 |
 | Casa Italia 53 | CasaItalia53.it | 720p | 1 |
@@ -115,6 +116,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | EbS+ | EbSPlus.be | 1080p | 1 |
 | Elive TV Brescia | EliveTVBrescia.it | 720p | 1 |
 | Entella TV | EntellaTV.it | 720p | 1 |
+| EQUtv | EQUtv.it | 576p | 1 |
 | Espansione TV | EspansioneTV.it | 576p | 1 |
 | Esperia TV | EsperiaTV.it | 480p | 2 |
 | Etna Espresso Channel | EtnaEspressoChannel.it | 720p | 1 |
@@ -130,7 +132,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | FIFA+ | FIFAPlus.uk | 720p | 1 |
 | FM ITALIA | FMITALIA.it | 1080p | 1 |
 | Food Network | FoodNetwork.it | 1080p | 1 |
-| Gambero Rosso Channel | GamberoRossoChannel.it | 720p | 1 |
+| Gambero Rosso Channel | GamberoRossoChannel.it | 1080p, 720p | 2 |
 | Geordie Shore | GeordieShore.de | 720p | 1 |
 | Giallo | Giallo.it | 1080p | 1 |
 | Giornale Radio TV | GiornaleRadioTV.it | 720p | 1 |
@@ -159,6 +161,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | La C TV | LaCTV.it | 720p | 1 |
 | La Nuova TV | LaNuovaTV.it | 1080p, 720p | 2 |
 | La TR3 Marsala | LaTR3Marsala.it | 720p | 1 |
+| La5 | La5.it | 1080p | 1 |
 | LA7 | LA7.it | 1080p, 720p | 2 |
 | La7 Cinema | La7Cinema.it | 720p | 1 |
 | LA7d | LA7d.it | 720p | 1 |
@@ -239,10 +242,12 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Radio Ibiza TV | RadioIbizaTV.it | 720p | 1 |
 | Radio Iglesias | RadioIglesias.it | 576p | 1 |
 | Radio Iglesias Sardegna | RadioIglesiasSardegna.it | 576p | 1 |
+| Radio Italia TV | RadioItaliaTV.it | 576p | 1 |
 | Radio Monte Carlo TV | RadioMonteCarloTV.it | 576i | 1 |
 | Radio Norba TV | RadioNorbaTV.it | 1080p | 1 |
 | Radio Number One | RadioNumberOne.it | 720p | 1 |
 | Radio Piter Pan TV | RadioPiterPanTV.it | 720p | 1 |
+| Radio Radio TV | RadioRadioTV.it | 720p | 1 |
 | Radio Studio Delta TV | RadioStudioDeltaTV.it | 1080p | 1 |
 | Radio Taormina Sicilia | RadioTaorminaSicilia.it | 720p | 1 |
 | Radio TV Serie A | RadioTVSerieA.it | 576i | 1 |
@@ -265,6 +270,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | RDS Social TV | RDSSocialTV.it | 720p | 1 |
 | Real Time | RealTime.it | 1080p, 720p | 2 |
 | ReggioTV | ReggioTV.it | 480p | 1 |
+| Rei TV | ReiTV.it | 1080p | 1 |
 | Rete 4 | Rete4.it | 1080i, 720p | 2 |
 | Rete 55 | Rete55.it | 576i, 720p | 2 |
 | Rete 8 | Rete8.it | 1080p | 1 |
@@ -387,6 +393,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Value 24 TV | Value24TV.it | 1080p | 1 |
 | Vatican Media | VaticanMedia.va | 720p | 1 |
 | Vera TV | VeraTV.it | 1080p | 2 |
+| Video Mediterraneo | VideoMediterraneo.it | 1080p | 1 |
 | Video Rola | VideoRola.it | 1080p | 1 |
 | Videolina Sardegna | VideolinaSardegna.it | 404p | 1 |
 | Visual Radio | VisualRadio.it | 576p | 1 |

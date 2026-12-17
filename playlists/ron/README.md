@@ -4,7 +4,7 @@
 
 Find free Romanian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**237 channels · 276 stream entries**
+**236 channels · 275 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/ron/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 276 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/all.m3u` |
-| HD | 112 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/hd.m3u` |
-| SD / unknown | 164 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/sd.m3u` |
+| All channels | 275 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/all.m3u` |
+| HD | 113 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/hd.m3u` |
+| SD / unknown | 162 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,7 +25,7 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 16 | 22 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/sports.m3u` |
+| Sports | 15 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/sports.m3u` |
 | Movies | 19 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/movies.m3u` |
 | News | 19 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/news.m3u` |
 | Music | 41 | 44 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/music.m3u` |
@@ -80,7 +80,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Atomic Academy TV | AtomicAcademyTV.ro | 480p | 1 |
 | Atomic TV | AtomicTV.ro | 360p | 1 |
 | AXN Spin | AXNSpin.hu | 576i | 2 |
-| B1 | B1.ro | 576i | 1 |
+| B1 | B1.ro | 1080i | 1 |
 | BabyFirst | BabyFirst.us | 720p | 1 |
 | Banat TV | BanatTV.ro | 576i | 1 |
 | Beauty ON | BeautyON.ro | 576i | 1 |
@@ -191,7 +191,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Orizont TV | OrizontTV.ro | 576i | 1 |
 | Prima Comedy | PrimaComedy.ro | 480p | 1 |
 | Prima News | PrimaNews.ro | 576i | 1 |
-| Prima PPV 3 | PrimaPPV3.ro | 576p | 1 |
 | Prima Sport 1 | PrimaSport1.ro | 576p | 1 |
 | Prima Sport 2 | PrimaSport2.ro | 576p | 1 |
 | Prima Sport 3 | PrimaSport3.ro | 576p | 1 |

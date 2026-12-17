@@ -12,6 +12,9 @@ https://live.enhdtv.com:8081/8150/index.m3u8
 http://92.114.85.87:8010/play/a00p/index.m3u8
 
 #EXTINF:-1 tvg-id="AlSouriyaTV.sy" tvg-name="Al-Souriya TV" group-title="Family" tvg-language="ara" tvg-quality="1080p",Al-Souriya TV
+http://edge01.cdn.omxx.net/live/ar/sy/xx/syria/index.m3u8
+
+#EXTINF:-1 tvg-id="AlSouriyaTV.sy" tvg-name="Al-Souriya TV" group-title="Family" tvg-language="ara" tvg-quality="1080p",Al-Souriya TV
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8
 
 #EXTINF:-1 tvg-id="alphaCinema.ru" tvg-name="alpha Cinema" group-title="Comedy;Family;Movies" tvg-language="rus" tvg-quality="1080p",alpha Cinema

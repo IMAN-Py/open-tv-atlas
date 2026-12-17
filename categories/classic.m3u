@@ -74,9 +74,6 @@ https://jmp2.uk/plu-61325d18f5166c00081b84e0.m3u8
 #EXTINF:-1 tvg-id="ClassicTVFamilies.us" tvg-name="Classic TV: Families" group-title="Classic" tvg-language="eng" tvg-quality="720p",Classic TV: Families
 https://jmp2.uk/plu-62e91af00c43540007f2bb43.m3u8
 
-#EXTINF:-1 tvg-id="GEMClassic.tr" tvg-name="GEM Classic" group-title="Classic" tvg-language="fas" tvg-quality="480i",GEM Classic
-https://ca-rt.onetv.app/gemclassic/index-0.m3u8?token=onetv202
-
 #EXTINF:-1 tvg-id="HogansHeroes.us" tvg-name="Hogan's Heroes" group-title="Classic" tvg-language="eng" tvg-quality="720p",Hogan's Heroes
 https://jmp2.uk/plu-68939e206727ec919bb39061.m3u8
 
@@ -236,6 +233,9 @@ https://tgn.bozztv.com/watc57/watc57-theloop/watc57-theloop/index.m3u8
 
 #EXTINF:-1 tvg-id="TheLoveBoat.us" tvg-name="The Love Boat" group-title="Classic" tvg-language="eng" tvg-quality="480i",The Love Boat
 https://jmp2.uk/plu-5f7794a788d29000079d2f07.m3u8
+
+#EXTINF:-1 tvg-id="ThikrayatTV.sa" tvg-name="Thikrayat TV" group-title="Classic" tvg-language="ara" tvg-quality="1080p",Thikrayat TV
+https://m3u8-byte.alwaysdata.net/live/3.m3u8
 
 #EXTINF:-1 tvg-id="ThikrayatTV.sa" tvg-name="Thikrayat TV" group-title="Classic" tvg-language="ara" tvg-quality="1080p",Thikrayat TV
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thikrayat/8cfa8fe0c96275735745b89c683b27e3/index.m3u8

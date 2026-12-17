@@ -405,6 +405,9 @@ https://yayin1.canlitv.fun/live/kibrisadatv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="AddisTV.et" tvg-name="Addis TV" group-title="General" tvg-language="amh" tvg-quality="720p",Addis TV
 https://rrsatrtmp.tulix.tv/addis1/addis1multi.smil/playlist.m3u8
 
+#EXTINF:-1 tvg-id="AdenTV.ye" tvg-name="Aden TV" group-title="General" tvg-language="ara" tvg-quality="1080p",Aden TV
+http://edge01.cdn.omxx.net/live/ar/ye/xx/aden/index.m3u8
+
 #EXTINF:-1 tvg-id="AdessoTV.br" tvg-name="Adesso TV" group-title="General" tvg-language="por" tvg-quality="720p",Adesso TV
 https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8
 
@@ -431,7 +434,7 @@ https://stream.afontovo.ru/hd.m3u8
 https://cloudvideo.servers10.com:8081/8108/index.m3u8
 
 #EXTINF:-1 tvg-id="AfroturkTV.tr" tvg-name="Afroturk TV" group-title="General" tvg-language="eng;fra" tvg-quality="1080p",Afroturk TV
-https://edge.socialsmart.tv/naturaltv/bant1/playlist.m3u8
+https://edge.taksimbilisim.com/naturaltv/bant1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AFTV.us" tvg-name="AFTV" group-title="General" tvg-language="eng" tvg-quality="1080p",AFTV
 https://livestream.telvue.com/accframingham1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
@@ -534,6 +537,9 @@ https://cdn-globecast.akamaized.net/live/eds/saudi_tv/hls_roku/index.m3u8
 https://list.iptvcat.com/my_list/s/c40a8dcdb403912a5a3d6a2a7b6be679.m3u8
 
 #EXTINF:-1 tvg-id="AlSaudiya.sa" tvg-name="Al Saudiya" group-title="General" tvg-language="ara" tvg-quality="1080p",Al Saudiya
+https://m3u8-byte.alwaysdata.net/live/2.m3u8
+
+#EXTINF:-1 tvg-id="AlSaudiya.sa" tvg-name="Al Saudiya" group-title="General" tvg-language="ara" tvg-quality="1080p",Al Saudiya
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8
 
 #EXTINF:-1 tvg-id="AlShallalTV.ae" tvg-name="Al Shallal TV" group-title="General" tvg-language="ara" tvg-quality="1080p",Al Shallal TV
@@ -553,9 +559,6 @@ https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AlacantiTV.es" tvg-name="Alacanti TV" group-title="General" tvg-language="spa" tvg-quality="576p",Alacanti TV
 https://streaming01.gestec-video.com/hls/artequatreAlacanti.m3u8
-
-#EXTINF:-1 tvg-id="AlanyaPostaTV.tr" tvg-name="Alanya Posta TV" group-title="General" tvg-language="tur" tvg-quality="1080p",Alanya Posta TV
-https://api-tv3.yayin.com.tr/postatv/postatv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AlawlaTV.iq" tvg-name="Alawla TV" group-title="General" tvg-language="ara" tvg-quality="1080p",Alawla TV
 https://live.alawla.tv/hls/stream.m3u8
@@ -608,8 +611,8 @@ https://vipottbpkstream.vip.hr/Content/onevip-hls/Live/Channel(Alsat_M)/index.m3
 #EXTINF:-1 tvg-id="AltantoTV.do" tvg-name="Altanto TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Altanto TV
 https://stream.haislin.com/ls_j3BOKxBbUJ/index.m3u8
 
-#EXTINF:-1 tvg-id="AltasTV.tr" tvg-name="Altas TV" group-title="General" tvg-language="tur" tvg-quality="1080p",Altas TV
-https://edge1.socialsmart.tv/altastv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="AltasTV.tr" tvg-name="Altas TV" group-title="General" tvg-language="tur" tvg-quality="720p",Altas TV
+https://edge.taksimbilisim.com/altastv/bant1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AltenburgTV.de" tvg-name="Altenburg TV" group-title="General" tvg-language="deu" tvg-quality="1080p",Altenburg TV
 https://58de7a369a9c4.streamlock.net/abgtv/abgtv_1080p/playlist.m3u8
@@ -619,12 +622,6 @@ https://sdn-global-live-streaming-packager-cache.3qsdn.com/132661/132661_264_liv
 
 #EXTINF:-1 tvg-id="AlternaTV.ar" tvg-name="AlternaTV" group-title="Culture;Documentary;Entertainment;General;Movies;Music" tvg-language="spa" tvg-quality="720p",AlternaTV
 https://tv.alterna.ar/web/live.m3u8
-
-#EXTINF:-1 tvg-id="Althania.sy" tvg-name="Althania" group-title="General" tvg-language="ara" tvg-quality="1080p",Althania
-https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Althania.sy" tvg-name="Althania" group-title="General" tvg-language="ara" tvg-quality="576i",Althania
-https://qmcconnect.qa/api/StreamServices/arabictvsyria2/master.m3u8
 
 #EXTINF:-1 tvg-id="AltoAdigeTV.it" tvg-name="AltoAdige TV" group-title="General" tvg-language="ita" tvg-quality="720p",AltoAdige TV
 https://5f204aff97bee.streamlock.net/AltoAdigeTV/livestream/playlist.m3u8
@@ -1027,9 +1024,6 @@ http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8
 #EXTINF:-1 tvg-id="ATV.tr" tvg-name="ATV" group-title="General" tvg-language="tur" tvg-quality="1080p",ATV
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
 
-#EXTINF:-1 tvg-id="ATVAlanya.tr" tvg-name="ATV Alanya" group-title="General" tvg-language="tur" tvg-quality="720p",ATV Alanya
-http://stream2.taksimbilisim.com:1935/alanyatv/alanyatv.smil/playlist.m3u8
-
 #EXTINF:-1 tvg-id="ATVAlanya.tr" tvg-name="ATV Alanya" group-title="General" tvg-language="tur" tvg-quality="1080p",ATV Alanya
 https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8
 
@@ -1182,8 +1176,14 @@ https://59d39900ebfb8.streamlock.net/bahartv/bahartv/playlist.m3u8
 #EXTINF:-1 tvg-id="BahiaTV.dz" tvg-name="Bahia TV" group-title="General" tvg-language="ara" tvg-quality="1080p",Bahia TV
 http://edge01.cdn.omxx.net/live/ar/dz/xx/bahia/index.m3u8
 
+#EXTINF:-1 tvg-id="BahrainInternational.bh" tvg-name="Bahrain International" group-title="General" tvg-language="ara;eng" tvg-quality="1080p",Bahrain International
+http://edge01.cdn.omxx.net/live/ar/bh/xx/bahrain_international/index.m3u8
+
 #EXTINF:-1 tvg-id="BahrainInternational.bh" tvg-name="Bahrain International" group-title="General" tvg-language="ara;eng" tvg-quality="720p",Bahrain International
 https://5c7b683162943.streamlock.net/live/ngrp:bahraininternational_all/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BahrainTV.bh" tvg-name="Bahrain TV" group-title="General" tvg-language="ara" tvg-quality="1080p",Bahrain TV
+http://edge01.cdn.omxx.net/live/ar/bh/xx/bahrain/index.m3u8
 
 #EXTINF:-1 tvg-id="BahrainTV.bh" tvg-name="Bahrain TV" group-title="General" tvg-language="ara" tvg-quality="720p",Bahrain TV
 https://5c7b683162943.streamlock.net/live/ngrp:bahraintvmain_all/playlist.m3u8
@@ -1214,6 +1214,9 @@ https://media.cdntvms.com.br/band_sat/index.m3u8
 
 #EXTINF:-1 tvg-id="Band.br" tvg-name="Band" group-title="General" tvg-language="por" tvg-quality="720p",Band
 https://streaming.sattvgo.com.br/BAND_HD/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BandRS.br" tvg-name="Band RS" group-title="General" tvg-language="por" tvg-quality="720p",Band RS
+https://streaming.sattvgo.com.br/BAND_RS_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-id="BandungTV.id" tvg-name="Bandung TV" group-title="General" tvg-language="ind" tvg-quality="360p",Bandung TV
 http://202.150.153.254:65500/bandungtvWEBSITE.m3u8
@@ -1533,9 +1536,6 @@ http://93.86.254.37:52935/live/web/playlist.m3u8
 #EXTINF:-1 tvg-id="BelsatTV.pl" tvg-name="Belsat TV" group-title="General" tvg-language="bel;rus;ukr" tvg-quality="576i",Belsat TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 http://138.201.201.47/playlist.php?id=belsattv
-
-#EXTINF:-1 tvg-id="BenguturkTV.tr" tvg-name="Benguturk TV" group-title="General" tvg-language="tur" tvg-quality="1080p",Benguturk TV
-http://185.234.111.229:8000/play/a05u
 
 #EXTINF:-1 tvg-id="BenguturkTV.tr" tvg-name="Benguturk TV" group-title="General" tvg-language="tur" tvg-quality="720p",Benguturk TV
 https://tv.ensonhaber.com/benguturk/benguturk.m3u8
@@ -2439,6 +2439,9 @@ http://wms.shared.streamshow.it/canale7/mp4:canale7/playlist.m3u8
 #EXTINF:-1 tvg-id="CanaleDieci.it" tvg-name="Canale Dieci" group-title="General" tvg-language="ita" tvg-quality="540p",Canale Dieci
 http://37.187.142.147:1935/ch10live/high.stream/playlist.m3u8
 
+#EXTINF:-1 tvg-id="CanaleItalia.it" tvg-name="Canale Italia" group-title="General" tvg-language="ita" tvg-quality="720p",Canale Italia
+https://liveac915ha.streamcloud.it/channel11/playlist.m3u8
+
 #EXTINF:-1 tvg-id="CanangaTV.do" tvg-name="Cananga TV" group-title="General" tvg-language="spa" tvg-quality="720p",Cananga TV
 https://cdn.streamingcpanel.com:3545/live/canangatlive.m3u8
 
@@ -2681,8 +2684,8 @@ https://5b33b873179a2.streamlock.net:1443/catve2/catve2/playlist.m3u8
 #EXTINF:-1 tvg-id="CaviTV.gn" tvg-name="Cavi TV" group-title="General" tvg-language="fra" tvg-quality="1080p",Cavi TV
 https://broadlio.com/hls/tv/cavi-tv.m3u8
 
-#EXTINF:-1 tvg-id="CayTV.tr" tvg-name="Cay TV" group-title="General" tvg-language="tur" tvg-quality="1080i",Cay TV
-https://edge1.socialsmart.tv/caytv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="CayTV.tr" tvg-name="Cay TV" group-title="General" tvg-language="tur" tvg-quality="720p",Cay TV
+https://edge.taksimbilisim.com/caytv/bant1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CBTVMichoacan.mx" tvg-name="CB TV Michoacan" group-title="General" tvg-language="spa" tvg-quality="720p",CB TV Michoacan
 https://5ca3e84a76d30.streamlock.net/cbtv/videoc3b3t3v3/playlist.m3u8
@@ -2815,9 +2818,6 @@ https://cdn4.wind.do/streams/cdn37/cdn37_master.m3u8
 
 #EXTINF:-1 tvg-id="CEACOMTV.bo" tvg-name="CEACOM TV" group-title="General;Lifestyle;Music;News" tvg-language="spa" tvg-quality="1080p",CEACOM TV
 https://eu1.servers10.com:8081/ceacom/index.m3u8
-
-#EXTINF:-1 tvg-id="CekmekoyTV.tr" tvg-name="Cekmekoy TV" group-title="General" tvg-language="tur" tvg-quality="1080p",Cekmekoy TV
-https://cdn-cekmekoybeltv.yayin.com.tr/cekmekoybeltv/cekmekoybeltv_1080p/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CelebesTV.id" tvg-name="Celebes TV" group-title="General" tvg-language="ind" tvg-quality="576i",Celebes TV
 https://ams.juraganstreaming.com:5443/LiveApp/streams/celebesmedia.m3u8
@@ -4138,9 +4138,6 @@ https://live.artidijitalmedya.com/artidijital_ertv_new/ertv/playlist.m3u8
 #EXTINF:-1 tvg-id="ErzTVStollberg.de" tvg-name="Erz-TV Stollberg" group-title="General" tvg-language="deu" tvg-quality="576p",Erz-TV Stollberg
 https://5acade5fc0c29.streamlock.net/kabeljournal/live2020.stream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ErzurumWebTV.tr" tvg-name="Erzurum Web TV" group-title="General" tvg-language="tur" tvg-quality="720p",Erzurum Web TV
-https://win29.yayin.com.tr/erzurumwebtv/erzurumwebtv/iptvdelisi.m3u8
-
 #EXTINF:-1 tvg-id="EshraghNetwork.ir" tvg-name="Eshragh Network" group-title="General" tvg-language="fas" tvg-quality="1080p",Eshragh Network
 https://ncdn.telewebion.ir/eshragh/live/playlist.m3u8
 
@@ -4755,9 +4752,6 @@ https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-5/live.m3u8
 #EXTINF:-1 tvg-id="HD365TV.ro" tvg-name="HD365 TV" group-title="General" tvg-language="ron" tvg-quality="576i",HD365 TV
 https://s2.netstreaming.eu/hd365.m3u8
 
-#EXTINF:-1 tvg-id="HebeiTV.cn" tvg-name="Hebei TV" group-title="General" tvg-language="zho" tvg-quality="2160p",Hebei TV
-https://event.pull.hebtv.com/live/live101.m3u8
-
 #EXTINF:-1 tvg-id="HebeiTV.cn" tvg-name="Hebei TV" group-title="General" tvg-language="zho" tvg-quality="540p",Hebei TV
 https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8
 
@@ -4883,6 +4877,9 @@ https://vod.obs.co.kr:444/live/obsstream1/tv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="HolyQuranRadio.sa" tvg-name="Holy Quran Radio" group-title="General;Religious" tvg-language="ara" tvg-quality="1080p",Holy Quran Radio
 https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8
 
+#EXTINF:-1 tvg-id="HolyQuranRadio.sa" tvg-name="Holy Quran Radio" group-title="General;Religious" tvg-language="ara" tvg-quality="1080p",Holy Quran Radio
+https://m3u8-byte.alwaysdata.net/live/13.m3u8
+
 #EXTINF:-1 tvg-id="HOYTV.hk" tvg-name="HOY TV" group-title="General" tvg-language="yue" tvg-quality="1080p",HOY TV
 https://hoytv-live-stream.hoy.tv/ch77/index.m3u8
 
@@ -4950,9 +4947,6 @@ https://server.asilivehd.com:3333/live/huilatvlive.m3u8
 
 #EXTINF:-1 tvg-id="HunanEconomyChannel.cn" tvg-name="Hunan Economy Channel" group-title="General" tvg-language="zho" tvg-quality="576i",Hunan Economy Channel
 https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
-
-#EXTINF:-1 tvg-id="HunatTV.tr" tvg-name="Hunat TV" group-title="General" tvg-language="tur" tvg-quality="480p",Hunat TV
-https://59cba4d34b678.streamlock.net/canlitv/hunattv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="HunatTV.tr" tvg-name="Hunat TV" group-title="General" tvg-language="tur" tvg-quality="720p",Hunat TV
 https://live.artidijitalmedya.com/artidijital_hunattv/hunattv/playlist.m3u8
@@ -5126,6 +5120,15 @@ https://redirector.dps.live/hls/itv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ITVPatagonia.cl" tvg-name="ITV Patagonia" group-title="General" tvg-language="spa" tvg-quality="720p",ITV Patagonia
 https://unlimited1-us.dps.live/itv/itv.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ITV1.uk" tvg-name="ITV1" group-title="General" tvg-language="eng" tvg-quality="1080p",ITV1
+http://85.237.89.70:9590/uk-s/ITV-1/index.m3u8
+
+#EXTINF:-1 tvg-id="ITV2.uk" tvg-name="ITV2" group-title="General" tvg-language="eng" tvg-quality="1080p",ITV2
+http://85.237.89.70:9590/uk-s/ITV-2/index.m3u8
+
+#EXTINF:-1 tvg-id="ITV4.uk" tvg-name="ITV4" group-title="General" tvg-language="eng" tvg-quality="720p",ITV4
+http://85.237.89.70:9590/uk-s/ITV-4/index.m3u8
 
 #EXTINF:-1 tvg-id="ITVNEurope.pl" tvg-name="ITVN Europe" group-title="General" tvg-language="pol" tvg-quality="576i",ITVN Europe
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1724362
@@ -5340,26 +5343,8 @@ https://live.artidijitalmedya.com/artidijital_kanal23/kanal23/playlist.m3u8
 #EXTINF:-1 tvg-id="Kanal26.tr" tvg-name="Kanal 26" group-title="General" tvg-language="tur" tvg-quality="720p",Kanal 26
 https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Kanal3.tr" tvg-name="Kanal 3" group-title="General" tvg-language="tur" tvg-quality="720p",Kanal 3
-http://stream.taksimbilisim.com:1935/kanal3/bant1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Kanal3.tr" tvg-name="Kanal 3" group-title="General" tvg-language="tur" tvg-quality="1080p",Kanal 3
-https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Kanal3.tr" tvg-name="Kanal 3" group-title="General" tvg-language="tur" tvg-quality="720p",Kanal 3
-https://live.artidijitalmedya.com/artidijital_kanal3/kanal3guncel/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Kanal3.tr" tvg-name="Kanal 3" group-title="General" tvg-language="tur" tvg-quality="1080p",Kanal 3
-https://waw2.artiyerelmedya.net/kanal3/bant1/playlist.m3u8
-
 #EXTINF:-1 tvg-id="Kanal32.tr" tvg-name="Kanal 32" group-title="General" tvg-language="tur" tvg-quality="720p",Kanal 32
-https://edge1.socialsmart.tv/kanal32/bant1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Kanal33.tr" tvg-name="Kanal 33" group-title="General" tvg-language="tur" tvg-quality="720p",Kanal 33
-https://edge1.socialsmart.tv/kanal33/bant1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Kanal34.tr" tvg-name="Kanal 34" group-title="General" tvg-language="tur" tvg-quality="720p",Kanal 34
-https://vdo.digitalbox.xyz:3266/live/kanal34tvlive.m3u8
+https://edge.taksimbilisim.com/kanal32/bant1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Kanal5.mk" tvg-name="Kanal 5" group-title="General" tvg-language="mkd" tvg-quality="360p",Kanal 5
 https://s2.teve.mk/tvstanici/2/playlist.m3u8
@@ -5384,9 +5369,6 @@ https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
 
 #EXTINF:-1 tvg-id="KanalFirat.tr" tvg-name="Kanal Firat" group-title="General" tvg-language="tur" tvg-quality="720p",Kanal Firat
 https://live.artidijitalmedya.com/artidijital_kanalfirat/kanalfirat/playlist.m3u8
-
-#EXTINF:-1 tvg-id="KanalHayat.tr" tvg-name="Kanal Hayat" group-title="General" tvg-language="tur" tvg-quality="1080p",Kanal Hayat
-https://tbn02a.ltnschedule.com/hls/nx21i.m3u8
 
 #EXTINF:-1 tvg-id="KanalHovedstaden.dk" tvg-name="Kanal Hovedstaden" group-title="General" tvg-language="dan" tvg-quality="720p",Kanal Hovedstaden
 http://khkbh.dk:8080/hls/livestream/index.m3u8
@@ -5480,9 +5462,6 @@ http://ms7.mx-cd.net/tv/Omroep_de_Kempen.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="KempenTV.nl" tvg-name="KempenTV" group-title="General" tvg-language="nld" tvg-quality="480p",KempenTV
 https://ms2.mx-cd.net/tv/242-2079866/Omroep_de_Kempen.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="KentTurk.tr" tvg-name="Kent Turk" group-title="General" tvg-language="tur" tvg-quality="720p",Kent Turk
-https://live.artidijitalmedya.com/artidijital_38kenttv/38kenttv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="KentTurk.tr" tvg-name="Kent Turk" group-title="General" tvg-language="tur" tvg-quality="1080p",Kent Turk
 https://live.artidijitalmedya.com/artidijital_kentturktv/kentturktv/playlist.m3u8
@@ -5929,7 +5908,7 @@ https://tv.arkeo.cl:1936/radiolila/radiolila/playlist.m3u8
 http://k4.usastreams.com/limontv1/limontv1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="LineTV.tr" tvg-name="Line TV" group-title="General" tvg-language="tur" tvg-quality="720p",Line TV
-https://edge1.socialsmart.tv/linetv/bant1/playlist.m3u8
+https://edge.taksimbilisim.com/linetv/bant1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="LINQTV.nl" tvg-name="LINQ TV" group-title="General" tvg-language="nld" tvg-quality="480p",LINQ TV
 https://ms7.mx-cd.net/dtv-09/246-2090022/Linq_Media_TV.smil/playlist.m3u8
@@ -6563,8 +6542,8 @@ https://tvcdn01.esilnet.kz/tv/mtrk/index.m3u8
 #EXTINF:-1 tvg-id="MTRK.kz" tvg-name="MTRK" group-title="General" tvg-language="rus" tvg-quality="576p",MTRK
 https://tvcdn01.oktv.kz/tv/mtrk/playlist.m3u8
 
-#EXTINF:-1 tvg-id="MTurkTV.tr" tvg-name="MTurk TV" group-title="General" tvg-language="tur" tvg-quality="1080p",MTurk TV
-https://edge1.socialsmart.tv/muglaturk/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="MTurkTV.tr" tvg-name="MTurk TV" group-title="General" tvg-language="tur" tvg-quality="720p",MTurk TV
+https://edge.taksimbilisim.com/muglaturk/bant1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="MTVChontales.ni" tvg-name="MTV Chontales" group-title="General" tvg-language="spa" tvg-quality="720p",MTV Chontales
 https://altair.hostingnica.net/hls/mtv_stream/index.m3u8
@@ -7534,9 +7513,6 @@ https://d3isaxd2t6q8zm.cloudfront.net/live/omroepzeeland/tv/index.m3u8
 https://s-d15f8b0b.b.cdn.bluebillywig.com/live/omropfryslan/f8f68bd5/index.m3u8
 
 #EXTINF:-1 tvg-id="On4TV.tr" tvg-name="On4 TV" group-title="General" tvg-language="tur" tvg-quality="1080p",On4 TV
-https://edge1.socialsmart.tv/on4/bant1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="On4TV.tr" tvg-name="On4 TV" group-title="General" tvg-language="tur" tvg-quality="1080p",On4 TV
 https://live.artidijitalmedya.com/artidijital_on4tv/on4tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="OndaAlgeciras.es" tvg-name="Onda Algeciras" group-title="General" tvg-language="spa" tvg-quality="576p",Onda Algeciras
@@ -8333,6 +8309,9 @@ https://streaming.sattvgo.com.br/RECORD/playlist.m3u8
 #EXTINF:-1 tvg-id="RecordTVInteriorSP.br" tvg-name="RecordTV Interior SP" group-title="General" tvg-language="por" tvg-quality="480i",RecordTV Interior SP
 http://200.77.176.130:8000/udp/224.0.0.4:49152
 
+#EXTINF:-1 tvg-id="RecordTVSaoPaulo.br" tvg-name="RecordTV Sao Paulo" group-title="General" tvg-language="por" tvg-quality="720p",RecordTV Sao Paulo
+https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8
+
 #EXTINF:-1 tvg-id="RedAmericaTV.bo" tvg-name="Red America TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Red America TV
 https://edge.enhdtv.com/redamerica/index.m3u8
 
@@ -8417,6 +8396,9 @@ https://video.hostingcaaguazu.com:19360/regionaltv/regionaltv.m3u8
 
 #EXTINF:-1 tvg-id="RegioPluszTV.hu" tvg-name="RegioPlusz TV" group-title="General" tvg-language="hun" tvg-quality="1080p",RegioPlusz TV
 https://stream.streaming4u.hu/RegioPluszTV/index.m3u8
+
+#EXTINF:-1 tvg-id="ReiTV.it" tvg-name="Rei TV" group-title="General" tvg-language="ita" tvg-quality="1080p",Rei TV
+https://64b16f23efbee.streamlock.net/reitv/reitv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RENTV.ru" tvg-name="REN TV" group-title="General" tvg-language="rus" tvg-quality="576p",REN TV
 http://185.23.80.23:8080/REN/index.m3u8
@@ -9288,6 +9270,9 @@ https://server.asilivehd.com/live/canal4tv.m3u8
 
 #EXTINF:-1 tvg-id="SavaneTV.bf" tvg-name="Savane TV" group-title="General" tvg-language="fra;mos" tvg-quality="576i",Savane TV
 https://savane24.tv:5443/LiveApp/streams/Y4fyif69Q0ll6MeH2190896734859843.m3u8
+
+#EXTINF:-1 tvg-id="SBC.sa" tvg-name="SBC" group-title="General" tvg-language="ara" tvg-quality="1080p",SBC
+https://m3u8-byte.alwaysdata.net/live/1.m3u8
 
 #EXTINF:-1 tvg-id="SBC.sa" tvg-name="SBC" group-title="General" tvg-language="ara" tvg-quality="1080p",SBC
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-sbc/90e09c0c28db26435799b4a14892a167/index.m3u8
@@ -10467,9 +10452,6 @@ https://live-evg8.tv360.bitel.com.pe/bitel/tvempresaSRT/playlist.m3u8
 #EXTINF:-1 tvg-id="Tevesur.pe" tvg-name="Tevesur" group-title="General" tvg-language="spa" tvg-quality="720p",Tevesur
 https://live-evg11.tv360.bitel.com.pe/bitel/tevesurSRT/playlist.m3u8
 
-#EXTINF:-1 tvg-id="TGRTBelgesel.tr" tvg-name="TGRT Belgesel" group-title="General" tvg-language="tur" tvg-quality="576p",TGRT Belgesel
-https://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fe462afc6a0e.smil/playlist.m3u8
-
 #EXTINF:-1 tvg-id="ThaiNguyenTV.vn" tvg-name="Thai Nguyen TV" group-title="General" tvg-language="vie" tvg-quality="720p",Thai Nguyen TV
 https://streaming.thainguyentv.vn/hls/livestream.m3u8
 
@@ -11230,9 +11212,6 @@ https://cdn4.skygo.mn/live/disk1/TV8HD/DASH-FTA/TV8HD.mpd
 https://cdn4.skygo.mn/live/disk1/TV8HD/HLSv3-FTA/TV8HD.m3u8
 
 #EXTINF:-1 tvg-id="TV8.tr" tvg-name="TV8" group-title="General" tvg-language="tur" tvg-quality="1080p",TV8
-https://tv8-live.daioncdn.net/tv8/tv8.m3u8
-
-#EXTINF:-1 tvg-id="TV8.tr" tvg-name="TV8" group-title="General" tvg-language="tur" tvg-quality="1080p",TV8
 https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3
 
 #EXTINF:-1 tvg-id="TV9.mn" tvg-name="TV9" group-title="General" tvg-language="mon" tvg-quality="1080p",TV9
@@ -11807,6 +11786,9 @@ https://streamer01.myvideoplace.tv/streamer02/hls/MDS_VIA_PAD_301117.m3u8
 
 #EXTINF:-1 tvg-id="viaTelePaese.fr" tvg-name="viaTelePaese" group-title="General" tvg-language="fra" tvg-quality="720p",viaTelePaese
 https://srv.webtvmanager.fr:3970/live/viatelepaeselive.m3u8
+
+#EXTINF:-1 tvg-id="VideoMediterraneo.it" tvg-name="Video Mediterraneo" group-title="General" tvg-language="ita" tvg-quality="1080p",Video Mediterraneo
+https://vdnwndmsc1-bfbe5f347ac4424faf719dda285bc39e.msvdn.net/live/S54897858/4gWO7tTzpK3N/playlist.m3u8
 
 #EXTINF:-1 tvg-id="VidusdaugavasTelevizija.lv" tvg-name="Vidusdaugavas Televizija" group-title="General" tvg-language="lav" tvg-quality="576p",Vidusdaugavas Televizija
 https://straume.vdtv.lv/vdtv2/index.m3u8

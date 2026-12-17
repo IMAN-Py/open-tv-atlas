@@ -4,7 +4,7 @@
 
 Find free Chinese live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**224 channels · 381 stream entries**
+**224 channels · 380 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/zho/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 381 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/all.m3u` |
-| HD | 197 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/hd.m3u` |
+| All channels | 380 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/all.m3u` |
+| HD | 196 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/hd.m3u` |
 | SD / unknown | 184 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/sd.m3u` |
 
 <a id="categories"></a>
@@ -38,7 +38,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 10 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/culture.m3u` |
 | Education | 10 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/education.m3u` |
 | Family | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/family.m3u` |
-| General | 54 | 93 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/general.m3u` |
+| General | 54 | 92 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/general.m3u` |
 | Legislative | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/legislative.m3u` |
 | Lifestyle | 10 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/lifestyle.m3u` |
 | Outdoor | 2 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/outdoor.m3u` |
@@ -161,7 +161,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Hakka TV | HakkaTV.tw | 480i | 1 |
 | Harbin Comprehensive News Channel | HarbinComprehensiveNewsChannel.cn | 576i | 1 |
 | Harbin Movie Channel | HarbinMovieChannel.cn | 576i | 1 |
-| Hebei TV | HebeiTV.cn | 2160p, 540p | 2 |
+| Hebei TV | HebeiTV.cn | 540p | 1 |
 | Hebi News Channel | HebiNewsChannel.cn | 480p | 1 |
 | Heilongjiang TV | HeilongjiangTV.cn | 1080p, 576p | 2 |
 | Hezheng TV | HezhengTV.cn | 576i | 1 |

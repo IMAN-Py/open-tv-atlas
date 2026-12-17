@@ -27,6 +27,9 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=5617
 https://cdn-globecast.akamaized.net/live/eds/al_ekhbariya/hls_roku/index.m3u8
 
 #EXTINF:-1 tvg-id="AlEkhbariya.sa" tvg-name="Al Ekhbariya" group-title="News" tvg-language="ara" tvg-quality="1080p",Al Ekhbariya
+https://m3u8-byte.alwaysdata.net/live/4.m3u8
+
+#EXTINF:-1 tvg-id="AlEkhbariya.sa" tvg-name="Al Ekhbariya" group-title="News" tvg-language="ara" tvg-quality="1080p",Al Ekhbariya
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8
 
 #EXTINF:-1 tvg-id="AlGhadTV.eg" tvg-name="Al Ghad TV" group-title="News" tvg-language="ara" tvg-quality="1080p",Al Ghad TV
@@ -306,6 +309,9 @@ https://hlspackager.akamaized.net/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS.m3u8
 #EXTVLCOPT:http-referrer=https://player.castr.com
 https://stream-hls.castr.net/64490fcefe045f1b63012886/live_22d9a1f0c69c11ee9441219c2cc6d61f/index.fmp4.m3u8
 
+#EXTINF:-1 tvg-id="LuaLuaTV.uk" tvg-name="LuaLua TV" group-title="News" tvg-language="ara" tvg-quality="1080p",LuaLua TV
+http://edge01.cdn.omxx.net/live/ar/bh/xx/lualua/index.m3u8
+
 #EXTINF:-1 tvg-id="MaanTV.ps" tvg-name="Ma'an TV" group-title="News" tvg-language="ara;eng;heb" tvg-quality="720p",Ma'an TV
 https://htvmada.mada.ps:4443/maannews/index.m3u8
 
@@ -406,8 +412,14 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=6017
 #EXTINF:-1 tvg-id="SyriaTV.sy" tvg-name="Syria TV" group-title="News" tvg-language="ara" tvg-quality="1080p",Syria TV
 https://svs.itworkscdn.net/syriatvlive/syriatv.smil/playlist_dvr.m3u8
 
+#EXTINF:-1 tvg-id="SyrianNewsChannel.sy" tvg-name="Syrian News Channel" group-title="News" tvg-language="ara" tvg-quality="1080p",Syrian News Channel
+http://edge01.cdn.omxx.net/live/ar/sy/xx/syria_news/index.m3u8
+
 #EXTINF:-1 tvg-id="TRTArabi.tr" tvg-name="TRT Arabi" group-title="News" tvg-language="ara;tur" tvg-quality="1080p",TRT Arabi
 https://tv-trtarabi.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 tvg-id="TV3.dz" tvg-name="TV3" group-title="News" tvg-language="ara" tvg-quality="1080p",TV3
+http://edge01.cdn.omxx.net/live/ar/dz/xx/a3/index.m3u8
 
 #EXTINF:-1 tvg-id="UNews.lb" tvg-name="UNews" group-title="News" tvg-language="ara" tvg-quality="1080p",UNews
 https://cdn.catiacast.video/abr/9436b5ab3c1171ab04a59af11951292f/playlist.m3u8

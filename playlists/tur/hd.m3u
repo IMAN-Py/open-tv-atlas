@@ -29,11 +29,8 @@ https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8
 #EXTINF:-1 tvg-id="AlZahraTVTurkic.tr" tvg-name="Al-Zahra TV Turkic" group-title="Religious" tvg-language="tur" tvg-quality="720p",Al-Zahra TV Turkic
 https://live.al-zahratv.com/live/playlist.m3u8
 
-#EXTINF:-1 tvg-id="AlanyaPostaTV.tr" tvg-name="Alanya Posta TV" group-title="General" tvg-language="tur" tvg-quality="1080p",Alanya Posta TV
-https://api-tv3.yayin.com.tr/postatv/postatv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="AltasTV.tr" tvg-name="Altas TV" group-title="General" tvg-language="tur" tvg-quality="1080p",Altas TV
-https://edge1.socialsmart.tv/altastv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="AltasTV.tr" tvg-name="Altas TV" group-title="General" tvg-language="tur" tvg-quality="720p",Altas TV
+https://edge.taksimbilisim.com/altastv/bant1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AnadoluNetTV.tr" tvg-name="Anadolu Net TV" group-title="General" tvg-language="tur" tvg-quality="1080p",Anadolu Net TV
 https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8
@@ -41,14 +38,8 @@ https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u
 #EXTINF:-1 tvg-id="ASTV.tr" tvg-name="AS TV" group-title="News" tvg-language="tur" tvg-quality="900p",AS TV
 https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ASTV.tr" tvg-name="AS TV" group-title="News" tvg-language="tur" tvg-quality="720p",AS TV
-https://waw2.artiyerelmedya.net/astv/bant1/playlist.m3u8
-
 #EXTINF:-1 tvg-id="ATV.tr" tvg-name="ATV" group-title="General" tvg-language="tur" tvg-quality="1080p",ATV
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
-
-#EXTINF:-1 tvg-id="ATVAlanya.tr" tvg-name="ATV Alanya" group-title="General" tvg-language="tur" tvg-quality="720p",ATV Alanya
-http://stream2.taksimbilisim.com:1935/alanyatv/alanyatv.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ATVAlanya.tr" tvg-name="ATV Alanya" group-title="General" tvg-language="tur" tvg-quality="1080p",ATV Alanya
 https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8
@@ -59,17 +50,11 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u
 #EXTINF:-1 tvg-id="BabyFirst.us" tvg-name="BabyFirst" group-title="Kids" tvg-language="ara;deu;eng;fra;heb;hun;jpn;kor;pol;por;ron;rus;spa;tur;zho" tvg-quality="720p",BabyFirst
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
 
-#EXTINF:-1 tvg-id="BenguturkTV.tr" tvg-name="Benguturk TV" group-title="General" tvg-language="tur" tvg-quality="1080p",Benguturk TV
-http://185.234.111.229:8000/play/a05u
-
 #EXTINF:-1 tvg-id="BenguturkTV.tr" tvg-name="Benguturk TV" group-title="General" tvg-language="tur" tvg-quality="720p",Benguturk TV
 https://tv.ensonhaber.com/benguturk/benguturk.m3u8
 
 #EXTINF:-1 tvg-id="BeyazTV.tr" tvg-name="Beyaz TV" group-title="Uncategorized" tvg-language="tur" tvg-quality="1080p",Beyaz TV
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8
-
-#EXTINF:-1 tvg-id="BeyazTV.tr" tvg-name="Beyaz TV" group-title="Uncategorized" tvg-language="tur" tvg-quality="720p",Beyaz TV
-https://mn-nl.mncdn.com/blutv_beyaztv2/live.m3u8
 
 #EXTINF:-1 tvg-id="BiKanal.tr" tvg-name="Bi Kanal" group-title="General" tvg-language="tur" tvg-quality="1080p",Bi Kanal
 https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8
@@ -78,7 +63,7 @@ https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8
 https://edge.taksimbilisim.com/birtv/bant1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="BloombergHT.tr" tvg-name="Bloomberg HT" group-title="Business" tvg-language="tur" tvg-quality="720p",Bloomberg HT
-https://ciner-live.daioncdn.net/bloomberght/bloomberght.m3u8
+https://ciner.daioncdn.net/bloomberght/bloomberght.m3u8?app=web
 
 #EXTINF:-1 tvg-id="BloombergHT.tr" tvg-name="Bloomberg HT" group-title="Business" tvg-language="tur" tvg-quality="720p",Bloomberg HT
 https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8
@@ -89,14 +74,8 @@ https://edge.kuzeykibrissmart.tv/brt1hd/bant1/chunks.m3u8
 #EXTINF:-1 tvg-id="BRTV.tr" tvg-name="BRTV" group-title="Uncategorized" tvg-language="tur" tvg-quality="720p",BRTV
 https://live.artidijitalmedya.com/artidijital_brtv/brtv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="BursaTV.tr" tvg-name="Bursa TV" group-title="Uncategorized" tvg-language="tur" tvg-quality="720p",Bursa TV
-https://win1.yayin.com.tr/bursatv/bursatv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="CayTV.tr" tvg-name="Cay TV" group-title="General" tvg-language="tur" tvg-quality="1080i",Cay TV
-https://edge1.socialsmart.tv/caytv/bant1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="CekmekoyTV.tr" tvg-name="Cekmekoy TV" group-title="General" tvg-language="tur" tvg-quality="1080p",Cekmekoy TV
-https://cdn-cekmekoybeltv.yayin.com.tr/cekmekoybeltv/cekmekoybeltv_1080p/playlist.m3u8
+#EXTINF:-1 tvg-id="CayTV.tr" tvg-name="Cay TV" group-title="General" tvg-language="tur" tvg-quality="720p",Cay TV
+https://edge.taksimbilisim.com/caytv/bant1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CiftciTV.tr" tvg-name="Ciftci TV" group-title="Culture;Education" tvg-language="tur" tvg-quality="720p",Ciftci TV
 https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8
@@ -140,9 +119,6 @@ https://cdn.ekoturk.net/hls/master.m3u8
 #EXTINF:-1 tvg-id="ERTV.tr" tvg-name="ERTV" group-title="General" tvg-language="tur" tvg-quality="1080p",ERTV
 https://live.artidijitalmedya.com/artidijital_ertv_new/ertv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ErzurumWebTV.tr" tvg-name="Erzurum Web TV" group-title="General" tvg-language="tur" tvg-quality="720p",Erzurum Web TV
-https://win29.yayin.com.tr/erzurumwebtv/erzurumwebtv/iptvdelisi.m3u8
-
 #EXTINF:-1 tvg-id="ESTV.tr" tvg-name="ES TV" group-title="Uncategorized" tvg-language="tur" tvg-quality="720p",ES TV
 https://live.artidijitalmedya.com/artidijital_estv/estv/playlist.m3u8
 
@@ -150,7 +126,7 @@ https://live.artidijitalmedya.com/artidijital_estv/estv/playlist.m3u8
 https://live.artidijitalmedya.com/artidijital_etv/etv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ETVManisa.tr" tvg-name="ETV Manisa" group-title="Uncategorized" tvg-language="tur" tvg-quality="1080p",ETV Manisa
-https://edge1.socialsmart.tv/manisaetv/bant1/playlist.m3u8
+https://edge.taksimbilisim.com/manisaetv/bant1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="EuroD.tr" tvg-name="Euro D" group-title="General" tvg-language="tur" tvg-quality="720p",Euro D
 https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
@@ -170,17 +146,14 @@ https://yayin30.haber100.com/live/finansturk/playlist.m3u8
 #EXTINF:-1 tvg-id="FlashHaberTV.tr" tvg-name="Flash Haber TV" group-title="News" tvg-language="tur" tvg-quality="1080p",Flash Haber TV
 https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="FortunaTV.tr" tvg-name="Fortuna TV" group-title="Lifestyle" tvg-language="tur" tvg-quality="720p",Fortuna TV
-https://edge1.socialsmart.tv/ftvturk/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="FortunaTV.tr" tvg-name="Fortuna TV" group-title="Lifestyle" tvg-language="tur" tvg-quality="1080p",Fortuna TV
+https://edge.taksimbilisim.com/ftvturk/bant1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="FX.tr" tvg-name="FX" group-title="Uncategorized" tvg-language="eng;tur" tvg-quality="720p",FX
 https://saran-live.ercdn.net/fx/index.m3u8
 
 #EXTINF:-1 tvg-id="GuneydoguTV.tr" tvg-name="Guneydogu TV" group-title="News" tvg-language="tur" tvg-quality="720p",Guneydogu TV
-https://edge1.socialsmart.tv/gtv/bant1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="GZT.tr" tvg-name="GZT" group-title="Documentary;Series" tvg-language="eng;tur" tvg-quality="1080p",GZT
-https://gzttv-live.lg.mncdn.com/gzttv/gzttv/playlist.m3u8
+https://edge.taksimbilisim.com/gtv/bant1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="HaberGlobal.tr" tvg-name="Haber Global" group-title="News" tvg-language="tur" tvg-quality="720p",Haber Global
 https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
@@ -203,8 +176,8 @@ https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
 #EXTINF:-1 tvg-id="HunatTV.tr" tvg-name="Hunat TV" group-title="General" tvg-language="tur" tvg-quality="720p",Hunat TV
 https://live.artidijitalmedya.com/artidijital_hunattv/hunattv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="IcelTV.tr" tvg-name="Icel TV" group-title="Uncategorized" tvg-language="tur" tvg-quality="720p",Icel TV
-https://edge1.socialsmart.tv/iceltv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="IcelTV.tr" tvg-name="Icel TV" group-title="Uncategorized" tvg-language="tur" tvg-quality="1080p",Icel TV
+https://edge.taksimbilisim.com/iceltv/bant1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="IlkeTV.tr" tvg-name="Ilke TV" group-title="Uncategorized" tvg-language="kur;tur;zza" tvg-quality="1080p",Ilke TV
 https://stream.ilketv.com.tr/hls/ilkecanli.m3u8
@@ -230,35 +203,14 @@ https://live.artidijitalmedya.com/artidijital_kanal23/kanal23/playlist.m3u8
 #EXTINF:-1 tvg-id="Kanal26.tr" tvg-name="Kanal 26" group-title="General" tvg-language="tur" tvg-quality="720p",Kanal 26
 https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Kanal3.tr" tvg-name="Kanal 3" group-title="General" tvg-language="tur" tvg-quality="720p",Kanal 3
-http://stream.taksimbilisim.com:1935/kanal3/bant1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Kanal3.tr" tvg-name="Kanal 3" group-title="General" tvg-language="tur" tvg-quality="1080p",Kanal 3
-https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Kanal3.tr" tvg-name="Kanal 3" group-title="General" tvg-language="tur" tvg-quality="720p",Kanal 3
-https://live.artidijitalmedya.com/artidijital_kanal3/kanal3guncel/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Kanal3.tr" tvg-name="Kanal 3" group-title="General" tvg-language="tur" tvg-quality="1080p",Kanal 3
-https://waw2.artiyerelmedya.net/kanal3/bant1/playlist.m3u8
-
 #EXTINF:-1 tvg-id="Kanal32.tr" tvg-name="Kanal 32" group-title="General" tvg-language="tur" tvg-quality="720p",Kanal 32
-https://edge1.socialsmart.tv/kanal32/bant1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Kanal33.tr" tvg-name="Kanal 33" group-title="General" tvg-language="tur" tvg-quality="720p",Kanal 33
-https://edge1.socialsmart.tv/kanal33/bant1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Kanal34.tr" tvg-name="Kanal 34" group-title="General" tvg-language="tur" tvg-quality="720p",Kanal 34
-https://vdo.digitalbox.xyz:3266/live/kanal34tvlive.m3u8
+https://edge.taksimbilisim.com/kanal32/bant1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Kanal58.tr" tvg-name="Kanal 58" group-title="General" tvg-language="tur" tvg-quality="720p",Kanal 58
 https://live.artidijitalmedya.com/artidijital_kanal58/kanal58/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Kanal7.tr" tvg-name="Kanal 7" group-title="Entertainment" tvg-language="tur" tvg-quality="1080p",Kanal 7
 https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8
-
-#EXTINF:-1 tvg-id="Kanal7.tr" tvg-name="Kanal 7" group-title="Entertainment" tvg-language="tur" tvg-quality="720p",Kanal 7
-https://kanal7.blutv.com/blutv_kanal7_live/live.m3u8
 
 #EXTINF:-1 tvg-id="Kanal7Avrupa.tr" tvg-name="Kanal 7 Avrupa" group-title="Entertainment" tvg-language="tur" tvg-quality="720p",Kanal 7 Avrupa
 https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8
@@ -273,30 +225,16 @@ http://190.93.224.42/KANAL-D-DRAMA/index.m3u8
 http://38.250.174.39:8199/play/a03r/index.m3u8
 
 #EXTINF:-1 tvg-id="KanalDDrama.tr" tvg-name="Kanal D Drama" group-title="Entertainment" tvg-language="spa;sqi;tur" tvg-quality="1080p",Kanal D Drama
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
-http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/KanalD.stream/playlist.m3u8
-
-#EXTINF:-1 tvg-id="KanalDDrama.tr" tvg-name="Kanal D Drama" group-title="Entertainment" tvg-language="spa;sqi;tur" tvg-quality="1080p",Kanal D Drama
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
-http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/KanalD_principal_SRT/playlist.m3u8
-
-#EXTINF:-1 tvg-id="KanalDDrama.tr" tvg-name="Kanal D Drama" group-title="Entertainment" tvg-language="spa;sqi;tur" tvg-quality="1080p",Kanal D Drama
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01602-themahqfrance-vivekanald-samsungspain/playlist.m3u8
 
 #EXTINF:-1 tvg-id="KanalFirat.tr" tvg-name="Kanal Firat" group-title="General" tvg-language="tur" tvg-quality="720p",Kanal Firat
 https://live.artidijitalmedya.com/artidijital_kanalfirat/kanalfirat/playlist.m3u8
-
-#EXTINF:-1 tvg-id="KanalHayat.tr" tvg-name="Kanal Hayat" group-title="General" tvg-language="tur" tvg-quality="1080p",Kanal Hayat
-https://tbn02a.ltnschedule.com/hls/nx21i.m3u8
 
 #EXTINF:-1 tvg-id="KanalV.tr" tvg-name="Kanal V" group-title="General" tvg-language="tur" tvg-quality="720p",Kanal V
 https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="KayiTV.tr" tvg-name="Kayi TV" group-title="General" tvg-language="tur" tvg-quality="1080p",Kayi TV
 https://mediaserver1.castpin.com/hls/kayitv/index.m3u8
-
-#EXTINF:-1 tvg-id="KentTurk.tr" tvg-name="Kent Turk" group-title="General" tvg-language="tur" tvg-quality="720p",Kent Turk
-https://live.artidijitalmedya.com/artidijital_38kenttv/38kenttv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="KentTurk.tr" tvg-name="Kent Turk" group-title="General" tvg-language="tur" tvg-quality="1080p",Kent Turk
 https://live.artidijitalmedya.com/artidijital_kentturktv/kentturktv/playlist.m3u8
@@ -308,19 +246,13 @@ https://edge.taksimbilisim.com/kocaelitv/bant1/playlist.m3u8
 https://live.artidijitalmedya.com/artidijital_konyaolaytv/konyaolaytv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="KralPopTV.tr" tvg-name="Kral Pop TV" group-title="Music" tvg-language="tur" tvg-quality="720p",Kral Pop TV
-https://dogus-live.daioncdn.net/kralpoptv/playlist.m3u8
+https://dogus.daioncdn.net/kralpoptv/kralpoptv.m3u8?app=kralpoptv_web
 
 #EXTINF:-1 tvg-id="KRT.tr" tvg-name="KRT" group-title="Culture" tvg-language="tur" tvg-quality="1080p",KRT
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8
 
 #EXTINF:-1 tvg-id="KurdistanTV.iq" tvg-name="Kurdistan TV" group-title="General" tvg-language="ara;kur;tur" tvg-quality="720p",Kurdistan TV
 https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="LalegulTV.tr" tvg-name="Lalegul TV" group-title="Religious" tvg-language="tur" tvg-quality="720p",Lalegul TV
-http://lalegultv.netmedya.net/hls/lalegultv.m3u8
-
-#EXTINF:-1 tvg-id="LalegulTV.tr" tvg-name="Lalegul TV" group-title="Religious" tvg-language="tur" tvg-quality="720p",Lalegul TV
-http://lalegultv.netmedya.net/lalegul-tv/lalegultv.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="LalegulTV.tr" tvg-name="Lalegul TV" group-title="Religious" tvg-language="tur" tvg-quality="1080p",Lalegul TV
 https://lbl.netmedya.net/hls/lalegultv.m3u8
@@ -329,7 +261,7 @@ https://lbl.netmedya.net/hls/lalegultv.m3u8
 https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="LineTV.tr" tvg-name="Line TV" group-title="General" tvg-language="tur" tvg-quality="720p",Line TV
-https://edge1.socialsmart.tv/linetv/bant1/playlist.m3u8
+https://edge.taksimbilisim.com/linetv/bant1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" group-title="Outdoor" tvg-language="bul;ces;eng;hun;rus;spa;tur;zho" tvg-quality="1080p",Love Nature
 https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8
@@ -370,8 +302,8 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3
 #EXTINF:-1 tvg-id="MinikaGo.tr" tvg-name="Minika Go" group-title="Kids" tvg-language="eng;tur" tvg-quality="720p",Minika Go
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
 
-#EXTINF:-1 tvg-id="MTurkTV.tr" tvg-name="MTurk TV" group-title="General" tvg-language="tur" tvg-quality="1080p",MTurk TV
-https://edge1.socialsmart.tv/muglaturk/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="MTurkTV.tr" tvg-name="MTurk TV" group-title="General" tvg-language="tur" tvg-quality="720p",MTurk TV
+https://edge.taksimbilisim.com/muglaturk/bant1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="MyZenTV.fr" tvg-name="MyZen TV" group-title="Relax" tvg-language="bul;eng;fra;rus;spa;tur" tvg-quality="1080p",MyZen TV
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01255-secomcofites-my-myzen-samsungen-samsungit/playlist.m3u8
@@ -379,11 +311,11 @@ https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01255-secomcofites-my-myzen-samsung
 #EXTINF:-1 tvg-id="MyZenTV.fr" tvg-name="MyZen TV" group-title="Relax" tvg-language="bul;eng;fra;rus;spa;tur" tvg-quality="720p",MyZen TV
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/myzen_tv/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-id="NationalGeographicWild.tr" tvg-name="National Geographic Wild" group-title="Documentary" tvg-language="tur" tvg-quality="1080p",National Geographic Wild
-https://saran-live.ercdn.net/natgeowild/index.m3u8
-
 #EXTINF:-1 tvg-id="NOW.tr" tvg-name="NOW" group-title="Entertainment" tvg-language="tur" tvg-quality="720p",NOW
 https://now-tv-m3u8.onrender.com/stream/nowtv.m3u8
+
+#EXTINF:-1 tvg-id="NOW.tr" tvg-name="NOW" group-title="Entertainment" tvg-language="tur" tvg-quality="720p",NOW
+https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
 
 #EXTINF:-1 tvg-id="NOW.tr" tvg-name="NOW" group-title="Entertainment" tvg-language="tur" tvg-quality="720p",NOW
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
@@ -403,14 +335,8 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa
 #EXTINF:-1 tvg-id="Number1TV.tr" tvg-name="Number 1 TV" group-title="Music" tvg-language="tur" tvg-quality="720p",Number 1 TV
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Number1TV.tr" tvg-name="Number 1 TV" group-title="Music" tvg-language="tur" tvg-quality="720p",Number 1 TV
-https://mn-nl.mncdn.com/blutv_nr12/live.m3u8
-
 #EXTINF:-1 tvg-id="OlayTurkTV.tr" tvg-name="OlayTurk TV" group-title="News" tvg-language="tur" tvg-quality="720p",OlayTurk TV
 https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8
-
-#EXTINF:-1 tvg-id="On4TV.tr" tvg-name="On4 TV" group-title="General" tvg-language="tur" tvg-quality="1080p",On4 TV
-https://edge1.socialsmart.tv/on4/bant1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="On4TV.tr" tvg-name="On4 TV" group-title="General" tvg-language="tur" tvg-quality="1080p",On4 TV
 https://live.artidijitalmedya.com/artidijital_on4tv/on4tv/playlist.m3u8
@@ -450,10 +376,6 @@ https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m
 
 #EXTINF:-1 tvg-id="PowerTurkTV.tr" tvg-name="PowerTurk TV" group-title="Uncategorized" tvg-language="tur" tvg-quality="1080p",PowerTurk TV
 https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="PowerTurkTV.tr" tvg-name="PowerTurk TV" group-title="Uncategorized" tvg-language="tur" tvg-quality="720p",PowerTurk TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 Macintosh; Intel Mac OS X 10_14_5 AppleWebKit/537.36 KHTML, like Gecko Chrome/76.0.3809.25 Safari/537.36
-https://mn-nl.mncdn.com/blutv_powerturk/smil:powerturk_sd.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RTGTV.ru" tvg-name="RTG TV" group-title="Travel" tvg-language="eng;rus;tur" tvg-quality="720p",RTG TV
 http://31.148.48.15/RTG_HD/index.m3u8
@@ -505,9 +427,6 @@ https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/mast
 #EXTINF:-1 tvg-id="SunRTV.tr" tvg-name="Sun RTV" group-title="Uncategorized" tvg-language="tur" tvg-quality="720p",Sun RTV
 https://live.artidijitalmedya.com/artidijital_sunrtv/sunrtv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="SunRTV.tr" tvg-name="Sun RTV" group-title="Uncategorized" tvg-language="tur" tvg-quality="720p",Sun RTV
-https://tr.socialsmart.tv/suntv/bant1/chunks.m3u8
-
 #EXTINF:-1 tvg-id="TBMMTV.tr" tvg-name="TBMM TV" group-title="Uncategorized" tvg-language="tur" tvg-quality="720p",TBMM TV
 https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8
 
@@ -544,12 +463,6 @@ https://tv-trt1.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRT2.tr" tvg-name="TRT 2" group-title="Uncategorized" tvg-language="tur" tvg-quality="1440p",TRT 2
 https://tv-trt2.medya.trt.com.tr/master.m3u8
 
-#EXTINF:-1 tvg-id="TRT3.tr" tvg-name="TRT 3" group-title="Uncategorized" tvg-language="tur" tvg-quality="720p",TRT 3
-https://tv-trt3.live.trt.com.tr/master.m3u8
-
-#EXTINF:-1 tvg-id="TRT3.tr" tvg-name="TRT 3" group-title="Uncategorized" tvg-language="tur" tvg-quality="1080p",TRT 3
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F418740351278f04c94b243
-
 #EXTINF:-1 tvg-id="TRTArabi.tr" tvg-name="TRT Arabi" group-title="News" tvg-language="ara;tur" tvg-quality="1080p",TRT Arabi
 https://tv-trtarabi.medya.trt.com.tr/master.m3u8
 
@@ -568,12 +481,6 @@ https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTEBA.tr" tvg-name="TRT EBA" group-title="Education" tvg-language="tur" tvg-quality="720p",TRT EBA
 https://tv-e-okul01.medya.trt.com.tr/master.m3u8
 
-#EXTINF:-1 tvg-id="TRTEBAIlkokul.tr" tvg-name="TRT EBA Ilkokul" group-title="Education" tvg-language="tur" tvg-quality="720p",TRT EBA Ilkokul
-https://tv-e-okul00.medya.trt.com.tr/master.m3u8
-
-#EXTINF:-1 tvg-id="TRTEBALise.tr" tvg-name="TRT EBA Lise" group-title="Education" tvg-language="tur" tvg-quality="720p",TRT EBA Lise
-https://tv-e-okul02.medya.trt.com.tr/master.m3u8
-
 #EXTINF:-1 tvg-id="TRTGenc.tr" tvg-name="TRT Genc" group-title="Culture;General" tvg-language="tur" tvg-quality="1440p",TRT Genc
 https://tv-trtgenc.medya.trt.com.tr/master.m3u8
 
@@ -583,8 +490,8 @@ https://tv-trthaber.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTMuzik.tr" tvg-name="TRT Muzik" group-title="Music" tvg-language="tur" tvg-quality="720p",TRT Muzik
 https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
 
-#EXTINF:-1 tvg-id="TRTSpor.tr" tvg-name="TRT Spor" group-title="Sports" tvg-language="tur" tvg-quality="720p",TRT Spor
-https://corestream.siteyaptim.live/trt-spor/index.m3u8
+#EXTINF:-1 tvg-id="TRTSpor.tr" tvg-name="TRT Spor" group-title="Sports" tvg-language="tur" tvg-quality="1440p",TRT Spor
+https://tv-trtspor1.medya.trt.com.tr/master.m3u8
 
 #EXTINF:-1 tvg-id="TRTSporYildiz.tr" tvg-name="TRT Spor Yildiz" group-title="Sports" tvg-language="tur" tvg-quality="1440p",TRT Spor Yildiz
 https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
@@ -592,14 +499,11 @@ https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor
 #EXTINF:-1 tvg-id="TRTTurk.tr" tvg-name="TRT Turk" group-title="Uncategorized" tvg-language="tur" tvg-quality="720p",TRT Turk
 https://tv-trtturk.medya.trt.com.tr/master.m3u8
 
-#EXTINF:-1 tvg-id="TurkHaberTV.tr" tvg-name="TurkHaber TV" group-title="News" tvg-language="tur" tvg-quality="720p",TurkHaber TV
-https://edge1.socialsmart.tv/turkhaber/bant1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TurksatTanitim.tr" tvg-name="Turksat Tanitim" group-title="Uncategorized" tvg-language="ara;eng;tur" tvg-quality="1080p",Turksat Tanitim
-http://176.65.153.26:6004/play/a02s/index.m3u8
+#EXTINF:-1 tvg-id="TurkHaberTV.tr" tvg-name="TurkHaber TV" group-title="News" tvg-language="tur" tvg-quality="1080p",TurkHaber TV
+https://edge.taksimbilisim.com/turkhaber/bant1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TV1.tr" tvg-name="TV 1" group-title="Uncategorized" tvg-language="tur" tvg-quality="720p",TV 1
-https://edge1.socialsmart.tv/tv1/bant1/playlist.m3u8
+https://edge.taksimbilisim.com/tv1/bant1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TV264.tr" tvg-name="TV 264" group-title="Uncategorized" tvg-language="tur" tvg-quality="1080p",TV 264
 https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/playlist.m3u8
@@ -608,28 +512,16 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee2
 https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8
 
 #EXTINF:-1 tvg-id="TV41.tr" tvg-name="TV 41" group-title="Uncategorized" tvg-language="tur" tvg-quality="720p",TV 41
-http://stream.taksimbilisim.com:1935/tv41/bant1/TV41.m3u8
-
-#EXTINF:-1 tvg-id="TV41.tr" tvg-name="TV 41" group-title="Uncategorized" tvg-language="tur" tvg-quality="720p",TV 41
-http://stream.taksimbilisim.com:1935/tv41/smil:tv41.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TV41.tr" tvg-name="TV 41" group-title="Uncategorized" tvg-language="tur" tvg-quality="720p",TV 41
 https://live.artidijitalmedya.com/artidijital_tv41/tv41/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TV42.tr" tvg-name="TV 42" group-title="Uncategorized" tvg-language="tur" tvg-quality="1080p",TV 42
 https://canliyayin.tv42.com.tr/memfs/0c8c4bc7-550a-4239-8e3d-6f4d768391bb.m3u8
 
 #EXTINF:-1 tvg-id="TV52.tr" tvg-name="TV 52" group-title="Uncategorized" tvg-language="tur" tvg-quality="720p",TV 52
-https://edge1.socialsmart.tv/tv52/bant1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TV8.tr" tvg-name="TV8" group-title="General" tvg-language="tur" tvg-quality="1080p",TV8
-https://tv8-live.daioncdn.net/tv8/tv8.m3u8
+https://edge.taksimbilisim.com/tv52/bant1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TV8.tr" tvg-name="TV8" group-title="General" tvg-language="tur" tvg-quality="1080p",TV8
 https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3
-
-#EXTINF:-1 tvg-id="TVNET.tr" tvg-name="TVNET" group-title="Uncategorized" tvg-language="tur" tvg-quality="1080p",TVNET
-https://tvnet-live.lg.mncdn.com/tvnet/tvnet/playlist.m3u8
 
 #EXTINF:-1 tvg-id="UrfaNatikTV.tr" tvg-name="Urfa Natik TV" group-title="Uncategorized" tvg-language="tur" tvg-quality="720p",Urfa Natik TV
 https://live.artidijitalmedya.com/artidijital_urfanatiktv/urfanatiktv/playlist.m3u8
@@ -639,10 +531,6 @@ https://live.artidijitalmedya.com/artidijital_van65/van65/playlist.m3u8
 
 #EXTINF:-1 tvg-id="VavTV.tr" tvg-name="Vav TV" group-title="Uncategorized" tvg-language="tur" tvg-quality="1080p",Vav TV
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/kltr-sanat-tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ViasatHistory.tr" tvg-name="Viasat History" group-title="Documentary" tvg-language="tur" tvg-quality="720p",Viasat History
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-https://nord.ayakkabiparti.lol/viasathistory/index.m3u8
 
 #EXTINF:-1 tvg-id="YOLTV.de" tvg-name="YOL TV" group-title="General" tvg-language="tur" tvg-quality="720p",YOL TV
 https://live.yoltv.com/hls/stream.m3u8

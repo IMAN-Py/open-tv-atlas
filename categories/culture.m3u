@@ -461,12 +461,6 @@ https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01492-secomsasmediart-museumtv-eng-
 #EXTINF:-1 tvg-id="NatGeoPeople.pl" tvg-name="Nat Geo People" group-title="Culture" tvg-language="pol" tvg-quality="576i",Nat Geo People
 http://92.114.85.87:8016/play/a003/index.m3u8
 
-#EXTINF:-1 tvg-id="NaturalTV.tr" tvg-name="Natural TV" group-title="Culture" tvg-language="eng;fra" tvg-quality="720p",Natural TV
-http://broadcasttr.com:1935/naturaltv/bant1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="NaturalTV.tr" tvg-name="Natural TV" group-title="Culture" tvg-language="eng;fra" tvg-quality="720p",Natural TV
-https://edge1.socialsmart.tv/naturaltv/bant1/playlist.m3u8
-
 #EXTINF:-1 tvg-id="NeiMonggolTV2MongolianCultureChannel.cn" tvg-name="Nei Monggol TV 2 Mongolian Culture Channel" group-title="Culture" tvg-language="mon;zho" tvg-quality="576i",Nei Monggol TV 2 Mongolian Culture Channel
 http://1.24.190.98:10080/hls/40/index.m3u8
 
@@ -784,6 +778,9 @@ https://freem3u.xyz/api/live/play.m3u8?vid=91
 
 #EXTINF:-1 tvg-id="WeddingTV.it" tvg-name="Wedding TV" group-title="Culture" tvg-language="ita" tvg-quality="576i",Wedding TV
 https://stream.cp.ets-sistemi.it:1936/profservtv/profservtv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="YemenShababChannel.ye" tvg-name="Yemen Shabab Channel" group-title="Culture" tvg-language="ara" tvg-quality="576p",Yemen Shabab Channel
+http://edge01.cdn.omxx.net/live/ar/ye/xx/sheba/index.m3u8
 
 #EXTINF:-1 tvg-id="YES.mv" tvg-name="YES" group-title="Culture;Entertainment;Sports" tvg-language="div" tvg-quality="576i",YES
 https://customer-ujex1meek7koqd9x.cloudflarestream.com/4f0b316cdb0fbb7f8ca93860ed11d38b/manifest/video.m3u8

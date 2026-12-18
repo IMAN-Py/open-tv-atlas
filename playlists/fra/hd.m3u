@@ -38,9 +38,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ab1/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="ADNTVPlus.fr" tvg-name="ADN TV+" group-title="Animation" tvg-language="fra" tvg-quality="720p",ADN TV+
 https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/adn.m3u8
 
-#EXTINF:-1 tvg-id="ADOTV.bj" tvg-name="ADO TV" group-title="Kids;Sports" tvg-language="fra" tvg-quality="720p",ADO TV
-https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8
-
 #EXTINF:-1 tvg-id="Africa24.fr" tvg-name="Africa 24" group-title="News" tvg-language="fra" tvg-quality="1080p",Africa 24
 https://africa24.vedge.infomaniak.com/livecast/ik:africa24/manifest.m3u8
 
@@ -107,6 +104,9 @@ https://tv.voozmedia.fun/benietv/index.m3u8
 
 #EXTINF:-1 tvg-id="BeninTVJunior.bj" tvg-name="Benin TV Junior" group-title="Kids" tvg-language="fra" tvg-quality="720p",Benin TV Junior
 https://srtblive.streamakaci.tv/ortb/ortb2-multi/playlist_dvr.m3u8
+
+#EXTINF:-1 tvg-id="BeninTVJunior.bj" tvg-name="Benin TV Junior" group-title="Kids" tvg-language="fra" tvg-quality="720p",Benin TV Junior
+https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8
 
 #EXTINF:-1 tvg-id="BeninWebTV.bj" tvg-name="Benin Web TV" group-title="News" tvg-language="fra" tvg-quality="720p",Benin Web TV
 https://stream.beninwebtv.bj/2/live/stream.m3u8
@@ -971,6 +971,9 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/t18/t18-dm.m3u
 
 #EXTINF:-1 tvg-id="TalTV.ne" tvg-name="Tal TV" group-title="Entertainment" tvg-language="dje;fra;hau;tmh" tvg-quality="1080p",Tal TV
 https://mediaserver1.castpin.com/hls/taltv/index.m3u8
+
+#EXTINF:-1 tvg-id="TCMCinema.fr" tvg-name="TCM Cinema" group-title="Movies" tvg-language="eng;fra" tvg-quality="720p",TCM Cinema
+http://edge01.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
 
 #EXTINF:-1 tvg-id="TeleCongo.cg" tvg-name="Tele Congo" group-title="General" tvg-language="fra;lin;mkw" tvg-quality="720p",Tele Congo
 http://51.254.199.122:8080/telecongo/index.m3u8

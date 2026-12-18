@@ -192,8 +192,14 @@ https://d1ik2p49apxqjf.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="AtHomewithFamilyHandyman.us" tvg-name="At Home with Family Handyman" group-title="Series" tvg-language="eng" tvg-quality="720p",At Home with Family Handyman
 https://linear-458.frequency.stream/dist/xumo/458/hls/master/playlist.m3u8
 
+#EXTINF:-1 tvg-id="AtreseriesInternacional.es" tvg-name="Atreseries Internacional" group-title="Series" tvg-language="spa" tvg-quality="1080i",Atreseries Internacional
+http://168.228.44.241:9997/play/a071/index.m3u8
+
 #EXTINF:-1 tvg-id="AtreseriesInternacional.es" tvg-name="Atreseries Internacional" group-title="Series" tvg-language="spa" tvg-quality="576i",Atreseries Internacional
 http://200.115.120.1:8000/play/ca0101/index.m3u8
+
+#EXTINF:-1 tvg-id="AtreseriesInternacional.es" tvg-name="Atreseries Internacional" group-title="Series" tvg-language="spa" tvg-quality="1080i",Atreseries Internacional
+http://200.115.96.61:9090/play/a0jw/index.m3u8
 
 #EXTINF:-1 tvg-id="AtreseriesInternacional.es" tvg-name="Atreseries Internacional" group-title="Series" tvg-language="spa" tvg-quality="1080i",Atreseries Internacional
 http://45.5.117.57:8999/play/a0gk/index.m3u8
@@ -344,6 +350,9 @@ https://jmp2.uk/plu-6964b9e19bf57be1537fc7d7.m3u8
 #EXTINF:-1 tvg-id="CagneyLacey.de" tvg-name="Cagney & Lacey" group-title="Series" tvg-language="eng" tvg-quality="720p",Cagney & Lacey
 https://jmp2.uk/plu-6960c5a906d76f50db2816dc.m3u8
 
+#EXTINF:-1 tvg-id="CBCDrama.eg" tvg-name="CBC Drama" group-title="Series" tvg-language="ara" tvg-quality="720p",CBC Drama
+http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8
+
 #EXTINF:-1 tvg-id="CelebrityNameGame.us" tvg-name="Celebrity Name Game" group-title="Series" tvg-language="eng" tvg-quality="1080p",Celebrity Name Game
 https://amg00353-amg00353c19-xumo-us-2608.playouts.now.amagi.tv/lionsgate-clbng/playlist.m3u8
 
@@ -373,9 +382,6 @@ https://jmp2.uk/plu-61f33318210549000806a530.m3u8
 
 #EXTINF:-1 tvg-id="CNBCe.tr" tvg-name="CNBC-e" group-title="Business;Series" tvg-language="tur" tvg-quality="1080p",CNBC-e
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
-
-#EXTINF:-1 tvg-id="ColdCaseFiles.us" tvg-name="Cold Case Files" group-title="Series" tvg-language="eng" tvg-quality="1080p",Cold Case Files
-https://aegis-cloudfront-1.tubi.video/1e764712-0649-4946-bd7e-f1bbba3be6fa/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ColdCaseFiles.us" tvg-name="Cold Case Files" group-title="Series" tvg-language="eng" tvg-quality="1080p",Cold Case Files
 https://amg00276-amg00276c3-vizio-us-4063.playouts.now.amagi.tv/playlist.m3u8
@@ -507,9 +513,6 @@ http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8
 https://jmp2.uk/plu-62e922f6675f71000736db3b.m3u8
 
 #EXTINF:-1 tvg-id="DoctorWhoClassic.us" tvg-name="Doctor Who Classic" group-title="Series" tvg-language="eng" tvg-quality="1080p",Doctor Who Classic
-https://aegis-cloudfront-1.tubi.video/34cd3ae2-bb20-4594-af20-01f241a525ba/playlist.m3u8
-
-#EXTINF:-1 tvg-id="DoctorWhoClassic.us" tvg-name="Doctor Who Classic" group-title="Series" tvg-language="eng" tvg-quality="1080p",Doctor Who Classic
 https://bbc-classicdrwho-1-us.roku.wurl.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="DoctorWhoClassic.us" tvg-name="Doctor Who Classic" group-title="Series" tvg-language="eng" tvg-quality="1080p",Doctor Who Classic
@@ -523,9 +526,6 @@ https://jmp2.uk/plu-5ce4475cd43850831ca91ce7.m3u8
 
 #EXTINF:-1 tvg-id="DoctorWhoClassic.us" tvg-name="Doctor Who Classic" group-title="Series" tvg-language="eng" tvg-quality="720p",Doctor Who Classic
 https://jmp2.uk/plu-62bdad934d73d50007a82472.m3u8
-
-#EXTINF:-1 tvg-id="DogtheBountyHunter.us" tvg-name="Dog the Bounty Hunter" group-title="Series" tvg-language="eng" tvg-quality="1080p",Dog the Bounty Hunter
-https://aegis-cloudfront-1.tubi.video/ff0ad399-75ed-42ba-8c60-75bb6cb8c929/playlist.m3u8
 
 #EXTINF:-1 tvg-id="DogtheBountyHunter.us" tvg-name="Dog the Bounty Hunter" group-title="Series" tvg-language="eng" tvg-quality="1080p",Dog the Bounty Hunter
 https://amg00276-amg00276c10-vizio-us-4062.playouts.now.amagi.tv/playlist.m3u8
@@ -609,9 +609,6 @@ https://pb-mfmqu5e0fq1lb.akamaized.net/Duck_Dynasty.m3u8
 https://jmp2.uk/plu-64d1606b4c5ed80008e3b8b9.m3u8
 
 #EXTINF:-1 tvg-id="EbonyTVbyLionsgate.us" tvg-name="Ebony TV by Lionsgate" group-title="Movies;Series" tvg-language="eng" tvg-quality="1080p",Ebony TV by Lionsgate
-https://aegis-cloudfront-1.tubi.video/a0ad4b53-ab3a-48dd-be12-bc7f533c372c/playlist.m3u8
-
-#EXTINF:-1 tvg-id="EbonyTVbyLionsgate.us" tvg-name="Ebony TV by Lionsgate" group-title="Movies;Series" tvg-language="eng" tvg-quality="1080p",Ebony TV by Lionsgate
 https://amg00353-lionsgatestudios-amg00353c11-xumo-us-2108.playouts.now.amagi.tv/EbonyTV-pl/playlist.m3u8
 
 #EXTINF:-1 tvg-id="EbonyTVbyLionsgate.us" tvg-name="Ebony TV by Lionsgate" group-title="Movies;Series" tvg-language="eng" tvg-quality="1080p",Ebony TV by Lionsgate
@@ -680,6 +677,9 @@ https://dash2.antik.sk/live/test_film_drama_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="Frasier.us" tvg-name="Frasier" group-title="Series" tvg-language="eng" tvg-quality="720p",Frasier
 https://jmp2.uk/plu-62f4f90e39183b000769f12b.m3u8
 
+#EXTINF:-1 tvg-id="FreeTVSeriesGlobal.il" tvg-name="FreeTV Series Global" group-title="Series" tvg-language="heb" tvg-quality="576i",FreeTV Series Global
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_global/live.livx/playlist.m3u8
+
 #EXTINF:-1 tvg-id="FrequenceNovelas.fr" tvg-name="Frequence Novelas" group-title="Series" tvg-language="fra" tvg-quality="1080p",Frequence Novelas
 https://d20oth1416y9a1.cloudfront.net/playlist/amg00711-zylofast-frequencenovelas-rakutenus/playlist.m3u8
 
@@ -724,9 +724,6 @@ https://jmp2.uk/plu-5f7794162a4559000781fc12.m3u8
 
 #EXTINF:-1 tvg-id="HappyDays.us" tvg-name="Happy Days" group-title="Series" tvg-language="eng" tvg-quality="720p",Happy Days
 https://jmp2.uk/plu-62e917b5e354cf0007b97a67.m3u8
-
-#EXTINF:-1 tvg-id="HauntTV.ca" tvg-name="HauntTV" group-title="Series" tvg-language="eng" tvg-quality="720p",HauntTV
-https://aegis-cloudfront-1.tubi.video/69da419c-6bb2-473f-98c3-246153fc909b/playlist.m3u8
 
 #EXTINF:-1 tvg-id="HauntTV.ca" tvg-name="HauntTV" group-title="Series" tvg-language="eng" tvg-quality="1080p",HauntTV
 https://amg00346-vizioinc-haunttvus-vizio-vizious-gczvd.amagi.tv/playlist/amg00346-vizioinc-haunttvus-vizio-vizious/playlist.m3u8
@@ -1032,8 +1029,8 @@ https://jmp2.uk/plu-5fcea93ffcf94500071c4b2f.m3u8
 #EXTINF:-1 tvg-id="KenanKel.us" tvg-name="Kenan & Kel" group-title="Series" tvg-language="por" tvg-quality="720p",Kenan & Kel
 https://jmp2.uk/plu-5ffcc5130fd98c0007f2e216.m3u8
 
-#EXTINF:-1 tvg-id="LaRosadeGuadalupe.us" tvg-name="La Rosa de Guadalupe" group-title="Series" tvg-language="spa" tvg-quality="360p",La Rosa de Guadalupe
-https://app.viloud.tv/hls/channel/9c88161fe675b59d4b008c776f033960.m3u8
+#EXTINF:-1 tvg-id="LaRosadeGuadalupe.us" tvg-name="La Rosa de Guadalupe" group-title="Series" tvg-language="spa" tvg-quality="576p",La Rosa de Guadalupe
+http://192.168.1.36:8080/canal.m3u8
 
 #EXTINF:-1 tvg-id="LatinaClasicos.pe" tvg-name="Latina Clasicos" group-title="Series" tvg-language="spa" tvg-quality="1080p",Latina Clasicos
 http://45.171.108.253:8888/LATINA/index.m3u8
@@ -1121,9 +1118,6 @@ http://15.204.196.147:22880/MEGAFICCION-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
 
 #EXTINF:-1 tvg-id="MemoriasTVSeries.co" tvg-name="Memorias TV Series" group-title="Series" tvg-language="spa" tvg-quality="1080p",Memorias TV Series
 http://190.60.41.52:25000/play/a053/index.m3u8
-
-#EXTINF:-1 tvg-id="MidsomerMurders.us" tvg-name="Midsomer Murders" group-title="Series" tvg-language="eng" tvg-quality="720p",Midsomer Murders
-https://aegis-cloudfront-1.tubi.video/d76934f9-bea8-4cc2-a812-c2e8a9c5d40a/playlist.m3u8
 
 #EXTINF:-1 tvg-id="MidsomerMurders.us" tvg-name="Midsomer Murders" group-title="Series" tvg-language="eng" tvg-quality="1080p",Midsomer Murders
 https://all3media-midsomer-1-us.roku.wurl.tv/playlist.m3u8
@@ -1337,9 +1331,6 @@ https://vmttv.dpdns.org/tv360?id=175
 
 #EXTINF:-1 tvg-id="OSNSeriesPrime.ae" tvg-name="OSN Series Prime" group-title="Series" tvg-language="eng" tvg-quality="1080p",OSN Series Prime
 http://edge01.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8
-
-#EXTINF:-1 tvg-id="OuterSphere.us" tvg-name="OuterSphere" group-title="Movies;Series" tvg-language="eng" tvg-quality="1080p",OuterSphere
-https://aegis-cloudfront-1.tubi.video/27de4f2e-7f9c-418a-9b0d-e4b35b0843a0/playlist.m3u8
 
 #EXTINF:-1 tvg-id="OuterSphere.us" tvg-name="OuterSphere" group-title="Movies;Series" tvg-language="eng" tvg-quality="1080p",OuterSphere
 https://amg00353-amg00353c17-vizio-us-2569.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-outersphere-vizious/playlist.m3u8
@@ -1877,9 +1868,6 @@ https://amg00426-lds-amg00426c11-rakuten-uk-3888.playouts.now.amagi.tv/playlist.
 #EXTINF:-1 tvg-id="TheChatShowChannel.uk" tvg-name="The Chat Show Channel" group-title="Comedy;Series" tvg-language="eng" tvg-quality="1080p",The Chat Show Channel
 https://amg00426-littledotstudio-thechatshow-samsungnz-uqmtt.amagi.tv/playlist/amg00426-littledotstudio-thechatshow-samsungnz/playlist.m3u8
 
-#EXTINF:-1 tvg-id="TheConners.us" tvg-name="The Conners" group-title="Comedy;Series" tvg-language="eng" tvg-quality="720p",The Conners
-https://aegis-cloudfront-1.tubi.video/e08080ff-3d87-4d9e-a156-91554fd2e39b/playlist.m3u8
-
 #EXTINF:-1 tvg-id="TheConners.us" tvg-name="The Conners" group-title="Comedy;Series" tvg-language="eng" tvg-quality="1080p",The Conners
 https://amg00353-amg00353c36-xumo-us-3803.playouts.now.amagi.tv/playlist.m3u8
 
@@ -1982,6 +1970,9 @@ https://pb-yxy31pwnm3mp2.akamaized.net/v1/aenetworks_tinyhousenation_1/samsunghe
 #EXTINF:-1 tvg-id="TLPlus.sv" tvg-name="TL+" group-title="Animation;Entertainment;Series" tvg-language="spa" tvg-quality="1080p",TL+
 https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u8
 
+#EXTINF:-1 tvg-id="TLPlusSantaAna.sv" tvg-name="TL+ Santa Ana" group-title="Animation;Entertainment;Family;General;Series" tvg-language="spa" tvg-quality="1080p",TL+ Santa Ana
+https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/master.m3u8
+
 #EXTINF:-1 tvg-id="TLPlusSantaAna.sv" tvg-name="TL+ Santa Ana" group-title="Animation;Entertainment;Family;General;Series" tvg-language="spa" tvg-quality="720p",TL+ Santa Ana
 https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/mono.ts.m3u8
 
@@ -2032,8 +2023,8 @@ https://amg00711-zylo-amg00711c3-rakuten-es-5794.playouts.now.amagi.tv/playlist/
 #EXTINF:-1 tvg-id="TodoNovelas.es" tvg-name="Todo Novelas" group-title="Series" tvg-language="spa" tvg-quality="1080p",Todo Novelas
 https://dtsszjrztq9ti.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yshah5p4v45g1/ToDoNovelas_ES.m3u8
 
-#EXTINF:-1 tvg-id="TopCrime.it" tvg-name="Top Crime" group-title="Series" tvg-language="ita" tvg-quality="576i",Top Crime
-https://live3-mediaset-it.akamaized.net/content/hls_h0_clr_vos/live/channel(lt)/index.m3u8
+#EXTINF:-1 tvg-id="TopCrime.it" tvg-name="Top Crime" group-title="Series" tvg-language="ita" tvg-quality="1080p",Top Crime
+https://live02-seg.msf.cdn.mediaset.net/live/ch-lt/lt-clr.isml/index.m3u8
 
 #EXTINF:-1 tvg-id="Tosh0.us" tvg-name="Tosh.0" group-title="Series" tvg-language="eng" tvg-quality="480i",Tosh.0
 https://jmp2.uk/plu-5dae084727c8af0009fe40a4.m3u8

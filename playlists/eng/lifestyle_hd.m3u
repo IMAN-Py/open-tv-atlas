@@ -8,9 +8,6 @@ https://30a-tv.com/feeds/vidaa/luxelife.m3u8
 #EXTINF:-1 tvg-id="9Life.au" tvg-name="9Life" group-title="Lifestyle" tvg-language="eng" tvg-quality="720p",9Life
 https://9now-livestreams.akamaized.net/hls/live/2008313/life-syd/master.m3u8
 
-#EXTINF:-1 tvg-id="AntiquesRoadTrip.us" tvg-name="Antiques Road Trip" group-title="Lifestyle" tvg-language="eng" tvg-quality="720p",Antiques Road Trip
-https://aegis-cloudfront-1.tubi.video/b42ac280-5300-4db0-8a63-2ec2e52c5b5c/playlist.m3u8
-
 #EXTINF:-1 tvg-id="AntiquesRoadTrip.us" tvg-name="Antiques Road Trip" group-title="Lifestyle" tvg-language="eng" tvg-quality="1080p",Antiques Road Trip
 https://amg02333-pbs-amg02333c1-samsung-au-1253.playouts.now.amagi.tv/PBSD-AntiquesRoadTripSF-samsung/playlist.m3u8
 
@@ -49,6 +46,9 @@ https://jmp2.uk/plu-63c6a1c46d126a000760b91c.m3u8
 
 #EXTINF:-1 tvg-id="Boligkobiblinde.se" tvg-name="Boligkob i blinde" group-title="Cooking;Lifestyle" tvg-language="dan;eng" tvg-quality="720p",Boligkob i blinde
 https://jmp2.uk/plu-63c6a27a4faf1c0007b48f7b.m3u8
+
+#EXTINF:-1 tvg-id="Bravo.us" tvg-name="Bravo" group-title="Entertainment;Lifestyle" tvg-language="eng" tvg-quality="720p",Bravo
+http://41.205.93.154/BRAVO/index.m3u8
 
 #EXTINF:-1 tvg-id="BuyingBlindDenmark.se" tvg-name="Buying Blind Denmark" group-title="Cooking;Lifestyle" tvg-language="eng;swe" tvg-quality="720p",Buying Blind Denmark
 https://jmp2.uk/plu-63c6a7544faf1c0007b496d7.m3u8

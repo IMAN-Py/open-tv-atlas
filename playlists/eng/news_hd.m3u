@@ -394,6 +394,9 @@ https://0472.org/hls/cgtn.m3u8
 #EXTINF:-1 tvg-id="CGTN.cn" tvg-name="CGTN" group-title="News" tvg-language="eng;zho" tvg-quality="1080p",CGTN
 https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
 
+#EXTINF:-1 tvg-id="CGTN.cn" tvg-name="CGTN" group-title="News" tvg-language="eng;zho" tvg-quality="720p",CGTN
+https://cdn-6.nxplay.com.br/CGTN/index.m3u8
+
 #EXTINF:-1 tvg-id="CGTN.cn" tvg-name="CGTN" group-title="News" tvg-language="eng;zho" tvg-quality="1080p",CGTN
 https://english-livebkali.cgtn.com/live/encgtn.m3u8
 
@@ -631,6 +634,9 @@ https://livehub-voidnet.onrender.com/cluster/streamcore/in/INDIATODAY_StreamOrch
 
 #EXTINF:-1 tvg-id="IndywoodTV.in" tvg-name="Indywood TV" group-title="Movies;News" tvg-language="eng" tvg-quality="720p",Indywood TV
 https://43wrzjnpqoxe-hls-live.wmncdn.net/indywood/indywoodtv/index.m3u8
+
+#EXTINF:-1 tvg-id="KTV2.kw" tvg-name="KTV 2" group-title="Culture;News" tvg-language="eng" tvg-quality="1080p",KTV 2
+http://edge01.cdn.omxx.net/live/ar/kw/xx/kuwait_2/index.m3u8
 
 #EXTINF:-1 tvg-id="KTV2.kw" tvg-name="KTV 2" group-title="Culture;News" tvg-language="eng" tvg-quality="1080p",KTV 2
 https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist.m3u8
@@ -914,6 +920,21 @@ https://prudentmcdn.rixcast.com/prudentm.m3u8
 
 #EXTINF:-1 tvg-id="PublicNews.pk" tvg-name="Public News" group-title="News" tvg-language="eng" tvg-quality="1080p",Public News
 http://103.250.28.74:8000/play/a04g/index.m3u8
+
+#EXTINF:-1 tvg-id="RealAmericasVoice.us" tvg-name="Real America's Voice" group-title="News" tvg-language="eng" tvg-quality="1080p",Real America's Voice
+https://2-fss-2.streamhoster.com/pl_118/206858-4404454-1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RealAmericasVoice.us" tvg-name="Real America's Voice" group-title="News" tvg-language="eng" tvg-quality="720p",Real America's Voice
+https://a-cdn.klowdtv.com/live2/rav_720p/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RealAmericasVoice.us" tvg-name="Real America's Voice" group-title="News" tvg-language="eng" tvg-quality="720p",Real America's Voice
+https://cba95922.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQW1lcmljYXNWb2ljZV9ITFM/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RealAmericasVoice.us" tvg-name="Real America's Voice" group-title="News" tvg-language="eng" tvg-quality="720p",Real America's Voice
+https://d2jiqiw4g5lj5k.cloudfront.net/AVSamsung/AVSamsung.m3u8
+
+#EXTINF:-1 tvg-id="RealAmericasVoice.us" tvg-name="Real America's Voice" group-title="News" tvg-language="eng" tvg-quality="1080p",Real America's Voice
+https://stream.weathernationtv.com/RAVStirr_poekxujeisurekugzezyg/O1/playlistSCTE35.m3u8
 
 #EXTINF:-1 tvg-id="RepublicTV.in" tvg-name="Republic TV" group-title="News" tvg-language="eng" tvg-quality="1080p",Republic TV
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/2e31d831f08640ff92f65003bdc89991/index.m3u8

@@ -39,6 +39,9 @@ https://d25tgymtnqzu8s.cloudfront.net/smil:berita/playlist.m3u8?id=5
 #EXTINF:-1 tvg-id="BingtuanSatelliteTV.cn" tvg-name="Bingtuan Satellite TV" group-title="Uncategorized" tvg-language="zho" tvg-quality="540p",Bingtuan Satellite TV
 http://112.25.48.68/live/program/live/btws/1300000/mnf.m3u8
 
+#EXTINF:-1 tvg-id="BRTVKakuChildrensChannel.cn" tvg-name="BRTV Kaku Childrens Channel" group-title="Kids" tvg-language="zho" tvg-quality="1080p",BRTV Kaku Childrens Channel
+http://221.120.140.115:8000/play/a01f
+
 #EXTINF:-1 tvg-id="BRTVKakuChildrensChannel.cn" tvg-name="BRTV Kaku Childrens Channel" group-title="Kids" tvg-language="zho" tvg-quality="576i",BRTV Kaku Childrens Channel
 http://223.111.191.105/downflv.brtvcloud.com/kkkkasd/winfr.m3u8
 
@@ -204,6 +207,9 @@ https://0472.org/hls/cgtn.m3u8
 
 #EXTINF:-1 tvg-id="CGTN.cn" tvg-name="CGTN" group-title="News" tvg-language="eng;zho" tvg-quality="1080p",CGTN
 https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
+
+#EXTINF:-1 tvg-id="CGTN.cn" tvg-name="CGTN" group-title="News" tvg-language="eng;zho" tvg-quality="720p",CGTN
+https://cdn-6.nxplay.com.br/CGTN/index.m3u8
 
 #EXTINF:-1 tvg-id="CGTN.cn" tvg-name="CGTN" group-title="News" tvg-language="eng;zho" tvg-quality="576i",CGTN
 https://dash4.antik.sk/live/test_cgtn/playlist.m3u8
@@ -644,9 +650,6 @@ https://cdn4.skygo.mn/live/disk1/Lotus/HLSv3-FTA/Lotus.m3u8
 
 #EXTINF:-1 tvg-id="LotusTV.mo" tvg-name="Lotus TV" group-title="General" tvg-language="eng;yue;zho" tvg-quality="576i",Lotus TV
 https://play-sh.quklive.com/live/1780907795235397.m3u8
-
-#EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" group-title="Outdoor" tvg-language="bul;ces;eng;hun;rus;spa;tur;zho" tvg-quality="1080p",Love Nature
-https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8
 
 #EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" group-title="Outdoor" tvg-language="bul;ces;eng;hun;rus;spa;tur;zho" tvg-quality="1080p",Love Nature
 https://amg01515-amg01515c26-xumo-us-4765.playouts.now.amagi.tv/playlist.m3u8

@@ -8,6 +8,9 @@ https://cdnbarinas.tvzamora.com/antv/index.m3u8
 #EXTINF:-1 tvg-id="ATL26.us" tvg-name="ATL 26" group-title="Legislative" tvg-language="eng;spa" tvg-quality="480i",ATL 26
 https://securestream11.champds.com/LIVE/AtlantaGALIVE/AtlantaGALIVE.m3u8
 
+#EXTINF:-1 tvg-id="Canal9CongresodelaRepublica.gt" tvg-name="Canal 9 Congreso de la Republica" group-title="Legislative" tvg-language="spa" tvg-quality="576i",Canal 9 Congreso de la Republica
+http://200.115.96.61:9090/play/a0l2/index.m3u8
+
 #EXTINF:-1 tvg-id="CanalCongreso.co" tvg-name="Canal Congreso" group-title="Legislative" tvg-language="spa" tvg-quality="1080p",Canal Congreso
 http://138.121.15.230:9002/CANAL-CONGRESO/index.m3u8
 

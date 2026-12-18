@@ -48,6 +48,9 @@ https://streaming.sattvgo.com.br/HBO_POP_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="HBOSignature.br" tvg-name="HBO Signature" group-title="Movies" tvg-language="por" tvg-quality="720p",HBO Signature
 https://streaming.sattvgo.com.br/HBO_SIGNATURE/playlist.m3u8
 
+#EXTINF:-1 tvg-id="HBOPlus.br" tvg-name="HBO+" group-title="Movies" tvg-language="por" tvg-quality="720p",HBO+
+https://streaming.sattvgo.com.br/HBO_PLUS/playlist.m3u8
+
 #EXTINF:-1 tvg-id="KuriakosCine.pt" tvg-name="Kuriakos Cine" group-title="Movies" tvg-language="por" tvg-quality="1080p",Kuriakos Cine
 https://w2.manasat.com/kcine/smil:kcine.smil/playlist.m3u8
 
@@ -104,6 +107,18 @@ https://jmp2.uk/plu-663b9de4f999220008230fa8.m3u8
 
 #EXTINF:-1 tvg-id="PlutoTVTerrorTrash.us" tvg-name="Pluto TV Terror Trash" group-title="Movies" tvg-language="por" tvg-quality="720p",Pluto TV Terror Trash
 https://jmp2.uk/plu-66aa67493a4ad2000806d91b.m3u8
+
+#EXTINF:-1 tvg-id="SonyChannel.br" tvg-name="Sony Channel" group-title="Movies" tvg-language="por" tvg-quality="720p",Sony Channel
+http://170.83.16.50/SONY_CHANNEL/index.m3u8
+
+#EXTINF:-1 tvg-id="SonyChannel.br" tvg-name="Sony Channel" group-title="Movies" tvg-language="por" tvg-quality="720p",Sony Channel
+https://cdn-5.nxplay.com.br/SONY_CHANNEL/index.m3u8
+
+#EXTINF:-1 tvg-id="SonyChannel.br" tvg-name="Sony Channel" group-title="Movies" tvg-language="por" tvg-quality="720p",Sony Channel
+https://cdn-6.nxplay.com.br/SONY_CHANNEL/index.m3u8
+
+#EXTINF:-1 tvg-id="SonyChannel.br" tvg-name="Sony Channel" group-title="Movies" tvg-language="por" tvg-quality="720p",Sony Channel
+https://streaming.sattvgo.com.br/SONY_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SonyMovies.br" tvg-name="Sony Movies" group-title="Movies" tvg-language="por" tvg-quality="720p",Sony Movies
 http://170.83.16.50/SONY_MOVIES/index.m3u8

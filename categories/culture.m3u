@@ -17,6 +17,9 @@ https://video1.getstreamhosting.com:1936/8490/8490/playlist.m3u8
 #EXTINF:-1 tvg-id="AfrocultureTV.ci" tvg-name="Afroculture TV" group-title="Culture" tvg-language="fra" tvg-quality="576i",Afroculture TV
 https://streamtv.cmediahosthosting.net:3836/live/myafroculturelive.m3u8
 
+#EXTINF:-1 tvg-id="AlSafwa.ae" tvg-name="Al Safwa" group-title="Culture;News" tvg-language="ara" tvg-quality="540p",Al Safwa
+http://edge01.cdn.omxx.net/live/ar/ae/osn/safwah/index.m3u8
+
 #EXTINF:-1 tvg-id="AlternaTV.ar" tvg-name="AlternaTV" group-title="Culture;Documentary;Entertainment;General;Movies;Music" tvg-language="spa" tvg-quality="720p",AlternaTV
 https://tv.alterna.ar/web/live.m3u8
 
@@ -108,9 +111,6 @@ https://reflect-stream-bronxnet.cablecast.tv/live-7/live/stream-3/live.m3u8
 
 #EXTINF:-1 tvg-id="CMalayalamTV.ca" tvg-name="C Malayalam TV" group-title="Culture" tvg-language="mal" tvg-quality="1080p",C Malayalam TV
 https://2-fss-2.streamhoster.com/pl_120/206508-3261972-1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Canal17RTVD.do" tvg-name="Canal 17 RTVD" group-title="Culture" tvg-language="spa" tvg-quality="1080p",Canal 17 RTVD
-https://cdn.protvradiostream.com/rtvd17/ngrp:rtvd17_all/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CanalDiplomatico.ve" tvg-name="Canal Diplomatico" group-title="Culture" tvg-language="spa" tvg-quality="480i",Canal Diplomatico
 https://master.myplaytv.com:2020/hls/canaldiplomatico/canaldiplomatico.m3u8
@@ -307,6 +307,9 @@ https://jalworldiptv.vercel.app/iptv/imaitv/playlist.m3u8
 http://streamipcf.akamaized.net/live/_definst_/smil:liveabr.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="IRIB4.ir" tvg-name="IRIB 4" group-title="Culture" tvg-language="fas" tvg-quality="576p",IRIB 4
+http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_4/index.m3u8
+
+#EXTINF:-1 tvg-id="IRIB4.ir" tvg-name="IRIB 4" group-title="Culture" tvg-language="fas" tvg-quality="576p",IRIB 4
 https://ncdn.telewebion.ir/tv4/live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="IshtarTV.iq" tvg-name="Ishtar TV" group-title="Culture;Music;Religious" tvg-language="ara" tvg-quality="1080p",Ishtar TV
@@ -365,6 +368,9 @@ https://komhls.wns.live/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="KRT.tr" tvg-name="KRT" group-title="Culture" tvg-language="tur" tvg-quality="1080p",KRT
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8
+
+#EXTINF:-1 tvg-id="KTV2.kw" tvg-name="KTV 2" group-title="Culture;News" tvg-language="eng" tvg-quality="1080p",KTV 2
+http://edge01.cdn.omxx.net/live/ar/kw/xx/kuwait_2/index.m3u8
 
 #EXTINF:-1 tvg-id="KTV2.kw" tvg-name="KTV 2" group-title="Culture;News" tvg-language="eng" tvg-quality="1080p",KTV 2
 https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist.m3u8

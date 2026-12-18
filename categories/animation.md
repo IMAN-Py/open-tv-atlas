@@ -4,7 +4,7 @@
 
 Browse live animation channels from the iptv-org collection. Use the worldwide M3U playlist or choose a language below. English appears first, followed by Farsi, then the other available languages.
 
-**136 channels · 244 stream entries**
+**137 channels · 247 stream entries**
 
 ## All languages
 
@@ -36,10 +36,10 @@ https://iman-py.github.io/open-tv-atlas/categories/animation.m3u
 | [Latvian](../playlists/lav/README.md) | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/lav/animation.m3u` |
 | [Norwegian](../playlists/nor/README.md) | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/animation.m3u` |
 | [Polish](../playlists/pol/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/animation.m3u` |
-| [Portuguese](../playlists/por/README.md) | 20 | 42 | `https://iman-py.github.io/open-tv-atlas/playlists/por/animation.m3u` |
+| [Portuguese](../playlists/por/README.md) | 20 | 43 | `https://iman-py.github.io/open-tv-atlas/playlists/por/animation.m3u` |
 | [Romanian](../playlists/ron/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/animation.m3u` |
 | [Russian](../playlists/rus/README.md) | 7 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/animation.m3u` |
-| [Spanish](../playlists/spa/README.md) | 38 | 71 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/animation.m3u` |
+| [Spanish](../playlists/spa/README.md) | 39 | 71 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/animation.m3u` |
 | [Swedish](../playlists/swe/README.md) | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/animation.m3u` |
 | [Thai](../playlists/tha/README.md) | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tha/animation.m3u` |
 | [Turkish](../playlists/tur/README.md) | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/animation.m3u` |

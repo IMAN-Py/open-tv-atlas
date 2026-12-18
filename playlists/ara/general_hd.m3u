@@ -68,6 +68,9 @@ https://svs.itworkscdn.net/kablatvlive/kabtv1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlWoustaTV.ae" tvg-name="Al Wousta TV" group-title="General" tvg-language="ara" tvg-quality="1080p",Al Wousta TV
 https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8
 
+#EXTINF:-1 tvg-id="AlBawadiTV.kw" tvg-name="Al-Bawadi TV" group-title="General" tvg-language="ara" tvg-quality="720p",Al-Bawadi TV
+http://edge01.cdn.omxx.net/live/ar/kw/xx/albawadi/index.m3u8
+
 #EXTINF:-1 tvg-id="AlawlaTV.iq" tvg-name="Alawla TV" group-title="General" tvg-language="ara" tvg-quality="1080p",Alawla TV
 https://live.alawla.tv/hls/stream.m3u8
 
@@ -91,6 +94,12 @@ http://edge01.cdn.omxx.net/live/ar/bh/xx/bahrain/index.m3u8
 
 #EXTINF:-1 tvg-id="BahrainTV.bh" tvg-name="Bahrain TV" group-title="General" tvg-language="ara" tvg-quality="720p",Bahrain TV
 https://5c7b683162943.streamlock.net/live/ngrp:bahraintvmain_all/playlist.m3u8
+
+#EXTINF:-1 tvg-id="beIN4K.qa" tvg-name="beIN 4K" group-title="General" tvg-language="ara" tvg-quality="2160p",beIN 4K
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_4k_hdr/index.m3u8
+
+#EXTINF:-1 tvg-id="CBC.eg" tvg-name="CBC" group-title="General" tvg-language="ara" tvg-quality="1080p",CBC
+http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8
 
 #EXTINF:-1 tvg-id="ChadaTV.ma" tvg-name="Chada TV" group-title="General" tvg-language="ara" tvg-quality="720p",Chada TV
 https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8
@@ -154,6 +163,9 @@ https://m3u8-byte.alwaysdata.net/live/13.m3u8
 
 #EXTINF:-1 tvg-id="JordanTV.jo" tvg-name="Jordan TV" group-title="General" tvg-language="ara" tvg-quality="1080p",Jordan TV
 https://jrtv-live.ercdn.net/jordanhd/jordanhd.m3u8
+
+#EXTINF:-1 tvg-id="KTV1.kw" tvg-name="KTV 1" group-title="General" tvg-language="ara" tvg-quality="1080p",KTV 1
+http://edge01.cdn.omxx.net/live/ar/kw/xx/kuwait_1/index.m3u8
 
 #EXTINF:-1 tvg-id="KTV1.kw" tvg-name="KTV 1" group-title="General" tvg-language="ara" tvg-quality="1080p",KTV 1
 https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist.m3u8
@@ -220,6 +232,9 @@ https://ncdn.telewebion.ir/palestine/live/playlist.m3u8
 https://cdn.bestream.io/prime/prime.m3u8
 
 #EXTINF:-1 tvg-id="QatarTelevision.qa" tvg-name="Qatar Television" group-title="General" tvg-language="ara" tvg-quality="1080p",Qatar Television
+http://edge01.cdn.omxx.net/live/ar/qa/xx/qatar_1/index.m3u8
+
+#EXTINF:-1 tvg-id="QatarTelevision.qa" tvg-name="Qatar Television" group-title="General" tvg-language="ara" tvg-quality="1080p",Qatar Television
 https://live.kwikmotion.com/qtv1live/qtv1.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="QatarTelevision.qa" tvg-name="Qatar Television" group-title="General" tvg-language="ara" tvg-quality="1080p",Qatar Television
@@ -227,6 +242,9 @@ https://qatartv.akamaized.net/hls/live/20000609/qtv1/master.m3u8
 
 #EXTINF:-1 tvg-id="QatarTelevision.qa" tvg-name="Qatar Television" group-title="General" tvg-language="ara" tvg-quality="720p",Qatar Television
 https://streamer1.qna.org.qa/148133273_live/148133273_63.sdp/playlist.m3u8
+
+#EXTINF:-1 tvg-id="QatarTelevision2.qa" tvg-name="Qatar Television 2" group-title="General" tvg-language="ara" tvg-quality="1080p",Qatar Television 2
+http://edge01.cdn.omxx.net/live/ar/qa/xx/qatar_2/index.m3u8
 
 #EXTINF:-1 tvg-id="QatarTelevision2.qa" tvg-name="Qatar Television 2" group-title="General" tvg-language="ara" tvg-quality="1080p",Qatar Television 2
 https://live.kwikmotion.com/qtv2live/qtv2.smil/playlist.m3u8

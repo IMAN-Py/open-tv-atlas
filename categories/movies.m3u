@@ -212,6 +212,9 @@ https://p-tr1.planetcast.in/asianet/master.m3u8
 #EXTINF:-1 tvg-id="AsianetMovies.in" tvg-name="Asianet Movies" group-title="Movies" tvg-language="mal" tvg-quality="396p",Asianet Movies
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8
 
+#EXTINF:-1 tvg-id="Atrescine.es" tvg-name="Atrescine" group-title="Movies" tvg-language="spa" tvg-quality="1080i",Atrescine
+http://138.59.177.78:9999/play/a0fv/index.m3u8
+
 #EXTINF:-1 tvg-id="AuroraMediaFilms.gt" tvg-name="Aurora Media Films" group-title="Movies" tvg-language="spa" tvg-quality="720p",Aurora Media Films
 https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8
 
@@ -298,6 +301,9 @@ http://138.121.15.230:9002/AXN/index.m3u8
 
 #EXTINF:-1 tvg-id="AXNLatinAmerica.us" tvg-name="AXN Latin America" group-title="Movies" tvg-language="spa" tvg-quality="1080p",AXN Latin America
 http://181.78.8.199:8000/play/a0cu/index.m3u8
+
+#EXTINF:-1 tvg-id="AXNLatinAmerica.us" tvg-name="AXN Latin America" group-title="Movies" tvg-language="spa" tvg-quality="1080p",AXN Latin America
+http://200.115.96.61:9090/play/a045/index.m3u8
 
 #EXTINF:-1 tvg-id="AXNLatinAmerica.us" tvg-name="AXN Latin America" group-title="Movies" tvg-language="spa" tvg-quality="1080p",AXN Latin America
 http://38.250.174.39:8199/play/a03e/index.m3u8
@@ -872,9 +878,6 @@ https://dqi7ayt2o24fn.cloudfront.net/playlist.m3u8
 http://111.59.139.85:11888/tsfile/live/1217_1.m3u8?key=txiptv
 
 #EXTINF:-1 tvg-id="EbonyTVbyLionsgate.us" tvg-name="Ebony TV by Lionsgate" group-title="Movies;Series" tvg-language="eng" tvg-quality="1080p",Ebony TV by Lionsgate
-https://aegis-cloudfront-1.tubi.video/a0ad4b53-ab3a-48dd-be12-bc7f533c372c/playlist.m3u8
-
-#EXTINF:-1 tvg-id="EbonyTVbyLionsgate.us" tvg-name="Ebony TV by Lionsgate" group-title="Movies;Series" tvg-language="eng" tvg-quality="1080p",Ebony TV by Lionsgate
 https://amg00353-lionsgatestudios-amg00353c11-xumo-us-2108.playouts.now.amagi.tv/EbonyTV-pl/playlist.m3u8
 
 #EXTINF:-1 tvg-id="EbonyTVbyLionsgate.us" tvg-name="Ebony TV by Lionsgate" group-title="Movies;Series" tvg-language="eng" tvg-quality="1080p",Ebony TV by Lionsgate
@@ -1117,8 +1120,32 @@ http://45.186.254.75:8000/play/a07j/index.m3u8
 #EXTINF:-1 tvg-id="FreeTVMovies10Stars.il" tvg-name="FreeTV Movies 10 Stars" group-title="Movies" tvg-language="eng;heb" tvg-quality="576i",FreeTV Movies 10 Stars
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_10/live.livx/playlist.m3u8
 
+#EXTINF:-1 tvg-id="FreeTVMoviesAction.il" tvg-name="FreeTV Movies Action" group-title="Movies" tvg-language="heb" tvg-quality="576i",FreeTV Movies Action
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_action/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FreeTVMoviesComedy.il" tvg-name="FreeTV Movies Comedy" group-title="Movies" tvg-language="heb" tvg-quality="576i",FreeTV Movies Comedy
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_comedy/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FreeTVMoviesDrama.il" tvg-name="FreeTV Movies Drama" group-title="Movies" tvg-language="heb" tvg-quality="576i",FreeTV Movies Drama
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_drama/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FreeTVMoviesFamily.il" tvg-name="FreeTV Movies Family" group-title="Movies" tvg-language="eng;heb" tvg-quality="576i",FreeTV Movies Family
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_family/live.livx/playlist.m3u8
+
 #EXTINF:-1 tvg-id="FreeTVMoviesFeelGood.il" tvg-name="FreeTV Movies Feel Good" group-title="Movies" tvg-language="eng;fra;heb" tvg-quality="1080p",FreeTV Movies Feel Good
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FreeTVMoviesHorror.il" tvg-name="FreeTV Movies Horror" group-title="Movies" tvg-language="heb" tvg-quality="576i",FreeTV Movies Horror
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_horror/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FreeTVMoviesIsraeli.il" tvg-name="FreeTV Movies Israeli" group-title="Movies" tvg-language="heb" tvg-quality="576i",FreeTV Movies Israeli
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_israeli_movies/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FreeTVMoviesRomantic.il" tvg-name="FreeTV Movies Romantic" group-title="Movies" tvg-language="heb" tvg-quality="576i",FreeTV Movies Romantic
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_romance/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FreeTVMoviesThriller.il" tvg-name="FreeTV Movies Thriller" group-title="Movies" tvg-language="heb" tvg-quality="576i",FreeTV Movies Thriller
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_thriller/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="FrightFlix.us" tvg-name="FrightFlix" group-title="Movies" tvg-language="eng" tvg-quality="720p",FrightFlix
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2229
@@ -1381,6 +1408,9 @@ https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/HBO_Xtreme/chunks.m3u8
 #EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us" tvg-name="HBO Xtreme Latin America" group-title="Movies;Series" tvg-language="spa" tvg-quality="1080p",HBO Xtreme Latin America
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 https://cdnbarinas.tvzamora.com/hboxtreme/index.m3u8
+
+#EXTINF:-1 tvg-id="HBOPlus.br" tvg-name="HBO+" group-title="Movies" tvg-language="por" tvg-quality="720p",HBO+
+https://streaming.sattvgo.com.br/HBO_PLUS/playlist.m3u8
 
 #EXTINF:-1 tvg-id="HBOPlusLatinAmerica.us" tvg-name="HBO+ Latin America" group-title="Movies" tvg-language="spa" tvg-quality="720p",HBO+ Latin America
 http://15.204.246.24:8080/HBOPlusHD/index.m3u8
@@ -1652,9 +1682,6 @@ https://fta.ektv.in/live/47/47_0.m3u8
 
 #EXTINF:-1 tvg-id="ManoranjanMovies.in" tvg-name="Manoranjan Movies" group-title="Movies" tvg-language="pan" tvg-quality="576p",Manoranjan Movies
 https://mumt04.tangotv.in/m18aqlK4MANORANJANMOVIES/index.m3u8
-
-#EXTINF:-1 tvg-id="MaverickBlackCinema.us" tvg-name="Maverick Black Cinema" group-title="Movies" tvg-language="eng" tvg-quality="720p",Maverick Black Cinema
-https://aegis-cloudfront-1.tubi.video/55607a73-d5bd-4a09-979e-5933354469ee/playlist.m3u8
 
 #EXTINF:-1 tvg-id="MaverickBlackCinema.us" tvg-name="Maverick Black Cinema" group-title="Movies" tvg-language="eng" tvg-quality="720p",Maverick Black Cinema
 https://maverick-maverick-black-cinema-1-us.samsung.wurl.tv/playlist.m3u8
@@ -1967,9 +1994,6 @@ http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8
 
 #EXTINF:-1 tvg-id="OSNMoviesPremiere.ae" tvg-name="OSN Movies Premiere" group-title="Movies" tvg-language="eng" tvg-quality="720p",OSN Movies Premiere
 http://edge01.cdn.omxx.net:80/live/ar/ae/osn/movies_premiere/index.m3u8
-
-#EXTINF:-1 tvg-id="OuterSphere.us" tvg-name="OuterSphere" group-title="Movies;Series" tvg-language="eng" tvg-quality="1080p",OuterSphere
-https://aegis-cloudfront-1.tubi.video/27de4f2e-7f9c-418a-9b0d-e4b35b0843a0/playlist.m3u8
 
 #EXTINF:-1 tvg-id="OuterSphere.us" tvg-name="OuterSphere" group-title="Movies;Series" tvg-language="eng" tvg-quality="1080p",OuterSphere
 https://amg00353-amg00353c17-vizio-us-2569.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-outersphere-vizious/playlist.m3u8
@@ -2638,6 +2662,37 @@ https://samitaorigin.tangotv.in/SONERICINEMA/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="SonyCanalNovelas.us" tvg-name="Sony Canal Novelas" group-title="Movies" tvg-language="spa" tvg-quality="480i",Sony Canal Novelas
 https://a89829b8dca2471ab52ea9a57bc28a35.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/CanelaTV_SonyCanalNovelas/playlist.m3u8
 
+#EXTINF:-1 tvg-id="SonyChannel.ar" tvg-name="Sony Channel" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Sony Channel
+http://138.121.15.230:9002/SONY/index.m3u8
+
+#EXTINF:-1 tvg-id="SonyChannel.br" tvg-name="Sony Channel" group-title="Movies" tvg-language="por" tvg-quality="720p",Sony Channel
+http://170.83.16.50/SONY_CHANNEL/index.m3u8
+
+#EXTINF:-1 tvg-id="SonyChannel.br" tvg-name="Sony Channel" group-title="Movies" tvg-language="por" tvg-quality="720p",Sony Channel
+https://cdn-5.nxplay.com.br/SONY_CHANNEL/index.m3u8
+
+#EXTINF:-1 tvg-id="SonyChannel.br" tvg-name="Sony Channel" group-title="Movies" tvg-language="por" tvg-quality="720p",Sony Channel
+https://cdn-6.nxplay.com.br/SONY_CHANNEL/index.m3u8
+
+#EXTINF:-1 tvg-id="SonyChannel.br" tvg-name="Sony Channel" group-title="Movies" tvg-language="por" tvg-quality="720p",Sony Channel
+https://streaming.sattvgo.com.br/SONY_HD/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SonyChannel.mx" tvg-name="Sony Channel" group-title="Movies" tvg-language="spa" tvg-quality="720p",Sony Channel
+https://streaming.onnethn.com/SONY_HD/index.m3u8
+
+#EXTINF:-1 tvg-id="SonyChannelAndes.us" tvg-name="Sony Channel Andes" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Sony Channel Andes
+http://15.204.246.24:8080/SonyHD/index.m3u8
+
+#EXTINF:-1 tvg-id="SonyChannelAndes.us" tvg-name="Sony Channel Andes" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Sony Channel Andes
+http://190.93.224.42/SONY-CHANNEL/index.m3u8
+
+#EXTINF:-1 tvg-id="SonyChannelAndes.us" tvg-name="Sony Channel Andes" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Sony Channel Andes
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/sonychannel.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SonyChannelAndes.us" tvg-name="Sony Channel Andes" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Sony Channel Andes
+https://cdnbarinas.tvzamora.com/sony/index.m3u8
+
 #EXTINF:-1 tvg-id="SonyMax.in" tvg-name="Sony Max" group-title="Movies" tvg-language="hin" tvg-quality="720p",Sony Max
 https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
 
@@ -2655,6 +2710,9 @@ http://15.204.246.24:8080/SonyMoviesHD/index.m3u8
 
 #EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us" tvg-name="Sony Movies Latin America" group-title="Movies" tvg-language="spa" tvg-quality="720p",Sony Movies Latin America
 https://cdn-5.nxplay.com.br/SONY_MOVIES/index.m3u8
+
+#EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us" tvg-name="Sony Movies Latin America" group-title="Movies" tvg-language="spa" tvg-quality="720p",Sony Movies Latin America
+https://cdn-6.nxplay.com.br/SONY_MOVIES/index.m3u8
 
 #EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us" tvg-name="Sony Movies Latin America" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Sony Movies Latin America
 https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8
@@ -2813,6 +2871,9 @@ https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5
 #EXTINF:-1 tvg-id="TCM.us" tvg-name="TCM" group-title="Classic;Movies" tvg-language="eng" tvg-quality="720p",TCM
 https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5128000.m3u8
 
+#EXTINF:-1 tvg-id="TCMCinema.fr" tvg-name="TCM Cinema" group-title="Movies" tvg-language="eng;fra" tvg-quality="720p",TCM Cinema
+http://edge01.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
+
 #EXTINF:-1 tvg-id="TCMMiddleEast.us" tvg-name="TCM Middle East" group-title="Movies" tvg-language="eng" tvg-quality="1080p",TCM Middle East
 http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8
 
@@ -2876,6 +2937,12 @@ https://streams2.sofast.tv/ptnr-khabriya/title-TOLLY-TV-TEL_Khabriya/v1/master/6
 
 #EXTINF:-1 tvg-id="TollyTV.in" tvg-name="Tolly TV" group-title="Movies" tvg-language="tel" tvg-quality="1080p",Tolly TV
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/13b5735d-52c3-4be0-853d-e0ec0127e708/manifest.m3u8
+
+#EXTINF:-1 tvg-id="TribecaChannel.us" tvg-name="Tribeca Channel" group-title="Movies" tvg-language="eng" tvg-quality="1080p",Tribeca Channel
+https://amg02042-amg02042c43-vizio-us-11531.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TribecaChannel.us" tvg-name="Tribeca Channel" group-title="Movies" tvg-language="eng" tvg-quality="1080p",Tribeca Channel
+https://amg02507-giantpictures-tribeca-xumo-ey2b7.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TV21.ru" tvg-name="TV 21" group-title="Movies" tvg-language="rus" tvg-quality="576p",TV 21
 http://178.134.1.158:8081/TVXXI/index.m3u8
@@ -2979,6 +3046,9 @@ http://185.121.1.163:8083/TV1000/index.m3u8
 
 #EXTINF:-1 tvg-id="vijuTV1000.ru" tvg-name="viju TV1000" group-title="Movies" tvg-language="rus" tvg-quality="576p",viju TV1000
 https://fs.uplink.kz/viju_tv1000/mono.m3u8?token=onlinetv
+
+#EXTINF:-1 tvg-id="vijuTV1000action.ru" tvg-name="viju TV1000 action" group-title="Movies" tvg-language="rus" tvg-quality="1080p",viju TV1000 action
+http://edge01.cdn.omxx.net/live/ru/ru/unit/tv1000_action_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="vijuTV1000action.ru" tvg-name="viju TV1000 action" group-title="Movies" tvg-language="rus" tvg-quality="576p",viju TV1000 action
 https://fs.uplink.kz/viju_tv1000_action/mono.m3u8?token=onlinetv

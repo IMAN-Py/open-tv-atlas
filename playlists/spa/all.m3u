@@ -45,12 +45,6 @@ https://origin.dpsgo.com/ssai/event/g7_JOM0ORki9SR5RKHe-Kw/master.m3u8
 #EXTINF:-1 tvg-id="13C.cl" tvg-name="13C" group-title="Culture" tvg-language="spa" tvg-quality="1080p",13C
 https://origin.dpsgo.com/ssai/event/GI-9cp_bT8KcerLpZwkuhw/master.m3u8
 
-#EXTINF:-1 tvg-id="13E.cl" tvg-name="13E" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",13E
-https://origin.dpsgo.com/ssai/event/BBp0VeP6QtOOlH8nu3bWTg/master.m3u8
-
-#EXTINF:-1 tvg-id="13P.cl" tvg-name="13P" group-title="Lifestyle" tvg-language="spa" tvg-quality="720p",13P
-https://origin.dpsgo.com/ssai/event/p4mmBxEzSmKAxY1GusOHrw/master.m3u8
-
 #EXTINF:-1 tvg-id="13T.cl" tvg-name="13T" group-title="Series" tvg-language="spa" tvg-quality="720p",13T
 https://origin.dpsgo.com/ssai/event/f4TrySe8SoiGF8Lu3EIq1g/master.m3u8
 
@@ -313,9 +307,6 @@ https://stream.haislin.com/ahoratv/index.m3u8
 #EXTINF:-1 tvg-id="AhoraTVTenerife.es" tvg-name="Ahora TV Tenerife" group-title="General" tvg-language="spa" tvg-quality="576i",Ahora TV Tenerife
 https://tv.mediacp.eu/hls/ahoratv/ahoratv.m3u8
 
-#EXTINF:-1 tvg-id="AIONTV.do" tvg-name="AION TV" group-title="General" tvg-language="spa" tvg-quality="1080p",AION TV
-https://edge.essastream.com/aiontelevision/playlist.m3u8
-
 #EXTINF:-1 tvg-id="AiredeSantaFe.ar" tvg-name="Aire de Santa Fe" group-title="General" tvg-language="spa" tvg-quality="1080p",Aire de Santa Fe
 https://mdstrm.com/live-stream-playlist/6931a0eb06778645348008e0.m3u8
 
@@ -532,11 +523,11 @@ http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/antenauno.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Antena1.pe" tvg-name="Antena 1" group-title="General" tvg-language="spa" tvg-quality="720p",Antena 1
 https://live-evg8.tv360.bitel.com.pe/bitel/aunoSRT/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Antena21.do" tvg-name="Antena 21" group-title="Entertainment" tvg-language="spa" tvg-quality="480p",Antena 21
-https://alba-do-antena7-c21.stream.mediatiquestream.com/index.m3u8
-
 #EXTINF:-1 tvg-id="Antena21.do" tvg-name="Antena 21" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",Antena 21
-https://hls.tvabierta.net/hls/021.m3u8
+https://cdn4.wind.do/streams/antena21/antena21_master.m3u8
+
+#EXTINF:-1 tvg-id="Antena21.do" tvg-name="Antena 21" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Antena 21
+https://ddycmnicl95kp.cloudfront.net/live/g0j7tkd8z6ih/master.m3u8
 
 #EXTINF:-1 tvg-id="Antena3Internacional.es" tvg-name="Antena 3 Internacional" group-title="General" tvg-language="spa" tvg-quality="1080p",Antena 3 Internacional
 http://138.59.177.78:9999/play/a08q/index.m3u8
@@ -544,14 +535,17 @@ http://138.59.177.78:9999/play/a08q/index.m3u8
 #EXTINF:-1 tvg-id="Antena3Internacional.es" tvg-name="Antena 3 Internacional" group-title="General" tvg-language="spa" tvg-quality="576i",Antena 3 Internacional
 http://181.78.16.156:18000/play/a0db
 
+#EXTINF:-1 tvg-id="Antena3Internacional.es" tvg-name="Antena 3 Internacional" group-title="General" tvg-language="spa" tvg-quality="1080p",Antena 3 Internacional
+http://200.115.120.1:8000/play/ca018/index.m3u8
+
 #EXTINF:-1 tvg-id="Antena3Internacional.es" tvg-name="Antena 3 Internacional" group-title="General" tvg-language="spa" tvg-quality="480p",Antena 3 Internacional
 http://200.115.96.61:9090/play/a0ie/index.m3u8
 
-#EXTINF:-1 tvg-id="Antena7.do" tvg-name="Antena 7" group-title="General" tvg-language="spa" tvg-quality="480p",Antena 7
-https://alba-do-antena7-antena7.stream.mediatiquestream.com/index.m3u8
+#EXTINF:-1 tvg-id="Antena7.do" tvg-name="Antena 7" group-title="General" tvg-language="spa" tvg-quality="576p",Antena 7
+https://d1jagpxpm5efql.cloudfront.net/1_3/index.m3u8
 
 #EXTINF:-1 tvg-id="Antena7.do" tvg-name="Antena 7" group-title="General" tvg-language="spa" tvg-quality="1080p",Antena 7
-https://hls.tvabierta.net/hls/007.m3u8
+https://ddycmnicl95kp.cloudfront.net/live/1odfmwd056bc/master.m3u8
 
 #EXTINF:-1 tvg-id="AntenaSeisTV.cr" tvg-name="Antena Seis TV" group-title="General" tvg-language="spa" tvg-quality="720p",Antena Seis TV
 https://video1.azulstream.com:8081/antenaseistv/index.m3u8
@@ -646,8 +640,17 @@ https://live.atlanticotelevision.com/hls/hi/index.m3u8
 #EXTINF:-1 tvg-id="AtlantisRadioTV.pe" tvg-name="Atlantis Radio TV" group-title="General" tvg-language="spa" tvg-quality="720p",Atlantis Radio TV
 https://live-evg8.tv360.bitel.com.pe/bitel/atlantisSRT/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Atrescine.es" tvg-name="Atrescine" group-title="Movies" tvg-language="spa" tvg-quality="1080i",Atrescine
+http://138.59.177.78:9999/play/a0fv/index.m3u8
+
+#EXTINF:-1 tvg-id="AtreseriesInternacional.es" tvg-name="Atreseries Internacional" group-title="Series" tvg-language="spa" tvg-quality="1080i",Atreseries Internacional
+http://168.228.44.241:9997/play/a071/index.m3u8
+
 #EXTINF:-1 tvg-id="AtreseriesInternacional.es" tvg-name="Atreseries Internacional" group-title="Series" tvg-language="spa" tvg-quality="576i",Atreseries Internacional
 http://200.115.120.1:8000/play/ca0101/index.m3u8
+
+#EXTINF:-1 tvg-id="AtreseriesInternacional.es" tvg-name="Atreseries Internacional" group-title="Series" tvg-language="spa" tvg-quality="1080i",Atreseries Internacional
+http://200.115.96.61:9090/play/a0jw/index.m3u8
 
 #EXTINF:-1 tvg-id="AtreseriesInternacional.es" tvg-name="Atreseries Internacional" group-title="Series" tvg-language="spa" tvg-quality="1080i",Atreseries Internacional
 http://45.5.117.57:8999/play/a0gk/index.m3u8
@@ -728,6 +731,9 @@ http://138.121.15.230:9002/AXN/index.m3u8
 
 #EXTINF:-1 tvg-id="AXNLatinAmerica.us" tvg-name="AXN Latin America" group-title="Movies" tvg-language="spa" tvg-quality="1080p",AXN Latin America
 http://181.78.8.199:8000/play/a0cu/index.m3u8
+
+#EXTINF:-1 tvg-id="AXNLatinAmerica.us" tvg-name="AXN Latin America" group-title="Movies" tvg-language="spa" tvg-quality="1080p",AXN Latin America
+http://200.115.96.61:9090/play/a045/index.m3u8
 
 #EXTINF:-1 tvg-id="AXNLatinAmerica.us" tvg-name="AXN Latin America" group-title="Movies" tvg-language="spa" tvg-quality="1080p",AXN Latin America
 http://38.250.174.39:8199/play/a03e/index.m3u8
@@ -858,9 +864,6 @@ http://181.78.106.127:5000/play/ca064/index.m3u8
 #EXTINF:-1 tvg-id="Bandamax.mx" tvg-name="Bandamax" group-title="Music" tvg-language="spa" tvg-quality="1080p",Bandamax
 https://streaming.onnethn.com/Bandamax/index.m3u8
 
-#EXTINF:-1 tvg-id="BaniVision.do" tvg-name="Bani Vision" group-title="General" tvg-language="spa" tvg-quality="720p",Bani Vision
-https://videostream.shockmedia.com.ar/hls/banivision/banivision.m3u8
-
 #EXTINF:-1 tvg-id="BarbeTV.gt" tvg-name="Barbe TV" group-title="General" tvg-language="spa" tvg-quality="720p",Barbe TV
 https://cdn.streamhispanatv.net:3549/live/barbetvlive.m3u8
 
@@ -917,6 +920,9 @@ http://138.121.15.230:9002/BETHEL/index.m3u8
 
 #EXTINF:-1 tvg-id="BethelTV.pe" tvg-name="Bethel TV" group-title="Religious" tvg-language="spa" tvg-quality="720p",Bethel TV
 https://alfa.betheltv.tv/srt/3_abr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BetisTV.es" tvg-name="Betis TV" group-title="Sports" tvg-language="spa" tvg-quality="1080p",Betis TV
+https://betistv-live.flumotion.com/amIKPhPFcG88HBZ85cpsVg/1797551083/betistv/live_all/playlist.m3u8
 
 #EXTINF:-1 tvg-id="BicolorPlus.pe" tvg-name="Bicolor+" group-title="Sports" tvg-language="spa" tvg-quality="720p",Bicolor+
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/playlist.m3u8
@@ -1281,9 +1287,6 @@ https://vdo.tecnoservix.stream:3007/live/canal15zamoranolive.m3u8
 #EXTINF:-1 tvg-id="Canal15Teleor.bo" tvg-name="Canal 15 Teleor" group-title="General" tvg-language="spa" tvg-quality="720p",Canal 15 Teleor
 https://ares.disfrutaenlared.com:1936/activatv/activatv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Canal17RTVD.do" tvg-name="Canal 17 RTVD" group-title="Culture" tvg-language="spa" tvg-quality="1080p",Canal 17 RTVD
-https://cdn.protvradiostream.com/rtvd17/ngrp:rtvd17_all/playlist.m3u8
-
 #EXTINF:-1 tvg-id="Canal2.cr" tvg-name="Canal 2" group-title="General" tvg-language="spa" tvg-quality="576p",Canal 2
 https://alba-cr-repretel-c2.stream.mediatiquestream.com/index.m3u8
 
@@ -1626,6 +1629,9 @@ https://tigocloudgen.desdeparaguay.net/satelitaltv/satelitaltv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Canal9BioBioTelevision.cl" tvg-name="Canal 9 Bio-Bio Television" group-title="Uncategorized" tvg-language="spa" tvg-quality="1080p",Canal 9 Bio-Bio Television
 https://unlimited6-cl.dps.live/c9/c9.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Canal9CongresodelaRepublica.gt" tvg-name="Canal 9 Congreso de la Republica" group-title="Legislative" tvg-language="spa" tvg-quality="576i",Canal 9 Congreso de la Republica
+http://200.115.96.61:9090/play/a0l2/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal9Cosespu.co" tvg-name="Canal 9 Cosespu" group-title="General" tvg-language="spa" tvg-quality="480i",Canal 9 Cosespu
 https://video2.lhdserver.es/canal9cosespu/live.m3u8
@@ -2114,9 +2120,6 @@ http://181.78.8.199:8000/play/a0jz/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co" tvg-name="Caracol TV" group-title="General" tvg-language="spa" tvg-quality="576p",Caracol TV
 http://181.79.86.130:8000/play/a04w/index.m3u8
 
-#EXTINF:-1 tvg-id="CaracolTV.co" tvg-name="Caracol TV" group-title="General" tvg-language="spa" tvg-quality="480i",Caracol TV
-http://181.79.86.130:8000/play/a077/index.m3u8
-
 #EXTINF:-1 tvg-id="CaracolTV.co" tvg-name="Caracol TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Caracol TV
 http://181.79.87.131:8000/play/a0f0/index.m3u8
 
@@ -2284,7 +2287,7 @@ http://187.245.231.226:8000/play/a0ss/index.m3u8
 https://cdn4.wind.do/streams/cdn37/cdn37_master.m3u8
 
 #EXTINF:-1 tvg-id="CDNDeportes.do" tvg-name="CDN Deportes" group-title="Sports" tvg-language="spa" tvg-quality="720p",CDN Deportes
-https://hls.tvabierta.net/hls/036.m3u8
+https://canalesdominicanos.live/s.php?c=036&f=stream.m3u8
 
 #EXTINF:-1 tvg-id="CDNN23.ni" tvg-name="CDNN 23" group-title="News" tvg-language="spa" tvg-quality="1080p",CDNN 23
 https://cootv.cootel.com.ni:8095/Canal23_CooTel/playlist.m3u8
@@ -2367,8 +2370,8 @@ https://v2.tustreaming.cl/chinachannel/index.m3u8
 #EXTINF:-1 tvg-id="ChinaenVivo.cn" tvg-name="China en Vivo" group-title="Culture;Documentary" tvg-language="spa;zho" tvg-quality="1080p",China en Vivo
 https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index.m3u8
 
-#EXTINF:-1 tvg-id="ChinolaTV.do" tvg-name="Chinola TV" group-title="Kids" tvg-language="spa" tvg-quality="480p",Chinola TV
-https://tv.wracanal10.com:3300/live/chinolatvlive.m3u8
+#EXTINF:-1 tvg-id="ChinolaTV.do" tvg-name="Chinola TV" group-title="Kids" tvg-language="spa" tvg-quality="1080p",Chinola TV
+https://streamtv.wnetwork.app/chinolatv.m3u8
 
 #EXTINF:-1 tvg-id="ChocolateFM.cl" tvg-name="Chocolate FM" group-title="Music" tvg-language="spa" tvg-quality="720p",Chocolate FM
 https://5eaccbab48461.streamlock.net:1936/8180/8180/playlist.m3u8
@@ -2576,9 +2579,6 @@ https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
 #EXTINF:-1 tvg-id="ClaroTelevisionDominicana.do" tvg-name="Claro Television Dominicana" group-title="General" tvg-language="spa" tvg-quality="360p",Claro Television Dominicana
 https://streamunoapp.com:3960/live/claroteledomlive.m3u8
 
-#EXTINF:-1 tvg-id="ClaroVisionTV.do" tvg-name="Claro Vision TV" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",Claro Vision TV
-https://streamunoapp.com:3057/live/clarovisiontvlive.m3u8
-
 #EXTINF:-1 tvg-id="ClubTV.cl" tvg-name="Club TV" group-title="Uncategorized" tvg-language="spa" tvg-quality="720p",Club TV
 https://tv.arkeo.cl:1936/clubtv/clubtv/playlist.m3u8
 
@@ -2753,9 +2753,6 @@ https://live.obslivestream.com/controversiatv/index.m3u8
 
 #EXTINF:-1 tvg-id="Cooperativa.cl" tvg-name="Cooperativa" group-title="General" tvg-language="spa" tvg-quality="720p",Cooperativa
 https://unlimited1-cl-isp.dps.live/coopetv/coopetv.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Coral39.do" tvg-name="Coral 39" group-title="General" tvg-language="spa" tvg-quality="1080p",Coral 39
-https://hls.tvabierta.net/hls/039.m3u8
 
 #EXTINF:-1 tvg-id="CoralTV.bo" tvg-name="Coral TV" group-title="General" tvg-language="spa" tvg-quality="720p",Coral TV
 https://tv.mediacp.eu:8081/coraltv/index.m3u8
@@ -2969,9 +2966,6 @@ https://unlimited2-cl-isp.dps.live/decimatv/decimatv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="DejatedeHistoriasTV.es" tvg-name="Dejate de Historias TV" group-title="Entertainment" tvg-language="spa" tvg-quality="576i",Dejate de Historias TV
 https://limited44.todostreaming.es/live/dejatedeh-livestream.m3u8
 
-#EXTINF:-1 tvg-id="DelPuebloTV.do" tvg-name="Del Pueblo TV" group-title="General" tvg-language="spa" tvg-quality="720p",Del Pueblo TV
-https://vdopanel.jlahozconsulting.com:3869/hybrid/play.m3u8
-
 #EXTINF:-1 tvg-id="DelReyTV.py" tvg-name="Del Rey TV" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Del Rey TV
 #EXTVLCOPT:http-referrer=https://tvonline.com.py/
 https://video.hostingcaaguazu.com:19360/delreytv/delreytv.m3u8
@@ -3005,6 +2999,11 @@ https://streaming.cloud.innovasur.es/mmj2/index.m3u8
 
 #EXTINF:-1 tvg-id="DiezTVUbeda.es" tvg-name="Diez TV Ubeda" group-title="General" tvg-language="spa" tvg-quality="1080p",Diez TV Ubeda
 https://streaming.cloud.innovasur.es/mmj/index.m3u8
+
+#EXTINF:-1 tvg-id="Digital15.do" tvg-name="Digital 15" group-title="General" tvg-language="spa" tvg-quality="1080p",Digital 15
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0 OS/10.0.26300
+#EXTVLCOPT:http-referrer=https://console.bluexserver.com/
+https://live2.telemicro.com.do/abr/live/ref-a-live-digital15cast-1080p/playlist_dvr.m3u8
 
 #EXTINF:-1 tvg-id="Digital15.do" tvg-name="Digital 15" group-title="General" tvg-language="spa" tvg-quality="1080p",Digital 15
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:152.0) Gecko/20100101 Firefox/152.0
@@ -3088,9 +3087,6 @@ http://138.121.15.230:9002/DISNEY-CHANNEL/index.m3u8
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar" tvg-name="Disney Channel Latin America" group-title="Animation;Kids" tvg-language="por;spa" tvg-quality="1080p",Disney Channel Latin America
 http://138.59.227.20:8000/play/a06w/index.m3u8
 
-#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar" tvg-name="Disney Channel Latin America" group-title="Animation;Kids" tvg-language="por;spa" tvg-quality="1080p",Disney Channel Latin America
-http://15.204.246.24:8080/DisneyHD/index.m3u8
-
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar" tvg-name="Disney Channel Latin America" group-title="Animation;Kids" tvg-language="spa" tvg-quality="1080p",Disney Channel Latin America
 http://181.78.8.199:8000/play/a0dn/index.m3u8
 
@@ -3099,9 +3095,6 @@ http://190.14.10.19:16000/play/a06z/index.m3u8
 
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar" tvg-name="Disney Channel Latin America" group-title="Animation;Kids" tvg-language="por;spa" tvg-quality="1080p",Disney Channel Latin America
 http://38.250.174.39:8199/play/a03h/index.m3u8
-
-#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar" tvg-name="Disney Channel Latin America" group-title="Animation;Kids" tvg-language="por;spa" tvg-quality="1080p",Disney Channel Latin America
-http://45.134.141.161:2200/ARG/Disney_Channel/index.m3u8
 
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar" tvg-name="Disney Channel Latin America" group-title="Animation;Kids" tvg-language="por;spa" tvg-quality="720p",Disney Channel Latin America
 http://45.166.93.156:9999/play/a0f3/index.m3u8
@@ -3279,7 +3272,7 @@ https://stream.ecoperu.tv/ECOTV/tracks-v1a1/mono.m3u8
 https://stream.arcast.com.ar/ecotv/ngrp:ecotv_all/playlist.m3u8
 
 #EXTINF:-1 tvg-id="EcosCanal57.do" tvg-name="Ecos Canal 57" group-title="General" tvg-language="spa" tvg-quality="1080p",Ecos Canal 57
-https://2-fss-2.streamhoster.com/pl_138/206532-6829872-1/playlist.m3u8
+https://live.obitv.com.do/canal57.m3u8
 
 #EXTINF:-1 tvg-id="EcotelTV.ec" tvg-name="Ecotel TV" group-title="News" tvg-language="spa" tvg-quality="720p",Ecotel TV
 https://ecoteltv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8
@@ -3594,10 +3587,6 @@ https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn5-mux/playlist.m3u8
 #EXTINF:-1 tvg-id="ESPN6LatinAmerica.us" tvg-name="ESPN 6 Latin America" group-title="Sports" tvg-language="spa" tvg-quality="1080p",ESPN 6 Latin America
 http://38.250.174.39:8199/play/a01a/index.m3u8
 
-#EXTINF:-1 tvg-id="ESPN6LatinAmerica.us" tvg-name="ESPN 6 Latin America" group-title="Sports" tvg-language="spa" tvg-quality="1080p",ESPN 6 Latin America
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-https://360tv-live1.boldmss.com/ESPN_6/ESPN_6.isml/ESPN_6.m3u8
-
 #EXTINF:-1 tvg-id="ESPN7LatinAmerica.us" tvg-name="ESPN 7 Latin America" group-title="Sports" tvg-language="spa" tvg-quality="1080p",ESPN 7 Latin America
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 https://360tv-live1.boldmss.com/ESPN_7/ESPN_7.isml/ESPN_7.m3u8
@@ -3651,9 +3640,6 @@ http://synclosdragos1.syncsolutions.es:8008/live3/emision/index.m3u8
 https://cloudvideo.servers10.com:8081/8022/index.m3u8
 
 #EXTINF:-1 tvg-id="EstrellaGames.us" tvg-name="Estrella Games" group-title="Entertainment;Family" tvg-language="spa" tvg-quality="1080p",Estrella Games
-https://aegis-cloudfront-1.tubi.video/f28725de-4a81-4382-a86d-fac1d93b0d60/playlist.m3u8
-
-#EXTINF:-1 tvg-id="EstrellaGames.us" tvg-name="Estrella Games" group-title="Entertainment;Family" tvg-language="spa" tvg-quality="1080p",Estrella Games
 https://amg00567-amg00567c1-firetv-us-4124.playouts.now.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="EstrellaGames.us" tvg-name="Estrella Games" group-title="Entertainment;Family" tvg-language="spa" tvg-quality="1080p",Estrella Games
@@ -3694,9 +3680,6 @@ https://estrellanews-xumo.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="EstrellaNews.us" tvg-name="Estrella News" group-title="News" tvg-language="spa" tvg-quality="720p",Estrella News
 https://jmp2.uk/plu-60492e6d7f3f560007ab0f62.m3u8
-
-#EXTINF:-1 tvg-id="EstrellaTV.us" tvg-name="Estrella TV" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",Estrella TV
-https://aegis-cloudfront-1.tubi.video/20bf77c0-dc60-46ae-8e87-c01cc7a836fc/playlist.m3u8
 
 #EXTINF:-1 tvg-id="EstrellaTV.us" tvg-name="Estrella TV" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Estrella TV
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00567-estrellamedia-estrellatv-distrotv/playlist.m3u8
@@ -4444,7 +4427,7 @@ https://cdnbarinas.tvzamora.com/hgtv/index.m3u8
 https://streaming.onnethn.com/HGTV/index.m3u8
 
 #EXTINF:-1 tvg-id="HilandoFinoTV.do" tvg-name="Hilando Fino TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Hilando Fino TV
-https://hilandofinotv.essastream.com:3606/live/canalhilandofinotvlive.m3u8
+https://stream1.28tv.online/HilandoFinoTvcanal77/index.m3u8
 
 #EXTINF:-1 tvg-id="HispanTV.ir" tvg-name="Hispan TV" group-title="News" tvg-language="spa" tvg-quality="576i",Hispan TV
 https://cdnlive.presstv.ir/live/smil:live.smil/playlist.m3u8
@@ -4866,9 +4849,6 @@ https://newscript.gestec-video.com/hls/8TVEVENTOS.m3u8
 #EXTINF:-1 tvg-id="La981TV.hn" tvg-name="La 98.1 TV" group-title="Music" tvg-language="spa" tvg-quality="720p",La 98.1 TV
 https://6019dcac4147f.streamlock.net:9443/la98/Invosa/playlist.m3u8
 
-#EXTINF:-1 tvg-id="LaCaletaTV.do" tvg-name="La Caleta TV" group-title="General" tvg-language="spa" tvg-quality="720p",La Caleta TV
-https://edge.essastream.com/lacaletatv/playlist.m3u8
-
 #EXTINF:-1 tvg-id="LaChilenaTV.cl" tvg-name="La Chilena TV" group-title="General" tvg-language="spa" tvg-quality="480i",La Chilena TV
 https://vdochile.com:3134/stream/play.m3u8
 
@@ -4935,17 +4915,14 @@ https://ddycmnicl95kp.cloudfront.net/live/xmw27slnrnv8/master.m3u8
 #EXTINF:-1 tvg-id="LaReinaTV.do" tvg-name="La Reina TV" group-title="General" tvg-language="spa" tvg-quality="360p",La Reina TV
 https://cloud2.streaminglivehd.com:1936/lareinatv/lareinatv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="LaRosadeGuadalupe.us" tvg-name="La Rosa de Guadalupe" group-title="Series" tvg-language="spa" tvg-quality="360p",La Rosa de Guadalupe
-https://app.viloud.tv/hls/channel/9c88161fe675b59d4b008c776f033960.m3u8
+#EXTINF:-1 tvg-id="LaRosadeGuadalupe.us" tvg-name="La Rosa de Guadalupe" group-title="Series" tvg-language="spa" tvg-quality="576p",La Rosa de Guadalupe
+http://192.168.1.36:8080/canal.m3u8
 
 #EXTINF:-1 tvg-id="LaRutaTV.do" tvg-name="La Ruta TV" group-title="General" tvg-language="spa" tvg-quality="720p",La Ruta TV
 https://streamunoapp.com:3983/live/larutatvlive.m3u8
 
 #EXTINF:-1 tvg-id="LaSeptima.es" tvg-name="La Septima" group-title="General" tvg-language="spa" tvg-quality="1080p",La Septima
 https://cache2.zapitv.com/live/eds_c2/la_septima/dash_live_ez/la_septima.mpd
-
-#EXTINF:-1 tvg-id="LaSultanadelEsteTV.do" tvg-name="La Sultana del Este TV" group-title="General" tvg-language="spa" tvg-quality="720p",La Sultana del Este TV
-https://micanal.ovh/livestreams/544.EP3QGO4KPL66.m3u8
 
 #EXTINF:-1 tvg-id="LaTele.pe" tvg-name="La Tele" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",La Tele
 http://190.93.224.42/LA-TELE/index.m3u8
@@ -4970,9 +4947,6 @@ https://183.giatvcdn.com/giatvplayout7/giatv-208429/playlist.m3u8
 
 #EXTINF:-1 tvg-id="LaVozdeMaria.do" tvg-name="La Voz de Maria" group-title="Religious" tvg-language="spa" tvg-quality="720p",La Voz de Maria
 https://live.lavozdemaria.com:3436/live/lavozdemarialive.m3u8
-
-#EXTINF:-1 tvg-id="LaVozdelTropico.do" tvg-name="La Voz del Tropico" group-title="Music" tvg-language="spa" tvg-quality="480p",La Voz del Tropico
-https://ss2.tvrdomi.com:1936/lavozdeltropico/lavozdeltropico/playlist.m3u8
 
 #EXTINF:-1 tvg-id="LaX.pr" tvg-name="La-X" group-title="Music" tvg-language="spa" tvg-quality="720p",La-X
 https://stream.eleden.com/livelax/ngrp:livelax_all/playlist.m3u8
@@ -5150,9 +5124,6 @@ https://tiquiciatv.com/hls/lstv.m3u8
 https://ontvcable.streamottmas.workers.dev/ontvcable.m3u8
 
 #EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" group-title="Outdoor" tvg-language="bul;ces;eng;hun;rus;spa;tur;zho" tvg-quality="1080p",Love Nature
-https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8
-
-#EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" group-title="Outdoor" tvg-language="bul;ces;eng;hun;rus;spa;tur;zho" tvg-quality="1080p",Love Nature
 https://amg01515-amg01515c26-xumo-us-4765.playouts.now.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" group-title="Outdoor" tvg-language="bul;ces;eng;hun;rus;spa;tur;zho" tvg-quality="720p",Love Nature
@@ -5180,11 +5151,8 @@ https://amg01821-lovetv-amg01821c9-rlaxx-gb-10458.playouts.now.amagi.tv/playlist
 #EXTINF:-1 tvg-id="LTV.hn" tvg-name="LTV" group-title="General" tvg-language="spa" tvg-quality="720p",LTV
 https://5e85d90130e77.streamlock.net/6022/6022/playlist.m3u8
 
-#EXTINF:-1 tvg-id="LunaTVCanal53.do" tvg-name="Luna TV Canal 53" group-title="General" tvg-language="spa" tvg-quality="720p",Luna TV Canal 53
-https://tv.wracanal10.com:3671/live/lunatvcanal53live.m3u8
-
-#EXTINF:-1 tvg-id="LuzDivinaTV.do" tvg-name="Luz Divina TV" group-title="Religious" tvg-language="spa" tvg-quality="720p",Luz Divina TV
-https://tv.wracanal10.com:3776/live/luzdivinatvlive.m3u8
+#EXTINF:-1 tvg-id="LuzDivinaTV.do" tvg-name="Luz Divina TV" group-title="Religious" tvg-language="spa" tvg-quality="1080p",Luz Divina TV
+https://streamtv.wnetwork.app/luzdivinatv.m3u8
 
 #EXTINF:-1 tvg-id="LuzNacienteTV.cr" tvg-name="Luz Naciente TV" group-title="Religious" tvg-language="spa" tvg-quality="480i",Luz Naciente TV
 https://streeming.protoscr.com:3858/live/streeminglive.m3u8
@@ -5264,9 +5232,6 @@ https://eu1.servers10.com:8081/8028/index.m3u8
 
 #EXTINF:-1 tvg-id="MarkaTV.do" tvg-name="Marka TV" group-title="General" tvg-language="spa" tvg-quality="720p",Marka TV
 https://5790d294af2dc.streamlock.net/markatv/markatv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="MarlaVision.do" tvg-name="Marla Vision" group-title="General" tvg-language="spa" tvg-quality="576p",Marla Vision
-https://soportedvb.click:3877/live/merlavisionlive.m3u8
 
 #EXTINF:-1 tvg-id="MarsellaTV.co" tvg-name="Marsella TV" group-title="General" tvg-language="spa" tvg-quality="576i",Marsella TV
 https://stmv2.voxtvhd.com.br/marsella/marsella/playlist.m3u8
@@ -5568,6 +5533,9 @@ https://jmp2.uk/plu-5f610042272f68000867685b.m3u8
 #EXTINF:-1 tvg-id="MiTV.py" tvg-name="MiTV" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",MiTV
 https://rds3.desdeparaguay.net/mitv/mitv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="MIXIATV.es" tvg-name="MIXIA TV" group-title="Entertainment;General" tvg-language="spa" tvg-quality="720p",MIXIA TV
+https://51-170-59-73.sslip.io/tv/mixiatv.m3u8
+
 #EXTINF:-1 tvg-id="Momento24.co" tvg-name="Momento24" group-title="News" tvg-language="spa" tvg-quality="576i",Momento24
 https://backupmaxmedia.hvmultiplay.com/hls/stream2/momento24.m3u8
 
@@ -5582,9 +5550,6 @@ https://soportedvb.click:3400/live/montecristitvlive.m3u8
 
 #EXTINF:-1 tvg-id="MonterricoTV.pe" tvg-name="Monterrico TV" group-title="Sports" tvg-language="spa" tvg-quality="480i",Monterrico TV
 https://h.jcp.live.opencaster.com/play_src/index.m3u8
-
-#EXTINF:-1 tvg-id="MontonesTV.do" tvg-name="Montones TV" group-title="Music" tvg-language="spa" tvg-quality="720p",Montones TV
-https://183.giatvcdn.com/ssh101/ssh101/montonestv1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="MonumentalTV.py" tvg-name="Monumental TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Monumental TV
 #EXTVLCOPT:http-referrer=https://www.monumental.com.py/
@@ -6043,9 +6008,6 @@ http://181.78.8.199:8000/play/a0a8/index.m3u8
 #EXTINF:-1 tvg-id="NuestraTeleInternacional.co" tvg-name="Nuestra Tele Internacional" group-title="General" tvg-language="spa" tvg-quality="1080p",Nuestra Tele Internacional
 https://stream1.bitred.cl/nuestra-tele/index.m3u8
 
-#EXTINF:-1 tvg-id="NuevaVision14.do" tvg-name="Nueva Vision 14" group-title="General" tvg-language="spa" tvg-quality="1080p",Nueva Vision 14
-https://live20.bozztv.com/akamaissh101/ssh101/nuevavisionhd/playlist.m3u8
-
 #EXTINF:-1 tvg-id="NueveTV.mx" tvg-name="Nueve TV" group-title="General" tvg-language="spa" tvg-quality="720p",Nueve TV
 https://5ca9af4645e15.streamlock.net/nuevetv/videonuevetv/.m3u8
 
@@ -6180,9 +6142,6 @@ https://video.wilohosting.com:19360/oviedotv/oviedotv.m3u8
 
 #EXTINF:-1 tvg-id="OxigenoTV.ve" tvg-name="Oxigeno TV" group-title="Music" tvg-language="spa" tvg-quality="360p",Oxigeno TV
 https://vcp.myplaytv.com/oxigenotv/oxigenotv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="OxiTV.do" tvg-name="OxiTV" group-title="General" tvg-language="spa" tvg-quality="720p",OxiTV
-https://streamunoapp.com:3520/live/oxitvcanal36live.m3u8
 
 #EXTINF:-1 tvg-id="OzonoTV.pe" tvg-name="Ozono TV" group-title="General" tvg-language="spa" tvg-quality="576i",Ozono TV
 http://vps.chasquirouter.com/salida/ozono.m3u8
@@ -6777,9 +6736,6 @@ http://163.178.170.127:1935/quinceucr/quinceucr/playlist.m3u8
 #EXTINF:-1 tvg-id="QuinceUCR.cr" tvg-name="Quince UCR" group-title="Uncategorized" tvg-language="spa" tvg-quality="720p",Quince UCR
 https://wowza.ucr.ac.cr/quinceucr/_definst_/quinceucr.stream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="RTelevision.do" tvg-name="R Television" group-title="General" tvg-language="spa" tvg-quality="720p",R Television
-https://vdopanel.jlahozconsulting.com/p/3142/hybrid/play.m3u8
-
 #EXTINF:-1 tvg-id="RETV.do" tvg-name="R&E TV" group-title="Entertainment" tvg-language="spa" tvg-quality="480p",R&E TV
 https://cloud2.streaminglivehd.com:1936/8072/8072/playlist.m3u8
 
@@ -7291,10 +7247,7 @@ https://videoserver.tmcreativos.com:19360/rnyurimaguas/rnyurimaguas.m3u8
 https://rtvelivestream.rtve.es/rtvesec/rne/rne_para_todos_main.m3u8
 
 #EXTINF:-1 tvg-id="RNN.do" tvg-name="RNN" group-title="News" tvg-language="spa" tvg-quality="720p",RNN
-https://2-fss-2.streamhoster.com/pl_138/206532-6829902-1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="RNN.do" tvg-name="RNN" group-title="News" tvg-language="spa" tvg-quality="720p",RNN
-https://2-fss-2.streamhoster.com/pl_138/206532-6829912-1/playlist.m3u8
+https://live.obitv.com.do/canal27.m3u8
 
 #EXTINF:-1 tvg-id="RocavisionTV.do" tvg-name="Rocavision TV" group-title="General" tvg-language="spa" tvg-quality="576i",Rocavision TV
 https://streamunoapp.com:3331/live/rocavisiontvlive.m3u8
@@ -7721,23 +7674,23 @@ https://tv.miasonovision.ec/sonovision/index.m3u8
 #EXTINF:-1 tvg-id="SonyCanalNovelas.us" tvg-name="Sony Canal Novelas" group-title="Movies" tvg-language="spa" tvg-quality="480i",Sony Canal Novelas
 https://a89829b8dca2471ab52ea9a57bc28a35.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/CanelaTV_SonyCanalNovelas/playlist.m3u8
 
-#EXTINF:-1 tvg-id="SonyChannel.ar" tvg-name="Sony Channel" group-title="Uncategorized" tvg-language="spa" tvg-quality="1080p",Sony Channel
+#EXTINF:-1 tvg-id="SonyChannel.ar" tvg-name="Sony Channel" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Sony Channel
 http://138.121.15.230:9002/SONY/index.m3u8
 
-#EXTINF:-1 tvg-id="SonyChannel.mx" tvg-name="Sony Channel" group-title="Uncategorized" tvg-language="spa" tvg-quality="720p",Sony Channel
+#EXTINF:-1 tvg-id="SonyChannel.mx" tvg-name="Sony Channel" group-title="Movies" tvg-language="spa" tvg-quality="720p",Sony Channel
 https://streaming.onnethn.com/SONY_HD/index.m3u8
 
-#EXTINF:-1 tvg-id="SonyChannelAndes.us" tvg-name="Sony Channel Andes" group-title="Uncategorized" tvg-language="spa" tvg-quality="1080p",Sony Channel Andes
+#EXTINF:-1 tvg-id="SonyChannelAndes.us" tvg-name="Sony Channel Andes" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Sony Channel Andes
 http://15.204.246.24:8080/SonyHD/index.m3u8
 
-#EXTINF:-1 tvg-id="SonyChannelAndes.us" tvg-name="Sony Channel Andes" group-title="Uncategorized" tvg-language="spa" tvg-quality="1080p",Sony Channel Andes
+#EXTINF:-1 tvg-id="SonyChannelAndes.us" tvg-name="Sony Channel Andes" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Sony Channel Andes
 http://190.93.224.42/SONY-CHANNEL/index.m3u8
 
-#EXTINF:-1 tvg-id="SonyChannelAndes.us" tvg-name="Sony Channel Andes" group-title="Uncategorized" tvg-language="spa" tvg-quality="1080p",Sony Channel Andes
+#EXTINF:-1 tvg-id="SonyChannelAndes.us" tvg-name="Sony Channel Andes" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Sony Channel Andes
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/sonychannel.stream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="SonyChannelAndes.us" tvg-name="Sony Channel Andes" group-title="Uncategorized" tvg-language="spa" tvg-quality="1080p",Sony Channel Andes
+#EXTINF:-1 tvg-id="SonyChannelAndes.us" tvg-name="Sony Channel Andes" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Sony Channel Andes
 https://cdnbarinas.tvzamora.com/sony/index.m3u8
 
 #EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us" tvg-name="Sony Movies Latin America" group-title="Movies" tvg-language="spa" tvg-quality="720p",Sony Movies Latin America
@@ -7745,6 +7698,9 @@ http://15.204.246.24:8080/SonyMoviesHD/index.m3u8
 
 #EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us" tvg-name="Sony Movies Latin America" group-title="Movies" tvg-language="spa" tvg-quality="720p",Sony Movies Latin America
 https://cdn-5.nxplay.com.br/SONY_MOVIES/index.m3u8
+
+#EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us" tvg-name="Sony Movies Latin America" group-title="Movies" tvg-language="spa" tvg-quality="720p",Sony Movies Latin America
+https://cdn-6.nxplay.com.br/SONY_MOVIES/index.m3u8
 
 #EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us" tvg-name="Sony Movies Latin America" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Sony Movies Latin America
 https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8
@@ -7862,9 +7818,6 @@ https://live-evg7.tv360.bitel.com.pe/bitel/studiopasco/playlist.m3u8
 
 #EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us" tvg-name="Studio Universal Latin America" group-title="Uncategorized" tvg-language="spa" tvg-quality="1080p",Studio Universal Latin America
 http://138.121.15.230:9002/STUDIO-UNIVERSAL/index.m3u8
-
-#EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us" tvg-name="Studio Universal Latin America" group-title="Uncategorized" tvg-language="spa" tvg-quality="1080p",Studio Universal Latin America
-http://15.204.246.24:8080/StudioUniversalHD/index.m3u8
 
 #EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us" tvg-name="Studio Universal Latin America" group-title="Uncategorized" tvg-language="spa" tvg-quality="1080p",Studio Universal Latin America
 http://190.93.224.42/STUDIO-UNIVERSAL/index.m3u8
@@ -8070,9 +8023,6 @@ http://200.122.223.13:55000/play/tele-amiga-ses-6/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 https://liveingesta118.cdnmedia.tv/teleamigatvlive/smil:dvrlive.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="TeleAntillas.do" tvg-name="Tele Antillas" group-title="General" tvg-language="spa" tvg-quality="480p",Tele Antillas
-https://hls.tvabierta.net/hls/010.m3u8
-
 #EXTINF:-1 tvg-id="TeleAzul.do" tvg-name="Tele Azul" group-title="General" tvg-language="spa" tvg-quality="720p",Tele Azul
 https://cdn.streamingcpanel.com:3327/live/teleazullive.m3u8
 
@@ -8262,6 +8212,11 @@ http://45.238.141.222:8000/play/a0pf/index.m3u8
 https://teleceiba.com/stream/tlcb720.m3u8
 
 #EXTINF:-1 tvg-id="Telecentro.do" tvg-name="Telecentro" group-title="General" tvg-language="spa" tvg-quality="1080p",Telecentro
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0 OS/10.0.26300
+#EXTVLCOPT:http-referrer=https://console.bluexserver.com/
+https://live2.telemicro.com.do/abr/live/ref-a-live-telecentrocast-1080p/playlist_dvr.m3u8
+
+#EXTINF:-1 tvg-id="Telecentro.do" tvg-name="Telecentro" group-title="General" tvg-language="spa" tvg-quality="1080p",Telecentro
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:152.0) Gecko/20100101 Firefox/152.0
 #EXTVLCOPT:http-referrer=https://telemicro.com.do/players/13tv/index_pc.php
 https://live2.telemicro.com.do/live/telecentrocast_1080p/playlist.m3u8
@@ -8330,9 +8285,6 @@ https://jmp2.uk/plu-63d2c140c111bc0008cb890b.m3u8
 
 #EXTINF:-1 tvg-id="TeleFormula.mx" tvg-name="TeleFormula" group-title="Uncategorized" tvg-language="spa" tvg-quality="720p",TeleFormula
 https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8
-
-#EXTINF:-1 tvg-id="Telefuturo.do" tvg-name="Telefuturo" group-title="General" tvg-language="spa" tvg-quality="480p",Telefuturo
-https://hls.tvabierta.net/hls/023.m3u8
 
 #EXTINF:-1 tvg-id="Telefuturo.py" tvg-name="Telefuturo" group-title="General" tvg-language="spa" tvg-quality="1080p",Telefuturo
 http://158.172.217.18:8000/play/a0ns/index.m3u8
@@ -8422,9 +8374,6 @@ http://181.78.82.130:8000/play/a0ru/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 https://liveingesta118.cdnmedia.tv/tvtelemedellinlive/smil:rtmp01.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="TelemediosCanal8.do" tvg-name="Telemedios Canal 8" group-title="General" tvg-language="spa" tvg-quality="1080p",Telemedios Canal 8
-https://hls.tvabierta.net/hls/008.m3u8
-
 #EXTINF:-1 tvg-id="Telemetro.pa" tvg-name="Telemetro" group-title="General" tvg-language="spa" tvg-quality="720p",Telemetro
 http://181.78.121.15:8000/play/a001/index.m3u8
 
@@ -8434,10 +8383,10 @@ https://streamunoapp.com:3366/live/telemetrolive.m3u8
 #EXTINF:-1 tvg-id="Telemicro.do" tvg-name="Telemicro" group-title="General" tvg-language="spa" tvg-quality="720p",Telemicro
 https://cdn4.wind.do/streams/telemicro/telemicro_1080.m3u8
 
-#EXTINF:-1 tvg-id="Telemicro.do" tvg-name="Telemicro" group-title="General" tvg-language="spa" tvg-quality="480p",Telemicro
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:152.0) Gecko/20100101 Firefox/152.0
-#EXTVLCOPT:http-referrer=https://telemicro.com.do/players/5tv/index_pc.php
-https://live2.telemicro.com.do/live/55/playlist.m3u8
+#EXTINF:-1 tvg-id="Telemicro.do" tvg-name="Telemicro" group-title="General" tvg-language="spa" tvg-quality="1080p",Telemicro
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0 OS/10.0.26300
+#EXTVLCOPT:http-referrer=https://console.bluexserver.com/
+https://live2.telemicro.com.do/abr/live/ref-a-live-telemicrocast-1080p/playlist_dvr.m3u8
 
 #EXTINF:-1 tvg-id="TelemicroInternacional.do" tvg-name="Telemicro Internacional" group-title="Uncategorized" tvg-language="spa" tvg-quality="720p",Telemicro Internacional
 http://45.228.234.60:8880/play/a05f/index.m3u8
@@ -8606,9 +8555,6 @@ http://server2grupocam.com:1945/teleunion/TU/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Teleunion.do" tvg-name="Teleunion" group-title="General" tvg-language="spa" tvg-quality="480p",Teleunion
 http://server3.prostudionetwork.com:1945/teleunion/TU/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Teleuniverso.do" tvg-name="Teleuniverso" group-title="General" tvg-language="spa" tvg-quality="720p",Teleuniverso
-https://hls.tvabierta.net/hls/029.m3u8
 
 #EXTINF:-1 tvg-id="Televen.ve" tvg-name="Televen" group-title="General" tvg-language="spa" tvg-quality="576p",Televen
 http://181.78.8.199:8000/play/a09j/index.m3u8
@@ -8792,6 +8738,9 @@ https://edge.enhdtv.com/teleestrella/index.m3u8
 #EXTINF:-1 tvg-id="TLPlus.sv" tvg-name="TL+" group-title="Animation;Entertainment;Series" tvg-language="spa" tvg-quality="1080p",TL+
 https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u8
 
+#EXTINF:-1 tvg-id="TLPlusSantaAna.sv" tvg-name="TL+ Santa Ana" group-title="Animation;Entertainment;Family;General;Series" tvg-language="spa" tvg-quality="1080p",TL+ Santa Ana
+https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/master.m3u8
+
 #EXTINF:-1 tvg-id="TLPlusSantaAna.sv" tvg-name="TL+ Santa Ana" group-title="Animation;Entertainment;Family;General;Series" tvg-language="spa" tvg-quality="720p",TL+ Santa Ana
 https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/mono.ts.m3u8
 
@@ -8846,23 +8795,23 @@ https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_0_356
 #EXTINF:-1 tvg-id="TNT.us" tvg-name="TNT" group-title="General" tvg-language="eng;por;spa" tvg-quality="720p",TNT
 https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_0_3564000.m3u8
 
-#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="Uncategorized" tvg-language="eng;spa" tvg-quality="1080p",TNT Latin America
+#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="General" tvg-language="eng;spa" tvg-quality="1080p",TNT Latin America
 http://181.78.211.244:8005/play/a09g/index.m3u8
 
-#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="Uncategorized" tvg-language="spa" tvg-quality="1080p",TNT Latin America
+#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="General" tvg-language="spa" tvg-quality="1080p",TNT Latin America
 http://38.250.174.39:8199/play/a03b/index.m3u8
 
-#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="Uncategorized" tvg-language="spa" tvg-quality="1080p",TNT Latin America
+#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="General" tvg-language="spa" tvg-quality="1080p",TNT Latin America
 http://45.134.141.161:2200/ARG/TNT/index.m3u8
 
-#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="Uncategorized" tvg-language="spa" tvg-quality="1080p",TNT Latin America
+#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="General" tvg-language="spa" tvg-quality="1080p",TNT Latin America
 http://45.171.64.30:6060/play/a03i/index.m3u8
 
-#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="Uncategorized" tvg-language="spa" tvg-quality="480i",TNT Latin America
+#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="General" tvg-language="spa" tvg-quality="480i",TNT Latin America
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/tnt/chunks.m3u8
 
-#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="Uncategorized" tvg-language="spa" tvg-quality="1080p",TNT Latin America
+#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="General" tvg-language="spa" tvg-quality="1080p",TNT Latin America
 https://cdnbarinas.tvzamora.com/tnthd/index.m3u8
 
 #EXTINF:-1 tvg-id="TNTNovelas.us" tvg-name="TNT Novelas" group-title="Series" tvg-language="spa" tvg-quality="1080p",TNT Novelas
@@ -8887,12 +8836,6 @@ https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/TNTseries.stream/chunks.m3u8
 
 #EXTINF:-1 tvg-id="TNTSeriesLatinAmerica.us" tvg-name="TNT Series Latin America" group-title="Series" tvg-language="spa" tvg-quality="1080p",TNT Series Latin America
 https://cdnbarinas.tvzamora.com/tntseries/index.m3u8
-
-#EXTINF:-1 tvg-id="TNTSports.ar" tvg-name="TNT Sports" group-title="Sports" tvg-language="spa" tvg-quality="576p",TNT Sports
-http://181.78.79.131:8000/play/a0mo
-
-#EXTINF:-1 tvg-id="TNTSports.ar" tvg-name="TNT Sports" group-title="Sports" tvg-language="spa" tvg-quality="1080i",TNT Sports
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8
 
 #EXTINF:-1 tvg-id="TNTSports.cl" tvg-name="TNT Sports" group-title="Sports" tvg-language="spa" tvg-quality="480p",TNT Sports
 http://205.235.6.29:8000/play/a0xa/index.m3u8
@@ -8934,8 +8877,8 @@ https://tvdatta.com:3084/live/toptvaguaytialive.m3u8
 #EXTINF:-1 tvg-id="TopicalMoonRD.do" tvg-name="Topical Moon RD" group-title="Music" tvg-language="spa" tvg-quality="720p",Topical Moon RD
 https://sistemastr.tropicalmoonmedia.com/live/56BE17DB16EB76C9F2DDB8346F4DFA4E/30.m3u8
 
-#EXTINF:-1 tvg-id="ToraCanal69.do" tvg-name="Tora Canal 69" group-title="General" tvg-language="spa" tvg-quality="720p",Tora Canal 69
-https://tv.wracanal10.com:3012/live/latoratvlive.m3u8
+#EXTINF:-1 tvg-id="ToraCanal69.do" tvg-name="Tora Canal 69" group-title="General" tvg-language="spa" tvg-quality="1080p",Tora Canal 69
+https://streamtv.wnetwork.app/latoratv.m3u8
 
 #EXTINF:-1 tvg-id="TorococoTV.ve" tvg-name="Torococo TV" group-title="General" tvg-language="spa" tvg-quality="720p",Torococo TV
 https://us.streaminghd.cl/torococotelevision/video.m3u8
@@ -9045,10 +8988,10 @@ https://astl-mainstr.qvixsolutions.com/asltvtu_ext/index.m3u8
 #EXTINF:-1 tvg-id="TuUniversoTV.co" tvg-name="Tu Universo TV" group-title="Religious" tvg-language="spa" tvg-quality="720p",Tu Universo TV
 https://5bf8041cb3fed.streamlock.net/TUUNIVERSOTV/TUUNIVERSOTV/playlist.m3u8
 
-#EXTINF:-1 tvg-id="TUDN.mx" tvg-name="TUDN" group-title="Uncategorized" tvg-language="spa" tvg-quality="1080p",TUDN
+#EXTINF:-1 tvg-id="TUDN.mx" tvg-name="TUDN" group-title="Sports" tvg-language="spa" tvg-quality="1080p",TUDN
 https://streaming.alwaysdata.net/tudn.php
 
-#EXTINF:-1 tvg-id="TUDN.us" tvg-name="TUDN" group-title="Uncategorized" tvg-language="spa" tvg-quality="1080p",TUDN
+#EXTINF:-1 tvg-id="TUDN.us" tvg-name="TUDN" group-title="Sports" tvg-language="spa" tvg-quality="1080p",TUDN
 https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8
 
 #EXTINF:-1 tvg-id="Tunevision.gt" tvg-name="Tunevision" group-title="Uncategorized" tvg-language="spa" tvg-quality="1080p",Tunevision
@@ -9065,9 +9008,6 @@ https://tvturf4.janus.cl/playlist/stream.m3u8?d=w&id=
 
 #EXTINF:-1 tvg-id="TurismoHD.do" tvg-name="Turismo HD" group-title="Entertainment" tvg-language="eng;spa" tvg-quality="720p",Turismo HD
 https://183.giatvcdn.com/giatvplayout7/giatv-208343/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TurismoRDTV.do" tvg-name="Turismo RDTV" group-title="Travel" tvg-language="spa" tvg-quality="720p",Turismo RDTV
-https://5790d294af2dc.streamlock.net/yosoyturismotv/live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TurismoTravelTV.cl" tvg-name="Turismo Travel TV" group-title="Travel" tvg-language="spa" tvg-quality="480i",Turismo Travel TV
 https://stmv3.voxtvhd.com.br/turismotraveltv/turismotraveltv/playlist.m3u8
@@ -9777,9 +9717,6 @@ https://cloud2.streaminglivehd.com:1936/universfaller/universfaller/playlist.m3u
 http://138.121.15.230:9002/UNIVERSAL-CHANNEL/index.m3u8
 
 #EXTINF:-1 tvg-id="UniversalTVLatinAmerica.us" tvg-name="Universal TV Latin America" group-title="Uncategorized" tvg-language="spa" tvg-quality="1080p",Universal TV Latin America
-http://15.204.246.24:8080/UniversalHD/index.m3u8
-
-#EXTINF:-1 tvg-id="UniversalTVLatinAmerica.us" tvg-name="Universal TV Latin America" group-title="Uncategorized" tvg-language="spa" tvg-quality="1080p",Universal TV Latin America
 http://38.134.250.110:8000/play/a006/index.m3u8
 
 #EXTINF:-1 tvg-id="UniversalTVLatinAmerica.us" tvg-name="Universal TV Latin America" group-title="Uncategorized" tvg-language="spa" tvg-quality="1080p",Universal TV Latin America
@@ -10311,7 +10248,7 @@ https://ss2.tvrdomi.com:1936/xtremochannel/xtremochannel/playlist.m3u8
 #EXTINF:-1 tvg-id="YouDotGov.us" tvg-name="YouDotGov" group-title="Legislative" tvg-language="eng;spa" tvg-quality="1080p",YouDotGov
 https://reflect-communitytv.cablecast.tv/live-3/live/stream-1/live.m3u8
 
-#EXTINF:-1 tvg-id="YuGiOhenespanol.us" tvg-name="Yu-Gi-Oh! en espanol" group-title="Uncategorized" tvg-language="spa" tvg-quality="1080p",Yu-Gi-Oh! en espanol
+#EXTINF:-1 tvg-id="YuGiOhenespanol.us" tvg-name="Yu-Gi-Oh! en espanol" group-title="Animation" tvg-language="spa" tvg-quality="1080p",Yu-Gi-Oh! en espanol
 https://amg01796-amg01796c18-rakuten-es-7491.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugiohees-rakutenes/playlist.m3u8
 
 #EXTINF:-1 tvg-id="YumaChannel72.us" tvg-name="Yuma Channel 72" group-title="Legislative" tvg-language="eng;spa" tvg-quality="1080p",Yuma Channel 72
@@ -10335,9 +10272,6 @@ https://live-evg5.tv360.bitel.com.pe/bitel/yurivisionSRT/playlist.m3u8
 #EXTINF:-1 tvg-id="ZaracayTV.ec" tvg-name="Zaracay TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Zaracay TV
 https://video2.makrodigital.com/zaracay/zaracay/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ZASTV.do" tvg-name="ZAS TV" group-title="General" tvg-language="spa" tvg-quality="720p",ZAS TV
-https://cloud5.zastv.net/hls/zastv.m3u8
-
 #EXTINF:-1 tvg-id="ZAZ.mx" tvg-name="ZAZ" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",ZAZ
 https://cloud.fastchannel.es/mic/manifiest/hls/zaztv/zaztv.m3u8
 
@@ -10346,9 +10280,6 @@ https://7.innovatestream.pe:19360/zelevetv/zelevetv.m3u8
 
 #EXTINF:-1 tvg-id="ZeleveTV.pe" tvg-name="Zeleve TV" group-title="General" tvg-language="spa" tvg-quality="720p",Zeleve TV
 https://live-evg11.tv360.bitel.com.pe/bitel/zeleve/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ZincNombreTV.do" tvg-name="Zinc Nombre TV" group-title="General" tvg-language="spa" tvg-quality="720p",Zinc Nombre TV
-https://5790d294af2dc.streamlock.net/zincnombretv/live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ZonaLatina.cl" tvg-name="Zona Latina" group-title="Uncategorized" tvg-language="spa" tvg-quality="576p",Zona Latina
 http://45.170.130.224:8000/play/a00x/index.m3u8

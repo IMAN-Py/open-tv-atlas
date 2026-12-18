@@ -44,6 +44,9 @@ https://cdn3.wowza.com/5/cXdyRHF0Z3kxN0k2/brevardfl/G2111_002/playlist.m3u8
 #EXTINF:-1 tvg-id="CameradeiDeputati.it" tvg-name="Camera dei Deputati" group-title="Legislative" tvg-language="ita" tvg-quality="240p",Camera dei Deputati
 https://video-ar.radioradicale.it/diretta/camera2/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Canal9CongresodelaRepublica.gt" tvg-name="Canal 9 Congreso de la Republica" group-title="Legislative" tvg-language="spa" tvg-quality="576i",Canal 9 Congreso de la Republica
+http://200.115.96.61:9090/play/a0l2/index.m3u8
+
 #EXTINF:-1 tvg-id="CanalCongreso.co" tvg-name="Canal Congreso" group-title="Legislative" tvg-language="spa" tvg-quality="1080p",Canal Congreso
 http://138.121.15.230:9002/CANAL-CONGRESO/index.m3u8
 

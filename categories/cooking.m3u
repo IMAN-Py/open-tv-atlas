@@ -1,7 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="AmericasTestKitchen.us" tvg-name="America's Test Kitchen" group-title="Cooking" tvg-language="eng" tvg-quality="720p",America's Test Kitchen
-https://aegis-cloudfront-1.tubi.video/0094c1fc-7c41-45d0-af7a-6bbb62d6cd6e/playlist.m3u8
-
 #EXTINF:-1 tvg-id="AmericasTestKitchen.us" tvg-name="America's Test Kitchen" group-title="Cooking" tvg-language="eng" tvg-quality="1080p",America's Test Kitchen
 https://amg01420-americastestkitchen-amg01420c1-vizio-us-887.playouts.now.amagi.tv/playlist/amg01420-americastestkitchen-americastestkitchen-vizious/playlist.m3u8
 
@@ -133,6 +130,9 @@ http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_food_network_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="FoodNetworkLatinAmerica.us" tvg-name="Food Network Latin America" group-title="Cooking" tvg-language="spa" tvg-quality="1080p",Food Network Latin America
 http://168.196.127.137:6001/play/a09v/index.m3u8
+
+#EXTINF:-1 tvg-id="FoodNetworkLatinAmerica.us" tvg-name="Food Network Latin America" group-title="Cooking" tvg-language="por" tvg-quality="720p",Food Network Latin America
+https://cdn-6.nxplay.com.br/FOOD_NETWORK/index.m3u8
 
 #EXTINF:-1 tvg-id="FoodNetworkLatinAmerica.us" tvg-name="Food Network Latin America" group-title="Cooking" tvg-language="spa" tvg-quality="1080p",Food Network Latin America
 https://cdnbarinas.tvzamora.com/food_network/index.m3u8

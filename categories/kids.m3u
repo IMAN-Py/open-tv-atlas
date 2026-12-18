@@ -35,9 +35,6 @@ https://c.mjh.nz/abc-me.m3u8
 #EXTINF:-1 tvg-id="ABCKids.au" tvg-name="ABC Kids" group-title="Kids" tvg-language="eng" tvg-quality="576i",ABC Kids
 https://c.mjh.nz/abc-kids.m3u8
 
-#EXTINF:-1 tvg-id="ADOTV.bj" tvg-name="ADO TV" group-title="Kids;Sports" tvg-language="fra" tvg-quality="720p",ADO TV
-https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8
-
 #EXTINF:-1 tvg-id="AfarinBaxcha.iq" tvg-name="Afarin Baxcha" group-title="Kids" tvg-language="kur" tvg-quality="1080p",Afarin Baxcha
 https://5dcabf026b188.streamlock.net/afarinTV/livestream/playlist.m3u8
 
@@ -61,6 +58,9 @@ http://flussonic.linkintel.ru/Ani/index.m3u8
 
 #EXTINF:-1 tvg-id="ANTENNAKids.ru" tvg-name="ANTENNA Kids" group-title="Kids" tvg-language="rus" tvg-quality="1080p",ANTENNA Kids
 https://live.antenna-tv.com/detskoe/index.m3u8
+
+#EXTINF:-1 tvg-id="ArutzHaKochavim.il" tvg-name="Arutz HaKochavim" group-title="Kids" tvg-language="heb" tvg-quality="576i",Arutz HaKochavim
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/starz/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ArutzHaYeladim.il" tvg-name="Arutz HaYeladim" group-title="Kids" tvg-language="heb" tvg-quality="720p",Arutz HaYeladim
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/kids_channel/live.livx/playlist.m3u8
@@ -161,6 +161,9 @@ https://stream.paroledivita.org/bejoy.m3u8
 #EXTINF:-1 tvg-id="BeninTVJunior.bj" tvg-name="Benin TV Junior" group-title="Kids" tvg-language="fra" tvg-quality="720p",Benin TV Junior
 https://srtblive.streamakaci.tv/ortb/ortb2-multi/playlist_dvr.m3u8
 
+#EXTINF:-1 tvg-id="BeninTVJunior.bj" tvg-name="Benin TV Junior" group-title="Kids" tvg-language="fra" tvg-quality="720p",Benin TV Junior
+https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8
+
 #EXTINF:-1 tvg-id="BilimIlim.kg" tvg-name="Bilim Ilim" group-title="Kids;Science" tvg-language="kir;rus" tvg-quality="480p",Bilim Ilim
 http://gohoski.fvds.ru:3000/mediabay/611/index.m3u8
 
@@ -221,6 +224,9 @@ https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/04
 
 #EXTINF:-1 tvg-id="BravoKidsTV.hr" tvg-name="Bravo! Kids TV" group-title="Kids" tvg-language="hrv" tvg-quality="576i",Bravo! Kids TV
 https://streaming.radiohub.hr/RadioHub_WEB_streaming/BHWUC27pGZ/3.m3u8
+
+#EXTINF:-1 tvg-id="BRTVKakuChildrensChannel.cn" tvg-name="BRTV Kaku Childrens Channel" group-title="Kids" tvg-language="zho" tvg-quality="1080p",BRTV Kaku Childrens Channel
+http://221.120.140.115:8000/play/a01f
 
 #EXTINF:-1 tvg-id="BRTVKakuChildrensChannel.cn" tvg-name="BRTV Kaku Childrens Channel" group-title="Kids" tvg-language="zho" tvg-quality="576i",BRTV Kaku Childrens Channel
 http://223.111.191.105/downflv.brtvcloud.com/kkkkasd/winfr.m3u8
@@ -358,6 +364,9 @@ http://45.173.12.70:8000/play/a0fj
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/cartoonnetwork.stream/chunks.m3u8
 
+#EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us" tvg-name="Cartoon Network Latin America" group-title="Animation;Kids" tvg-language="por" tvg-quality="720p",Cartoon Network Latin America
+https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8
+
 #EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us" tvg-name="Cartoon Network Latin America" group-title="Animation;Kids" tvg-language="por" tvg-quality="480i",Cartoon Network Latin America
 https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8
 
@@ -410,6 +419,9 @@ http://200.50.155.180:8010/play/cartoonito/index.m3u8
 
 #EXTINF:-1 tvg-id="CartoonitoLatinAmerica.us" tvg-name="Cartoonito Latin America" group-title="Animation;Kids" tvg-language="spa" tvg-quality="1080p",Cartoonito Latin America
 http://45.173.12.70:8000/play/a0hh
+
+#EXTINF:-1 tvg-id="CartoonitoLatinAmerica.us" tvg-name="Cartoonito Latin America" group-title="Animation;Kids" tvg-language="por" tvg-quality="720p",Cartoonito Latin America
+https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CartoonitoLatinAmerica.us" tvg-name="Cartoonito Latin America" group-title="Animation;Kids" tvg-language="spa" tvg-quality="1080p",Cartoonito Latin America
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
@@ -469,8 +481,8 @@ http://74.91.26.218:82/live/cctv14hd.m3u8
 #EXTINF:-1 tvg-id="Chikitoonz.pe" tvg-name="Chikitoonz" group-title="Kids" tvg-language="spa" tvg-quality="1080p",Chikitoonz
 http://45.70.201.81:8000/play/a00p/index.m3u8
 
-#EXTINF:-1 tvg-id="ChinolaTV.do" tvg-name="Chinola TV" group-title="Kids" tvg-language="spa" tvg-quality="480p",Chinola TV
-https://tv.wracanal10.com:3300/live/chinolatvlive.m3u8
+#EXTINF:-1 tvg-id="ChinolaTV.do" tvg-name="Chinola TV" group-title="Kids" tvg-language="spa" tvg-quality="1080p",Chinola TV
+https://streamtv.wnetwork.app/chinolatv.m3u8
 
 #EXTINF:-1 tvg-id="Chithiram.in" tvg-name="Chithiram" group-title="Kids" tvg-language="tam" tvg-quality="576p",Chithiram
 https://cdn.pishow.tv/ott/live/1243/master.m3u8
@@ -549,6 +561,9 @@ http://38.134.250.110:8000/play/a003/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us" tvg-name="Discovery Kids Latin America" group-title="Kids" tvg-language="spa" tvg-quality="1080p",Discovery Kids Latin America
 http://38.224.231.176:8000/play/a01j/index.m3u8
 
+#EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us" tvg-name="Discovery Kids Latin America" group-title="Kids" tvg-language="por" tvg-quality="720p",Discovery Kids Latin America
+https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8
+
 #EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us" tvg-name="Discovery Kids Latin America" group-title="Kids" tvg-language="spa" tvg-quality="1080p",Discovery Kids Latin America
 https://cdnbarinas.tvzamora.com/discoverykids/index.m3u8
 
@@ -608,9 +623,6 @@ http://138.121.15.230:9002/DISNEY-CHANNEL/index.m3u8
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar" tvg-name="Disney Channel Latin America" group-title="Animation;Kids" tvg-language="por;spa" tvg-quality="1080p",Disney Channel Latin America
 http://138.59.227.20:8000/play/a06w/index.m3u8
 
-#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar" tvg-name="Disney Channel Latin America" group-title="Animation;Kids" tvg-language="por;spa" tvg-quality="1080p",Disney Channel Latin America
-http://15.204.246.24:8080/DisneyHD/index.m3u8
-
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar" tvg-name="Disney Channel Latin America" group-title="Animation;Kids" tvg-language="spa" tvg-quality="1080p",Disney Channel Latin America
 http://181.78.8.199:8000/play/a0dn/index.m3u8
 
@@ -619,9 +631,6 @@ http://190.14.10.19:16000/play/a06z/index.m3u8
 
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar" tvg-name="Disney Channel Latin America" group-title="Animation;Kids" tvg-language="por;spa" tvg-quality="1080p",Disney Channel Latin America
 http://38.250.174.39:8199/play/a03h/index.m3u8
-
-#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar" tvg-name="Disney Channel Latin America" group-title="Animation;Kids" tvg-language="por;spa" tvg-quality="1080p",Disney Channel Latin America
-http://45.134.141.161:2200/ARG/Disney_Channel/index.m3u8
 
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar" tvg-name="Disney Channel Latin America" group-title="Animation;Kids" tvg-language="por;spa" tvg-quality="720p",Disney Channel Latin America
 http://45.166.93.156:9999/play/a0f3/index.m3u8
@@ -909,9 +918,6 @@ http://212.5.144.156:8080/jimjam/index.m3u8
 #EXTINF:-1 tvg-id="Junior.il" tvg-name="Junior" group-title="Kids" tvg-language="heb" tvg-quality="720p",Junior
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/junior/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-id="KartoonChannel.us" tvg-name="Kartoon Channel!" group-title="Kids" tvg-language="eng" tvg-quality="720p",Kartoon Channel!
-https://aegis-cloudfront-1.tubi.video/ba23a03c-22ff-4a48-ae7e-dd8bf4ee4e29/kc_co.m3u8
-
 #EXTINF:-1 tvg-id="KartoonChannel.us" tvg-name="Kartoon Channel!" group-title="Kids" tvg-language="eng" tvg-quality="1080p",Kartoon Channel!
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-kartoonchannel-samsungnz/playlist.m3u8
 
@@ -1010,6 +1016,9 @@ http://31.148.48.15/Mama/index.m3u8
 
 #EXTINF:-1 tvg-id="Mama.ru" tvg-name="Mama" group-title="Kids" tvg-language="rus" tvg-quality="576p",Mama
 http://flussonic.linkintel.ru/mama/index.m3u8
+
+#EXTINF:-1 tvg-id="MBC3.ae" tvg-name="MBC 3" group-title="Kids" tvg-language="ara" tvg-quality="1080p",MBC 3
+http://185.9.2.18/chid_376/index.m3u8
 
 #EXTINF:-1 tvg-id="MBC3.ae" tvg-name="MBC 3" group-title="Kids" tvg-language="ara" tvg-quality="1080p",MBC 3
 http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8
@@ -1837,6 +1846,9 @@ http://181.224.255.210:8001/play/a0ou/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="Tooncast.us" tvg-name="Tooncast" group-title="Animation;Kids" tvg-language="eng;por;spa" tvg-quality="1080p",Tooncast
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8
+
+#EXTINF:-1 tvg-id="Tooncast.us" tvg-name="Tooncast" group-title="Animation;Kids" tvg-language="por" tvg-quality="720p",Tooncast
+https://cdn-1.netplaygo.com.br/TOONCAST/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Tooncast.us" tvg-name="Tooncast" group-title="Animation;Kids" tvg-language="eng;por;spa" tvg-quality="720p",Tooncast
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36

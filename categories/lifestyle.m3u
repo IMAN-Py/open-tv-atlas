@@ -2,9 +2,6 @@
 #EXTINF:-1 tvg-id="10Bold.au" tvg-name="10 Bold" group-title="Lifestyle;Relax" tvg-language="eng" tvg-quality="1080p",10 Bold
 https://dce3793146fef017.mediapackage.us-west-2.amazonaws.com/out/v1/55cdf73af7894775ba6de8f57482b66a/CMAF_HLS/index.m3u8
 
-#EXTINF:-1 tvg-id="13P.cl" tvg-name="13P" group-title="Lifestyle" tvg-language="spa" tvg-quality="720p",13P
-https://origin.dpsgo.com/ssai/event/p4mmBxEzSmKAxY1GusOHrw/master.m3u8
-
 #EXTINF:-1 tvg-id="30ALuxeLifeDiscovered.us" tvg-name="30A Luxe Life Discovered" group-title="Lifestyle" tvg-language="eng" tvg-quality="720p",30A Luxe Life Discovered
 https://30a-tv.com/feeds/vidaa/luxelife.m3u8
 
@@ -22,9 +19,6 @@ http://80.79.6.221:25461/smash/public/27
 
 #EXTINF:-1 tvg-id="AntenaMonden.ro" tvg-name="Antena Monden" group-title="Lifestyle" tvg-language="ron" tvg-quality="720p",Antena Monden
 https://stream1.antenaplay.ro/live/AntenaMonden/playlist.m3u8
-
-#EXTINF:-1 tvg-id="AntiquesRoadTrip.us" tvg-name="Antiques Road Trip" group-title="Lifestyle" tvg-language="eng" tvg-quality="720p",Antiques Road Trip
-https://aegis-cloudfront-1.tubi.video/b42ac280-5300-4db0-8a63-2ec2e52c5b5c/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AntiquesRoadTrip.us" tvg-name="Antiques Road Trip" group-title="Lifestyle" tvg-language="eng" tvg-quality="1080p",Antiques Road Trip
 https://amg02333-pbs-amg02333c1-samsung-au-1253.playouts.now.amagi.tv/PBSD-AntiquesRoadTripSF-samsung/playlist.m3u8
@@ -107,6 +101,9 @@ https://jmp2.uk/plu-63c6a1c46d126a000760b91c.m3u8
 #EXTINF:-1 tvg-id="Boligkobiblinde.se" tvg-name="Boligkob i blinde" group-title="Cooking;Lifestyle" tvg-language="dan;eng" tvg-quality="720p",Boligkob i blinde
 https://jmp2.uk/plu-63c6a27a4faf1c0007b48f7b.m3u8
 
+#EXTINF:-1 tvg-id="Bravo.us" tvg-name="Bravo" group-title="Entertainment;Lifestyle" tvg-language="eng" tvg-quality="720p",Bravo
+http://41.205.93.154/BRAVO/index.m3u8
+
 #EXTINF:-1 tvg-id="BuyingBlindDenmark.se" tvg-name="Buying Blind Denmark" group-title="Cooking;Lifestyle" tvg-language="eng;swe" tvg-quality="720p",Buying Blind Denmark
 https://jmp2.uk/plu-63c6a7544faf1c0007b496d7.m3u8
 
@@ -118,6 +115,9 @@ https://arkyvbre1g.zoeweb.tv/fiocruz/fiocruz.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CanalSaude.br" tvg-name="Canal Saude" group-title="Education;Lifestyle" tvg-language="por" tvg-quality="480i",Canal Saude
 https://eitv7.cdn.broadpeak.io/account351-i1495/event/canalsaude/format720p.m3u8
+
+#EXTINF:-1 tvg-id="CBCSofra.eg" tvg-name="CBC Sofra" group-title="Lifestyle" tvg-language="ara" tvg-quality="720p",CBC Sofra
+http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_sofra/index.m3u8
 
 #EXTINF:-1 tvg-id="CCTV12.cn" tvg-name="CCTV-12" group-title="Lifestyle" tvg-language="zho" tvg-quality="720p",CCTV-12
 http://74.91.26.218:82/live/cctv12hd.m3u8
@@ -305,6 +305,9 @@ https://samitaorigin.tangotv.in/FOODFOOD/SAMITAORIGIN/index.m3u8
 
 #EXTINF:-1 tvg-id="FortunaTV.tr" tvg-name="Fortuna TV" group-title="Lifestyle" tvg-language="tur" tvg-quality="1080p",Fortuna TV
 https://edge.taksimbilisim.com/ftvturk/bant1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FreeTVLifestyle.il" tvg-name="FreeTV Lifestyle" group-title="Lifestyle" tvg-language="heb" tvg-quality="576i",FreeTV Lifestyle
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_lifestyle/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="FYI.us" tvg-name="FYI" group-title="Lifestyle" tvg-language="eng" tvg-quality="1080p",FYI
 https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NjUiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjIxN18xODFfOTVfMTMyXzEzMzkiLCJ0cyI6MTc5NjkzMzM0NTkwMH0

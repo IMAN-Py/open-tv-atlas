@@ -19,6 +19,9 @@ https://cdnbarinas.tvzamora.com/amc/index.m3u8
 #EXTVLCOPT:http-referrer=https://vaughn.live/
 https://stream-cdn-iad.vaughnsoft.net/play/live_a_neflix01.flv
 
+#EXTINF:-1 tvg-id="Atrescine.es" tvg-name="Atrescine" group-title="Movies" tvg-language="spa" tvg-quality="1080i",Atrescine
+http://138.59.177.78:9999/play/a0fv/index.m3u8
+
 #EXTINF:-1 tvg-id="AuroraMediaFilms.gt" tvg-name="Aurora Media Films" group-title="Movies" tvg-language="spa" tvg-quality="720p",Aurora Media Films
 https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8
 
@@ -30,6 +33,9 @@ http://138.121.15.230:9002/AXN/index.m3u8
 
 #EXTINF:-1 tvg-id="AXNLatinAmerica.us" tvg-name="AXN Latin America" group-title="Movies" tvg-language="spa" tvg-quality="1080p",AXN Latin America
 http://181.78.8.199:8000/play/a0cu/index.m3u8
+
+#EXTINF:-1 tvg-id="AXNLatinAmerica.us" tvg-name="AXN Latin America" group-title="Movies" tvg-language="spa" tvg-quality="1080p",AXN Latin America
+http://200.115.96.61:9090/play/a045/index.m3u8
 
 #EXTINF:-1 tvg-id="AXNLatinAmerica.us" tvg-name="AXN Latin America" group-title="Movies" tvg-language="spa" tvg-quality="1080p",AXN Latin America
 http://38.250.174.39:8199/play/a03e/index.m3u8
@@ -362,11 +368,33 @@ https://run-rt-uh-roku.otteravision.com/run/rt_uh/rt_uh.m3u8
 #EXTINF:-1 tvg-id="SensaCineTVxPluto.de" tvg-name="SensaCine TV x Pluto" group-title="Movies" tvg-language="spa" tvg-quality="720p",SensaCine TV x Pluto
 https://jmp2.uk/plu-676e7b4a4bd636000819c6a7.m3u8
 
+#EXTINF:-1 tvg-id="SonyChannel.ar" tvg-name="Sony Channel" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Sony Channel
+http://138.121.15.230:9002/SONY/index.m3u8
+
+#EXTINF:-1 tvg-id="SonyChannel.mx" tvg-name="Sony Channel" group-title="Movies" tvg-language="spa" tvg-quality="720p",Sony Channel
+https://streaming.onnethn.com/SONY_HD/index.m3u8
+
+#EXTINF:-1 tvg-id="SonyChannelAndes.us" tvg-name="Sony Channel Andes" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Sony Channel Andes
+http://15.204.246.24:8080/SonyHD/index.m3u8
+
+#EXTINF:-1 tvg-id="SonyChannelAndes.us" tvg-name="Sony Channel Andes" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Sony Channel Andes
+http://190.93.224.42/SONY-CHANNEL/index.m3u8
+
+#EXTINF:-1 tvg-id="SonyChannelAndes.us" tvg-name="Sony Channel Andes" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Sony Channel Andes
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/sonychannel.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SonyChannelAndes.us" tvg-name="Sony Channel Andes" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Sony Channel Andes
+https://cdnbarinas.tvzamora.com/sony/index.m3u8
+
 #EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us" tvg-name="Sony Movies Latin America" group-title="Movies" tvg-language="spa" tvg-quality="720p",Sony Movies Latin America
 http://15.204.246.24:8080/SonyMoviesHD/index.m3u8
 
 #EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us" tvg-name="Sony Movies Latin America" group-title="Movies" tvg-language="spa" tvg-quality="720p",Sony Movies Latin America
 https://cdn-5.nxplay.com.br/SONY_MOVIES/index.m3u8
+
+#EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us" tvg-name="Sony Movies Latin America" group-title="Movies" tvg-language="spa" tvg-quality="720p",Sony Movies Latin America
+https://cdn-6.nxplay.com.br/SONY_MOVIES/index.m3u8
 
 #EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us" tvg-name="Sony Movies Latin America" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Sony Movies Latin America
 https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8

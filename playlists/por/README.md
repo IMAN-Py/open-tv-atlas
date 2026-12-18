@@ -4,7 +4,7 @@
 
 Find free Portuguese live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**490 channels · 686 stream entries**
+**491 channels · 690 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 686 | `https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u` |
-| HD | 547 | `https://iman-py.github.io/open-tv-atlas/playlists/por/hd.m3u` |
+| All channels | 690 | `https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u` |
+| HD | 551 | `https://iman-py.github.io/open-tv-atlas/playlists/por/hd.m3u` |
 | SD / unknown | 139 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sd.m3u` |
 
 <a id="categories"></a>
@@ -26,23 +26,23 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 22 | 33 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sports.m3u` |
-| Movies | 44 | 49 | `https://iman-py.github.io/open-tv-atlas/playlists/por/movies.m3u` |
+| Movies | 46 | 54 | `https://iman-py.github.io/open-tv-atlas/playlists/por/movies.m3u` |
 | News | 32 | 52 | `https://iman-py.github.io/open-tv-atlas/playlists/por/news.m3u` |
 | Music | 18 | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/por/music.m3u` |
-| Kids | 35 | 60 | `https://iman-py.github.io/open-tv-atlas/playlists/por/kids.m3u` |
+| Kids | 35 | 62 | `https://iman-py.github.io/open-tv-atlas/playlists/por/kids.m3u` |
 | Documentary | 15 | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/por/documentary.m3u` |
 | Series | 29 | 30 | `https://iman-py.github.io/open-tv-atlas/playlists/por/series.m3u` |
 | Entertainment | 42 | 49 | `https://iman-py.github.io/open-tv-atlas/playlists/por/entertainment.m3u` |
-| Animation | 20 | 42 | `https://iman-py.github.io/open-tv-atlas/playlists/por/animation.m3u` |
+| Animation | 20 | 43 | `https://iman-py.github.io/open-tv-atlas/playlists/por/animation.m3u` |
 | Auto | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/por/auto.m3u` |
 | Business | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/por/business.m3u` |
 | Classic | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/por/classic.m3u` |
 | Comedy | 12 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/por/comedy.m3u` |
-| Cooking | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/por/cooking.m3u` |
+| Cooking | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/por/cooking.m3u` |
 | Culture | 8 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/por/culture.m3u` |
 | Education | 23 | 30 | `https://iman-py.github.io/open-tv-atlas/playlists/por/education.m3u` |
 | Family | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/por/family.m3u` |
-| General | 99 | 125 | `https://iman-py.github.io/open-tv-atlas/playlists/por/general.m3u` |
+| General | 100 | 127 | `https://iman-py.github.io/open-tv-atlas/playlists/por/general.m3u` |
 | Legislative | 9 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/por/legislative.m3u` |
 | Lifestyle | 8 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/por/lifestyle.m3u` |
 | Outdoor | 7 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/por/outdoor.m3u` |
@@ -114,9 +114,9 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Canal Sete | CanalSete.br | 1080p | 1 |
 | Canal UOL | CanalUOL.br | 1080p | 1 |
 | Cartoon Network | CartoonNetwork.us | 1080p | 1 |
-| Cartoon Network Latin America | CartoonNetworkLatinAmerica.us | 480i, 720p | 4 |
+| Cartoon Network Latin America | CartoonNetworkLatinAmerica.us | 480i, 720p | 5 |
 | Cartoon Network Western Europe | CartoonNetworkWesternEurope.uk | 1080p, 576i, 576p | 3 |
-| Cartoonito Latin America | CartoonitoLatinAmerica.us | 720p | 1 |
+| Cartoonito Latin America | CartoonitoLatinAmerica.us | 720p | 2 |
 | Catve FM | CatveFM.br | 720p | 1 |
 | Catve Master TV | CatveMasterTV.br | 720p | 1 |
 | Catve2 | Catve2.br | 720p | 1 |
@@ -145,13 +145,13 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Detetives Medicos | DetetivesMedicos.us | 720p | 1 |
 | Diff&#x27;rent Strokes Arnold | DiffrentStrokesArnold.us | 480i | 1 |
 | Discovery Channel Latin America | DiscoveryChannelLatinAmerica.us | 720p | 1 |
-| Discovery Kids Latin America | DiscoveryKidsLatinAmerica.us | 720p | 2 |
+| Discovery Kids Latin America | DiscoveryKidsLatinAmerica.us | 720p | 3 |
 | Discovery Science Latin America | DiscoveryScienceLatinAmerica.us | 720p | 1 |
 | Discovery Theater | DiscoveryTheater.br | 720p | 1 |
 | Discovery Turbo Latin America | DiscoveryTurboLatinAmerica.us | 720p | 1 |
 | Discovery World | DiscoveryWorld.us | 720p | 2 |
 | Disney Channel | DisneyChannel.pt | 1080p, 576i | 2 |
-| Disney Channel Latin America | DisneyChannelLatinAmerica.ar | 1080p, 720p | 10 |
+| Disney Channel Latin America | DisneyChannelLatinAmerica.ar | 1080p, 720p | 8 |
 | DreamWorks Channel Latin America | DreamWorksChannelLatinAmerica.us | 720p | 1 |
 | DumDum | DumDum.br | 720p | 1 |
 | EbS | EbS.be | 1080p | 1 |
@@ -175,6 +175,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Fish TV | FishTV.br | 720p | 2 |
 | Fonte TV | FonteTV.br | 1080p, 480i | 2 |
 | Food Network EMEA | FoodNetworkEMEA.us | 720p | 1 |
+| Food Network Latin America | FoodNetworkLatinAmerica.us | 720p | 1 |
 | Fora Tedio TV | ForaTedioTV.br | 720p | 1 |
 | Futura | Futura.br | 720p | 1 |
 | Geekdot | Geekdot.br | 720p | 1 |
@@ -373,7 +374,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | SIC Radical | SICRadical.pt | 576i | 1 |
 | SIC TV | SICTV.br | 720p | 1 |
 | Smithsonian Channel Pluto TV | SmithsonianChannelPlutoTV.us | 720p | 1 |
-| Sony Channel | SonyChannel.br | 720p | 3 |
+| Sony Channel | SonyChannel.br | 720p | 4 |
 | Sony Movies | SonyMovies.br | 720p | 2 |
 | SOU TV | SOUTV.br | 720p | 1 |
 | South Park: Colecao Cartman | SouthParkColecaoCartman.us | 720p | 1 |
@@ -417,7 +418,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TNT Novelas | TNTNovelas.us | 720p | 1 |
 | TNT Series Latin America | TNTSeriesLatinAmerica.us | 720p | 1 |
 | Tokusato | Tokusato.us | 480i | 2 |
-| Tooncast | Tooncast.us | 1080p, 480p, 720p | 6 |
+| Tooncast | Tooncast.us | 1080p, 480p, 720p | 7 |
 | Tooncast Brasil | TooncastBrasil.br | 480p | 1 |
 | Trace Brazuca | TraceBrazuca.fr | 1080p, 1090p | 4 |
 | Trace Toca | TraceToca.fr | 1080p | 1 |

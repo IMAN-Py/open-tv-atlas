@@ -4,7 +4,7 @@
 
 Find free Chinese live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**224 channels · 380 stream entries**
+**224 channels · 381 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/zho/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 380 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/all.m3u` |
-| HD | 196 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/hd.m3u` |
+| All channels | 381 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/all.m3u` |
+| HD | 197 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/hd.m3u` |
 | SD / unknown | 184 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/sd.m3u` |
 
 <a id="categories"></a>
@@ -27,9 +27,9 @@ Each list combines this language with a source category. Counts are stream entri
 | --- | ---: | ---: | --- |
 | Sports | 8 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/sports.m3u` |
 | Movies | 14 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/movies.m3u` |
-| News | 28 | 41 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/news.m3u` |
+| News | 28 | 42 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/news.m3u` |
 | Music | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/music.m3u` |
-| Kids | 10 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/kids.m3u` |
+| Kids | 10 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/kids.m3u` |
 | Documentary | 9 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/documentary.m3u` |
 | Entertainment | 11 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/entertainment.m3u` |
 | Animation | 3 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/animation.m3u` |
@@ -41,7 +41,7 @@ Each list combines this language with a source category. Counts are stream entri
 | General | 54 | 92 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/general.m3u` |
 | Legislative | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/legislative.m3u` |
 | Lifestyle | 10 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/lifestyle.m3u` |
-| Outdoor | 2 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/outdoor.m3u` |
+| Outdoor | 2 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/outdoor.m3u` |
 | Religious | 13 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/religious.m3u` |
 | Science | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/science.m3u` |
 | Shop | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/shop.m3u` |
@@ -65,7 +65,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Beijing Satellite TV | BeijingSatelliteTV.cn | 1080p, 576i | 3 |
 | Berita RTM | BeritaRTM.my | 1080p | 1 |
 | Bingtuan Satellite TV | BingtuanSatelliteTV.cn | 540p | 1 |
-| BRTV Kaku Childrens Channel | BRTVKakuChildrensChannel.cn | 576i | 1 |
+| BRTV Kaku Childrens Channel | BRTVKakuChildrensChannel.cn | 1080p, 576i | 2 |
 | BSTV | BSTV.hk | 576p | 1 |
 | CCTV+ 1 | CCTVPlus1.cn | 600p | 1 |
 | CCTV+ 2 | CCTVPlus2.cn | 600p | 1 |
@@ -107,7 +107,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | CETV-2 | CETV2.cn | 576p | 1 |
 | CETV-3 | CETV3.cn | 576i | 1 |
 | CGNTV Chinese | CGNTVChinese.tw | 1080p | 1 |
-| CGTN | CGTN.cn | 1080p, 576i, 720p | 6 |
+| CGTN | CGTN.cn | 1080p, 576i, 720p | 7 |
 | CGTN Global Biz | CGTNGlobalBiz.cn | 1080p | 1 |
 | Channel 8 | Channel8.sg | 720p | 1 |
 | Channel U | ChannelU.sg | 720p | 1 |
@@ -202,7 +202,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Liaoning TV | LiaoningTV.cn | 1080p, 576p, 720p | 9 |
 | LLBN TV Chinese | LLBNTVChinese.us | 480p | 1 |
 | Lotus TV | LotusTV.mo | 576i, 720p | 2 |
-| Love Nature | LoveNature.ca | 1080p, 720p | 6 |
+| Love Nature | LoveNature.ca | 1080p, 720p | 5 |
 | Luxe TV | LuxeTV.lu | 1080p | 1 |
 | Mei Ah Movie Channel | MeiAhMovieChannel.hk | 1080p | 3 |
 | meWATCH LIVE 1 | meWATCHLIVE1.sg | 1080p | 1 |

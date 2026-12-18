@@ -4,7 +4,7 @@
 
 Find free Hebrew live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**55 channels · 60 stream entries**
+**73 channels · 78 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/heb/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 60 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/all.m3u` |
+| All channels | 78 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/all.m3u` |
 | HD | 45 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/hd.m3u` |
-| SD / unknown | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/sd.m3u` |
+| SD / unknown | 33 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -26,17 +26,17 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 8 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/sports.m3u` |
-| Movies | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/movies.m3u` |
+| Movies | 10 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/movies.m3u` |
 | News | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/news.m3u` |
 | Music | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/music.m3u` |
-| Kids | 11 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/kids.m3u` |
-| Series | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/series.m3u` |
-| Entertainment | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/entertainment.m3u` |
+| Kids | 12 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/kids.m3u` |
+| Series | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/series.m3u` |
+| Entertainment | 7 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/entertainment.m3u` |
 | Cooking | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/cooking.m3u` |
 | Education | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/education.m3u` |
 | General | 7 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/general.m3u` |
 | Legislative | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/legislative.m3u` |
-| Lifestyle | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/lifestyle.m3u` |
+| Lifestyle | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/lifestyle.m3u` |
 | Religious | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/religious.m3u` |
 
 ## Included channels
@@ -54,6 +54,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | 5Stars | 5Stars.il | 1080p | 1 |
 | A+ Kids | APlusKids.il | 1080p | 1 |
 | Angel TV | AngelTV.in | 720p | 1 |
+| Arutz HaKochavim | ArutzHaKochavim.il | 576i | 1 |
+| Arutz HaTeva | ArutzHaTeva.il | 576i | 1 |
 | Arutz HaYeladim | ArutzHaYeladim.il | 720p | 1 |
 | Baby | Baby.il | 1080p | 2 |
 | BabyFirst | BabyFirst.us | 720p | 1 |
@@ -68,8 +70,24 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Eretz Nehederet | EretzNehederet.il | 576i | 1 |
 | FOMO | FOMO.il | 1080p | 1 |
 | Foody | Foody.il | 1080p | 1 |
+| FreeTV Comedy | FreeTVComedy.il | 576i | 1 |
+| FreeTV Comedy 2 | FreeTVComedy2.il | 576i | 1 |
+| FreeTV Doco | FreeTVDoco.il | 576i | 1 |
+| FreeTV Drama | FreeTVDrama.il | 576i | 1 |
+| FreeTV Food | FreeTVFood.il | 576i | 1 |
+| FreeTV Lifestyle | FreeTVLifestyle.il | 576i | 1 |
 | FreeTV Movies 10 Stars | FreeTVMovies10Stars.il | 576i | 1 |
+| FreeTV Movies Action | FreeTVMoviesAction.il | 576i | 1 |
+| FreeTV Movies Comedy | FreeTVMoviesComedy.il | 576i | 1 |
+| FreeTV Movies Drama | FreeTVMoviesDrama.il | 576i | 1 |
+| FreeTV Movies Family | FreeTVMoviesFamily.il | 576i | 1 |
 | FreeTV Movies Feel Good | FreeTVMoviesFeelGood.il | 1080p | 1 |
+| FreeTV Movies Horror | FreeTVMoviesHorror.il | 576i | 1 |
+| FreeTV Movies Israeli | FreeTVMoviesIsraeli.il | 576i | 1 |
+| FreeTV Movies Romantic | FreeTVMoviesRomantic.il | 576i | 1 |
+| FreeTV Movies Thriller | FreeTVMoviesThriller.il | 576i | 1 |
+| FreeTV Music | FreeTVMusic.il | 576i | 1 |
+| FreeTV Series Global | FreeTVSeriesGlobal.il | 576i | 1 |
 | Hidabroot | Hidabroot.il | 1080p | 1 |
 | i24NEWS Hebrew | i24NEWSHebrew.il | 1080p | 1 |
 | JimJam Europe | JimJamEurope.uk | 576p, 720p | 2 |

@@ -4,7 +4,7 @@
 
 Find free Russian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**540 channels · 1164 stream entries**
+**540 channels · 1165 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 1164 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u` |
-| HD | 518 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/hd.m3u` |
+| All channels | 1165 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u` |
+| HD | 519 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/hd.m3u` |
 | SD / unknown | 646 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/sd.m3u` |
 
 <a id="categories"></a>
@@ -26,7 +26,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 25 | 44 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/sports.m3u` |
-| Movies | 96 | 133 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/movies.m3u` |
+| Movies | 96 | 134 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/movies.m3u` |
 | News | 30 | 143 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/news.m3u` |
 | Music | 43 | 71 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/music.m3u` |
 | Kids | 29 | 58 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/kids.m3u` |
@@ -42,10 +42,10 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 7 | 20 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/culture.m3u` |
 | Education | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/education.m3u` |
 | Family | 9 | 20 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/family.m3u` |
-| General | 109 | 354 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/general.m3u` |
+| General | 109 | 355 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/general.m3u` |
 | Legislative | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/legislative.m3u` |
 | Lifestyle | 9 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/lifestyle.m3u` |
-| Outdoor | 7 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/outdoor.m3u` |
+| Outdoor | 7 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/outdoor.m3u` |
 | Relax | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/relax.m3u` |
 | Religious | 14 | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/religious.m3u` |
 | Science | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/science.m3u` |
@@ -304,7 +304,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | LenTV24 | LenTV24.ru | 540p, 576i | 2 |
 | Leomax 24 | Leomax24.ru | 1080p | 1 |
 | Life TV | LifeTV.ee | 432p | 2 |
-| Love Nature | LoveNature.ca | 1080p, 720p | 6 |
+| Love Nature | LoveNature.ca | 1080p, 720p | 5 |
 | Lugansk 24 | Lugansk24.ua | 576p | 1 |
 | Luxe TV | LuxeTV.lu | 1080p | 1 |
 | Magnat | Magnat.ru | 1080p | 1 |
@@ -432,7 +432,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | RU.TV | RUTV.ru | 1080p, 576p | 3 |
 | RU.TV Kids | RUTVKids.ru | 720p | 1 |
 | Rus | Rus.ru | 576p | 1 |
-| Russia-1 | Russia1.ru | 1080p, 450p, 576p | 154 |
+| Russia-1 | Russia1.ru | 1080p, 450p, 576p | 155 |
 | Russia-24 | Russia24.ru | 1080p, 450p, 576i, 576p, 720p | 99 |
 | Russia-K | RussiaK.ru | 1080p, 450p, 540p, 576p | 12 |
 | Russian Extreme | RussianExtreme.ru | 576p | 1 |
@@ -572,7 +572,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | viju History | vijuHistory.ru | 576p | 2 |
 | viju Nature | vijuNature.ru | 576p | 1 |
 | viju TV1000 | vijuTV1000.ru | 576p | 2 |
-| viju TV1000 action | vijuTV1000action.ru | 576p | 1 |
+| viju TV1000 action | vijuTV1000action.ru | 1080p, 576p | 2 |
 | viju TV1000 russkoe | vijuTV1000russkoe.ru | 576p | 3 |
 | viju+ Sport | vijuPlusSport.ru | 576p | 2 |
 | Vital Drive | VitalDrive.ru | 720p | 2 |

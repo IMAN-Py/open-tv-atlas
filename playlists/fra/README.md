@@ -4,7 +4,7 @@
 
 Find free French live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**476 channels · 632 stream entries**
+**476 channels · 633 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 632 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u` |
-| HD | 429 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/hd.m3u` |
+| All channels | 633 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u` |
+| HD | 430 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/hd.m3u` |
 | SD / unknown | 203 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sd.m3u` |
 
 <a id="categories"></a>
@@ -25,11 +25,11 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 15 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sports.m3u` |
-| Movies | 26 | 30 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/movies.m3u` |
+| Sports | 14 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sports.m3u` |
+| Movies | 27 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/movies.m3u` |
 | News | 56 | 87 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/news.m3u` |
 | Music | 45 | 67 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/music.m3u` |
-| Kids | 25 | 29 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/kids.m3u` |
+| Kids | 24 | 29 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/kids.m3u` |
 | Documentary | 11 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/documentary.m3u` |
 | Series | 24 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/series.m3u` |
 | Entertainment | 39 | 49 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/entertainment.m3u` |
@@ -73,7 +73,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Action | Action.fr | 540p | 1 |
 | ACTV | ACTV.be | 504p, 576i | 2 |
 | ADN TV+ | ADNTVPlus.fr | 720p | 1 |
-| ADO TV | ADOTV.bj | 720p | 1 |
 | Africa 24 | Africa24.fr | 1080p | 1 |
 | Africa 24 Sport | Africa24Sport.fr | 1080p | 1 |
 | Africanews French | AfricanewsFrench.fr | 720p | 1 |
@@ -105,7 +104,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | beIN Sports 2 | beINSports2.qa | 576i | 1 |
 | Bel RTL | BelRTL.be | 1080p | 1 |
 | Benie TV | BenieTV.ci | 720p | 1 |
-| Benin TV Junior | BeninTVJunior.bj | 720p | 1 |
+| Benin TV Junior | BeninTVJunior.bj | 720p | 2 |
 | Benin Web TV | BeninWebTV.bj | 720p | 1 |
 | BFM Alsace | BFMAlsace.fr | 1080p | 1 |
 | BFM Business | BFMBusiness.fr | 1080p, 576p | 2 |
@@ -442,6 +441,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Syfy | Syfy.fr | 576i | 1 |
 | T18 | T18.fr | 1080p, 720p | 3 |
 | Tal TV | TalTV.ne | 1080p | 1 |
+| TCM Cinema | TCMCinema.fr | 720p | 1 |
 | Tebeo TV | TebeoTV.fr | 576i | 1 |
 | Tele Boston | TeleBoston.us | 480p | 1 |
 | Tele Congo | TeleCongo.cg | 576i, 720p | 2 |

@@ -86,8 +86,8 @@ http://181.78.16.156:18000/play/a0db
 #EXTINF:-1 tvg-id="Antena3Internacional.es" tvg-name="Antena 3 Internacional" group-title="General" tvg-language="spa" tvg-quality="480p",Antena 3 Internacional
 http://200.115.96.61:9090/play/a0ie/index.m3u8
 
-#EXTINF:-1 tvg-id="Antena7.do" tvg-name="Antena 7" group-title="General" tvg-language="spa" tvg-quality="480p",Antena 7
-https://alba-do-antena7-antena7.stream.mediatiquestream.com/index.m3u8
+#EXTINF:-1 tvg-id="Antena7.do" tvg-name="Antena 7" group-title="General" tvg-language="spa" tvg-quality="576p",Antena 7
+https://d1jagpxpm5efql.cloudfront.net/1_3/index.m3u8
 
 #EXTINF:-1 tvg-id="AnzoateguiTV.ve" tvg-name="Anzoategui TV" group-title="General" tvg-language="spa" tvg-quality="360p",Anzoategui TV
 https://vcp2.myplaytv.com/anzoateguitv/anzoateguitv/playlist.m3u8
@@ -235,9 +235,6 @@ http://138.59.177.78:9999/play/a0a8/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co" tvg-name="Caracol TV" group-title="General" tvg-language="spa" tvg-quality="576p",Caracol TV
 http://181.79.86.130:8000/play/a04w/index.m3u8
 
-#EXTINF:-1 tvg-id="CaracolTV.co" tvg-name="Caracol TV" group-title="General" tvg-language="spa" tvg-quality="480i",Caracol TV
-http://181.79.86.130:8000/play/a077/index.m3u8
-
 #EXTINF:-1 tvg-id="CaracolTV.co" tvg-name="Caracol TV" group-title="General" tvg-language="spa" tvg-quality="576p",Caracol TV
 http://186.33.57.100:8000/play/a2nr/index.m3u8
 
@@ -381,9 +378,6 @@ https://cablered.iptvperu.tv:1936/cablered/latina_new/playlist.m3u8
 
 #EXTINF:-1 tvg-id="LenaTV.do" tvg-name="Lena TV" group-title="General" tvg-language="spa" tvg-quality="614p",Lena TV
 https://5790d294af2dc.streamlock.net/lenaratv/lenaratv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="MarlaVision.do" tvg-name="Marla Vision" group-title="General" tvg-language="spa" tvg-quality="576p",Marla Vision
-https://soportedvb.click:3877/live/merlavisionlive.m3u8
 
 #EXTINF:-1 tvg-id="MarsellaTV.co" tvg-name="Marsella TV" group-title="General" tvg-language="spa" tvg-quality="576i",Marsella TV
 https://stmv2.voxtvhd.com.br/marsella/marsella/playlist.m3u8
@@ -574,9 +568,6 @@ http://177.234.218.66:8084/play/a089/index.m3u8
 #EXTINF:-1 tvg-id="TEFEivissaiFormentera.es" tvg-name="TEF Eivissa i Formentera" group-title="General" tvg-language="cat;spa" tvg-quality="576i",TEF Eivissa i Formentera
 https://tef.servertv.online:3268/live/teflive.m3u8
 
-#EXTINF:-1 tvg-id="TeleAntillas.do" tvg-name="Tele Antillas" group-title="General" tvg-language="spa" tvg-quality="480p",Tele Antillas
-https://hls.tvabierta.net/hls/010.m3u8
-
 #EXTINF:-1 tvg-id="TeleOla44.do" tvg-name="Tele Ola 44" group-title="General" tvg-language="spa" tvg-quality="576i",Tele Ola 44
 https://teleola.ddns.net/hls/stream.m3u8
 
@@ -596,9 +587,6 @@ https://streamtv.intervenhosting.net:3531/live/telecentrovelive.m3u8
 #EXTINF:-1 tvg-id="Telecontacto.do" tvg-name="Telecontacto" group-title="General" tvg-language="spa" tvg-quality="480i",Telecontacto
 https://streaming.grupomediosdelnorte.com:19360/telecontacto/telecontacto.m3u8
 
-#EXTINF:-1 tvg-id="Telefuturo.do" tvg-name="Telefuturo" group-title="General" tvg-language="spa" tvg-quality="480p",Telefuturo
-https://hls.tvabierta.net/hls/023.m3u8
-
 #EXTINF:-1 tvg-id="Teleislas.co" tvg-name="Teleislas" group-title="General" tvg-language="icr;spa" tvg-quality="576p",Teleislas
 http://181.78.211.244:8005/play/a08d/index.m3u8
 
@@ -607,11 +595,6 @@ https://5ab772334c39c.streamlock.net/live-teleislas/teleislas/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TelemetroTV.do" tvg-name="Telemetro TV" group-title="General" tvg-language="spa" tvg-quality="576i",Telemetro TV
 https://streamunoapp.com:3366/live/telemetrolive.m3u8
-
-#EXTINF:-1 tvg-id="Telemicro.do" tvg-name="Telemicro" group-title="General" tvg-language="spa" tvg-quality="480p",Telemicro
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:152.0) Gecko/20100101 Firefox/152.0
-#EXTVLCOPT:http-referrer=https://telemicro.com.do/players/5tv/index_pc.php
-https://live2.telemicro.com.do/live/55/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TelemundoInternacional.us" tvg-name="Telemundo Internacional" group-title="General" tvg-language="spa" tvg-quality="480i",Telemundo Internacional
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/54.m3u8
@@ -640,6 +623,10 @@ https://cloud.fastchannel.es/manifiest/hls/prog9/tvo.m3u8
 
 #EXTINF:-1 tvg-id="TN8.ni" tvg-name="TN8" group-title="General" tvg-language="spa" tvg-quality="576p",TN8
 http://190.61.101.11:7050/play/a07j/index.m3u8
+
+#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="General" tvg-language="spa" tvg-quality="480i",TNT Latin America
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
+https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/tnt/chunks.m3u8
 
 #EXTINF:-1 tvg-id="TopTV.pe" tvg-name="Top TV" group-title="General" tvg-language="spa" tvg-quality="240p",Top TV
 https://tvdatta.com:3084/live/toptvaguaytialive.m3u8

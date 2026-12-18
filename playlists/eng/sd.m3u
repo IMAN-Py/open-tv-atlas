@@ -1201,6 +1201,9 @@ https://31u.duckdns.org/hls/stream.m3u8
 #EXTINF:-1 tvg-id="FreeTVMovies10Stars.il" tvg-name="FreeTV Movies 10 Stars" group-title="Movies" tvg-language="eng;heb" tvg-quality="576i",FreeTV Movies 10 Stars
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_10/live.livx/playlist.m3u8
 
+#EXTINF:-1 tvg-id="FreeTVMoviesFamily.il" tvg-name="FreeTV Movies Family" group-title="Movies" tvg-language="eng;heb" tvg-quality="576i",FreeTV Movies Family
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_family/live.livx/playlist.m3u8
+
 #EXTINF:-1 tvg-id="FunRoads.us" tvg-name="Fun Roads" group-title="Auto;Travel" tvg-language="eng" tvg-quality="404p",Fun Roads
 http://104.143.4.5:2080/funroads.m3u8
 

@@ -4,7 +4,7 @@
 
 Find free Italian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**343 channels · 437 stream entries**
+**343 channels · 436 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/ita/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 437 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/all.m3u` |
-| HD | 294 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/hd.m3u` |
-| SD / unknown | 143 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/sd.m3u` |
+| All channels | 436 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/all.m3u` |
+| HD | 297 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/hd.m3u` |
+| SD / unknown | 139 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,7 +25,7 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 21 | 33 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/sports.m3u` |
+| Sports | 21 | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/sports.m3u` |
 | Movies | 24 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/movies.m3u` |
 | News | 17 | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/news.m3u` |
 | Music | 25 | 30 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/music.m3u` |
@@ -59,7 +59,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | 111 TV | 111TV.it | 720p | 1 |
 | 12 TV Parma | 12TVParma.it | 540p | 1 |
 | 16 Anni e Incinta | 16AnnieIncinta.de | 720p | 1 |
-| 20 | 20.it | 576i | 1 |
+| 20 | 20.it | 1080p | 1 |
 | 50 Canale | 50Canale.it | 720p | 1 |
 | 51 Radio TV | 51RadioTV.it | 480p | 2 |
 | 7 Gold | 7Gold.it | 1080p | 1 |
@@ -291,7 +291,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | RTL 102.5 Traffic | RTL1025Traffic.it | 1080p | 1 |
 | RTL 102.5 TV | RTL1025TV.it | 1080p | 1 |
 | RTM TV | RTMTV.it | 1080p | 1 |
-| RTP | RTP.it | 404p | 1 |
+| RTP | RTP.it | 720p | 1 |
 | RTTR Trento | RTTRTrento.it | 720p | 1 |
 | RTV38 | RTV38.it | 576p | 2 |
 | San Marino RTV | SanMarinoRTV.sm | 720p | 1 |
@@ -305,7 +305,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Sky Cinema Uno | SkyCinemaUno.it | 576i | 1 |
 | Sky Sport F1 | SkySportF1.it | 576i | 1 |
 | Sophia TV | SophiaTV.it | 720p | 1 |
-| Sportitalia | Sportitalia.it | 1080p, 720p | 4 |
+| Sportitalia | Sportitalia.it | 1080p | 3 |
 | Sportitalia 24 | Sportitalia24.it | 720p | 1 |
 | Sportitalia Motori | SportitaliaMotori.it | 720p | 1 |
 | Sportitalia Solocalcio | SportitaliaSolocalcio.it | 1080p, 720p | 4 |
@@ -319,7 +319,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Super! iCarly | SuperiCarly.us | 576i | 1 |
 | Super! Pop | SuperPop.us | 576i | 1 |
 | Super! SpongeBob | SuperSpongeBob.us | 720p | 1 |
-| SuperTennis | SuperTennis.it | 576i | 1 |
+| SuperTennis | SuperTennis.it | 1080p | 1 |
 | T9 | T9.it | 288p | 1 |
 | Taurianova TV | TaurianovaTV.it | 720p | 1 |
 | Teatro TV | TeatroTV.it | 720p | 1 |
@@ -370,7 +370,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TGCom24 | TGCom24.it | 576i, 720p | 3 |
 | The Pet Collective | ThePetCollective.us | 720p | 1 |
 | TLT Molise | TLTMolise.it | 1080p | 1 |
-| Top Crime | TopCrime.it | 576i | 1 |
+| Top Crime | TopCrime.it | 1080p | 1 |
 | TR Sport | TRSport.it | 480p | 1 |
 | Trentino TV | TrentinoTV.it | 720p | 1 |
 | TSN TeleSondrio News | TSNTeleSondrioNews.it | 480p | 2 |

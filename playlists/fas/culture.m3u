@@ -3,6 +3,9 @@
 https://pemirateshls.persiana.live/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="IRIB4.ir" tvg-name="IRIB 4" group-title="Culture" tvg-language="fas" tvg-quality="576p",IRIB 4
+http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_4/index.m3u8
+
+#EXTINF:-1 tvg-id="IRIB4.ir" tvg-name="IRIB 4" group-title="Culture" tvg-language="fas" tvg-quality="576p",IRIB 4
 https://ncdn.telewebion.ir/tv4/live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="OfoghTV.ir" tvg-name="Ofogh TV" group-title="Culture" tvg-language="fas" tvg-quality="1080p",Ofogh TV

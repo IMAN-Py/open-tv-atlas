@@ -26,6 +26,12 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/a_plus/live.livx/playlist.m
 #EXTINF:-1 tvg-id="AngelTV.in" tvg-name="Angel TV" group-title="Religious" tvg-language="heb" tvg-quality="720p",Angel TV
 https://janya-digimix.akamaized.net/vglive-sk-150533/hebrew/ngrp:angelhebrew_all/playlist.m3u8
 
+#EXTINF:-1 tvg-id="ArutzHaKochavim.il" tvg-name="Arutz HaKochavim" group-title="Kids" tvg-language="heb" tvg-quality="576i",Arutz HaKochavim
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/starz/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ArutzHaTeva.il" tvg-name="Arutz HaTeva" group-title="Uncategorized" tvg-language="heb" tvg-quality="576i",Arutz HaTeva
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/teva_channel/live.livx/playlist.m3u8
+
 #EXTINF:-1 tvg-id="ArutzHaYeladim.il" tvg-name="Arutz HaYeladim" group-title="Kids" tvg-language="heb" tvg-quality="720p",Arutz HaYeladim
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/kids_channel/live.livx/playlist.m3u8
 
@@ -80,11 +86,59 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/fomo/live.livx/playlist.m3u
 #EXTINF:-1 tvg-id="Foody.il" tvg-name="Foody" group-title="Cooking" tvg-language="heb" tvg-quality="1080p",Foody
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/foody/live.livx/playlist.m3u8
 
+#EXTINF:-1 tvg-id="FreeTVComedy.il" tvg-name="FreeTV Comedy" group-title="Entertainment" tvg-language="heb" tvg-quality="576i",FreeTV Comedy
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_comedy/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FreeTVComedy2.il" tvg-name="FreeTV Comedy 2" group-title="Entertainment" tvg-language="heb" tvg-quality="576i",FreeTV Comedy 2
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/comedy_2_channel/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FreeTVDoco.il" tvg-name="FreeTV Doco" group-title="Uncategorized" tvg-language="heb" tvg-quality="576i",FreeTV Doco
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_doco/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FreeTVDrama.il" tvg-name="FreeTV Drama" group-title="Uncategorized" tvg-language="heb" tvg-quality="576i",FreeTV Drama
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_drama/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FreeTVFood.il" tvg-name="FreeTV Food" group-title="Uncategorized" tvg-language="heb" tvg-quality="576i",FreeTV Food
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_cooking/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FreeTVLifestyle.il" tvg-name="FreeTV Lifestyle" group-title="Lifestyle" tvg-language="heb" tvg-quality="576i",FreeTV Lifestyle
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_lifestyle/live.livx/playlist.m3u8
+
 #EXTINF:-1 tvg-id="FreeTVMovies10Stars.il" tvg-name="FreeTV Movies 10 Stars" group-title="Movies" tvg-language="eng;heb" tvg-quality="576i",FreeTV Movies 10 Stars
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_10/live.livx/playlist.m3u8
 
+#EXTINF:-1 tvg-id="FreeTVMoviesAction.il" tvg-name="FreeTV Movies Action" group-title="Movies" tvg-language="heb" tvg-quality="576i",FreeTV Movies Action
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_action/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FreeTVMoviesComedy.il" tvg-name="FreeTV Movies Comedy" group-title="Movies" tvg-language="heb" tvg-quality="576i",FreeTV Movies Comedy
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_comedy/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FreeTVMoviesDrama.il" tvg-name="FreeTV Movies Drama" group-title="Movies" tvg-language="heb" tvg-quality="576i",FreeTV Movies Drama
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_drama/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FreeTVMoviesFamily.il" tvg-name="FreeTV Movies Family" group-title="Movies" tvg-language="eng;heb" tvg-quality="576i",FreeTV Movies Family
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_family/live.livx/playlist.m3u8
+
 #EXTINF:-1 tvg-id="FreeTVMoviesFeelGood.il" tvg-name="FreeTV Movies Feel Good" group-title="Movies" tvg-language="eng;fra;heb" tvg-quality="1080p",FreeTV Movies Feel Good
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FreeTVMoviesHorror.il" tvg-name="FreeTV Movies Horror" group-title="Movies" tvg-language="heb" tvg-quality="576i",FreeTV Movies Horror
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_horror/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FreeTVMoviesIsraeli.il" tvg-name="FreeTV Movies Israeli" group-title="Movies" tvg-language="heb" tvg-quality="576i",FreeTV Movies Israeli
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_israeli_movies/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FreeTVMoviesRomantic.il" tvg-name="FreeTV Movies Romantic" group-title="Movies" tvg-language="heb" tvg-quality="576i",FreeTV Movies Romantic
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_romance/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FreeTVMoviesThriller.il" tvg-name="FreeTV Movies Thriller" group-title="Movies" tvg-language="heb" tvg-quality="576i",FreeTV Movies Thriller
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_thriller/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FreeTVMusic.il" tvg-name="FreeTV Music" group-title="Uncategorized" tvg-language="heb" tvg-quality="576i",FreeTV Music
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/music_channel/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FreeTVSeriesGlobal.il" tvg-name="FreeTV Series Global" group-title="Series" tvg-language="heb" tvg-quality="576i",FreeTV Series Global
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_global/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Hidabroot.il" tvg-name="Hidabroot" group-title="Religious" tvg-language="heb" tvg-quality="1080p",Hidabroot
 https://cdn.cybercdn.live/HidabrootIL/Live97/playlist.m3u8

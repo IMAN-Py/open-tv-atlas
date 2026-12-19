@@ -317,6 +317,9 @@ https://jmp2.uk/plu-61dd5bf8db0b8e00080804ff.m3u8
 #EXTINF:-1 tvg-id="BeverlyHills90210.us" tvg-name="Beverly Hills 90210" group-title="Series" tvg-language="eng" tvg-quality="720p",Beverly Hills 90210
 https://jmp2.uk/plu-5f4d83e0a382c00007bc02e7.m3u8
 
+#EXTINF:-1 tvg-id="BeyondBeliefFactorFiction.us" tvg-name="Beyond Belief: Fact or Fiction" group-title="Series" tvg-language="eng" tvg-quality="576i",Beyond Belief: Fact or Fiction
+https://jmp2.uk/plu-611f85396abc84000738417b.m3u8
+
 #EXTINF:-1 tvg-id="BlackInkCrew.us" tvg-name="Black Ink Crew" group-title="Series" tvg-language="eng" tvg-quality="480i",Black Ink Crew
 https://jmp2.uk/plu-5d51e2bceca5b4b2c0e06c50.m3u8
 
@@ -1033,9 +1036,6 @@ https://jmp2.uk/plu-5ffcc5130fd98c0007f2e216.m3u8
 http://192.168.1.36:8080/canal.m3u8
 
 #EXTINF:-1 tvg-id="LatinaClasicos.pe" tvg-name="Latina Clasicos" group-title="Series" tvg-language="spa" tvg-quality="1080p",Latina Clasicos
-http://45.171.108.253:8888/LATINA/index.m3u8
-
-#EXTINF:-1 tvg-id="LatinaClasicos.pe" tvg-name="Latina Clasicos" group-title="Series" tvg-language="spa" tvg-quality="1080p",Latina Clasicos
 https://redirector.rudo.video/hls-video/plus226/latina2/latina2.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Lemiracledelamour.us" tvg-name="Le miracle de l'amour" group-title="Series" tvg-language="fra" tvg-quality="576i",Le miracle de l'amour
@@ -1346,6 +1346,9 @@ https://jmp2.uk/plu-66c638726838ee00085ac20d.m3u8
 
 #EXTINF:-1 tvg-id="ParamountNetwork.nl" tvg-name="Paramount Network" group-title="Movies;Series" tvg-language="nld" tvg-quality="576i",Paramount Network
 http://195.184.91.188:8080/play/14/index.m3u8
+
+#EXTINF:-1 tvg-id="ParamountNetwork.pl" tvg-name="Paramount Network" group-title="Movies;Series" tvg-language="pol" tvg-quality="1080p",Paramount Network
+http://edge01.cdn.omxx.net/live/pl/pl/unit/paramount_channel_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="ParamountNetwork.us" tvg-name="Paramount Network" group-title="Movies;Series" tvg-language="eng" tvg-quality="1080p",Paramount Network
 http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
@@ -1703,6 +1706,12 @@ https://jmp2.uk/plu-643810f2e8a4aa0008ccf575.m3u8
 #EXTINF:-1 tvg-id="Skorayapomoshch.ru" tvg-name="Skoraya pomoshch" group-title="Series" tvg-language="rus" tvg-quality="1080p",Skoraya pomoshch
 https://cdn-dvr.ntv.ru/Skoraja_pomosh/index.m3u8
 
+#EXTINF:-1 tvg-id="SkyCrime.it" tvg-name="Sky Crime" group-title="Series" tvg-language="ita" tvg-quality="1080p",Sky Crime
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-crime/index.m3u8
+
+#EXTINF:-1 tvg-id="SkySerie.it" tvg-name="Sky Serie" group-title="Series" tvg-language="ita" tvg-quality="1080p",Sky Serie
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-serie/index.m3u8
+
 #EXTINF:-1 tvg-id="Smotrim100Lyubov.ru" tvg-name="Smotrim 100% Lyubov" group-title="Series" tvg-language="rus" tvg-quality="576i",Smotrim 100% Lyubov
 https://player.smotrim.ru/iframe/stream/live_id/0d85159d-e782-4260-ac99-ac8c55df4248
 
@@ -1738,9 +1747,6 @@ https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8
 
 #EXTINF:-1 tvg-id="StarChannel.cl" tvg-name="Star Channel" group-title="Movies;Series" tvg-language="spa" tvg-quality="720p",Star Channel
 http://138.121.15.230:9002/STAR-CHANNEL/index.m3u8
-
-#EXTINF:-1 tvg-id="StarChannel.co" tvg-name="Star Channel" group-title="Movies;Series" tvg-language="spa" tvg-quality="1080p",Star Channel
-http://190.61.47.54:8000/play/a035/index.m3u8
 
 #EXTINF:-1 tvg-id="StarChannelLatinAmerica.us" tvg-name="Star Channel Latin America" group-title="Movies;Series" tvg-language="spa" tvg-quality="1080p",Star Channel Latin America
 http://15.204.246.24:8080/STARCHANNELHD/index.m3u8
@@ -1822,9 +1828,6 @@ http://23.237.104.106:8080/USA_SYFY/index.m3u8
 
 #EXTINF:-1 tvg-id="SYFY.us" tvg-name="SYFY" group-title="Movies;Series" tvg-language="eng" tvg-quality="720p",SYFY
 http://tvsen7.aynascope.net/syfy/index.m3u8
-
-#EXTINF:-1 tvg-id="TPlusE.ca" tvg-name="T+E" group-title="Series" tvg-language="eng" tvg-quality="720p",T+E
-http://185.246.209.113/T+E/index.m3u8
 
 #EXTINF:-1 tvg-id="Telecyan.us" tvg-name="Telecyan" group-title="Comedy;Series" tvg-language="eng" tvg-quality="720p",Telecyan
 https://183.giatvcdn.com/giatvplayout7/giatv-211227/playlist.m3u8
@@ -1985,12 +1988,6 @@ http://181.78.211.244:8005/play/a09n
 #EXTINF:-1 tvg-id="TlnovelasLatinAmerica.mx" tvg-name="Tlnovelas Latin America" group-title="Series" tvg-language="spa" tvg-quality="720p",Tlnovelas Latin America
 https://streaming.onnethn.com/TELENOVELAS/index.m3u8
 
-#EXTINF:-1 tvg-id="TlnovelasMexico.mx" tvg-name="Tlnovelas Mexico" group-title="Series" tvg-language="spa" tvg-quality="1080p",Tlnovelas Mexico
-http://167.249.23.102:8000/play/a0g8/index.m3u8
-
-#EXTINF:-1 tvg-id="TNTNovelas.us" tvg-name="TNT Novelas" group-title="Series" tvg-language="spa" tvg-quality="1080p",TNT Novelas
-http://158.172.155.130:8000/play/a0at/index.m3u8
-
 #EXTINF:-1 tvg-id="TNTNovelas.us" tvg-name="TNT Novelas" group-title="Series" tvg-language="spa" tvg-quality="1080p",TNT Novelas
 http://190.93.224.42/TNT-NOVELAS/index.m3u8
 
@@ -2122,9 +2119,6 @@ https://jmp2.uk/plu-62e924f2be69bc0007b7d53d.m3u8
 
 #EXTINF:-1 tvg-id="USANetwork.us" tvg-name="USA Network" group-title="Comedy;Movies;Series;Sports" tvg-language="eng" tvg-quality="720p",USA Network
 http://200.32.231.178/USA_NETWORK/index.m3u8
-
-#EXTINF:-1 tvg-id="VSeries.se" tvg-name="V Series" group-title="Series" tvg-language="swe" tvg-quality="576i",V Series
-https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1612689771
 
 #EXTINF:-1 tvg-id="VelvetMentovskiyeSerialy.ru" tvg-name="Velvet. Mentovskiye Serialy" group-title="Series" tvg-language="rus" tvg-quality="1080p",Velvet. Mentovskiye Serialy
 https://cdn.rostelekom-tv.xyz/live/tWQ0ge9rspBQhRst.m3u8

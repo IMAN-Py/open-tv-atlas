@@ -4,7 +4,7 @@
 
 Find free Ukrainian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**137 channels · 154 stream entries**
+**137 channels · 153 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/ukr/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 154 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/all.m3u` |
+| All channels | 153 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/all.m3u` |
 | HD | 67 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/hd.m3u` |
-| SD / unknown | 87 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/sd.m3u` |
+| SD / unknown | 86 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -29,7 +29,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 7 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/movies.m3u` |
 | News | 19 | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/news.m3u` |
 | Music | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/music.m3u` |
-| Kids | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/kids.m3u` |
+| Kids | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/kids.m3u` |
 | Documentary | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/documentary.m3u` |
 | Series | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/series.m3u` |
 | Entertainment | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/entertainment.m3u` |
@@ -113,7 +113,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | My Ukraina+ | MyUkrainaPlus.ua | 576i | 1 |
 | NASHE Music | NASHEMusic.ua | 720p | 1 |
 | National Geographic Wild | NationalGeographicWild.ua | 1080p, 720p | 2 |
-| Nickelodeon | Nickelodeon.pl | 1080p, 576i | 2 |
 | NTK TV | NTKTV.ua | 1080p | 1 |
 | NTN | NTN.ua | 1080i | 1 |
 | Obozrevatel TV | ObozrevatelTV.ua | 576i | 1 |
@@ -171,6 +170,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Telekanal RAI | TelekanalRAI.ua | 480p, 576i | 2 |
 | Televsesvit | Televsesvit.ua | 1080p | 1 |
 | Ternopil 1 | Ternopil1.ua | 720p | 1 |
+| TET | TET.ua | 1080p | 1 |
 | TIS TV | TISTV.ua | 720p | 1 |
 | Travel Channel EMEA | TravelChannelEMEA.uk | 720p | 1 |
 | TRK Aleks | TRKAleks.ua | 576p | 1 |

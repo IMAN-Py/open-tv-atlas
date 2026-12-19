@@ -15,9 +15,6 @@ https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://znty.dyndns.org:5010/hls/axn.m3u8
 
-#EXTINF:-1 tvg-id="AXN.pt" tvg-name="AXN" group-title="Movies" tvg-language="por" tvg-quality="576i",AXN
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F538838100d0590731cf6d
-
 #EXTINF:-1 tvg-id="AXNWhite.us" tvg-name="AXN White" group-title="Entertainment" tvg-language="por" tvg-quality="576p",AXN White
 http://188.115.15.121:8000/play/a01u
 
@@ -54,12 +51,6 @@ https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us" tvg-name="Cartoon Network Latin America" group-title="Animation;Kids" tvg-language="por" tvg-quality="480i",Cartoon Network Latin America
 https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a3/mono.m3u8
-
-#EXTINF:-1 tvg-id="CartoonNetworkWesternEurope.uk" tvg-name="Cartoon Network Western Europe" group-title="Animation;Kids" tvg-language="por" tvg-quality="576i",Cartoon Network Western Europe
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2672740913728a31b548ec
-
-#EXTINF:-1 tvg-id="CartoonNetworkWesternEurope.uk" tvg-name="Cartoon Network Western Europe" group-title="Animation;Kids" tvg-language="por" tvg-quality="576p",Cartoon Network Western Europe
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F327818589842dbaee1327c
 
 #EXTINF:-1 tvg-id="ChromaTV.br" tvg-name="Chroma TV" group-title="Entertainment" tvg-language="por" tvg-quality="480p",Chroma TV
 https://5c483b9d1019c.streamlock.net/8054/8054/playlist.m3u8
@@ -163,9 +154,6 @@ https://jmp2.uk/plu-5f6df5a173d7340007c559f7.m3u8
 #EXTINF:-1 tvg-id="Nickelodeon.br" tvg-name="Nickelodeon" group-title="Kids" tvg-language="por" tvg-quality="480p",Nickelodeon
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Nickelodeon.pt" tvg-name="Nickelodeon" group-title="Kids" tvg-language="por" tvg-quality="576i",Nickelodeon
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F398241518529a84217dd1f
 
 #EXTINF:-1 tvg-id="ODiaTV.br" tvg-name="O Dia TV" group-title="General" tvg-language="por" tvg-quality="450p",O Dia TV
 https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8
@@ -297,6 +285,15 @@ http://znty.dyndns.org:5010/hls/foxlife.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://znty.dyndns.org:5010/hls/foxm.m3u8
 
+#EXTINF:-1 tvg-id="TBS.us" tvg-name="TBS" group-title="General" tvg-language="eng;por;spa" tvg-quality="480p",TBS
+https://turnerlive.warnermediacdn.com/hls/live/2023174/tbswest/slate/VIDEO_2_1964000.m3u8
+
+#EXTINF:-1 tvg-id="TBS.us" tvg-name="TBS" group-title="General" tvg-language="eng;por;spa" tvg-quality="360p",TBS
+https://turnerlive.warnermediacdn.com/hls/live/2023174/tbswest/slate/VIDEO_3_1464000.m3u8
+
+#EXTINF:-1 tvg-id="TBS.us" tvg-name="TBS" group-title="General" tvg-language="eng;por;spa" tvg-quality="360p",TBS
+https://turnerlive.warnermediacdn.com/hls/live/2023174/tbswest/slate/VIDEO_4_1064000.m3u8
+
 #EXTINF:-1 tvg-id="TelecineCult.br" tvg-name="Telecine Cult" group-title="Movies" tvg-language="por" tvg-quality="480i",Telecine Cult
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://45.185.15.154:9080/stream/64/index.m3u8
@@ -315,6 +312,15 @@ http://45.185.15.154:9080/stream/29/index.m3u8
 
 #EXTINF:-1 tvg-id="TelevisaoAcademica.mz" tvg-name="Televisao Academica" group-title="Education" tvg-language="por" tvg-quality="576i",Televisao Academica
 https://stream-hls.castr-cdn.com/696393a1681ed8469d37aba8/live_9fb9b070eeea11f088034b4b9dd1fd84/index.m3u8
+
+#EXTINF:-1 tvg-id="TNT.us" tvg-name="TNT" group-title="General" tvg-language="eng;por;spa" tvg-quality="480p",TNT
+https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_2_1964000.m3u8
+
+#EXTINF:-1 tvg-id="TNT.us" tvg-name="TNT" group-title="General" tvg-language="eng;por;spa" tvg-quality="360p",TNT
+https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_3_1464000.m3u8
+
+#EXTINF:-1 tvg-id="TNT.us" tvg-name="TNT" group-title="General" tvg-language="eng;por;spa" tvg-quality="360p",TNT
+https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_4_1064000.m3u8
 
 #EXTINF:-1 tvg-id="Tokusato.us" tvg-name="Tokusato" group-title="Animation" tvg-language="por" tvg-quality="480i",Tokusato
 https://jmp2.uk/plu-5ff608e60e2996000768c366.m3u8

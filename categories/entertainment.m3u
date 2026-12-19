@@ -160,11 +160,17 @@ https://2-fss-1.streamhoster.com/pl_154/amlst:205432-2055980/playlist.m3u8
 #EXTINF:-1 tvg-id="AceTV.us" tvg-name="Ace TV" group-title="Entertainment" tvg-language="eng" tvg-quality="480p",Ace TV
 https://c.streamhoster.com/link/hls/W5s3fS/inLo5pcsHjo/iqg9wps0m1x_5/playlist.m3u8
 
-#EXTINF:-1 tvg-id="AdultSwim.us" tvg-name="Adult Swim" group-title="Entertainment" tvg-language="eng;spa" tvg-quality="1080p",Adult Swim
+#EXTINF:-1 tvg-id="AdultSwim.us" tvg-name="Adult Swim" group-title="Entertainment" tvg-language="eng;spa" tvg-quality="720p",Adult Swim
 https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8
 
-#EXTINF:-1 tvg-id="AdultSwim.us" tvg-name="Adult Swim" group-title="Entertainment" tvg-language="eng;spa" tvg-quality="480i",Adult Swim
+#EXTINF:-1 tvg-id="AdultSwim.us" tvg-name="Adult Swim" group-title="Entertainment" tvg-language="eng;spa" tvg-quality="432p",Adult Swim
+https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_3_1928000.m3u8
+
+#EXTINF:-1 tvg-id="AdultSwim.us" tvg-name="Adult Swim" group-title="Entertainment" tvg-language="eng;spa" tvg-quality="720p",Adult Swim
 https://turnerlive.warnermediacdn.com/hls/live/2023185/aswest/noslate/VIDEO_1_5128000.m3u8
+
+#EXTINF:-1 tvg-id="AdultSwim.us" tvg-name="Adult Swim" group-title="Entertainment" tvg-language="eng;spa" tvg-quality="432p",Adult Swim
+https://turnerlive.warnermediacdn.com/hls/live/2023185/aswest/noslate/VIDEO_3_1928000.m3u8
 
 #EXTINF:-1 tvg-id="AdultSwimChannel5.us" tvg-name="Adult Swim Channel 5" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Adult Swim Channel 5
 https://adultswim-vodlive.cdn.turner.com/live/channel-5/stream.m3u8
@@ -425,9 +431,6 @@ https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/axwhite/usergenx23rn
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F328698532772b83e8ca83a
 
 #EXTINF:-1 tvg-id="AztecaInternacional.mx" tvg-name="Azteca Internacional" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Azteca Internacional
-http://167.249.23.102:8000/play/a0a3/index.m3u8
-
-#EXTINF:-1 tvg-id="AztecaInternacional.mx" tvg-name="Azteca Internacional" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Azteca Internacional
 https://azt-mun.otteravision.com/azt/mun/mun.m3u8
 
 #EXTINF:-1 tvg-id="BacanTeVeo.ec" tvg-name="Bacan Te Veo" group-title="Entertainment" tvg-language="spa" tvg-quality="360p",Bacan Te Veo
@@ -638,6 +641,9 @@ https://live.amelbatv.co:81/womtvlive/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://185.227.34.62/stream/17/index.m3u8
 
+#EXTINF:-1 tvg-id="Canale5.it" tvg-name="Canale 5" group-title="Entertainment" tvg-language="ita" tvg-quality="1080p",Canale 5
+http://edge01.cdn.omxx.net/live/it/it/unit/canale-5/index.m3u8
+
 #EXTINF:-1 tvg-id="Canale5.it" tvg-name="Canale 5" group-title="Entertainment" tvg-language="ita" tvg-quality="1080i",Canale 5
 https://live02-seg.msf.cdn.mediaset.net/live/ch-c5/c5-clr.isml/index.m3u8
 
@@ -800,6 +806,9 @@ https://live.skystream.in/live/citykannurcity/index.m3u8
 
 #EXTINF:-1 tvg-id="CiudadesdelOcioTV.es" tvg-name="Ciudades del Ocio TV" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",Ciudades del Ocio TV
 https://cloudvideo.servers10.com:8081/8024/index.m3u8
+
+#EXTINF:-1 tvg-id="ClaroVisionTV.do" tvg-name="Claro Vision TV" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",Claro Vision TV
+https://streamunoapp.com:3057/live/clarovisiontvlive.m3u8
 
 #EXTINF:-1 tvg-id="COCOTV.do" tvg-name="COCO TV" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",COCO TV
 https://edge.essastream.com/canalcocotv/playlist.m3u8
@@ -967,9 +976,6 @@ http://125.227.210.55:1004/VideoInput/play.ts
 
 #EXTINF:-1 tvg-id="DiscoveryChannel.bg" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="bul" tvg-quality="576i",Discovery Channel
 http://213.91.179.28:8000/play/a044
-
-#EXTINF:-1 tvg-id="DiscoveryChannel.dk" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="dan" tvg-quality="576i",Discovery Channel
-https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3051100732
 
 #EXTINF:-1 tvg-id="DiscoveryChannel.hu" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="hun" tvg-quality="576i",Discovery Channel
 http://88.212.7.14/live/discovery_hungary/index.m3u8
@@ -1419,10 +1425,6 @@ https://pb-bunear28tuvaw.akamaized.net/v1/gsn_gameshowchannnel_1/samsungheadend_
 #EXTINF:-1 tvg-id="GameShowNetwork.us" tvg-name="Game Show Network" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",Game Show Network
 https://a-cdn.klowdtv.com/live2/gsn_720p/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Gametoon.nl" tvg-name="Gametoon" group-title="Entertainment" tvg-language="pol" tvg-quality="576i",Gametoon
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3115121417365d361fa7f9
-
 #EXTINF:-1 tvg-id="Gametoon.nl" tvg-name="Gametoon" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",Gametoon
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
 https://webtvstream.bhtelecom.ba/gametoon.m3u8
@@ -1719,6 +1721,9 @@ https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(ki)/
 #EXTINF:-1 tvg-id="IslandLuckTV.bs" tvg-name="Island Luck TV" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",Island Luck TV
 https://cdn3.wowza.com/5/dFA0TmRpeFdNVXhT/NetUp/ILTV.stream/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Italia2.it" tvg-name="Italia 2" group-title="Entertainment" tvg-language="ita" tvg-quality="1080p",Italia 2
+http://edge01.cdn.omxx.net/live/it/it/unit/italia-2/index.m3u8
+
 #EXTINF:-1 tvg-id="Italia2.it" tvg-name="Italia 2" group-title="Entertainment" tvg-language="ita" tvg-quality="480p",Italia 2
 https://59d7d6f47d7fc.streamlock.net/italia2/italia2/playlist.m3u8
 
@@ -1815,17 +1820,17 @@ https://segment.yuppcdn.net/050522/murasu/playlist.m3u8
 #EXTINF:-1 tvg-id="KalaignarMurasu.in" tvg-name="Kalaignar Murasu" group-title="Entertainment" tvg-language="tam" tvg-quality="396p",Kalaignar Murasu
 https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/murasu_nim_https/050522/murasu/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Kanal4.dk" tvg-name="Kanal 4" group-title="Entertainment" tvg-language="dan" tvg-quality="576i",Kanal 4
-https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4207254686
-
-#EXTINF:-1 tvg-id="Kanal5.dk" tvg-name="Kanal 5" group-title="Entertainment" tvg-language="dan" tvg-quality="576i",Kanal 5
-https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1022014852
+#EXTINF:-1 tvg-id="Kanal5.se" tvg-name="Kanal 5" group-title="Entertainment" tvg-language="swe" tvg-quality="720p",Kanal 5
+http://edge01.cdn.omxx.net/live/se/se/unit/kanal_5/index.m3u8
 
 #EXTINF:-1 tvg-id="Kanal7.tr" tvg-name="Kanal 7" group-title="Entertainment" tvg-language="tur" tvg-quality="1080p",Kanal 7
 https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8
 
 #EXTINF:-1 tvg-id="Kanal7Avrupa.tr" tvg-name="Kanal 7 Avrupa" group-title="Entertainment" tvg-language="tur" tvg-quality="720p",Kanal 7 Avrupa
 https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Kanal9.se" tvg-name="Kanal 9" group-title="Entertainment" tvg-language="swe" tvg-quality="1080p",Kanal 9
+http://edge01.cdn.omxx.net/live/se/se/unit/kanal_9/index.m3u8
 
 #EXTINF:-1 tvg-id="KanalDDrama.tr" tvg-name="Kanal D Drama" group-title="Entertainment" tvg-language="spa;sqi;tur" tvg-quality="1080p",Kanal D Drama
 http://190.93.224.42/KANAL-D-DRAMA/index.m3u8
@@ -2332,9 +2337,6 @@ https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=177622
 
 #EXTINF:-1 tvg-id="MTV.jp" tvg-name="MTV" group-title="Entertainment" tvg-language="eng;jpn" tvg-quality="480i",MTV
 http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun
-
-#EXTINF:-1 tvg-id="MTV.nl" tvg-name="MTV" group-title="Entertainment" tvg-language="eng" tvg-quality="576i",MTV
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F8342374230cdd9e7b7646
 
 #EXTINF:-1 tvg-id="MTV.pl" tvg-name="MTV" group-title="Entertainment" tvg-language="pol" tvg-quality="576i",MTV
 http://46.149.222.219:18002/mtvpolskahd
@@ -3273,6 +3275,37 @@ http://27.124.71.27/Sony_Aath/index.m3u8
 #EXTINF:-1 tvg-id="SonyAath.in" tvg-name="Sony Aath" group-title="Entertainment" tvg-language="ben" tvg-quality="720p",Sony Aath
 https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w_720/index.m3u8
 
+#EXTINF:-1 tvg-id="SonyChannel.ar" tvg-name="Sony Channel" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Sony Channel
+http://138.121.15.230:9002/SONY/index.m3u8
+
+#EXTINF:-1 tvg-id="SonyChannel.br" tvg-name="Sony Channel" group-title="Entertainment" tvg-language="por" tvg-quality="720p",Sony Channel
+http://170.83.16.50/SONY_CHANNEL/index.m3u8
+
+#EXTINF:-1 tvg-id="SonyChannel.br" tvg-name="Sony Channel" group-title="Entertainment" tvg-language="por" tvg-quality="720p",Sony Channel
+https://cdn-5.nxplay.com.br/SONY_CHANNEL/index.m3u8
+
+#EXTINF:-1 tvg-id="SonyChannel.br" tvg-name="Sony Channel" group-title="Entertainment" tvg-language="por" tvg-quality="720p",Sony Channel
+https://cdn-6.nxplay.com.br/SONY_CHANNEL/index.m3u8
+
+#EXTINF:-1 tvg-id="SonyChannel.br" tvg-name="Sony Channel" group-title="Entertainment" tvg-language="por" tvg-quality="720p",Sony Channel
+https://streaming.sattvgo.com.br/SONY_HD/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SonyChannel.mx" tvg-name="Sony Channel" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",Sony Channel
+https://streaming.onnethn.com/SONY_HD/index.m3u8
+
+#EXTINF:-1 tvg-id="SonyChannelAndes.us" tvg-name="Sony Channel Andes" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Sony Channel Andes
+http://15.204.246.24:8080/SonyHD/index.m3u8
+
+#EXTINF:-1 tvg-id="SonyChannelAndes.us" tvg-name="Sony Channel Andes" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Sony Channel Andes
+http://190.93.224.42/SONY-CHANNEL/index.m3u8
+
+#EXTINF:-1 tvg-id="SonyChannelAndes.us" tvg-name="Sony Channel Andes" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Sony Channel Andes
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/sonychannel.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SonyChannelAndes.us" tvg-name="Sony Channel Andes" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Sony Channel Andes
+https://cdnbarinas.tvzamora.com/sony/index.m3u8
+
 #EXTINF:-1 tvg-id="SonyEntertainmentTelevision.in" tvg-name="Sony Entertainment Television" group-title="Entertainment" tvg-language="hin" tvg-quality="1080p",Sony Entertainment Television
 http://38.96.178.205/SONYHD/index.m3u8
 
@@ -3595,6 +3628,28 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8
 #EXTINF:-1 tvg-id="TNTInternational.ru" tvg-name="TNT International" group-title="Entertainment" tvg-language="rus" tvg-quality="480p",TNT International
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/THT/HLSv3-FTA/THT.m3u8
+
+#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="Entertainment" tvg-language="por" tvg-quality="720p",TNT Latin America
+http://15.204.246.24:8080/TNTHD/index.m3u8
+
+#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="Entertainment" tvg-language="eng;spa" tvg-quality="1080p",TNT Latin America
+http://181.78.211.244:8005/play/a09g/index.m3u8
+
+#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",TNT Latin America
+http://38.250.174.39:8199/play/a03b/index.m3u8
+
+#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",TNT Latin America
+http://45.171.64.30:6060/play/a03i/index.m3u8
+
+#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="480i",TNT Latin America
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
+https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/tnt/chunks.m3u8
+
+#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",TNT Latin America
+https://cdnbarinas.tvzamora.com/tnthd/index.m3u8
+
+#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="Entertainment" tvg-language="por" tvg-quality="720p",TNT Latin America
+https://streaming.sattvgo.com.br/TNT_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TNT4.ru" tvg-name="TNT4" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",TNT4
 http://176.118.197.101/TNT4/index.m3u8

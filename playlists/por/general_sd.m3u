@@ -77,6 +77,24 @@ https://op-group1-swiftservehd-1.dens.tv/s/s38/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0
 https://streaming-live.rtp.pt/liverepeater/smil:rtpi.smil/playlist.m3u8
 
+#EXTINF:-1 tvg-id="TBS.us" tvg-name="TBS" group-title="General" tvg-language="eng;por;spa" tvg-quality="480p",TBS
+https://turnerlive.warnermediacdn.com/hls/live/2023174/tbswest/slate/VIDEO_2_1964000.m3u8
+
+#EXTINF:-1 tvg-id="TBS.us" tvg-name="TBS" group-title="General" tvg-language="eng;por;spa" tvg-quality="360p",TBS
+https://turnerlive.warnermediacdn.com/hls/live/2023174/tbswest/slate/VIDEO_3_1464000.m3u8
+
+#EXTINF:-1 tvg-id="TBS.us" tvg-name="TBS" group-title="General" tvg-language="eng;por;spa" tvg-quality="360p",TBS
+https://turnerlive.warnermediacdn.com/hls/live/2023174/tbswest/slate/VIDEO_4_1064000.m3u8
+
+#EXTINF:-1 tvg-id="TNT.us" tvg-name="TNT" group-title="General" tvg-language="eng;por;spa" tvg-quality="480p",TNT
+https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_2_1964000.m3u8
+
+#EXTINF:-1 tvg-id="TNT.us" tvg-name="TNT" group-title="General" tvg-language="eng;por;spa" tvg-quality="360p",TNT
+https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_3_1464000.m3u8
+
+#EXTINF:-1 tvg-id="TNT.us" tvg-name="TNT" group-title="General" tvg-language="eng;por;spa" tvg-quality="360p",TNT
+https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_4_1064000.m3u8
+
 #EXTINF:-1 tvg-id="TVAlternativa.br" tvg-name="TV Alternativa" group-title="General" tvg-language="por" tvg-quality="410p",TV Alternativa
 https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8
 

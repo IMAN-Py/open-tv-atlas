@@ -442,8 +442,14 @@ https://stream.haislin.com/ahoratv/index.m3u8
 #EXTINF:-1 tvg-id="AhoraTVTenerife.es" tvg-name="Ahora TV Tenerife" group-title="General" tvg-language="spa" tvg-quality="576i",Ahora TV Tenerife
 https://tv.mediacp.eu/hls/ahoratv/ahoratv.m3u8
 
+#EXTINF:-1 tvg-id="AICTV.ye" tvg-name="AIC TV" group-title="General" tvg-language="ara" tvg-quality="576p",AIC TV
+http://edge01.cdn.omxx.net/live/ar/ye/xx/aden_almustakilla/index.m3u8
+
 #EXTINF:-1 tvg-id="AigaioTV.gr" tvg-name="Aigaio TV" group-title="General" tvg-language="ell" tvg-quality="720p",Aigaio TV
 https://fr.crystalweb.net:1936/aigaiotv/aigaiotv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="AIONTV.do" tvg-name="AION TV" group-title="General" tvg-language="spa" tvg-quality="1080p",AION TV
+https://edge.essastream.com/aiontelevision/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AiredeSantaFe.ar" tvg-name="Aire de Santa Fe" group-title="General" tvg-language="spa" tvg-quality="1080p",Aire de Santa Fe
 https://mdstrm.com/live-stream-playlist/6931a0eb06778645348008e0.m3u8
@@ -613,6 +619,12 @@ https://sdn-global-live-streaming-packager-cache.3qsdn.com/132661/132661_264_liv
 
 #EXTINF:-1 tvg-id="AlternaTV.ar" tvg-name="AlternaTV" group-title="Culture;Documentary;Entertainment;General;Movies;Music" tvg-language="spa" tvg-quality="720p",AlternaTV
 https://tv.alterna.ar/web/live.m3u8
+
+#EXTINF:-1 tvg-id="Althania.sy" tvg-name="Althania" group-title="General" tvg-language="ara" tvg-quality="1080p",Althania
+https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Althania.sy" tvg-name="Althania" group-title="General" tvg-language="ara" tvg-quality="576i",Althania
+https://qmcconnect.qa/api/StreamServices/arabictvsyria2/master.m3u8
 
 #EXTINF:-1 tvg-id="AltoAdigeTV.it" tvg-name="AltoAdige TV" group-title="General" tvg-language="ita" tvg-quality="720p",AltoAdige TV
 https://5f204aff97bee.streamlock.net/AltoAdigeTV/livestream/playlist.m3u8
@@ -1218,6 +1230,9 @@ http://202.150.153.254:65500/bandungtvWEBSITE.m3u8
 #EXTINF:-1 tvg-id="BanglaVision.bd" tvg-name="Bangla Vision" group-title="General" tvg-language="ben" tvg-quality="720p",Bangla Vision
 https://tvsen5.aynaott.com/banglavision/index.m3u8
 
+#EXTINF:-1 tvg-id="BaniVision.do" tvg-name="Bani Vision" group-title="General" tvg-language="spa" tvg-quality="720p",Bani Vision
+https://videostream.shockmedia.com.ar/hls/banivision/banivision.m3u8
+
 #EXTINF:-1 tvg-id="BaranTV.ir" tvg-name="Baran TV" group-title="General" tvg-language="fas" tvg-quality="1080p",Baran TV
 https://ncdn.telewebion.ir/baran/live/playlist.m3u8
 
@@ -1259,12 +1274,6 @@ https://cdn.stmify.com/bbc/stream/BBC_ALBA/hevc_iptv_mse_v0.mpd
 
 #EXTINF:-1 tvg-id="BBCAlba.uk" tvg-name="BBC Alba" group-title="General" tvg-language="gla" tvg-quality="576i",BBC Alba
 https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_alba/hevc_iptv_mse_v0.mpd
-
-#EXTINF:-1 tvg-id="BBCFourCBeebies.uk" tvg-name="BBC Four/CBeebies" group-title="Animation;General;Kids" tvg-language="eng" tvg-quality="720p",BBC Four/CBeebies
-http://193.46.58.239:8080/CbeebiesHD/index.m3u8
-
-#EXTINF:-1 tvg-id="BBCOne.uk" tvg-name="BBC One" group-title="General" tvg-language="eng" tvg-quality="720p",BBC One
-http://193.239.186.231/BBC1/index.m3u8
 
 #EXTINF:-1 tvg-id="BBCOne.uk" tvg-name="BBC One" group-title="General" tvg-language="eng" tvg-quality="720p",BBC One
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
@@ -1470,9 +1479,6 @@ https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_no
 #EXTINF:-1 tvg-id="BBCTwo.uk" tvg-name="BBC Two" group-title="General" tvg-language="eng" tvg-quality="540p",BBC Two
 https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_northern_ireland_hd/pc_hd_abr_v2.m3u8
 
-#EXTINF:-1 tvg-id="BBCUHD4.uk" tvg-name="BBC UHD 4" group-title="General" tvg-language="eng" tvg-quality="720p",BBC UHD 4
-http://45.14.84.37/bbc4/index.m3u8
-
 #EXTINF:-1 tvg-id="BBSTV.ug" tvg-name="BBS TV" group-title="General" tvg-language="lug" tvg-quality="576i",BBS TV
 https://bbstv.ug/hls/ch01/index.m3u8
 
@@ -1598,6 +1604,9 @@ https://live-evg8.tv360.bitel.com.pe/bitel/bnbSRT/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a046
 
+#EXTINF:-1 tvg-id="BNT1.bg" tvg-name="BNT 1" group-title="General" tvg-language="bul" tvg-quality="576p",BNT 1
+http://edge01.cdn.omxx.net/live/bg/bg/unit/bnt_1/index.m3u8
+
 #EXTINF:-1 tvg-id="BNT1.bg" tvg-name="BNT 1" group-title="General" tvg-language="bul" tvg-quality="720p",BNT 1
 https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI0NzYiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5OF8yM18yMTNfMTYzXzg4ODgiLCJ0cyI6MTc5NjYwMDk5Mjk4OH0
 
@@ -1608,6 +1617,9 @@ https://shift03.isp.bg/BNT1_HD/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a049
 
+#EXTINF:-1 tvg-id="BNT2.bg" tvg-name="BNT 2" group-title="General" tvg-language="bul" tvg-quality="720p",BNT 2
+http://edge01.cdn.omxx.net/live/bg/bg/unit/bnt_2/index.m3u8
+
 #EXTINF:-1 tvg-id="BNT2.bg" tvg-name="BNT 2" group-title="General" tvg-language="bul" tvg-quality="1080p",BNT 2
 https://shift03.isp.bg/BNT2_HD/index.m3u8
 
@@ -1615,12 +1627,18 @@ https://shift03.isp.bg/BNT2_HD/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a03x
 
+#EXTINF:-1 tvg-id="BNT3.bg" tvg-name="BNT 3" group-title="General" tvg-language="bul" tvg-quality="576i",BNT 3
+http://edge01.cdn.omxx.net/live/bg/bg/unit/bnt_3/index.m3u8
+
 #EXTINF:-1 tvg-id="BNT3.bg" tvg-name="BNT 3" group-title="General" tvg-language="bul" tvg-quality="1080p",BNT 3
 https://shift03.isp.bg/BNT3_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="BNT4.bg" tvg-name="BNT 4" group-title="General" tvg-language="bul" tvg-quality="576i",BNT 4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a04u
+
+#EXTINF:-1 tvg-id="BNT4.bg" tvg-name="BNT 4" group-title="General" tvg-language="bul" tvg-quality="576p",BNT 4
+http://edge01.cdn.omxx.net/live/bg/bg/unit/bnt_4/index.m3u8
 
 #EXTINF:-1 tvg-id="BNT4.bg" tvg-name="BNT 4" group-title="General" tvg-language="bul" tvg-quality="1080p",BNT 4
 https://shift03.isp.bg/BNT4_HD/index.m3u8
@@ -1828,12 +1846,6 @@ http://138.121.15.230:9002/CANAL-UNO/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal1.co" tvg-name="Canal 1" group-title="General" tvg-language="spa" tvg-quality="1080p",Canal 1
 http://190.109.2.92:8000/play/a010/index.m3u8
-
-#EXTINF:-1 tvg-id="Canal1.co" tvg-name="Canal 1" group-title="General" tvg-language="spa" tvg-quality="720p",Canal 1
-http://190.61.47.54:8000/play/a00u/index.m3u8
-
-#EXTINF:-1 tvg-id="Canal1.co" tvg-name="Canal 1" group-title="General" tvg-language="spa" tvg-quality="1080p",Canal 1
-http://200.122.223.13:55000/play/canal-1-tdt/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal1.co" tvg-name="Canal 1" group-title="General" tvg-language="spa" tvg-quality="720p",Canal 1
 http://38.134.250.110:8000/play/a014/index.m3u8
@@ -2215,12 +2227,6 @@ https://movil.ejeserver.com/live/calimatv.m3u8
 #EXTINF:-1 tvg-id="CanalCapital.co" tvg-name="Canal Capital" group-title="General" tvg-language="spa" tvg-quality="1080p",Canal Capital
 http://138.121.15.230:9002/CANAL-CAPITAL/index.m3u8
 
-#EXTINF:-1 tvg-id="CanalCapital.co" tvg-name="Canal Capital" group-title="General" tvg-language="spa" tvg-quality="720p",Canal Capital
-http://190.61.47.54:8000/play/a00x/index.m3u8
-
-#EXTINF:-1 tvg-id="CanalCapital.co" tvg-name="Canal Capital" group-title="General" tvg-language="spa" tvg-quality="1080p",Canal Capital
-http://200.122.223.13:55000/play/canal-capital-banda-ku/index.m3u8
-
 #EXTINF:-1 tvg-id="CanalCapital.co" tvg-name="Canal Capital" group-title="General" tvg-language="spa" tvg-quality="480p",Canal Capital
 https://cdnbarinas.tvzamora.com/canalcapital/index.m3u8
 
@@ -2268,12 +2274,6 @@ http://138.121.15.230:9002/CANAL-INSTITUCIONAL/index.m3u8
 
 #EXTINF:-1 tvg-id="CanalInstitucional.co" tvg-name="Canal Institucional" group-title="General" tvg-language="spa" tvg-quality="1080p",Canal Institucional
 http://190.109.2.92:8000/play/a00z/index.m3u8
-
-#EXTINF:-1 tvg-id="CanalInstitucional.co" tvg-name="Canal Institucional" group-title="General" tvg-language="spa" tvg-quality="1080p",Canal Institucional
-http://190.61.47.54:8000/play/a00v/index.m3u8
-
-#EXTINF:-1 tvg-id="CanalInstitucional.co" tvg-name="Canal Institucional" group-title="General" tvg-language="spa" tvg-quality="1080p",Canal Institucional
-http://200.122.223.13:55000/play/canal-institucional-tdt/index.m3u8
 
 #EXTINF:-1 tvg-id="CanalInstitucional.co" tvg-name="Canal Institucional" group-title="General" tvg-language="spa" tvg-quality="720p",Canal Institucional
 https://streaming.rtvc.gov.co/TV_CanalInstitucional_live/smil:live.smil/playlist.m3u8
@@ -2334,12 +2334,6 @@ http://190.109.2.92:8000/play/a00w/index.m3u8
 http://190.60.46.228:8888/play/a04d/index.m3u8
 
 #EXTINF:-1 tvg-id="CanalRCN.co" tvg-name="Canal RCN" group-title="General" tvg-language="spa" tvg-quality="1080p",Canal RCN
-http://190.61.47.54:8000/play/a01f/index.m3u8
-
-#EXTINF:-1 tvg-id="CanalRCN.co" tvg-name="Canal RCN" group-title="General" tvg-language="spa" tvg-quality="1080p",Canal RCN
-http://200.122.223.13:55000/play/rcn-hd-tdt/index.m3u8
-
-#EXTINF:-1 tvg-id="CanalRCN.co" tvg-name="Canal RCN" group-title="General" tvg-language="spa" tvg-quality="1080p",Canal RCN
 http://200.59.191.177:8000/play/a004/index.m3u8
 
 #EXTINF:-1 tvg-id="CanalRCN.co" tvg-name="Canal RCN" group-title="General" tvg-language="spa" tvg-quality="1080p",Canal RCN
@@ -2392,9 +2386,6 @@ http://181.78.211.244:8005/play/a08c/index.m3u8
 
 #EXTINF:-1 tvg-id="CanalTRO.co" tvg-name="Canal TRO" group-title="General" tvg-language="spa" tvg-quality="1080p",Canal TRO
 http://181.78.82.130:8000/play/a0o1/index.m3u8
-
-#EXTINF:-1 tvg-id="CanalTRO.co" tvg-name="Canal TRO" group-title="General" tvg-language="spa" tvg-quality="1080p",Canal TRO
-http://190.61.47.54:8000/play/a013/index.m3u8
 
 #EXTINF:-1 tvg-id="CanalTRO.co" tvg-name="Canal TRO" group-title="General" tvg-language="spa" tvg-quality="1080p",Canal TRO
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
@@ -2470,9 +2461,6 @@ http://190.109.2.92:8000/play/a05u/index.m3u8
 http://138.59.177.78:9999/play/a0a8/index.m3u8
 
 #EXTINF:-1 tvg-id="CaracolInternacional.co" tvg-name="Caracol Internacional" group-title="General" tvg-language="spa" tvg-quality="1080p",Caracol Internacional
-http://167.249.23.102:8000/play/a0ax/index.m3u8
-
-#EXTINF:-1 tvg-id="CaracolInternacional.co" tvg-name="Caracol Internacional" group-title="General" tvg-language="spa" tvg-quality="1080p",Caracol Internacional
 http://168.196.127.137:6001/play/a09m/index.m3u8
 
 #EXTINF:-1 tvg-id="CaracolInternacional.co" tvg-name="Caracol Internacional" group-title="General" tvg-language="spa" tvg-quality="1080p",Caracol Internacional
@@ -2499,9 +2487,6 @@ http://138.121.15.230:9002/CARACOL/index.m3u8
 
 #EXTINF:-1 tvg-id="CaracolTV.co" tvg-name="Caracol TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Caracol TV
 http://138.94.3.106:8000/play/a06z
-
-#EXTINF:-1 tvg-id="CaracolTV.co" tvg-name="Caracol TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Caracol TV
-http://167.249.23.102:8000/play/a0i1/index.m3u8
 
 #EXTINF:-1 tvg-id="CaracolTV.co" tvg-name="Caracol TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Caracol TV
 http://167.250.223.26:9998/play/a05e/index.m3u8
@@ -2582,19 +2567,10 @@ http://190.60.46.228:8888/play/a04c/index.m3u8
 http://190.61.42.218:9000/play/a09n/index.m3u8
 
 #EXTINF:-1 tvg-id="CaracolTV.co" tvg-name="Caracol TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Caracol TV
-http://190.61.47.54:8000/play/a01e/index.m3u8
-
-#EXTINF:-1 tvg-id="CaracolTV.co" tvg-name="Caracol TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Caracol TV
 http://200.115.120.1:8000/play/ca070/index.m3u8
 
 #EXTINF:-1 tvg-id="CaracolTV.co" tvg-name="Caracol TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Caracol TV
 http://200.115.96.61:9090/play/a0jk/index.m3u8
-
-#EXTINF:-1 tvg-id="CaracolTV.co" tvg-name="Caracol TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Caracol TV
-http://200.122.223.13:55000/play/canal-caracol-banda-ku/index.m3u8
-
-#EXTINF:-1 tvg-id="CaracolTV.co" tvg-name="Caracol TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Caracol TV
-http://200.122.223.13:55000/play/caracol-tv-hd-tdt/index.m3u8
 
 #EXTINF:-1 tvg-id="CaracolTV.co" tvg-name="Caracol TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Caracol TV
 http://200.122.232.149:8000/play/a020/index.m3u8
@@ -2683,6 +2659,48 @@ https://5ca3e84a76d30.streamlock.net/cbtv/videoc3b3t3v3/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CBC.eg" tvg-name="CBC" group-title="General" tvg-language="ara" tvg-quality="1080p",CBC
 http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8
+
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
+https://cbcrclinear-tor.akamaized.net/hls/live/2042755/CBCRCLINEAR_TOR_1/master5.m3u8
+
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
+https://cbcrclinear-tor.akamaized.net/hls/live/2042756/CBCRCLINEAR_TOR_2/master5.m3u8
+
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
+https://cbcrclinear-tor.akamaized.net/hls/live/2042757/CBCRCLINEAR_TOR_3/master5.m3u8
+
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
+https://cbcrclinear-tor.akamaized.net/hls/live/2042758/CBCRCLINEAR_TOR_4/master5.m3u8
+
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
+https://cbcrclinear-tor.akamaized.net/hls/live/2042759/CBCRCLINEAR_TOR_5/master5.m3u8
+
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
+https://cbcrclinear-tor.akamaized.net/hls/live/2042760/CBCRCLINEAR_TOR_6/master5.m3u8
+
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
+https://cbcrclinear-tor.akamaized.net/hls/live/2042761/CBCRCLINEAR_TOR_7/master5.m3u8
+
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
+https://cbcrclinear-tor.akamaized.net/hls/live/2042762/CBCRCLINEAR_TOR_8/master5.m3u8
+
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
+https://cbcrclinear-tor.akamaized.net/hls/live/2042763/CBCRCLINEAR_TOR_9/master5.m3u8
+
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
+https://cbcrclinear-tor.akamaized.net/hls/live/2042764/CBCRCLINEAR_TOR_10/master5.m3u8
+
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
+https://cbcrclinear-tor.akamaized.net/hls/live/2042765/CBCRCLINEAR_TOR_11/master5.m3u8
+
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
+https://cbcrclinear-tor.akamaized.net/hls/live/2042766/CBCRCLINEAR_TOR_12/master5.m3u8
+
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
+https://cbcrclinear-tor.akamaized.net/hls/live/2042767/CBCRCLINEAR_TOR_13/master5.m3u8
+
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
+https://cbcrclinear-tor.akamaized.net/hls/live/2042768/CBCRCLINEAR_TOR_14/master5.m3u8
 
 #EXTINF:-1 tvg-id="CBCTV8.bb" tvg-name="CBC TV8" group-title="General" tvg-language="eng" tvg-quality="1080p",CBC TV8
 https://1740288887.rsc.cdn77.org/1740288887/index.m3u8
@@ -3087,9 +3105,6 @@ https://edge-f.swagit.com/live/carlsbadca/live-3-a-1/playlist.m3u8
 #EXTINF:-1 tvg-id="CitytvBogota.co" tvg-name="Citytv Bogota" group-title="General" tvg-language="spa" tvg-quality="1080p",Citytv Bogota
 http://138.121.15.230:9002/CITY-TV/index.m3u8
 
-#EXTINF:-1 tvg-id="CitytvBogota.co" tvg-name="Citytv Bogota" group-title="General" tvg-language="spa" tvg-quality="1080p",Citytv Bogota
-http://200.122.223.13:55000/play/city-tv-banda-ku/index.m3u8
-
 #EXTINF:-1 tvg-id="CitytvBogota.co" tvg-name="Citytv Bogota" group-title="General" tvg-language="spa" tvg-quality="480p",Citytv Bogota
 https://cdnbarinas.tvzamora.com/citytv/index.m3u8
 
@@ -3311,6 +3326,9 @@ https://streaming.ctvbolivia.com/app/ctv/ts:master.m3u8
 
 #EXTINF:-1 tvg-id="CTV.bo" tvg-name="CTV" group-title="General" tvg-language="spa" tvg-quality="720p",CTV
 https://streaming.ctvbolivia.com/hlsweb/ctv.m3u8
+
+#EXTINF:-1 tvg-id="CTV.ca" tvg-name="CTV" group-title="General" tvg-language="eng" tvg-quality="720p",CTV
+http://stream.cammonitorplus.net/1712/index.m3u8
 
 #EXTINF:-1 tvg-id="CTV2Atlantic.ca" tvg-name="CTV 2 Atlantic" group-title="General" tvg-language="eng" tvg-quality="720p",CTV 2 Atlantic
 http://stream.cammonitorplus.net/1731/index.m3u8
@@ -3664,9 +3682,6 @@ https://unlimited2-cl-isp.dps.live/decimatv/decimatv.smil/playlist.m3u8
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/playlist.m3u8
 
 #EXTINF:-1 tvg-id="DeenTV.uk" tvg-name="Deen TV" group-title="General" tvg-language="ben" tvg-quality="576p",Deen TV
-https://ap02.iqplay.tv:8082/iqb8002/d33ntv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="DeenTV.uk" tvg-name="Deen TV" group-title="General" tvg-language="ben" tvg-quality="576p",Deen TV
 https://cd198.anystream.uk:9092/iqapp/d33ntv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="DelfiTV.lt" tvg-name="Delfi TV" group-title="General" tvg-language="est" tvg-quality="1080p",Delfi TV
@@ -3830,9 +3845,6 @@ https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae0
 
 #EXTINF:-1 tvg-id="DrPalTV.sa" tvg-name="Dr Pal TV" group-title="General" tvg-language="ara;eng" tvg-quality="720p",Dr Pal TV
 https://stream.cisk.tech/drpal/index.m3u8
-
-#EXTINF:-1 tvg-id="DR1.dk" tvg-name="DR1" group-title="General" tvg-language="dan" tvg-quality="576i",DR1
-https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3097586562
 
 #EXTINF:-1 tvg-id="DR1.dk" tvg-name="DR1" group-title="General" tvg-language="dan" tvg-quality="1080p",DR1
 https://drlivedr1hls.akamaized.net/hls/live/2113625/drlivedr1/master.m3u8
@@ -4232,6 +4244,9 @@ https://tv2.bitstreaming.net:3235/multi_live/play.m3u8
 
 #EXTINF:-1 tvg-id="FairgroundAICreatorTV.us" tvg-name="Fairground AI Creator TV" group-title="General" tvg-language="eng" tvg-quality="1080p",Fairground AI Creator TV
 https://jmp2.uk/rok-b484db42f3d31b6dc2f604d453c694a0.m3u8
+
+#EXTINF:-1 tvg-id="FajerTV1.ps" tvg-name="Fajer TV 1" group-title="General" tvg-language="ara" tvg-quality="1080p",Fajer TV 1
+https://balance.footballii.ir/hls2/ozfest.m3u8
 
 #EXTINF:-1 tvg-id="FajerTV1.ps" tvg-name="Fajer TV 1" group-title="General" tvg-language="ara" tvg-quality="1080p",Fajer TV 1
 https://e.siar.us/live/ozfest.m3u8
@@ -4956,6 +4971,45 @@ https://ibc.massstream.net/IBC/index.m3u8
 #EXTINF:-1 tvg-id="IcaroTV.it" tvg-name="Icaro TV" group-title="General" tvg-language="ita" tvg-quality="720p",Icaro TV
 https://59d7d6f47d7fc.streamlock.net/icarotv/icarotv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="General" tvg-language="fra" tvg-quality="1080p",Ici Radio-Canada Tele
+https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master.m3u8
+
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="General" tvg-language="fra" tvg-quality="480i",Ici Radio-Canada Tele
+https://rcavlive.akamaized.net/hls/live/664045/cancbvt/master.m3u8
+
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="General" tvg-language="fra" tvg-quality="480i",Ici Radio-Canada Tele
+https://rcavlive.akamaized.net/hls/live/664046/cancboft/master.m3u8
+
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="General" tvg-language="fra" tvg-quality="480i",Ici Radio-Canada Tele
+https://rcavlive.akamaized.net/hls/live/704014/cancbaft/master.m3u8
+
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="General" tvg-language="fra" tvg-quality="480i",Ici Radio-Canada Tele
+https://rcavlive.akamaized.net/hls/live/704016/cancksh/master.m3u8
+
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="General" tvg-language="fra" tvg-quality="480i",Ici Radio-Canada Tele
+https://rcavlive.akamaized.net/hls/live/704017/cancbuft/master.m3u8
+
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="General" tvg-language="fra" tvg-quality="480i",Ici Radio-Canada Tele
+https://rcavlive.akamaized.net/hls/live/704018/cancbwft/master.m3u8
+
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="General" tvg-language="fra" tvg-quality="480i",Ici Radio-Canada Tele
+https://rcavlive.akamaized.net/hls/live/704019/cancbkft/master.m3u8
+
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="General" tvg-language="fra" tvg-quality="480i",Ici Radio-Canada Tele
+https://rcavlive.akamaized.net/hls/live/704020/cancbxft/master.m3u8
+
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="General" tvg-language="fra" tvg-quality="480i",Ici Radio-Canada Tele
+https://rcavlive.akamaized.net/hls/live/704021/cancktm/master.m3u8
+
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="General" tvg-language="fra" tvg-quality="480i",Ici Radio-Canada Tele
+https://rcavlive.akamaized.net/hls/live/704022/cancblft/master.m3u8
+
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="General" tvg-language="fra" tvg-quality="480i",Ici Radio-Canada Tele
+https://rcavlive.akamaized.net/hls/live/704023/cancktv/master.m3u8
+
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="General" tvg-language="fra" tvg-quality="480i",Ici Radio-Canada Tele
+https://rcavlive.akamaized.net/hls/live/704024/cancjbr/master.m3u8
+
 #EXTINF:-1 tvg-id="IctimaiTV.az" tvg-name="Ictimai TV" group-title="General" tvg-language="aze" tvg-quality="576i",Ictimai TV
 https://live.itv.az/itv.m3u8
 
@@ -5038,9 +5092,6 @@ https://live.intermediatv.ro/ram/playlist.m3u8
 #EXTINF:-1 tvg-id="IntuitivaTV.pe" tvg-name="Intuitiva TV" group-title="General" tvg-language="spa" tvg-quality="720p",Intuitiva TV
 https://video2.lhdserver.es/cableperu/live.m3u8
 
-#EXTINF:-1 tvg-id="IonTV.uk" tvg-name="Ion TV" group-title="General" tvg-language="ben" tvg-quality="576p",Ion TV
-https://ap02.iqplay.tv:8082/iqb8002/i09/playlist.m3u8
-
 #EXTINF:-1 tvg-id="IonianTV.gr" tvg-name="Ionian TV" group-title="General" tvg-language="ell" tvg-quality="1080p",Ionian TV
 http://stream.ioniantv.gr:8081/ionian/live/playlist.m3u8
 
@@ -5095,6 +5146,9 @@ https://livefta.malimarcdn.com/ftaedge00/ichannel.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="Italia1.it" tvg-name="Italia 1" group-title="General" tvg-language="ita" tvg-quality="1080i",Italia 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://185.227.34.62/stream/21/index.m3u8
+
+#EXTINF:-1 tvg-id="Italia1.it" tvg-name="Italia 1" group-title="General" tvg-language="ita" tvg-quality="1080p",Italia 1
+http://edge01.cdn.omxx.net/live/it/it/unit/italia-1/index.m3u8
 
 #EXTINF:-1 tvg-id="Italia1.it" tvg-name="Italia 1" group-title="General" tvg-language="ita" tvg-quality="576i",Italia 1
 https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(i1)/index.m3u8
@@ -5971,6 +6025,9 @@ https://lsm.eu.cdns-redge.media/livehls/o2/lsm-live/live/ltv1_pasaule/live.livx/
 
 #EXTINF:-1 tvg-id="Lugansk24.ua" tvg-name="Lugansk 24" group-title="General" tvg-language="rus" tvg-quality="576p",Lugansk 24
 https://streaming.televizor-24-tochka.ru/live/29.m3u8
+
+#EXTINF:-1 tvg-id="LunaTVCanal53.do" tvg-name="Luna TV Canal 53" group-title="General" tvg-language="spa" tvg-quality="1080p",Luna TV Canal 53
+https://stream.lunatv.do/hls/prueba.m3u8
 
 #EXTINF:-1 tvg-id="LuxTV.ua" tvg-name="Lux TV" group-title="General" tvg-language="ukr" tvg-quality="1080p",Lux TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
@@ -6853,9 +6910,6 @@ https://tv.streamcasthd.com:3031/live/neoxtvlive.m3u8
 #EXTINF:-1 tvg-id="NET.mt" tvg-name="NET" group-title="General" tvg-language="mlt" tvg-quality="576i",NET
 http://80.79.6.221:25461/smash/public/22
 
-#EXTINF:-1 tvg-id="NETTV.ar" tvg-name="NET TV" group-title="General" tvg-language="spa" tvg-quality="720p",NET TV
-http://45.134.141.161:2200/ARG/Net_TV/index.m3u8
-
 #EXTINF:-1 tvg-id="NETTV.ar" tvg-name="NET TV" group-title="General" tvg-language="spa" tvg-quality="1080p",NET TV
 http://45.226.205.96:48000/play/a09p/index.m3u8
 
@@ -7722,9 +7776,6 @@ http://190.93.224.42/PANAMERICANA/index.m3u8
 http://38.250.174.39:8199/play/a03w/index.m3u8
 
 #EXTINF:-1 tvg-id="PanamericanaTV.pe" tvg-name="Panamericana TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Panamericana TV
-http://45.171.108.253:8888/PANAMERICANA/index.m3u8
-
-#EXTINF:-1 tvg-id="PanamericanaTV.pe" tvg-name="Panamericana TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Panamericana TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/panamericana.stream/playlist.m3u8
 
@@ -7757,9 +7808,6 @@ https://parshls.wns.live/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="ParvasiTV.in" tvg-name="Parvasi TV" group-title="General" tvg-language="hin" tvg-quality="720p",Parvasi TV
 https://yuppnimrestreammum.akamaized.net/181224/smil:pravasi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-
-#EXTINF:-1 tvg-id="PAT.bo" tvg-name="PAT" group-title="General" tvg-language="spa" tvg-quality="1080p",PAT
-http://158.172.155.130:8000/play/a0e6/index.m3u8
 
 #EXTINF:-1 tvg-id="PAT.bo" tvg-name="PAT" group-title="General" tvg-language="spa" tvg-quality="576p",PAT
 http://186.33.57.100:8000/play/a1vm/index.m3u8
@@ -7900,6 +7948,12 @@ https://mc.servidor.stream:19360/8244/8244.m3u8
 
 #EXTINF:-1 tvg-id="Prime.sy" tvg-name="Prime" group-title="General;Sports" tvg-language="ara" tvg-quality="1080p",Prime
 https://cdn.bestream.io/prime/prime.m3u8
+
+#EXTINF:-1 tvg-id="PrimeAsiaTV.ca" tvg-name="Prime Asia TV" group-title="General" tvg-language="pan" tvg-quality="1080p",Prime Asia TV
+http://primeasia.selfip.net/Samsung/index.m3u8
+
+#EXTINF:-1 tvg-id="PrimeAsiaTV.ca" tvg-name="Prime Asia TV" group-title="General" tvg-language="pan" tvg-quality="1080p",Prime Asia TV
+https://stream.ottlive.co.in/primeasia/index.m3u8
 
 #EXTINF:-1 tvg-id="PrimerTV.br" tvg-name="Primer TV" group-title="General" tvg-language="por" tvg-quality="1080p",Primer TV
 http://200.194.238.229:8383/live/primer/playlist.m3u8
@@ -8046,6 +8100,9 @@ https://qudsunatv-live.cdnnew.com/qudsunatv/qudsuna.m3u8
 
 #EXTINF:-1 tvg-id="Qyzylorda.kz" tvg-name="Qyzylorda" group-title="General" tvg-language="kaz" tvg-quality="720p",Qyzylorda
 https://stream.kaztrk.kz/regional/kyzylordatv/index.m3u8
+
+#EXTINF:-1 tvg-id="RTelevision.do" tvg-name="R Television" group-title="General" tvg-language="spa" tvg-quality="720p",R Television
+https://vdopanel.jlahozconsulting.com/p/3142/hybrid/play.m3u8
 
 #EXTINF:-1 tvg-id="RATelevision.bo" tvg-name="RA Television" group-title="General" tvg-language="spa" tvg-quality="720p",RA Television
 https://183.giatvcdn.com/ssh101/ssh101/ratvbol/playlist.m3u8
@@ -8350,9 +8407,6 @@ https://video01.logicahost.com.br/websptv/websptv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RedeTV.br" tvg-name="Rede TV!" group-title="General" tvg-language="por" tvg-quality="720p",Rede TV!
 http://170.83.16.50/REDE_TV/index.m3u8
-
-#EXTINF:-1 tvg-id="RedeTV.br" tvg-name="Rede TV!" group-title="General" tvg-language="por" tvg-quality="720p",Rede TV!
-http://170.83.49.66:8083/REDETVHD/index.m3u8
 
 #EXTINF:-1 tvg-id="RedeTV.br" tvg-name="Rede TV!" group-title="General" tvg-language="por" tvg-quality="720p",Rede TV!
 http://186.219.52.187/rede_tv/index.m3u8
@@ -9309,12 +9363,6 @@ https://stream.kaztrk.kz/regional/semeytv/index.m3u8
 http://138.121.15.230:9002/SENAL-COLOMBIA/index.m3u8
 
 #EXTINF:-1 tvg-id="SenalColombia.co" tvg-name="Senal Colombia" group-title="General" tvg-language="spa" tvg-quality="720p",Senal Colombia
-http://190.61.47.54:8000/play/a00w/index.m3u8
-
-#EXTINF:-1 tvg-id="SenalColombia.co" tvg-name="Senal Colombia" group-title="General" tvg-language="spa" tvg-quality="1080p",Senal Colombia
-http://200.122.223.13:55000/play/senal-colombia-tdt/index.m3u8
-
-#EXTINF:-1 tvg-id="SenalColombia.co" tvg-name="Senal Colombia" group-title="General" tvg-language="spa" tvg-quality="720p",Senal Colombia
 https://streaming.rtvc.gov.co/TV_Senal_Colombia_live/smil:live.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SenalDigitalTV.do" tvg-name="Senal Digital TV" group-title="General" tvg-language="spa" tvg-quality="720p",Senal Digital TV
@@ -9823,8 +9871,26 @@ https://reflect-tampa-bay-community.cablecast.tv/live-16/live/live.m3u8
 #EXTINF:-1 tvg-id="TBS.us" tvg-name="TBS" group-title="General" tvg-language="eng;spa" tvg-quality="720p",TBS
 https://turnerlive.warnermediacdn.com/hls/live/2023172/tbseast/slate/VIDEO_0_3564000.m3u8
 
+#EXTINF:-1 tvg-id="TBS.us" tvg-name="TBS" group-title="General" tvg-language="eng;spa" tvg-quality="480p",TBS
+https://turnerlive.warnermediacdn.com/hls/live/2023172/tbseast/slate/VIDEO_2_1964000.m3u8
+
+#EXTINF:-1 tvg-id="TBS.us" tvg-name="TBS" group-title="General" tvg-language="eng;spa" tvg-quality="360p",TBS
+https://turnerlive.warnermediacdn.com/hls/live/2023172/tbseast/slate/VIDEO_3_1464000.m3u8
+
+#EXTINF:-1 tvg-id="TBS.us" tvg-name="TBS" group-title="General" tvg-language="eng;spa" tvg-quality="360p",TBS
+https://turnerlive.warnermediacdn.com/hls/live/2023172/tbseast/slate/VIDEO_4_1064000.m3u8
+
 #EXTINF:-1 tvg-id="TBS.us" tvg-name="TBS" group-title="General" tvg-language="eng;por;spa" tvg-quality="720p",TBS
 https://turnerlive.warnermediacdn.com/hls/live/2023174/tbswest/slate/VIDEO_0_3564000.m3u8
+
+#EXTINF:-1 tvg-id="TBS.us" tvg-name="TBS" group-title="General" tvg-language="eng;por;spa" tvg-quality="480p",TBS
+https://turnerlive.warnermediacdn.com/hls/live/2023174/tbswest/slate/VIDEO_2_1964000.m3u8
+
+#EXTINF:-1 tvg-id="TBS.us" tvg-name="TBS" group-title="General" tvg-language="eng;por;spa" tvg-quality="360p",TBS
+https://turnerlive.warnermediacdn.com/hls/live/2023174/tbswest/slate/VIDEO_3_1464000.m3u8
+
+#EXTINF:-1 tvg-id="TBS.us" tvg-name="TBS" group-title="General" tvg-language="eng;por;spa" tvg-quality="360p",TBS
+https://turnerlive.warnermediacdn.com/hls/live/2023174/tbswest/slate/VIDEO_4_1064000.m3u8
 
 #EXTINF:-1 tvg-id="TCTelevision.ec" tvg-name="TC Television" group-title="General" tvg-language="spa" tvg-quality="480i",TC Television
 http://177.234.218.66:8084/play/a089/index.m3u8
@@ -9981,9 +10047,6 @@ http://181.78.82.130:8000/play/a0rs/index.m3u8
 http://190.60.46.228:8888/play/a02r/index.m3u8
 
 #EXTINF:-1 tvg-id="Teleantioquia.co" tvg-name="Teleantioquia" group-title="General" tvg-language="spa" tvg-quality="1080p",Teleantioquia
-http://190.61.47.54:8000/play/a00z/index.m3u8
-
-#EXTINF:-1 tvg-id="Teleantioquia.co" tvg-name="Teleantioquia" group-title="General" tvg-language="spa" tvg-quality="1080p",Teleantioquia
 http://200.115.120.1:8000/play/ca246/index.m3u8
 
 #EXTINF:-1 tvg-id="Teleantioquia.co" tvg-name="Teleantioquia" group-title="General" tvg-language="spa" tvg-quality="1080p",Teleantioquia
@@ -9995,9 +10058,6 @@ http://38.134.250.110:8000/play/a012/index.m3u8
 #EXTINF:-1 tvg-id="Teleantioquia.co" tvg-name="Teleantioquia" group-title="General" tvg-language="spa" tvg-quality="720p",Teleantioquia
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 https://liveingesta118.cdnmedia.tv/teleantioquialive/smil:dvrlive.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TeleantioquiaPlus.co" tvg-name="Teleantioquia Plus" group-title="General" tvg-language="spa" tvg-quality="1080p",Teleantioquia Plus
-http://200.122.223.13:55000/play/teleantioquia-go-tdt/index.m3u8
 
 #EXTINF:-1 tvg-id="TeleAragua.ve" tvg-name="TeleAragua" group-title="General" tvg-language="spa" tvg-quality="480p",TeleAragua
 http://45.173.198.59:8080/hls/nginx3.m3u8?tla=
@@ -10053,9 +10113,6 @@ http://138.121.15.230:9002/TELECARIBE/index.m3u8
 #EXTINF:-1 tvg-id="Telecaribe.co" tvg-name="Telecaribe" group-title="General" tvg-language="spa" tvg-quality="1080p",Telecaribe
 http://181.78.82.130:8000/play/a0rt/index.m3u8
 
-#EXTINF:-1 tvg-id="Telecaribe.co" tvg-name="Telecaribe" group-title="General" tvg-language="spa" tvg-quality="1080p",Telecaribe
-http://190.61.47.54:8000/play/a010/index.m3u8
-
 #EXTINF:-1 tvg-id="Telecaribe.co" tvg-name="Telecaribe" group-title="General" tvg-language="spa" tvg-quality="720p",Telecaribe
 http://38.134.250.110:8000/play/a013/index.m3u8
 
@@ -10106,8 +10163,8 @@ http://181.224.255.210:8001/play/a0q5
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-name="Telefe" group-title="General" tvg-language="spa" tvg-quality="720p",Telefe
 https://cdnbarinas.tvzamora.com/telefe/index.m3u8
 
-#EXTINF:-1 tvg-id="TelefeBuenosAires.ar" tvg-name="Telefe Buenos Aires" group-title="General" tvg-language="spa" tvg-quality="1080p",Telefe Buenos Aires
-http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8
+#EXTINF:-1 tvg-id="Telefuturo.do" tvg-name="Telefuturo" group-title="General" tvg-language="spa" tvg-quality="480p",Telefuturo
+https://canalesdominicanos.live/s.php?c=023&f=stream.m3u8
 
 #EXTINF:-1 tvg-id="Telefuturo.py" tvg-name="Telefuturo" group-title="General" tvg-language="spa" tvg-quality="1080p",Telefuturo
 http://158.172.217.18:8000/play/a0ns/index.m3u8
@@ -10131,9 +10188,6 @@ https://vpss2003.streamprolive.com/hls/live.m3u8
 
 #EXTINF:-1 tvg-id="Teleislas.co" tvg-name="Teleislas" group-title="General" tvg-language="icr;spa" tvg-quality="576p",Teleislas
 http://181.78.211.244:8005/play/a08d/index.m3u8
-
-#EXTINF:-1 tvg-id="Teleislas.co" tvg-name="Teleislas" group-title="General" tvg-language="icr;spa" tvg-quality="720p",Teleislas
-http://190.61.47.54:8000/play/a015/index.m3u8
 
 #EXTINF:-1 tvg-id="Teleislas.co" tvg-name="Teleislas" group-title="General" tvg-language="icr;spa" tvg-quality="486p",Teleislas
 https://5ab772334c39c.streamlock.net/live-teleislas/teleislas/playlist.m3u8
@@ -10254,9 +10308,6 @@ https://5f71743aa95e4.streamlock.net:1936/Teleonuba/endirecto/playlist.m3u8
 http://138.121.15.230:9002/TELEPACIFICO/index.m3u8
 
 #EXTINF:-1 tvg-id="Telepacifico.co" tvg-name="Telepacifico" group-title="General" tvg-language="spa" tvg-quality="1080p",Telepacifico
-http://190.61.47.54:8000/play/a011/index.m3u8
-
-#EXTINF:-1 tvg-id="Telepacifico.co" tvg-name="Telepacifico" group-title="General" tvg-language="spa" tvg-quality="1080p",Telepacifico
 https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC021/022/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Telepacifico.co" tvg-name="Telepacifico" group-title="General" tvg-language="spa" tvg-quality="1080p",Telepacifico
@@ -10312,6 +10363,9 @@ http://server2grupocam.com:1945/teleunion/TU/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Teleunion.do" tvg-name="Teleunion" group-title="General" tvg-language="spa" tvg-quality="480p",Teleunion
 http://server3.prostudionetwork.com:1945/teleunion/TU/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Teleuniverso.do" tvg-name="Teleuniverso" group-title="General" tvg-language="spa" tvg-quality="480p",Teleuniverso
+https://canalesdominicanos.live/s.php?c=029&f=stream.m3u8
 
 #EXTINF:-1 tvg-id="Televallo.it" tvg-name="Televallo" group-title="General" tvg-language="ita" tvg-quality="576p",Televallo
 https://5cbd3bc28341f.streamlock.net:444/televallo/live/playlist.m3u8
@@ -10473,6 +10527,9 @@ https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/master.
 #EXTINF:-1 tvg-id="TLPlusSantaAna.sv" tvg-name="TL+ Santa Ana" group-title="Animation;Entertainment;Family;General;Series" tvg-language="spa" tvg-quality="720p",TL+ Santa Ana
 https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/mono.ts.m3u8
 
+#EXTINF:-1 tvg-id="TLN.ca" tvg-name="TLN" group-title="General" tvg-language="eng" tvg-quality="720p",TLN
+https://uni01rtmp.tulix.tv/kqsltv/kqsltv/playlist.m3u8
+
 #EXTINF:-1 tvg-id="TLTMolise.it" tvg-name="TLT Molise" group-title="General" tvg-language="ita" tvg-quality="1080p",TLT Molise
 https://5f22d76e220e1.streamlock.net/tltmolise/tltmolise/playlist.m3u8
 
@@ -10487,7 +10544,7 @@ https://cdn4.skygo.mn/live/disk1/TM/HLSv3-FTA/TM.m3u8
 #EXTINF:-1 tvg-id="TMTV.us" tvg-name="TM TV" group-title="General" tvg-language="fas" tvg-quality="720p",TM TV
 https://hls.tmtv.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="TM1TV.ml" tvg-name="TM1 TV" group-title="General" tvg-language="fra" tvg-quality="360p",TM1 TV
+#EXTINF:-1 tvg-id="TM1TV.ml" tvg-name="TM1 TV" group-title="General" tvg-language="bam;fra" tvg-quality="360p",TM1 TV
 http://69.64.57.208/tm1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TMC.fr" tvg-name="TMC" group-title="General" tvg-language="fra" tvg-quality="1080p",TMC
@@ -10520,33 +10577,26 @@ http://212.5.144.156/tnt/index.m3u8
 #EXTINF:-1 tvg-id="TNT.us" tvg-name="TNT" group-title="General" tvg-language="eng;spa" tvg-quality="720p",TNT
 https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_0_3564000.m3u8
 
+#EXTINF:-1 tvg-id="TNT.us" tvg-name="TNT" group-title="General" tvg-language="eng;spa" tvg-quality="480p",TNT
+https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_2_1964000.m3u8
+
+#EXTINF:-1 tvg-id="TNT.us" tvg-name="TNT" group-title="General" tvg-language="eng;spa" tvg-quality="360p",TNT
+https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_3_1464000.m3u8
+
+#EXTINF:-1 tvg-id="TNT.us" tvg-name="TNT" group-title="General" tvg-language="eng;spa" tvg-quality="360p",TNT
+https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_4_1064000.m3u8
+
 #EXTINF:-1 tvg-id="TNT.us" tvg-name="TNT" group-title="General" tvg-language="eng;por;spa" tvg-quality="720p",TNT
 https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_0_3564000.m3u8
 
-#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="General" tvg-language="por" tvg-quality="720p",TNT Latin America
-http://15.204.246.24:8080/TNTHD/index.m3u8
+#EXTINF:-1 tvg-id="TNT.us" tvg-name="TNT" group-title="General" tvg-language="eng;por;spa" tvg-quality="480p",TNT
+https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_2_1964000.m3u8
 
-#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="General" tvg-language="eng;spa" tvg-quality="1080p",TNT Latin America
-http://181.78.211.244:8005/play/a09g/index.m3u8
+#EXTINF:-1 tvg-id="TNT.us" tvg-name="TNT" group-title="General" tvg-language="eng;por;spa" tvg-quality="360p",TNT
+https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_3_1464000.m3u8
 
-#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="General" tvg-language="spa" tvg-quality="1080p",TNT Latin America
-http://38.250.174.39:8199/play/a03b/index.m3u8
-
-#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="General" tvg-language="spa" tvg-quality="1080p",TNT Latin America
-http://45.134.141.161:2200/ARG/TNT/index.m3u8
-
-#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="General" tvg-language="spa" tvg-quality="1080p",TNT Latin America
-http://45.171.64.30:6060/play/a03i/index.m3u8
-
-#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="General" tvg-language="spa" tvg-quality="480i",TNT Latin America
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
-https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/tnt/chunks.m3u8
-
-#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="General" tvg-language="spa" tvg-quality="1080p",TNT Latin America
-https://cdnbarinas.tvzamora.com/tnthd/index.m3u8
-
-#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="General" tvg-language="por" tvg-quality="720p",TNT Latin America
-https://streaming.sattvgo.com.br/TNT_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="TNT.us" tvg-name="TNT" group-title="General" tvg-language="eng;por;spa" tvg-quality="360p",TNT
+https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_4_1064000.m3u8
 
 #EXTINF:-1 tvg-id="Tojikiston.tj" tvg-name="Tojikiston" group-title="General" tvg-language="tgk" tvg-quality="1080p",Tojikiston
 https://live.teleradiocom.tj/1/3m.m3u8
@@ -10633,8 +10683,26 @@ https://tv-trtgenc.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="truTV.us" tvg-name="truTV" group-title="General" tvg-language="eng" tvg-quality="720p",truTV
 https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_0_3564000.m3u8
 
+#EXTINF:-1 tvg-id="truTV.us" tvg-name="truTV" group-title="General" tvg-language="eng" tvg-quality="480p",truTV
+https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_2_1964000.m3u8
+
+#EXTINF:-1 tvg-id="truTV.us" tvg-name="truTV" group-title="General" tvg-language="eng" tvg-quality="360p",truTV
+https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_3_1464000.m3u8
+
+#EXTINF:-1 tvg-id="truTV.us" tvg-name="truTV" group-title="General" tvg-language="eng" tvg-quality="360p",truTV
+https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_4_1064000.m3u8
+
 #EXTINF:-1 tvg-id="truTV.us" tvg-name="truTV" group-title="General" tvg-language="eng" tvg-quality="720p",truTV
 https://turnerlive.warnermediacdn.com/hls/live/2023178/truwest/slate/VIDEO_0_3564000.m3u8
+
+#EXTINF:-1 tvg-id="truTV.us" tvg-name="truTV" group-title="General" tvg-language="eng" tvg-quality="480p",truTV
+https://turnerlive.warnermediacdn.com/hls/live/2023178/truwest/slate/VIDEO_2_1964000.m3u8
+
+#EXTINF:-1 tvg-id="truTV.us" tvg-name="truTV" group-title="General" tvg-language="eng" tvg-quality="360p",truTV
+https://turnerlive.warnermediacdn.com/hls/live/2023178/truwest/slate/VIDEO_3_1464000.m3u8
+
+#EXTINF:-1 tvg-id="truTV.us" tvg-name="truTV" group-title="General" tvg-language="eng" tvg-quality="360p",truTV
+https://turnerlive.warnermediacdn.com/hls/live/2023178/truwest/slate/VIDEO_4_1064000.m3u8
 
 #EXTINF:-1 tvg-id="TshwaneTV.za" tvg-name="Tshwane TV" group-title="Entertainment;Family;General" tvg-language="eng" tvg-quality="576p",Tshwane TV
 https://cdn.freevisiontv.co.za/sttv/smil:tshwane.stream.smil/playlist.m3u8
@@ -11183,6 +11251,16 @@ https://cdn4.skygo.mn/live/disk1/TV5HD/DASH-FTA/TV5HD.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/TV5HD/HLSv3-FTA/TV5HD.m3u8
 
+#EXTINF:-1 tvg-id="TV5QuebecCanada.ca" tvg-name="TV5 Quebec Canada" group-title="Culture;General" tvg-language="fra" tvg-quality="480i",TV5 Quebec Canada
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://192.99.186.30/stream/192/index.m3u8
+
+#EXTINF:-1 tvg-id="TV5QuebecCanada.ca" tvg-name="TV5 Quebec Canada" group-title="Culture;General" tvg-language="fra" tvg-quality="1080p",TV5 Quebec Canada
+http://23.133.220.149/TV5/index.m3u8
+
+#EXTINF:-1 tvg-id="TV5Unis.ca" tvg-name="TV5 Unis" group-title="General" tvg-language="fra" tvg-quality="1080p",TV5 Unis
+http://23.133.220.149/Unis_TV/index.m3u8
+
 #EXTINF:-1 tvg-id="TV5MondeEurope.fr" tvg-name="TV5Monde Europe" group-title="General" tvg-language="fra" tvg-quality="1080p",TV5Monde Europe
 http://45.14.84.37/tv5monde/index.m3u8
 
@@ -11238,6 +11316,9 @@ https://cdn4.skygo.mn/live/disk1/TV9HD/DASH-FTA/TV9HD.mpd
 #EXTINF:-1 tvg-id="TV9.mn" tvg-name="TV9" group-title="General" tvg-language="mon" tvg-quality="720p",TV9
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/TV9HD/HLSv3-FTA/TV9HD.m3u8
+
+#EXTINF:-1 tvg-id="TVA.ca" tvg-name="TVA" group-title="General" tvg-language="fra" tvg-quality="480i",TVA
+https://tvalive-dai01.akamaized.net/Content/HLS/Live/channel(575b93c5-be31-ee34-6285-14620fd14048)/index.m3u8
 
 #EXTINF:-1 tvg-id="TVBVietnam.vn" tvg-name="TVB Vietnam" group-title="General" tvg-language="vie" tvg-quality="1080p",TVB Vietnam
 https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbvietnam-tvbanywhereus/playlist.m3u8
@@ -11696,6 +11777,28 @@ https://play.agenciastreaming.com:8081/uniteltv/index.m3u8
 #EXTINF:-1 tvg-id="UniTV.ve" tvg-name="UniTV" group-title="General" tvg-language="spa" tvg-quality="720p",UniTV
 https://vcp6.myplaytv.com/unitv/unitv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Univision.us" tvg-name="Univision" group-title="General" tvg-language="spa" tvg-quality="720p",Univision
+http://168.228.44.241:9997/play/a09d/index.m3u8
+
+#EXTINF:-1 tvg-id="Univision.us" tvg-name="Univision" group-title="General" tvg-language="spa" tvg-quality="1080p",Univision
+https://streaming-live-fcdn.api.prd.univisionnow.com/kmex/kmex.isml/hls/kmex.m3u8
+
+#EXTINF:-1 tvg-id="Univision.us" tvg-name="Univision" group-title="General" tvg-language="spa" tvg-quality="1080p",Univision
+https://streaming-live-fcdn.api.prd.univisionnow.com/unieast/unieast.isml/hls/unieast.m3u8
+
+#EXTINF:-1 tvg-id="Univision.us" tvg-name="Univision" group-title="General" tvg-language="spa" tvg-quality="1080p",Univision
+https://streaming-live-fcdn.api.prd.univisionnow.com/uniwest/uniwest.isml/hls/uniwest.m3u8
+
+#EXTINF:-1 tvg-id="Univision.us" tvg-name="Univision" group-title="General" tvg-language="spa" tvg-quality="1080p",Univision
+https://streaming-live-fcdn.api.prd.univisionnow.com/wltv/wltv.isml/hls/wltv.m3u8
+
+#EXTINF:-1 tvg-id="Univision.us" tvg-name="Univision" group-title="General" tvg-language="spa" tvg-quality="2160p",Univision
+#EXTVLCOPT:http-referrer=http://tv.univision.com/player/channel/univision-chicago
+https://unidfp-nlds154.global.ssl.fastly.net/nlds/univisionnow/univision_chi2/as/live/univision_chi2_hd_pc.m3u8?t1=null
+
+#EXTINF:-1 tvg-id="UnivisionLatinAmerica.mx" tvg-name="Univision Latin America" group-title="General" tvg-language="spa" tvg-quality="1080p",Univision Latin America
+http://138.121.15.230:9002/UNIVISION/index.m3u8
+
 #EXTINF:-1 tvg-id="Ural24.ru" tvg-name="Ural 24" group-title="General" tvg-language="rus" tvg-quality="1080p",Ural 24
 https://live-gtrk.smotrim.ru/vgtrk/chelyabinsk/ural24-hd/index.m3u8
 
@@ -11716,6 +11819,10 @@ https://em4qj6nedyvg-hls-live.wmncdn.net/liveunit/89b1e919eed04e59383cf820d644c2
 
 #EXTINF:-1 tvg-id="UVATV.do" tvg-name="UVA TV" group-title="General" tvg-language="spa" tvg-quality="720p",UVA TV
 https://www.uvatvhd.com/hls.php?file=live.m3u8
+
+#EXTINF:-1 tvg-id="UvagutTV.ca" tvg-name="Uvagut TV" group-title="General" tvg-language="eng;iku" tvg-quality="1080p",Uvagut TV
+#EXTVLCOPT:http-referrer=https://www.uvagut.tv/
+https://hls.uvagut.tv/hls/uvagut/playlist.m3u8
 
 #EXTINF:-1 tvg-id="VPlusTVI.pt" tvg-name="V+ TVI" group-title="General" tvg-language="por" tvg-quality="720p",V+ TVI
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/vmaistvi.m3u8

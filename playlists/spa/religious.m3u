@@ -86,9 +86,6 @@ https://s.emisoras.tv:8081/canal30tvbethel/index.m3u8
 #EXTINF:-1 tvg-id="Canal6VientoRecio.ar" tvg-name="Canal 6 Viento Recio" group-title="Religious" tvg-language="spa" tvg-quality="576i",Canal 6 Viento Recio
 https://stmvideo6.livecastv.com/vientorecio/vientorecio/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Canal63TVCatolicoCorinto.sv" tvg-name="Canal 63 TV Catolico Corinto" group-title="Religious" tvg-language="spa" tvg-quality="720p",Canal 63 TV Catolico Corinto
-http://167.249.23.102:8000/play/TvCatolico_CO/index.m3u8
-
 #EXTINF:-1 tvg-id="Canal65.sv" tvg-name="Canal 65" group-title="Religious" tvg-language="spa" tvg-quality="1080p",Canal 65
 https://panel.streamingtv-mediacp.online:1936/tv65/tv65/playlist.m3u8
 
@@ -183,9 +180,6 @@ https://stream.oursnetworktv.com/latin/CristoTV/playlist.m3u8
 #EXTINF:-1 tvg-id="CristoVisionCanal31.cr" tvg-name="Cristo Vision Canal 31" group-title="Religious" tvg-language="spa" tvg-quality="480i",Cristo Vision Canal 31
 https://3a310f6ec721e6b362fcd22772b57f36a2fe6bb2.tabeelcr.com:8080/cristovision31/iptv.m3u8
 
-#EXTINF:-1 tvg-id="Cristovision.co" tvg-name="Cristovision" group-title="Religious" tvg-language="spa" tvg-quality="576i",Cristovision
-http://200.122.223.13:55000/play/cristovision-ses-6/index.m3u8
-
 #EXTINF:-1 tvg-id="Cristovision.co" tvg-name="Cristovision" group-title="Religious" tvg-language="spa" tvg-quality="720p",Cristovision
 https://5fc584f3f19c9.streamlock.net/cristovision/videocristovision/playlist.m3u8
 
@@ -194,9 +188,6 @@ http://15.204.246.24:8080/CVCHD/index.m3u8
 
 #EXTINF:-1 tvg-id="CVC.bo" tvg-name="CVC" group-title="Religious" tvg-language="spa" tvg-quality="1080p",CVC
 http://190.181.61.93:8000/play/a00p/index.m3u8
-
-#EXTINF:-1 tvg-id="DaystarTVEspanol.us" tvg-name="Daystar TV Espanol" group-title="Religious" tvg-language="spa" tvg-quality="1080p",Daystar TV Espanol
-http://167.249.23.102:8000/play/a0ev/index.m3u8
 
 #EXTINF:-1 tvg-id="DaystarTVEspanol.us" tvg-name="Daystar TV Espanol" group-title="Religious" tvg-language="spa" tvg-quality="720p",Daystar TV Espanol
 https://live-mcl.cdn01.net/smarttv/64wj6m6d8/playlist.m3u8
@@ -430,9 +421,6 @@ https://livetv.305streamhd.com:3667/live/majestadtvlive.m3u8
 #EXTINF:-1 tvg-id="ManaIglesiaOnline.pt" tvg-name="Mana Iglesia Online" group-title="Religious" tvg-language="spa" tvg-quality="1080p",Mana Iglesia Online
 https://w2.manasat.com/iglesia-online/smil:iglesia-online.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="MariaVision.mx" tvg-name="Maria Vision" group-title="Religious" tvg-language="spa" tvg-quality="1080p",Maria Vision
-http://200.122.223.13:55000/play/a022/index.m3u8
-
 #EXTINF:-1 tvg-id="MariaVision.mx" tvg-name="Maria Vision" group-title="Religious" tvg-language="spa" tvg-quality="360p",Maria Vision
 https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:Mariavision/master.m3u8
 
@@ -600,9 +588,6 @@ https://edge.xn--tbnespaa-j3a.es/LiveApp/streams/tbnlive.m3u8
 
 #EXTINF:-1 tvg-id="TDVTV.hn" tvg-name="TDV TV" group-title="Religious" tvg-language="spa" tvg-quality="240p",TDV TV
 https://stream.oursnetworktv.com/latin/TierraDeValientes/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TeleVid.co" tvg-name="Tele Vid" group-title="Religious" tvg-language="spa" tvg-quality="1080p",Tele Vid
-http://200.122.223.13:55000/play/a01n/index.m3u8
 
 #EXTINF:-1 tvg-id="TeleVid.co" tvg-name="Tele Vid" group-title="Religious" tvg-language="spa" tvg-quality="1080p",Tele Vid
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160

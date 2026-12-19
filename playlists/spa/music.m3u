@@ -17,9 +17,6 @@ https://video.wilohosting.com:19360/alcancefmtv/alcancefmtv.m3u8
 #EXTINF:-1 tvg-id="AlegriaTV.bo" tvg-name="Alegria TV" group-title="Music" tvg-language="spa" tvg-quality="720p",Alegria TV
 https://lbgo.bozztv.com/ssh101/ssh101/confirmatv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="AllegroHD.ar" tvg-name="Allegro HD" group-title="Music" tvg-language="spa" tvg-quality="1080p",Allegro HD
-http://158.172.155.130:8000/play/a0dn/index.m3u8
-
 #EXTINF:-1 tvg-id="AlternaTV.ar" tvg-name="AlternaTV" group-title="Culture;Documentary;Entertainment;General;Movies;Music" tvg-language="spa" tvg-quality="720p",AlternaTV
 https://tv.alterna.ar/web/live.m3u8
 
@@ -321,6 +318,9 @@ https://live-evg5.tv360.bitel.com.pe/bitel/mieltvSRT/playlist.m3u8
 #EXTINF:-1 tvg-id="Millenium109FM.pe" tvg-name="Millenium 109 FM" group-title="Music" tvg-language="spa" tvg-quality="480i",Millenium 109 FM
 https://videoserver.tmcreativos.com:19360/nqvnhujhrx/nqvnhujhrx.m3u8
 
+#EXTINF:-1 tvg-id="MontonesTV.do" tvg-name="Montones TV" group-title="Music" tvg-language="spa" tvg-quality="720p",Montones TV
+https://183.giatvcdn.com/ssh101/ssh101/montonestvrd/chunks.m3u8
+
 #EXTINF:-1 tvg-id="MTVBiggestPop.us" tvg-name="MTV Biggest Pop" group-title="Music" tvg-language="spa" tvg-quality="1080p",MTV Biggest Pop
 https://jmp2.uk/plu-6047fabfce6e8e00070bcc9f.m3u8
 
@@ -382,9 +382,6 @@ https://streamlov.alsolnet.com/planet1009fm/live/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://www.pratteltv.lat
 https://183.bozztv.com/ssh101/ssh101/pratteltvperu/playlist.m3u8
 
-#EXTINF:-1 tvg-id="QuieroMusicaenmiIdioma.ar" tvg-name="Quiero Musica en mi Idioma" group-title="Music" tvg-language="spa" tvg-quality="1080p",Quiero Musica en mi Idioma
-http://158.172.155.130:8000/play/a00a/index.m3u8
-
 #EXTINF:-1 tvg-id="RadioAlegria985FM.ec" tvg-name="Radio Alegria 98.5 FM" group-title="Music" tvg-language="spa" tvg-quality="480i",Radio Alegria 98.5 FM
 https://video.compuwebecuador.com:3844/stream/play.m3u8
 
@@ -426,9 +423,6 @@ https://video2.makrodigital.com/fmmundo/fmmundo/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RadioIdeal.hn" tvg-name="Radio Ideal" group-title="Music" tvg-language="spa" tvg-quality="720p",Radio Ideal
 https://www.idealfm104-7.com/hls/0/stream.m3u8
-
-#EXTINF:-1 tvg-id="RadioLaKalle969FMBogota.co" tvg-name="Radio La Kalle 96.9 FM Bogota" group-title="Music" tvg-language="spa" tvg-quality="1080p",Radio La Kalle 96.9 FM Bogota
-http://200.122.223.13:55000/play/la-kalle-tdt/index.m3u8
 
 #EXTINF:-1 tvg-id="RadioLaKalle969FMBogota.co" tvg-name="Radio La Kalle 96.9 FM Bogota" group-title="Music" tvg-language="spa" tvg-quality="720p",Radio La Kalle 96.9 FM Bogota
 https://mdstrm.com/live-stream-playlist/58d191f07290fbb058025843.m3u8
@@ -521,9 +515,6 @@ http://186.148.196.100:8000/play/a02h
 http://190.124.20.69/RumbaTV/index.m3u8
 
 #EXTINF:-1 tvg-id="RumbaTV.co" tvg-name="Rumba TV" group-title="Music" tvg-language="spa" tvg-quality="1080p",Rumba TV
-http://190.61.47.54:8000/play/a01l/index.m3u8
-
-#EXTINF:-1 tvg-id="RumbaTV.co" tvg-name="Rumba TV" group-title="Music" tvg-language="spa" tvg-quality="1080p",Rumba TV
 http://38.134.250.110:8000/play/a01p/index.m3u8
 
 #EXTINF:-1 tvg-id="RumbaTV.co" tvg-name="Rumba TV" group-title="Music" tvg-language="spa" tvg-quality="1080p",Rumba TV
@@ -599,9 +590,6 @@ https://pantera1-100gb-cl-movistar.dps.live/teleangolradio/teleangolradio.smil/p
 
 #EXTINF:-1 tvg-id="TeleHit.mx" tvg-name="TeleHit" group-title="Music" tvg-language="eng;spa" tvg-quality="1080p",TeleHit
 http://186.148.196.100:8000/play/a01s
-
-#EXTINF:-1 tvg-id="TeleHit.mx" tvg-name="TeleHit" group-title="Music" tvg-language="eng;spa" tvg-quality="1080p",TeleHit
-http://190.61.47.54:8000/play/a029/index.m3u8
 
 #EXTINF:-1 tvg-id="TeleHit.mx" tvg-name="TeleHit" group-title="Music" tvg-language="eng;spa" tvg-quality="576p",TeleHit
 http://200.115.120.1:8000/play/ca048/index.m3u8

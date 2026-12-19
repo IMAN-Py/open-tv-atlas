@@ -30,9 +30,6 @@ http://45.162.230.234:1935/agrobrasiltv/agrobrasiltv/playlist.m3u8
 https://server.flixtv.com.br/agrobrasiltv/agrobrasiltv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AgroCanal.br" tvg-name="AgroCanal" group-title="Education;Outdoor" tvg-language="por" tvg-quality="720p",AgroCanal
-http://170.83.49.66:8083/AGROCANALHD/index.m3u8
-
-#EXTINF:-1 tvg-id="AgroCanal.br" tvg-name="AgroCanal" group-title="Education;Outdoor" tvg-language="por" tvg-quality="720p",AgroCanal
 http://186.219.52.187/agro_canal/index.m3u8
 
 #EXTINF:-1 tvg-id="AgroCanal.br" tvg-name="AgroCanal" group-title="Education;Outdoor" tvg-language="por" tvg-quality="480i",AgroCanal
@@ -66,9 +63,6 @@ http://102.129.186.182:81/cacciapesca/index.m3u8
 https://607d2a1a47b1f.streamlock.net/crur/smil:canaldocriador.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CanalRural.br" tvg-name="Canal Rural" group-title="Outdoor" tvg-language="por" tvg-quality="720p",Canal Rural
-http://170.83.49.66:8083/CANALRURALHD/index.m3u8
-
-#EXTINF:-1 tvg-id="CanalRural.br" tvg-name="Canal Rural" group-title="Outdoor" tvg-language="por" tvg-quality="720p",Canal Rural
 http://186.219.52.187/canal_rural/index.m3u8
 
 #EXTINF:-1 tvg-id="CCTV17.cn" tvg-name="CCTV-17" group-title="Education;Outdoor" tvg-language="zho" tvg-quality="1080p",CCTV-17
@@ -89,9 +83,6 @@ https://lbgo.bozztv.com/ssh101/ssh101/verycoolfgr/playlist.m3u8
 #EXTINF:-1 tvg-id="CNMNoticias.ar" tvg-name="CNM Noticias" group-title="News;Outdoor;Weather" tvg-language="spa" tvg-quality="720p",CNM Noticias
 #EXTVLCOPT:http-referrer=https://www.centraldenoticiasmadariaga.com
 https://vivo.solumedia.com:19360/moreno953/moreno953.m3u8
-
-#EXTINF:-1 tvg-id="CottageLife.ca" tvg-name="Cottage Life" group-title="Lifestyle;Outdoor" tvg-language="eng" tvg-quality="720p",Cottage Life
-http://185.246.209.113/CottageLife/index.m3u8
 
 #EXTINF:-1 tvg-id="DDKisan.in" tvg-name="DD Kisan" group-title="Education;Outdoor" tvg-language="hin" tvg-quality="576p",DD Kisan
 https://cdn.pishow.tv/ott/live/223/master.m3u8
@@ -150,30 +141,6 @@ https://amg00861-terncloud-amg00861c6-cineverse-us-964.playouts.now.amagi.tv/pla
 
 #EXTINF:-1 tvg-id="ItalianFishingTV.it" tvg-name="Italian Fishing TV" group-title="Outdoor" tvg-language="ita" tvg-quality="1080p",Italian Fishing TV
 https://fms.premio.link/fishingtv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" group-title="Outdoor" tvg-language="ces" tvg-quality="576i",Love Nature
-http://88.212.15.50/live/test_love_nature_uhd_atktv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" group-title="Outdoor" tvg-language="ces" tvg-quality="576i",Love Nature
-http://88.212.15.50/live/test_lovenature/playlist.m3u8
-
-#EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" group-title="Outdoor" tvg-language="bul;ces;eng;hun;rus;spa;tur;zho" tvg-quality="1080p",Love Nature
-https://amg01515-amg01515c26-xumo-us-4765.playouts.now.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" group-title="Outdoor" tvg-language="bul;ces;eng;hun;rus;spa;tur;zho" tvg-quality="720p",Love Nature
-https://bamus-klowdtv.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" group-title="Outdoor" tvg-language="bul;ces;eng;hun;rus;spa;tur;zho" tvg-quality="720p",Love Nature
-https://jmp2.uk/plu-66df8a29b25d2b0008fc5fe0.m3u8
-
-#EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" group-title="Outdoor" tvg-language="bul;ces;eng;hun;rus;spa;tur;zho" tvg-quality="1080p",Love Nature
-https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
-
-#EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" group-title="Outdoor" tvg-language="eng;ron" tvg-quality="2160p",Love Nature
-https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
-
-#EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" group-title="Outdoor" tvg-language="bul;ces;eng;hun;rus;spa;tur;zho" tvg-quality="1080p",Love Nature
-https://vizioaaaa-blueantmedia-usa-vizio-pghll.amagi.tv/playlist/vizioAAAA-blueantmedia-usa-vizio/playlist.m3u8
 
 #EXTINF:-1 tvg-id="MonsterJam.us" tvg-name="Monster Jam" group-title="Outdoor;Sports" tvg-language="eng" tvg-quality="720p",Monster Jam
 https://4b9627c7.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X01vbnN0ZXJKYW1fSExT/playlist.m3u8
@@ -362,9 +329,6 @@ https://stream.swamiji.tv/YogaIPTV/smil:YogaStream.smil/playlist.m3u8
 http://170.83.16.50/TERRA_VIVA/index.m3u8
 
 #EXTINF:-1 tvg-id="TerraViva.br" tvg-name="Terra Viva" group-title="Outdoor" tvg-language="por" tvg-quality="720p",Terra Viva
-http://170.83.49.66:8083/TERRAVIVAHD/index.m3u8
-
-#EXTINF:-1 tvg-id="TerraViva.br" tvg-name="Terra Viva" group-title="Outdoor" tvg-language="por" tvg-quality="720p",Terra Viva
 http://45.177.114.115/TERRAVIVA/index.m3u8
 
 #EXTINF:-1 tvg-id="TerraViva.br" tvg-name="Terra Viva" group-title="Outdoor" tvg-language="por" tvg-quality="720p",Terra Viva
@@ -386,9 +350,6 @@ http://181.78.211.244:8005/play/a06z/index.m3u8
 #EXTINF:-1 tvg-id="TVAgro.co" tvg-name="TVAgro" group-title="Outdoor" tvg-language="spa" tvg-quality="1080p",TVAgro
 http://186.33.57.100:8000/play/a1t8/index.m3u8
 
-#EXTINF:-1 tvg-id="TVAgro.co" tvg-name="TVAgro" group-title="Outdoor" tvg-language="spa" tvg-quality="1080p",TVAgro
-http://190.61.47.54:8000/play/a01k/index.m3u8
-
 #EXTINF:-1 tvg-id="UMCTV.co" tvg-name="UMC TV" group-title="Outdoor" tvg-language="spa" tvg-quality="720p",UMC TV
 https://streaming5.globalhostla.com/rtplive/unamirad/playlist.m3u8
 
@@ -406,6 +367,9 @@ https://djb4ma5fajjay.cloudfront.net/Waypoint_TV.m3u8
 
 #EXTINF:-1 tvg-id="WaypointTV.us" tvg-name="Waypoint TV" group-title="Outdoor" tvg-language="eng" tvg-quality="1080p",Waypoint TV
 https://waypoint-waypointtv-firetv.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="WildTV.ca" tvg-name="Wild TV" group-title="Outdoor" tvg-language="eng" tvg-quality="1080p",Wild TV
+https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8
 
 #EXTINF:-1 tvg-id="WildEarth.za" tvg-name="WildEarth" group-title="Documentary;Education;Outdoor;Relax" tvg-language="eng" tvg-quality="1080p",WildEarth
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01290-wildearth-oando/playlist.m3u8

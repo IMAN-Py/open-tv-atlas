@@ -283,7 +283,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="CStar.fr" tvg-name="C Star" group-title="Entertainment" tvg-language="fra" tvg-quality="477p",C Star
 https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/canalplus/cstar-dm.m3u8
 
-#EXTINF:-1 tvg-id="Caillou.fr" tvg-name="Caillou" group-title="Uncategorized" tvg-language="fra" tvg-quality="576i",Caillou
+#EXTINF:-1 tvg-id="Caillou.fr" tvg-name="Caillou" group-title="Kids" tvg-language="fra" tvg-quality="576i",Caillou
 https://do7nccdsswstc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1aso0bc668saa/a5233c83-f772-4a81-959a-45ec7877ef61/5.m3u8
 
 #EXTINF:-1 tvg-id="CAM10TV.cm" tvg-name="CAM 10 TV" group-title="General" tvg-language="fra" tvg-quality="720p",CAM 10 TV
@@ -431,9 +431,6 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnew
 #EXTINF:-1 tvg-id="CNMTV.sn" tvg-name="CNM TV" group-title="General" tvg-language="fra" tvg-quality="720p",CNM TV
 https://stream.sen-gt.com/cnmtv/myStream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ComediePlus.fr" tvg-name="Comedie+" group-title="Comedy" tvg-language="eng;fra" tvg-quality="1080p",Comedie+
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1928514641c723cfdf588b
-
 #EXTINF:-1 tvg-id="ComedyCentral.fr" tvg-name="Comedy Central" group-title="Comedy" tvg-language="fra" tvg-quality="720p",Comedy Central
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central/live.livx/playlist.m3u8
 
@@ -488,9 +485,6 @@ http://51.254.199.122:8080/DigitalCongoTV/index.m3u8
 
 #EXTINF:-1 tvg-id="DisneyChannel.be" tvg-name="Disney Channel" group-title="Kids" tvg-language="fra;nld" tvg-quality="576i",Disney Channel
 http://93.92.17.139:9981/stream/channelid/2102298310?profile=pass
-
-#EXTINF:-1 tvg-id="DisneyChannel.fr" tvg-name="Disney Channel" group-title="Kids" tvg-language="eng;fra" tvg-quality="576i",Disney Channel
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F11741266772bc970bcdea5
 
 #EXTINF:-1 tvg-id="DisneyJr.fr" tvg-name="Disney Jr." group-title="Kids" tvg-language="fra" tvg-quality="1080p",Disney Jr.
 http://151.80.18.177:86/Disney_Junior_HD/index.m3u8
@@ -746,43 +740,43 @@ https://i24newsfrench-cdn.encoders.immergo.tv/master.m3u8
 #EXTINF:-1 tvg-id="IBMSoulTV.gn" tvg-name="IBM Soul TV" group-title="Movies" tvg-language="fra" tvg-quality="1080p",IBM Soul TV
 https://playtv4k.live/live/ibmsoultv/index.m3u8
 
-#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="Uncategorized" tvg-language="fra" tvg-quality="1080p",Ici Radio-Canada Tele
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="General" tvg-language="fra" tvg-quality="1080p",Ici Radio-Canada Tele
 https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master.m3u8
 
-#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="Uncategorized" tvg-language="fra" tvg-quality="480i",Ici Radio-Canada Tele
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="General" tvg-language="fra" tvg-quality="480i",Ici Radio-Canada Tele
 https://rcavlive.akamaized.net/hls/live/664045/cancbvt/master.m3u8
 
-#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="Uncategorized" tvg-language="fra" tvg-quality="480i",Ici Radio-Canada Tele
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="General" tvg-language="fra" tvg-quality="480i",Ici Radio-Canada Tele
 https://rcavlive.akamaized.net/hls/live/664046/cancboft/master.m3u8
 
-#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="Uncategorized" tvg-language="fra" tvg-quality="480i",Ici Radio-Canada Tele
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="General" tvg-language="fra" tvg-quality="480i",Ici Radio-Canada Tele
 https://rcavlive.akamaized.net/hls/live/704014/cancbaft/master.m3u8
 
-#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="Uncategorized" tvg-language="fra" tvg-quality="480i",Ici Radio-Canada Tele
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="General" tvg-language="fra" tvg-quality="480i",Ici Radio-Canada Tele
 https://rcavlive.akamaized.net/hls/live/704016/cancksh/master.m3u8
 
-#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="Uncategorized" tvg-language="fra" tvg-quality="480i",Ici Radio-Canada Tele
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="General" tvg-language="fra" tvg-quality="480i",Ici Radio-Canada Tele
 https://rcavlive.akamaized.net/hls/live/704017/cancbuft/master.m3u8
 
-#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="Uncategorized" tvg-language="fra" tvg-quality="480i",Ici Radio-Canada Tele
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="General" tvg-language="fra" tvg-quality="480i",Ici Radio-Canada Tele
 https://rcavlive.akamaized.net/hls/live/704018/cancbwft/master.m3u8
 
-#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="Uncategorized" tvg-language="fra" tvg-quality="480i",Ici Radio-Canada Tele
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="General" tvg-language="fra" tvg-quality="480i",Ici Radio-Canada Tele
 https://rcavlive.akamaized.net/hls/live/704019/cancbkft/master.m3u8
 
-#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="Uncategorized" tvg-language="fra" tvg-quality="480i",Ici Radio-Canada Tele
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="General" tvg-language="fra" tvg-quality="480i",Ici Radio-Canada Tele
 https://rcavlive.akamaized.net/hls/live/704020/cancbxft/master.m3u8
 
-#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="Uncategorized" tvg-language="fra" tvg-quality="480i",Ici Radio-Canada Tele
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="General" tvg-language="fra" tvg-quality="480i",Ici Radio-Canada Tele
 https://rcavlive.akamaized.net/hls/live/704021/cancktm/master.m3u8
 
-#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="Uncategorized" tvg-language="fra" tvg-quality="480i",Ici Radio-Canada Tele
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="General" tvg-language="fra" tvg-quality="480i",Ici Radio-Canada Tele
 https://rcavlive.akamaized.net/hls/live/704022/cancblft/master.m3u8
 
-#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="Uncategorized" tvg-language="fra" tvg-quality="480i",Ici Radio-Canada Tele
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="General" tvg-language="fra" tvg-quality="480i",Ici Radio-Canada Tele
 https://rcavlive.akamaized.net/hls/live/704023/cancktv/master.m3u8
 
-#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="Uncategorized" tvg-language="fra" tvg-quality="480i",Ici Radio-Canada Tele
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="General" tvg-language="fra" tvg-quality="480i",Ici Radio-Canada Tele
 https://rcavlive.akamaized.net/hls/live/704024/cancjbr/master.m3u8
 
 #EXTINF:-1 tvg-id="IciRDI.ca" tvg-name="Ici RDI" group-title="News" tvg-language="fra" tvg-quality="720p",Ici RDI
@@ -1154,7 +1148,7 @@ https://live20.bozztv.com/giatv/giatv-pmtv/pmtv/playlist.m3u8
 #EXTINF:-1 tvg-id="ParisPremiere.fr" tvg-name="Paris Premiere" group-title="General" tvg-language="fra" tvg-quality="720p",Paris Premiere
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/paris_premiere/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-id="PlanetePlusCanada.ca" tvg-name="Planete+ Canada" group-title="Uncategorized" tvg-language="fra" tvg-quality="480i",Planete+ Canada
+#EXTINF:-1 tvg-id="PlanetePlusCanada.ca" tvg-name="Planete+ Canada" group-title="Documentary" tvg-language="fra" tvg-quality="480i",Planete+ Canada
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=902110
 
 #EXTINF:-1 tvg-id="PlayTV.cm" tvg-name="Play TV" group-title="Music" tvg-language="fra" tvg-quality="720p",Play TV
@@ -1280,6 +1274,9 @@ https://vdo.ssl-stream.com:3412/stream/play.m3u8
 #EXTINF:-1 tvg-id="RefletTV.ci" tvg-name="Reflet TV" group-title="General" tvg-language="fra" tvg-quality="1080p",Reflet TV
 https://edge-a3.evrideo.tv/8f37c9f0-fe22-44f4-b64a-76ad11730daf_1000026630_HLS/manifest.m3u8
 
+#EXTINF:-1 tvg-id="RFMTV.fr" tvg-name="RFM TV" group-title="Uncategorized" tvg-language="fra" tvg-quality="504p",RFM TV
+http://edge01.cdn.omxx.net/live/fr/fr/unit/rfm_tv/index.m3u8
+
 #EXTINF:-1 tvg-id="RhoneTV.ch" tvg-name="Rhone TV" group-title="General" tvg-language="fra" tvg-quality="1080p",Rhone TV
 https://edge14.vedge.infomaniak.com/livecast/ik:rhonetv/manifest.m3u8
 
@@ -1373,7 +1370,7 @@ https://live20.bozztv.com/dvrfl06/astv/astv-saraouna/index.m3u8
 #EXTINF:-1 tvg-id="SavaneTV.bf" tvg-name="Savane TV" group-title="General" tvg-language="fra;mos" tvg-quality="576i",Savane TV
 https://savane24.tv:5443/LiveApp/streams/Y4fyif69Q0ll6MeH2190896734859843.m3u8
 
-#EXTINF:-1 tvg-id="Savoirmedia.ca" tvg-name="Savoir media" group-title="Uncategorized" tvg-language="fra" tvg-quality="360p",Savoir media
+#EXTINF:-1 tvg-id="Savoirmedia.ca" tvg-name="Savoir media" group-title="Education" tvg-language="fra" tvg-quality="360p",Savoir media
 https://hls.savoir.media/live/stream.m3u8
 
 #EXTINF:-1 tvg-id="ScienceVieTV.fr" tvg-name="Science & Vie TV" group-title="Science" tvg-language="fra;tur" tvg-quality="720p",Science & Vie TV
@@ -1550,7 +1547,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tfx/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="TiVi5Monde.fr" tvg-name="TiVi5 Monde" group-title="Uncategorized" tvg-language="fra" tvg-quality="576i",TiVi5 Monde
 https://ott.tv5monde.com/Content/HLS/Live/channel(tivi5)/variant.m3u8
 
-#EXTINF:-1 tvg-id="TM1TV.ml" tvg-name="TM1 TV" group-title="General" tvg-language="fra" tvg-quality="360p",TM1 TV
+#EXTINF:-1 tvg-id="TM1TV.ml" tvg-name="TM1 TV" group-title="General" tvg-language="bam;fra" tvg-quality="360p",TM1 TV
 http://69.64.57.208/tm1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TMA.gp" tvg-name="TMA" group-title="Music" tvg-language="fra" tvg-quality="1080p",TMA
@@ -1767,14 +1764,14 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/canal_algerie/live.livx/playlis
 #EXTINF:-1 tvg-id="TV3V.fr" tvg-name="TV3V" group-title="General" tvg-language="fra" tvg-quality="720p",TV3V
 https://tv3v.live-kd.com/live/tv3v/livestream/index.m3u8
 
-#EXTINF:-1 tvg-id="TV5QuebecCanada.ca" tvg-name="TV5 Quebec Canada" group-title="Uncategorized" tvg-language="fra" tvg-quality="480i",TV5 Quebec Canada
+#EXTINF:-1 tvg-id="TV5QuebecCanada.ca" tvg-name="TV5 Quebec Canada" group-title="Culture;General" tvg-language="fra" tvg-quality="480i",TV5 Quebec Canada
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://192.99.186.30/stream/192/index.m3u8
 
-#EXTINF:-1 tvg-id="TV5QuebecCanada.ca" tvg-name="TV5 Quebec Canada" group-title="Uncategorized" tvg-language="fra" tvg-quality="1080p",TV5 Quebec Canada
+#EXTINF:-1 tvg-id="TV5QuebecCanada.ca" tvg-name="TV5 Quebec Canada" group-title="Culture;General" tvg-language="fra" tvg-quality="1080p",TV5 Quebec Canada
 http://23.133.220.149/TV5/index.m3u8
 
-#EXTINF:-1 tvg-id="TV5Unis.ca" tvg-name="TV5 Unis" group-title="Uncategorized" tvg-language="fra" tvg-quality="1080p",TV5 Unis
+#EXTINF:-1 tvg-id="TV5Unis.ca" tvg-name="TV5 Unis" group-title="General" tvg-language="fra" tvg-quality="1080p",TV5 Unis
 http://23.133.220.149/Unis_TV/index.m3u8
 
 #EXTINF:-1 tvg-id="TV5MondeAfrica.fr" tvg-name="TV5Monde Africa" group-title="Uncategorized" tvg-language="fra" tvg-quality="720p",TV5Monde Africa
@@ -1878,7 +1875,7 @@ https://tv7.live-kd.com/live/tv7/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="TV78.fr" tvg-name="TV78" group-title="Uncategorized" tvg-language="fra" tvg-quality="720p",TV78
 https://streamtv.cdn.dvmr.fr/TV78/ngrp:tv78.stream_all/master.m3u8
 
-#EXTINF:-1 tvg-id="TVA.ca" tvg-name="TVA" group-title="Uncategorized" tvg-language="fra" tvg-quality="480i",TVA
+#EXTINF:-1 tvg-id="TVA.ca" tvg-name="TVA" group-title="General" tvg-language="fra" tvg-quality="480i",TVA
 https://tvalive-dai01.akamaized.net/Content/HLS/Live/channel(575b93c5-be31-ee34-6285-14620fd14048)/index.m3u8
 
 #EXTINF:-1 tvg-id="TVCBenin.bj" tvg-name="TVC Benin" group-title="General" tvg-language="fra" tvg-quality="720p",TVC Benin

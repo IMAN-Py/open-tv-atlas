@@ -4,7 +4,7 @@
 
 Find free Panjabi live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**72 channels · 176 stream entries**
+**73 channels · 178 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/pan/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 176 | `https://iman-py.github.io/open-tv-atlas/playlists/pan/all.m3u` |
-| HD | 96 | `https://iman-py.github.io/open-tv-atlas/playlists/pan/hd.m3u` |
+| All channels | 178 | `https://iman-py.github.io/open-tv-atlas/playlists/pan/all.m3u` |
+| HD | 98 | `https://iman-py.github.io/open-tv-atlas/playlists/pan/hd.m3u` |
 | SD / unknown | 80 | `https://iman-py.github.io/open-tv-atlas/playlists/pan/sd.m3u` |
 
 <a id="categories"></a>
@@ -31,7 +31,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Entertainment | 11 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/pan/entertainment.m3u` |
 | Comedy | 1 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/pan/comedy.m3u` |
 | Culture | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/pan/culture.m3u` |
-| General | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/pan/general.m3u` |
+| General | 6 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/pan/general.m3u` |
 | Religious | 14 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/pan/religious.m3u` |
 
 ## Included channels
@@ -86,6 +86,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Pankh | Pankh.in | 360p | 1 |
 | Pitaara | Pitaara.in | 1080p, 576p, 720p | 7 |
 | Pitaara Comedy | PitaaraComedy.in | 1080p | 4 |
+| Prime Asia TV | PrimeAsiaTV.ca | 1080p | 2 |
 | Prime Canada TV | PrimeCanadaTV.ca | 720p | 1 |
 | PTC Chakde | PTCChakde.in | 576p, 720p | 3 |
 | PTC Music | PTCMusic.in | 576p, 720p | 4 |

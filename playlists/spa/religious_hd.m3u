@@ -68,9 +68,6 @@ https://live.canal27.tv:3633/live/canal27live.m3u8
 #EXTINF:-1 tvg-id="Canal30TVBethel.gt" tvg-name="Canal 30 TV Bethel" group-title="Religious" tvg-language="spa" tvg-quality="720p",Canal 30 TV Bethel
 https://s.emisoras.tv:8081/canal30tvbethel/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal63TVCatolicoCorinto.sv" tvg-name="Canal 63 TV Catolico Corinto" group-title="Religious" tvg-language="spa" tvg-quality="720p",Canal 63 TV Catolico Corinto
-http://167.249.23.102:8000/play/TvCatolico_CO/index.m3u8
-
 #EXTINF:-1 tvg-id="Canal65.sv" tvg-name="Canal 65" group-title="Religious" tvg-language="spa" tvg-quality="1080p",Canal 65
 https://panel.streamingtv-mediacp.online:1936/tv65/tv65/playlist.m3u8
 
@@ -137,9 +134,6 @@ http://15.204.246.24:8080/CVCHD/index.m3u8
 
 #EXTINF:-1 tvg-id="CVC.bo" tvg-name="CVC" group-title="Religious" tvg-language="spa" tvg-quality="1080p",CVC
 http://190.181.61.93:8000/play/a00p/index.m3u8
-
-#EXTINF:-1 tvg-id="DaystarTVEspanol.us" tvg-name="Daystar TV Espanol" group-title="Religious" tvg-language="spa" tvg-quality="1080p",Daystar TV Espanol
-http://167.249.23.102:8000/play/a0ev/index.m3u8
 
 #EXTINF:-1 tvg-id="DaystarTVEspanol.us" tvg-name="Daystar TV Espanol" group-title="Religious" tvg-language="spa" tvg-quality="720p",Daystar TV Espanol
 https://live-mcl.cdn01.net/smarttv/64wj6m6d8/playlist.m3u8
@@ -313,9 +307,6 @@ https://streamtv.wnetwork.app/luzdivinatv.m3u8
 #EXTINF:-1 tvg-id="ManaIglesiaOnline.pt" tvg-name="Mana Iglesia Online" group-title="Religious" tvg-language="spa" tvg-quality="1080p",Mana Iglesia Online
 https://w2.manasat.com/iglesia-online/smil:iglesia-online.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="MariaVision.mx" tvg-name="Maria Vision" group-title="Religious" tvg-language="spa" tvg-quality="1080p",Maria Vision
-http://200.122.223.13:55000/play/a022/index.m3u8
-
 #EXTINF:-1 tvg-id="MariaPlusVisionMedjugorje.ba" tvg-name="Maria+Vision Medjugorje" group-title="Religious" tvg-language="spa" tvg-quality="720p",Maria+Vision Medjugorje
 https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:Italiasette/playlist.m3u8
 
@@ -441,9 +432,6 @@ https://rpn.bozztv.com/ssstv/ssstv2-cdn/smil:ssstv2web.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SuyapaTV.hn" tvg-name="Suyapa TV" group-title="Religious" tvg-language="spa" tvg-quality="1080p",Suyapa TV
 https://streamingcws30.com/suyapa2/videosuyapa2/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TeleVid.co" tvg-name="Tele Vid" group-title="Religious" tvg-language="spa" tvg-quality="1080p",Tele Vid
-http://200.122.223.13:55000/play/a01n/index.m3u8
 
 #EXTINF:-1 tvg-id="TeleVid.co" tvg-name="Tele Vid" group-title="Religious" tvg-language="spa" tvg-quality="1080p",Tele Vid
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160

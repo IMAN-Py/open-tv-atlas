@@ -4,7 +4,7 @@
 
 Find free French live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**476 channels · 633 stream entries**
+**475 channels · 632 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 633 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u` |
-| HD | 430 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/hd.m3u` |
+| All channels | 632 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u` |
+| HD | 429 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/hd.m3u` |
 | SD / unknown | 203 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sd.m3u` |
 
 <a id="categories"></a>
@@ -30,18 +30,18 @@ Each list combines this language with a source category. Counts are stream entri
 | News | 56 | 87 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/news.m3u` |
 | Music | 45 | 67 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/music.m3u` |
 | Kids | 24 | 29 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/kids.m3u` |
-| Documentary | 11 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/documentary.m3u` |
+| Documentary | 12 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/documentary.m3u` |
 | Series | 24 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/series.m3u` |
 | Entertainment | 39 | 49 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/entertainment.m3u` |
 | Animation | 9 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/animation.m3u` |
 | Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/auto.m3u` |
 | Business | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/business.m3u` |
-| Comedy | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/comedy.m3u` |
+| Comedy | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/comedy.m3u` |
 | Cooking | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/cooking.m3u` |
-| Culture | 15 | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/culture.m3u` |
-| Education | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/education.m3u` |
+| Culture | 16 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/culture.m3u` |
+| Education | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/education.m3u` |
 | Family | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/family.m3u` |
-| General | 108 | 133 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/general.m3u` |
+| General | 112 | 150 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/general.m3u` |
 | Interactive | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/interactive.m3u` |
 | Legislative | 4 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/legislative.m3u` |
 | Lifestyle | 12 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/lifestyle.m3u` |
@@ -169,7 +169,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | CNews | CNews.fr | 1080p, 720p | 3 |
 | CNEWS PRIME | CNEWSPRIME.fr | 1080p | 1 |
 | CNM TV | CNMTV.sn | 720p | 1 |
-| Comedie+ | ComediePlus.fr | 1080p | 1 |
 | Comedy Central | ComedyCentral.fr | 720p | 2 |
 | Congo Planet Television | CongoPlanetTelevision.cd | 1080p | 1 |
 | Couleur 3 | Couleur3.ch | 720p | 1 |
@@ -186,7 +185,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Digital Channel | DigitalChannel.bj | 480p | 1 |
 | Digital Congo TV | DigitalCongoTV.cd | 576i | 1 |
 | Disney Channel | DisneyChannel.be | 576i | 1 |
-| Disney Channel | DisneyChannel.fr | 576i | 1 |
 | Disney Jr. | DisneyJr.fr | 1080p, 576p | 2 |
 | Dossiers FBI | DossiersFBI.us | 576i | 1 |
 | Dounia TV | DouniaTV.ne | 576i | 1 |
@@ -392,6 +390,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Radio Television Shilo | RadioTelevisionShilo.ht | 720p | 1 |
 | Radio TV Basse-Terre | RadioTVBasseTerre.gp | 720p | 1 |
 | Reflet TV | RefletTV.ci | 1080p | 1 |
+| RFM TV | RFMTV.fr | 504p | 1 |
 | Rhone TV | RhoneTV.ch | 1080p | 1 |
 | RHT Guadeloupe | RHTGuadeloupe.gp | 720p | 1 |
 | RL PRO TV | RLPROTV.cd | 480p | 1 |

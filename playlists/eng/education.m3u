@@ -168,6 +168,9 @@ https://dai.google.com/linear/hls/event/RDmbn03GRCOLNG1eetEKhg/master.m3u8
 https://hls-kmosdt.lls.cdn.pbs.org/hls/live/index.m3u8
 
 #EXTINF:-1 tvg-id="PBS.us" tvg-name="PBS" group-title="Education" tvg-language="eng" tvg-quality="720p",PBS
+https://kcetdt.lls.pbs.org/kcetdt-hls_720p.m3u8
+
+#EXTINF:-1 tvg-id="PBS.us" tvg-name="PBS" group-title="Education" tvg-language="eng" tvg-quality="720p",PBS
 https://ketsdt.lls.pbs.org/out/v1/03c094dbd7874a4a8c3fe9fb10081bdb/index.m3u8
 
 #EXTINF:-1 tvg-id="PBS.us" tvg-name="PBS" group-title="Education" tvg-language="eng" tvg-quality="1080p",PBS
@@ -265,6 +268,9 @@ https://wgtvdt3.lls.pbs.org/wgtvdt3-cmaf-hls.m3u8
 
 #EXTINF:-1 tvg-id="WorldChannel.us" tvg-name="World Channel" group-title="Education" tvg-language="eng" tvg-quality="1080p",World Channel
 https://world.lls.pbs.org/index.m3u8
+
+#EXTINF:-1 tvg-id="WorldChannel.us" tvg-name="World Channel" group-title="Education" tvg-language="eng" tvg-quality="480i",World Channel
+https://world.lls.pbs.org/index_720p.m3u8
 
 #EXTINF:-1 tvg-id="WPSTV.us" tvg-name="WPS-TV" group-title="Education" tvg-language="eng" tvg-quality="360p",WPS-TV
 https://2-fss-2.streamhoster.com/pl_120/amlst:203530-1426406/playlist.m3u8

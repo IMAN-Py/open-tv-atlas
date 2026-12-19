@@ -101,6 +101,12 @@ https://jmp2.uk/plu-6728c8b45534bb0008b31f35.m3u8
 #EXTINF:-1 tvg-id="JudgeJudy.se" tvg-name="Judge Judy" group-title="Series" tvg-language="eng;swe" tvg-quality="720p",Judge Judy
 https://jmp2.uk/plu-6380c4ab81c8d2000790fbf3.m3u8
 
+#EXTINF:-1 tvg-id="Kanal5.se" tvg-name="Kanal 5" group-title="Entertainment" tvg-language="swe" tvg-quality="720p",Kanal 5
+http://edge01.cdn.omxx.net/live/se/se/unit/kanal_5/index.m3u8
+
+#EXTINF:-1 tvg-id="Kanal9.se" tvg-name="Kanal 9" group-title="Entertainment" tvg-language="swe" tvg-quality="1080p",Kanal 9
+http://edge01.cdn.omxx.net/live/se/se/unit/kanal_9/index.m3u8
+
 #EXTINF:-1 tvg-id="KeyPeele.se" tvg-name="Key & Peele" group-title="Comedy" tvg-language="eng;swe" tvg-quality="720p",Key & Peele
 https://jmp2.uk/plu-65cba798d77d450008d056e5.m3u8
 
@@ -248,8 +254,14 @@ https://jmp2.uk/plu-61c1921610d254000727eebd.m3u8
 #EXTINF:-1 tvg-id="SvenskaTruckers.se" tvg-name="Svenska Truckers" group-title="Entertainment" tvg-language="eng;swe" tvg-quality="720p",Svenska Truckers
 https://jmp2.uk/plu-61f128f68a1dfc00086470af.m3u8
 
+#EXTINF:-1 tvg-id="SVT1.se" tvg-name="SVT1" group-title="Uncategorized" tvg-language="swe" tvg-quality="720p",SVT1
+http://edge01.cdn.omxx.net/live/se/se/unit/svt_1/index.m3u8
+
 #EXTINF:-1 tvg-id="SVT1.se" tvg-name="SVT1" group-title="Uncategorized" tvg-language="swe" tvg-quality="1080p",SVT1
 https://svt-live-channel.akamaized.net/l4/se/svt1/master-fmp4.m3u8?defaultSubLang=1&format=hls
+
+#EXTINF:-1 tvg-id="SVT2.se" tvg-name="SVT2" group-title="Uncategorized" tvg-language="swe" tvg-quality="720p",SVT2
+http://edge01.cdn.omxx.net/live/se/se/unit/svt_2/index.m3u8
 
 #EXTINF:-1 tvg-id="SVT2.se" tvg-name="SVT2" group-title="Uncategorized" tvg-language="swe" tvg-quality="1080p",SVT2
 https://svt-live-channel.akamaized.net/l6/se/svt2/master-fmp4.m3u8?defaultSubLang=1&format=hls
@@ -271,6 +283,12 @@ https://jmp2.uk/plu-645cb7857cb4b1000859c57c.m3u8
 
 #EXTINF:-1 tvg-id="UngaMammor.se" tvg-name="Unga Mammor" group-title="Series" tvg-language="eng;swe" tvg-quality="720p",Unga Mammor
 https://jmp2.uk/plu-61c1900995f417000731a002.m3u8
+
+#EXTINF:-1 tvg-id="VSportMotor.se" tvg-name="V Sport Motor" group-title="Sports" tvg-language="swe" tvg-quality="1080p",V Sport Motor
+http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_motor/index.m3u8
+
+#EXTINF:-1 tvg-id="VSportVinter.se" tvg-name="V Sport Vinter" group-title="Sports" tvg-language="swe" tvg-quality="1080p",V Sport Vinter
+http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_vinter/index.m3u8
 
 #EXTINF:-1 tvg-id="ViafreeMovies.se" tvg-name="Viafree Movies" group-title="Movies" tvg-language="eng;swe" tvg-quality="720p",Viafree Movies
 https://jmp2.uk/plu-62f64ec9eb1045000728cad6.m3u8

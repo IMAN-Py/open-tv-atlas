@@ -5,3 +5,6 @@ http://69.64.57.208/ortm/playlist.m3u8
 #EXTINF:-1 tvg-id="ORTM1.ml" tvg-name="ORTM 1" group-title="General" tvg-language="bam;fra" tvg-quality="576i",ORTM 1
 https://cs2.push2stream.com/ORTM-DVR/playlist.m3u8
 
+#EXTINF:-1 tvg-id="TM1TV.ml" tvg-name="TM1 TV" group-title="General" tvg-language="bam;fra" tvg-quality="360p",TM1 TV
+http://69.64.57.208/tm1/playlist.m3u8
+

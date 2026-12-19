@@ -4,7 +4,7 @@
 
 Find free Swedish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**98 channels · 99 stream entries**
+**100 channels · 103 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/swe/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 99 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/all.m3u` |
-| HD | 93 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/hd.m3u` |
-| SD / unknown | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/sd.m3u` |
+| All channels | 103 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/all.m3u` |
+| HD | 99 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/hd.m3u` |
+| SD / unknown | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,13 +25,13 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/sports.m3u` |
+| Sports | 8 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/sports.m3u` |
 | Movies | 14 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/movies.m3u` |
 | News | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/news.m3u` |
 | Kids | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/kids.m3u` |
-| Documentary | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/documentary.m3u` |
-| Series | 20 | 20 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/series.m3u` |
-| Entertainment | 24 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/entertainment.m3u` |
+| Documentary | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/documentary.m3u` |
+| Series | 19 | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/series.m3u` |
+| Entertainment | 26 | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/entertainment.m3u` |
 | Animation | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/animation.m3u` |
 | Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/auto.m3u` |
 | Classic | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/classic.m3u` |
@@ -81,10 +81,11 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Himlen TV7 | HimlenTV7.fi | 720p | 1 |
 | Hogspanning | Hogspanning.se | 720p | 1 |
 | House of Lies | HouseofLies.se | 720p | 1 |
-| Investigation Discovery | InvestigationDiscovery.se | 576i | 1 |
 | Jersey Shore Family Vacation | JerseyShoreFamilyVacation.se | 720p | 1 |
 | Judge Judy | JudgeJudy.se | 720p | 1 |
 | Kanal 10 Asia | Kanal10Asia.se | 540p | 2 |
+| Kanal 5 | Kanal5.se | 720p | 1 |
+| Kanal 9 | Kanal9.se | 1080p | 1 |
 | Key &amp; Peele | KeyPeele.se | 720p | 1 |
 | Klovn | Klovn.se | 720p | 1 |
 | Kunskapskanalen | Kunskapskanalen.se | 1080p | 1 |
@@ -135,15 +136,16 @@ Availability is not verified. Use your browser’s Find command to search this t
 | SvampBob Fyrkant | SvampBobFyrkant.se | 720p | 1 |
 | Svenska Hollywoodfruar | SvenskaHollywoodfruar.se | 720p | 1 |
 | Svenska Truckers | SvenskaTruckers.se | 720p | 1 |
-| SVT1 | SVT1.se | 1080p | 1 |
-| SVT2 | SVT2.se | 1080p | 1 |
+| SVT1 | SVT1.se | 1080p, 720p | 2 |
+| SVT2 | SVT2.se | 1080p, 720p | 2 |
 | The Daily Show | TheDailyShow.se | 720p | 1 |
 | The L Word | TheLWord.se | 720p | 1 |
 | The Millers | TheMillers.se | 720p | 1 |
 | The Twilight Zone | TheTwilightZone.se | 720p | 1 |
 | True crime fran Viaplay | TruecrimefranViaplay.se | 720p | 1 |
 | Unga Mammor | UngaMammor.se | 720p | 1 |
-| V Series | VSeries.se | 576i | 1 |
-| V Sport Golf | VSportGolf.se | 576i | 1 |
+| V Sport Golf | VSportGolf.se | 540p | 1 |
+| V Sport Motor | VSportMotor.se | 1080p | 1 |
+| V Sport Vinter | VSportVinter.se | 1080p | 1 |
 | Viafree Movies | ViafreeMovies.se | 720p | 1 |
 | Wildfire | Wildfire.se | 720p | 1 |

@@ -4,7 +4,7 @@
 
 Find free Urdu live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**85 channels · 120 stream entries**
+**84 channels · 119 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/urd/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 120 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/all.m3u` |
+| All channels | 119 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/all.m3u` |
 | HD | 58 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/hd.m3u` |
-| SD / unknown | 62 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/sd.m3u` |
+| SD / unknown | 61 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -36,7 +36,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/culture.m3u` |
 | Education | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/education.m3u` |
 | General | 7 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/general.m3u` |
-| Religious | 19 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/religious.m3u` |
+| Religious | 18 | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/religious.m3u` |
 | Travel | 1 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/travel.m3u` |
 
 ## Included channels
@@ -87,7 +87,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Hum News | HumNews.pk | 576i | 1 |
 | Hum TV | HumTV.pk | 576i, 720p | 2 |
 | Imam Hussein TV 4 | ImamHusseinTV4.iq | 1080p | 2 |
-| Iqra TV | IqraTV.uk | 576i | 1 |
 | Jeremiah TV | JeremiahTV.pk | 576i, 720p | 2 |
 | JooMusic | JooMusic.pk | 720p | 1 |
 | Kay2 HD | Kay2HD.pk | 1080p | 1 |

@@ -4,7 +4,7 @@
 
 Find free Italian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**343 channels · 436 stream entries**
+**360 channels · 463 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/ita/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 436 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/all.m3u` |
-| HD | 297 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/hd.m3u` |
-| SD / unknown | 139 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/sd.m3u` |
+| All channels | 463 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/all.m3u` |
+| HD | 326 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/hd.m3u` |
+| SD / unknown | 137 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,14 +25,14 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 21 | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/sports.m3u` |
-| Movies | 24 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/movies.m3u` |
-| News | 17 | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/news.m3u` |
+| Sports | 23 | 34 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/sports.m3u` |
+| Movies | 32 | 34 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/movies.m3u` |
+| News | 17 | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/news.m3u` |
 | Music | 25 | 30 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/music.m3u` |
-| Kids | 17 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/kids.m3u` |
-| Documentary | 7 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/documentary.m3u` |
-| Series | 9 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/series.m3u` |
-| Entertainment | 18 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/entertainment.m3u` |
+| Kids | 18 | 22 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/kids.m3u` |
+| Documentary | 8 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/documentary.m3u` |
+| Series | 11 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/series.m3u` |
+| Entertainment | 18 | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/entertainment.m3u` |
 | Animation | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/animation.m3u` |
 | Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/auto.m3u` |
 | Business | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/business.m3u` |
@@ -42,7 +42,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/culture.m3u` |
 | Education | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/education.m3u` |
 | Family | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/family.m3u` |
-| General | 78 | 93 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/general.m3u` |
+| General | 78 | 94 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/general.m3u` |
 | Legislative | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/legislative.m3u` |
 | Lifestyle | 8 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/lifestyle.m3u` |
 | Outdoor | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/outdoor.m3u` |
@@ -88,7 +88,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Calabria TV | CalabriaTV.it | 1080p | 1 |
 | Camera dei Deputati | CameradeiDeputati.it | 240p | 1 |
 | Canale 2 Altamura | Canale2Altamura.it | 576p | 1 |
-| Canale 5 | Canale5.it | 1080i, 1080p, 576i | 4 |
+| Canale 5 | Canale5.it | 1080i, 1080p, 576i | 5 |
 | Canale 7 | Canale7.it | 480p | 2 |
 | Canale 8 | Canale8.it | 480p | 2 |
 | Canale Dieci | CanaleDieci.it | 540p | 1 |
@@ -148,13 +148,14 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Il Testimone | IlTestimone.de | 720p | 1 |
 | Inter TV | InterTV.it | 1080p | 1 |
 | Iris | Iris.it | 1080p, 576i | 2 |
-| Italia 1 | Italia1.it | 1080i, 576i, 720p | 3 |
-| Italia 2 | Italia2.it | 480p, 576i | 2 |
+| Italia 1 | Italia1.it | 1080i, 1080p, 576i, 720p | 4 |
+| Italia 2 | Italia2.it | 1080p, 480p, 576i | 3 |
 | Italia 7 | Italia7.it | 576p | 1 |
 | Italia2TV | Italia2TV.it | 480p | 1 |
 | Italian Fishing TV | ItalianFishingTV.it | 1080p | 1 |
 | Italiana | Italiana.it | 1080p | 1 |
 | Iunior TV | IuniorTV.it | 1080p, 720p | 2 |
+| K2 | K2.it | 1080p | 1 |
 | Kiss Kiss Napoli TV | KissKissNapoliTV.it | 720p | 1 |
 | Kiss Kiss TV | KissKissTV.it | 1080p, 720p | 3 |
 | L&#x27;altro Corriere TV | LaltroCorriereTV.it | 720p | 2 |
@@ -185,7 +186,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | MTV | MTV.it | 576i | 1 |
 | Nautical Channel | NauticalChannel.it | 576p, 720p | 4 |
 | Nick Jr. | NickJr.it | 576i, 720p | 2 |
-| Nickelodeon | Nickelodeon.it | 576i | 2 |
+| Nickelodeon | Nickelodeon.it | 576i | 1 |
 | Nove | Nove.it | 1080p | 1 |
 | NTN | NTN.it | 720p | 1 |
 | Odeon 24 | Odeon24.it | 288p, 576p | 2 |
@@ -234,6 +235,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Promovideo TV | PromovideoTV.it | 486p | 1 |
 | Quarto Canale Flegreo | QuartoCanaleFlegreo.it | 720p | 1 |
 | QVC | QVC.it | 540p | 1 |
+| R101 TV | R101TV.it | 1080p | 1 |
 | Radio 51 TV | Radio51TV.it | 480p | 1 |
 | Radio Birikina TV | RadioBirikinaTV.it | 720p | 1 |
 | Radio Bruno TV | RadioBrunoTV.it | 720p | 1 |
@@ -253,20 +255,21 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Radio TV Serie A | RadioTVSerieA.it | 576i | 1 |
 | Radio Zeta | RadioZeta.it | 1080p | 2 |
 | Radiofreccia | Radiofreccia.it | 1080p | 2 |
-| Rai 1 | Rai1.it | 1080p, 576p, 720p | 5 |
-| Rai 2 | Rai2.it | 1080p, 720p | 3 |
-| Rai 3 | Rai3.it | 1080p, 408p, 576p, 720p | 9 |
+| Rai 1 | Rai1.it | 1080p, 576p, 720p | 6 |
+| Rai 2 | Rai2.it | 1080p, 720p | 4 |
+| Rai 3 | Rai3.it | 1080p, 408p, 576p, 720p | 10 |
 | Rai 4 | Rai4.it | 576p, 720p | 2 |
-| Rai 5 | Rai5.it | 576p | 1 |
+| Rai 5 | Rai5.it | 1080p, 576p | 2 |
 | Rai Gulp | RaiGulp.it | 1080p, 576p | 2 |
 | Rai Italia | RaiItalia.it | 1080p | 3 |
-| Rai Movie | RaiMovie.it | 1080p | 1 |
-| Rai News 24 | RaiNews24.it | 1080p, 540p, 720p | 3 |
-| Rai Premium | RaiPremium.it | 576i | 1 |
+| Rai Movie | RaiMovie.it | 1080p | 2 |
+| Rai News 24 | RaiNews24.it | 1080p, 540p, 720p | 4 |
+| Rai Premium | RaiPremium.it | 1080p, 576i | 2 |
 | Rai Scuola | RaiScuola.it | 576p | 1 |
+| Rai Sport | RaiSport.it | 1080p | 1 |
 | Rai Storia | RaiStoria.it | 1080p, 576p | 3 |
 | Rai World Premium | RaiWorldPremium.it | 1080p | 1 |
-| Rai Yoyo | RaiYoyo.it | 576i, 720p | 2 |
+| Rai Yoyo | RaiYoyo.it | 1080p, 576i, 720p | 3 |
 | RDS Social TV | RDSSocialTV.it | 720p | 1 |
 | Real Time | RealTime.it | 1080p, 720p | 2 |
 | ReggioTV | ReggioTV.it | 480p | 1 |
@@ -297,13 +300,27 @@ Availability is not verified. Use your browser’s Find command to search this t
 | San Marino RTV | SanMarinoRTV.sm | 720p | 1 |
 | San Marino RTV Sport | SanMarinoRTVSport.sm | 720p | 1 |
 | Senato TV | SenatoTV.it | 1080p | 1 |
+| Sky Arte | SkyArte.it | 1080p | 1 |
 | Sky Cinema Action | SkyCinemaAction.it | 576i | 1 |
 | Sky Cinema Collection | SkyCinemaCollection.it | 576i | 1 |
+| Sky Cinema Comedy | SkyCinemaComedy.it | 1080p | 1 |
+| Sky Cinema Drama | SkyCinemaDrama.it | 1080p | 1 |
 | Sky Cinema Due | SkyCinemaDue.it | 576i | 1 |
 | Sky Cinema Family | SkyCinemaFamily.it | 576i | 1 |
 | Sky Cinema Suspense | SkyCinemaSuspense.it | 576i | 1 |
 | Sky Cinema Uno | SkyCinemaUno.it | 576i | 1 |
-| Sky Sport F1 | SkySportF1.it | 576i | 1 |
+| Sky Crime | SkyCrime.it | 1080p | 1 |
+| Sky Documentaries | SkyDocumentaries.it | 1080p | 1 |
+| Sky Investigation | SkyInvestigation.it | 1080p | 1 |
+| Sky Primafila 1 | SkyPrimafila1.it | 1080p | 1 |
+| Sky Primafila 10 | SkyPrimafila10.it | 1080p | 1 |
+| Sky Primafila 16 | SkyPrimafila16.it | 1080p | 1 |
+| Sky Primafila 2 | SkyPrimafila2.it | 1080p | 1 |
+| Sky Primafila 4 | SkyPrimafila4.it | 1080p | 1 |
+| Sky Primafila 5 | SkyPrimafila5.it | 1080p | 1 |
+| Sky Serie | SkySerie.it | 1080p | 1 |
+| Sky Sport Max | SkySportMax.it | 1080p | 1 |
+| Sky Sport Moto GP | SkySportMotoGP.it | 1080p | 1 |
 | Sophia TV | SophiaTV.it | 720p | 1 |
 | Sportitalia | Sportitalia.it | 1080p | 3 |
 | Sportitalia 24 | Sportitalia24.it | 720p | 1 |

@@ -17,6 +17,12 @@ https://jmp2.uk/plu-60b9ff2722bfa400072676ef.m3u8
 #EXTINF:-1 tvg-id="PlutoTVSerieCrime.de" tvg-name="Pluto TV Serie Crime" group-title="Series" tvg-language="ita" tvg-quality="720p",Pluto TV Serie Crime
 https://jmp2.uk/plu-608aa777b907770007e5d05d.m3u8
 
+#EXTINF:-1 tvg-id="SkyCrime.it" tvg-name="Sky Crime" group-title="Series" tvg-language="ita" tvg-quality="1080p",Sky Crime
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-crime/index.m3u8
+
+#EXTINF:-1 tvg-id="SkySerie.it" tvg-name="Sky Serie" group-title="Series" tvg-language="ita" tvg-quality="1080p",Sky Serie
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-serie/index.m3u8
+
 #EXTINF:-1 tvg-id="SuperTV.it" tvg-name="Super TV" group-title="General;Series" tvg-language="ita" tvg-quality="720p",Super TV
 http://wms.shared.streamshow.it/supertv/mp4:supertv/playlist.m3u8
 

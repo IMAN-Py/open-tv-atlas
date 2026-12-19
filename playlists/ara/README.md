@@ -4,7 +4,7 @@
 
 Find free Arabic live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**446 channels · 588 stream entries**
+**449 channels · 593 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 588 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u` |
-| HD | 484 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/hd.m3u` |
-| SD / unknown | 104 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/sd.m3u` |
+| All channels | 593 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u` |
+| HD | 486 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/hd.m3u` |
+| SD / unknown | 107 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -41,7 +41,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 8 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/culture.m3u` |
 | Education | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/education.m3u` |
 | Family | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/family.m3u` |
-| General | 92 | 138 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/general.m3u` |
+| General | 94 | 142 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/general.m3u` |
 | Lifestyle | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/lifestyle.m3u` |
 | Religious | 78 | 93 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/religious.m3u` |
 
@@ -63,6 +63,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Aflam | Aflam.sa | 1080p | 1 |
 | Aghani Aghani TV | AghaniAghaniTV.lb | 1080p | 1 |
 | Aghapy TV | AghapyTV.eg | 1080p | 1 |
+| AIC TV | AICTV.ye | 576p | 1 |
 | Ajman TV | AjmanTV.ae | 1080p | 1 |
 | Ajyal TV | AjyalTV.ps | 720p | 2 |
 | Al Alam Al Yawm | AlAlamAlYawm.sa | 576i | 1 |
@@ -122,6 +123,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Al-Aimma TV | AlAimmaTV.iq | 1080p | 1 |
 | Al-Bawadi TV | AlBawadiTV.kw | 720p | 1 |
 | Al-Fady TV | AlFadyTV.us | 1080p | 1 |
+| Al-Hawyah | AlHawyah.ye | 576p | 1 |
 | Al-Iman TV | AlImanTV.lb | 240p | 1 |
 | Al-Jawadain TV | AlJawadainTV.iq | 1080p | 1 |
 | Al-Manar | AlManar.lb | 576p | 1 |
@@ -169,6 +171,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Alrai TV | AlraiTV.kw | 1080p | 1 |
 | Alshahed TV | AlshahedTV.kw | 1080p | 1 |
 | Altaghier TV | AltaghierTV.jo | 1080p | 1 |
+| Althania | Althania.sy | 1080p, 576i | 2 |
 | Alwesam TV | AlwesamTV.sa | 1080p | 1 |
 | ALWifak News TV | ALWifakNewsTV.lb | 720p | 1 |
 | Alzarga TV | AlzargaTV.sd | 1080p | 1 |
@@ -268,7 +271,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Extra Live | ExtraLive.eg | 1080p | 1 |
 | Extra News | ExtraNews.eg | 1080p | 1 |
 | Fairuz | Fairuz.sa | 1080p | 1 |
-| Fajer TV 1 | FajerTV1.ps | 1080p | 1 |
+| Fajer TV 1 | FajerTV1.ps | 1080p | 2 |
 | Falastini TV | FalastiniTV.ps | 1080p | 1 |
 | Fann | Fann.ae | 1080p | 1 |
 | Fatafeat | Fatafeat.ae | 720p | 1 |

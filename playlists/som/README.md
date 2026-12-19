@@ -4,7 +4,7 @@
 
 Find free Somali live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**11 channels · 12 stream entries**
+**10 channels · 11 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/som/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/som/all.m3u` |
+| All channels | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/som/all.m3u` |
 | HD | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/som/hd.m3u` |
-| SD / unknown | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/som/sd.m3u` |
+| SD / unknown | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/som/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,7 +25,6 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Culture | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/som/culture.m3u` |
 | General | 7 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/som/general.m3u` |
 | Religious | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/som/religious.m3u` |
 
@@ -39,7 +38,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Dacwa TV | DacwaTV.ke | 576p | 1 |
 | Hirshabelle TV | HirshabelleTV.so | 576p | 1 |
 | Jubbaland TV | JubbalandTV.so | 1080p | 1 |
-| Kalsan TV | KalsanTV.uk | 576p | 1 |
 | Puntland TV | PuntlandTV.so | 720p | 1 |
 | Saab TV | SaabTV.so | 576p | 2 |
 | SBC TV | SBCTV.so | 720p | 1 |

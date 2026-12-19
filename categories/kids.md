@@ -4,7 +4,7 @@
 
 Browse live kids channels from the iptv-org collection. Use the worldwide M3U playlist or choose a language below. English appears first, followed by Farsi, then the other available languages.
 
-**393 channels · 650 stream entries**
+**391 channels · 640 stream entries**
 
 ## All languages
 
@@ -18,9 +18,9 @@ https://iman-py.github.io/open-tv-atlas/categories/kids.m3u
 
 | Language | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| [English](../playlists/eng/README.md) | 144 | 240 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/kids.m3u` |
+| [English](../playlists/eng/README.md) | 143 | 238 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/kids.m3u` |
 | [فارسی · Farsi / Persian](../playlists/fas/README.md) | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/kids.m3u` |
-| [Albanian](../playlists/sqi/README.md) | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/sqi/kids.m3u` |
+| [Albanian](../playlists/sqi/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/sqi/kids.m3u` |
 | [Arabic](../playlists/ara/README.md) | 20 | 22 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/kids.m3u` |
 | [Bashkir](../playlists/bak/README.md) | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/bak/kids.m3u` |
 | [Bengali](../playlists/ben/README.md) | 2 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/kids.m3u` |
@@ -30,7 +30,7 @@ https://iman-py.github.io/open-tv-atlas/categories/kids.m3u
 | [Chinese](../playlists/zho/README.md) | 10 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/kids.m3u` |
 | [Croatian](../playlists/hrv/README.md) | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/hrv/kids.m3u` |
 | [Czech](../playlists/ces/README.md) | 9 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/kids.m3u` |
-| [Danish](../playlists/dan/README.md) | 7 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/kids.m3u` |
+| [Danish](../playlists/dan/README.md) | 7 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/kids.m3u` |
 | [Dutch](../playlists/nld/README.md) | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/kids.m3u` |
 | [Estonian](../playlists/est/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/est/kids.m3u` |
 | [French](../playlists/fra/README.md) | 24 | 29 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/kids.m3u` |
@@ -42,7 +42,7 @@ https://iman-py.github.io/open-tv-atlas/categories/kids.m3u
 | [Hungarian](../playlists/hun/README.md) | 11 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/kids.m3u` |
 | [Indonesian](../playlists/ind/README.md) | 5 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/kids.m3u` |
 | [Irish](../playlists/gle/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/gle/kids.m3u` |
-| [Italian](../playlists/ita/README.md) | 17 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/kids.m3u` |
+| [Italian](../playlists/ita/README.md) | 18 | 22 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/kids.m3u` |
 | [Japanese](../playlists/jpn/README.md) | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/jpn/kids.m3u` |
 | [Kazakh](../playlists/kaz/README.md) | 3 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/kids.m3u` |
 | [Kirghiz](../playlists/kir/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/kir/kids.m3u` |
@@ -54,19 +54,19 @@ https://iman-py.github.io/open-tv-atlas/categories/kids.m3u
 | [Malay](../playlists/msa/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/msa/kids.m3u` |
 | [Maori](../playlists/mri/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/mri/kids.m3u` |
 | [Norwegian](../playlists/nor/README.md) | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/kids.m3u` |
-| [Polish](../playlists/pol/README.md) | 11 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/kids.m3u` |
-| [Portuguese](../playlists/por/README.md) | 35 | 62 | `https://iman-py.github.io/open-tv-atlas/playlists/por/kids.m3u` |
+| [Polish](../playlists/pol/README.md) | 10 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/kids.m3u` |
+| [Portuguese](../playlists/por/README.md) | 32 | 55 | `https://iman-py.github.io/open-tv-atlas/playlists/por/kids.m3u` |
 | [Romanian](../playlists/ron/README.md) | 8 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/kids.m3u` |
 | [Russian](../playlists/rus/README.md) | 29 | 58 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/kids.m3u` |
 | [Slovak](../playlists/slk/README.md) | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/slk/kids.m3u` |
-| [Spanish](../playlists/spa/README.md) | 54 | 110 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/kids.m3u` |
+| [Spanish](../playlists/spa/README.md) | 55 | 110 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/kids.m3u` |
 | [Swahili](../playlists/swa/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/swa/kids.m3u` |
 | [Swedish](../playlists/swe/README.md) | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/kids.m3u` |
 | [Tajik](../playlists/tgk/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tgk/kids.m3u` |
 | [Tamil](../playlists/tam/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/kids.m3u` |
-| [Thai](../playlists/tha/README.md) | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/tha/kids.m3u` |
+| [Thai](../playlists/tha/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tha/kids.m3u` |
 | [Turkish](../playlists/tur/README.md) | 9 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/kids.m3u` |
-| [Ukrainian](../playlists/ukr/README.md) | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/kids.m3u` |
+| [Ukrainian](../playlists/ukr/README.md) | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/kids.m3u` |
 | [Urdu](../playlists/urd/README.md) | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/kids.m3u` |
 | [Uzbek](../playlists/uzb/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/uzb/kids.m3u` |
 | [Vietnamese](../playlists/vie/README.md) | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/kids.m3u` |

@@ -4,7 +4,7 @@
 
 Find free Islander Creole English live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**2 channels · 4 stream entries**
+**2 channels · 3 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/icr/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/icr/all.m3u` |
-| HD | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/icr/hd.m3u` |
+| All channels | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/icr/all.m3u` |
+| HD | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/icr/hd.m3u` |
 | SD / unknown | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/icr/sd.m3u` |
 
 <a id="categories"></a>
@@ -26,7 +26,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Culture | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/icr/culture.m3u` |
-| General | 1 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/icr/general.m3u` |
+| General | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/icr/general.m3u` |
 
 ## Included channels
 
@@ -35,4 +35,4 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Channel | Channel ID | Reported quality | Streams |
 | --- | --- | --- | ---: |
 | Raizal TV | RaizalTV.co | 1080p | 1 |
-| Teleislas | Teleislas.co | 486p, 576p, 720p | 3 |
+| Teleislas | Teleislas.co | 486p, 576p | 2 |

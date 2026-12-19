@@ -435,11 +435,17 @@ https://chlivemta.akamaized.net/hls/live/2016718/mta8/playlist.m3u8
 #EXTINF:-1 tvg-id="MwangazaTV.ke" tvg-name="Mwangaza TV" group-title="Religious" tvg-language="eng" tvg-quality="720p",Mwangaza TV
 https://goliveafrica.media:9998/live/6516be24a6bac/index.m3u8
 
+#EXTINF:-1 tvg-id="NewMediaTV.uk" tvg-name="New Media TV" group-title="Religious" tvg-language="eng" tvg-quality="720p",New Media TV
+https://cdn3.wowza.com/5/L1Uzd2FrbVlLRG1W/live/smil:nmtvuk.smil/playlist.m3u8
+
 #EXTINF:-1 tvg-id="NoorTV.uk" tvg-name="Noor TV" group-title="Religious" tvg-language="eng;urd" tvg-quality="720p",Noor TV
 https://sscsott.com/srt/noortvuk/index.m3u8
 
 #EXTINF:-1 tvg-id="NRBTV.us" tvg-name="NRBTV" group-title="Religious" tvg-language="eng" tvg-quality="720p",NRBTV
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=15811
+
+#EXTINF:-1 tvg-id="PBC.uk" tvg-name="PBC" group-title="Religious" tvg-language="eng" tvg-quality="720p",PBC
+https://144.21.55.147/live/pbc/index.m3u8
 
 #EXTINF:-1 tvg-id="PeaceTVEnglish.ae" tvg-name="Peace TV English" group-title="Religious" tvg-language="eng" tvg-quality="1080p",Peace TV English
 https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/index.m3u8
@@ -464,6 +470,9 @@ https://rpn.bozztv.com/radiant/radiant/radiant/index.m3u8
 
 #EXTINF:-1 tvg-id="RealLifeNetwork.us" tvg-name="Real Life Network" group-title="Religious" tvg-language="eng" tvg-quality="1080p",Real Life Network
 https://300abc84139140e9b7942f8bfa6edc1a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1170-REALLIFENETWORK-FREECAST/mt/freecast/1170/hls/master/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RevelationTV.uk" tvg-name="Revelation TV" group-title="Religious" tvg-language="eng" tvg-quality="720p",Revelation TV
+https://stream.mdc.akamaized.net/live/20260615/ngrp:revelationtvhd.stream_web/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RiddimHopeTV.tt" tvg-name="Riddim & Hope TV" group-title="Religious" tvg-language="eng" tvg-quality="720p",Riddim & Hope TV
 https://6zklxwavdw9b-hls-live.5centscdn.com/RIDDIMNHOPE/0954119dc19d9003dd5f4bb37b3f559e.sdp/playlist.m3u8

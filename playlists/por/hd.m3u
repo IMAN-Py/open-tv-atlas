@@ -27,9 +27,6 @@ http://45.162.230.234:1935/agrobrasiltv/agrobrasiltv/playlist.m3u8
 https://server.flixtv.com.br/agrobrasiltv/agrobrasiltv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AgroCanal.br" tvg-name="AgroCanal" group-title="Education;Outdoor" tvg-language="por" tvg-quality="720p",AgroCanal
-http://170.83.49.66:8083/AGROCANALHD/index.m3u8
-
-#EXTINF:-1 tvg-id="AgroCanal.br" tvg-name="AgroCanal" group-title="Education;Outdoor" tvg-language="por" tvg-quality="720p",AgroCanal
 http://186.219.52.187/agro_canal/index.m3u8
 
 #EXTINF:-1 tvg-id="AgroMais.br" tvg-name="AgroMais" group-title="News" tvg-language="por" tvg-quality="720p",AgroMais
@@ -46,9 +43,6 @@ https://5b01a3d32b65c.streamlock.net:1936/tvalpha/tvalpha/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AmazonSat.br" tvg-name="Amazon Sat" group-title="Uncategorized" tvg-language="por" tvg-quality="1080p",Amazon Sat
 https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
-
-#EXTINF:-1 tvg-id="AMCLatinAmerica.us" tvg-name="AMC Latin America" group-title="Movies" tvg-language="por" tvg-quality="720p",AMC Latin America
-http://170.83.49.66:8083/AMCHD/index.m3u8
 
 #EXTINF:-1 tvg-id="AngelTV.in" tvg-name="Angel TV" group-title="Religious" tvg-language="por" tvg-quality="720p",Angel TV
 https://janya-digimix.akamaized.net/vglive-sk-382409/portuese/ngrp:angelportuguese_all/playlist.m3u8
@@ -79,9 +73,6 @@ https://awtv.nuvemplay.live/hls/stream.m3u8
 http://170.83.16.50/AXN/index.m3u8
 
 #EXTINF:-1 tvg-id="AXN.br" tvg-name="AXN" group-title="Movies" tvg-language="por" tvg-quality="720p",AXN
-http://170.83.49.66:8083/AXNHD/index.m3u8
-
-#EXTINF:-1 tvg-id="AXN.br" tvg-name="AXN" group-title="Movies" tvg-language="por" tvg-quality="720p",AXN
 https://streaming.sattvgo.com.br/AXN_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AXN.pt" tvg-name="AXN" group-title="Movies" tvg-language="por" tvg-quality="1080p",AXN
@@ -106,9 +97,6 @@ https://streaming.sattvgo.com.br/BAND_RS_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="BandSports.br" tvg-name="Band Sports" group-title="Sports" tvg-language="por" tvg-quality="720p",Band Sports
 http://170.83.16.50/BAND_SPORTS/index.m3u8
 
-#EXTINF:-1 tvg-id="BandSports.br" tvg-name="Band Sports" group-title="Sports" tvg-language="por" tvg-quality="720p",Band Sports
-http://170.83.49.66:8083/BANDSPORTSHD/index.m3u8
-
 #EXTINF:-1 tvg-id="BandSports.br" tvg-name="Band Sports" group-title="Sports" tvg-language="por" tvg-quality="1080p",Band Sports
 https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8
 
@@ -117,9 +105,6 @@ https://streaming.sattvgo.com.br/BAND_SPORTS_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-id="BandNews.br" tvg-name="BandNews" group-title="News" tvg-language="por" tvg-quality="720p",BandNews
 http://170.83.16.50/BAND_NEWS/index.m3u8
-
-#EXTINF:-1 tvg-id="BandNews.br" tvg-name="BandNews" group-title="News" tvg-language="por" tvg-quality="720p",BandNews
-http://170.83.49.66:8083/BANDNEWSHD/index.m3u8
 
 #EXTINF:-1 tvg-id="BandNews.br" tvg-name="BandNews" group-title="News" tvg-language="por" tvg-quality="720p",BandNews
 http://45.177.114.115/BAND_NEWS/index.m3u8
@@ -146,9 +131,6 @@ https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
 #EXTINF:-1 tvg-id="BobEsponjaCalcaQuadrada.us" tvg-name="Bob Esponja Calca Quadrada" group-title="Kids" tvg-language="por" tvg-quality="720p",Bob Esponja Calca Quadrada
 https://jmp2.uk/plu-62545c0b002f4b0007688b61.m3u8
 
-#EXTINF:-1 tvg-id="BoxKidsTV.br" tvg-name="Box Kids TV" group-title="Kids" tvg-language="por" tvg-quality="720p",Box Kids TV
-http://170.83.49.66:8083/BOXKIDSHD/index.m3u8
-
 #EXTINF:-1 tvg-id="CaboFrioTV.br" tvg-name="Cabo Frio TV" group-title="Entertainment" tvg-language="por" tvg-quality="720p",Cabo Frio TV
 https://59f2354c05961.streamlock.net:1443/ararutv/_definst_/ararutv/playlist.m3u8
 
@@ -157,9 +139,6 @@ https://cdn.jmvstream.com/w/LVW-8503/LVW8503_d0V5oduFlK/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CanaldoBoi.br" tvg-name="Canal do Boi" group-title="Uncategorized" tvg-language="por" tvg-quality="720p",Canal do Boi
 http://170.83.16.50/CANAL_DO_BOI/index.m3u8
-
-#EXTINF:-1 tvg-id="CanaldoBoi.br" tvg-name="Canal do Boi" group-title="Uncategorized" tvg-language="por" tvg-quality="720p",Canal do Boi
-http://170.83.49.66:8083/CANALDOBOIHD/index.m3u8
 
 #EXTINF:-1 tvg-id="CanaldoBoi.br" tvg-name="Canal do Boi" group-title="Uncategorized" tvg-language="por" tvg-quality="720p",Canal do Boi
 http://186.219.52.187/canal_do_boi/index.m3u8
@@ -198,9 +177,6 @@ https://canallibras-stream.ebc.com.br/mux_video_ts/index-1.m3u8
 https://live3.tdm.com.mo/ch2/ch2.live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CanalRural.br" tvg-name="Canal Rural" group-title="Outdoor" tvg-language="por" tvg-quality="720p",Canal Rural
-http://170.83.49.66:8083/CANALRURALHD/index.m3u8
-
-#EXTINF:-1 tvg-id="CanalRural.br" tvg-name="Canal Rural" group-title="Outdoor" tvg-language="por" tvg-quality="720p",Canal Rural
 http://186.219.52.187/canal_rural/index.m3u8
 
 #EXTINF:-1 tvg-id="CanalSaude.br" tvg-name="Canal Saude" group-title="Education;Lifestyle" tvg-language="por" tvg-quality="720p",Canal Saude
@@ -223,9 +199,6 @@ https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us" tvg-name="Cartoon Network Latin America" group-title="Animation;Kids" tvg-language="por" tvg-quality="720p",Cartoon Network Latin America
 https://streaming.sattvgo.com.br/CARTOON_HD/playlist.m3u8
-
-#EXTINF:-1 tvg-id="CartoonNetworkWesternEurope.uk" tvg-name="Cartoon Network Western Europe" group-title="Animation;Kids" tvg-language="por" tvg-quality="1080p",Cartoon Network Western Europe
-https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/2672740913728a31b548ec
 
 #EXTINF:-1 tvg-id="CartoonitoLatinAmerica.us" tvg-name="Cartoonito Latin America" group-title="Animation;Kids" tvg-language="por" tvg-quality="720p",Cartoonito Latin America
 https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8
@@ -351,9 +324,6 @@ http://38.250.174.39:8199/play/a03h/index.m3u8
 http://45.166.93.156:9999/play/a0f3/index.m3u8
 
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar" tvg-name="Disney Channel Latin America" group-title="Animation;Kids" tvg-language="por;spa" tvg-quality="1080p",Disney Channel Latin America
-http://45.171.108.253:8888/DISNEY_CHANNEL/index.m3u8
-
-#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar" tvg-name="Disney Channel Latin America" group-title="Animation;Kids" tvg-language="por;spa" tvg-quality="1080p",Disney Channel Latin America
 http://45.185.163.75:8000/play/a02j/index.m3u8
 
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar" tvg-name="Disney Channel Latin America" group-title="Animation;Kids" tvg-language="por;spa" tvg-quality="1080p",Disney Channel Latin America
@@ -448,9 +418,6 @@ https://cdn-6.nxplay.com.br/FOOD_NETWORK/index.m3u8
 #EXTVLCOPT:http-referrer=https://www.foratedio.com
 https://stmv2.srvif.com/foratedio/foratedio/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Futura.br" tvg-name="Futura" group-title="Education" tvg-language="por" tvg-quality="720p",Futura
-http://170.83.49.66:8083/FUTURAHD/index.m3u8
-
 #EXTINF:-1 tvg-id="Geekdot.br" tvg-name="Geekdot" group-title="Animation" tvg-language="por" tvg-quality="720p",Geekdot
 https://stream.ichibantv.com:3764/hybrid/play.m3u8
 
@@ -540,9 +507,6 @@ https://jmp2.uk/plu-69162af591700f4c4c135c95.m3u8
 https://jmp2.uk/plu-69162b1ef189e235142b17ab.m3u8
 
 #EXTINF:-1 tvg-id="JovemPanNews.br" tvg-name="Jovem Pan News" group-title="News" tvg-language="por" tvg-quality="720p",Jovem Pan News
-http://170.83.49.66:8083/JOVEMPANNEWSHD/index.m3u8
-
-#EXTINF:-1 tvg-id="JovemPanNews.br" tvg-name="Jovem Pan News" group-title="News" tvg-language="por" tvg-quality="720p",Jovem Pan News
 http://186.219.52.187/jp_news/index.m3u8
 
 #EXTINF:-1 tvg-id="JovemPanNews.br" tvg-name="Jovem Pan News" group-title="News" tvg-language="por" tvg-quality="720p",Jovem Pan News
@@ -626,9 +590,6 @@ https://jmp2.uk/plu-66a01e07d2d50d0008100d6a.m3u8
 #EXTINF:-1 tvg-id="MTVShore.us" tvg-name="MTV Shore" group-title="Entertainment" tvg-language="por" tvg-quality="720p",MTV Shore
 https://jmp2.uk/plu-625463563b8ddc0007134aeb.m3u8
 
-#EXTINF:-1 tvg-id="MusicBoxBrazil.br" tvg-name="Music Box Brazil" group-title="Music" tvg-language="por" tvg-quality="720p",Music Box Brazil
-http://170.83.49.66:8083/MUSICBOXBRASILHD/index.m3u8
-
 #EXTINF:-1 tvg-id="MuzangalaTV.ao" tvg-name="Muzangala TV" group-title="Music" tvg-language="por" tvg-quality="1080p",Muzangala TV
 https://5cf4a2c2512a2.streamlock.net/tvmuzangala/tvmuzangala/playlist.m3u8
 
@@ -646,9 +607,6 @@ https://jmp2.uk/plu-63eb9fdda995710008991c54.m3u8
 
 #EXTINF:-1 tvg-id="NickJrClub.us" tvg-name="Nick Jr. Club" group-title="Kids" tvg-language="por" tvg-quality="720p",Nick Jr. Club
 https://jmp2.uk/plu-6824ce95f09106f4b18f4114.m3u8
-
-#EXTINF:-1 tvg-id="Nickelodeon.pt" tvg-name="Nickelodeon" group-title="Kids" tvg-language="por" tvg-quality="1080p",Nickelodeon
-https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/398241518529a84217dd1f
 
 #EXTINF:-1 tvg-id="NickelodeonClassico.us" tvg-name="Nickelodeon Classico" group-title="Kids" tvg-language="por" tvg-quality="720p",Nickelodeon Classico
 https://jmp2.uk/plu-6824ce10c5d53e1351ceb8d1.m3u8
@@ -876,9 +834,6 @@ https://streaming.sattvgo.com.br/RECORD/playlist.m3u8
 http://170.83.16.50/RECORD_NEWS/index.m3u8
 
 #EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News" group-title="News" tvg-language="por" tvg-quality="720p",Record News
-http://170.83.49.66:8083/RECORDNEWSHD/index.m3u8
-
-#EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News" group-title="News" tvg-language="por" tvg-quality="720p",Record News
 http://170.84.165.204/Record_news/index.m3u8
 
 #EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News" group-title="News" tvg-language="por" tvg-quality="720p",Record News
@@ -909,9 +864,6 @@ http://170.84.165.204/REDEBRASIL/index.m3u8
 https://redebrasil.nuvemplay.live/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="RedeCNTRiodeJaneiro.br" tvg-name="Rede CNT Rio de Janeiro" group-title="Uncategorized" tvg-language="por" tvg-quality="720p",Rede CNT Rio de Janeiro
-http://170.83.49.66:8083/REDECNTHD/index.m3u8
-
-#EXTINF:-1 tvg-id="RedeCNTRiodeJaneiro.br" tvg-name="Rede CNT Rio de Janeiro" group-title="Uncategorized" tvg-language="por" tvg-quality="720p",Rede CNT Rio de Janeiro
 http://170.84.165.204/CNT_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="RedeCNTRiodeJaneiro.br" tvg-name="Rede CNT Rio de Janeiro" group-title="Uncategorized" tvg-language="por" tvg-quality="720p",Rede CNT Rio de Janeiro
@@ -925,9 +877,6 @@ https://cdn-sp2.satlabscloud.com.br/RBS_HD/index.m3u8?token=Mw3YKkujzIi9hYQJ6kAQ
 
 #EXTINF:-1 tvg-id="RedeGlobo.br" tvg-name="Rede Globo" group-title="Uncategorized" tvg-language="por" tvg-quality="720p",Rede Globo
 https://media2.cdntvms.com.br/tv_morena_dorados/index.m3u8
-
-#EXTINF:-1 tvg-id="RedeGospel.br" tvg-name="Rede Gospel" group-title="Religious" tvg-language="por" tvg-quality="720p",Rede Gospel
-http://170.83.49.66:8083/REDEGOSPELHD/index.m3u8
 
 #EXTINF:-1 tvg-id="RedeGospel.br" tvg-name="Rede Gospel" group-title="Religious" tvg-language="por" tvg-quality="720p",Rede Gospel
 http://45.177.114.115/REDE_GOSPEL/index.m3u8
@@ -963,9 +912,6 @@ http://186.219.52.187/seculo21/index.m3u8
 http://170.83.16.50/REDE_TV/index.m3u8
 
 #EXTINF:-1 tvg-id="RedeTV.br" tvg-name="Rede TV!" group-title="General" tvg-language="por" tvg-quality="720p",Rede TV!
-http://170.83.49.66:8083/REDETVHD/index.m3u8
-
-#EXTINF:-1 tvg-id="RedeTV.br" tvg-name="Rede TV!" group-title="General" tvg-language="por" tvg-quality="720p",Rede TV!
 http://186.219.52.187/rede_tv/index.m3u8
 
 #EXTINF:-1 tvg-id="RedeTV.br" tvg-name="Rede TV!" group-title="General" tvg-language="por" tvg-quality="720p",Rede TV!
@@ -991,9 +937,6 @@ https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RetroCartoon.br" tvg-name="Retro Cartoon" group-title="Classic" tvg-language="por" tvg-quality="720p",Retro Cartoon
 https://stmv1.video.brstream.com.br/retrotv/retrotv/chunklist_w1069200121.m3u8
-
-#EXTINF:-1 tvg-id="RITTV.br" tvg-name="RIT TV" group-title="Religious" tvg-language="por" tvg-quality="720p",RIT TV
-http://170.83.49.66:8083/RITHD/index.m3u8
 
 #EXTINF:-1 tvg-id="RITTV.br" tvg-name="RIT TV" group-title="Religious" tvg-language="por" tvg-quality="720p",RIT TV
 http://170.84.165.204/RIT_TV/index.m3u8
@@ -1066,9 +1009,6 @@ https://video09.logicahost.com.br/sbtroo/sbtroo/playlist.m3u8
 http://wz4.dnip.com.br/sertaotv/sertaotv.sdp/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SESCTV.br" tvg-name="SESC TV" group-title="Uncategorized" tvg-language="por" tvg-quality="720p",SESC TV
-http://170.83.49.66:8083/SESCTVHD/index.m3u8
-
-#EXTINF:-1 tvg-id="SESCTV.br" tvg-name="SESC TV" group-title="Uncategorized" tvg-language="por" tvg-quality="720p",SESC TV
 http://186.219.52.187/sesc_tv/index.m3u8
 
 #EXTINF:-1 tvg-id="SESCTV.br" tvg-name="SESC TV" group-title="Uncategorized" tvg-language="por" tvg-quality="1080p",SESC TV
@@ -1093,16 +1033,16 @@ https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8
 #EXTINF:-1 tvg-id="SmithsonianChannelPlutoTV.us" tvg-name="Smithsonian Channel Pluto TV" group-title="Documentary" tvg-language="por" tvg-quality="720p",Smithsonian Channel Pluto TV
 https://jmp2.uk/plu-6298bd10d88ef000073f16b7.m3u8
 
-#EXTINF:-1 tvg-id="SonyChannel.br" tvg-name="Sony Channel" group-title="Movies" tvg-language="por" tvg-quality="720p",Sony Channel
+#EXTINF:-1 tvg-id="SonyChannel.br" tvg-name="Sony Channel" group-title="Entertainment" tvg-language="por" tvg-quality="720p",Sony Channel
 http://170.83.16.50/SONY_CHANNEL/index.m3u8
 
-#EXTINF:-1 tvg-id="SonyChannel.br" tvg-name="Sony Channel" group-title="Movies" tvg-language="por" tvg-quality="720p",Sony Channel
+#EXTINF:-1 tvg-id="SonyChannel.br" tvg-name="Sony Channel" group-title="Entertainment" tvg-language="por" tvg-quality="720p",Sony Channel
 https://cdn-5.nxplay.com.br/SONY_CHANNEL/index.m3u8
 
-#EXTINF:-1 tvg-id="SonyChannel.br" tvg-name="Sony Channel" group-title="Movies" tvg-language="por" tvg-quality="720p",Sony Channel
+#EXTINF:-1 tvg-id="SonyChannel.br" tvg-name="Sony Channel" group-title="Entertainment" tvg-language="por" tvg-quality="720p",Sony Channel
 https://cdn-6.nxplay.com.br/SONY_CHANNEL/index.m3u8
 
-#EXTINF:-1 tvg-id="SonyChannel.br" tvg-name="Sony Channel" group-title="Movies" tvg-language="por" tvg-quality="720p",Sony Channel
+#EXTINF:-1 tvg-id="SonyChannel.br" tvg-name="Sony Channel" group-title="Entertainment" tvg-language="por" tvg-quality="720p",Sony Channel
 https://streaming.sattvgo.com.br/SONY_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SonyMovies.br" tvg-name="Sony Movies" group-title="Movies" tvg-language="por" tvg-quality="720p",Sony Movies
@@ -1131,9 +1071,6 @@ https://streaming.sattvgo.com.br/SPACE_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SporTV2.br" tvg-name="SporTV 2" group-title="Sports" tvg-language="por" tvg-quality="1080p",SporTV 2
 http://195.178.110.110/sportv2/index.m3u8
-
-#EXTINF:-1 tvg-id="SporTV3.br" tvg-name="SporTV 3" group-title="Sports" tvg-language="por" tvg-quality="720p",SporTV 3
-http://170.83.49.66:8083/SPORTV3HD/index.m3u8
 
 #EXTINF:-1 tvg-id="SporTV3.br" tvg-name="SporTV 3" group-title="Sports" tvg-language="por" tvg-quality="1080p",SporTV 3
 http://195.178.110.110/sportv3/index.m3u8
@@ -1166,9 +1103,6 @@ http://46.151.196.223:14326
 http://170.83.16.50/TERRA_VIVA/index.m3u8
 
 #EXTINF:-1 tvg-id="TerraViva.br" tvg-name="Terra Viva" group-title="Outdoor" tvg-language="por" tvg-quality="720p",Terra Viva
-http://170.83.49.66:8083/TERRAVIVAHD/index.m3u8
-
-#EXTINF:-1 tvg-id="TerraViva.br" tvg-name="Terra Viva" group-title="Outdoor" tvg-language="por" tvg-quality="720p",Terra Viva
 http://45.177.114.115/TERRAVIVA/index.m3u8
 
 #EXTINF:-1 tvg-id="TerraViva.br" tvg-name="Terra Viva" group-title="Outdoor" tvg-language="por" tvg-quality="720p",Terra Viva
@@ -1195,10 +1129,10 @@ https://streaming.sattvgo.com.br/TLC_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="TNT.us" tvg-name="TNT" group-title="General" tvg-language="eng;por;spa" tvg-quality="720p",TNT
 https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_0_3564000.m3u8
 
-#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="General" tvg-language="por" tvg-quality="720p",TNT Latin America
+#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="Entertainment" tvg-language="por" tvg-quality="720p",TNT Latin America
 http://15.204.246.24:8080/TNTHD/index.m3u8
 
-#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="General" tvg-language="por" tvg-quality="720p",TNT Latin America
+#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="Entertainment" tvg-language="por" tvg-quality="720p",TNT Latin America
 https://streaming.sattvgo.com.br/TNT_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TNTNovelas.us" tvg-name="TNT Novelas" group-title="Series" tvg-language="por" tvg-quality="720p",TNT Novelas
@@ -1279,9 +1213,6 @@ https://channels.trace.plus/Traceprod/URBAN_FR_hd/index.m3u8
 #EXTINF:-1 tvg-id="TraceUrban.fr" tvg-name="Trace Urban" group-title="Music" tvg-language="eng;fra;por" tvg-quality="1080p",Trace Urban
 https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="TravelBoxBrazil.br" tvg-name="Travel Box Brazil" group-title="Travel" tvg-language="por" tvg-quality="720p",Travel Box Brazil
-http://170.83.49.66:8083/TRAVELBOXHD/index.m3u8
-
 #EXTINF:-1 tvg-id="TurmadaMonica.us" tvg-name="Turma da Monica" group-title="Kids" tvg-language="por" tvg-quality="720p",Turma da Monica
 https://jmp2.uk/plu-5f997e44949bc70007a6941e.m3u8
 
@@ -1304,9 +1235,6 @@ https://video01.logicahost.com.br/tvalianca/tvalianca/playlist.m3u8
 http://170.83.16.50/TV_APARECIDA/index.m3u8
 
 #EXTINF:-1 tvg-id="TVAparecida.br" tvg-name="TV Aparecida" group-title="Religious" tvg-language="por" tvg-quality="720p",TV Aparecida
-http://170.83.49.66:8083/TVAPARECIDAHD/index.m3u8
-
-#EXTINF:-1 tvg-id="TVAparecida.br" tvg-name="TV Aparecida" group-title="Religious" tvg-language="por" tvg-quality="720p",TV Aparecida
 http://45.177.114.115/TV_APARECIDA_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="TVAparecida.br" tvg-name="TV Aparecida" group-title="Religious" tvg-language="por" tvg-quality="1080p",TV Aparecida
@@ -1321,9 +1249,6 @@ https://jjn5dkk9bd.zoeweb.tv/z404-live/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="TVBahia.br" tvg-name="TV Bahia" group-title="Uncategorized" tvg-language="por" tvg-quality="1080i",TV Bahia
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
 http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8
-
-#EXTINF:-1 tvg-id="TVBrasil.br" tvg-name="TV Brasil" group-title="Uncategorized" tvg-language="por" tvg-quality="720p",TV Brasil
-http://170.83.49.66:8083/TVBRASILHD/index.m3u8
 
 #EXTINF:-1 tvg-id="TVBrasil.br" tvg-name="TV Brasil" group-title="Uncategorized" tvg-language="por" tvg-quality="720p",TV Brasil
 http://170.84.165.204/TVBRASIL/index.m3u8
@@ -1348,9 +1273,6 @@ https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TVBrusque.br" tvg-name="TV Brusque" group-title="News" tvg-language="por" tvg-quality="720p",TV Brusque
 https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TVCamara.br" tvg-name="TV Camara" group-title="Legislative" tvg-language="por" tvg-quality="720p",TV Camara
-http://170.83.49.66:8083/TVCAMARAHD/index.m3u8
 
 #EXTINF:-1 tvg-id="TVCamara.br" tvg-name="TV Camara" group-title="Legislative" tvg-language="por" tvg-quality="720p",TV Camara
 http://186.219.52.187/tv_camara/index.m3u8
@@ -1419,9 +1341,6 @@ https://streaming.sattvgo.com.br/TV_ESCOLA/playlist.m3u8
 http://170.83.16.50/TV_EVANGELIZAR/index.m3u8
 
 #EXTINF:-1 tvg-id="TVEvangelizar.br" tvg-name="TV Evangelizar" group-title="Religious" tvg-language="por" tvg-quality="720p",TV Evangelizar
-http://170.83.49.66:8083/EVANGELIZARHD/index.m3u8
-
-#EXTINF:-1 tvg-id="TVEvangelizar.br" tvg-name="TV Evangelizar" group-title="Religious" tvg-language="por" tvg-quality="720p",TV Evangelizar
 http://186.219.52.187/tv_evangelizar/index.m3u8
 
 #EXTINF:-1 tvg-id="TVFuturo.br" tvg-name="TV Futuro" group-title="General" tvg-language="por" tvg-quality="1080p",TV Futuro
@@ -1467,9 +1386,6 @@ https://video.welltecnologia.com.br/tvguarapari/tvguarapari/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TVJustica.br" tvg-name="TV Justica" group-title="Uncategorized" tvg-language="por" tvg-quality="720p",TV Justica
 http://170.83.16.50/TV_JUSTICA/index.m3u8
-
-#EXTINF:-1 tvg-id="TVJustica.br" tvg-name="TV Justica" group-title="Uncategorized" tvg-language="por" tvg-quality="720p",TV Justica
-http://170.83.49.66:8083/TVJUSTICAHD/index.m3u8
 
 #EXTINF:-1 tvg-id="TVJustica.br" tvg-name="TV Justica" group-title="Uncategorized" tvg-language="por" tvg-quality="720p",TV Justica
 http://186.219.52.187/tv_justica/index.m3u8
@@ -1535,9 +1451,6 @@ https://5a57bda70564a.streamlock.net/tvpasso/tvpasso.sdp/playlist.m3u8
 https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TVRaTimBum.br" tvg-name="TV Ra Tim Bum" group-title="Uncategorized" tvg-language="por" tvg-quality="720p",TV Ra Tim Bum
-http://170.83.49.66:8083/TVRATIMBUMHD/index.m3u8
-
-#EXTINF:-1 tvg-id="TVRaTimBum.br" tvg-name="TV Ra Tim Bum" group-title="Uncategorized" tvg-language="por" tvg-quality="720p",TV Ra Tim Bum
 http://186.219.52.187/ratimbum/index.m3u8
 
 #EXTINF:-1 tvg-id="TVRaTimBum.br" tvg-name="TV Ra Tim Bum" group-title="Uncategorized" tvg-language="por" tvg-quality="720p",TV Ra Tim Bum
@@ -1548,9 +1461,6 @@ https://streaming.sattvgo.com.br/RATIMBUM/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TVSenado.br" tvg-name="TV Senado" group-title="Uncategorized" tvg-language="por" tvg-quality="720p",TV Senado
 http://170.83.16.50/TV_SENADO/index.m3u8
-
-#EXTINF:-1 tvg-id="TVSenado.br" tvg-name="TV Senado" group-title="Uncategorized" tvg-language="por" tvg-quality="720p",TV Senado
-http://170.83.49.66:8083/TVSENADOHD/index.m3u8
 
 #EXTINF:-1 tvg-id="TVSenado.br" tvg-name="TV Senado" group-title="Uncategorized" tvg-language="por" tvg-quality="720p",TV Senado
 http://186.219.52.187/tv_senado/index.m3u8

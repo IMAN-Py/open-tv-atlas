@@ -29,10 +29,10 @@ https://iman-py.github.io/open-tv-atlas/categories/travel.m3u
 | [Hindi](../playlists/hin/README.md) | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/travel.m3u` |
 | [Hungarian](../playlists/hun/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/travel.m3u` |
 | [Italian](../playlists/ita/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/travel.m3u` |
-| [Portuguese](../playlists/por/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/por/travel.m3u` |
+| [Portuguese](../playlists/por/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/por/travel.m3u` |
 | [Romanian](../playlists/ron/README.md) | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/travel.m3u` |
 | [Russian](../playlists/rus/README.md) | 6 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/travel.m3u` |
-| [Spanish](../playlists/spa/README.md) | 10 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/travel.m3u` |
+| [Spanish](../playlists/spa/README.md) | 11 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/travel.m3u` |
 | [Swahili](../playlists/swa/README.md) | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/swa/travel.m3u` |
 | [Tagalog](../playlists/tgl/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tgl/travel.m3u` |
 | [Tajik](../playlists/tgk/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tgk/travel.m3u` |

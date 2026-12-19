@@ -30,7 +30,7 @@ Each list combines this language with a source category. Counts are stream entri
 | News | 30 | 143 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/news.m3u` |
 | Music | 43 | 71 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/music.m3u` |
 | Kids | 29 | 58 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/kids.m3u` |
-| Documentary | 16 | 28 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/documentary.m3u` |
+| Documentary | 17 | 33 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/documentary.m3u` |
 | Series | 26 | 37 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/series.m3u` |
 | Entertainment | 26 | 70 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/entertainment.m3u` |
 | Animation | 7 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/animation.m3u` |
@@ -45,7 +45,7 @@ Each list combines this language with a source category. Counts are stream entri
 | General | 109 | 355 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/general.m3u` |
 | Legislative | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/legislative.m3u` |
 | Lifestyle | 9 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/lifestyle.m3u` |
-| Outdoor | 7 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/outdoor.m3u` |
+| Outdoor | 6 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/outdoor.m3u` |
 | Relax | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/relax.m3u` |
 | Religious | 14 | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/religious.m3u` |
 | Science | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/science.m3u` |

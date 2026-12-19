@@ -97,14 +97,17 @@ http://88.212.7.14/live/amc_hun/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://88.212.7.14/live/test_amc_25p/playlist.m3u8
 
+#EXTINF:-1 tvg-id="AMCEurope.uk" tvg-name="AMC Europe" group-title="Movies" tvg-language="spa" tvg-quality="720p",AMC Europe
+http://edge01.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="AMCEurope.uk" tvg-name="AMC Europe" group-title="Movies" tvg-language="pol" tvg-quality="720p",AMC Europe
+http://edge01.cdn.omxx.net/live/pl/pl/unit/amc_hd/index.m3u8
+
 #EXTINF:-1 tvg-id="AMCLatinAmerica.us" tvg-name="AMC Latin America" group-title="Movies" tvg-language="spa" tvg-quality="1080p",AMC Latin America
 http://138.121.15.230:9002/AMC/index.m3u8
 
 #EXTINF:-1 tvg-id="AMCLatinAmerica.us" tvg-name="AMC Latin America" group-title="Movies" tvg-language="spa" tvg-quality="1080p",AMC Latin America
 http://15.204.246.24:8080/AMCHD/index.m3u8
-
-#EXTINF:-1 tvg-id="AMCLatinAmerica.us" tvg-name="AMC Latin America" group-title="Movies" tvg-language="por" tvg-quality="720p",AMC Latin America
-http://170.83.49.66:8083/AMCHD/index.m3u8
 
 #EXTINF:-1 tvg-id="AMCLatinAmerica.us" tvg-name="AMC Latin America" group-title="Movies" tvg-language="spa" tvg-quality="1080p",AMC Latin America
 https://cdnbarinas.tvzamora.com/amc/index.m3u8
@@ -225,10 +228,10 @@ http://45.70.201.81:8000/play/a010/index.m3u8
 http://170.83.16.50/AXN/index.m3u8
 
 #EXTINF:-1 tvg-id="AXN.br" tvg-name="AXN" group-title="Movies" tvg-language="por" tvg-quality="720p",AXN
-http://170.83.49.66:8083/AXNHD/index.m3u8
-
-#EXTINF:-1 tvg-id="AXN.br" tvg-name="AXN" group-title="Movies" tvg-language="por" tvg-quality="720p",AXN
 https://streaming.sattvgo.com.br/AXN_HD/playlist.m3u8
+
+#EXTINF:-1 tvg-id="AXN.es" tvg-name="AXN" group-title="Movies" tvg-language="eng;spa" tvg-quality="720p",AXN
+http://edge01.cdn.omxx.net/live/es/es/unit/axn_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="AXN.pt" tvg-name="AXN" group-title="Movies" tvg-language="por" tvg-quality="1080p",AXN
 http://188.115.15.121:8000/play/a02z
@@ -236,9 +239,6 @@ http://188.115.15.121:8000/play/a02z
 #EXTINF:-1 tvg-id="AXN.pt" tvg-name="AXN" group-title="Movies" tvg-language="por" tvg-quality="576i",AXN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://znty.dyndns.org:5010/hls/axn.m3u8
-
-#EXTINF:-1 tvg-id="AXN.pt" tvg-name="AXN" group-title="Movies" tvg-language="por" tvg-quality="576i",AXN
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F538838100d0590731cf6d
 
 #EXTINF:-1 tvg-id="AXNAsia.sg" tvg-name="AXN Asia" group-title="Movies;Series" tvg-language="ind" tvg-quality="720p",AXN Asia
 http://103.165.207.108:8000/play/a00n/index.m3u8
@@ -486,14 +486,14 @@ https://cafefhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="CanalCineDios.co" tvg-name="Canal Cine Dios" group-title="Movies" tvg-language="spa" tvg-quality="480i",Canal Cine Dios
 https://canal.mediaserver.com.co/live/cinedios.m3u8
 
+#EXTINF:-1 tvg-id="CanalHollywood.es" tvg-name="Canal Hollywood" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Canal Hollywood
+http://edge01.cdn.omxx.net/live/ru/ru/unit/hollywood_hd/index.m3u8
+
 #EXTINF:-1 tvg-id="CanalPlusActionEurope.nl" tvg-name="Canal+ Action Europe" group-title="Movies" tvg-language="slk" tvg-quality="720p",Canal+ Action Europe
 http://151.80.18.177:86/Canal+_Family_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="CanalPlusActionEurope.nl" tvg-name="Canal+ Action Europe" group-title="Movies" tvg-language="cze" tvg-quality="576i",Canal+ Action Europe
 http://46.149.191.219:9106/play/a01g
-
-#EXTINF:-1 tvg-id="CanalPlusActionEurope.nl" tvg-name="Canal+ Action Europe" group-title="Movies" tvg-language="ger" tvg-quality="576i",Canal+ Action Europe
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3856042964fb24f530c4bc
 
 #EXTINF:-1 tvg-id="CCTV6.cn" tvg-name="CCTV-6" group-title="Movies" tvg-language="zho" tvg-quality="1080p",CCTV-6
 http://198.204.240.250:82/live/cctv6.m3u8
@@ -637,9 +637,6 @@ http://138.121.15.230:9002/CINECANAL/index.m3u8
 
 #EXTINF:-1 tvg-id="Cinecanal.us" tvg-name="Cinecanal" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Cinecanal
 http://15.204.246.24:8080/CinecanalHD/index.m3u8
-
-#EXTINF:-1 tvg-id="Cinecanal.us" tvg-name="Cinecanal" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Cinecanal
-http://190.61.47.54:8000/play/a02z/index.m3u8
 
 #EXTINF:-1 tvg-id="Cinecanal.us" tvg-name="Cinecanal" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Cinecanal
 http://38.250.174.39:8199/play/a03c/index.m3u8
@@ -955,9 +952,6 @@ https://atlantida1.aquax1.cfd/cofyfilm/usergendxn8lzrnd.m3u8
 
 #EXTINF:-1 tvg-id="FilmCafe.hu" tvg-name="Film Cafe" group-title="Movies" tvg-language="rom" tvg-quality="576i",Film Cafe
 https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/cofyfilm/usergendxn8lzrnd.m3u8
-
-#EXTINF:-1 tvg-id="FilmMania.hu" tvg-name="Film Mania" group-title="Movies" tvg-language="pol" tvg-quality="576i",Film Mania
-https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3165750608
 
 #EXTINF:-1 tvg-id="FilmMania.hu" tvg-name="Film Mania" group-title="Movies" tvg-language="ron" tvg-quality="480p",Film Mania
 https://live.colatvromania.com/filmmania/manifest
@@ -1414,9 +1408,6 @@ https://streaming.sattvgo.com.br/HBO_PLUS/playlist.m3u8
 
 #EXTINF:-1 tvg-id="HBOPlusLatinAmerica.us" tvg-name="HBO+ Latin America" group-title="Movies" tvg-language="spa" tvg-quality="720p",HBO+ Latin America
 http://15.204.246.24:8080/HBOPlusHD/index.m3u8
-
-#EXTINF:-1 tvg-id="HBOPlusLatinAmerica.us" tvg-name="HBO+ Latin America" group-title="Movies" tvg-language="spa" tvg-quality="1080p",HBO+ Latin America
-http://45.134.141.161:2200/ARG/HBO_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="HBOPlusLatinAmerica.us" tvg-name="HBO+ Latin America" group-title="Movies" tvg-language="spa" tvg-quality="1080p",HBO+ Latin America
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
@@ -2013,6 +2004,9 @@ https://jmp2.uk/plu-5cb0cae7a461406ffe3f5213.m3u8
 #EXTINF:-1 tvg-id="ParamountNetwork.nl" tvg-name="Paramount Network" group-title="Movies;Series" tvg-language="nld" tvg-quality="576i",Paramount Network
 http://195.184.91.188:8080/play/14/index.m3u8
 
+#EXTINF:-1 tvg-id="ParamountNetwork.pl" tvg-name="Paramount Network" group-title="Movies;Series" tvg-language="pol" tvg-quality="1080p",Paramount Network
+http://edge01.cdn.omxx.net/live/pl/pl/unit/paramount_channel_hd/index.m3u8
+
 #EXTINF:-1 tvg-id="ParamountNetwork.us" tvg-name="Paramount Network" group-title="Movies;Series" tvg-language="eng" tvg-quality="1080p",Paramount Network
 http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
 
@@ -2472,6 +2466,9 @@ http://119.166.53.110:85/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1
 http://video10.qtv.com.cn/drm/qtv3at/manifest.m3u8
 
 #EXTINF:-1 tvg-id="RaiMovie.it" tvg-name="Rai Movie" group-title="Movies" tvg-language="ita" tvg-quality="1080p",Rai Movie
+http://edge01.cdn.omxx.net/live/it/it/unit/rai-movie/index.m3u8
+
+#EXTINF:-1 tvg-id="RaiMovie.it" tvg-name="Rai Movie" group-title="Movies" tvg-language="ita" tvg-quality="1080p",Rai Movie
 http://team-tv.co:81/raimovie/index.m3u8
 
 #EXTINF:-1 tvg-id="RajDigitalPlus.in" tvg-name="Raj Digital Plus" group-title="Movies" tvg-language="tam" tvg-quality="1080p",Raj Digital Plus
@@ -2613,6 +2610,12 @@ http://109.169.87.42:8080/stream/26/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://109.169.87.42:8080/stream/18/index.m3u8
 
+#EXTINF:-1 tvg-id="SkyCinemaComedy.it" tvg-name="Sky Cinema Comedy" group-title="Movies" tvg-language="ita" tvg-quality="1080p",Sky Cinema Comedy
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-cinema-comedy/index.m3u8
+
+#EXTINF:-1 tvg-id="SkyCinemaDrama.it" tvg-name="Sky Cinema Drama" group-title="Movies" tvg-language="ita" tvg-quality="1080p",Sky Cinema Drama
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-cinema-drama/index.m3u8
+
 #EXTINF:-1 tvg-id="SkyCinemaDue.it" tvg-name="Sky Cinema Due" group-title="Movies" tvg-language="ita" tvg-quality="576i",Sky Cinema Due
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://109.169.87.42:8080/stream/10/index.m3u8
@@ -2628,6 +2631,24 @@ http://109.169.87.42:8080/stream/30/index.m3u8
 #EXTINF:-1 tvg-id="SkyCinemaUno.it" tvg-name="Sky Cinema Uno" group-title="Movies" tvg-language="ita" tvg-quality="576i",Sky Cinema Uno
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://109.169.87.42:8080/stream/2/index.m3u8
+
+#EXTINF:-1 tvg-id="SkyPrimafila1.it" tvg-name="Sky Primafila 1" group-title="Movies" tvg-language="ita" tvg-quality="1080p",Sky Primafila 1
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-1/index.m3u8
+
+#EXTINF:-1 tvg-id="SkyPrimafila10.it" tvg-name="Sky Primafila 10" group-title="Movies" tvg-language="ita" tvg-quality="1080p",Sky Primafila 10
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-10/index.m3u8
+
+#EXTINF:-1 tvg-id="SkyPrimafila16.it" tvg-name="Sky Primafila 16" group-title="Movies" tvg-language="ita" tvg-quality="1080p",Sky Primafila 16
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-16/index.m3u8
+
+#EXTINF:-1 tvg-id="SkyPrimafila2.it" tvg-name="Sky Primafila 2" group-title="Movies" tvg-language="ita" tvg-quality="1080p",Sky Primafila 2
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-2/index.m3u8
+
+#EXTINF:-1 tvg-id="SkyPrimafila4.it" tvg-name="Sky Primafila 4" group-title="Movies" tvg-language="ita" tvg-quality="1080p",Sky Primafila 4
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-4/index.m3u8
+
+#EXTINF:-1 tvg-id="SkyPrimafila5.it" tvg-name="Sky Primafila 5" group-title="Movies" tvg-language="ita" tvg-quality="1080p",Sky Primafila 5
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-5/index.m3u8
 
 #EXTINF:-1 tvg-id="SkyShowtime1.ro" tvg-name="SkyShowtime 1" group-title="Movies" tvg-language="eng;ron" tvg-quality="1080i",SkyShowtime 1
 https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi1%2Fusergendxn430rnd-got.htm
@@ -2661,37 +2682,6 @@ https://samitaorigin.tangotv.in/SONERICINEMA/SAMITAORIGIN/index.m3u8
 
 #EXTINF:-1 tvg-id="SonyCanalNovelas.us" tvg-name="Sony Canal Novelas" group-title="Movies" tvg-language="spa" tvg-quality="480i",Sony Canal Novelas
 https://a89829b8dca2471ab52ea9a57bc28a35.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/CanelaTV_SonyCanalNovelas/playlist.m3u8
-
-#EXTINF:-1 tvg-id="SonyChannel.ar" tvg-name="Sony Channel" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Sony Channel
-http://138.121.15.230:9002/SONY/index.m3u8
-
-#EXTINF:-1 tvg-id="SonyChannel.br" tvg-name="Sony Channel" group-title="Movies" tvg-language="por" tvg-quality="720p",Sony Channel
-http://170.83.16.50/SONY_CHANNEL/index.m3u8
-
-#EXTINF:-1 tvg-id="SonyChannel.br" tvg-name="Sony Channel" group-title="Movies" tvg-language="por" tvg-quality="720p",Sony Channel
-https://cdn-5.nxplay.com.br/SONY_CHANNEL/index.m3u8
-
-#EXTINF:-1 tvg-id="SonyChannel.br" tvg-name="Sony Channel" group-title="Movies" tvg-language="por" tvg-quality="720p",Sony Channel
-https://cdn-6.nxplay.com.br/SONY_CHANNEL/index.m3u8
-
-#EXTINF:-1 tvg-id="SonyChannel.br" tvg-name="Sony Channel" group-title="Movies" tvg-language="por" tvg-quality="720p",Sony Channel
-https://streaming.sattvgo.com.br/SONY_HD/playlist.m3u8
-
-#EXTINF:-1 tvg-id="SonyChannel.mx" tvg-name="Sony Channel" group-title="Movies" tvg-language="spa" tvg-quality="720p",Sony Channel
-https://streaming.onnethn.com/SONY_HD/index.m3u8
-
-#EXTINF:-1 tvg-id="SonyChannelAndes.us" tvg-name="Sony Channel Andes" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Sony Channel Andes
-http://15.204.246.24:8080/SonyHD/index.m3u8
-
-#EXTINF:-1 tvg-id="SonyChannelAndes.us" tvg-name="Sony Channel Andes" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Sony Channel Andes
-http://190.93.224.42/SONY-CHANNEL/index.m3u8
-
-#EXTINF:-1 tvg-id="SonyChannelAndes.us" tvg-name="Sony Channel Andes" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Sony Channel Andes
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
-http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/sonychannel.stream/playlist.m3u8
-
-#EXTINF:-1 tvg-id="SonyChannelAndes.us" tvg-name="Sony Channel Andes" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Sony Channel Andes
-https://cdnbarinas.tvzamora.com/sony/index.m3u8
 
 #EXTINF:-1 tvg-id="SonyMax.in" tvg-name="Sony Max" group-title="Movies" tvg-language="hin" tvg-quality="720p",Sony Max
 https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
@@ -2750,9 +2740,6 @@ http://213.91.179.28:8000/play/a0c9
 
 #EXTINF:-1 tvg-id="StarChannel.cl" tvg-name="Star Channel" group-title="Movies;Series" tvg-language="spa" tvg-quality="720p",Star Channel
 http://138.121.15.230:9002/STAR-CHANNEL/index.m3u8
-
-#EXTINF:-1 tvg-id="StarChannel.co" tvg-name="Star Channel" group-title="Movies;Series" tvg-language="spa" tvg-quality="1080p",Star Channel
-http://190.61.47.54:8000/play/a035/index.m3u8
 
 #EXTINF:-1 tvg-id="StarChannelLatinAmerica.us" tvg-name="Star Channel Latin America" group-title="Movies;Series" tvg-language="spa" tvg-quality="1080p",Star Channel Latin America
 http://15.204.246.24:8080/STARCHANNELHD/index.m3u8
@@ -2865,11 +2852,20 @@ http://tvsen7.aynascope.net/syfy/index.m3u8
 #EXTINF:-1 tvg-id="Tamasha.ir" tvg-name="Tamasha" group-title="Movies" tvg-language="fas" tvg-quality="1080p",Tamasha
 https://ncdn.telewebion.ir/hdtest/live/playlist.m3u8
 
+#EXTINF:-1 tvg-id="TCM.es" tvg-name="TCM" group-title="Movies" tvg-language="eng" tvg-quality="1080p",TCM
+http://edge01.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8
+
 #EXTINF:-1 tvg-id="TCM.us" tvg-name="TCM" group-title="Classic;Movies" tvg-language="eng" tvg-quality="720p",TCM
 https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
 
+#EXTINF:-1 tvg-id="TCM.us" tvg-name="TCM" group-title="Classic;Movies" tvg-language="eng" tvg-quality="432p",TCM
+https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_3_1928000.m3u8
+
 #EXTINF:-1 tvg-id="TCM.us" tvg-name="TCM" group-title="Classic;Movies" tvg-language="eng" tvg-quality="720p",TCM
 https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5128000.m3u8
+
+#EXTINF:-1 tvg-id="TCM.us" tvg-name="TCM" group-title="Classic;Movies" tvg-language="eng" tvg-quality="432p",TCM
+https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_3_1928000.m3u8
 
 #EXTINF:-1 tvg-id="TCMCinema.fr" tvg-name="TCM Cinema" group-title="Movies" tvg-language="eng;fra" tvg-quality="720p",TCM Cinema
 http://edge01.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8

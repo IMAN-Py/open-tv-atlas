@@ -305,9 +305,6 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnew
 #EXTINF:-1 tvg-id="CNMTV.sn" tvg-name="CNM TV" group-title="General" tvg-language="fra" tvg-quality="720p",CNM TV
 https://stream.sen-gt.com/cnmtv/myStream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ComediePlus.fr" tvg-name="Comedie+" group-title="Comedy" tvg-language="eng;fra" tvg-quality="1080p",Comedie+
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1928514641c723cfdf588b
-
 #EXTINF:-1 tvg-id="ComedyCentral.fr" tvg-name="Comedy Central" group-title="Comedy" tvg-language="fra" tvg-quality="720p",Comedy Central
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central/live.livx/playlist.m3u8
 
@@ -513,7 +510,7 @@ https://i24newsfrench-cdn.encoders.immergo.tv/master.m3u8
 #EXTINF:-1 tvg-id="IBMSoulTV.gn" tvg-name="IBM Soul TV" group-title="Movies" tvg-language="fra" tvg-quality="1080p",IBM Soul TV
 https://playtv4k.live/live/ibmsoultv/index.m3u8
 
-#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="Uncategorized" tvg-language="fra" tvg-quality="1080p",Ici Radio-Canada Tele
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="General" tvg-language="fra" tvg-quality="1080p",Ici Radio-Canada Tele
 https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master.m3u8
 
 #EXTINF:-1 tvg-id="IciRDI.ca" tvg-name="Ici RDI" group-title="News" tvg-language="fra" tvg-quality="720p",Ici RDI
@@ -1222,10 +1219,10 @@ http://edge01.cdn.omxx.net/live/ar/dz/xx/canal_algerie/index.m3u8
 #EXTINF:-1 tvg-id="TV3V.fr" tvg-name="TV3V" group-title="General" tvg-language="fra" tvg-quality="720p",TV3V
 https://tv3v.live-kd.com/live/tv3v/livestream/index.m3u8
 
-#EXTINF:-1 tvg-id="TV5QuebecCanada.ca" tvg-name="TV5 Quebec Canada" group-title="Uncategorized" tvg-language="fra" tvg-quality="1080p",TV5 Quebec Canada
+#EXTINF:-1 tvg-id="TV5QuebecCanada.ca" tvg-name="TV5 Quebec Canada" group-title="Culture;General" tvg-language="fra" tvg-quality="1080p",TV5 Quebec Canada
 http://23.133.220.149/TV5/index.m3u8
 
-#EXTINF:-1 tvg-id="TV5Unis.ca" tvg-name="TV5 Unis" group-title="Uncategorized" tvg-language="fra" tvg-quality="1080p",TV5 Unis
+#EXTINF:-1 tvg-id="TV5Unis.ca" tvg-name="TV5 Unis" group-title="General" tvg-language="fra" tvg-quality="1080p",TV5 Unis
 http://23.133.220.149/Unis_TV/index.m3u8
 
 #EXTINF:-1 tvg-id="TV5MondeAfrica.fr" tvg-name="TV5Monde Africa" group-title="Uncategorized" tvg-language="fra" tvg-quality="720p",TV5Monde Africa

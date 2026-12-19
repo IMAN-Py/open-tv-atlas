@@ -43,6 +43,9 @@ https://cdn.streamlane.tv/hls/aghanitv/index.m3u8
 #EXTINF:-1 tvg-id="AghapyTV.eg" tvg-name="Aghapy TV" group-title="Religious" tvg-language="ara" tvg-quality="1080p",Aghapy TV
 https://5b622f07944df.streamlock.net/aghapy.tv/aghapy.smil/playlist.m3u8
 
+#EXTINF:-1 tvg-id="AICTV.ye" tvg-name="AIC TV" group-title="General" tvg-language="ara" tvg-quality="576p",AIC TV
+http://edge01.cdn.omxx.net/live/ar/ye/xx/aden_almustakilla/index.m3u8
+
 #EXTINF:-1 tvg-id="AjmanTV.ae" tvg-name="Ajman TV" group-title="General" tvg-language="ara;eng" tvg-quality="1080p",Ajman TV
 https://cdn1.logichost.in/ajmantv/live/playlist.m3u8
 
@@ -349,6 +352,9 @@ http://edge01.cdn.omxx.net/live/ar/kw/xx/albawadi/index.m3u8
 #EXTINF:-1 tvg-id="AlFadyTV.us" tvg-name="Al-Fady TV" group-title="Religious" tvg-language="ara" tvg-quality="1080p",Al-Fady TV
 https://5d658d7e9f562.streamlock.net/alfadytv.tv/alfadytv.smil/playlist.m3u8
 
+#EXTINF:-1 tvg-id="AlHawyah.ye" tvg-name="Al-Hawyah" group-title="Uncategorized" tvg-language="ara" tvg-quality="576p",Al-Hawyah
+http://edge01.cdn.omxx.net/live/ar/ye/xx/alhawyah/index.m3u8
+
 #EXTINF:-1 tvg-id="AlImanTV.lb" tvg-name="Al-Iman TV" group-title="Religious" tvg-language="ara" tvg-quality="240p",Al-Iman TV
 https://svs.itworkscdn.net/alimanlive/imantv.smil/playlist.m3u8
 
@@ -510,6 +516,12 @@ http://edge01.cdn.omxx.net/live/ar/kw/xx/alshahed/index.m3u8
 
 #EXTINF:-1 tvg-id="AltaghierTV.jo" tvg-name="Altaghier TV" group-title="News" tvg-language="ara" tvg-quality="1080p",Altaghier TV
 https://jmc-live.ercdn.net/altaghier/altaghier.m3u8
+
+#EXTINF:-1 tvg-id="Althania.sy" tvg-name="Althania" group-title="General" tvg-language="ara" tvg-quality="1080p",Althania
+https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Althania.sy" tvg-name="Althania" group-title="General" tvg-language="ara" tvg-quality="576i",Althania
+https://qmcconnect.qa/api/StreamServices/arabictvsyria2/master.m3u8
 
 #EXTINF:-1 tvg-id="AlwesamTV.sa" tvg-name="Alwesam TV" group-title="Uncategorized" tvg-language="ara" tvg-quality="1080p",Alwesam TV
 https://stream.addresses-sat.com/Alwesam/index.m3u8
@@ -868,6 +880,9 @@ http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_news/index.m3u8
 
 #EXTINF:-1 tvg-id="Fairuz.sa" tvg-name="Fairuz" group-title="Music" tvg-language="ara" tvg-quality="1080p",Fairuz
 https://shd-amg-fast.edgenextcdn.net/tx029/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FajerTV1.ps" tvg-name="Fajer TV 1" group-title="General" tvg-language="ara" tvg-quality="1080p",Fajer TV 1
+https://balance.footballii.ir/hls2/ozfest.m3u8
 
 #EXTINF:-1 tvg-id="FajerTV1.ps" tvg-name="Fajer TV 1" group-title="General" tvg-language="ara" tvg-quality="1080p",Fajer TV 1
 https://e.siar.us/live/ozfest.m3u8

@@ -81,6 +81,9 @@ https://srv1964792.hstgr.cloud/tv/index.m3u8
 #EXTINF:-1 tvg-id="GMSTV.sn" tvg-name="GMS TV" group-title="General" tvg-language="fra" tvg-quality="1080p",GMS TV
 https://acasmedia6.acangroup.org/gmstv/gmstv_output/playlist.m3u8
 
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="General" tvg-language="fra" tvg-quality="1080p",Ici Radio-Canada Tele
+https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master.m3u8
+
 #EXTINF:-1 tvg-id="KabackTV.gn" tvg-name="Kaback TV" group-title="General" tvg-language="fra" tvg-quality="1080p",Kaback TV
 https://broadlio.com/hls/tv/kaback-tv.m3u8
 
@@ -219,6 +222,12 @@ http://edge01.cdn.omxx.net/live/ar/dz/xx/canal_algerie/index.m3u8
 
 #EXTINF:-1 tvg-id="TV3V.fr" tvg-name="TV3V" group-title="General" tvg-language="fra" tvg-quality="720p",TV3V
 https://tv3v.live-kd.com/live/tv3v/livestream/index.m3u8
+
+#EXTINF:-1 tvg-id="TV5QuebecCanada.ca" tvg-name="TV5 Quebec Canada" group-title="Culture;General" tvg-language="fra" tvg-quality="1080p",TV5 Quebec Canada
+http://23.133.220.149/TV5/index.m3u8
+
+#EXTINF:-1 tvg-id="TV5Unis.ca" tvg-name="TV5 Unis" group-title="General" tvg-language="fra" tvg-quality="1080p",TV5 Unis
+http://23.133.220.149/Unis_TV/index.m3u8
 
 #EXTINF:-1 tvg-id="TV5MondeEurope.fr" tvg-name="TV5Monde Europe" group-title="General" tvg-language="fra" tvg-quality="1080p",TV5Monde Europe
 http://45.14.84.37/tv5monde/index.m3u8

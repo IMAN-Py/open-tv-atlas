@@ -290,12 +290,6 @@ https://reflect-batv.cablecast.tv/live-5/live/live.m3u8
 #EXTINF:-1 tvg-id="BATVPublicChannel.us" tvg-name="BATV Public Channel" group-title="General" tvg-language="eng" tvg-quality="1080p",BATV Public Channel
 https://livestream.telvue.com/billerica1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 
-#EXTINF:-1 tvg-id="BBCFourCBeebies.uk" tvg-name="BBC Four/CBeebies" group-title="Animation;General;Kids" tvg-language="eng" tvg-quality="720p",BBC Four/CBeebies
-http://193.46.58.239:8080/CbeebiesHD/index.m3u8
-
-#EXTINF:-1 tvg-id="BBCOne.uk" tvg-name="BBC One" group-title="General" tvg-language="eng" tvg-quality="720p",BBC One
-http://193.239.186.231/BBC1/index.m3u8
-
 #EXTINF:-1 tvg-id="BBCOne.uk" tvg-name="BBC One" group-title="General" tvg-language="eng" tvg-quality="720p",BBC One
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
 
@@ -500,9 +494,6 @@ https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_no
 #EXTINF:-1 tvg-id="BBCTwo.uk" tvg-name="BBC Two" group-title="General" tvg-language="eng" tvg-quality="540p",BBC Two
 https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_northern_ireland_hd/pc_hd_abr_v2.m3u8
 
-#EXTINF:-1 tvg-id="BBCUHD4.uk" tvg-name="BBC UHD 4" group-title="General" tvg-language="eng" tvg-quality="720p",BBC UHD 4
-http://45.14.84.37/bbc4/index.m3u8
-
 #EXTINF:-1 tvg-id="BCSStarCrossTV.ng" tvg-name="BCS StarCross TV" group-title="General" tvg-language="eng" tvg-quality="576p",BCS StarCross TV
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_001/Stream/playlist.m3u8
 
@@ -568,6 +559,48 @@ https://vids1.intacs.com/caribbeanhot7tv/ch7-1.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CAtv.pr" tvg-name="CAtv" group-title="General" tvg-language="eng;spa" tvg-quality="1080p",CAtv
 https://video2.getstreamhosting.com:19360/8216/8216.m3u8
+
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
+https://cbcrclinear-tor.akamaized.net/hls/live/2042755/CBCRCLINEAR_TOR_1/master5.m3u8
+
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
+https://cbcrclinear-tor.akamaized.net/hls/live/2042756/CBCRCLINEAR_TOR_2/master5.m3u8
+
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
+https://cbcrclinear-tor.akamaized.net/hls/live/2042757/CBCRCLINEAR_TOR_3/master5.m3u8
+
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
+https://cbcrclinear-tor.akamaized.net/hls/live/2042758/CBCRCLINEAR_TOR_4/master5.m3u8
+
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
+https://cbcrclinear-tor.akamaized.net/hls/live/2042759/CBCRCLINEAR_TOR_5/master5.m3u8
+
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
+https://cbcrclinear-tor.akamaized.net/hls/live/2042760/CBCRCLINEAR_TOR_6/master5.m3u8
+
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
+https://cbcrclinear-tor.akamaized.net/hls/live/2042761/CBCRCLINEAR_TOR_7/master5.m3u8
+
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
+https://cbcrclinear-tor.akamaized.net/hls/live/2042762/CBCRCLINEAR_TOR_8/master5.m3u8
+
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
+https://cbcrclinear-tor.akamaized.net/hls/live/2042763/CBCRCLINEAR_TOR_9/master5.m3u8
+
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
+https://cbcrclinear-tor.akamaized.net/hls/live/2042764/CBCRCLINEAR_TOR_10/master5.m3u8
+
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
+https://cbcrclinear-tor.akamaized.net/hls/live/2042765/CBCRCLINEAR_TOR_11/master5.m3u8
+
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
+https://cbcrclinear-tor.akamaized.net/hls/live/2042766/CBCRCLINEAR_TOR_12/master5.m3u8
+
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
+https://cbcrclinear-tor.akamaized.net/hls/live/2042767/CBCRCLINEAR_TOR_13/master5.m3u8
+
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
+https://cbcrclinear-tor.akamaized.net/hls/live/2042768/CBCRCLINEAR_TOR_14/master5.m3u8
 
 #EXTINF:-1 tvg-id="CBCTV8.bb" tvg-name="CBC TV8" group-title="General" tvg-language="eng" tvg-quality="1080p",CBC TV8
 https://1740288887.rsc.cdn77.org/1740288887/index.m3u8
@@ -748,6 +781,9 @@ https://10gb1.acangroup.org:1929/crtv/crtv_all/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CTBPerth.au" tvg-name="CTB Perth" group-title="General" tvg-language="eng" tvg-quality="720p",CTB Perth
 https://live.ctbperth.net.au/hls/0/stream.m3u8
+
+#EXTINF:-1 tvg-id="CTV.ca" tvg-name="CTV" group-title="General" tvg-language="eng" tvg-quality="720p",CTV
+http://stream.cammonitorplus.net/1712/index.m3u8
 
 #EXTINF:-1 tvg-id="CTV2Atlantic.ca" tvg-name="CTV 2 Atlantic" group-title="General" tvg-language="eng" tvg-quality="720p",CTV 2 Atlantic
 http://stream.cammonitorplus.net/1731/index.m3u8
@@ -1504,8 +1540,26 @@ https://reflect-tampa-bay-community.cablecast.tv/live-16/live/live.m3u8
 #EXTINF:-1 tvg-id="TBS.us" tvg-name="TBS" group-title="General" tvg-language="eng;spa" tvg-quality="720p",TBS
 https://turnerlive.warnermediacdn.com/hls/live/2023172/tbseast/slate/VIDEO_0_3564000.m3u8
 
+#EXTINF:-1 tvg-id="TBS.us" tvg-name="TBS" group-title="General" tvg-language="eng;spa" tvg-quality="480p",TBS
+https://turnerlive.warnermediacdn.com/hls/live/2023172/tbseast/slate/VIDEO_2_1964000.m3u8
+
+#EXTINF:-1 tvg-id="TBS.us" tvg-name="TBS" group-title="General" tvg-language="eng;spa" tvg-quality="360p",TBS
+https://turnerlive.warnermediacdn.com/hls/live/2023172/tbseast/slate/VIDEO_3_1464000.m3u8
+
+#EXTINF:-1 tvg-id="TBS.us" tvg-name="TBS" group-title="General" tvg-language="eng;spa" tvg-quality="360p",TBS
+https://turnerlive.warnermediacdn.com/hls/live/2023172/tbseast/slate/VIDEO_4_1064000.m3u8
+
 #EXTINF:-1 tvg-id="TBS.us" tvg-name="TBS" group-title="General" tvg-language="eng;por;spa" tvg-quality="720p",TBS
 https://turnerlive.warnermediacdn.com/hls/live/2023174/tbswest/slate/VIDEO_0_3564000.m3u8
+
+#EXTINF:-1 tvg-id="TBS.us" tvg-name="TBS" group-title="General" tvg-language="eng;por;spa" tvg-quality="480p",TBS
+https://turnerlive.warnermediacdn.com/hls/live/2023174/tbswest/slate/VIDEO_2_1964000.m3u8
+
+#EXTINF:-1 tvg-id="TBS.us" tvg-name="TBS" group-title="General" tvg-language="eng;por;spa" tvg-quality="360p",TBS
+https://turnerlive.warnermediacdn.com/hls/live/2023174/tbswest/slate/VIDEO_3_1464000.m3u8
+
+#EXTINF:-1 tvg-id="TBS.us" tvg-name="TBS" group-title="General" tvg-language="eng;por;spa" tvg-quality="360p",TBS
+https://turnerlive.warnermediacdn.com/hls/live/2023174/tbswest/slate/VIDEO_4_1064000.m3u8
 
 #EXTINF:-1 tvg-id="TeleHaiti.ht" tvg-name="Tele Haiti" group-title="General" tvg-language="eng;fra;hat" tvg-quality="1088p",Tele Haiti
 http://66.175.238.147:1935/live/myStream/playlist.m3u8
@@ -1544,6 +1598,9 @@ https://jmp2.uk/plu-69afef4b0306b277744de1e4.m3u8
 #EXTINF:-1 tvg-id="TheMontereyChannel.us" tvg-name="The Monterey Channel" group-title="General" tvg-language="eng;spa" tvg-quality="720p",The Monterey Channel
 https://dlttx48mxf9m3.cloudfront.net/vod_clients/amp/live/ch3/video.m3u8
 
+#EXTINF:-1 tvg-id="TLN.ca" tvg-name="TLN" group-title="General" tvg-language="eng" tvg-quality="720p",TLN
+https://uni01rtmp.tulix.tv/kqsltv/kqsltv/playlist.m3u8
+
 #EXTINF:-1 tvg-id="TNLTV.lk" tvg-name="TNL TV" group-title="General" tvg-language="eng;sin" tvg-quality="576p",TNL TV
 https://str001.peotv.lk/ndrm/live/tv-supreme/master.m3u8
 
@@ -1553,11 +1610,26 @@ http://212.5.144.156/tnt/index.m3u8
 #EXTINF:-1 tvg-id="TNT.us" tvg-name="TNT" group-title="General" tvg-language="eng;spa" tvg-quality="720p",TNT
 https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_0_3564000.m3u8
 
+#EXTINF:-1 tvg-id="TNT.us" tvg-name="TNT" group-title="General" tvg-language="eng;spa" tvg-quality="480p",TNT
+https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_2_1964000.m3u8
+
+#EXTINF:-1 tvg-id="TNT.us" tvg-name="TNT" group-title="General" tvg-language="eng;spa" tvg-quality="360p",TNT
+https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_3_1464000.m3u8
+
+#EXTINF:-1 tvg-id="TNT.us" tvg-name="TNT" group-title="General" tvg-language="eng;spa" tvg-quality="360p",TNT
+https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_4_1064000.m3u8
+
 #EXTINF:-1 tvg-id="TNT.us" tvg-name="TNT" group-title="General" tvg-language="eng;por;spa" tvg-quality="720p",TNT
 https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_0_3564000.m3u8
 
-#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="General" tvg-language="eng;spa" tvg-quality="1080p",TNT Latin America
-http://181.78.211.244:8005/play/a09g/index.m3u8
+#EXTINF:-1 tvg-id="TNT.us" tvg-name="TNT" group-title="General" tvg-language="eng;por;spa" tvg-quality="480p",TNT
+https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_2_1964000.m3u8
+
+#EXTINF:-1 tvg-id="TNT.us" tvg-name="TNT" group-title="General" tvg-language="eng;por;spa" tvg-quality="360p",TNT
+https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_3_1464000.m3u8
+
+#EXTINF:-1 tvg-id="TNT.us" tvg-name="TNT" group-title="General" tvg-language="eng;por;spa" tvg-quality="360p",TNT
+https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_4_1064000.m3u8
 
 #EXTINF:-1 tvg-id="TooroTV.ug" tvg-name="Tooro TV" group-title="General" tvg-language="eng;lug;ttj" tvg-quality="1080p",Tooro TV
 https://media.hydeinnovations.com/Tooro_TV-srt/index.m3u8
@@ -1565,8 +1637,26 @@ https://media.hydeinnovations.com/Tooro_TV-srt/index.m3u8
 #EXTINF:-1 tvg-id="truTV.us" tvg-name="truTV" group-title="General" tvg-language="eng" tvg-quality="720p",truTV
 https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_0_3564000.m3u8
 
+#EXTINF:-1 tvg-id="truTV.us" tvg-name="truTV" group-title="General" tvg-language="eng" tvg-quality="480p",truTV
+https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_2_1964000.m3u8
+
+#EXTINF:-1 tvg-id="truTV.us" tvg-name="truTV" group-title="General" tvg-language="eng" tvg-quality="360p",truTV
+https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_3_1464000.m3u8
+
+#EXTINF:-1 tvg-id="truTV.us" tvg-name="truTV" group-title="General" tvg-language="eng" tvg-quality="360p",truTV
+https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_4_1064000.m3u8
+
 #EXTINF:-1 tvg-id="truTV.us" tvg-name="truTV" group-title="General" tvg-language="eng" tvg-quality="720p",truTV
 https://turnerlive.warnermediacdn.com/hls/live/2023178/truwest/slate/VIDEO_0_3564000.m3u8
+
+#EXTINF:-1 tvg-id="truTV.us" tvg-name="truTV" group-title="General" tvg-language="eng" tvg-quality="480p",truTV
+https://turnerlive.warnermediacdn.com/hls/live/2023178/truwest/slate/VIDEO_2_1964000.m3u8
+
+#EXTINF:-1 tvg-id="truTV.us" tvg-name="truTV" group-title="General" tvg-language="eng" tvg-quality="360p",truTV
+https://turnerlive.warnermediacdn.com/hls/live/2023178/truwest/slate/VIDEO_3_1464000.m3u8
+
+#EXTINF:-1 tvg-id="truTV.us" tvg-name="truTV" group-title="General" tvg-language="eng" tvg-quality="360p",truTV
+https://turnerlive.warnermediacdn.com/hls/live/2023178/truwest/slate/VIDEO_4_1064000.m3u8
 
 #EXTINF:-1 tvg-id="TshwaneTV.za" tvg-name="Tshwane TV" group-title="Entertainment;Family;General" tvg-language="eng" tvg-quality="576p",Tshwane TV
 https://cdn.freevisiontv.co.za/sttv/smil:tshwane.stream.smil/playlist.m3u8
@@ -1668,6 +1758,10 @@ https://goliveafrica.media:9998/live/62580d78ac508/index.m3u8
 
 #EXTINF:-1 tvg-id="UTVAfrica.ng" tvg-name="UTV Africa" group-title="General" tvg-language="eng" tvg-quality="720p",UTV Africa
 https://oqgdro3xd4rm-hls-live.5centscdn.com/tfmediacastlivestreamUTV/8f263182c36c7e5c56a986bf770091e3.sdp/playlist.m3u8
+
+#EXTINF:-1 tvg-id="UvagutTV.ca" tvg-name="Uvagut TV" group-title="General" tvg-language="eng;iku" tvg-quality="1080p",Uvagut TV
+#EXTVLCOPT:http-referrer=https://www.uvagut.tv/
+https://hls.uvagut.tv/hls/uvagut/playlist.m3u8
 
 #EXTINF:-1 tvg-id="VCAT.us" tvg-name="VCAT" group-title="General" tvg-language="eng" tvg-quality="480p",VCAT
 https://vallejo.cablecast.tv/live-3/live/live.m3u8

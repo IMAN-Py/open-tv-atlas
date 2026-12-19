@@ -433,8 +433,11 @@ https://castus-vod-dev.s3.amazonaws.com/vod_clients/athens/live/ch2/video.m3u8
 #EXTINF:-1 tvg-id="AdinkraTV.gh" tvg-name="Adinkra TV" group-title="Uncategorized" tvg-language="eng" tvg-quality="1080p",Adinkra TV
 https://59d39900ebfb8.streamlock.net/adinkratvny/adinkratvny/playlist.m3u8
 
-#EXTINF:-1 tvg-id="AdultSwim.us" tvg-name="Adult Swim" group-title="Entertainment" tvg-language="eng;spa" tvg-quality="1080p",Adult Swim
+#EXTINF:-1 tvg-id="AdultSwim.us" tvg-name="Adult Swim" group-title="Entertainment" tvg-language="eng;spa" tvg-quality="720p",Adult Swim
 https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8
+
+#EXTINF:-1 tvg-id="AdultSwim.us" tvg-name="Adult Swim" group-title="Entertainment" tvg-language="eng;spa" tvg-quality="720p",Adult Swim
+https://turnerlive.warnermediacdn.com/hls/live/2023185/aswest/noslate/VIDEO_1_5128000.m3u8
 
 #EXTINF:-1 tvg-id="AdultSwimAquaTeenHungerForce.us" tvg-name="Adult Swim Aqua Teen Hunger Force" group-title="Animation" tvg-language="eng" tvg-quality="1080p",Adult Swim Aqua Teen Hunger Force
 https://adultswim-vodlive.cdn.turner.com/live/aqua-teen/stream.m3u8
@@ -944,6 +947,9 @@ https://aweencore-vizio.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Awkward.se" tvg-name="Awkward" group-title="Comedy" tvg-language="dan;eng" tvg-quality="720p",Awkward
 https://jmp2.uk/plu-61c0925c738ecd000882450a.m3u8
 
+#EXTINF:-1 tvg-id="AXN.es" tvg-name="AXN" group-title="Movies" tvg-language="eng;spa" tvg-quality="720p",AXN
+http://edge01.cdn.omxx.net/live/es/es/unit/axn_hd/index.m3u8
+
 #EXTINF:-1 tvg-id="AXNCEE.es" tvg-name="AXN CEE" group-title="Movies" tvg-language="eng" tvg-quality="1080i",AXN CEE
 http://92.83.151.161:8808/play/a049/index.m3u8
 
@@ -1043,17 +1049,11 @@ https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_four_h
 #EXTINF:-1 tvg-id="BBCFour.uk" tvg-name="BBC Four" group-title="Culture;Documentary" tvg-language="eng" tvg-quality="720p",BBC Four
 https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_four_hd/pc_hd_abr_v2.m3u8
 
-#EXTINF:-1 tvg-id="BBCFourCBeebies.uk" tvg-name="BBC Four/CBeebies" group-title="Animation;General;Kids" tvg-language="eng" tvg-quality="720p",BBC Four/CBeebies
-http://193.46.58.239:8080/CbeebiesHD/index.m3u8
-
 #EXTINF:-1 tvg-id="BBCHomeGarden.us" tvg-name="BBC Home & Garden" group-title="Lifestyle" tvg-language="eng" tvg-quality="1080p",BBC Home & Garden
 https://d11r33s5i066xh.cloudfront.net/playlist.m3u8
 
 #EXTINF:-1 tvg-id="BBCNews.uk" tvg-name="BBC News" group-title="News" tvg-language="eng" tvg-quality="1080p",BBC News
 http://23.237.104.106:8080/USA_BBC_NEWS/index.m3u8
-
-#EXTINF:-1 tvg-id="BBCNews.uk" tvg-name="BBC News" group-title="News" tvg-language="eng" tvg-quality="1080p",BBC News
-http://45.153.96.44:8001
 
 #EXTINF:-1 tvg-id="BBCNews.uk" tvg-name="BBC News" group-title="News" tvg-language="eng" tvg-quality="1080p",BBC News
 https://b638a299.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQkJDTmV3c19ITFM/playlist.m3u8
@@ -1087,9 +1087,6 @@ https://vs-hls-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_ch
 
 #EXTINF:-1 tvg-id="BBCNews.uk" tvg-name="BBC News" group-title="News" tvg-language="eng" tvg-quality="720p",BBC News
 https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/mobile_wifi_main_hd_abr_v2.m3u8
-
-#EXTINF:-1 tvg-id="BBCOne.uk" tvg-name="BBC One" group-title="General" tvg-language="eng" tvg-quality="720p",BBC One
-http://193.239.186.231/BBC1/index.m3u8
 
 #EXTINF:-1 tvg-id="BBCOne.uk" tvg-name="BBC One" group-title="General" tvg-language="eng" tvg-quality="720p",BBC One
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
@@ -1294,9 +1291,6 @@ https://vs-hls-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_hd/
 
 #EXTINF:-1 tvg-id="BBCTwo.uk" tvg-name="BBC Two" group-title="General" tvg-language="eng" tvg-quality="720p",BBC Two
 https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_northern_ireland_hd/mobile_wifi_main_hd_abr_v2.m3u8
-
-#EXTINF:-1 tvg-id="BBCUHD4.uk" tvg-name="BBC UHD 4" group-title="General" tvg-language="eng" tvg-quality="720p",BBC UHD 4
-http://45.14.84.37/bbc4/index.m3u8
 
 #EXTINF:-1 tvg-id="BeachTVFloridaAlabama.us" tvg-name="Beach TV Florida & Alabama" group-title="Travel" tvg-language="eng" tvg-quality="720p",Beach TV Florida & Alabama
 http://media4.tripsmarter.com:1935/LiveTV/DTVHD/playlist.m3u8
@@ -1839,14 +1833,11 @@ http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8
 #EXTINF:-1 tvg-id="CartoonNetwork.us" tvg-name="Cartoon Network" group-title="Animation;Kids" tvg-language="eng;por;spa" tvg-quality="1080p",Cartoon Network
 http://212.5.144.156:8080/cartoon/index.m3u8
 
-#EXTINF:-1 tvg-id="CartoonNetwork.us" tvg-name="Cartoon Network" group-title="Animation;Kids" tvg-language="eng;spa" tvg-quality="1080p",Cartoon Network
+#EXTINF:-1 tvg-id="CartoonNetwork.us" tvg-name="Cartoon Network" group-title="Animation;Kids" tvg-language="eng;spa" tvg-quality="720p",Cartoon Network
 https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8
 
 #EXTINF:-1 tvg-id="CartoonNetworkAsia.sg" tvg-name="Cartoon Network Asia" group-title="Animation;Kids" tvg-language="eng;tha" tvg-quality="1080i",Cartoon Network Asia
 http://103.148.210.190:8000/play/a14r
-
-#EXTINF:-1 tvg-id="CartoonNetworkAsia.sg" tvg-name="Cartoon Network Asia" group-title="Animation;Kids" tvg-language="eng;tha" tvg-quality="1080i",Cartoon Network Asia
-http://103.253.74.210:7070/stream/118/index.m3u8
 
 #EXTINF:-1 tvg-id="CartoonNetworkAsia.sg" tvg-name="Cartoon Network Asia" group-title="Animation;Kids" tvg-language="eng;vie" tvg-quality="720p",Cartoon Network Asia
 http://antm.dynu.net:14285/rtp/232.84.1.16:8070
@@ -1901,46 +1892,46 @@ https://cbcrclinear-tor.akamaized.net/hls/live/2042769/geo_allow_ca/CBCRCLINEAR_
 #EXTINF:-1 tvg-id="CBCNewsNetwork.ca" tvg-name="CBC News Network" group-title="News" tvg-language="eng" tvg-quality="1080p",CBC News Network
 https://d2ny9lo79ujali.cloudfront.net/CBC_News_International.m3u8
 
-#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="Uncategorized" tvg-language="eng" tvg-quality="720p",CBC Television
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
 https://cbcrclinear-tor.akamaized.net/hls/live/2042755/CBCRCLINEAR_TOR_1/master5.m3u8
 
-#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="Uncategorized" tvg-language="eng" tvg-quality="720p",CBC Television
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
 https://cbcrclinear-tor.akamaized.net/hls/live/2042756/CBCRCLINEAR_TOR_2/master5.m3u8
 
-#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="Uncategorized" tvg-language="eng" tvg-quality="720p",CBC Television
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
 https://cbcrclinear-tor.akamaized.net/hls/live/2042757/CBCRCLINEAR_TOR_3/master5.m3u8
 
-#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="Uncategorized" tvg-language="eng" tvg-quality="720p",CBC Television
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
 https://cbcrclinear-tor.akamaized.net/hls/live/2042758/CBCRCLINEAR_TOR_4/master5.m3u8
 
-#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="Uncategorized" tvg-language="eng" tvg-quality="720p",CBC Television
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
 https://cbcrclinear-tor.akamaized.net/hls/live/2042759/CBCRCLINEAR_TOR_5/master5.m3u8
 
-#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="Uncategorized" tvg-language="eng" tvg-quality="720p",CBC Television
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
 https://cbcrclinear-tor.akamaized.net/hls/live/2042760/CBCRCLINEAR_TOR_6/master5.m3u8
 
-#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="Uncategorized" tvg-language="eng" tvg-quality="720p",CBC Television
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
 https://cbcrclinear-tor.akamaized.net/hls/live/2042761/CBCRCLINEAR_TOR_7/master5.m3u8
 
-#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="Uncategorized" tvg-language="eng" tvg-quality="720p",CBC Television
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
 https://cbcrclinear-tor.akamaized.net/hls/live/2042762/CBCRCLINEAR_TOR_8/master5.m3u8
 
-#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="Uncategorized" tvg-language="eng" tvg-quality="720p",CBC Television
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
 https://cbcrclinear-tor.akamaized.net/hls/live/2042763/CBCRCLINEAR_TOR_9/master5.m3u8
 
-#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="Uncategorized" tvg-language="eng" tvg-quality="720p",CBC Television
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
 https://cbcrclinear-tor.akamaized.net/hls/live/2042764/CBCRCLINEAR_TOR_10/master5.m3u8
 
-#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="Uncategorized" tvg-language="eng" tvg-quality="720p",CBC Television
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
 https://cbcrclinear-tor.akamaized.net/hls/live/2042765/CBCRCLINEAR_TOR_11/master5.m3u8
 
-#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="Uncategorized" tvg-language="eng" tvg-quality="720p",CBC Television
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
 https://cbcrclinear-tor.akamaized.net/hls/live/2042766/CBCRCLINEAR_TOR_12/master5.m3u8
 
-#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="Uncategorized" tvg-language="eng" tvg-quality="720p",CBC Television
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
 https://cbcrclinear-tor.akamaized.net/hls/live/2042767/CBCRCLINEAR_TOR_13/master5.m3u8
 
-#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="Uncategorized" tvg-language="eng" tvg-quality="720p",CBC Television
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
 https://cbcrclinear-tor.akamaized.net/hls/live/2042768/CBCRCLINEAR_TOR_14/master5.m3u8
 
 #EXTINF:-1 tvg-id="CBCTV8.bb" tvg-name="CBC TV8" group-title="General" tvg-language="eng" tvg-quality="1080p",CBC TV8
@@ -2505,7 +2496,7 @@ https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlis
 #EXTINF:-1 tvg-id="CNN.us" tvg-name="CNN" group-title="News" tvg-language="eng" tvg-quality="720p",CNN
 http://212.5.144.156:8080/cnn/index.m3u8
 
-#EXTINF:-1 tvg-id="CNN.us" tvg-name="CNN" group-title="News" tvg-language="eng" tvg-quality="1080p",CNN
+#EXTINF:-1 tvg-id="CNN.us" tvg-name="CNN" group-title="News" tvg-language="eng" tvg-quality="720p",CNN
 https://turnerlive.warnermediacdn.com/hls/live/2023181/toonwest/noslate/VIDEO_1_5128000.m3u8
 
 #EXTINF:-1 tvg-id="CNN.us" tvg-name="CNN" group-title="News" tvg-language="eng" tvg-quality="720p",CNN
@@ -2540,9 +2531,6 @@ https://pb-ab2qxzv3xf291.akamaized.net/Cold_Case_Files.m3u8
 
 #EXTINF:-1 tvg-id="CollierTV.us" tvg-name="Collier TV" group-title="Legislative" tvg-language="eng" tvg-quality="720p",Collier TV
 https://reflect-collier-countyboc.cablecast.tv/live-4/live/stream-1/live.m3u8
-
-#EXTINF:-1 tvg-id="ComediePlus.fr" tvg-name="Comedie+" group-title="Comedy" tvg-language="eng;fra" tvg-quality="1080p",Comedie+
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1928514641c723cfdf588b
 
 #EXTINF:-1 tvg-id="ComedyCentral.se" tvg-name="Comedy Central" group-title="Comedy" tvg-language="dan;eng" tvg-quality="720p",Comedy Central
 https://jmp2.uk/plu-61c0989431084d0007eab12d.m3u8
@@ -2603,9 +2591,6 @@ https://2-fss-1.themediacdn.com/pl_122/206280-3059514-1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="COStv.us" tvg-name="COStv" group-title="Legislative" tvg-language="eng" tvg-quality="1080p",COStv
 https://irctv.cablecast.tv/live/stream-1/live.m3u8
-
-#EXTINF:-1 tvg-id="CottageLife.ca" tvg-name="Cottage Life" group-title="Lifestyle;Outdoor" tvg-language="eng" tvg-quality="720p",Cottage Life
-http://185.246.209.113/CottageLife/index.m3u8
 
 #EXTINF:-1 tvg-id="CourtTV.us" tvg-name="Court TV" group-title="Documentary" tvg-language="eng" tvg-quality="1080p",Court TV
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8
@@ -2715,14 +2700,11 @@ https://movies.ctbperth.net.au/hls/stream.m3u8
 #EXTINF:-1 tvg-id="CTN.us" tvg-name="CTN" group-title="Religious" tvg-language="eng" tvg-quality="720p",CTN
 https://d3k5y954fiztgy.cloudfront.net/FREECAST/CTN-2b0dd347-f7b0-e7ed-9096-68966d29db50/index.m3u8
 
-#EXTINF:-1 tvg-id="CTV.ca" tvg-name="CTV" group-title="Uncategorized" tvg-language="eng" tvg-quality="720p",CTV
+#EXTINF:-1 tvg-id="CTV.ca" tvg-name="CTV" group-title="General" tvg-language="eng" tvg-quality="720p",CTV
 http://stream.cammonitorplus.net/1712/index.m3u8
 
 #EXTINF:-1 tvg-id="CTV2Atlantic.ca" tvg-name="CTV 2 Atlantic" group-title="General" tvg-language="eng" tvg-quality="720p",CTV 2 Atlantic
 http://stream.cammonitorplus.net/1731/index.m3u8
-
-#EXTINF:-1 tvg-id="CTVLifeChannel.ca" tvg-name="CTV Life Channel" group-title="Lifestyle" tvg-language="eng" tvg-quality="720p",CTV Life Channel
-http://185.246.209.113/ANIMALPLANETHD/index.m3u8
 
 #EXTINF:-1 tvg-id="CuriosityNOW.de" tvg-name="Curiosity NOW" group-title="Documentary" tvg-language="eng" tvg-quality="1080p",Curiosity NOW
 https://amg00170-amg00170c4-samsung-gb-4232.playouts.now.amagi.tv/playlist.m3u8
@@ -2984,6 +2966,9 @@ http://41.205.93.154/ESPNNEWS/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryTurbo.us" tvg-name="Discovery Turbo" group-title="Auto" tvg-language="eng" tvg-quality="1080p",Discovery Turbo
 https://amg00136-wbd-amg00136c57-vizio-us-8927.playouts.now.amagi.tv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="DisneyInternationalHD.in" tvg-name="Disney International HD" group-title="Kids" tvg-language="eng" tvg-quality="1080p",Disney International HD
+http://58.147.140.106:8000/play/a0bi/index.m3u8
+
 #EXTINF:-1 tvg-id="DisneyJunior.us" tvg-name="Disney Junior" group-title="Kids" tvg-language="eng;spa" tvg-quality="720p",Disney Junior
 https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NTIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTQ4Njc4ODI0MDR9
 
@@ -3001,9 +2986,6 @@ http://138.121.15.230:9002/DISTRITO-COMEDIA/index.m3u8
 
 #EXTINF:-1 tvg-id="DistritoComedia.mx" tvg-name="Distrito Comedia" group-title="Comedy" tvg-language="eng;spa" tvg-quality="1080p",Distrito Comedia
 http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8
-
-#EXTINF:-1 tvg-id="DistritoComedia.mx" tvg-name="Distrito Comedia" group-title="Comedy" tvg-language="eng;spa" tvg-quality="1080p",Distrito Comedia
-http://190.61.47.54:8000/play/a028/index.m3u8
 
 #EXTINF:-1 tvg-id="DistritoComedia.mx" tvg-name="Distrito Comedia" group-title="Comedy" tvg-language="eng;spa" tvg-quality="1080p",Distrito Comedia
 http://45.5.57.58:8000/play/a07n/index.m3u8
@@ -3452,9 +3434,6 @@ http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
 
 #EXTINF:-1 tvg-id="F1Channel.ie" tvg-name="F1 Channel" group-title="Sports" tvg-language="eng" tvg-quality="1080p",F1 Channel
 https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="F1Channel.ie" tvg-name="F1 Channel" group-title="Sports" tvg-language="eng" tvg-quality="1080p",F1 Channel
-https://zzytv.ddns.net/stream/US-FORMULA-1-ENG.ts
 
 #EXTINF:-1 tvg-id="FailArmy.us" tvg-name="FailArmy" group-title="Comedy" tvg-language="eng" tvg-quality="720p",FailArmy
 https://482d9335.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRmFpbEFybXlfSExT/playlist.m3u8
@@ -5295,22 +5274,22 @@ https://lonestar-rakuten.amagi.tv/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/Lotus/HLSv3-FTA/Lotus.m3u8
 
-#EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" group-title="Outdoor" tvg-language="bul;ces;eng;hun;rus;spa;tur;zho" tvg-quality="1080p",Love Nature
+#EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" group-title="Documentary" tvg-language="bul;ces;eng;hun;rus;spa;tur;zho" tvg-quality="1080p",Love Nature
 https://amg01515-amg01515c26-xumo-us-4765.playouts.now.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" group-title="Outdoor" tvg-language="bul;ces;eng;hun;rus;spa;tur;zho" tvg-quality="720p",Love Nature
+#EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" group-title="Documentary" tvg-language="bul;ces;eng;hun;rus;spa;tur;zho" tvg-quality="720p",Love Nature
 https://bamus-klowdtv.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" group-title="Outdoor" tvg-language="bul;ces;eng;hun;rus;spa;tur;zho" tvg-quality="720p",Love Nature
+#EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" group-title="Documentary" tvg-language="bul;ces;eng;hun;rus;spa;tur;zho" tvg-quality="720p",Love Nature
 https://jmp2.uk/plu-66df8a29b25d2b0008fc5fe0.m3u8
 
-#EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" group-title="Outdoor" tvg-language="bul;ces;eng;hun;rus;spa;tur;zho" tvg-quality="1080p",Love Nature
+#EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" group-title="Documentary" tvg-language="bul;ces;eng;hun;rus;spa;tur;zho" tvg-quality="1080p",Love Nature
 https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
 
-#EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" group-title="Outdoor" tvg-language="eng;ron" tvg-quality="2160p",Love Nature
+#EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" group-title="Documentary" tvg-language="eng;ron" tvg-quality="2160p",Love Nature
 https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
 
-#EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" group-title="Outdoor" tvg-language="bul;ces;eng;hun;rus;spa;tur;zho" tvg-quality="1080p",Love Nature
+#EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" group-title="Documentary" tvg-language="bul;ces;eng;hun;rus;spa;tur;zho" tvg-quality="1080p",Love Nature
 https://vizioaaaa-blueantmedia-usa-vizio-pghll.amagi.tv/playlist/vizioAAAA-blueantmedia-usa-vizio/playlist.m3u8
 
 #EXTINF:-1 tvg-id="LovePets.ca" tvg-name="Love Pets" group-title="Documentary" tvg-language="eng" tvg-quality="1080p",Love Pets
@@ -5980,6 +5959,9 @@ http://92.83.151.161:8808/play/a042/index.m3u8
 #EXTINF:-1 tvg-id="NationalGeographic.us" tvg-name="National Geographic" group-title="Documentary" tvg-language="eng" tvg-quality="720p",National Geographic
 http://212.5.144.156:8080/natgeo/index.m3u8
 
+#EXTINF:-1 tvg-id="NationalGeographicWild.us" tvg-name="National Geographic Wild" group-title="Documentary" tvg-language="eng" tvg-quality="1080p",National Geographic Wild
+http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8
+
 #EXTINF:-1 tvg-id="NationalGeographicWildMiddleEast.uk" tvg-name="National Geographic Wild Middle East" group-title="Documentary" tvg-language="eng" tvg-quality="720p",National Geographic Wild Middle East
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8
 
@@ -6201,6 +6183,9 @@ https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=GB17000088V&channel_i
 
 #EXTINF:-1 tvg-id="NEWKMOVIES.us" tvg-name="NEW K.MOVIES" group-title="Movies" tvg-language="eng" tvg-quality="1080p",NEW K.MOVIES
 https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=GB1700007PK&channel_id=newid_343&tp=samsung_tvplus
+
+#EXTINF:-1 tvg-id="NewMediaTV.uk" tvg-name="New Media TV" group-title="Religious" tvg-language="eng" tvg-quality="720p",New Media TV
+https://cdn3.wowza.com/5/L1Uzd2FrbVlLRG1W/live/smil:nmtvuk.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="NewsCentral.ng" tvg-name="News Central" group-title="News" tvg-language="eng" tvg-quality="720p",News Central
 https://wf.newscentral.ng:8443/hls/stream.m3u8
@@ -6817,6 +6802,9 @@ https://bozztv.com/cus01/ucur1/Payvand/index.m3u8
 #EXTINF:-1 tvg-id="PayvandTV.us" tvg-name="Payvand TV" group-title="News" tvg-language="eng" tvg-quality="720p",Payvand TV
 https://tgn.bozztv.com/cus01/ucur1/Payvand/index.m3u8
 
+#EXTINF:-1 tvg-id="PBC.uk" tvg-name="PBC" group-title="Religious" tvg-language="eng" tvg-quality="720p",PBC
+https://144.21.55.147/live/pbc/index.m3u8
+
 #EXTINF:-1 tvg-id="PBCTVChannel20.us" tvg-name="PBC TV Channel 20" group-title="Legislative" tvg-language="eng" tvg-quality="720p",PBC TV Channel 20
 https://pbcvideostreams1.pbc.gov/memfs/1af49f9a-6b90-4ec2-a640-7f65ceebed4a.m3u8
 
@@ -6831,6 +6819,9 @@ https://dai.google.com/linear/hls/event/RDmbn03GRCOLNG1eetEKhg/master.m3u8
 
 #EXTINF:-1 tvg-id="PBS.us" tvg-name="PBS" group-title="Education" tvg-language="eng" tvg-quality="1080p",PBS
 https://hls-kmosdt.lls.cdn.pbs.org/hls/live/index.m3u8
+
+#EXTINF:-1 tvg-id="PBS.us" tvg-name="PBS" group-title="Education" tvg-language="eng" tvg-quality="720p",PBS
+https://kcetdt.lls.pbs.org/kcetdt-hls_720p.m3u8
 
 #EXTINF:-1 tvg-id="PBS.us" tvg-name="PBS" group-title="Education" tvg-language="eng" tvg-quality="720p",PBS
 https://ketsdt.lls.pbs.org/out/v1/03c094dbd7874a4a8c3fe9fb10081bdb/index.m3u8
@@ -7029,9 +7020,6 @@ https://frndlymsl.akamaized.net/hls/live/2006426/pixlmsl/pixlmsl/playlist.m3u8?h
 
 #EXTINF:-1 tvg-id="Placid.us" tvg-name="Placid" group-title="Animation" tvg-language="eng" tvg-quality="1080p",Placid
 https://toy.vcdn.fyi/placid/index.m3u8
-
-#EXTINF:-1 tvg-id="PlanetFun.uk" tvg-name="Planet Fun" group-title="Comedy" tvg-language="eng" tvg-quality="1080p",Planet Fun
-http://66.102.126.10:8000/play/a02k/index.m3u8
 
 #EXTINF:-1 tvg-id="PleasantProgramming.us" tvg-name="Pleasant Programming" group-title="Music;Relax" tvg-language="eng" tvg-quality="1080p",Pleasant Programming
 https://hls.botflix.tv/pleasant-programming/index.m3u8
@@ -7436,12 +7424,6 @@ https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-a
 #EXTVLCOPT:http-referrer=https://odysee.com/
 https://cloud.odysee.live/content/26bcbcc342a5b143578f27dbfaf000201f06e417/master.m3u8
 
-#EXTINF:-1 tvg-id="PrimeAsiaTV.ca" tvg-name="Prime Asia TV" group-title="Uncategorized" tvg-language="eng" tvg-quality="1080p",Prime Asia TV
-http://primeasia.selfip.net/Samsung/index.m3u8
-
-#EXTINF:-1 tvg-id="PrimeAsiaTV.ca" tvg-name="Prime Asia TV" group-title="Uncategorized" tvg-language="eng" tvg-quality="1080p",Prime Asia TV
-https://stream.ottlive.co.in/primeasia/index.m3u8
-
 #EXTINF:-1 tvg-id="PROTV.ro" tvg-name="PRO TV" group-title="Uncategorized" tvg-language="eng;ron" tvg-quality="1080p",PRO TV
 http://91.235.165.117:8001/play/a08s/index.m3u8
 
@@ -7746,6 +7728,9 @@ https://freecast-lukentvlive.vgcdn.net/out/v1/a4f31f297fc5440f814bd2cffd77e689/i
 
 #EXTINF:-1 tvg-id="REVNAction.us" tvg-name="REV'N Action" group-title="Auto;Outdoor;Series;Sports" tvg-language="eng" tvg-quality="720p",REV'N Action
 https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/Revn/index.m3u8
+
+#EXTINF:-1 tvg-id="RevelationTV.uk" tvg-name="Revelation TV" group-title="Religious" tvg-language="eng" tvg-quality="720p",Revelation TV
+https://stream.mdc.akamaized.net/live/20260615/ngrp:revelationtvhd.stream_web/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Revolt.us" tvg-name="Revolt" group-title="Uncategorized" tvg-language="eng" tvg-quality="720p",Revolt
 http://23.237.104.106:8080/USA_REVOLT/index.m3u8
@@ -8196,9 +8181,6 @@ http://85.237.89.70:9590/uk-s/Sky-Kids-HD/index.m3u8
 #EXTINF:-1 tvg-id="SkyNewsExtra3.au" tvg-name="Sky News Extra 3" group-title="News" tvg-language="eng" tvg-quality="1080p",Sky News Extra 3
 https://skynewsau-live.akamaized.net/hls/live/2002691/skynewsau-extra3/master.m3u8
 
-#EXTINF:-1 tvg-id="SkyNewsWeather.uk" tvg-name="Sky News Weather" group-title="Weather" tvg-language="eng" tvg-quality="720p",Sky News Weather
-https://distro001-gb-hls1-prd.delivery.skycdp.com/easel_cdn/ngrp:weather_loop.stream_all/playlist.m3u8
-
 #EXTINF:-1 tvg-id="SkyRacing1.au" tvg-name="Sky Racing 1" group-title="Sports" tvg-language="eng" tvg-quality="720p",Sky Racing 1
 https://636ffd31f0e12.streamlock.net/RacingStream1/RacingStream1/playlist.m3u8
 
@@ -8212,9 +8194,6 @@ https://skylivetab-new.akamaized.net/hls/live/2038781/sky2/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://stmify.com/
 https://cdn.stmify.com/out/v1/SKY_SPORTS_F1/index.m3u8
-
-#EXTINF:-1 tvg-id="SkySportsNews.ie" tvg-name="Sky Sports News" group-title="Sports" tvg-language="eng" tvg-quality="720p",Sky Sports News
-http://92.118.39.47:8081/skyarena/index.m3u8
 
 #EXTINF:-1 tvg-id="SkySportsNFL.uk" tvg-name="Sky Sports NFL" group-title="Sports" tvg-language="eng" tvg-quality="720p",Sky Sports NFL
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36
@@ -8668,17 +8647,11 @@ http://23.237.104.106:8080/USA_SYFY/index.m3u8
 #EXTINF:-1 tvg-id="SYFY.us" tvg-name="SYFY" group-title="Movies;Series" tvg-language="eng" tvg-quality="720p",SYFY
 http://tvsen7.aynascope.net/syfy/index.m3u8
 
-#EXTINF:-1 tvg-id="TPlusE.ca" tvg-name="T+E" group-title="Series" tvg-language="eng" tvg-quality="720p",T+E
-http://185.246.209.113/T+E/index.m3u8
-
 #EXTINF:-1 tvg-id="TalentTV.lk" tvg-name="Talent TV" group-title="Sports" tvg-language="eng" tvg-quality="720p",Talent TV
 http://live.talenttv.lk:8080/hls/x8kd5n3tm8e8lsv/index.m3u8
 
 #EXTINF:-1 tvg-id="talkSPORT.uk" tvg-name="talkSPORT" group-title="Sports" tvg-language="eng" tvg-quality="1080p",talkSPORT
 https://af7a8b4e.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfdGFsa1NQT1JUX0hMUw/playlist.m3u8
-
-#EXTINF:-1 tvg-id="talkSPORT.uk" tvg-name="talkSPORT" group-title="Sports" tvg-language="eng" tvg-quality="720p",talkSPORT
-https://tvsen6.aynaott.com/talkSPORT/index.m3u8
 
 #EXTINF:-1 tvg-id="TalkTV.uk" tvg-name="TalkTV" group-title="Uncategorized" tvg-language="eng" tvg-quality="1080p",TalkTV
 https://488f4ce4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfVGFsa19ITFM/playlist.m3u8
@@ -8755,6 +8728,9 @@ https://turnerlive.warnermediacdn.com/hls/live/2023172/tbseast/slate/VIDEO_0_356
 #EXTINF:-1 tvg-id="TBS.us" tvg-name="TBS" group-title="General" tvg-language="eng;por;spa" tvg-quality="720p",TBS
 https://turnerlive.warnermediacdn.com/hls/live/2023174/tbswest/slate/VIDEO_0_3564000.m3u8
 
+#EXTINF:-1 tvg-id="TCM.es" tvg-name="TCM" group-title="Movies" tvg-language="eng" tvg-quality="1080p",TCM
+http://edge01.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8
+
 #EXTINF:-1 tvg-id="TCM.us" tvg-name="TCM" group-title="Classic;Movies" tvg-language="eng" tvg-quality="720p",TCM
 https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
 
@@ -8800,9 +8776,6 @@ https://183.giatvcdn.com/giatvplayout7/giatv-211227/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TeleHit.mx" tvg-name="TeleHit" group-title="Music" tvg-language="eng;spa" tvg-quality="1080p",TeleHit
 http://186.148.196.100:8000/play/a01s
-
-#EXTINF:-1 tvg-id="TeleHit.mx" tvg-name="TeleHit" group-title="Music" tvg-language="eng;spa" tvg-quality="1080p",TeleHit
-http://190.61.47.54:8000/play/a029/index.m3u8
 
 #EXTINF:-1 tvg-id="TeleHit.mx" tvg-name="TeleHit" group-title="Music" tvg-language="eng;spa" tvg-quality="1080p",TeleHit
 https://cdnbarinas.tvzamora.com/telehit/index.m3u8
@@ -8930,7 +8903,7 @@ https://a-cdn.klowdtv.com/live2/countrytv_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="TheCountryNetwork.us" tvg-name="The Country Network" group-title="Music" tvg-language="eng" tvg-quality="1080p",The Country Network
 https://amg00600-amg00600c1-thecountrynetwork-us-5497.playouts.now.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="TheCowboyChannelCanada.ca" tvg-name="The Cowboy Channel Canada" group-title="Uncategorized" tvg-language="eng" tvg-quality="1080p",The Cowboy Channel Canada
+#EXTINF:-1 tvg-id="TheCowboyChannelCanada.ca" tvg-name="The Cowboy Channel Canada" group-title="Sports" tvg-language="eng" tvg-quality="1080p",The Cowboy Channel Canada
 https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg17292-tetonridgellc-tetonridgefast-distrotvus/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TheCW.us" tvg-name="The CW" group-title="General" tvg-language="eng" tvg-quality="1080p",The CW
@@ -9264,7 +9237,7 @@ https://hls-1zdhtxpm-livepush.akamaized.net/live_cdn/nsM12Xw0C1xXdJ/em0Wx71z-ec6
 #EXTINF:-1 tvg-id="TLCArabia.us" tvg-name="TLC Arabia" group-title="Lifestyle" tvg-language="eng" tvg-quality="1080p",TLC Arabia
 http://edge01.cdn.omxx.net/live/ar/ae/osn/tlc/index.m3u8
 
-#EXTINF:-1 tvg-id="TLN.ca" tvg-name="TLN" group-title="Uncategorized" tvg-language="eng" tvg-quality="720p",TLN
+#EXTINF:-1 tvg-id="TLN.ca" tvg-name="TLN" group-title="General" tvg-language="eng" tvg-quality="720p",TLN
 https://uni01rtmp.tulix.tv/kqsltv/kqsltv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TLNMediaChicago.us" tvg-name="TLN Media Chicago" group-title="Religious" tvg-language="eng" tvg-quality="720p",TLN Media Chicago
@@ -9294,7 +9267,7 @@ https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_0_356
 #EXTINF:-1 tvg-id="TNT.us" tvg-name="TNT" group-title="General" tvg-language="eng;por;spa" tvg-quality="720p",TNT
 https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_0_3564000.m3u8
 
-#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="General" tvg-language="eng;spa" tvg-quality="1080p",TNT Latin America
+#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="Entertainment" tvg-language="eng;spa" tvg-quality="1080p",TNT Latin America
 http://181.78.211.244:8005/play/a09g/index.m3u8
 
 #EXTINF:-1 tvg-id="TODAYAllDay.us" tvg-name="TODAY All Day" group-title="News" tvg-language="eng" tvg-quality="1080p",TODAY All Day
@@ -9778,7 +9751,7 @@ https://usatodaynews-xumo.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="UTVAfrica.ng" tvg-name="UTV Africa" group-title="General" tvg-language="eng" tvg-quality="720p",UTV Africa
 https://oqgdro3xd4rm-hls-live.5centscdn.com/tfmediacastlivestreamUTV/8f263182c36c7e5c56a986bf770091e3.sdp/playlist.m3u8
 
-#EXTINF:-1 tvg-id="UvagutTV.ca" tvg-name="Uvagut TV" group-title="Uncategorized" tvg-language="eng;iku" tvg-quality="1080p",Uvagut TV
+#EXTINF:-1 tvg-id="UvagutTV.ca" tvg-name="Uvagut TV" group-title="General" tvg-language="eng;iku" tvg-quality="1080p",Uvagut TV
 #EXTVLCOPT:http-referrer=https://www.uvagut.tv/
 https://hls.uvagut.tv/hls/uvagut/playlist.m3u8
 
@@ -9890,9 +9863,6 @@ https://d1hf773q57zx9s.cloudfront.net/Vevo_R_B.m3u8
 #EXTINF:-1 tvg-id="VevoRetroRock.us" tvg-name="Vevo Retro Rock" group-title="Music" tvg-language="eng" tvg-quality="1080p",Vevo Retro Rock
 https://d2hdqrshyzxswl.cloudfront.net/Vevo_Retro_Rock.m3u8
 
-#EXTINF:-1 tvg-id="VH010.us" tvg-name="VH010" group-title="Music" tvg-language="eng" tvg-quality="1080p",VH010
-https://hls.botflix.tv/vh010/index.m3u8
-
 #EXTINF:-1 tvg-id="VH1.us" tvg-name="VH1" group-title="Music" tvg-language="eng" tvg-quality="1080p",VH1
 http://23.237.104.106:8080/USA_VH1/index.m3u8
 
@@ -9911,13 +9881,13 @@ https://jmp2.uk/plu-62f64ec9eb1045000728cad6.m3u8
 #EXTINF:-1 tvg-id="ViasatKino.ua" tvg-name="Viasat Kino" group-title="Movies" tvg-language="eng" tvg-quality="1080p",Viasat Kino
 http://176.61.157.250/TV1000/index.m3u8
 
-#EXTINF:-1 tvg-id="VICETV.us" tvg-name="VICE TV" group-title="Uncategorized" tvg-language="eng" tvg-quality="1080p",VICE TV
+#EXTINF:-1 tvg-id="VICETV.us" tvg-name="VICE TV" group-title="Documentary" tvg-language="eng" tvg-quality="1080p",VICE TV
 http://23.237.104.106:8080/USA_VICETV/index.m3u8
 
-#EXTINF:-1 tvg-id="VICETV.us" tvg-name="VICE TV" group-title="Uncategorized" tvg-language="eng" tvg-quality="1080p",VICE TV
+#EXTINF:-1 tvg-id="VICETV.us" tvg-name="VICE TV" group-title="Documentary" tvg-language="eng" tvg-quality="1080p",VICE TV
 https://d1ocru52bkg5e9.cloudfront.net/VICE.m3u8
 
-#EXTINF:-1 tvg-id="VICETV.us" tvg-name="VICE TV" group-title="Uncategorized" tvg-language="eng" tvg-quality="1080p",VICE TV
+#EXTINF:-1 tvg-id="VICETV.us" tvg-name="VICE TV" group-title="Documentary" tvg-language="eng" tvg-quality="1080p",VICE TV
 https://vicetv-vicefast1-firetv.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="VideoMixTV.us" tvg-name="Video Mix TV" group-title="Music" tvg-language="eng" tvg-quality="1080p",Video Mix TV
@@ -10080,7 +10050,7 @@ https://cdn.whiplash.cc/whiplash/index.m3u8
 #EXTINF:-1 tvg-id="WholeWordTV.ng" tvg-name="Whole Word TV" group-title="Religious" tvg-language="eng" tvg-quality="720p",Whole Word TV
 https://mn-nl.mncdn.com/wholewordtv/wholewordtv/index.m3u8
 
-#EXTINF:-1 tvg-id="WildTV.ca" tvg-name="Wild TV" group-title="Uncategorized" tvg-language="eng" tvg-quality="1080p",Wild TV
+#EXTINF:-1 tvg-id="WildTV.ca" tvg-name="Wild TV" group-title="Outdoor" tvg-language="eng" tvg-quality="1080p",Wild TV
 https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8
 
 #EXTINF:-1 tvg-id="WildEarth.za" tvg-name="WildEarth" group-title="Documentary;Education;Outdoor;Relax" tvg-language="eng" tvg-quality="1080p",WildEarth

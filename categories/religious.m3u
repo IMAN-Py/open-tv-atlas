@@ -638,9 +638,6 @@ https://s.emisoras.tv:8081/canal30tvbethel/index.m3u8
 #EXTINF:-1 tvg-id="Canal6VientoRecio.ar" tvg-name="Canal 6 Viento Recio" group-title="Religious" tvg-language="spa" tvg-quality="576i",Canal 6 Viento Recio
 https://stmvideo6.livecastv.com/vientorecio/vientorecio/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Canal63TVCatolicoCorinto.sv" tvg-name="Canal 63 TV Catolico Corinto" group-title="Religious" tvg-language="spa" tvg-quality="720p",Canal 63 TV Catolico Corinto
-http://167.249.23.102:8000/play/TvCatolico_CO/index.m3u8
-
 #EXTINF:-1 tvg-id="Canal65.sv" tvg-name="Canal 65" group-title="Religious" tvg-language="spa" tvg-quality="1080p",Canal 65
 https://panel.streamingtv-mediacp.online:1936/tv65/tv65/playlist.m3u8
 
@@ -870,9 +867,6 @@ https://stream.oursnetworktv.com/latin/CristoTV/playlist.m3u8
 #EXTINF:-1 tvg-id="CristoVisionCanal31.cr" tvg-name="Cristo Vision Canal 31" group-title="Religious" tvg-language="spa" tvg-quality="480i",Cristo Vision Canal 31
 https://3a310f6ec721e6b362fcd22772b57f36a2fe6bb2.tabeelcr.com:8080/cristovision31/iptv.m3u8
 
-#EXTINF:-1 tvg-id="Cristovision.co" tvg-name="Cristovision" group-title="Religious" tvg-language="spa" tvg-quality="576i",Cristovision
-http://200.122.223.13:55000/play/cristovision-ses-6/index.m3u8
-
 #EXTINF:-1 tvg-id="Cristovision.co" tvg-name="Cristovision" group-title="Religious" tvg-language="spa" tvg-quality="720p",Cristovision
 https://5fc584f3f19c9.streamlock.net/cristovision/videocristovision/playlist.m3u8
 
@@ -935,9 +929,6 @@ https://content.uplynk.com/channel/1992858a34c3423dbdad491d07ae6f75.m3u8
 
 #EXTINF:-1 tvg-id="DaystarTV.us" tvg-name="Daystar TV" group-title="Religious" tvg-language="eng" tvg-quality="1080p",Daystar TV
 https://live-mcl.cdn01.net/smarttv/48vy43564/playlist.m3u8
-
-#EXTINF:-1 tvg-id="DaystarTVEspanol.us" tvg-name="Daystar TV Espanol" group-title="Religious" tvg-language="spa" tvg-quality="1080p",Daystar TV Espanol
-http://167.249.23.102:8000/play/a0ev/index.m3u8
 
 #EXTINF:-1 tvg-id="DaystarTVEspanol.us" tvg-name="Daystar TV Espanol" group-title="Religious" tvg-language="spa" tvg-quality="720p",Daystar TV Espanol
 https://live-mcl.cdn01.net/smarttv/64wj6m6d8/playlist.m3u8
@@ -1073,9 +1064,6 @@ https://stream.soporteccrtv.xyz/hls/master-dveo.m3u8
 #EXTINF:-1 tvg-id="ElimTV.sv" tvg-name="Elim TV" group-title="Religious" tvg-language="spa" tvg-quality="720p",Elim TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/109.0.0.0 Safari/537.36
 https://stream.soporteccrtv.xyz/live/elimtv/main_stream.m3u8
-
-#EXTINF:-1 tvg-id="EmanChannel.uk" tvg-name="Eman Channel" group-title="Religious" tvg-language="eng" tvg-quality="576p",Eman Channel
-https://ap02.iqplay.tv:8082/iqb8002/3m9n/playlist.m3u8
 
 #EXTINF:-1 tvg-id="EmanuelTV.hn" tvg-name="Emanuel TV" group-title="Religious" tvg-language="spa" tvg-quality="1080p",Emanuel TV
 https://live2.teve.pro/live/emanueltv/index.m3u8
@@ -1362,9 +1350,6 @@ https://cdn.pishow.tv/ott/live/1391/master.m3u8
 
 #EXTINF:-1 tvg-id="GODTV.uk" tvg-name="GOD TV" group-title="Religious" tvg-language="eng" tvg-quality="396p",GOD TV
 https://d1msejlow1t3l4.cloudfront.net/211125/godtv/chunks.m3u8
-
-#EXTINF:-1 tvg-id="GODTV.uk" tvg-name="GOD TV" group-title="Religious" tvg-language="eng" tvg-quality="576p",GOD TV
-https://fl-dvr.iptvcdn.tv/chid_1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="GODTVAsia.uk" tvg-name="GOD TV Asia" group-title="Religious" tvg-language="eng" tvg-quality="576p",GOD TV Asia
 https://d1msejlow1t3l4.cloudfront.net/211125/godtv/playlist.m3u8
@@ -1696,12 +1681,6 @@ https://live20.bozztv.com/akamaissh101/ssh101/radiotvcholy/playlist.m3u8
 
 #EXTINF:-1 tvg-id="InTouchPlus.us" tvg-name="InTouch+" group-title="Religious" tvg-language="eng" tvg-quality="1080p",InTouch+
 https://amg01540-amg01540c1-amgplt0095.playout.now3.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="IqraBangla.uk" tvg-name="Iqra Bangla" group-title="Religious" tvg-language="ben" tvg-quality="576p",Iqra Bangla
-https://tvsen3.aynaott.com/EuEy5mBW/index.m3u8
-
-#EXTINF:-1 tvg-id="IqraTV.uk" tvg-name="Iqra TV" group-title="Religious" tvg-language="urd" tvg-quality="576i",Iqra TV
-https://cdn149.anystream.uk:8082/app/iq53la/playlist.m3u8
 
 #EXTINF:-1 tvg-id="IqraaAfricaEurope.sa" tvg-name="Iqraa Africa & Europe" group-title="Religious" tvg-language="ara;eng;fra" tvg-quality="1080p",Iqraa Africa & Europe
 https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv1/playlist.m3u8
@@ -2103,9 +2082,6 @@ https://w2.manasat.com/tserkov-online/smil:tserkov-online.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="MangalmayTV.in" tvg-name="Mangalmay TV" group-title="Religious" tvg-language="hin" tvg-quality="576p",Mangalmay TV
 https://yupplivegcpusa.yuppcdn.net/100823/mangalmay_1800/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 
-#EXTINF:-1 tvg-id="MariaVision.mx" tvg-name="Maria Vision" group-title="Religious" tvg-language="spa" tvg-quality="1080p",Maria Vision
-http://200.122.223.13:55000/play/a022/index.m3u8
-
 #EXTINF:-1 tvg-id="MariaVision.mx" tvg-name="Maria Vision" group-title="Religious" tvg-language="spa" tvg-quality="360p",Maria Vision
 https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:Mariavision/master.m3u8
 
@@ -2331,6 +2307,9 @@ https://goliveafrica.media:9998/live/6389d571d20af/index.m3u8
 #EXTINF:-1 tvg-id="NesihaTV.et" tvg-name="Nesiha TV" group-title="Religious" tvg-language="amh" tvg-quality="720p",Nesiha TV
 https://stream.cisk.tech/nasihatv/index.m3u8
 
+#EXTINF:-1 tvg-id="NewMediaTV.uk" tvg-name="New Media TV" group-title="Religious" tvg-language="eng" tvg-quality="720p",New Media TV
+https://cdn3.wowza.com/5/L1Uzd2FrbVlLRG1W/live/smil:nmtvuk.smil/playlist.m3u8
+
 #EXTINF:-1 tvg-id="NewVisionTV.ng" tvg-name="New Vision TV" group-title="Religious" tvg-language="eng" tvg-quality="360p",New Vision TV
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_027/Stream/playlist.m3u8
 
@@ -2446,6 +2425,9 @@ https://hls.keshishhamid.live/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="PayvandTV.ir" tvg-name="Payvand TV" group-title="Religious" tvg-language="fas" tvg-quality="720p",Payvand TV
 https://uni6rtmp.tulix.tv/ucur1/Payvand/playlist.m3u8
+
+#EXTINF:-1 tvg-id="PBC.uk" tvg-name="PBC" group-title="Religious" tvg-language="eng" tvg-quality="720p",PBC
+https://144.21.55.147/live/pbc/index.m3u8
 
 #EXTINF:-1 tvg-id="PeaceofMindTV.in" tvg-name="Peace of Mind TV" group-title="Religious" tvg-language="hin" tvg-quality="576p",Peace of Mind TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
@@ -2639,9 +2621,6 @@ https://copacoradios.desdeparaguay.net/rcctv/rcctv/playlist.m3u8?admin=nacion
 https://300abc84139140e9b7942f8bfa6edc1a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1170-REALLIFENETWORK-FREECAST/mt/freecast/1170/hls/master/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RedeGospel.br" tvg-name="Rede Gospel" group-title="Religious" tvg-language="por" tvg-quality="720p",Rede Gospel
-http://170.83.49.66:8083/REDEGOSPELHD/index.m3u8
-
-#EXTINF:-1 tvg-id="RedeGospel.br" tvg-name="Rede Gospel" group-title="Religious" tvg-language="por" tvg-quality="720p",Rede Gospel
 http://45.177.114.115/REDE_GOSPEL/index.m3u8
 
 #EXTINF:-1 tvg-id="RedeGospel.br" tvg-name="Rede Gospel" group-title="Religious" tvg-language="por" tvg-quality="1080p",Rede Gospel
@@ -2671,6 +2650,9 @@ https://cdn-5.nxplay.com.br/REDE_VIDA/index.m3u8
 #EXTINF:-1 tvg-id="ReformaTV.ve" tvg-name="Reforma TV" group-title="Religious" tvg-language="spa" tvg-quality="1080p",Reforma TV
 https://5bf8041cb3fed.streamlock.net/ReformaTV/ReformaTV/playlist.m3u8
 
+#EXTINF:-1 tvg-id="RevelationTV.uk" tvg-name="Revelation TV" group-title="Religious" tvg-language="eng" tvg-quality="720p",Revelation TV
+https://stream.mdc.akamaized.net/live/20260615/ngrp:revelationtvhd.stream_web/playlist.m3u8
+
 #EXTINF:-1 tvg-id="RhemaTV.gt" tvg-name="Rhema TV" group-title="Religious" tvg-language="spa" tvg-quality="1080p",Rhema TV
 http://45.166.93.156:9999/play/a0ff/index.m3u8
 
@@ -2682,9 +2664,6 @@ https://5e85d90130e77.streamlock.net/6006/6006/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RiddimHopeTV.tt" tvg-name="Riddim & Hope TV" group-title="Religious" tvg-language="eng" tvg-quality="720p",Riddim & Hope TV
 https://6zklxwavdw9b-hls-live.5centscdn.com/RIDDIMNHOPE/0954119dc19d9003dd5f4bb37b3f559e.sdp/playlist.m3u8
-
-#EXTINF:-1 tvg-id="RITTV.br" tvg-name="RIT TV" group-title="Religious" tvg-language="por" tvg-quality="720p",RIT TV
-http://170.83.49.66:8083/RITHD/index.m3u8
 
 #EXTINF:-1 tvg-id="RITTV.br" tvg-name="RIT TV" group-title="Religious" tvg-language="por" tvg-quality="720p",RIT TV
 http://170.84.165.204/RIT_TV/index.m3u8
@@ -3058,9 +3037,6 @@ https://stream.oursnetworktv.com/latin/TierraDeValientes/playlist.m3u8
 https://5790d294af2dc.streamlock.net/8124/8124/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TeleVid.co" tvg-name="Tele Vid" group-title="Religious" tvg-language="spa" tvg-quality="1080p",Tele Vid
-http://200.122.223.13:55000/play/a01n/index.m3u8
-
-#EXTINF:-1 tvg-id="TeleVid.co" tvg-name="Tele Vid" group-title="Religious" tvg-language="spa" tvg-quality="1080p",Tele Vid
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 https://liveingesta118.cdnmedia.tv/televidtvlive/smil:rtmp01.smil/playlist.m3u8
 
@@ -3176,9 +3152,6 @@ https://api.albayane.ci/streams/tv/playlist.m3u8
 http://170.83.16.50/TV_APARECIDA/index.m3u8
 
 #EXTINF:-1 tvg-id="TVAparecida.br" tvg-name="TV Aparecida" group-title="Religious" tvg-language="por" tvg-quality="720p",TV Aparecida
-http://170.83.49.66:8083/TVAPARECIDAHD/index.m3u8
-
-#EXTINF:-1 tvg-id="TVAparecida.br" tvg-name="TV Aparecida" group-title="Religious" tvg-language="por" tvg-quality="720p",TV Aparecida
 http://45.177.114.115/TV_APARECIDA_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="TVAparecida.br" tvg-name="TV Aparecida" group-title="Religious" tvg-language="por" tvg-quality="1080p",TV Aparecida
@@ -3192,9 +3165,6 @@ https://s.emisoras.tv:8081/tve/index.m3u8
 
 #EXTINF:-1 tvg-id="TVEvangelizar.br" tvg-name="TV Evangelizar" group-title="Religious" tvg-language="por" tvg-quality="720p",TV Evangelizar
 http://170.83.16.50/TV_EVANGELIZAR/index.m3u8
-
-#EXTINF:-1 tvg-id="TVEvangelizar.br" tvg-name="TV Evangelizar" group-title="Religious" tvg-language="por" tvg-quality="720p",TV Evangelizar
-http://170.83.49.66:8083/EVANGELIZARHD/index.m3u8
 
 #EXTINF:-1 tvg-id="TVEvangelizar.br" tvg-name="TV Evangelizar" group-title="Religious" tvg-language="por" tvg-quality="720p",TV Evangelizar
 http://186.219.52.187/tv_evangelizar/index.m3u8

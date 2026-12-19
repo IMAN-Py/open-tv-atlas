@@ -144,6 +144,9 @@ https://dai.google.com/linear/hls/event/RDmbn03GRCOLNG1eetEKhg/master.m3u8
 https://hls-kmosdt.lls.cdn.pbs.org/hls/live/index.m3u8
 
 #EXTINF:-1 tvg-id="PBS.us" tvg-name="PBS" group-title="Education" tvg-language="eng" tvg-quality="720p",PBS
+https://kcetdt.lls.pbs.org/kcetdt-hls_720p.m3u8
+
+#EXTINF:-1 tvg-id="PBS.us" tvg-name="PBS" group-title="Education" tvg-language="eng" tvg-quality="720p",PBS
 https://ketsdt.lls.pbs.org/out/v1/03c094dbd7874a4a8c3fe9fb10081bdb/index.m3u8
 
 #EXTINF:-1 tvg-id="PBS.us" tvg-name="PBS" group-title="Education" tvg-language="eng" tvg-quality="1080p",PBS

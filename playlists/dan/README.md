@@ -4,7 +4,7 @@
 
 Find free Danish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**121 channels · 124 stream entries**
+**110 channels · 111 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/dan/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 124 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/all.m3u` |
+| All channels | 111 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/all.m3u` |
 | HD | 111 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/hd.m3u` |
-| SD / unknown | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/sd.m3u` |
+| SD / unknown | 0 | No matching streams |
 
 <a id="categories"></a>
 ## Categories
@@ -25,20 +25,19 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 8 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/sports.m3u` |
+| Sports | 7 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/sports.m3u` |
 | Movies | 15 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/movies.m3u` |
-| News | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/news.m3u` |
-| Kids | 7 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/kids.m3u` |
-| Documentary | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/documentary.m3u` |
+| Kids | 7 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/kids.m3u` |
+| Documentary | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/documentary.m3u` |
 | Series | 23 | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/series.m3u` |
-| Entertainment | 25 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/entertainment.m3u` |
+| Entertainment | 22 | 22 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/entertainment.m3u` |
 | Animation | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/animation.m3u` |
 | Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/auto.m3u` |
 | Classic | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/classic.m3u` |
 | Comedy | 16 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/comedy.m3u` |
 | Cooking | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/cooking.m3u` |
 | Culture | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/culture.m3u` |
-| General | 7 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/general.m3u` |
+| General | 7 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/general.m3u` |
 | Legislative | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/legislative.m3u` |
 | Lifestyle | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/lifestyle.m3u` |
 | Outdoor | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/outdoor.m3u` |
@@ -51,7 +50,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Channel | Channel ID | Reported quality | Streams |
 | --- | --- | --- | ---: |
 | 2900 Happiness | 2900Happiness.se | 720p | 1 |
-| 6&#x27;eren | 6eren.dk | 576i | 1 |
 | 7th Heaven | 7thHeaven.se | 720p | 1 |
 | Are You The One? | AreYouTheOne.se | 720p | 1 |
 | Auction Hunters | AuctionHunters.se | 720p | 1 |
@@ -66,7 +64,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Broad City | BroadCity.se | 720p | 1 |
 | Brondby TV | BrondbyTV.se | 720p | 1 |
 | Bull | Bull.se | 720p | 1 |
-| Canal 9 | Canal9.dk | 576i | 1 |
 | Caroline in the City | CarolineintheCity.se | 720p | 1 |
 | Chappelle&#x27;s Show | ChappellesShow.se | 720p | 1 |
 | Comedy Central | ComedyCentral.se | 720p | 1 |
@@ -74,9 +71,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Dallas Cowboys Cheerleaders | DallasCowboysCheerleaders.se | 720p | 1 |
 | Dating Naked UK | DatingNakedUK.se | 720p | 1 |
 | Den gule sofa med Allan Sindberg | DengulesofamedAllanSindberg.se | 720p | 1 |
-| Discovery Channel | DiscoveryChannel.dk | 576i | 1 |
-| DR Ramasjang | DRRamasjang.dk | 576i, 720p | 2 |
-| DR1 | DR1.dk | 1080p, 576i | 2 |
+| DR Ramasjang | DRRamasjang.dk | 720p | 1 |
+| DR1 | DR1.dk | 1080p | 1 |
 | DR2 | DR2.dk | 1080p | 1 |
 | DRTV | DRTV.dk | 1080p | 1 |
 | EbS | EbS.be | 1080p | 1 |
@@ -90,11 +86,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Geordie Shore | GeordieShore.se | 720p | 1 |
 | Gustav &amp; Linse pa udebane | GustavLinsepaudebane.se | 720p | 1 |
 | House of Lies | HouseofLies.se | 720p | 1 |
-| Investigation Discovery | InvestigationDiscovery.se | 576i | 1 |
 | Jersey Shore Family Vacation | JerseyShoreFamilyVacation.se | 720p | 1 |
 | Judge Judy | JudgeJudy.se | 720p | 1 |
-| Kanal 4 | Kanal4.dk | 576i | 1 |
-| Kanal 5 | Kanal5.dk | 576i | 1 |
 | Kanal Hovedstaden | KanalHovedstaden.dk | 720p | 1 |
 | Key &amp; Peele | KeyPeele.se | 720p | 1 |
 | KKRtv | KKRtv.dk | 720p | 2 |
@@ -159,15 +152,10 @@ Availability is not verified. Use your browser’s Find command to search this t
 | The Twilight Zone | TheTwilightZone.se | 720p | 1 |
 | Til julefrokost hos r8Dio | Tiljulefrokosthosr8Dio.se | 720p | 1 |
 | Til Middag Hos | TilMiddagHos.se | 720p | 1 |
-| TV 2 | TV2.dk | 576i | 1 |
 | TV 2 Fyn | TV2Fyn.dk | 1080p | 1 |
-| TV 2 News | TV2News.dk | 576i | 1 |
-| TV 2 Sport | TV2Sport.dk | 576i | 1 |
 | TV 2/Bornholm | TV2Bornholm.dk | 1080p | 1 |
 | TV from the Danish Parliament | TVfromtheDanishParliament.dk | 1080p | 1 |
 | TV Storbyen | TVStorbyen.dk | 720p | 1 |
-| TV3 | TV3.dk | 576i | 1 |
-| TV3+ | TV3Plus.dk | 576i | 1 |
 | TVMarineret | TVMarineret.dk | 1080p | 1 |
 | Viafree Movies | ViafreeMovies.se | 720p | 1 |
 | Wildfire | Wildfire.se | 720p | 1 |

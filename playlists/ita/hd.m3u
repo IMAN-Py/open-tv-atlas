@@ -72,6 +72,9 @@ https://64b16f23efbee.streamlock.net/calabriatv/calabriatv/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://185.227.34.62/stream/17/index.m3u8
 
+#EXTINF:-1 tvg-id="Canale5.it" tvg-name="Canale 5" group-title="Entertainment" tvg-language="ita" tvg-quality="1080p",Canale 5
+http://edge01.cdn.omxx.net/live/it/it/unit/canale-5/index.m3u8
+
 #EXTINF:-1 tvg-id="Canale5.it" tvg-name="Canale 5" group-title="Entertainment" tvg-language="ita" tvg-quality="1080i",Canale 5
 https://live02-seg.msf.cdn.mediaset.net/live/ch-c5/c5-clr.isml/index.m3u8
 
@@ -232,8 +235,14 @@ https://live02-seg.msf.cdn.mediaset.net/live/ch-ki/ki-clr.isml/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://185.227.34.62/stream/21/index.m3u8
 
+#EXTINF:-1 tvg-id="Italia1.it" tvg-name="Italia 1" group-title="General" tvg-language="ita" tvg-quality="1080p",Italia 1
+http://edge01.cdn.omxx.net/live/it/it/unit/italia-1/index.m3u8
+
 #EXTINF:-1 tvg-id="Italia1.it" tvg-name="Italia 1" group-title="General" tvg-language="ita" tvg-quality="720p",Italia 1
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/italia_1/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Italia2.it" tvg-name="Italia 2" group-title="Entertainment" tvg-language="ita" tvg-quality="1080p",Italia 2
+http://edge01.cdn.omxx.net/live/it/it/unit/italia-2/index.m3u8
 
 #EXTINF:-1 tvg-id="ItalianFishingTV.it" tvg-name="Italian Fishing TV" group-title="Outdoor" tvg-language="ita" tvg-quality="1080p",Italian Fishing TV
 https://fms.premio.link/fishingtv/playlist.m3u8
@@ -247,6 +256,9 @@ https://5f22d76e220e1.streamlock.net/iuniortv/iuniortv/chunklist_w774879328.m3u8
 
 #EXTINF:-1 tvg-id="IuniorTV.it" tvg-name="Iunior TV" group-title="Kids" tvg-language="eng;ita" tvg-quality="720p",Iunior TV
 https://5f22d76e220e1.streamlock.net/iuniortv/iuniortv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="K2.it" tvg-name="K2" group-title="Kids" tvg-language="ita" tvg-quality="1080p",K2
+http://edge01.cdn.omxx.net/live/it/it/unit/k2/index.m3u8
 
 #EXTINF:-1 tvg-id="KissKissNapoliTV.it" tvg-name="Kiss Kiss Napoli TV" group-title="Music" tvg-language="ita" tvg-quality="720p",Kiss Kiss Napoli TV
 https://58f12ffd2447a.streamlock.net/KKTVNapoli/livestream/playlist.m3u8
@@ -476,6 +488,9 @@ https://msh0203.stream.seeweb.it/live/flv:stream2.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="QuartoCanaleFlegreo.it" tvg-name="Quarto Canale Flegreo" group-title="General" tvg-language="ita" tvg-quality="720p",Quarto Canale Flegreo
 https://live.mariatvcdn.com/dialogos/171e41deedf405f10c7dd6311387fb43.sdp/playlist.m3u8
 
+#EXTINF:-1 tvg-id="R101TV.it" tvg-name="R101 TV" group-title="Uncategorized" tvg-language="ita" tvg-quality="1080p",R101 TV
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-3/index.m3u8
+
 #EXTINF:-1 tvg-id="RadioBirikinaTV.it" tvg-name="Radio Birikina TV" group-title="Uncategorized" tvg-language="ita" tvg-quality="720p",Radio Birikina TV
 https://56b50ada2d659.streamlock.net/RadioBirikinaTV/livestream/playlist.m3u8
 
@@ -522,6 +537,9 @@ https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/pl
 https://streamcdnb1-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/playlist_video.m3u8
 
 #EXTINF:-1 tvg-id="Rai1.it" tvg-name="Rai 1" group-title="Uncategorized" tvg-language="ita" tvg-quality="1080p",Rai 1
+http://edge01.cdn.omxx.net/live/it/it/unit/rai-1/index.m3u8
+
+#EXTINF:-1 tvg-id="Rai1.it" tvg-name="Rai 1" group-title="Uncategorized" tvg-language="ita" tvg-quality="1080p",Rai 1
 http://team-tv.co:81/rai1/index.m3u8
 
 #EXTINF:-1 tvg-id="Rai1.it" tvg-name="Rai 1" group-title="Uncategorized" tvg-language="ita" tvg-quality="720p",Rai 1
@@ -529,6 +547,9 @@ https://dash2.antik.sk/live/test_rai_uno_tizen/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Rai1.it" tvg-name="Rai 1" group-title="Uncategorized" tvg-language="ita" tvg-quality="1080p",Rai 1
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_uno/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Rai2.it" tvg-name="Rai 2" group-title="Uncategorized" tvg-language="ita" tvg-quality="1080p",Rai 2
+http://edge01.cdn.omxx.net/live/it/it/unit/rai-2/index.m3u8
 
 #EXTINF:-1 tvg-id="Rai2.it" tvg-name="Rai 2" group-title="Uncategorized" tvg-language="ita" tvg-quality="720p",Rai 2
 http://team-tv.co:81/rai2/index.m3u8
@@ -539,6 +560,9 @@ https://d3k8wzt41aflvx.cloudfront.net/RAI2/Live.m3u8
 
 #EXTINF:-1 tvg-id="Rai2.it" tvg-name="Rai 2" group-title="Uncategorized" tvg-language="ita" tvg-quality="720p",Rai 2
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/rai_due/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Rai3.it" tvg-name="Rai 3" group-title="Uncategorized" tvg-language="ita" tvg-quality="1080p",Rai 3
+http://edge01.cdn.omxx.net/live/it/it/unit/rai-3/index.m3u8
 
 #EXTINF:-1 tvg-id="Rai3.it" tvg-name="Rai 3" group-title="Uncategorized" tvg-language="ita" tvg-quality="1080p",Rai 3
 http://team-tv.co:81/rai3/index.m3u8
@@ -555,6 +579,9 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_tre/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Rai4.it" tvg-name="Rai 4" group-title="Uncategorized" tvg-language="ita" tvg-quality="720p",Rai 4
 http://team-tv.co:81/rai4/index.m3u8
 
+#EXTINF:-1 tvg-id="Rai5.it" tvg-name="Rai 5" group-title="Uncategorized" tvg-language="ita" tvg-quality="1080p",Rai 5
+http://edge01.cdn.omxx.net/live/it/it/unit/rai-5/index.m3u8
+
 #EXTINF:-1 tvg-id="RaiGulp.it" tvg-name="Rai Gulp" group-title="Uncategorized" tvg-language="ita" tvg-quality="1080p",Rai Gulp
 http://5.180.164.197:8080/RAIGULP/index.m3u8
 
@@ -570,13 +597,25 @@ https://d3k8wzt41aflvx.cloudfront.net/RAISA/Live.m3u8
 https://d3k8wzt41aflvx.cloudfront.net/RAIUSA/Live.m3u8
 
 #EXTINF:-1 tvg-id="RaiMovie.it" tvg-name="Rai Movie" group-title="Movies" tvg-language="ita" tvg-quality="1080p",Rai Movie
+http://edge01.cdn.omxx.net/live/it/it/unit/rai-movie/index.m3u8
+
+#EXTINF:-1 tvg-id="RaiMovie.it" tvg-name="Rai Movie" group-title="Movies" tvg-language="ita" tvg-quality="1080p",Rai Movie
 http://team-tv.co:81/raimovie/index.m3u8
+
+#EXTINF:-1 tvg-id="RaiNews24.it" tvg-name="Rai News 24" group-title="News" tvg-language="ita" tvg-quality="1080p",Rai News 24
+http://edge01.cdn.omxx.net/live/it/it/unit/rai-news-24/index.m3u8
 
 #EXTINF:-1 tvg-id="RaiNews24.it" tvg-name="Rai News 24" group-title="News" tvg-language="ita" tvg-quality="1080p",Rai News 24
 https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8
 
 #EXTINF:-1 tvg-id="RaiNews24.it" tvg-name="Rai News 24" group-title="News" tvg-language="ita" tvg-quality="720p",Rai News 24
 https://rainews1-live.akamaized.net/hls/live/598326/rainews1/rainews1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RaiPremium.it" tvg-name="Rai Premium" group-title="Uncategorized" tvg-language="ita" tvg-quality="1080p",Rai Premium
+http://edge01.cdn.omxx.net/live/it/it/unit/rai-premium/index.m3u8
+
+#EXTINF:-1 tvg-id="RaiSport.it" tvg-name="Rai Sport" group-title="Sports" tvg-language="ita" tvg-quality="1080p",Rai Sport
+http://edge01.cdn.omxx.net/live/it/it/unit/rai-sport/index.m3u8
 
 #EXTINF:-1 tvg-id="RaiStoria.it" tvg-name="Rai Storia" group-title="Uncategorized" tvg-language="ita" tvg-quality="1080p",Rai Storia
 http://team-tv.co:81/raistoria/index.m3u8
@@ -588,6 +627,9 @@ https://d3k8wzt41aflvx.cloudfront.net/RAIStoria/Live.m3u8
 #EXTINF:-1 tvg-id="RaiWorldPremium.it" tvg-name="Rai World Premium" group-title="Uncategorized" tvg-language="ita" tvg-quality="1080p",Rai World Premium
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://d3k8wzt41aflvx.cloudfront.net/RAIP/Live.m3u8
+
+#EXTINF:-1 tvg-id="RaiYoyo.it" tvg-name="Rai Yoyo" group-title="Kids" tvg-language="ita" tvg-quality="1080p",Rai Yoyo
+http://edge01.cdn.omxx.net/live/it/it/unit/rai-yoyo/index.m3u8
 
 #EXTINF:-1 tvg-id="RaiYoyo.it" tvg-name="Rai Yoyo" group-title="Kids" tvg-language="ita" tvg-quality="720p",Rai Yoyo
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_yoyo/live.livx/playlist.m3u8
@@ -679,6 +721,51 @@ https://d2hrvno5bw6tg2.cloudfront.net/smrtv-ch02/smil:ch-02.smil/master.m3u8
 
 #EXTINF:-1 tvg-id="SenatoTV.it" tvg-name="Senato TV" group-title="Legislative" tvg-language="ita" tvg-quality="1080p",Senato TV
 https://senato-live.morescreens.com/SENATO_1_001/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SkyArte.it" tvg-name="Sky Arte" group-title="Uncategorized" tvg-language="ita" tvg-quality="1080p",Sky Arte
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-arte/index.m3u8
+
+#EXTINF:-1 tvg-id="SkyCinemaComedy.it" tvg-name="Sky Cinema Comedy" group-title="Movies" tvg-language="ita" tvg-quality="1080p",Sky Cinema Comedy
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-cinema-comedy/index.m3u8
+
+#EXTINF:-1 tvg-id="SkyCinemaDrama.it" tvg-name="Sky Cinema Drama" group-title="Movies" tvg-language="ita" tvg-quality="1080p",Sky Cinema Drama
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-cinema-drama/index.m3u8
+
+#EXTINF:-1 tvg-id="SkyCrime.it" tvg-name="Sky Crime" group-title="Series" tvg-language="ita" tvg-quality="1080p",Sky Crime
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-crime/index.m3u8
+
+#EXTINF:-1 tvg-id="SkyDocumentaries.it" tvg-name="Sky Documentaries" group-title="Documentary" tvg-language="ita" tvg-quality="1080p",Sky Documentaries
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-documentaries/index.m3u8
+
+#EXTINF:-1 tvg-id="SkyInvestigation.it" tvg-name="Sky Investigation" group-title="Uncategorized" tvg-language="ita" tvg-quality="1080p",Sky Investigation
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-investigation/index.m3u8
+
+#EXTINF:-1 tvg-id="SkyPrimafila1.it" tvg-name="Sky Primafila 1" group-title="Movies" tvg-language="ita" tvg-quality="1080p",Sky Primafila 1
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-1/index.m3u8
+
+#EXTINF:-1 tvg-id="SkyPrimafila10.it" tvg-name="Sky Primafila 10" group-title="Movies" tvg-language="ita" tvg-quality="1080p",Sky Primafila 10
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-10/index.m3u8
+
+#EXTINF:-1 tvg-id="SkyPrimafila16.it" tvg-name="Sky Primafila 16" group-title="Movies" tvg-language="ita" tvg-quality="1080p",Sky Primafila 16
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-16/index.m3u8
+
+#EXTINF:-1 tvg-id="SkyPrimafila2.it" tvg-name="Sky Primafila 2" group-title="Movies" tvg-language="ita" tvg-quality="1080p",Sky Primafila 2
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-2/index.m3u8
+
+#EXTINF:-1 tvg-id="SkyPrimafila4.it" tvg-name="Sky Primafila 4" group-title="Movies" tvg-language="ita" tvg-quality="1080p",Sky Primafila 4
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-4/index.m3u8
+
+#EXTINF:-1 tvg-id="SkyPrimafila5.it" tvg-name="Sky Primafila 5" group-title="Movies" tvg-language="ita" tvg-quality="1080p",Sky Primafila 5
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-5/index.m3u8
+
+#EXTINF:-1 tvg-id="SkySerie.it" tvg-name="Sky Serie" group-title="Series" tvg-language="ita" tvg-quality="1080p",Sky Serie
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-serie/index.m3u8
+
+#EXTINF:-1 tvg-id="SkySportMax.it" tvg-name="Sky Sport Max" group-title="Sports" tvg-language="ita" tvg-quality="1080p",Sky Sport Max
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-max/index.m3u8
+
+#EXTINF:-1 tvg-id="SkySportMotoGP.it" tvg-name="Sky Sport Moto GP" group-title="Sports" tvg-language="ita" tvg-quality="1080p",Sky Sport Moto GP
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-moto-gp/index.m3u8
 
 #EXTINF:-1 tvg-id="SophiaTV.it" tvg-name="Sophia TV" group-title="Uncategorized" tvg-language="ita" tvg-quality="720p",Sophia TV
 https://bild-und-ton.stream/sophiatv-it/smil:sophia-tv-it.smil/playlist.m3u8

@@ -23,7 +23,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/iku/all.m3u
 
 Each list combines this language with a source category. Counts are stream entries; channels may have alternative streams. Categories describe channels, not individual programmes.
 
-No categorized streams are available for this language. Use the all-channels list above.
+| Category | Channels | Entries | Copy this URL |
+| --- | ---: | ---: | --- |
+| General | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/iku/general.m3u` |
 
 ## Included channels
 

@@ -2,14 +2,8 @@
 #EXTINF:-1 tvg-id="PlusMaisUm.br" tvg-name="+MaisUm" group-title="Entertainment;General;Movies;Music" tvg-language="por" tvg-quality="720p",+MaisUm
 https://stream.ichibansys.com:3230/hybrid/play.m3u8
 
-#EXTINF:-1 tvg-id="AMCLatinAmerica.us" tvg-name="AMC Latin America" group-title="Movies" tvg-language="por" tvg-quality="720p",AMC Latin America
-http://170.83.49.66:8083/AMCHD/index.m3u8
-
 #EXTINF:-1 tvg-id="AXN.br" tvg-name="AXN" group-title="Movies" tvg-language="por" tvg-quality="720p",AXN
 http://170.83.16.50/AXN/index.m3u8
-
-#EXTINF:-1 tvg-id="AXN.br" tvg-name="AXN" group-title="Movies" tvg-language="por" tvg-quality="720p",AXN
-http://170.83.49.66:8083/AXNHD/index.m3u8
 
 #EXTINF:-1 tvg-id="AXN.br" tvg-name="AXN" group-title="Movies" tvg-language="por" tvg-quality="720p",AXN
 https://streaming.sattvgo.com.br/AXN_HD/playlist.m3u8
@@ -107,18 +101,6 @@ https://jmp2.uk/plu-663b9de4f999220008230fa8.m3u8
 
 #EXTINF:-1 tvg-id="PlutoTVTerrorTrash.us" tvg-name="Pluto TV Terror Trash" group-title="Movies" tvg-language="por" tvg-quality="720p",Pluto TV Terror Trash
 https://jmp2.uk/plu-66aa67493a4ad2000806d91b.m3u8
-
-#EXTINF:-1 tvg-id="SonyChannel.br" tvg-name="Sony Channel" group-title="Movies" tvg-language="por" tvg-quality="720p",Sony Channel
-http://170.83.16.50/SONY_CHANNEL/index.m3u8
-
-#EXTINF:-1 tvg-id="SonyChannel.br" tvg-name="Sony Channel" group-title="Movies" tvg-language="por" tvg-quality="720p",Sony Channel
-https://cdn-5.nxplay.com.br/SONY_CHANNEL/index.m3u8
-
-#EXTINF:-1 tvg-id="SonyChannel.br" tvg-name="Sony Channel" group-title="Movies" tvg-language="por" tvg-quality="720p",Sony Channel
-https://cdn-6.nxplay.com.br/SONY_CHANNEL/index.m3u8
-
-#EXTINF:-1 tvg-id="SonyChannel.br" tvg-name="Sony Channel" group-title="Movies" tvg-language="por" tvg-quality="720p",Sony Channel
-https://streaming.sattvgo.com.br/SONY_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SonyMovies.br" tvg-name="Sony Movies" group-title="Movies" tvg-language="por" tvg-quality="720p",Sony Movies
 http://170.83.16.50/SONY_MOVIES/index.m3u8

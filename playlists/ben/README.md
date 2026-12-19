@@ -4,7 +4,7 @@
 
 Find free Bengali live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**92 channels · 161 stream entries**
+**90 channels · 158 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/ben/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 161 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/all.m3u` |
+| All channels | 158 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/all.m3u` |
 | HD | 89 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/hd.m3u` |
-| SD / unknown | 72 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/sd.m3u` |
+| SD / unknown | 69 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -36,9 +36,9 @@ Each list combines this language with a source category. Counts are stream entri
 | Classic | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/classic.m3u` |
 | Culture | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/culture.m3u` |
 | Family | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/family.m3u` |
-| General | 19 | 28 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/general.m3u` |
+| General | 18 | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/general.m3u` |
 | Relax | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/relax.m3u` |
-| Religious | 10 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/religious.m3u` |
+| Religious | 9 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/religious.m3u` |
 | Travel | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/travel.m3u` |
 
 ## Included channels
@@ -69,7 +69,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | DD Bangla | DDBangla.in | 504p, 576p | 3 |
 | DD Sports | DDSports.in | 1080p, 720p | 3 |
 | DD Tripura | DDTripura.in | 504p | 1 |
-| Deen TV | DeenTV.uk | 576p | 2 |
+| Deen TV | DeenTV.uk | 576p | 1 |
 | DesheBideshe TV | DesheBidesheTV.ca | 480i | 1 |
 | Deshi TV | DeshiTV.ca | 720p | 1 |
 | Dhoom Music | DhoomMusic.in | 576p, 720p | 4 |
@@ -84,8 +84,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Green TV | GreenTV.bd | 1080p | 1 |
 | Headlines Tripura | HeadlinesTripura.in | 720p | 1 |
 | High News | HighNews.in | 480p | 1 |
-| Ion TV | IonTV.uk | 576p | 1 |
-| Iqra Bangla | IqraBangla.uk | 576p | 1 |
 | JonmoBhumi TV | JonmoBhumiTV.au | 720p | 1 |
 | JTBS Classic | JTBSClassic.in | 480p | 1 |
 | Khushboo Bangla | KhushbooBangla.in | 576p, 720p | 4 |

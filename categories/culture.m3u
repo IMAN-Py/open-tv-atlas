@@ -348,9 +348,6 @@ http://103.154.3.101:5001/live/959.m3u8
 #EXTINF:-1 tvg-id="KajouTV.us" tvg-name="Kajou TV" group-title="Culture" tvg-language="fra" tvg-quality="720p",Kajou TV
 https://video1.getstreamhosting.com:1936/8055/8055/playlist.m3u8
 
-#EXTINF:-1 tvg-id="KalsanTV.uk" tvg-name="Kalsan TV" group-title="Culture" tvg-language="som" tvg-quality="576p",Kalsan TV
-https://ap02.iqplay.tv:8082/iqb8002/ka1s0n/playlist.m3u8
-
 #EXTINF:-1 tvg-id="KemetTV.cm" tvg-name="Kemet TV" group-title="Culture" tvg-language="fra" tvg-quality="576i",Kemet TV
 https://kemettv.cm/memfs/4e7fb105-9f92-4e8d-a7cd-09923f17a577.m3u8
 
@@ -692,9 +689,6 @@ http://31.148.48.15/Sochi_HD/video.m3u8
 #EXTINF:-1 tvg-id="TeatroTV.it" tvg-name="Teatro TV" group-title="Culture" tvg-language="ita" tvg-quality="720p",Teatro TV
 https://m.iostream.it/hls/teatrotv/teatrotv.m3u8
 
-#EXTINF:-1 tvg-id="TeleAmiga.co" tvg-name="Tele Amiga" group-title="Culture" tvg-language="spa" tvg-quality="720p",Tele Amiga
-http://200.122.223.13:55000/play/tele-amiga-ses-6/index.m3u8
-
 #EXTINF:-1 tvg-id="TeleAmiga.co" tvg-name="Tele Amiga" group-title="Culture" tvg-language="spa" tvg-quality="480p",Tele Amiga
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 https://liveingesta118.cdnmedia.tv/teleamigatvlive/smil:dvrlive.smil/playlist.m3u8
@@ -725,6 +719,13 @@ https://app.tvufop.com.br/hls/tvufop.m3u8
 
 #EXTINF:-1 tvg-id="TVVita.sk" tvg-name="TV Vita" group-title="Culture" tvg-language="slk" tvg-quality="576i",TV Vita
 https://dash3.antik.sk/live/test_vita/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TV5QuebecCanada.ca" tvg-name="TV5 Quebec Canada" group-title="Culture;General" tvg-language="fra" tvg-quality="480i",TV5 Quebec Canada
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://192.99.186.30/stream/192/index.m3u8
+
+#EXTINF:-1 tvg-id="TV5QuebecCanada.ca" tvg-name="TV5 Quebec Canada" group-title="Culture;General" tvg-language="fra" tvg-quality="1080p",TV5 Quebec Canada
+http://23.133.220.149/TV5/index.m3u8
 
 #EXTINF:-1 tvg-id="TVERS.br" tvg-name="TVE RS" group-title="Culture;Education" tvg-language="por" tvg-quality="1080p",TVE RS
 https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8

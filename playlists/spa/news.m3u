@@ -93,9 +93,6 @@ https://live.atlanticotelevision.com/hls/hi/index.m3u8
 http://190.93.224.42/ATV-PLUS/index.m3u8
 
 #EXTINF:-1 tvg-id="ATVPlus.pe" tvg-name="ATV+" group-title="News" tvg-language="spa" tvg-quality="1080p",ATV+
-http://45.171.108.253:8888/ATV/index.m3u8
-
-#EXTINF:-1 tvg-id="ATVPlus.pe" tvg-name="ATV+" group-title="News" tvg-language="spa" tvg-quality="1080p",ATV+
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/atvplus.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ATVPlus.pe" tvg-name="ATV+" group-title="News" tvg-language="spa" tvg-quality="480i",ATV+
@@ -543,6 +540,9 @@ https://inforedvos.lcdn.claro.net.co/Content/HLS_HLS_DIR/Live/channel(REDMASHDWE
 #EXTINF:-1 tvg-id="RNN.do" tvg-name="RNN" group-title="News" tvg-language="spa" tvg-quality="720p",RNN
 https://live.obitv.com.do/canal27.m3u8
 
+#EXTINF:-1 tvg-id="RNN.do" tvg-name="RNN" group-title="News" tvg-language="spa" tvg-quality="1080p",RNN
+https://live.obitv.com.do/canal67.m3u8
+
 #EXTINF:-1 tvg-id="RPPTV.pe" tvg-name="RPP TV" group-title="News" tvg-language="spa" tvg-quality="1080p",RPP TV
 http://190.93.224.42/RPP/index.m3u8
 
@@ -628,9 +628,6 @@ https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TelevisiondelEste.do" tvg-name="Television del Este" group-title="News" tvg-language="spa" tvg-quality="1080p",Television del Este
 https://edge.essastream.com/televisiondeleste/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-id="TN.ar" tvg-name="TN" group-title="News" tvg-language="spa" tvg-quality="1080p",TN
-http://158.172.155.130:8000/play/a0dp/index.m3u8
 
 #EXTINF:-1 tvg-id="TribunaTV.sv" tvg-name="Tribuna TV" group-title="News" tvg-language="spa" tvg-quality="720p",Tribuna TV
 https://cloudflare.streamgato.us:3300/live/tribunatvlive.m3u8

@@ -1,15 +1,9 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="ActiveFamily.pl" tvg-name="Active Family" group-title="Family" tvg-language="pol" tvg-quality="1080i",Active Family
-http://92.114.85.87:8010/play/a00p/index.m3u8
-
 #EXTINF:-1 tvg-id="AMCEurope.uk" tvg-name="AMC Europe" group-title="Movies" tvg-language="pol" tvg-quality="720p",AMC Europe
 http://edge01.cdn.omxx.net/live/pl/pl/unit/amc_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="ATMRozrywka.pl" tvg-name="ATM Rozrywka" group-title="Entertainment" tvg-language="pol" tvg-quality="1080p",ATM Rozrywka
 https://183.giatvcdn.com/giatvplayout7/giatv-211353/playlist.m3u8
-
-#EXTINF:-1 tvg-id="AXNPoland.pl" tvg-name="AXN Poland" group-title="Movies" tvg-language="pol" tvg-quality="1080p",AXN Poland
-http://92.114.85.87:8015/play/a00f/index.m3u8
 
 #EXTINF:-1 tvg-id="BabyFirst.us" tvg-name="BabyFirst" group-title="Kids" tvg-language="ara;deu;eng;fra;heb;hun;jpn;kor;pol;por;ron;rus;spa;tur;zho" tvg-quality="720p",BabyFirst
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
@@ -53,9 +47,6 @@ http://185.227.34.179:8080/ci_polsat_hd/index.m3u8
 #EXTINF:-1 tvg-id="DiscoPoloMusic.pl" tvg-name="Disco Polo Music" group-title="Music" tvg-language="pol" tvg-quality="1080p",Disco Polo Music
 http://185.227.34.179:8080/disco-polo-music/index.m3u8
 
-#EXTINF:-1 tvg-id="DiscoPoloMusic.pl" tvg-name="Disco Polo Music" group-title="Music" tvg-language="pol" tvg-quality="1080p",Disco Polo Music
-http://92.114.85.87:8014/play/a007/index.m3u8
-
 #EXTINF:-1 tvg-id="DisneyChannel.pl" tvg-name="Disney Channel" group-title="Kids" tvg-language="pol" tvg-quality="1080p",Disney Channel
 http://185.227.34.179:8080/disney-channel-hd/index.m3u8
 
@@ -77,20 +68,11 @@ https://echo24new.pl/LiveAppStreamECHO24/streams/GL0VksiIgQUS1672825288490.m3u8
 #EXTINF:-1 tvg-id="EskaRockTV.pl" tvg-name="Eska Rock TV" group-title="Music" tvg-language="pol" tvg-quality="1080p",Eska Rock TV
 http://46.149.222.219:18002/eskarocktv
 
-#EXTINF:-1 tvg-id="EskaRockTV.pl" tvg-name="Eska Rock TV" group-title="Music" tvg-language="pol" tvg-quality="1080p",Eska Rock TV
-http://92.114.85.87:8016/play/a005/index.m3u8
-
 #EXTINF:-1 tvg-id="EskaTV.pl" tvg-name="Eska TV" group-title="Music" tvg-language="pol" tvg-quality="1080p",Eska TV
 http://46.149.222.219:18002/eskatvhd
 
-#EXTINF:-1 tvg-id="EskaTV.pl" tvg-name="Eska TV" group-title="Music" tvg-language="pol" tvg-quality="1080p",Eska TV
-http://92.114.85.87:8018/play/a00h/index.m3u8
-
 #EXTINF:-1 tvg-id="EskaTVExtra.pl" tvg-name="Eska TV Extra" group-title="Music" tvg-language="pol" tvg-quality="1080p",Eska TV Extra
 http://46.149.222.219:18002/eskatvextrahd
-
-#EXTINF:-1 tvg-id="EskaTVExtra.pl" tvg-name="Eska TV Extra" group-title="Music" tvg-language="pol" tvg-quality="1080p",Eska TV Extra
-http://92.114.85.87:8016/play/a008/index.m3u8
 
 #EXTINF:-1 tvg-id="Euronews.pl" tvg-name="Euronews" group-title="News" tvg-language="pol" tvg-quality="720p",Euronews
 https://cdn-euronews.akamaized.net/live/eds/euronews-pl/26382/index.m3u8
@@ -103,12 +85,6 @@ http://57.128.210.196:8080/263/index.m3u8
 
 #EXTINF:-1 tvg-id="EWTNPoland.pl" tvg-name="EWTN Poland" group-title="Religious" tvg-language="pol" tvg-quality="1080p",EWTN Poland
 https://cdn3.wowza.com/1/ZHdrMWt1NjlDSzFu/bzdDVG10/hls/live/playlist.m3u8
-
-#EXTINF:-1 tvg-id="FILMBOXPlusComedy.pl" tvg-name="FILMBOX+ Comedy" group-title="Movies" tvg-language="pol" tvg-quality="720p",FILMBOX+ Comedy
-http://92.114.85.87:8008/play/a009/index.m3u8
-
-#EXTINF:-1 tvg-id="FILMBOXPlusEmotion.pl" tvg-name="FILMBOX+ Emotion" group-title="Movies" tvg-language="pol" tvg-quality="720p",FILMBOX+ Emotion
-http://92.114.85.87:8008/play/a008/index.m3u8
 
 #EXTINF:-1 tvg-id="FILMBOXPlusHits.pl" tvg-name="FILMBOX+ Hits" group-title="Movies" tvg-language="pol" tvg-quality="720p",FILMBOX+ Hits
 https://cdn.bulgariatv.workers.dev/filmboxplus.m3u8
@@ -134,9 +110,6 @@ https://1409502578.rsc.cdn77.org/live/stream-1/chunklist.m3u8
 #EXTINF:-1 tvg-id="NewTV.pl" tvg-name="NewTV" group-title="General" tvg-language="pol" tvg-quality="1080p",NewTV
 https://1409502578.rsc.cdn77.org/live/stream-1/playlist.m3u8
 
-#EXTINF:-1 tvg-id="NowaTV.pl" tvg-name="Nowa TV" group-title="General" tvg-language="pol" tvg-quality="1080p",Nowa TV
-http://92.114.85.87:8001/play/a013/index.m3u8
-
 #EXTINF:-1 tvg-id="PanerexTV.pl" tvg-name="PanerexTV" group-title="General" tvg-language="pol" tvg-quality="720p",PanerexTV
 https://panerextv.rudd-adhara.ts.net/hls/stream.m3u8
 
@@ -161,9 +134,6 @@ http://92.63.196.180:8080/live/74173747597177/7vfxky4rjx3j/10209.m3u8?token=Q0Fa
 #EXTINF:-1 tvg-id="PolsatGames.pl" tvg-name="Polsat Games" group-title="Uncategorized" tvg-language="pol" tvg-quality="1080p",Polsat Games
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F426276697
 
-#EXTINF:-1 tvg-id="PolsatMusic.pl" tvg-name="Polsat Music" group-title="Music" tvg-language="pol" tvg-quality="1080p",Polsat Music
-http://92.114.85.87:8001/play/a00z/index.m3u8
-
 #EXTINF:-1 tvg-id="PolsatNews.pl" tvg-name="Polsat News" group-title="News" tvg-language="pol" tvg-quality="1080p",Polsat News
 https://cdn-s-lb2.pluscdn.pl/lv/1517830/349/hls/f03a76f3/masterlist.m3u8
 
@@ -182,17 +152,11 @@ https://lb2-e3-20.pluscdn.pl/lv/1511888/322/dash/52a9b70b/live.mpd
 #EXTINF:-1 tvg-id="PolsatRodzina.pl" tvg-name="Polsat Rodzina" group-title="Uncategorized" tvg-language="pol" tvg-quality="1080p",Polsat Rodzina
 http://57.128.210.196:8080/197/index.m3u8
 
-#EXTINF:-1 tvg-id="PolsatRodzina.pl" tvg-name="Polsat Rodzina" group-title="Uncategorized" tvg-language="pol" tvg-quality="1080i",Polsat Rodzina
-http://92.114.85.87:8014/play/a00i/index.m3u8
-
 #EXTINF:-1 tvg-id="PolsatRodzina.pl" tvg-name="Polsat Rodzina" group-title="Uncategorized" tvg-language="pol" tvg-quality="1080p",Polsat Rodzina
 http://92.5.166.217:3000/direct/4044346484
 
 #EXTINF:-1 tvg-id="PolsatSeriale.pl" tvg-name="Polsat Seriale" group-title="Series" tvg-language="pol" tvg-quality="1080p",Polsat Seriale
 http://57.128.210.196:8080/196/index.m3u8
-
-#EXTINF:-1 tvg-id="PolsatSeriale.pl" tvg-name="Polsat Seriale" group-title="Series" tvg-language="pol" tvg-quality="1080i",Polsat Seriale
-http://92.114.85.87:8014/play/a00a/index.m3u8
 
 #EXTINF:-1 tvg-id="PolsatSport1.pl" tvg-name="Polsat Sport 1" group-title="Uncategorized" tvg-language="pol" tvg-quality="1080p",Polsat Sport 1
 http://57.128.210.196:8080/193/index.m3u8
@@ -233,14 +197,8 @@ https://prx-y5cf8.4vod.tv/playout/repl-abr67/index.m3u8
 #EXTINF:-1 tvg-id="Royalworld.pl" tvg-name="Royalworld" group-title="Uncategorized" tvg-language="pol" tvg-quality="720p",Royalworld
 https://ac76260b1102416c93f3d20958bfeb4b.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-pl_Royalworld/playlist.m3u8
 
-#EXTINF:-1 tvg-id="StarsTV.pl" tvg-name="Stars TV" group-title="Uncategorized" tvg-language="pol" tvg-quality="1080p",Stars TV
-http://92.114.85.87:8001/play/a00o/index.m3u8
-
 #EXTINF:-1 tvg-id="SuperExpressTV.pl" tvg-name="Super Express TV" group-title="News" tvg-language="pol" tvg-quality="1080p",Super Express TV
 https://prx-y5cf8.mediatool.tv/playout/sepl-abr67/index.m3u8
-
-#EXTINF:-1 tvg-id="TeletoonPlus.pl" tvg-name="Teletoon+" group-title="Animation;Kids" tvg-language="pol" tvg-quality="1080i",Teletoon+
-http://92.114.85.87:8009/play/a006/index.m3u8
 
 #EXTINF:-1 tvg-id="TelewizjaBiznesowa.pl" tvg-name="Telewizja Biznesowa" group-title="Business" tvg-language="pol" tvg-quality="1080p",Telewizja Biznesowa
 https://s-pl-01.mediatool.tv/playout/tbpl-abr/index.m3u8
@@ -329,17 +287,8 @@ https://stream.twoja.tv/ttv_hls/live.m3u8
 #EXTINF:-1 tvg-id="TwojaTV.pl" tvg-name="Twoja.TV" group-title="Uncategorized" tvg-language="eng;pol" tvg-quality="1080p",Twoja.TV
 https://stream.twoja.tv/ttv_hls/live_720p/index.m3u8
 
-#EXTINF:-1 tvg-id="ViasatEpicDrama.uk" tvg-name="Viasat Epic Drama" group-title="Series" tvg-language="pol" tvg-quality="1080p",Viasat Epic Drama
-http://92.114.85.87:8001/play/a00x/index.m3u8
-
 #EXTINF:-1 tvg-id="ViasatExploreClassic.pl" tvg-name="Viasat Explore Classic" group-title="Uncategorized" tvg-language="pol" tvg-quality="720p",Viasat Explore Classic
 https://da9c49fa.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLXBsX1ZpYXNhdEV4cGxvcmVfSExT/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ViasatTrueCrime.pl" tvg-name="Viasat True Crime" group-title="Uncategorized" tvg-language="pol" tvg-quality="1080i",Viasat True Crime
-http://92.114.85.87:8010/play/a00a/index.m3u8
-
-#EXTINF:-1 tvg-id="VOXMusicTV.pl" tvg-name="VOX Music TV" group-title="Music" tvg-language="pol" tvg-quality="1080p",VOX Music TV
-http://92.114.85.87:8016/play/a00a/index.m3u8
 
 #EXTINF:-1 tvg-id="WPolscePL.pl" tvg-name="W Polsce PL" group-title="Uncategorized" tvg-language="pol" tvg-quality="720p",W Polsce PL
 https://str.onnetwork.tv/hls/onnet-358726_hi/index.m3u8

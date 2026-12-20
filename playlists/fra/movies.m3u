@@ -2,6 +2,12 @@
 #EXTINF:-1 tvg-id="Action.fr" tvg-name="Action" group-title="Movies" tvg-language="fra" tvg-quality="540p",Action
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8
 
+#EXTINF:-1 tvg-id="AnimationVideoPhotoWebTV.fr" tvg-name="AnimationVideoPhoto WebTV" group-title="Culture;Entertainment;Movies;Music" tvg-language="eng;fra" tvg-quality="720p",AnimationVideoPhoto WebTV
+https://direct.animationvideophoto.fr/avptv/auto/index.m3u8
+
+#EXTINF:-1 tvg-id="CanalPlusBoxOffice.fr" tvg-name="Canal+ Box Office" group-title="Movies" tvg-language="fra" tvg-quality="720p",Canal+ Box Office
+http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8
+
 #EXTINF:-1 tvg-id="Cine666byPlutoTV.de" tvg-name="Cine 666 by Pluto TV" group-title="Movies" tvg-language="fra" tvg-quality="720p",Cine 666 by Pluto TV
 https://jmp2.uk/plu-6823648580b2665220d9e69a.m3u8
 
@@ -47,6 +53,12 @@ http://99.27.51.147/CineClassic/index.m3u8
 
 #EXTINF:-1 tvg-id="CinePlusClassic.fr" tvg-name="Cine+ Classic" group-title="Movies" tvg-language="fra" tvg-quality="1080p",Cine+ Classic
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027
+
+#EXTINF:-1 tvg-id="CinePlusEmotion.fr" tvg-name="Cine+ Emotion" group-title="Movies" tvg-language="fra" tvg-quality="1080p",Cine+ Emotion
+http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="CinePlusFrisson.fr" tvg-name="Cine+ Frisson" group-title="Movies" tvg-language="fra" tvg-quality="720p",Cine+ Frisson
+http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="EmotionL.fr" tvg-name="Emotion L" group-title="Movies" tvg-language="fra" tvg-quality="1080p",Emotion L
 https://rakutenaa-zylo-emotional-rakuten-r1zkm.amagi.tv/playlist/rakutenAA-zylo-emotional-rakuten/playlist.m3u8

@@ -8,6 +8,15 @@ https://2-fss-2.streamhoster.com/pl_138/201660-1270634-1/playlist.m3u8
 #EXTINF:-1 tvg-id="AsiaTV.lk" tvg-name="Asia TV" group-title="Entertainment;Family;General" tvg-language="eng;sin;tam" tvg-quality="720p",Asia TV
 https://stream.asiatvnet.com/1/live/master.m3u8
 
+#EXTINF:-1 tvg-id="BYUTV.us" tvg-name="BYU TV" group-title="Family;Religious" tvg-language="eng" tvg-quality="1080p",BYU TV
+https://amg02604-byutv-amg02604c2-firetv-us-4981.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BYUTV.us" tvg-name="BYU TV" group-title="Family;Religious" tvg-language="eng" tvg-quality="1080p",BYU TV
+https://amg02604-byutv-amg02604c2-vizio-us-3726.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BYUTV.us" tvg-name="BYU TV" group-title="Family;Religious" tvg-language="eng" tvg-quality="1080p",BYU TV
+https://d13j8jpstr8iqz.cloudfront.net/BYUtv.m3u8
+
 #EXTINF:-1 tvg-id="DoveChannel.us" tvg-name="Dove Channel" group-title="Family" tvg-language="eng" tvg-quality="1080p",Dove Channel
 https://d2v2e5kw14egus.cloudfront.net/playlist.m3u8
 
@@ -28,6 +37,9 @@ https://edge1-us-miami.picarto.tv/stream/hls/golive%2bXSTUDIOCODE/0_1/index.m3u8
 
 #EXTINF:-1 tvg-id="LTNFamily.pk" tvg-name="LTN Family" group-title="Family" tvg-language="eng" tvg-quality="576p",LTN Family
 http://103.250.28.74:8000/play/a02j/index.m3u8
+
+#EXTINF:-1 tvg-id="MCITelevision.co" tvg-name="MCI Television" group-title="Family;General;Movies" tvg-language="eng;spa" tvg-quality="720p",MCI Television
+https://co.ejeserver.com/live/mcitelevision.m3u8
 
 #EXTINF:-1 tvg-id="MCITelevision.co" tvg-name="MCI Television" group-title="Family;General;Movies" tvg-language="eng;spa" tvg-quality="1080p",MCI Television
 https://video.ejeserver.com/live/mcitelevision.m3u8

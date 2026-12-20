@@ -119,6 +119,9 @@ https://5acf9f9415a10.streamlock.net/live_transcoder/ngrp:mohabat.stream_all/pla
 #EXTINF:-1 tvg-id="MohabatTV.us" tvg-name="Mohabat TV" group-title="Religious" tvg-language="fas" tvg-quality="540p",Mohabat TV
 http://media.mohabat.tv:1935/live_transcoder/ngrp:mohabat.stream_all/playlist.m3u8
 
+#EXTINF:-1 tvg-id="NamayeshTV.ir" tvg-name="Namayesh TV" group-title="Entertainment" tvg-language="fas" tvg-quality="576p",Namayesh TV
+http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_namayesh/index.m3u8
+
 #EXTINF:-1 tvg-id="Nasim.ir" tvg-name="Nasim" group-title="Entertainment" tvg-language="fas" tvg-quality="576p",Nasim
 http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_5/index.m3u8
 

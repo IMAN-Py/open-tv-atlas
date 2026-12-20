@@ -4,7 +4,7 @@
 
 Find free Finnish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**18 channels · 25 stream entries**
+**19 channels · 29 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/fin/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/fin/all.m3u` |
-| HD | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/fin/hd.m3u` |
+| All channels | 29 | `https://iman-py.github.io/open-tv-atlas/playlists/fin/all.m3u` |
+| HD | 28 | `https://iman-py.github.io/open-tv-atlas/playlists/fin/hd.m3u` |
 | SD / unknown | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/fin/sd.m3u` |
 
 <a id="categories"></a>
@@ -52,9 +52,10 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Nelonen | Nelonen.fi | 720p | 1 |
 | Nopola News | NopolaNews.fi | 1080p | 1 |
 | Onni TV | OnniTV.fi | 720p | 1 |
+| SF-kanalen | SFkanalen.se | 1080p | 1 |
 | STAR Channel | STARChannel.fi | 576i, 720p | 2 |
 | Taivas TV7 | TaivasTV7.fi | 720p | 1 |
-| Yle Teema &amp; Fem | YleTeemaFem.fi | 1080p, 720p | 3 |
-| Yle TV1 | YleTV1.fi | 1080p, 720p | 3 |
-| Yle TV2 | YleTV2.fi | 1080p, 720p | 3 |
+| Yle Teema &amp; Fem | YleTeemaFem.fi | 1080p, 720p | 4 |
+| Yle TV1 | YleTV1.fi | 1080p, 720p | 4 |
+| Yle TV2 | YleTV2.fi | 1080p, 720p | 4 |
 | YleX | YleX.fi | 720p | 1 |

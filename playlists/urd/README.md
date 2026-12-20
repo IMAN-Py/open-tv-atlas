@@ -4,7 +4,7 @@
 
 Find free Urdu live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**84 channels · 119 stream entries**
+**84 channels · 118 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/urd/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 119 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/all.m3u` |
-| HD | 58 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/hd.m3u` |
+| All channels | 118 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/all.m3u` |
+| HD | 57 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/hd.m3u` |
 | SD / unknown | 61 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/sd.m3u` |
 
 <a id="categories"></a>
@@ -25,7 +25,7 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 3 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/sports.m3u` |
+| Sports | 3 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/sports.m3u` |
 | Movies | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/movies.m3u` |
 | News | 31 | 47 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/news.m3u` |
 | Music | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/music.m3u` |
@@ -119,7 +119,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Play Entertainment | PlayEntertainment.pk | 576p | 1 |
 | PTV Home | PTVHome.pk | 576i | 1 |
 | PTV News | PTVNews.pk | 1080p | 1 |
-| PTV Sports | PTVSports.pk | 1080p, 720p | 2 |
+| PTV Sports | PTVSports.pk | 1080p | 1 |
 | SAB TV | SABTV.pk | 1080p | 1 |
 | Salaam TV | SalaamTV.in | 576p, 720p | 3 |
 | Samaa TV | SamaaTV.pk | 576p | 2 |

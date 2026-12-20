@@ -4,7 +4,7 @@
 
 Find free Czech live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**91 channels · 110 stream entries**
+**91 channels · 109 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/ces/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 110 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/all.m3u` |
+| All channels | 109 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/all.m3u` |
 | HD | 36 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/hd.m3u` |
-| SD / unknown | 74 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/sd.m3u` |
+| SD / unknown | 73 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -29,7 +29,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 9 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/movies.m3u` |
 | News | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/news.m3u` |
 | Music | 9 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/music.m3u` |
-| Kids | 9 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/kids.m3u` |
+| Kids | 9 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/kids.m3u` |
 | Documentary | 11 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/documentary.m3u` |
 | Entertainment | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/entertainment.m3u` |
 | Animation | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/animation.m3u` |
@@ -88,7 +88,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Investigation Discovery Europe | InvestigationDiscoveryEurope.us | 720p | 1 |
 | JC1 | JC1.cz | 1080p | 1 |
 | Jihoceska televize | Jihoceskatelevize.cz | 1080p | 1 |
-| JimJam Europe | JimJamEurope.uk | 576p, 720p | 2 |
+| JimJam Europe | JimJamEurope.uk | 720p | 1 |
 | Kino Barrandov | KinoBarrandov.cz | 576i | 1 |
 | Love Nature | LoveNature.ca | 1080p, 576i, 720p | 7 |
 | MISA TV | MISATV.ro | 576i | 1 |

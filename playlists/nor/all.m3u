@@ -59,11 +59,17 @@ https://jmp2.uk/plu-64e77016324d190008291c13.m3u8
 #EXTINF:-1 tvg-id="DatingNakedUK.se" tvg-name="Dating Naked UK" group-title="Series" tvg-language="eng;nor" tvg-quality="720p",Dating Naked UK
 https://jmp2.uk/plu-692edcff77f0147d69f19498.m3u8
 
+#EXTINF:-1 tvg-id="DiscoveryChannel.no" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="nor" tvg-quality="1080p",Discovery Channel
+http://edge02.cdn.omxx.net/live/no/no/discovery/discovery_channel_hd/index.m3u8
+
 #EXTINF:-1 tvg-id="EventyrligOppussing.se" tvg-name="Eventyrlig Oppussing" group-title="Entertainment" tvg-language="eng;nor" tvg-quality="720p",Eventyrlig Oppussing
 https://jmp2.uk/plu-61c1de93244e500007581d69.m3u8
 
 #EXTINF:-1 tvg-id="EverybodyHatesChris.se" tvg-name="Everybody Hates Chris" group-title="Comedy" tvg-language="eng;nor" tvg-quality="720p",Everybody Hates Chris
 https://jmp2.uk/plu-697b5a6c9567bf7b5f71a350.m3u8
+
+#EXTINF:-1 tvg-id="FEM.no" tvg-name="FEM" group-title="Lifestyle" tvg-language="nor" tvg-quality="1080p",FEM
+http://edge02.cdn.omxx.net/live/no/no/unit/fem/index.m3u8
 
 #EXTINF:-1 tvg-id="Frikanalen.no" tvg-name="Frikanalen" group-title="General" tvg-language="nor" tvg-quality="720p",Frikanalen
 https://frikanalen.no/stream/index.m3u8
@@ -119,6 +125,9 @@ https://nrk-live-no.akamaized.net/nrk_tegnspraak/muxed.m3u8
 #EXTINF:-1 tvg-id="NRK1.no" tvg-name="NRK1" group-title="General" tvg-language="nor" tvg-quality="720p",NRK1
 http://185.19.191.171:8090/NRK1/index.m3u8
 
+#EXTINF:-1 tvg-id="NRK1.no" tvg-name="NRK1" group-title="General" tvg-language="nor" tvg-quality="576i",NRK1
+http://edge01.cdn.omxx.net/live/no/no/unit/nrk_1_hd/index.m3u8
+
 #EXTINF:-1 tvg-id="NRK1.no" tvg-name="NRK1" group-title="General" tvg-language="nor" tvg-quality="1080i",NRK1
 https://nrk-live-no.akamaized.net/nrk1/muxed.m3u8
 
@@ -148,6 +157,9 @@ https://nrk-live-no.akamaized.net/nrk1_dk8/muxed.m3u8
 
 #EXTINF:-1 tvg-id="NRK1.no" tvg-name="NRK1" group-title="General" tvg-language="nor" tvg-quality="1080i",NRK1
 https://nrk-live-no.akamaized.net/nrk1_dk9/muxed.m3u8
+
+#EXTINF:-1 tvg-id="NRK2.no" tvg-name="NRK2" group-title="General" tvg-language="nor" tvg-quality="576i",NRK2
+http://edge02.cdn.omxx.net/live/no/no/unit/nrk_2_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="NRK2.no" tvg-name="NRK2" group-title="General" tvg-language="nor" tvg-quality="1080i",NRK2
 https://nrk-live-no.akamaized.net/nrk2/muxed.m3u8
@@ -221,6 +233,9 @@ https://jmp2.uk/plu-6512d3c96a84140008513ff5.m3u8
 #EXTINF:-1 tvg-id="Scorpion.se" tvg-name="Scorpion" group-title="Series" tvg-language="eng;nor" tvg-quality="720p",Scorpion
 https://jmp2.uk/plu-63a1c959d9dd51000825d659.m3u8
 
+#EXTINF:-1 tvg-id="SFkanalen.se" tvg-name="SF-kanalen" group-title="Uncategorized" tvg-language="dan;fin;nor;swe" tvg-quality="1080p",SF-kanalen
+http://edge02.cdn.omxx.net/live/se/se/unit/sf_kanalen/index.m3u8
+
 #EXTINF:-1 tvg-id="SkjonnhetsfellenDanmark.se" tvg-name="Skjonnhetsfellen Danmark" group-title="Series" tvg-language="eng;nor" tvg-quality="720p",Skjonnhetsfellen Danmark
 https://jmp2.uk/plu-643810f2e8a4aa0008ccf575.m3u8
 
@@ -265,6 +280,9 @@ https://streamnorge.com:8088/hls/tvo.m3u8
 
 #EXTINF:-1 tvg-id="TVModum.no" tvg-name="TVModum" group-title="General" tvg-language="nor" tvg-quality="720p",TVModum
 https://cdn010.panaccess.com/5677_streams/TVMODUM/index.m3u8
+
+#EXTINF:-1 tvg-id="TVNorge.no" tvg-name="TVNorge" group-title="Uncategorized" tvg-language="nor" tvg-quality="1080p",TVNorge
+http://edge02.cdn.omxx.net/live/no/no/unit/tv_norge_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="UngaMammor.se" tvg-name="Unga Mammor" group-title="Series" tvg-language="eng;nor" tvg-quality="720p",Unga Mammor
 https://jmp2.uk/plu-61c1e1c445b45d0007aad03e.m3u8

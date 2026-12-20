@@ -26,9 +26,6 @@ https://videostream.jpbgdigital.com/NOWTV.m3u8
 #EXTINF:-1 tvg-id="ClubbingTV.us" tvg-name="Clubbing TV" group-title="Music" tvg-language="eng;fra" tvg-quality="576i",Clubbing TV
 https://d1j2csarxnwazk.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-uze1m6xh4fiyr-ssai-prd/master.m3u8
 
-#EXTINF:-1 tvg-id="ClublandTV.uk" tvg-name="Clubland TV" group-title="Music" tvg-language="eng" tvg-quality="576i",Clubland TV
-http://xu3echurojl5ncfywtv3g6bmzi.srv.us/play/a001
-
 #EXTINF:-1 tvg-id="DanceHits80.ru" tvg-name="DanceHits80" group-title="Music" tvg-language="eng;rus" tvg-quality="480i",DanceHits80
 http://dancehits80.denvs.ru:8080/index.m3u8
 
@@ -88,20 +85,8 @@ http://88.212.15.50/live/mb_sexy/index.m3u8
 #EXTVLCOPT:http-referrer=https://muzzone.tv/
 https://streams.adapto.kz/hls/live/muzzone/main_stream.m3u8
 
-#EXTINF:-1 tvg-id="Now70s.uk" tvg-name="Now 70s" group-title="Music" tvg-language="eng" tvg-quality="576i",Now 70s
-http://xu3echurojl5ncfywtv3g6bmzi.srv.us/play/a006
-
-#EXTINF:-1 tvg-id="Now80s.uk" tvg-name="Now 80s" group-title="Music" tvg-language="eng" tvg-quality="576i",Now 80s
-http://xu3echurojl5ncfywtv3g6bmzi.srv.us/play/a005
-
-#EXTINF:-1 tvg-id="Now90s00s.uk" tvg-name="Now 90s00s" group-title="Music" tvg-language="eng" tvg-quality="576i",Now 90s00s
-http://xu3echurojl5ncfywtv3g6bmzi.srv.us/play/a002
-
 #EXTINF:-1 tvg-id="Now90s00s.uk" tvg-name="Now 90s00s" group-title="Music" tvg-language="eng" tvg-quality="576p",Now 90s00s
 https://web-primeprimetv2026.onrender.com/playlist.m3u8
-
-#EXTINF:-1 tvg-id="NOWRock.uk" tvg-name="NOW Rock" group-title="Music" tvg-language="eng" tvg-quality="576i",NOW Rock
-http://xu3echurojl5ncfywtv3g6bmzi.srv.us/play/a007
 
 #EXTINF:-1 tvg-id="NOWRock.uk" tvg-name="NOW Rock" group-title="Music" tvg-language="eng" tvg-quality="480p",NOW Rock
 https://lightning-now90s-rakuten.amagi.tv/playlist.m3u8

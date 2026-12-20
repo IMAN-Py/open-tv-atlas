@@ -4,7 +4,7 @@
 
 Browse live classic channels from the iptv-org collection. Use the worldwide M3U playlist or choose a language below. English appears first, followed by Farsi, then the other available languages.
 
-**80 channels · 104 stream entries**
+**81 channels · 105 stream entries**
 
 ## All languages
 
@@ -35,7 +35,7 @@ https://iman-py.github.io/open-tv-atlas/categories/classic.m3u
 | [Romanian](../playlists/ron/README.md) | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/classic.m3u` |
 | [Russian](../playlists/rus/README.md) | 12 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/classic.m3u` |
 | [Spanish](../playlists/spa/README.md) | 8 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/classic.m3u` |
-| [Swedish](../playlists/swe/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/classic.m3u` |
+| [Swedish](../playlists/swe/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/classic.m3u` |
 
 ## How to use this playlist
 

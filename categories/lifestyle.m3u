@@ -278,6 +278,9 @@ https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HL
 #EXTINF:-1 tvg-id="FashionTVSecrets.fr" tvg-name="FashionTV Secrets" group-title="Lifestyle" tvg-language="eng" tvg-quality="1080p",FashionTV Secrets
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=67c0c39764ad6f7dab07aa0b&AV_APPNAME=[ADS.APP_NAME]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_CCPA=[ADS.US_PRIVACY]&AV_CLIENT_SECTION=ftv_secrets&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_CAT=IAB7&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_EPISODE=&AV_CONTENT_GENRE=fashion+and+lifestyle&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_KEYWORDS=&AV_CONTENT_LANGUAGE=en&AV_CONTENT_LENGTH=&AV_CONTENT_NETWORK=&AV_CONTENT_PROVIDER=FTV&AV_CONTENT_RATING=R&AV_CONTENT_SEASON=&AV_CONTENT_SERIES=&AV_CONTENT_TITLE=&AV_CONTENT_URL=&AV_DNT=[ADS.DNT]&AV_GDPR=[ADS.GDPR]&AV_HEIGHT=[ADS.H]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_OSVERS=[ADS.DEVICE_OSV]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_VAUTH=[ADS.VAUTH]&AV_WIDTH=[ADS.W]&Content_Id=[ADS.ADS_CONTENTID]&ads.vidaa_ads_param=1191723366&cb=[CACHEBUSTER]&content_channel_name=ftv+-fashiontv+Secrets&content_livestream=1
 
+#EXTINF:-1 tvg-id="FEM.no" tvg-name="FEM" group-title="Lifestyle" tvg-language="nor" tvg-quality="1080p",FEM
+http://edge02.cdn.omxx.net/live/no/no/unit/fem/index.m3u8
+
 #EXTINF:-1 tvg-id="FoodFood.in" tvg-name="Food Food" group-title="Cooking;Lifestyle" tvg-language="hin" tvg-quality="576p",Food Food
 https://cdn.pishow.tv/ott/live/267/master.m3u8
 
@@ -338,9 +341,6 @@ https://mediapackage-sky-hgtv-source.fullscreen.nz/index.m3u8
 
 #EXTINF:-1 tvg-id="HGTV.ro" tvg-name="HGTV" group-title="Lifestyle" tvg-language="eng" tvg-quality="576i",HGTV
 https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/hgtivi/usergenx3kly4rnd.m3u8
-
-#EXTINF:-1 tvg-id="HGTV.us" tvg-name="HGTV" group-title="Lifestyle" tvg-language="eng" tvg-quality="720p",HGTV
-http://tvsen7.aynascope.net/hgtv/index.m3u8
 
 #EXTINF:-1 tvg-id="HGTVArabia.us" tvg-name="HGTV Arabia" group-title="Lifestyle" tvg-language="eng" tvg-quality="1080p",HGTV Arabia
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_hg_hd/index.m3u8
@@ -568,6 +568,9 @@ https://linear-43.frequency.stream/dist/galxy/43/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="RevryQueer.us" tvg-name="Revry Queer" group-title="Lifestyle" tvg-language="eng" tvg-quality="720p",Revry Queer
 https://linear-43.frequency.stream/mt/galxy/43/hls/master/playlist.m3u8
 
+#EXTINF:-1 tvg-id="RFDTV.us" tvg-name="RFD-TV" group-title="Lifestyle" tvg-language="eng" tvg-quality="480i",RFD-TV
+https://rfdtv-jw.cdn.vustreams.com/live/7cba1a3b-318a-4097-8492-374478370b91/live.isml/7cba1a3b-318a-4097-8492-374478370b91.m3u8
+
 #EXTINF:-1 tvg-id="SaliraTV.id" tvg-name="Salira TV" group-title="Culture;Lifestyle" tvg-language="ind" tvg-quality="720p",Salira TV
 https://live.salira.tv/p/3870/hybrid/play.m3u8
 
@@ -656,6 +659,9 @@ http://79.127.238.228:14433
 
 #EXTINF:-1 tvg-id="TLCLatinAmerica.us" tvg-name="TLC Latin America" group-title="Lifestyle" tvg-language="spa" tvg-quality="1080p",TLC Latin America
 https://cdnbarinas.tvzamora.com/tlc/index.m3u8
+
+#EXTINF:-1 tvg-id="TLCLatinAmerica.us" tvg-name="TLC Latin America" group-title="Lifestyle" tvg-language="spa" tvg-quality="720p",TLC Latin America
+https://streaming.onnethn.com/TLC/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TLCLatinAmerica.us" tvg-name="TLC Latin America" group-title="Lifestyle" tvg-language="por" tvg-quality="720p",TLC Latin America
 https://streaming.sattvgo.com.br/TLC_HD/playlist.m3u8

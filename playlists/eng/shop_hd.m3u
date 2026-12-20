@@ -62,6 +62,15 @@ https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc2us/master.m3u8
 #EXTINF:-1 tvg-id="QVC3.us" tvg-name="QVC3" group-title="Shop" tvg-language="eng" tvg-quality="1080p",QVC3
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc3us/master.m3u8
 
+#EXTINF:-1 tvg-id="RVTV.us" tvg-name="RVTV" group-title="Shop" tvg-language="eng" tvg-quality="1080p",RVTV
+https://rvtv-on-freecast.b-cdn.net/RVTV-on-Freecast/index.m3u8
+
+#EXTINF:-1 tvg-id="RVTV.us" tvg-name="RVTV" group-title="Shop" tvg-language="eng" tvg-quality="1080p",RVTV
+https://rvtv-orka.b-cdn.net/RVTV-ORKA/index.m3u8
+
+#EXTINF:-1 tvg-id="RVTV.us" tvg-name="RVTV" group-title="Shop" tvg-language="eng" tvg-quality="1080p",RVTV
+https://rvtv-stirr.b-cdn.net/rvtv-on-stirr/playlist.m3u8
+
 #EXTINF:-1 tvg-id="ShopLC.us" tvg-name="Shop LC" group-title="Shop" tvg-language="eng" tvg-quality="1080p",Shop LC
 https://cdn-shop-lc-01.akamaized.net/Content/DASH_DASH/Live/channel(ott)/master.mpd
 

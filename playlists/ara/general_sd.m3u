@@ -31,6 +31,9 @@ https://list.iptvcat.com/my_list/s/c40a8dcdb403912a5a3d6a2a7b6be679.m3u8
 #EXTINF:-1 tvg-id="Althania.sy" tvg-name="Althania" group-title="General" tvg-language="ara" tvg-quality="576i",Althania
 https://qmcconnect.qa/api/StreamServices/arabictvsyria2/master.m3u8
 
+#EXTINF:-1 tvg-id="AttessiaTV.tn" tvg-name="Attessia TV" group-title="General" tvg-language="ara" tvg-quality="576p",Attessia TV
+http://edge01.cdn.omxx.net/live/ar/tn/xx/attessia/index.m3u8
+
 #EXTINF:-1 tvg-id="ERiTV1.er" tvg-name="ERi-TV 1" group-title="General" tvg-language="ara;eng;tig;tir" tvg-quality="576p",ERi-TV 1
 https://jmc-live.ercdn.net/eritreatv/eritreatv.m3u8
 
@@ -81,6 +84,9 @@ http://edge01.cdn.omxx.net/live/ar/sd/xx/tayba_tv/index.m3u8
 
 #EXTINF:-1 tvg-id="TeleTchad.td" tvg-name="Tele Tchad" group-title="General" tvg-language="ara;fra" tvg-quality="576i",Tele Tchad
 http://176.65.153.84:7013/play/a069/index.m3u8
+
+#EXTINF:-1 tvg-id="TunisnaTV.tn" tvg-name="Tunisna TV" group-title="General" tvg-language="ara;fra" tvg-quality="576p",Tunisna TV
+http://edge01.cdn.omxx.net/live/ar/tn/xx/tunisna/index.m3u8
 
 #EXTINF:-1 tvg-id="Turkmenistan.tm" tvg-name="Turkmenistan" group-title="General" tvg-language="ara;cmn;eng;fra;rus;tuk" tvg-quality="406p",Turkmenistan
 https://alpha.tv.online.tm/hls/ch007.m3u8

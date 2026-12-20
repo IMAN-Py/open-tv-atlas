@@ -108,6 +108,9 @@ https://live.asil.tv/asiltv/index.m3u8
 #EXTINF:-1 tvg-id="AssiratTV.ir" tvg-name="Assirat TV" group-title="Religious" tvg-language="ara" tvg-quality="576p",Assirat TV
 https://softverse.b-cdn.net/Assirat/assiratobs/playlist.m3u8
 
+#EXTINF:-1 tvg-id="AttessiaTV.tn" tvg-name="Attessia TV" group-title="General" tvg-language="ara" tvg-quality="576p",Attessia TV
+http://edge01.cdn.omxx.net/live/ar/tn/xx/attessia/index.m3u8
+
 #EXTINF:-1 tvg-id="BBCArabic.uk" tvg-name="BBC Arabic" group-title="News" tvg-language="ara" tvg-quality="540p",BBC Arabic
 https://vs-hls-pushb-ww.live.cf.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/pc_hd_abr_v2.m3u8
 
@@ -215,6 +218,9 @@ http://149.100.11.235:8080/Mazzika/index.m3u8
 #EXTINF:-1 tvg-id="MBCMasr.eg" tvg-name="MBC Masr" group-title="General" tvg-language="ara" tvg-quality="576i",MBC Masr
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mbc_masr/live.livx/playlist.m3u8
 
+#EXTINF:-1 tvg-id="MixOne.eg" tvg-name="Mix One" group-title="Entertainment" tvg-language="ara" tvg-quality="576p",Mix One
+http://edge01.cdn.omxx.net/live/ar/eg/xx/mix_one/index.m3u8
+
 #EXTINF:-1 tvg-id="MTVLebanon.lb" tvg-name="MTV Lebanon" group-title="General" tvg-language="ara" tvg-quality="540p",MTV Lebanon
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv_lebanon/live.livx/playlist.m3u8
 
@@ -310,6 +316,9 @@ http://176.65.153.84:7013/play/a069/index.m3u8
 
 #EXTINF:-1 tvg-id="ThaqalaynTV.tr" tvg-name="Thaqalayn TV" group-title="Religious" tvg-language="ara" tvg-quality="480p",Thaqalayn TV
 http://62.60.207.173:8080/hls/thaqalayn/index.m3u8
+
+#EXTINF:-1 tvg-id="TunisnaTV.tn" tvg-name="Tunisna TV" group-title="General" tvg-language="ara;fra" tvg-quality="576p",Tunisna TV
+http://edge01.cdn.omxx.net/live/ar/tn/xx/tunisna/index.m3u8
 
 #EXTINF:-1 tvg-id="Turkmenistan.tm" tvg-name="Turkmenistan" group-title="General" tvg-language="ara;cmn;eng;fra;rus;tuk" tvg-quality="406p",Turkmenistan
 https://alpha.tv.online.tm/hls/ch007.m3u8

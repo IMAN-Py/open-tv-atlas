@@ -92,6 +92,9 @@ https://live-hls-web-ajm2-fa.getaj.net/AJM2/index.m3u8
 #EXTINF:-1 tvg-id="AlJazeeraMubasherBroadcast2.qa" tvg-name="Al Jazeera Mubasher Broadcast 2" group-title="News" tvg-language="ara" tvg-quality="1080p",Al Jazeera Mubasher Broadcast 2
 https://live-hls-web-ajm2-fa.thehlive.com/AJM2/index.m3u8
 
+#EXTINF:-1 tvg-id="AlMamlakaTV.jo" tvg-name="Al Mamlaka TV" group-title="News" tvg-language="ara" tvg-quality="720p",Al Mamlaka TV
+http://edge01.cdn.omxx.net/live/ar/jo/xx/almamlaka/index.m3u8
+
 #EXTINF:-1 tvg-id="AlMashhad.ae" tvg-name="Al Mashhad" group-title="News" tvg-language="ara" tvg-quality="1080p",Al Mashhad
 https://amg30483-amg30483c23-amgplt0794.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30483-amg30483c23-amgplt0794/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.coppa=0&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.ic=[IC]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.network_name=[networkname]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]
 
@@ -294,6 +297,9 @@ http://htvmada.mada.ps:8888/nabluslive/index.m3u8
 
 #EXTINF:-1 tvg-id="NewsoftheWorld.us" tvg-name="News of the World" group-title="News" tvg-language="ara" tvg-quality="720p",News of the World
 https://live.nowtelly.com/now_arabic/live/playlist.m3u8
+
+#EXTINF:-1 tvg-id="OmanTVMubashir.om" tvg-name="Oman TV Mubashir" group-title="News" tvg-language="ara" tvg-quality="1080p",Oman TV Mubashir
+http://edge01.cdn.omxx.net/live/ar/om/xx/oman_live/index.m3u8
 
 #EXTINF:-1 tvg-id="OmanTVMubashir.om" tvg-name="Oman TV Mubashir" group-title="News" tvg-language="ara" tvg-quality="1080p",Oman TV Mubashir
 https://partwota.cdn.mgmlcdn.com/omlive/smil:omlive.stream.smil/chunklist.m3u8

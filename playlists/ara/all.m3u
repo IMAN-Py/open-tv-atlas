@@ -222,6 +222,9 @@ https://streaming.zaytonatube.com:8081/AlMadinatv/almadina21/index.m3u8
 #EXTINF:-1 tvg-id="AlMaghribia.ma" tvg-name="Al Maghribia" group-title="General" tvg-language="ara" tvg-quality="1080p",Al Maghribia
 http://185.9.2.18/chid_205/index.m3u8
 
+#EXTINF:-1 tvg-id="AlMamlakaTV.jo" tvg-name="Al Mamlaka TV" group-title="News" tvg-language="ara" tvg-quality="720p",Al Mamlaka TV
+http://edge01.cdn.omxx.net/live/ar/jo/xx/almamlaka/index.m3u8
+
 #EXTINF:-1 tvg-id="AlMasarTV.ly" tvg-name="Al Masar TV" group-title="News" tvg-language="ara" tvg-quality="576p",Al Masar TV
 https://starmenajo.com/hls/almasar/index.m3u8
 
@@ -518,6 +521,9 @@ http://edge01.cdn.omxx.net/live/ar/kw/xx/alshahed/index.m3u8
 https://jmc-live.ercdn.net/altaghier/altaghier.m3u8
 
 #EXTINF:-1 tvg-id="Althania.sy" tvg-name="Althania" group-title="General" tvg-language="ara" tvg-quality="1080p",Althania
+http://edge01.cdn.omxx.net/live/ar/sy/xx/syria_2/index.m3u8
+
+#EXTINF:-1 tvg-id="Althania.sy" tvg-name="Althania" group-title="General" tvg-language="ara" tvg-quality="1080p",Althania
 https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Althania.sy" tvg-name="Althania" group-title="General" tvg-language="ara" tvg-quality="576i",Althania
@@ -531,6 +537,9 @@ http://alwifaklive.info:1935/live/myStream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AlzargaTV.sd" tvg-name="Alzarga TV" group-title="News" tvg-language="ara" tvg-quality="1080p",Alzarga TV
 https://dark-shape-0af9.maburahma21.workers.dev/live/8181.m3u8
+
+#EXTINF:-1 tvg-id="AmmanTV.jo" tvg-name="Amman TV" group-title="General" tvg-language="ara" tvg-quality="720p",Amman TV
+http://edge01.cdn.omxx.net/live/ar/jo/xx/amman/index.m3u8
 
 #EXTINF:-1 tvg-id="AmmanTV.jo" tvg-name="Amman TV" group-title="General" tvg-language="ara" tvg-quality="720p",Amman TV
 https://ammantv-live.ercdn.net/ammantvhd/ammantvhd.m3u8
@@ -583,6 +592,9 @@ https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AtfalMawahebTV.sa" tvg-name="Atfal & Mawaheb TV" group-title="Kids" tvg-language="ara" tvg-quality="1080p",Atfal & Mawaheb TV
 https://5d658d7e9f562.streamlock.net/atfal1.com/atfal2/playlist.m3u8
+
+#EXTINF:-1 tvg-id="AttessiaTV.tn" tvg-name="Attessia TV" group-title="General" tvg-language="ara" tvg-quality="576p",Attessia TV
+http://edge01.cdn.omxx.net/live/ar/tn/xx/attessia/index.m3u8
 
 #EXTINF:-1 tvg-id="ATVSat.us" tvg-name="ATVSat" group-title="Religious" tvg-language="ara" tvg-quality="1080p",ATVSat
 https://stream.atvsat.com/atvsatlive/smil:atvsatlive.smil/playlist.m3u8
@@ -734,6 +746,9 @@ http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8
 #EXTINF:-1 tvg-id="BeitolAbbasTVChannel.iq" tvg-name="BeitolAbbas TV Channel" group-title="Religious" tvg-language="ara" tvg-quality="720p",BeitolAbbas TV Channel
 https://live.beitolabbas.tv/live/beitolabbastv.m3u8
 
+#EXTINF:-1 tvg-id="BerbereTV.fr" tvg-name="Berbere TV" group-title="Culture" tvg-language="ara;fra;kab" tvg-quality="720p",Berbere TV
+http://edge01.cdn.omxx.net/live/fr/fr/unit/berbere_tv/index.m3u8
+
 #EXTINF:-1 tvg-id="BigTimePlus.sa" tvg-name="Big Time Plus" group-title="Uncategorized" tvg-language="ara" tvg-quality="1080p",Big Time Plus
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-big-time-plus/924283f994779a311c1389698ff7e736/index.m3u8
 
@@ -857,6 +872,9 @@ https://live.elheddaftv.com:8081/elheddaftv/index.m3u8
 #EXTINF:-1 tvg-id="ElbesharaGTV.us" tvg-name="Elbeshara GTV" group-title="Religious" tvg-language="ara" tvg-quality="1080p",Elbeshara GTV
 http://media3.smc-host.com:1935/elbesharagtv.com/gtv.smil/playlist.m3u8
 
+#EXTINF:-1 tvg-id="ElhiwarEttounsiTV.tn" tvg-name="Elhiwar Ettounsi TV" group-title="General" tvg-language="ara" tvg-quality="720p",Elhiwar Ettounsi TV
+http://edge01.cdn.omxx.net/live/ar/tn/xx/elhiwar_ettounsi/index.m3u8
+
 #EXTINF:-1 tvg-id="ElsharqTV.tr" tvg-name="Elsharq TV" group-title="General" tvg-language="ara" tvg-quality="1080p",Elsharq TV
 https://mn-nl.mncdn.com/elsharq_live/live/playlist.m3u8
 
@@ -883,9 +901,6 @@ https://shd-amg-fast.edgenextcdn.net/tx029/playlist.m3u8
 
 #EXTINF:-1 tvg-id="FajerTV1.ps" tvg-name="Fajer TV 1" group-title="General" tvg-language="ara" tvg-quality="1080p",Fajer TV 1
 https://balance.footballii.ir/hls2/ozfest.m3u8
-
-#EXTINF:-1 tvg-id="FajerTV1.ps" tvg-name="Fajer TV 1" group-title="General" tvg-language="ara" tvg-quality="1080p",Fajer TV 1
-https://e.siar.us/live/ozfest.m3u8
 
 #EXTINF:-1 tvg-id="FalastiniTV.ps" tvg-name="Falastini TV" group-title="Music" tvg-language="ara" tvg-quality="1080p",Falastini TV
 https://rp.tactivemedia.com/palestiniantv_source/live/playlist.m3u8
@@ -946,6 +961,9 @@ https://halabtoday-live.lg.mncdn.com/halabtoday/livestream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="HalabTodayTV.sy" tvg-name="Halab Today TV" group-title="News" tvg-language="ara" tvg-quality="1080p",Halab Today TV
 https://mn-nl.mncdn.com/halabtoday/livestream/index.m3u8
+
+#EXTINF:-1 tvg-id="HannibalTV.tn" tvg-name="Hannibal TV" group-title="General" tvg-language="ara" tvg-quality="720p",Hannibal TV
+http://edge01.cdn.omxx.net/live/ar/tn/xx/hannibal/index.m3u8
 
 #EXTINF:-1 tvg-id="HolyQuranRadio.sa" tvg-name="Holy Quran Radio" group-title="General;Religious" tvg-language="ara" tvg-quality="1080p",Holy Quran Radio
 https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8
@@ -1266,8 +1284,14 @@ https://live.miracleonline.org/hls/miracle1.m3u8
 #EXTINF:-1 tvg-id="MissionAsia.au" tvg-name="Mission Asia" group-title="Religious" tvg-language="ara;eng" tvg-quality="1080p",Mission Asia
 https://livecdn.live247stream.com/missionasia/tv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="MixBelAraby.eg" tvg-name="Mix Bel Araby" group-title="Entertainment" tvg-language="ara" tvg-quality="720p",Mix Bel Araby
+http://edge01.cdn.omxx.net/live/ar/eg/xx/mix_bel_araby/index.m3u8
+
 #EXTINF:-1 tvg-id="MixHollywood.eg" tvg-name="Mix Hollywood" group-title="Movies" tvg-language="ara" tvg-quality="1080p",Mix Hollywood
 https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8
+
+#EXTINF:-1 tvg-id="MixOne.eg" tvg-name="Mix One" group-title="Entertainment" tvg-language="ara" tvg-quality="576p",Mix One
+http://edge01.cdn.omxx.net/live/ar/eg/xx/mix_one/index.m3u8
 
 #EXTINF:-1 tvg-id="MohammedAbdo.sa" tvg-name="Mohammed Abdo" group-title="Music" tvg-language="ara" tvg-quality="1080p",Mohammed Abdo
 https://d2ow8h651gs7dx.cloudfront.net/out/v1/371fb663da604e659a2fb99bf89d92d4/index.m3u8
@@ -1381,7 +1405,13 @@ https://cdn-globecast.akamaized.net/live/eds/oman_tv/hls_roku/index.m3u8
 https://partneta.cdn.mgmlcdn.com/omantv/smil:omantv.stream.smil/chunklist.m3u8
 
 #EXTINF:-1 tvg-id="OmanTVCultural.om" tvg-name="Oman TV Cultural" group-title="Culture" tvg-language="ara" tvg-quality="1080p",Oman TV Cultural
+http://edge01.cdn.omxx.net/live/ar/om/xx/oman_culture/index.m3u8
+
+#EXTINF:-1 tvg-id="OmanTVCultural.om" tvg-name="Oman TV Cultural" group-title="Culture" tvg-language="ara" tvg-quality="1080p",Oman TV Cultural
 https://partwota.cdn.mgmlcdn.com/omcultural/smil:omcultural.stream.smil/chunklist.m3u8
+
+#EXTINF:-1 tvg-id="OmanTVMubashir.om" tvg-name="Oman TV Mubashir" group-title="News" tvg-language="ara" tvg-quality="1080p",Oman TV Mubashir
+http://edge01.cdn.omxx.net/live/ar/om/xx/oman_live/index.m3u8
 
 #EXTINF:-1 tvg-id="OmanTVMubashir.om" tvg-name="Oman TV Mubashir" group-title="News" tvg-language="ara" tvg-quality="1080p",Oman TV Mubashir
 https://partwota.cdn.mgmlcdn.com/omlive/smil:omlive.stream.smil/chunklist.m3u8
@@ -1725,6 +1755,9 @@ http://176.65.153.84:7013/play/a069/index.m3u8
 #EXTINF:-1 tvg-id="TeleTchad.td" tvg-name="Tele Tchad" group-title="General" tvg-language="ara;fra" tvg-quality="1080p",Tele Tchad
 https://strhlslb01.streamakaci.tv/str_tchad_tchad/str_tchad_multi/playlist.m3u8
 
+#EXTINF:-1 tvg-id="TelvzaTV.tn" tvg-name="Telvza TV" group-title="General" tvg-language="ara" tvg-quality="720p",Telvza TV
+http://edge01.cdn.omxx.net/live/ar/tn/xx/telvza/index.m3u8
+
 #EXTINF:-1 tvg-id="ThaqalaynTV.tr" tvg-name="Thaqalayn TV" group-title="Religious" tvg-language="ara" tvg-quality="480p",Thaqalayn TV
 http://62.60.207.173:8080/hls/thaqalayn/index.m3u8
 
@@ -1736,6 +1769,9 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thikrayat/8cfa8fe0c9627573574
 
 #EXTINF:-1 tvg-id="TRTArabi.tr" tvg-name="TRT Arabi" group-title="News" tvg-language="ara;tur" tvg-quality="1080p",TRT Arabi
 https://tv-trtarabi.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 tvg-id="TunisnaTV.tn" tvg-name="Tunisna TV" group-title="General" tvg-language="ara;fra" tvg-quality="576p",Tunisna TV
+http://edge01.cdn.omxx.net/live/ar/tn/xx/tunisna/index.m3u8
 
 #EXTINF:-1 tvg-id="Turkmenistan.tm" tvg-name="Turkmenistan" group-title="General" tvg-language="ara;cmn;eng;fra;rus;tuk" tvg-quality="406p",Turkmenistan
 https://alpha.tv.online.tm/hls/ch007.m3u8

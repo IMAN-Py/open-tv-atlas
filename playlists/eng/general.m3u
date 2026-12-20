@@ -1141,14 +1141,14 @@ https://cdn4.skygo.mn/live/disk1/Lotus/HLSv3-FTA/Lotus.m3u8
 #EXTINF:-1 tvg-id="LotusTV.mo" tvg-name="Lotus TV" group-title="General" tvg-language="eng;yue;zho" tvg-quality="576i",Lotus TV
 https://play-sh.quklive.com/live/1780907795235397.m3u8
 
-#EXTINF:-1 tvg-id="Mangystay.kz" tvg-name="Mangystay" group-title="General" tvg-language="eng;kaz;rus" tvg-quality="540p",Mangystay
-https://stream.kaztrk.kz/regional/mangystautv/index.m3u8
-
 #EXTINF:-1 tvg-id="MasharikiTV.ke" tvg-name="Mashariki TV" group-title="General" tvg-language="eng;swa" tvg-quality="720p",Mashariki TV
 https://goliveafrica.media:9998/live/634adc0806f2b/index.m3u8
 
 #EXTINF:-1 tvg-id="MBC1USA.us" tvg-name="MBC 1 USA" group-title="General" tvg-language="ara;eng" tvg-quality="1080p",MBC 1 USA
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-usa/fdac3a4fc0473f1f56e07ec1d63a4b7b/index.m3u8
+
+#EXTINF:-1 tvg-id="MCITelevision.co" tvg-name="MCI Television" group-title="Family;General;Movies" tvg-language="eng;spa" tvg-quality="720p",MCI Television
+https://co.ejeserver.com/live/mcitelevision.m3u8
 
 #EXTINF:-1 tvg-id="MCITelevision.co" tvg-name="MCI Television" group-title="Family;General;Movies" tvg-language="eng;spa" tvg-quality="1080p",MCI Television
 https://video.ejeserver.com/live/mcitelevision.m3u8

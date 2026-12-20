@@ -48,6 +48,9 @@ http://107.167.7.162:8081/playlist/amhor/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://vaughn.live/
 https://stream-cdn-iad.vaughnsoft.net/play/live_a_neflix01.flv
 
+#EXTINF:-1 tvg-id="AnimationVideoPhotoWebTV.fr" tvg-name="AnimationVideoPhoto WebTV" group-title="Culture;Entertainment;Movies;Music" tvg-language="eng;fra" tvg-quality="720p",AnimationVideoPhoto WebTV
+https://direct.animationvideophoto.fr/avptv/auto/index.m3u8
+
 #EXTINF:-1 tvg-id="ARTFLIXMovieClassics.us" tvg-name="ARTFLIX Movie Classics" group-title="Classic;Movies" tvg-language="eng" tvg-quality="720p",ARTFLIX Movie Classics
 https://amogonetworx-artflix-1-nl.samsung.wurl.tv/playlist.m3u8
 
@@ -185,9 +188,6 @@ https://pb-6csswagmy4nat.akamaized.net/Ebony_TV_by_Lionsgate.m3u8
 #EXTINF:-1 tvg-id="Filmazia.pk" tvg-name="Filmazia" group-title="Movies" tvg-language="eng" tvg-quality="576p",Filmazia
 http://103.250.28.74:8000/play/a02k/index.m3u8
 
-#EXTINF:-1 tvg-id="FILMBOXPlusAction.pl" tvg-name="FILMBOX+ Action" group-title="Movies" tvg-language="eng" tvg-quality="720p",FILMBOX+ Action
-http://92.114.85.87:8008/play/a007/index.m3u8
-
 #EXTINF:-1 tvg-id="FILMBOXPlusComedy.pl" tvg-name="FILMBOX+ Comedy" group-title="Movies" tvg-language="eng" tvg-quality="576i",FILMBOX+ Comedy
 https://nosignal1.antenaplay.ro/hls/fb-comedy-hd/index.m3u8
 
@@ -289,9 +289,6 @@ https://pb-clwlfvkqpn19r.akamaized.net/Hallmark_Movies_&_More.m3u8
 #EXTINF:-1 tvg-id="HallmarkMystery.us" tvg-name="Hallmark Mystery" group-title="Movies;Series" tvg-language="eng" tvg-quality="720p",Hallmark Mystery
 http://41.205.93.154/HALLMARK/index.m3u8
 
-#EXTINF:-1 tvg-id="HBO.us" tvg-name="HBO" group-title="Movies;Series" tvg-language="eng;spa" tvg-quality="720p",HBO
-http://tvsen7.aynascope.net/hbo/index.m3u8
-
 #EXTINF:-1 tvg-id="HBO2CentralEurope.hu" tvg-name="HBO 2 Central Europe" group-title="Movies;Series" tvg-language="eng" tvg-quality="1080p",HBO 2 Central Europe
 http://141.94.193.53/HBO2_HD/index.m3u8
 
@@ -312,9 +309,6 @@ https://tinyurl.com/yn3d3rmd
 
 #EXTINF:-1 tvg-id="HBOCentralEurope.hu" tvg-name="HBO Central Europe" group-title="Movies" tvg-language="eng" tvg-quality="1080p",HBO Central Europe
 http://141.94.193.53/HBO_HD/index.m3u8
-
-#EXTINF:-1 tvg-id="HBOHits.us" tvg-name="HBO Hits" group-title="Movies;Series" tvg-language="eng;spa" tvg-quality="720p",HBO Hits
-http://tvsen7.aynascope.net/hbo2/index.m3u8
 
 #EXTINF:-1 tvg-id="HBOSignatureLatinAmerica.us" tvg-name="HBO Signature Latin America" group-title="Movies" tvg-language="eng" tvg-quality="480i",HBO Signature Latin America
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
@@ -371,6 +365,9 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a2
 
 #EXTINF:-1 tvg-id="MBCMax.sa" tvg-name="MBC Max" group-title="Movies" tvg-language="ara;eng" tvg-quality="1080p",MBC Max
 http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8
+
+#EXTINF:-1 tvg-id="MCITelevision.co" tvg-name="MCI Television" group-title="Family;General;Movies" tvg-language="eng;spa" tvg-quality="720p",MCI Television
+https://co.ejeserver.com/live/mcitelevision.m3u8
 
 #EXTINF:-1 tvg-id="MCITelevision.co" tvg-name="MCI Television" group-title="Family;General;Movies" tvg-language="eng;spa" tvg-quality="1080p",MCI Television
 https://video.ejeserver.com/live/mcitelevision.m3u8
@@ -741,9 +738,6 @@ http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
 
 #EXTINF:-1 tvg-id="SYFY.us" tvg-name="SYFY" group-title="Movies;Series" tvg-language="eng" tvg-quality="720p",SYFY
 http://23.237.104.106:8080/USA_SYFY/index.m3u8
-
-#EXTINF:-1 tvg-id="SYFY.us" tvg-name="SYFY" group-title="Movies;Series" tvg-language="eng" tvg-quality="720p",SYFY
-http://tvsen7.aynascope.net/syfy/index.m3u8
 
 #EXTINF:-1 tvg-id="TCM.es" tvg-name="TCM" group-title="Movies" tvg-language="eng" tvg-quality="1080p",TCM
 http://edge01.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8

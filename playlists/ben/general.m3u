@@ -1,8 +1,5 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="ATNBangla.bd" tvg-name="ATN Bangla" group-title="General" tvg-language="ben" tvg-quality="720p",ATN Bangla
-http://tvsen5.aynascope.net/atnbangla/index.m3u8
-
-#EXTINF:-1 tvg-id="ATNBangla.bd" tvg-name="ATN Bangla" group-title="General" tvg-language="ben" tvg-quality="720p",ATN Bangla
 https://tvsen5.aynaott.com/atnbangla/index.m3u8
 
 #EXTINF:-1 tvg-id="ATNBanglaUK.uk" tvg-name="ATN Bangla UK" group-title="General" tvg-language="ben" tvg-quality="576p",ATN Bangla UK
@@ -65,9 +62,6 @@ https://stream.shariarsuvo.com/hls6/rajdhaniweb.m3u8
 
 #EXTINF:-1 tvg-id="RTV.bd" tvg-name="RTV" group-title="General" tvg-language="ben" tvg-quality="480p",RTV
 http://tvn3.chowdhury-shaheb.com/rtv/index.m3u8
-
-#EXTINF:-1 tvg-id="RTV.bd" tvg-name="RTV" group-title="General" tvg-language="ben" tvg-quality="720p",RTV
-http://tvsen5.aynascope.net/RtvHD/index.m3u8
 
 #EXTINF:-1 tvg-id="RTV.bd" tvg-name="RTV" group-title="General" tvg-language="ben" tvg-quality="720p",RTV
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8

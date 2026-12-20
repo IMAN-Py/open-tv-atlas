@@ -20,6 +20,9 @@ https://vs.sednastream.com:1936/alportv/alportv/playlist.m3u8
 #EXTINF:-1 tvg-id="Alsat.mk" tvg-name="Alsat" group-title="General" tvg-language="mkd;sqi" tvg-quality="576i",Alsat
 https://vipottbpkstream.vip.hr/Content/onevip-hls/Live/Channel(Alsat_M)/index.m3u8
 
+#EXTINF:-1 tvg-id="BangBang.al" tvg-name="Bang Bang" group-title="Kids" tvg-language="sqi" tvg-quality="576p",Bang Bang
+http://edge01.cdn.omxx.net/live/al/al/unit/bang_bang/index.m3u8
+
 #EXTINF:-1 tvg-id="CNA.al" tvg-name="CNA" group-title="News" tvg-language="sqi" tvg-quality="576i",CNA
 https://live1.mediadesk.al/cnatv.php
 
@@ -30,6 +33,9 @@ https://live1.mediadesk.al/cnatvlive.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 https://op-group1-swiftservehd-1.dens.tv/h/h29/index.m3u8
+
+#EXTINF:-1 tvg-id="Cufo.al" tvg-name="Cufo" group-title="Kids" tvg-language="sqi" tvg-quality="576p",Cufo
+http://edge01.cdn.omxx.net/live/al/al/unit/cufo/index.m3u8
 
 #EXTINF:-1 tvg-id="Cufo.al" tvg-name="Cufo" group-title="Kids" tvg-language="sqi" tvg-quality="576i",Cufo
 https://digitalb-live.morescreens.com/DAL_1_005/playlist.m3u8?application_id=backoffice1&application_installation_id=1&authority_instance_id=spectar-prd-digitalb&detected_delivery_method=hls&id=DAL_1_005&playlist_template=nginx&profile_id=1&ps=94d0066599d8f74d1c090e93ac4617b6491d3629d2e2d770870fcef1f7effa25b204aa53b3821da5e9e65bee8e94331bcae2cb344d0739ca3a938b4ef2051cc8&subscriber_id=1&token=142cda7d50870275a9ca7988ff001b32ab30709b&uuid=backoffice1&vh=7ab82e63aae8510c6b37ea16da502e54e441a5a1a88bce0c8ed63da99bce948d86253d64ae00424dda8b9c8b6e2cd0f6cd79d8b0a56e10759210cdf4f6761d11&video_id=12498
@@ -79,14 +85,26 @@ https://159.69.221.56/panorama/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="ReportTV.al" tvg-name="Report TV" group-title="News" tvg-language="sqi" tvg-quality="720p",Report TV
 https://deb10stream.duckdns.org/hls/stream.m3u8
 
+#EXTINF:-1 tvg-id="RTK1.xk" tvg-name="RTK 1" group-title="Uncategorized" tvg-language="sqi" tvg-quality="1080p",RTK 1
+http://edge01.cdn.omxx.net/live/al/al/unit/rtk_1/index.m3u8
+
+#EXTINF:-1 tvg-id="RTK2.xk" tvg-name="RTK 2" group-title="Uncategorized" tvg-language="sqi" tvg-quality="1080p",RTK 2
+http://edge01.cdn.omxx.net/live/al/al/unit/rtk_2/index.m3u8
+
 #EXTINF:-1 tvg-id="RTK3.xk" tvg-name="RTK 3" group-title="Uncategorized" tvg-language="sqi" tvg-quality="1080p",RTK 3
 https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/rtk3/index.m3u8
 
 #EXTINF:-1 tvg-id="RTSH1.al" tvg-name="RTSH 1" group-title="General" tvg-language="sqi" tvg-quality="1080p",RTSH 1
 http://178.33.11.6:8696/live/rtsh1ott/playlist.m3u8
 
+#EXTINF:-1 tvg-id="RTSH1.al" tvg-name="RTSH 1" group-title="General" tvg-language="sqi" tvg-quality="1080p",RTSH 1
+http://edge01.cdn.omxx.net/live/al/al/unit/rtsh_1/index.m3u8
+
 #EXTINF:-1 tvg-id="RTSH2.al" tvg-name="RTSH 2" group-title="General" tvg-language="sqi" tvg-quality="1080p",RTSH 2
 http://178.33.11.6:8696/live/rtsh2/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RTSH2.al" tvg-name="RTSH 2" group-title="General" tvg-language="sqi" tvg-quality="1080p",RTSH 2
+http://edge01.cdn.omxx.net/live/al/al/unit/rtsh_2/index.m3u8
 
 #EXTINF:-1 tvg-id="RTSH24.al" tvg-name="RTSH 24" group-title="News" tvg-language="sqi" tvg-quality="1080p",RTSH 24
 http://178.33.11.6:8696/live/rtsh24/playlist.m3u8
@@ -111,6 +129,9 @@ https://gjirafa-video-live.gjirafa.net/gjvideo-livestream-specific/1z8-byc-4ee-l
 
 #EXTINF:-1 tvg-id="TopEstradaTV.mk" tvg-name="TopEstrada TV" group-title="Music" tvg-language="sqi" tvg-quality="720p",TopEstrada TV
 http://live.topestrada.com/live/topestrada/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TringTring.al" tvg-name="Tring Tring" group-title="Kids" tvg-language="sqi" tvg-quality="720p",Tring Tring
+http://edge01.cdn.omxx.net/live/al/al/unit/tring_tring/index.m3u8
 
 #EXTINF:-1 tvg-id="TropojaTelevizion.al" tvg-name="Tropoja Televizion" group-title="General" tvg-language="sqi" tvg-quality="1080p",Tropoja Televizion
 https://live.prostream.al/al/smil:tropojatv.smil/playlist.m3u8

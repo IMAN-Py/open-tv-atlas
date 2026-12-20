@@ -8,8 +8,14 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="AB1.fr" tvg-name="AB1" group-title="Entertainment" tvg-language="fra" tvg-quality="720p",AB1
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ab1/live.livx/playlist.m3u8
 
+#EXTINF:-1 tvg-id="AnimationVideoPhotoWebTV.fr" tvg-name="AnimationVideoPhoto WebTV" group-title="Culture;Entertainment;Movies;Music" tvg-language="eng;fra" tvg-quality="720p",AnimationVideoPhoto WebTV
+https://direct.animationvideophoto.fr/avptv/auto/index.m3u8
+
 #EXTINF:-1 tvg-id="arte.fr" tvg-name="arte" group-title="Entertainment" tvg-language="fra" tvg-quality="1080p",arte
 http://5.180.164.197:8080/ARTEFR/index.m3u8
+
+#EXTINF:-1 tvg-id="arte.fr" tvg-name="arte" group-title="Entertainment" tvg-language="fra" tvg-quality="1080p",arte
+http://edge01.cdn.omxx.net/live/fr/fr/unit/arte/index.m3u8
 
 #EXTINF:-1 tvg-id="arte.fr" tvg-name="arte" group-title="Entertainment" tvg-language="fra" tvg-quality="720p",arte
 https://artesimulcast.akamaized.net/hls/live/2031003/artelive_fr/index.m3u8
@@ -17,8 +23,14 @@ https://artesimulcast.akamaized.net/hls/live/2031003/artelive_fr/index.m3u8
 #EXTINF:-1 tvg-id="arte.fr" tvg-name="arte" group-title="Entertainment" tvg-language="fra" tvg-quality="1080p",arte
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/arte_fr/live.livx/playlist.m3u8
 
+#EXTINF:-1 tvg-id="CStar.fr" tvg-name="C Star" group-title="Entertainment" tvg-language="fra" tvg-quality="1080p",C Star
+http://edge01.cdn.omxx.net/live/fr/fr/unit/c_star/index.m3u8
+
 #EXTINF:-1 tvg-id="CStar.fr" tvg-name="C Star" group-title="Entertainment" tvg-language="fra" tvg-quality="720p",C Star
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CanalPlus.fr" tvg-name="Canal+" group-title="Entertainment" tvg-language="fra" tvg-quality="720p",Canal+
+http://edge01.cdn.omxx.net/live/fr/fr/unit/canal/index.m3u8
 
 #EXTINF:-1 tvg-id="Carac1.ch" tvg-name="Carac 1" group-title="Entertainment" tvg-language="fra" tvg-quality="1080p",Carac 1
 https://edge13.vedge.infomaniak.com/livecast/ik:event/manifest.m3u8
@@ -62,6 +74,9 @@ https://5c46fa289c89f.streamlock.net/kc2/kc2/chunklist.m3u8
 #EXTINF:-1 tvg-id="M6.fr" tvg-name="M6" group-title="Entertainment" tvg-language="fra" tvg-quality="1080p",M6
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://99.27.51.147:8080/M6/index.m3u8
+
+#EXTINF:-1 tvg-id="M6.fr" tvg-name="M6" group-title="Entertainment" tvg-language="fra" tvg-quality="1080p",M6
+http://edge01.cdn.omxx.net/live/fr/fr/unit/m6_international/index.m3u8
 
 #EXTINF:-1 tvg-id="M6.fr" tvg-name="M6" group-title="Entertainment" tvg-language="fra" tvg-quality="1080p",M6
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8
@@ -116,6 +131,9 @@ https://jmp2.uk/plu-66f55c3955567d0008ef9b68.m3u8
 
 #EXTINF:-1 tvg-id="TVCARiB.sx" tvg-name="TVCARiB" group-title="Entertainment" tvg-language="eng;fra" tvg-quality="720p",TVCARiB
 https://cdn.mycloudstream.io/hls/live/broadcast/s6nitpvn/index.m3u8
+
+#EXTINF:-1 tvg-id="W9.fr" tvg-name="W9" group-title="Entertainment" tvg-language="fra" tvg-quality="1080p",W9
+http://edge01.cdn.omxx.net/live/fr/fr/unit/w9/index.m3u8
 
 #EXTINF:-1 tvg-id="W9.fr" tvg-name="W9" group-title="Entertainment" tvg-language="fra" tvg-quality="720p",W9
 https://origin-m6web.live.6cloud.fr/out/v1/6play/6play-w9/cmaf_q2hyb21h/hls-short-hd720.m3u8

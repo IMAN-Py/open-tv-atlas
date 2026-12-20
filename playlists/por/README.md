@@ -4,7 +4,7 @@
 
 Find free Portuguese live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**484 channels · 662 stream entries**
+**483 channels · 660 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 662 | `https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u` |
+| All channels | 660 | `https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u` |
 | HD | 521 | `https://iman-py.github.io/open-tv-atlas/playlists/por/hd.m3u` |
-| SD / unknown | 141 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sd.m3u` |
+| SD / unknown | 139 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,11 +25,11 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 22 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sports.m3u` |
+| Sports | 21 | 30 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sports.m3u` |
 | Movies | 44 | 47 | `https://iman-py.github.io/open-tv-atlas/playlists/por/movies.m3u` |
 | News | 32 | 49 | `https://iman-py.github.io/open-tv-atlas/playlists/por/news.m3u` |
 | Music | 17 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/por/music.m3u` |
-| Kids | 32 | 55 | `https://iman-py.github.io/open-tv-atlas/playlists/por/kids.m3u` |
+| Kids | 32 | 54 | `https://iman-py.github.io/open-tv-atlas/playlists/por/kids.m3u` |
 | Documentary | 15 | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/por/documentary.m3u` |
 | Series | 29 | 30 | `https://iman-py.github.io/open-tv-atlas/playlists/por/series.m3u` |
 | Entertainment | 44 | 55 | `https://iman-py.github.io/open-tv-atlas/playlists/por/entertainment.m3u` |
@@ -136,7 +136,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | CSI: Miami | CSIMiami.us | 720p | 1 |
 | Cultura Fast | CulturaFast.br | 720p | 1 |
 | Cultura Para | CulturaPara.br | 480p, 720p | 2 |
-| DAZN 1 | DAZN1.uk | 576i | 1 |
 | Demais TV | DemaisTV.br | 720p | 1 |
 | Despertar TV | DespertarTV.br | 720p | 1 |
 | Detetives Medicos | DetetivesMedicos.us | 720p | 1 |
@@ -199,7 +198,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Investigation Discovery Europe | InvestigationDiscoveryEurope.us | 720p | 1 |
 | ISTV | ISTV.br | 720p | 1 |
 | J3NEWS TV | J3NEWSTV.br | 480i | 1 |
-| JimJam Europe | JimJamEurope.uk | 576p, 720p | 2 |
+| JimJam Europe | JimJamEurope.uk | 720p | 1 |
 | Jornada nas Estrelas: A Nova Geracao | JornadanasEstrelasANovaGeracao.us | 720p | 1 |
 | Jornada nas Estrelas: Deep Space Nine | JornadanasEstrelasDeepSpaceNine.us | 720p | 1 |
 | Jornada nas Estrelas: Voyager | JornadanasEstrelasVoyager.us | 720p | 1 |

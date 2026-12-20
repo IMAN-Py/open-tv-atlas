@@ -4,7 +4,7 @@
 
 Find free Vietnamese live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**119 channels · 153 stream entries**
+**119 channels · 152 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/vie/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 153 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/all.m3u` |
-| HD | 139 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/hd.m3u` |
+| All channels | 152 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/all.m3u` |
+| HD | 138 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/hd.m3u` |
 | SD / unknown | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/sd.m3u` |
 
 <a id="categories"></a>
@@ -36,7 +36,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Business | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/business.m3u` |
 | Cooking | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/cooking.m3u` |
 | Culture | 7 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/culture.m3u` |
-| Education | 3 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/education.m3u` |
+| Education | 3 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/education.m3u` |
 | Family | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/family.m3u` |
 | General | 28 | 38 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/general.m3u` |
 | Lifestyle | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/lifestyle.m3u` |
@@ -71,7 +71,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Cinemax Asia | CinemaxAsia.sg | 720p | 1 |
 | Da Nang TV 1 | DaNangTV1.vn | 1080p | 1 |
 | Da Nang TV2 | DaNangTV2.vn | 1080p | 1 |
-| Da Vinci Asia | DaVinciAsia.de | 1080p | 2 |
+| Da Vinci Asia | DaVinciAsia.de | 1080p | 1 |
 | Dao Lane Xang TV | DaoLaneXangTV.la | 720p | 1 |
 | Dien Bien TV | DienBienTV.vn | 1080p | 1 |
 | Discovery Channel Southeast Asia | DiscoveryChannelSoutheastAsia.sg | 720p | 1 |

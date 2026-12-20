@@ -4,7 +4,7 @@
 
 Find free Hungarian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**168 channels · 189 stream entries**
+**168 channels · 190 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/hun/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 189 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/all.m3u` |
-| HD | 63 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/hd.m3u` |
+| All channels | 190 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/all.m3u` |
+| HD | 64 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/hd.m3u` |
 | SD / unknown | 126 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/sd.m3u` |
 
 <a id="categories"></a>
@@ -38,7 +38,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Cooking | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/cooking.m3u` |
 | Culture | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/culture.m3u` |
 | Education | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/education.m3u` |
-| General | 54 | 63 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/general.m3u` |
+| General | 54 | 64 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/general.m3u` |
 | Legislative | 4 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/legislative.m3u` |
 | Lifestyle | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/lifestyle.m3u` |
 | Outdoor | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/outdoor.m3u` |
@@ -78,7 +78,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | DSTV | DSTV.hu | 720p | 1 |
 | DTV | DTV.hu | 720p | 1 |
 | Duna | Duna.hu | 576i | 1 |
-| Duna World | DunaWorld.hu | 576i | 1 |
+| Duna World | DunaWorld.hu | 1080p, 576i | 2 |
 | EbS | EbS.be | 1080p | 1 |
 | EbS+ | EbSPlus.be | 1080p | 1 |
 | Egyker TV | EgykerTV.hu | 1080p | 1 |

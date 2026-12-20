@@ -358,6 +358,9 @@ http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/Guatevision.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Guatevision.gt" tvg-name="Guatevision" group-title="News" tvg-language="spa" tvg-quality="720p",Guatevision
 https://mdstrm.com/live-stream-playlist/69f8df22a762c9b1ab3eabca.m3u8
 
+#EXTINF:-1 tvg-id="HCH.hn" tvg-name="HCH" group-title="News" tvg-language="spa" tvg-quality="720p",HCH
+https://streaming.onnethn.com/HCH/playlist.m3u8
+
 #EXTINF:-1 tvg-id="HermanasMirabalTV.do" tvg-name="Hermanas Mirabal TV" group-title="News" tvg-language="spa" tvg-quality="720p",Hermanas Mirabal TV
 https://fox.hostlagarto.com:8081/hmtv/index.m3u8
 
@@ -561,9 +564,6 @@ https://live-evg11.tv360.bitel.com.pe/bitel/selvaticaSRT/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RSelvaTV.pe" tvg-name="RSelvaTV" group-title="News" tvg-language="spa" tvg-quality="720p",RSelvaTV
 https://live.obslivestream.com/selvatv/index.m3u8
-
-#EXTINF:-1 tvg-id="RTenEspanol.ru" tvg-name="RT en Espanol" group-title="News" tvg-language="spa" tvg-quality="1080p",RT en Espanol
-http://15.204.246.24:8080/RTHD/index.m3u8
 
 #EXTINF:-1 tvg-id="RTenEspanol.ru" tvg-name="RT en Espanol" group-title="News" tvg-language="spa" tvg-quality="1080p",RT en Espanol
 http://168.196.127.137:6001/play/a0a9/index.m3u8

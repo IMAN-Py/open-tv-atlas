@@ -4,7 +4,7 @@
 
 Find free Albanian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**45 channels · 53 stream entries**
+**49 channels · 60 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/sqi/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 53 | `https://iman-py.github.io/open-tv-atlas/playlists/sqi/all.m3u` |
-| HD | 36 | `https://iman-py.github.io/open-tv-atlas/playlists/sqi/hd.m3u` |
-| SD / unknown | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/sqi/sd.m3u` |
+| All channels | 60 | `https://iman-py.github.io/open-tv-atlas/playlists/sqi/all.m3u` |
+| HD | 41 | `https://iman-py.github.io/open-tv-atlas/playlists/sqi/hd.m3u` |
+| SD / unknown | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/sqi/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -29,10 +29,10 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/sqi/movies.m3u` |
 | News | 11 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/sqi/news.m3u` |
 | Music | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/sqi/music.m3u` |
-| Kids | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/sqi/kids.m3u` |
+| Kids | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/sqi/kids.m3u` |
 | Entertainment | 2 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/sqi/entertainment.m3u` |
 | Culture | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/sqi/culture.m3u` |
-| General | 12 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/sqi/general.m3u` |
+| General | 12 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/sqi/general.m3u` |
 | Legislative | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/sqi/legislative.m3u` |
 | Religious | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/sqi/religious.m3u` |
 
@@ -47,8 +47,9 @@ Availability is not verified. Use your browser’s Find command to search this t
 | AlbKanale Music TV | AlbKanaleMusicTV.al | 1080p | 2 |
 | Alpo TV | AlpoTV.al | 576i | 1 |
 | Alsat | Alsat.mk | 576i | 1 |
+| Bang Bang | BangBang.al | 576p | 1 |
 | CNA | CNA.al | 1080p, 576i | 3 |
-| Cufo | Cufo.al | 576i | 1 |
+| Cufo | Cufo.al | 576i, 576p | 2 |
 | EbS+ | EbSPlus.be | 1080p | 1 |
 | Fieri Tv | FieriTv.al | 1080p, 720p | 2 |
 | Kanal D Drama | KanalDDrama.tr | 1080p | 3 |
@@ -60,9 +61,11 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Ora News | OraNews.al | 720p | 1 |
 | Panorama TV | PanoramaTV.al | 576i | 1 |
 | Report TV | ReportTV.al | 720p | 1 |
+| RTK 1 | RTK1.xk | 1080p | 1 |
+| RTK 2 | RTK2.xk | 1080p | 1 |
 | RTK 3 | RTK3.xk | 1080p | 1 |
-| RTSH 1 | RTSH1.al | 1080p | 1 |
-| RTSH 2 | RTSH2.al | 1080p | 1 |
+| RTSH 1 | RTSH1.al | 1080p | 2 |
+| RTSH 2 | RTSH2.al | 1080p | 2 |
 | RTSH 24 | RTSH24.al | 1080p | 1 |
 | RTSH Shqip | RTSHShqip.al | 1080p | 1 |
 | RTSH Sport | RTSHSport.al | 1080p | 1 |
@@ -71,6 +74,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Syri | Syri.al | 720p | 1 |
 | T7 | T7.xk | 720p | 1 |
 | TopEstrada TV | TopEstradaTV.mk | 720p | 1 |
+| Tring Tring | TringTring.al | 720p | 1 |
 | Tropoja Televizion | TropojaTelevizion.al | 1080p | 1 |
 | TV 7 Albania | TV7Albania.al | 576i | 1 |
 | TV Arberia 3 Femije | TVArberia3Femije.xk | 720p | 1 |

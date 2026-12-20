@@ -21,17 +21,8 @@ https://otv.wotom.net/alau/stream.m3u8
 #EXTINF:-1 tvg-id="AlmatyTV.kz" tvg-name="Almaty TV" group-title="General" tvg-language="kaz;rus" tvg-quality="576p",Almaty TV
 https://fs.uplink.kz/almaty/mono.m3u8?token=onlinetv
 
-#EXTINF:-1 tvg-id="Aqjaiyq.kz" tvg-name="Aqjaiyq" group-title="General" tvg-language="kaz" tvg-quality="576p",Aqjaiyq
-https://stream.kaztrk.kz/regional/oraltv/index.m3u8
-
-#EXTINF:-1 tvg-id="Aqtobe.kz" tvg-name="Aqtobe" group-title="General" tvg-language="kaz" tvg-quality="576p",Aqtobe
-https://stream.kaztrk.kz/regional/aktobetv/index.m3u8
-
 #EXTINF:-1 tvg-id="AstanaTV.kz" tvg-name="Astana TV" group-title="General" tvg-language="kaz" tvg-quality="576p",Astana TV
 https://fs.uplink.kz/astana/mono.m3u8?token=onlinetv
-
-#EXTINF:-1 tvg-id="Atyray.kz" tvg-name="Atyray" group-title="General" tvg-language="kaz" tvg-quality="720p",Atyray
-https://stream.kaztrk.kz/regional/atyrautv/index.m3u8
 
 #EXTINF:-1 tvg-id="Balapan.kz" tvg-name="Balapan" group-title="Kids" tvg-language="kaz" tvg-quality="1080p",Balapan
 https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8
@@ -48,14 +39,8 @@ https://fs.uplink.kz/7_kanal/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="ChannelOneEurasia.kz" tvg-name="Channel One Eurasia" group-title="General" tvg-language="kaz;rus" tvg-quality="576p",Channel One Eurasia
 https://fs.uplink.kz/perviy_kanal_evrasia/mono.m3u8?token=onlinetv
 
-#EXTINF:-1 tvg-id="Ertis.kz" tvg-name="Ertis" group-title="General" tvg-language="kaz" tvg-quality="1080p",Ertis
-https://stream.kaztrk.kz/regional/pavlodartv/index.m3u8
-
 #EXTINF:-1 tvg-id="FridayInternational.ru" tvg-name="Friday! International" group-title="Entertainment" tvg-language="kaz;rus" tvg-quality="576p",Friday! International
 https://fs.uplink.kz/bolshaya_pyatnica/mono.m3u8?token=onlinetv
-
-#EXTINF:-1 tvg-id="Jambyl.kz" tvg-name="Jambyl" group-title="General" tvg-language="kaz" tvg-quality="360p",Jambyl
-https://stream.kaztrk.kz/regional/taraztv/index.m3u8
 
 #EXTINF:-1 tvg-id="JibekJoly.kz" tvg-name="Jibek Joly" group-title="General" tvg-language="eng;kaz;rus" tvg-quality="576p",Jibek Joly
 https://fs.uplink.kz/jibek_joly/mono.m3u8?token=onlinetv
@@ -69,9 +54,6 @@ https://fs.uplink.kz/habar/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="KinoBoevik.kz" tvg-name="KinoBoevik" group-title="Movies" tvg-language="kaz;rus" tvg-quality="1080p",KinoBoevik
 https://fs.uplink.kz/kinoboevik/mono.m3u8?token=onlinetv
 
-#EXTINF:-1 tvg-id="Kokshe.kz" tvg-name="Kokshe" group-title="General" tvg-language="kaz" tvg-quality="720p",Kokshe
-https://stream.kaztrk.kz/regional/kokshetautv/index.m3u8
-
 #EXTINF:-1 tvg-id="KTK.kz" tvg-name="KTK" group-title="General" tvg-language="kaz;rus" tvg-quality="720p",KTK
 http://89.218.30.37/ktklive/live.hq/playlist.m3u8
 
@@ -80,9 +62,6 @@ https://fs.uplink.kz/ktk/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="KTK.kz" tvg-name="KTK" group-title="General" tvg-language="kaz;rus" tvg-quality="720p",KTK
 https://wz-kt.ktk.kz/ktklive/smil:ktk-live.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Mangystay.kz" tvg-name="Mangystay" group-title="General" tvg-language="eng;kaz;rus" tvg-quality="540p",Mangystay
-https://stream.kaztrk.kz/regional/mangystautv/index.m3u8
 
 #EXTINF:-1 tvg-id="Mirovoekino.kz" tvg-name="Mirovoe kino" group-title="Movies" tvg-language="kaz;rus" tvg-quality="1080p",Mirovoe kino
 https://fs.uplink.kz/mirovoe_kino/mono.m3u8?token=onlinetv
@@ -115,9 +94,6 @@ https://live.zhanafm.kz:8181/memfs/fd715789-382f-4ec6-b4ba-d8e2fde59c7b.m3u8
 #EXTINF:-1 tvg-id="NTK.kz" tvg-name="NTK" group-title="General" tvg-language="kaz;rus" tvg-quality="576p",NTK
 https://fs.uplink.kz/ntk/mono.m3u8?token=onlinetv
 
-#EXTINF:-1 tvg-id="Ontustik.kz" tvg-name="Ontustik" group-title="General" tvg-language="kaz" tvg-quality="360p",Ontustik
-https://stream.kaztrk.kz/regional/shymkenttv/index.m3u8
-
 #EXTINF:-1 tvg-id="Qazaqstan.kz" tvg-name="Qazaqstan" group-title="General" tvg-language="kaz" tvg-quality="576i",Qazaqstan
 http://120.70.60.179:9901/tsfile/live/1011_1.m3u8?authid=0&key=txiptv&playlive=0
 
@@ -138,24 +114,8 @@ https://qazsporttv-stream.qazcdn.com/qazsporttv/qazsporttv/playlist.m3u8
 #EXTINF:-1 tvg-id="QonaevMedia.kz" tvg-name="Qonaev Media" group-title="Entertainment" tvg-language="kaz;rus" tvg-quality="576i",Qonaev Media
 https://s.qonaevtv.kz/live/qonaev/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Qostanai.kz" tvg-name="Qostanai" group-title="Uncategorized" tvg-language="kaz" tvg-quality="576p",Qostanai
-https://stream.kaztrk.kz/regional/kostanaytv/index.m3u8
-
-#EXTINF:-1 tvg-id="Qyzyljar.kz" tvg-name="Qyzyljar" group-title="Uncategorized" tvg-language="kaz" tvg-quality="720p",Qyzyljar
-https://stream.kaztrk.kz/regional/petropavltv/index.m3u8
-
-#EXTINF:-1 tvg-id="Qyzylorda.kz" tvg-name="Qyzylorda" group-title="General" tvg-language="kaz" tvg-quality="720p",Qyzylorda
-https://stream.kaztrk.kz/regional/kyzylordatv/index.m3u8
-
 #EXTINF:-1 tvg-id="RikaTV.kz" tvg-name="Rika TV" group-title="General" tvg-language="kaz;rus" tvg-quality="480p",Rika TV
 https://live-rikatv.cdnvideo.ru/rikatv/rikatv_tcode.sdp/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Saryarqa.kz" tvg-name="Saryarqa" group-title="General" tvg-language="kaz" tvg-quality="720p",Saryarqa
-https://stream.kaztrk.kz/regional/karagandytv/index.m3u8
-
-#EXTINF:-1 tvg-id="Semei.kz" tvg-name="Semei" group-title="General" tvg-language="kaz" tvg-quality="1080p",Semei
-#EXTVLCOPT:http-referrer=https://qazaqstan.tv/
-https://stream.kaztrk.kz/regional/semeytv/index.m3u8
 
 #EXTINF:-1 tvg-id="SilkWay.kz" tvg-name="Silk Way" group-title="General" tvg-language="eng;kaz;rus" tvg-quality="576i",Silk Way
 https://dash2.antik.sk/live/test_qazaq_tv_tizen/playlist.m3u8

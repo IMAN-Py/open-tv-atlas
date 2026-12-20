@@ -1,7 +1,13 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="NationalGeographic.se" tvg-name="National Geographic" group-title="Documentary" tvg-language="swe" tvg-quality="1080p",National Geographic
+http://edge02.cdn.omxx.net/live/se/se/nat_geo/nat_geo/index.m3u8
+
 #EXTINF:-1 tvg-id="PlutoTVDokumentar.se" tvg-name="Pluto TV Dokumentar" group-title="Documentary" tvg-language="eng;swe" tvg-quality="720p",Pluto TV Dokumentar
 https://jmp2.uk/plu-62b1e2498261390007f25c98.m3u8
 
 #EXTINF:-1 tvg-id="PlutoTVVarldskrigen.se" tvg-name="Pluto TV Varldskrigen" group-title="Documentary" tvg-language="eng;swe" tvg-quality="720p",Pluto TV Varldskrigen
 https://jmp2.uk/plu-677d3ad04bd63600082f7c54.m3u8
+
+#EXTINF:-1 tvg-id="TV4Fakta.se" tvg-name="TV4 Fakta" group-title="Documentary" tvg-language="swe" tvg-quality="1080p",TV4 Fakta
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_fakta/index.m3u8
 

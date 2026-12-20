@@ -63,6 +63,9 @@ https://edge13.vedge.infomaniak.com/livecast/ik:adhtv/manifest.m3u8
 #EXTINF:-1 tvg-id="AmaniTV.sn" tvg-name="Amani TV" group-title="Culture" tvg-language="fra" tvg-quality="1080p",Amani TV
 https://goccn.cloud/hls/amanitv/index.m3u8
 
+#EXTINF:-1 tvg-id="AnimationVideoPhotoWebTV.fr" tvg-name="AnimationVideoPhoto WebTV" group-title="Culture;Entertainment;Movies;Music" tvg-language="eng;fra" tvg-quality="720p",AnimationVideoPhoto WebTV
+https://direct.animationvideophoto.fr/avptv/auto/index.m3u8
+
 #EXTINF:-1 tvg-id="Animaux.fr" tvg-name="Animaux" group-title="Education" tvg-language="fra" tvg-quality="720p",Animaux
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8
 
@@ -71,6 +74,9 @@ https://live-antenne-reunion.zeop.tv/live/c3eds/antreunihd/hls_fta/antreunihd.m3
 
 #EXTINF:-1 tvg-id="arte.fr" tvg-name="arte" group-title="Entertainment" tvg-language="fra" tvg-quality="1080p",arte
 http://5.180.164.197:8080/ARTEFR/index.m3u8
+
+#EXTINF:-1 tvg-id="arte.fr" tvg-name="arte" group-title="Entertainment" tvg-language="fra" tvg-quality="1080p",arte
+http://edge01.cdn.omxx.net/live/fr/fr/unit/arte/index.m3u8
 
 #EXTINF:-1 tvg-id="arte.fr" tvg-name="arte" group-title="Entertainment" tvg-language="fra" tvg-quality="720p",arte
 https://artesimulcast.akamaized.net/hls/live/2031003/artelive_fr/index.m3u8
@@ -110,6 +116,9 @@ https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8
 
 #EXTINF:-1 tvg-id="BeninWebTV.bj" tvg-name="Benin Web TV" group-title="News" tvg-language="fra" tvg-quality="720p",Benin Web TV
 https://stream.beninwebtv.bj/2/live/stream.m3u8
+
+#EXTINF:-1 tvg-id="BerbereTV.fr" tvg-name="Berbere TV" group-title="Culture" tvg-language="ara;fra;kab" tvg-quality="720p",Berbere TV
+http://edge01.cdn.omxx.net/live/fr/fr/unit/berbere_tv/index.m3u8
 
 #EXTINF:-1 tvg-id="BFMAlsace.fr" tvg-name="BFM Alsace" group-title="General" tvg-language="fra" tvg-quality="1080p",BFM Alsace
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
@@ -194,6 +203,9 @@ https://hls-origin01-bruzz.cdn02.rambla.be/main/adliveorigin-bruzz/_definst_/V3n
 #EXTINF:-1 tvg-id="BX1.be" tvg-name="BX1" group-title="Uncategorized" tvg-language="fra" tvg-quality="720p",BX1
 https://59959724487e3.streamlock.net/stream/live/playlist.m3u8
 
+#EXTINF:-1 tvg-id="CStar.fr" tvg-name="C Star" group-title="Entertainment" tvg-language="fra" tvg-quality="1080p",C Star
+http://edge01.cdn.omxx.net/live/fr/fr/unit/c_star/index.m3u8
+
 #EXTINF:-1 tvg-id="CStar.fr" tvg-name="C Star" group-title="Entertainment" tvg-language="fra" tvg-quality="720p",C Star
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8
 
@@ -208,6 +220,15 @@ https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavo
 
 #EXTINF:-1 tvg-id="CanalZ.be" tvg-name="Canal Z" group-title="Business" tvg-language="fra" tvg-quality="1080p",Canal Z
 https://d1hz1p2gea2zy4.cloudfront.net/live/rmgtv/RMG-TRENDSZFR-LIVE/index.m3u8
+
+#EXTINF:-1 tvg-id="CanalPlus.fr" tvg-name="Canal+" group-title="Entertainment" tvg-language="fra" tvg-quality="720p",Canal+
+http://edge01.cdn.omxx.net/live/fr/fr/unit/canal/index.m3u8
+
+#EXTINF:-1 tvg-id="CanalPlusBoxOffice.fr" tvg-name="Canal+ Box Office" group-title="Movies" tvg-language="fra" tvg-quality="720p",Canal+ Box Office
+http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8
+
+#EXTINF:-1 tvg-id="CanalPlusDocs.fr" tvg-name="Canal+ Docs" group-title="Documentary" tvg-language="fra" tvg-quality="720p",Canal+ Docs
+http://edge01.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="CannesLerinsTV.fr" tvg-name="Cannes Lerins TV" group-title="General" tvg-language="fra" tvg-quality="1080p",Cannes Lerins TV
 https://vdo2.pro-fhi.net:3628/live/uppodsfqlive.m3u8
@@ -289,6 +310,12 @@ https://jmp2.uk/plu-65cca3e2ec452d0008af3a65.m3u8
 
 #EXTINF:-1 tvg-id="CinePlusClassic.fr" tvg-name="Cine+ Classic" group-title="Movies" tvg-language="fra" tvg-quality="1080p",Cine+ Classic
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027
+
+#EXTINF:-1 tvg-id="CinePlusEmotion.fr" tvg-name="Cine+ Emotion" group-title="Movies" tvg-language="fra" tvg-quality="1080p",Cine+ Emotion
+http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="CinePlusFrisson.fr" tvg-name="Cine+ Frisson" group-title="Movies" tvg-language="fra" tvg-quality="720p",Cine+ Frisson
+http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="CNews.fr" tvg-name="CNews" group-title="News" tvg-language="fra" tvg-quality="720p",CNews
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/cnews/live.livx/playlist.m3u8
@@ -473,9 +500,6 @@ https://srv1964792.hstgr.cloud/tv/index.m3u8
 #EXTINF:-1 tvg-id="GMSTV.sn" tvg-name="GMS TV" group-title="General" tvg-language="fra" tvg-quality="1080p",GMS TV
 https://acasmedia6.acangroup.org/gmstv/gmstv_output/playlist.m3u8
 
-#EXTINF:-1 tvg-id="GolfPlus.fr" tvg-name="Golf +" group-title="Sports" tvg-language="fra" tvg-quality="1080p",Golf +
-http://tv.streambox.fr/live/testlivestream/testlivestream/49.m3u8
-
 #EXTINF:-1 tvg-id="Gong.fr" tvg-name="Gong" group-title="Animation" tvg-language="fra" tvg-quality="1080p",Gong
 https://amg01596-gongnetworks-gong-ono-vh5f2.amagi.tv/1080p-vtt/index.m3u8
 
@@ -546,7 +570,7 @@ https://broadlio.com/hls/tv/kaback-tv.m3u8
 #EXTINF:-1 tvg-id="KajouTV.us" tvg-name="Kajou TV" group-title="Culture" tvg-language="fra" tvg-quality="720p",Kajou TV
 https://video1.getstreamhosting.com:1936/8055/8055/playlist.m3u8
 
-#EXTINF:-1 tvg-id="KalacTV.gn" tvg-name="Kalac TV" group-title="General" tvg-language="fra" tvg-quality="1080p",Kalac TV
+#EXTINF:-1 tvg-id="KalacTV.gn" tvg-name="Kalac TV" group-title="General" tvg-language="fra;ful;jad;mnk;sus" tvg-quality="1080p",Kalac TV
 https://edge13.vedge.infomaniak.com/livecast/ik:kalactv/chunklist_w280736538.m3u8
 
 #EXTINF:-1 tvg-id="KassouaTV.bj" tvg-name="KassouaTV" group-title="General" tvg-language="fra" tvg-quality="720p",KassouaTV
@@ -606,7 +630,13 @@ http://103.154.3.101:5001/live/1736.m3u8
 http://99.27.51.147:8080/M6/index.m3u8
 
 #EXTINF:-1 tvg-id="M6.fr" tvg-name="M6" group-title="Entertainment" tvg-language="fra" tvg-quality="1080p",M6
+http://edge01.cdn.omxx.net/live/fr/fr/unit/m6_international/index.m3u8
+
+#EXTINF:-1 tvg-id="M6.fr" tvg-name="M6" group-title="Entertainment" tvg-language="fra" tvg-quality="1080p",M6
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="M6Music.fr" tvg-name="M6 Music" group-title="Music" tvg-language="fra" tvg-quality="1080p",M6 Music
+http://edge01.cdn.omxx.net/live/fr/fr/unit/m6/index.m3u8
 
 #EXTINF:-1 tvg-id="M6Music.fr" tvg-name="M6 Music" group-title="Music" tvg-language="fra" tvg-quality="1080p",M6 Music
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8
@@ -738,6 +768,15 @@ https://vdo2.pro-fhi.net:3207/stream/play.m3u8
 #EXTINF:-1 tvg-id="ParisPremiere.fr" tvg-name="Paris Premiere" group-title="General" tvg-language="fra" tvg-quality="720p",Paris Premiere
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/paris_premiere/live.livx/playlist.m3u8
 
+#EXTINF:-1 tvg-id="PiwiPlus.fr" tvg-name="Piwi+" group-title="Uncategorized" tvg-language="fra" tvg-quality="720p",Piwi+
+http://edge01.cdn.omxx.net/live/fr/fr/unit/piwi_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="PlanetePlus.fr" tvg-name="Planete+" group-title="Uncategorized" tvg-language="fra" tvg-quality="1080p",Planete+
+http://edge01.cdn.omxx.net/live/fr/fr/unit/planete/index.m3u8
+
+#EXTINF:-1 tvg-id="PlanetePlusAventure.fr" tvg-name="Planete+ Aventure" group-title="Uncategorized" tvg-language="fra" tvg-quality="1080p",Planete+ Aventure
+http://edge01.cdn.omxx.net/live/fr/fr/unit/planete_a_e_hd/index.m3u8
+
 #EXTINF:-1 tvg-id="PlayTV.cm" tvg-name="Play TV" group-title="Music" tvg-language="fra" tvg-quality="720p",Play TV
 http://connectiktv.ddns.net:5000/playtv/@playtv/playlist.m3u8
 
@@ -854,6 +893,12 @@ https://d3dcdjv6dx07iz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 
 #EXTINF:-1 tvg-id="RMCLife.fr" tvg-name="RMC Life" group-title="Entertainment;Interactive" tvg-language="fra" tvg-quality="1080p",RMC Life
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/cherie_25/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RMCSport1.fr" tvg-name="RMC Sport 1" group-title="Sports" tvg-language="fra" tvg-quality="1080p",RMC Sport 1
+http://edge01.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
+
+#EXTINF:-1 tvg-id="RMCStory.fr" tvg-name="RMC Story" group-title="Uncategorized" tvg-language="fra" tvg-quality="1080p",RMC Story
+http://edge01.cdn.omxx.net/live/fr/fr/unit/rmc_story/index.m3u8
 
 #EXTINF:-1 tvg-id="RMCStory.fr" tvg-name="RMC Story" group-title="Uncategorized" tvg-language="fra" tvg-quality="1080p",RMC Story
 https://d15aro46bnpfm8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fqkqiax1078up/RMC_Story_FR.m3u8
@@ -1027,7 +1072,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tfx/live.livx/playlist.m3u8
 http://hls.tmacaraibes.com/live/index.m3u8
 
 #EXTINF:-1 tvg-id="TMC.fr" tvg-name="TMC" group-title="General" tvg-language="fra" tvg-quality="1080p",TMC
-http://tv.streambox.fr/live/testlivestream/testlivestream/13.m3u8
+http://edge01.cdn.omxx.net/live/fr/fr/unit/tmc/index.m3u8
 
 #EXTINF:-1 tvg-id="TMC.fr" tvg-name="TMC" group-title="General" tvg-language="fra" tvg-quality="1080p",TMC
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tmc_fr/live.livx/playlist.m3u8
@@ -1219,6 +1264,9 @@ http://edge01.cdn.omxx.net/live/ar/dz/xx/canal_algerie/index.m3u8
 #EXTINF:-1 tvg-id="TV3V.fr" tvg-name="TV3V" group-title="General" tvg-language="fra" tvg-quality="720p",TV3V
 https://tv3v.live-kd.com/live/tv3v/livestream/index.m3u8
 
+#EXTINF:-1 tvg-id="TV5Monde.fr" tvg-name="TV5 Monde" group-title="Uncategorized" tvg-language="fra" tvg-quality="1080p",TV5 Monde
+http://edge01.cdn.omxx.net/live/fr/fr/unit/tv5_monde/index.m3u8
+
 #EXTINF:-1 tvg-id="TV5QuebecCanada.ca" tvg-name="TV5 Quebec Canada" group-title="Culture;General" tvg-language="fra" tvg-quality="1080p",TV5 Quebec Canada
 http://23.133.220.149/TV5/index.m3u8
 
@@ -1323,6 +1371,9 @@ https://srv.webtvmanager.fr:3970/live/viatelepaeselive.m3u8
 
 #EXTINF:-1 tvg-id="VoyagesSaveurs.es" tvg-name="Voyages & Saveurs" group-title="Lifestyle;Travel" tvg-language="fra" tvg-quality="720p",Voyages & Saveurs
 https://jmp2.uk/plu-680291e38e1ff89c2427aefd.m3u8
+
+#EXTINF:-1 tvg-id="W9.fr" tvg-name="W9" group-title="Entertainment" tvg-language="fra" tvg-quality="1080p",W9
+http://edge01.cdn.omxx.net/live/fr/fr/unit/w9/index.m3u8
 
 #EXTINF:-1 tvg-id="W9.fr" tvg-name="W9" group-title="Entertainment" tvg-language="fra" tvg-quality="720p",W9
 https://origin-m6web.live.6cloud.fr/out/v1/6play/6play-w9/cmaf_q2hyb21h/hls-short-hd720.m3u8

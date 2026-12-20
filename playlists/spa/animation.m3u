@@ -41,6 +41,9 @@ http://45.173.12.70:8000/play/a0hh
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 https://cdnbarinas.tvzamora.com/cartoonito/index.m3u8
 
+#EXTINF:-1 tvg-id="CartoonitoLatinAmerica.us" tvg-name="Cartoonito Latin America" group-title="Animation;Kids" tvg-language="spa" tvg-quality="720p",Cartoonito Latin America
+https://streaming.onnethn.com/CARTOONITO/playlist.m3u8
+
 #EXTINF:-1 tvg-id="ComedyCentralSouthPark.us" tvg-name="Comedy Central South Park" group-title="Animation;Comedy" tvg-language="spa" tvg-quality="720p",Comedy Central South Park
 https://jmp2.uk/plu-609ae5cd48d3200007b0a98e.m3u8
 
@@ -117,9 +120,6 @@ https://627bb251f23c7.streamlock.net:444/ExtremaKids/ExtremaKids/playlist.m3u8
 
 #EXTINF:-1 tvg-id="GikTVMX.mx" tvg-name="GikTVMX" group-title="Animation;Culture;Entertainment" tvg-language="spa" tvg-quality="720p",GikTVMX
 https://pistream.ddns.net/hls/stream.m3u8
-
-#EXTINF:-1 tvg-id="KidOO.us" tvg-name="KidOO" group-title="Animation;Kids" tvg-language="spa" tvg-quality="1080p",KidOO
-http://15.204.246.24:8080/KidooHD/index.m3u8
 
 #EXTINF:-1 tvg-id="LAMIL35TV.ar" tvg-name="LAMIL35 TV" group-title="Animation;Classic;Entertainment" tvg-language="spa" tvg-quality="720p",LAMIL35 TV
 #EXTVLCOPT:http-referrer=https://www.lamil35.com.ar/

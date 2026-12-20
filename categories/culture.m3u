@@ -32,6 +32,9 @@ https://dlttx48mxf9m3.cloudfront.net/vod_clients/amp/live/ch2/video.m3u8
 #EXTINF:-1 tvg-id="AndyHaryana.in" tvg-name="Andy Haryana" group-title="Culture;Music" tvg-language="hin" tvg-quality="576p",Andy Haryana
 https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8
 
+#EXTINF:-1 tvg-id="AnimationVideoPhotoWebTV.fr" tvg-name="AnimationVideoPhoto WebTV" group-title="Culture;Entertainment;Movies;Music" tvg-language="eng;fra" tvg-quality="720p",AnimationVideoPhoto WebTV
+https://direct.animationvideophoto.fr/avptv/auto/index.m3u8
+
 #EXTINF:-1 tvg-id="apartTV.lu" tvg-name="apart TV" group-title="Business;Culture;Lifestyle" tvg-language="ltz" tvg-quality="1080p",apart TV
 https://2-fss-2.streamhoster.com/pl_124/206820-4338160-1/playlist.m3u8
 
@@ -96,6 +99,9 @@ https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus3.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="BemMaisTV.br" tvg-name="Bem Mais TV" group-title="Culture;Education" tvg-language="por" tvg-quality="1080p",Bem Mais TV
 #EXTVLCOPT:http-referrer=https://bemmaistv.com.br/
 https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BerbereTV.fr" tvg-name="Berbere TV" group-title="Culture" tvg-language="ara;fra;kab" tvg-quality="720p",Berbere TV
+http://edge01.cdn.omxx.net/live/fr/fr/unit/berbere_tv/index.m3u8
 
 #EXTINF:-1 tvg-id="Bonairetv.bq" tvg-name="Bonaire.tv" group-title="Culture" tvg-language="nld;pap" tvg-quality="1080p",Bonaire.tv
 https://media.streambrothers.com:1936/8506/8506/playlist.m3u8
@@ -461,9 +467,6 @@ https://mrtvott.com/cache/MRTV-NRC-HD/master.m3u8
 #EXTINF:-1 tvg-id="MuseumTVFrench.fr" tvg-name="Museum TV French" group-title="Culture" tvg-language="fra" tvg-quality="576i",Museum TV French
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01492-secomsasmediart-museumtv-eng-samsungit/playlist.m3u8
 
-#EXTINF:-1 tvg-id="NatGeoPeople.pl" tvg-name="Nat Geo People" group-title="Culture" tvg-language="pol" tvg-quality="576i",Nat Geo People
-http://92.114.85.87:8016/play/a003/index.m3u8
-
 #EXTINF:-1 tvg-id="NeiMonggolTV2MongolianCultureChannel.cn" tvg-name="Nei Monggol TV 2 Mongolian Culture Channel" group-title="Culture" tvg-language="mon;zho" tvg-quality="576i",Nei Monggol TV 2 Mongolian Culture Channel
 http://1.24.190.98:10080/hls/40/index.m3u8
 
@@ -524,6 +527,9 @@ https://zuzenean.oizmendi.eus/hls/z.m3u8
 
 #EXTINF:-1 tvg-id="Olelo53.us" tvg-name="Olelo 53" group-title="Culture" tvg-language="eng" tvg-quality="720p",Olelo 53
 https://cdn3.wowza.com/5/V2Y2VmhqMEFDTUkx/olelo/G0125_011/playlist.m3u8
+
+#EXTINF:-1 tvg-id="OmanTVCultural.om" tvg-name="Oman TV Cultural" group-title="Culture" tvg-language="ara" tvg-quality="1080p",Oman TV Cultural
+http://edge01.cdn.omxx.net/live/ar/om/xx/oman_culture/index.m3u8
 
 #EXTINF:-1 tvg-id="OmanTVCultural.om" tvg-name="Oman TV Cultural" group-title="Culture" tvg-language="ara" tvg-quality="1080p",Oman TV Cultural
 https://partwota.cdn.mgmlcdn.com/omcultural/smil:omcultural.stream.smil/chunklist.m3u8

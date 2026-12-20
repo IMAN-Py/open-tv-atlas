@@ -112,6 +112,9 @@ https://live-hls-web-ajm2-fa.getaj.net/AJM2/index.m3u8
 #EXTINF:-1 tvg-id="AlJazeeraMubasherBroadcast2.qa" tvg-name="Al Jazeera Mubasher Broadcast 2" group-title="News" tvg-language="ara" tvg-quality="1080p",Al Jazeera Mubasher Broadcast 2
 https://live-hls-web-ajm2-fa.thehlive.com/AJM2/index.m3u8
 
+#EXTINF:-1 tvg-id="AlMamlakaTV.jo" tvg-name="Al Mamlaka TV" group-title="News" tvg-language="ara" tvg-quality="720p",Al Mamlaka TV
+http://edge01.cdn.omxx.net/live/ar/jo/xx/almamlaka/index.m3u8
+
 #EXTINF:-1 tvg-id="AlMasarTV.ly" tvg-name="Al Masar TV" group-title="News" tvg-language="ara" tvg-quality="576p",Al Masar TV
 https://starmenajo.com/hls/almasar/index.m3u8
 
@@ -362,6 +365,9 @@ http://htvmada.mada.ps:8888/nabluslive/index.m3u8
 
 #EXTINF:-1 tvg-id="NewsoftheWorld.us" tvg-name="News of the World" group-title="News" tvg-language="ara" tvg-quality="720p",News of the World
 https://live.nowtelly.com/now_arabic/live/playlist.m3u8
+
+#EXTINF:-1 tvg-id="OmanTVMubashir.om" tvg-name="Oman TV Mubashir" group-title="News" tvg-language="ara" tvg-quality="1080p",Oman TV Mubashir
+http://edge01.cdn.omxx.net/live/ar/om/xx/oman_live/index.m3u8
 
 #EXTINF:-1 tvg-id="OmanTVMubashir.om" tvg-name="Oman TV Mubashir" group-title="News" tvg-language="ara" tvg-quality="1080p",Oman TV Mubashir
 https://partwota.cdn.mgmlcdn.com/omlive/smil:omlive.stream.smil/chunklist.m3u8

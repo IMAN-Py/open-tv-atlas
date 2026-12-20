@@ -11,6 +11,9 @@ http://200.50.155.180:8010/play/animal/index.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanetLatinAmerica.us" tvg-name="Animal Planet Latin America" group-title="Documentary" tvg-language="spa" tvg-quality="1080p",Animal Planet Latin America
 https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8
 
+#EXTINF:-1 tvg-id="AnimalPlanetLatinAmerica.us" tvg-name="Animal Planet Latin America" group-title="Documentary" tvg-language="spa" tvg-quality="720p",Animal Planet Latin America
+https://streaming.onnethn.com/ANIMAL_PLANET_HD/playlist.m3u8
+
 #EXTINF:-1 tvg-id="ChinaenVivo.cn" tvg-name="China en Vivo" group-title="Culture;Documentary" tvg-language="spa;zho" tvg-quality="1080p",China en Vivo
 https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index.m3u8
 
@@ -22,6 +25,9 @@ https://streaming.grupomediosdelnorte.com:19360/ecovision/ecovision.m3u8
 
 #EXTINF:-1 tvg-id="HistoriaYVida.es" tvg-name="Historia Y Vida" group-title="Documentary" tvg-language="spa" tvg-quality="720p",Historia Y Vida
 https://jmp2.uk/plu-67517f923a61d40008c451f0.m3u8
+
+#EXTINF:-1 tvg-id="History.mx" tvg-name="History" group-title="Documentary" tvg-language="spa" tvg-quality="720p",History
+https://streaming.onnethn.com/HISTORY_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-id="History2LatinAmerica.us" tvg-name="History 2 Latin America" group-title="Documentary" tvg-language="spa" tvg-quality="1080p",History 2 Latin America
 http://138.121.15.230:9002/HISTORY-2/index.m3u8

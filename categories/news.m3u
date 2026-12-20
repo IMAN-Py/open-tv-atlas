@@ -650,6 +650,9 @@ https://live-hls-web-ajm2-fa.getaj.net/AJM2/index.m3u8
 #EXTINF:-1 tvg-id="AlJazeeraMubasherBroadcast2.qa" tvg-name="Al Jazeera Mubasher Broadcast 2" group-title="News" tvg-language="ara" tvg-quality="1080p",Al Jazeera Mubasher Broadcast 2
 https://live-hls-web-ajm2-fa.thehlive.com/AJM2/index.m3u8
 
+#EXTINF:-1 tvg-id="AlMamlakaTV.jo" tvg-name="Al Mamlaka TV" group-title="News" tvg-language="ara" tvg-quality="720p",Al Mamlaka TV
+http://edge01.cdn.omxx.net/live/ar/jo/xx/almamlaka/index.m3u8
+
 #EXTINF:-1 tvg-id="AlMasarTV.ly" tvg-name="Al Masar TV" group-title="News" tvg-language="ara" tvg-quality="576p",Al Masar TV
 https://starmenajo.com/hls/almasar/index.m3u8
 
@@ -1048,9 +1051,6 @@ https://vs-hls-pushb-ww.live.cf.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_ara
 #EXTINF:-1 tvg-id="BBCNews.uk" tvg-name="BBC News" group-title="News" tvg-language="eng" tvg-quality="1080p",BBC News
 http://23.237.104.106:8080/USA_BBC_NEWS/index.m3u8
 
-#EXTINF:-1 tvg-id="BBCNews.uk" tvg-name="BBC News" group-title="News" tvg-language="eng" tvg-quality="576p",BBC News
-http://46.32.176.50/bbcworld/index.m3u8
-
 #EXTINF:-1 tvg-id="BBCNews.uk" tvg-name="BBC News" group-title="News" tvg-language="eng" tvg-quality="1080p",BBC News
 https://b638a299.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQkJDTmV3c19ITFM/playlist.m3u8
 
@@ -1068,9 +1068,6 @@ https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist
 
 #EXTINF:-1 tvg-id="BBCNews.uk" tvg-name="BBC News" group-title="News" tvg-language="eng" tvg-quality="1080p",BBC News
 https://pb-iiczlgfysam0q.akamaized.net/v1/amcnetworks_bbcnews_1/samsungheadend_us/latest/main/hls/playlist.m3u8
-
-#EXTINF:-1 tvg-id="BBCNews.uk" tvg-name="BBC News" group-title="News" tvg-language="eng" tvg-quality="576p",BBC News
-https://tvsen1.aynaott.com/shn6jGTk/index.m3u8
 
 #EXTINF:-1 tvg-id="BBCNews.uk" tvg-name="BBC News" group-title="News" tvg-language="eng" tvg-quality="576i",BBC News
 https://vs-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/hevc_iptv_mse_v0.mpd
@@ -2495,6 +2492,9 @@ https://dash3.antik.sk/live/test_france24_eng/playlist.m3u8
 #EXTINF:-1 tvg-id="France24.fr" tvg-name="France 24" group-title="News" tvg-language="fra" tvg-quality="576i",France 24
 https://dash4.antik.sk/live/test_france24_france/playlist.m3u8
 
+#EXTINF:-1 tvg-id="France24.fr" tvg-name="France 24" group-title="News" tvg-language="eng" tvg-quality="1080p",France 24
+https://france24.lls.pbs.org/index.m3u8
+
 #EXTINF:-1 tvg-id="France24.fr" tvg-name="France 24" group-title="News" tvg-language="fra" tvg-quality="1080p",France 24
 https://freem3u.xyz/api/live/play.m3u8?vid=10007
 
@@ -2823,6 +2823,9 @@ https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
 
 #EXTINF:-1 tvg-id="HC2TV.bj" tvg-name="HC2 TV" group-title="News" tvg-language="fra" tvg-quality="576i",HC2 TV
 https://stream.hc2tv.bj/2/live/stream.m3u8
+
+#EXTINF:-1 tvg-id="HCH.hn" tvg-name="HCH" group-title="News" tvg-language="spa" tvg-quality="720p",HCH
+https://streaming.onnethn.com/HCH/playlist.m3u8
 
 #EXTINF:-1 tvg-id="HeadlinesTripura.in" tvg-name="Headlines Tripura" group-title="News" tvg-language="ben" tvg-quality="720p",Headlines Tripura
 https://distro.ottlive.co.in/headlinestripura/headlinestripura/index.m3u8
@@ -3944,6 +3947,9 @@ https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main
 #EXTINF:-1 tvg-id="NDTVIndia.in" tvg-name="NDTV India" group-title="News" tvg-language="hin" tvg-quality="576p",NDTV India
 http://58.147.140.106:8000/play/a0fn/index.m3u8
 
+#EXTINF:-1 tvg-id="NDTVIndia.in" tvg-name="NDTV India" group-title="News" tvg-language="hin" tvg-quality="720p",NDTV India
+http://edge01.cdn.omxx.net/live/in/in/unit/ndtv_india/index.m3u8
+
 #EXTINF:-1 tvg-id="NDTVIndia.in" tvg-name="NDTV India" group-title="News" tvg-language="hin" tvg-quality="1080p",NDTV India
 https://backupndtvindiaelemarchana.akamaized.net/hls/live/2004134/ndtvindia/master_1.m3u8
 
@@ -4064,9 +4070,6 @@ http://tv.balkanweb.com:8081/news24/livestream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="News24.al" tvg-name="News 24" group-title="News" tvg-language="sqi" tvg-quality="392p",News 24
 https://tv.balkanweb.com/news24/livestream/playlist.m3u8
-
-#EXTINF:-1 tvg-id="News24.in" tvg-name="News 24" group-title="News" tvg-language="hin" tvg-quality="576p",News 24
-http://tvsen5.aynascope.net/News24/index.m3u8
 
 #EXTINF:-1 tvg-id="News24.in" tvg-name="News 24" group-title="News" tvg-language="hin" tvg-quality="576p",News 24
 https://cdn.pishow.tv/ott/live/253/master.m3u8
@@ -4450,9 +4453,6 @@ https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
 #EXTINF:-1 tvg-id="NewsmaxBalkans.ba" tvg-name="Newsmax Balkans" group-title="News" tvg-language="bos" tvg-quality="1080p",Newsmax Balkans
 https://newsmaxadria.mts-si.tv/newsmaxadria/index.m3u8
 
-#EXTINF:-1 tvg-id="NewsmaxPolska.pl" tvg-name="Newsmax Polska" group-title="News" tvg-language="pol" tvg-quality="576i",Newsmax Polska
-http://92.114.85.87:8014/play/a006/index.m3u8
-
 #EXTINF:-1 tvg-id="NewsmaxSpanish.us" tvg-name="Newsmax Spanish" group-title="News" tvg-language="spa" tvg-quality="1080p",Newsmax Spanish
 https://n1ottesorkatv.akamaized.net/hls/live/2113795/Live_1/index.m3u8
 
@@ -4691,6 +4691,9 @@ https://stream.ocionews.com/ocionews/index.m3u8
 https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8
 
 #EXTINF:-1 tvg-id="OmanTVMubashir.om" tvg-name="Oman TV Mubashir" group-title="News" tvg-language="ara" tvg-quality="1080p",Oman TV Mubashir
+http://edge01.cdn.omxx.net/live/ar/om/xx/oman_live/index.m3u8
+
+#EXTINF:-1 tvg-id="OmanTVMubashir.om" tvg-name="Oman TV Mubashir" group-title="News" tvg-language="ara" tvg-quality="1080p",Oman TV Mubashir
 https://partwota.cdn.mgmlcdn.com/omlive/smil:omlive.stream.smil/chunklist.m3u8
 
 #EXTINF:-1 tvg-id="ONNewsHD.pk" tvg-name="ON News HD" group-title="News" tvg-language="eng" tvg-quality="576p",ON News HD
@@ -4904,6 +4907,9 @@ https://cloud.odysee.live/content/26bcbcc342a5b143578f27dbfaf000201f06e417/maste
 
 #EXTINF:-1 tvg-id="PressTV.ir" tvg-name="Press TV" group-title="News" tvg-language="eng" tvg-quality="576i",Press TV
 https://live.presstv.co.uk/hls/presstv.m3u8
+
+#EXTINF:-1 tvg-id="PressTVFrench.ir" tvg-name="Press TV French" group-title="News" tvg-language="fra" tvg-quality="576i",Press TV French
+http://edge01.cdn.omxx.net/live/ir/ir/unit/press_tv/index.m3u8
 
 #EXTINF:-1 tvg-id="PressTVFrench.ir" tvg-name="Press TV French" group-title="News" tvg-language="fra" tvg-quality="1080p",Press TV French
 https://live4.presstv.ir/live/smil:presstvfr.smil/playlist.m3u8
@@ -5339,9 +5345,6 @@ https://rt-ger.rttv.com/dvr/rtdeutsch/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RTDE.de" tvg-name="RT DE" group-title="News" tvg-language="deu" tvg-quality="1080p",RT DE
 https://rt-ger.rttv.com/live/rtdeutsch/playlist.m3u8
-
-#EXTINF:-1 tvg-id="RTenEspanol.ru" tvg-name="RT en Espanol" group-title="News" tvg-language="spa" tvg-quality="1080p",RT en Espanol
-http://15.204.246.24:8080/RTHD/index.m3u8
 
 #EXTINF:-1 tvg-id="RTenEspanol.ru" tvg-name="RT en Espanol" group-title="News" tvg-language="spa" tvg-quality="1080p",RT en Espanol
 http://168.196.127.137:6001/play/a0a9/index.m3u8

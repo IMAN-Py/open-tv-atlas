@@ -36,7 +36,7 @@ https://iman-py.github.io/open-tv-atlas/categories/comedy.m3u
 | [Romanian](../playlists/ron/README.md) | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/comedy.m3u` |
 | [Russian](../playlists/rus/README.md) | 11 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/comedy.m3u` |
 | [Slovak](../playlists/slk/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/slk/comedy.m3u` |
-| [Spanish](../playlists/spa/README.md) | 18 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/comedy.m3u` |
+| [Spanish](../playlists/spa/README.md) | 18 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/comedy.m3u` |
 | [Swedish](../playlists/swe/README.md) | 16 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/comedy.m3u` |
 | [Tamil](../playlists/tam/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/comedy.m3u` |
 | [Telugu](../playlists/tel/README.md) | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/comedy.m3u` |

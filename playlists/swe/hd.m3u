@@ -140,6 +140,9 @@ https://jmp2.uk/plu-61c09072a09bbe00078f5692.m3u8
 #EXTINF:-1 tvg-id="MTVTheHills.se" tvg-name="MTV The Hills" group-title="Entertainment" tvg-language="eng;swe" tvg-quality="720p",MTV The Hills
 https://jmp2.uk/plu-61c08d7c73bdb800070eef0a.m3u8
 
+#EXTINF:-1 tvg-id="NationalGeographic.se" tvg-name="National Geographic" group-title="Documentary" tvg-language="swe" tvg-quality="1080p",National Geographic
+http://edge02.cdn.omxx.net/live/se/se/nat_geo/nat_geo/index.m3u8
+
 #EXTINF:-1 tvg-id="NonStopKungFu.se" tvg-name="NonStop Kung Fu" group-title="Movies" tvg-language="eng;swe" tvg-quality="720p",NonStop Kung Fu
 https://jmp2.uk/plu-6728d33f030a2c0008edf4be.m3u8
 
@@ -221,6 +224,12 @@ https://jmp2.uk/plu-6512d72b473a540008592be5.m3u8
 #EXTINF:-1 tvg-id="Scorpion.se" tvg-name="Scorpion" group-title="Series" tvg-language="eng;swe" tvg-quality="720p",Scorpion
 https://jmp2.uk/plu-63a1c9c2847a090007f248da.m3u8
 
+#EXTINF:-1 tvg-id="SFkanalen.se" tvg-name="SF-kanalen" group-title="Uncategorized" tvg-language="dan;fin;nor;swe" tvg-quality="1080p",SF-kanalen
+http://edge02.cdn.omxx.net/live/se/se/unit/sf_kanalen/index.m3u8
+
+#EXTINF:-1 tvg-id="Sjuan.se" tvg-name="Sjuan" group-title="Uncategorized" tvg-language="swe" tvg-quality="720p",Sjuan
+http://edge02.cdn.omxx.net/live/se/se/unit/sjuan/index.m3u8
+
 #EXTINF:-1 tvg-id="SkonhetsfallanDanmark.se" tvg-name="Skonhetsfallan Danmark" group-title="Entertainment" tvg-language="eng;swe" tvg-quality="720p",Skonhetsfallan Danmark
 https://jmp2.uk/plu-643808dce0789d00084797f6.m3u8
 
@@ -281,8 +290,35 @@ https://jmp2.uk/plu-6512d6c92ce8e40008bd5c81.m3u8
 #EXTINF:-1 tvg-id="TruecrimefranViaplay.se" tvg-name="True crime fran Viaplay" group-title="Series" tvg-language="eng;swe" tvg-quality="720p",True crime fran Viaplay
 https://jmp2.uk/plu-645cb7857cb4b1000859c57c.m3u8
 
+#EXTINF:-1 tvg-id="TV4.se" tvg-name="TV4" group-title="Uncategorized" tvg-language="swe" tvg-quality="720p",TV4
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4/index.m3u8
+
+#EXTINF:-1 tvg-id="TV4Fakta.se" tvg-name="TV4 Fakta" group-title="Documentary" tvg-language="swe" tvg-quality="1080p",TV4 Fakta
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_fakta/index.m3u8
+
+#EXTINF:-1 tvg-id="TV4Film.se" tvg-name="TV4 Film" group-title="Movies" tvg-language="swe" tvg-quality="720p",TV4 Film
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_film/index.m3u8
+
+#EXTINF:-1 tvg-id="TV4Guld.se" tvg-name="TV4 Guld" group-title="Classic" tvg-language="swe" tvg-quality="720p",TV4 Guld
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_guld/index.m3u8
+
+#EXTINF:-1 tvg-id="TV4Hockey.se" tvg-name="TV4 Hockey" group-title="Sports" tvg-language="swe" tvg-quality="720p",TV4 Hockey
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_hockey/index.m3u8
+
+#EXTINF:-1 tvg-id="TV4Motor.se" tvg-name="TV4 Motor" group-title="Sports" tvg-language="swe" tvg-quality="720p",TV4 Motor
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_motor/index.m3u8
+
+#EXTINF:-1 tvg-id="TV4Tennis.se" tvg-name="TV4 Tennis" group-title="Sports" tvg-language="swe" tvg-quality="1080p",TV4 Tennis
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8
+
 #EXTINF:-1 tvg-id="UngaMammor.se" tvg-name="Unga Mammor" group-title="Series" tvg-language="eng;swe" tvg-quality="720p",Unga Mammor
 https://jmp2.uk/plu-61c1900995f417000731a002.m3u8
+
+#EXTINF:-1 tvg-id="VFilmHits.se" tvg-name="V Film Hits" group-title="Movies" tvg-language="swe" tvg-quality="1080p",V Film Hits
+http://edge02.cdn.omxx.net/live/se/se/unit/v_film_hits/index.m3u8
+
+#EXTINF:-1 tvg-id="VSeries.se" tvg-name="V Series" group-title="Series" tvg-language="swe" tvg-quality="1080p",V Series
+http://edge02.cdn.omxx.net/live/se/se/unit/v_series/index.m3u8
 
 #EXTINF:-1 tvg-id="VSportMotor.se" tvg-name="V Sport Motor" group-title="Sports" tvg-language="swe" tvg-quality="1080p",V Sport Motor
 http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_motor/index.m3u8

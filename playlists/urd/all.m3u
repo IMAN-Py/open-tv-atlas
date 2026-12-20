@@ -321,9 +321,6 @@ http://103.250.28.74:8000/play/a017/index.m3u8
 #EXTINF:-1 tvg-id="PTVSports.pk" tvg-name="PTV Sports" group-title="Sports" tvg-language="urd" tvg-quality="1080p",PTV Sports
 http://103.250.28.74:8000/play/a019/index.m3u8
 
-#EXTINF:-1 tvg-id="PTVSports.pk" tvg-name="PTV Sports" group-title="Sports" tvg-language="urd" tvg-quality="720p",PTV Sports
-https://tvsen7.aynascope.net/Sports1/index.m3u8
-
 #EXTINF:-1 tvg-id="SABTV.pk" tvg-name="SAB TV" group-title="Entertainment" tvg-language="urd" tvg-quality="1080p",SAB TV
 https://ml-pull-dvc-myco.io:2096/SAB_ENTERTAINMENT/tracks-v1a1/mono.ts.m3u8
 

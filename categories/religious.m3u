@@ -626,6 +626,15 @@ https://btn.nowcdn.co.kr/btn/btnlive2m/playlist.m3u8
 #EXTINF:-1 tvg-id="BXInspire.us" tvg-name="BX Inspire" group-title="General;Religious" tvg-language="eng" tvg-quality="720p",BX Inspire
 https://reflect-stream-bronxnet.cablecast.tv/live-18/live/stream-7/live.m3u8
 
+#EXTINF:-1 tvg-id="BYUTV.us" tvg-name="BYU TV" group-title="Family;Religious" tvg-language="eng" tvg-quality="1080p",BYU TV
+https://amg02604-byutv-amg02604c2-firetv-us-4981.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BYUTV.us" tvg-name="BYU TV" group-title="Family;Religious" tvg-language="eng" tvg-quality="1080p",BYU TV
+https://amg02604-byutv-amg02604c2-vizio-us-3726.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BYUTV.us" tvg-name="BYU TV" group-title="Family;Religious" tvg-language="eng" tvg-quality="1080p",BYU TV
+https://d13j8jpstr8iqz.cloudfront.net/BYUtv.m3u8
+
 #EXTINF:-1 tvg-id="Canal13Jujuy.ar" tvg-name="Canal 13 Jujuy" group-title="Religious" tvg-language="spa" tvg-quality="720p",Canal 13 Jujuy
 https://genexservicios.com:19360/canal13jujuy/canal13jujuy.m3u8
 
@@ -881,9 +890,6 @@ https://5d12bc59c4748.streamlock.net/redirect/csat.tv/csat.smil?type=m3u8
 
 #EXTINF:-1 tvg-id="CTN.us" tvg-name="CTN" group-title="Religious" tvg-language="eng" tvg-quality="720p",CTN
 https://d3k5y954fiztgy.cloudfront.net/FREECAST/CTN-2b0dd347-f7b0-e7ed-9096-68966d29db50/index.m3u8
-
-#EXTINF:-1 tvg-id="CVC.bo" tvg-name="CVC" group-title="Religious" tvg-language="spa" tvg-quality="1080p",CVC
-http://15.204.246.24:8080/CVCHD/index.m3u8
 
 #EXTINF:-1 tvg-id="CVC.bo" tvg-name="CVC" group-title="Religious" tvg-language="spa" tvg-quality="1080p",CVC
 http://190.181.61.93:8000/play/a00p/index.m3u8
@@ -1990,16 +1996,13 @@ https://cdnstack.internetmultimediaonline.org/lwsat/lwsat.stream/chunklist.m3u8
 https://cdnstack.internetmultimediaonline.org/lwsat/lwsat.stream/index.m3u8
 
 #EXTINF:-1 tvg-id="LuzDivinaTV.do" tvg-name="Luz Divina TV" group-title="Religious" tvg-language="spa" tvg-quality="1080p",Luz Divina TV
-https://streamtv.wnetwork.app/luzdivinatv.m3u8
+https://video.udwn.net:19360/luzdivinatv/luzdivinatv.m3u8
 
 #EXTINF:-1 tvg-id="LuzNacienteTV.cr" tvg-name="Luz Naciente TV" group-title="Religious" tvg-language="spa" tvg-quality="480i",Luz Naciente TV
 https://streeming.protoscr.com:3858/live/streeminglive.m3u8
 
 #EXTINF:-1 tvg-id="MadaniChannelBangla.bd" tvg-name="Madani Channel Bangla" group-title="Religious" tvg-language="ben" tvg-quality="1080p",Madani Channel Bangla
 https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8
-
-#EXTINF:-1 tvg-id="MadaniChannelEnglish.pk" tvg-name="Madani Channel English" group-title="Religious" tvg-language="eng" tvg-quality="720p",Madani Channel English
-http://tvsen7.aynascope.net/MadaniTV/index.m3u8
 
 #EXTINF:-1 tvg-id="MadaniChannelEnglish.pk" tvg-name="Madani Channel English" group-title="Religious" tvg-language="eng" tvg-quality="720p",Madani Channel English
 https://streaming.madanichannel.tv/static/streaming-playlists/hls/c6a600b0-82cb-454a-8953-2bb2bb372edc/master.m3u8
@@ -2489,9 +2492,6 @@ http://78.130.149.196:1935/live/pptv.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="PMCTelugu.in" tvg-name="PMC Telugu" group-title="Religious" tvg-language="tel" tvg-quality="1080p",PMC Telugu
 https://mumbai-edge.smartplaytv.in/PMC/index.m3u8
-
-#EXTINF:-1 tvg-id="PoderdeDiosTV.bo" tvg-name="Poder de Dios TV" group-title="Religious" tvg-language="spa" tvg-quality="1080p",Poder de Dios TV
-http://15.204.246.24:8080/PoderdeDiosHD/index.m3u8
 
 #EXTINF:-1 tvg-id="PoderdeDiosTV.bo" tvg-name="Poder de Dios TV" group-title="Religious" tvg-language="spa" tvg-quality="1080p",Poder de Dios TV
 http://186.33.57.100:8000/play/a2h1/index.m3u8
@@ -3030,6 +3030,12 @@ https://edge.xn--tbnespaa-j3a.es/LiveApp/streams/tbnlive.m3u8
 #EXTINF:-1 tvg-id="TBNInspire.us" tvg-name="TBN Inspire" group-title="Religious" tvg-language="eng" tvg-quality="1080p",TBN Inspire
 https://livecdn.use1-0004.jwplive.com/live/sites/Yal8cmyO/media/yfFI83Xz/live.isml/.m3u8
 
+#EXTINF:-1 tvg-id="TCT.us" tvg-name="TCT" group-title="Religious" tvg-language="eng" tvg-quality="1080p",TCT
+https://cdn.jwplayer.com/live/broadcast/frRD2nUK.m3u8
+
+#EXTINF:-1 tvg-id="TCT.us" tvg-name="TCT" group-title="Religious" tvg-language="eng" tvg-quality="1080p",TCT
+https://d16yptpbiuldtt.cloudfront.net/0b4ebb8be00f40ee83c024f661a85dcd/index.m3u8
+
 #EXTINF:-1 tvg-id="TDVTV.hn" tvg-name="TDV TV" group-title="Religious" tvg-language="spa" tvg-quality="240p",TDV TV
 https://stream.oursnetworktv.com/latin/TierraDeValientes/playlist.m3u8
 
@@ -3359,6 +3365,9 @@ https://avr.host247.net/live/WiseHumanTv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="WLMB.us" tvg-name="WLMB" group-title="Religious" tvg-language="eng" tvg-quality="1080p",WLMB
 https://rpn.bozztv.com/wlmb/wlmb/wlmb/index.m3u8
+
+#EXTINF:-1 tvg-id="WorldHarvestTV.us" tvg-name="World Harvest TV" group-title="Religious" tvg-language="eng" tvg-quality="360p",World Harvest TV
+https://597865f6e4114.streamlock.net/live/leseaorigin.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="WXTV.tw" tvg-name="WXTV" group-title="Religious" tvg-language="zho" tvg-quality="480p",WXTV
 https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8

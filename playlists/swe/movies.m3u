@@ -38,6 +38,15 @@ https://jmp2.uk/plu-693ade4d569386f93f235bb6.m3u8
 #EXTINF:-1 tvg-id="TheTwilightZone.se" tvg-name="The Twilight Zone" group-title="Movies;Series" tvg-language="eng;swe" tvg-quality="720p",The Twilight Zone
 https://jmp2.uk/plu-6512d6c92ce8e40008bd5c81.m3u8
 
+#EXTINF:-1 tvg-id="TV4Film.se" tvg-name="TV4 Film" group-title="Movies" tvg-language="swe" tvg-quality="720p",TV4 Film
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_film/index.m3u8
+
+#EXTINF:-1 tvg-id="VFilmHits.se" tvg-name="V Film Hits" group-title="Movies" tvg-language="swe" tvg-quality="1080p",V Film Hits
+http://edge02.cdn.omxx.net/live/se/se/unit/v_film_hits/index.m3u8
+
+#EXTINF:-1 tvg-id="VFilmPremiere.se" tvg-name="V Film Premiere" group-title="Movies" tvg-language="swe" tvg-quality="540p",V Film Premiere
+http://edge02.cdn.omxx.net/live/se/se/unit/v_film_premiere/index.m3u8
+
 #EXTINF:-1 tvg-id="ViafreeMovies.se" tvg-name="Viafree Movies" group-title="Movies" tvg-language="eng;swe" tvg-quality="720p",Viafree Movies
 https://jmp2.uk/plu-62f64ec9eb1045000728cad6.m3u8
 

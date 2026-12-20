@@ -41,14 +41,26 @@ https://live1.mediadesk.al/oranews.m3u8
 #EXTINF:-1 tvg-id="ReportTV.al" tvg-name="Report TV" group-title="News" tvg-language="sqi" tvg-quality="720p",Report TV
 https://deb10stream.duckdns.org/hls/stream.m3u8
 
+#EXTINF:-1 tvg-id="RTK1.xk" tvg-name="RTK 1" group-title="Uncategorized" tvg-language="sqi" tvg-quality="1080p",RTK 1
+http://edge01.cdn.omxx.net/live/al/al/unit/rtk_1/index.m3u8
+
+#EXTINF:-1 tvg-id="RTK2.xk" tvg-name="RTK 2" group-title="Uncategorized" tvg-language="sqi" tvg-quality="1080p",RTK 2
+http://edge01.cdn.omxx.net/live/al/al/unit/rtk_2/index.m3u8
+
 #EXTINF:-1 tvg-id="RTK3.xk" tvg-name="RTK 3" group-title="Uncategorized" tvg-language="sqi" tvg-quality="1080p",RTK 3
 https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/rtk3/index.m3u8
 
 #EXTINF:-1 tvg-id="RTSH1.al" tvg-name="RTSH 1" group-title="General" tvg-language="sqi" tvg-quality="1080p",RTSH 1
 http://178.33.11.6:8696/live/rtsh1ott/playlist.m3u8
 
+#EXTINF:-1 tvg-id="RTSH1.al" tvg-name="RTSH 1" group-title="General" tvg-language="sqi" tvg-quality="1080p",RTSH 1
+http://edge01.cdn.omxx.net/live/al/al/unit/rtsh_1/index.m3u8
+
 #EXTINF:-1 tvg-id="RTSH2.al" tvg-name="RTSH 2" group-title="General" tvg-language="sqi" tvg-quality="1080p",RTSH 2
 http://178.33.11.6:8696/live/rtsh2/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RTSH2.al" tvg-name="RTSH 2" group-title="General" tvg-language="sqi" tvg-quality="1080p",RTSH 2
+http://edge01.cdn.omxx.net/live/al/al/unit/rtsh_2/index.m3u8
 
 #EXTINF:-1 tvg-id="RTSH24.al" tvg-name="RTSH 24" group-title="News" tvg-language="sqi" tvg-quality="1080p",RTSH 24
 http://178.33.11.6:8696/live/rtsh24/playlist.m3u8
@@ -70,6 +82,9 @@ https://gjirafa-video-live.gjirafa.net/gjvideo-livestream-specific/1z8-byc-4ee-l
 
 #EXTINF:-1 tvg-id="TopEstradaTV.mk" tvg-name="TopEstrada TV" group-title="Music" tvg-language="sqi" tvg-quality="720p",TopEstrada TV
 http://live.topestrada.com/live/topestrada/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TringTring.al" tvg-name="Tring Tring" group-title="Kids" tvg-language="sqi" tvg-quality="720p",Tring Tring
+http://edge01.cdn.omxx.net/live/al/al/unit/tring_tring/index.m3u8
 
 #EXTINF:-1 tvg-id="TropojaTelevizion.al" tvg-name="Tropoja Televizion" group-title="General" tvg-language="sqi" tvg-quality="1080p",Tropoja Televizion
 https://live.prostream.al/al/smil:tropojatv.smil/playlist.m3u8

@@ -216,6 +216,9 @@ http://45.5.57.58:8000/play/a07n/index.m3u8
 #EXTINF:-1 tvg-id="DistritoComedia.mx" tvg-name="Distrito Comedia" group-title="Comedy" tvg-language="eng;spa" tvg-quality="1080p",Distrito Comedia
 https://cdnbarinas.tvzamora.com/distritocomedia/index.m3u8
 
+#EXTINF:-1 tvg-id="DistritoComedia.mx" tvg-name="Distrito Comedia" group-title="Comedy" tvg-language="eng;spa" tvg-quality="720p",Distrito Comedia
+https://streaming.onnethn.com/DISTRITO_COMEDIA_HD/playlist.m3u8
+
 #EXTINF:-1 tvg-id="DryBarComedyPlus.us" tvg-name="Dry Bar Comedy+" group-title="Comedy" tvg-language="eng" tvg-quality="720p",Dry Bar Comedy+
 https://drybar-drybarcomedy-1-au.samsung.wurl.tv/playlist.m3u8
 
@@ -430,9 +433,6 @@ http://31.148.48.15/KVN_TV/index.m3u8
 
 #EXTINF:-1 tvg-id="KVNTV.ru" tvg-name="KVN TV" group-title="Comedy" tvg-language="rus" tvg-quality="576p",KVN TV
 https://fs.uplink.kz/kvn_tv/mono.m3u8?token=onlinetv
-
-#EXTINF:-1 tvg-id="Laff.us" tvg-name="Laff" group-title="Comedy" tvg-language="eng" tvg-quality="576p",Laff
-http://tvsen7.aynascope.net/laff/index.m3u8
 
 #EXTINF:-1 tvg-id="Laff.us" tvg-name="Laff" group-title="Comedy" tvg-language="eng" tvg-quality="576p",Laff
 https://tvsen3.aynaott.com/UC6a8nsf/index.m3u8

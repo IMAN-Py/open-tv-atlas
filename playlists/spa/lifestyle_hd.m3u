@@ -56,6 +56,9 @@ http://38.250.174.39:8199/play/a02r/index.m3u8
 #EXTINF:-1 tvg-id="TLCLatinAmerica.us" tvg-name="TLC Latin America" group-title="Lifestyle" tvg-language="spa" tvg-quality="1080p",TLC Latin America
 https://cdnbarinas.tvzamora.com/tlc/index.m3u8
 
+#EXTINF:-1 tvg-id="TLCLatinAmerica.us" tvg-name="TLC Latin America" group-title="Lifestyle" tvg-language="spa" tvg-quality="720p",TLC Latin America
+https://streaming.onnethn.com/TLC/playlist.m3u8
+
 #EXTINF:-1 tvg-id="Wapp.cl" tvg-name="Wapp" group-title="Lifestyle" tvg-language="spa" tvg-quality="720p",Wapp
 https://stream.wapptv.cl/video/index.m3u8
 

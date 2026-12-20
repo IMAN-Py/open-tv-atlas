@@ -4,7 +4,7 @@
 
 Find free Russian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**540 channels · 1165 stream entries**
+**539 channels · 1164 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 1165 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u` |
+| All channels | 1164 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u` |
 | HD | 519 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/hd.m3u` |
-| SD / unknown | 646 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/sd.m3u` |
+| SD / unknown | 645 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -42,7 +42,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 7 | 20 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/culture.m3u` |
 | Education | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/education.m3u` |
 | Family | 9 | 20 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/family.m3u` |
-| General | 109 | 355 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/general.m3u` |
+| General | 108 | 354 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/general.m3u` |
 | Legislative | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/legislative.m3u` |
 | Lifestyle | 9 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/lifestyle.m3u` |
 | Outdoor | 6 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/outdoor.m3u` |
@@ -311,7 +311,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Maidan | Maidan.ru | 720p | 1 |
 | Mama | Mama.ru | 576p | 2 |
 | Mana Tserkov&#x27; Onlayn | ManaTserkovOnlayn.pt | 1080p | 1 |
-| Mangystay | Mangystay.kz | 540p | 1 |
 | Match! Arena | MatchArena.ru | 576p, 720p | 2 |
 | Match! Boets | MatchBoets.ru | 576p | 1 |
 | Match! Igra | MatchIgra.ru | 576p, 720p | 2 |

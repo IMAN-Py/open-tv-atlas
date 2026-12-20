@@ -104,9 +104,6 @@ https://mediapackage-sky-hgtv-source.fullscreen.nz/index.m3u8
 #EXTINF:-1 tvg-id="HGTV.ro" tvg-name="HGTV" group-title="Lifestyle" tvg-language="eng" tvg-quality="576i",HGTV
 https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/hgtivi/usergenx3kly4rnd.m3u8
 
-#EXTINF:-1 tvg-id="HGTV.us" tvg-name="HGTV" group-title="Lifestyle" tvg-language="eng" tvg-quality="720p",HGTV
-http://tvsen7.aynascope.net/hgtv/index.m3u8
-
 #EXTINF:-1 tvg-id="HGTVArabia.us" tvg-name="HGTV Arabia" group-title="Lifestyle" tvg-language="eng" tvg-quality="1080p",HGTV Arabia
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_hg_hd/index.m3u8
 
@@ -217,6 +214,9 @@ https://linear-43.frequency.stream/dist/galxy/43/hls/master/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RevryQueer.us" tvg-name="Revry Queer" group-title="Lifestyle" tvg-language="eng" tvg-quality="720p",Revry Queer
 https://linear-43.frequency.stream/mt/galxy/43/hls/master/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RFDTV.us" tvg-name="RFD-TV" group-title="Lifestyle" tvg-language="eng" tvg-quality="480i",RFD-TV
+https://rfdtv-jw.cdn.vustreams.com/live/7cba1a3b-318a-4097-8492-374478370b91/live.isml/7cba1a3b-318a-4097-8492-374478370b91.m3u8
 
 #EXTINF:-1 tvg-id="Skonneombygninger.se" tvg-name="Skonne ombygninger" group-title="Cooking;Lifestyle" tvg-language="dan;eng" tvg-quality="720p",Skonne ombygninger
 https://jmp2.uk/plu-61c19d329b8260000744331b.m3u8

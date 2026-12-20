@@ -77,6 +77,9 @@ https://jmp2.uk/plu-68757c45759366af05b3b199.m3u8
 #EXTINF:-1 tvg-id="AmericanCrimeChannel.pl" tvg-name="American Crime Channel" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",American Crime Channel
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883104
 
+#EXTINF:-1 tvg-id="AnimationVideoPhotoWebTV.fr" tvg-name="AnimationVideoPhoto WebTV" group-title="Culture;Entertainment;Movies;Music" tvg-language="eng;fra" tvg-quality="720p",AnimationVideoPhoto WebTV
+https://direct.animationvideophoto.fr/avptv/auto/index.m3u8
+
 #EXTINF:-1 tvg-id="APTV.gh" tvg-name="AP TV" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",AP TV
 https://59nyqg8elwap-hls-live.5centscdn.com/APTV/85c20905211659d143febd7c32592ee0.sdp/playlist.m3u8
 
@@ -109,6 +112,9 @@ https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/axwhite/usergenx23rn
 
 #EXTINF:-1 tvg-id="BarkTV.us" tvg-name="Bark TV" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Bark TV
 https://bbb-barkt-streamstak.otteravision.com/bbb/barkt/barkt.m3u8
+
+#EXTINF:-1 tvg-id="BBCAmerica.us" tvg-name="BBC America" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",BBC America
+http://23.237.104.106:8080/USA_BBC_AMERICA/index.m3u8
 
 #EXTINF:-1 tvg-id="BBCFirst.uk" tvg-name="BBC First" group-title="Entertainment" tvg-language="eng" tvg-quality="576i",BBC First
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
@@ -179,6 +185,9 @@ https://jmp2.uk/plu-66166989635c7500084105a2.m3u8
 
 #EXTINF:-1 tvg-id="BotflixTV.us" tvg-name="Botflix TV" group-title="Animation;Entertainment" tvg-language="eng" tvg-quality="1080p",Botflix TV
 https://hls.botflix.tv/tv/index.m3u8
+
+#EXTINF:-1 tvg-id="Bounce.us" tvg-name="Bounce" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",Bounce
+http://23.237.104.106:8080/USA_BOUNCE/index.m3u8
 
 #EXTINF:-1 tvg-id="BounceXL.us" tvg-name="Bounce XL" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Bounce XL
 https://9286b882.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQm91bmNlWExfSExT/playlist.m3u8
@@ -354,9 +363,6 @@ https://jmp2.uk/plu-61c19dcefbb4b50007d242e1.m3u8
 #EXTINF:-1 tvg-id="FORTTV.ug" tvg-name="FORT TV" group-title="Entertainment" tvg-language="eng" tvg-quality="480p",FORT TV
 https://fort.co-works.org/memfs/87017643-274a-4bc0-a786-7767a0d159c2.m3u8
 
-#EXTINF:-1 tvg-id="Fox.pl" tvg-name="Fox" group-title="Entertainment" tvg-language="eng" tvg-quality="576i",Fox
-http://92.114.85.87:8015/play/a00a/index.m3u8
-
 #EXTINF:-1 tvg-id="FreebieTV.us" tvg-name="Freebie TV" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",Freebie TV
 https://d1h1d6qoy9vnra.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/Freebie-Plex/187.m3u8
 
@@ -365,9 +371,6 @@ https://jmp2.uk/plu-61c19099bf8c520007a93cff.m3u8
 
 #EXTINF:-1 tvg-id="Fuse.us" tvg-name="Fuse" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Fuse
 http://23.237.104.106:8080/USA_FUSE/index.m3u8
-
-#EXTINF:-1 tvg-id="FX.us" tvg-name="FX" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",FX
-https://tvsen7.aynascope.net/fx/index.m3u8
 
 #EXTINF:-1 tvg-id="FXX.us" tvg-name="FXX" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",FXX
 https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIyOTgiLCJjaGFpbiI6InIyIiwiZWdyZXNzSWQiOiIxOTVfNjNfMTlfMjUwXzEzMzkiLCJ0cyI6MTc5NjkzMzAxOTc3NH0
@@ -560,9 +563,6 @@ https://amg00779-latv-amg00779c1-cineverse-us-1746.playouts.now.amagi.tv/playlis
 #EXTINF:-1 tvg-id="LATV.us" tvg-name="LATV" group-title="Entertainment" tvg-language="eng;spa" tvg-quality="720p",LATV
 https://amg00779-latv-amg00779c1-klowdtv-us-2135.playouts.now.amagi.tv/playlist/amg00779-latvnetworkllc-latv-klowdtvus/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Lifetime.us" tvg-name="Lifetime" group-title="Entertainment" tvg-language="eng" tvg-quality="480i",Lifetime
-https://tvsen7.aynascope.net/lifetime/index.m3u8
-
 #EXTINF:-1 tvg-id="LiveMusic.us" tvg-name="Live Music" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",Live Music
 https://jmp2.uk/plu-5873fc21cad696fb37aa9054.m3u8
 
@@ -657,10 +657,6 @@ https://jmp2.uk/plu-61c0909b872c650008ed42e4.m3u8
 
 #EXTINF:-1 tvg-id="MTVExOnTheBeach.se" tvg-name="MTV Ex On The Beach" group-title="Entertainment" tvg-language="eng;nor" tvg-quality="720p",MTV Ex On The Beach
 https://jmp2.uk/plu-61c1d66518447e000717e4c2.m3u8
-
-#EXTINF:-1 tvg-id="MTVGlobal.uk" tvg-name="MTV Global" group-title="Entertainment" tvg-language="eng" tvg-quality="576i",MTV Global
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
-http://85.14.32.26:8800/udp/239.100.10.67:5000
 
 #EXTINF:-1 tvg-id="MTVJerseyShore.us" tvg-name="MTV Jersey Shore" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",MTV Jersey Shore
 https://jmp2.uk/plu-68b9b0dbf9cf3d7cb9f56d88.m3u8
@@ -943,6 +939,18 @@ https://jmp2.uk/plu-5f7791b8372da90007fd45e6.m3u8
 
 #EXTINF:-1 tvg-id="ThePriceIsRightTheBarkerEra.us" tvg-name="The Price Is Right: The Barker Era" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",The Price Is Right: The Barker Era
 https://jmp2.uk/plu-64c220e15dc1660008a79c96.m3u8
+
+#EXTINF:-1 tvg-id="TheGrioTV.us" tvg-name="TheGrio TV" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",TheGrio TV
+https://a-cdn.klowdtv.com/live2/thegrio_720p/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TheGrioTV.us" tvg-name="TheGrio TV" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",TheGrio TV
+https://blacknewschannel-vizio.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TheGrioTV.us" tvg-name="TheGrio TV" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",TheGrio TV
+https://blacknewschannel-xumo-us.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TheGrioTV.us" tvg-name="TheGrio TV" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",TheGrio TV
+https://redbox-blacknewschannel-xumo.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Tiljulefrokosthosr8Dio.se" tvg-name="Til julefrokost hos r8Dio" group-title="Entertainment" tvg-language="dan;eng" tvg-quality="720p",Til julefrokost hos r8Dio
 https://jmp2.uk/plu-69256bd7db5cc2f81d8a1a08.m3u8

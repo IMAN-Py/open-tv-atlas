@@ -2,11 +2,11 @@
 
 [← Farsi playlists and categories](playlists/fas/README.md) · [Other languages](DIRECTORY.md)
 
-**213 languages · 29 categories**
+**215 languages · 29 categories**
 
-**English: 2513 channels · 4458 stream entries · 3433 HD · 1025 SD / unknown**
+**English: 2490 channels · 4413 stream entries · 3417 HD · 996 SD / unknown**
 
-**Farsi: 163 channels · 193 stream entries · 114 HD · 79 SD / unknown**
+**Farsi: 163 channels · 196 stream entries · 116 HD · 80 SD / unknown**
 
 Counts describe playlist entries, not verified live streams.
 
@@ -79,7 +79,7 @@ Generated from the published Farsi playlist. Alternative stream URLs can belong 
 | IRIB 3 | IRIB3.ir | 1082p | 2 |
 | IRIB 4 | IRIB4.ir | 576p | 2 |
 | IRIB Mostanad | IRIBMostanad.ir | 1080p | 1 |
-| IRIB Omid | IRIBOmid.ir | 1080p | 1 |
+| IRIB Omid | IRIBOmid.ir | 1080p, 1082p | 2 |
 | IRIB UHD | IRIBUHD.ir | 2160p | 1 |
 | IRINN | IRINN.ir | 1080p, 576p | 2 |
 | IRINN 2 | IRINN2.ir | 1080p | 1 |
@@ -105,7 +105,7 @@ Generated from the published Farsi playlist. Alternative stream URLs can belong 
 | Mohabat TV | MohabatTV.ir | 540p | 2 |
 | Mohabat TV | MohabatTV.us | 540p | 1 |
 | MTC | MTC.us | 720p | 1 |
-| Namayesh TV | NamayeshTV.ir | 1080p | 1 |
+| Namayesh TV | NamayeshTV.ir | 1080p, 576p | 2 |
 | Nasim | Nasim.ir | 1080p, 576p | 2 |
 | National Iranian Congress TV | NationalIranianCongressTV.us | 720p | 1 |
 | Navahang TV | NavahangTV.fi | 576i, 720p | 2 |
@@ -161,7 +161,7 @@ Generated from the published Farsi playlist. Alternative stream URLs can belong 
 | SNN TV | SNNTV.ir | 576i | 1 |
 | T2 TV | T2TV.ir | 576i | 1 |
 | Tabarestan TV | TabarestanTV.ir | 576p | 1 |
-| Tamasha | Tamasha.ir | 1080p | 1 |
+| Tamasha | Tamasha.ir | 1080p, 1082p | 2 |
 | Tapesh 2 | Tapesh2.us | 480i | 1 |
 | TBN Nejat TV | TBNNejatTV.ir | 576i | 1 |
 | Tehran TV | TehranTV.ir | 1080p | 1 |

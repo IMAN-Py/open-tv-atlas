@@ -368,6 +368,9 @@ https://streams2.sofast.tv/vglive-sk-231198/index.m3u8
 #EXTINF:-1 tvg-id="NickJr.it" tvg-name="Nick Jr." group-title="Kids" tvg-language="eng;ita" tvg-quality="720p",Nick Jr.
 http://102.129.186.182:81/nick/index.m3u8
 
+#EXTINF:-1 tvg-id="Nickelodeon.it" tvg-name="Nickelodeon" group-title="Kids" tvg-language="ita" tvg-quality="720p",Nickelodeon
+http://edge01.cdn.omxx.net/live/it/it/unit/nickelodeon/index.m3u8
+
 #EXTINF:-1 tvg-id="Nove.it" tvg-name="Nove" group-title="General" tvg-language="eng;ita" tvg-quality="1080p",Nove
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/NOVE/CMAF/index.m3u8
 
@@ -641,6 +644,9 @@ https://stream.rdstv.radio/out/v1/ec85f72b87f04555aa41d616d5be41dc/index.m3u8
 http://102.129.186.182:81/realtime/index.m3u8
 
 #EXTINF:-1 tvg-id="RealTime.it" tvg-name="Real Time" group-title="Uncategorized" tvg-language="ita" tvg-quality="1080p",Real Time
+http://edge01.cdn.omxx.net/live/it/it/unit/real-time/index.m3u8
+
+#EXTINF:-1 tvg-id="RealTime.it" tvg-name="Real Time" group-title="Uncategorized" tvg-language="ita" tvg-quality="1080p",Real Time
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8
 
 #EXTINF:-1 tvg-id="ReiTV.it" tvg-name="Rei TV" group-title="General" tvg-language="ita" tvg-quality="1080p",Rei TV
@@ -749,6 +755,9 @@ http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-10/index.m3u8
 #EXTINF:-1 tvg-id="SkyPrimafila16.it" tvg-name="Sky Primafila 16" group-title="Movies" tvg-language="ita" tvg-quality="1080p",Sky Primafila 16
 http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-16/index.m3u8
 
+#EXTINF:-1 tvg-id="SkyPrimafila18.it" tvg-name="Sky Primafila 18" group-title="Movies" tvg-language="ita" tvg-quality="1080p",Sky Primafila 18
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-18/index.m3u8
+
 #EXTINF:-1 tvg-id="SkyPrimafila2.it" tvg-name="Sky Primafila 2" group-title="Movies" tvg-language="ita" tvg-quality="1080p",Sky Primafila 2
 http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-2/index.m3u8
 
@@ -766,6 +775,15 @@ http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-max/index.m3u8
 
 #EXTINF:-1 tvg-id="SkySportMotoGP.it" tvg-name="Sky Sport Moto GP" group-title="Sports" tvg-language="ita" tvg-quality="1080p",Sky Sport Moto GP
 http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-moto-gp/index.m3u8
+
+#EXTINF:-1 tvg-id="SkySportTennis.it" tvg-name="Sky Sport Tennis" group-title="Sports" tvg-language="ita" tvg-quality="1080p",Sky Sport Tennis
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8
+
+#EXTINF:-1 tvg-id="SkySportTennis.it" tvg-name="Sky Sport Tennis" group-title="Sports" tvg-language="ita" tvg-quality="1080p",Sky Sport Tennis
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-tennis/index.m3u8
+
+#EXTINF:-1 tvg-id="SkySportUno.it" tvg-name="Sky Sport Uno" group-title="Sports" tvg-language="ita" tvg-quality="1080p",Sky Sport Uno
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-uno/index.m3u8
 
 #EXTINF:-1 tvg-id="SophiaTV.it" tvg-name="Sophia TV" group-title="Uncategorized" tvg-language="ita" tvg-quality="720p",Sophia TV
 https://bild-und-ton.stream/sophiatv-it/smil:sophia-tv-it.smil/playlist.m3u8
@@ -989,4 +1007,7 @@ https://a-cdn.klowdtv.com/live3/bigstories_720p/playlist.m3u8
 
 #EXTINF:-1 tvg-id="wedotvBigStories.ch" tvg-name="wedotv Big Stories" group-title="Documentary" tvg-language="deu;eng;ita" tvg-quality="1080p",wedotv Big Stories
 https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/playlist/amg00735-videosolutionsa-wedobigdocs-ono/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ZonaDAZN.it" tvg-name="Zona DAZN" group-title="Sports" tvg-language="ita" tvg-quality="1080p",Zona DAZN
+http://edge02.cdn.omxx.net/live/it/it/dazn/dazn-1/index.m3u8
 

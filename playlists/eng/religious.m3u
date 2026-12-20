@@ -108,6 +108,15 @@ https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8
 #EXTINF:-1 tvg-id="BXInspire.us" tvg-name="BX Inspire" group-title="General;Religious" tvg-language="eng" tvg-quality="720p",BX Inspire
 https://reflect-stream-bronxnet.cablecast.tv/live-18/live/stream-7/live.m3u8
 
+#EXTINF:-1 tvg-id="BYUTV.us" tvg-name="BYU TV" group-title="Family;Religious" tvg-language="eng" tvg-quality="1080p",BYU TV
+https://amg02604-byutv-amg02604c2-firetv-us-4981.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BYUTV.us" tvg-name="BYU TV" group-title="Family;Religious" tvg-language="eng" tvg-quality="1080p",BYU TV
+https://amg02604-byutv-amg02604c2-vizio-us-3726.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BYUTV.us" tvg-name="BYU TV" group-title="Family;Religious" tvg-language="eng" tvg-quality="1080p",BYU TV
+https://d13j8jpstr8iqz.cloudfront.net/BYUtv.m3u8
+
 #EXTINF:-1 tvg-id="CapuchinTV.ke" tvg-name="Capuchin TV" group-title="Religious" tvg-language="eng" tvg-quality="576i",Capuchin TV
 https://goliveafrica.media:9998/live/64227f58b8413/index.m3u8
 
@@ -548,9 +557,6 @@ https://cdnstack.internetmultimediaonline.org/lwsat/lwsat.stream/chunklist.m3u8
 https://cdnstack.internetmultimediaonline.org/lwsat/lwsat.stream/index.m3u8
 
 #EXTINF:-1 tvg-id="MadaniChannelEnglish.pk" tvg-name="Madani Channel English" group-title="Religious" tvg-language="eng" tvg-quality="720p",Madani Channel English
-http://tvsen7.aynascope.net/MadaniTV/index.m3u8
-
-#EXTINF:-1 tvg-id="MadaniChannelEnglish.pk" tvg-name="Madani Channel English" group-title="Religious" tvg-language="eng" tvg-quality="720p",Madani Channel English
 https://streaming.madanichannel.tv/static/streaming-playlists/hls/c6a600b0-82cb-454a-8953-2bb2bb372edc/master.m3u8
 
 #EXTINF:-1 tvg-id="MahaasinTV.tz" tvg-name="Mahaasin TV" group-title="Religious" tvg-language="eng;swa" tvg-quality="576i",Mahaasin TV
@@ -787,6 +793,12 @@ https://livecdn.use1-0004.jwplive.com/live/sites/Yal8cmyO/media/fCGf6ROk/live.is
 #EXTINF:-1 tvg-id="TBNInspire.us" tvg-name="TBN Inspire" group-title="Religious" tvg-language="eng" tvg-quality="1080p",TBN Inspire
 https://livecdn.use1-0004.jwplive.com/live/sites/Yal8cmyO/media/yfFI83Xz/live.isml/.m3u8
 
+#EXTINF:-1 tvg-id="TCT.us" tvg-name="TCT" group-title="Religious" tvg-language="eng" tvg-quality="1080p",TCT
+https://cdn.jwplayer.com/live/broadcast/frRD2nUK.m3u8
+
+#EXTINF:-1 tvg-id="TCT.us" tvg-name="TCT" group-title="Religious" tvg-language="eng" tvg-quality="1080p",TCT
+https://d16yptpbiuldtt.cloudfront.net/0b4ebb8be00f40ee83c024f661a85dcd/index.m3u8
+
 #EXTINF:-1 tvg-id="Telepace2.it" tvg-name="Telepace 2" group-title="Culture;Religious" tvg-language="eng;fra;ita" tvg-quality="1080p",Telepace 2
 https://zkpywrbgdbeg-hls-live.mariatvcdn.it/teleradiopace2/254c9b5c52a73a94ef0f6169cbd05dc2.sdp/playlist.m3u8
 
@@ -848,6 +860,9 @@ https://mn-nl.mncdn.com/wholewordtv/wholewordtv/index.m3u8
 
 #EXTINF:-1 tvg-id="WLMB.us" tvg-name="WLMB" group-title="Religious" tvg-language="eng" tvg-quality="1080p",WLMB
 https://rpn.bozztv.com/wlmb/wlmb/wlmb/index.m3u8
+
+#EXTINF:-1 tvg-id="WorldHarvestTV.us" tvg-name="World Harvest TV" group-title="Religious" tvg-language="eng" tvg-quality="360p",World Harvest TV
+https://597865f6e4114.streamlock.net/live/leseaorigin.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="YadahTV.zw" tvg-name="Yadah TV" group-title="Religious" tvg-language="eng" tvg-quality="576p",Yadah TV
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_018/Stream/playlist.m3u8

@@ -4,7 +4,7 @@
 
 Browse live documentary channels from the iptv-org collection. Use the worldwide M3U playlist or choose a language below. English appears first, followed by Farsi, then the other available languages.
 
-**210 channels · 377 stream entries**
+**209 channels · 375 stream entries**
 
 ## All languages
 
@@ -18,7 +18,7 @@ https://iman-py.github.io/open-tv-atlas/categories/documentary.m3u
 
 | Language | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| [English](../playlists/eng/README.md) | 88 | 183 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/documentary.m3u` |
+| [English](../playlists/eng/README.md) | 86 | 180 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/documentary.m3u` |
 | [فارسی · Farsi / Persian](../playlists/fas/README.md) | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/documentary.m3u` |
 | [Arabic](../playlists/ara/README.md) | 8 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/documentary.m3u` |
 | [Bengali](../playlists/ben/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/documentary.m3u` |
@@ -31,21 +31,21 @@ https://iman-py.github.io/open-tv-atlas/categories/documentary.m3u
 | [Danish](../playlists/dan/README.md) | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/documentary.m3u` |
 | [Dutch](../playlists/nld/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/documentary.m3u` |
 | [Finnish](../playlists/fin/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/fin/documentary.m3u` |
-| [French](../playlists/fra/README.md) | 12 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/documentary.m3u` |
+| [French](../playlists/fra/README.md) | 13 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/documentary.m3u` |
 | [German](../playlists/deu/README.md) | 12 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/documentary.m3u` |
 | [Hindi](../playlists/hin/README.md) | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/documentary.m3u` |
 | [Hungarian](../playlists/hun/README.md) | 10 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/documentary.m3u` |
 | [Italian](../playlists/ita/README.md) | 8 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/documentary.m3u` |
 | [Malayalam](../playlists/mal/README.md) | 1 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/documentary.m3u` |
 | [Norwegian](../playlists/nor/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/documentary.m3u` |
-| [Polish](../playlists/pol/README.md) | 5 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/documentary.m3u` |
+| [Polish](../playlists/pol/README.md) | 2 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/documentary.m3u` |
 | [Portuguese](../playlists/por/README.md) | 15 | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/por/documentary.m3u` |
 | [Romanian](../playlists/ron/README.md) | 5 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/documentary.m3u` |
 | [Russian](../playlists/rus/README.md) | 17 | 33 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/documentary.m3u` |
 | [Slovak](../playlists/slk/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/slk/documentary.m3u` |
 | [Slovenian](../playlists/slv/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/slv/documentary.m3u` |
-| [Spanish](../playlists/spa/README.md) | 22 | 50 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/documentary.m3u` |
-| [Swedish](../playlists/swe/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/documentary.m3u` |
+| [Spanish](../playlists/spa/README.md) | 23 | 52 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/documentary.m3u` |
+| [Swedish](../playlists/swe/README.md) | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/documentary.m3u` |
 | [Tamil](../playlists/tam/README.md) | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/documentary.m3u` |
 | [Telugu](../playlists/tel/README.md) | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/documentary.m3u` |
 | [Turkish](../playlists/tur/README.md) | 3 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/documentary.m3u` |

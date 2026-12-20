@@ -4,7 +4,7 @@
 
 Find free Norwegian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**81 channels · 92 stream entries**
+**85 channels · 98 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/nor/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 92 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/all.m3u` |
-| HD | 92 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/hd.m3u` |
-| SD / unknown | 0 | No matching streams |
+| All channels | 98 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/all.m3u` |
+| HD | 96 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/hd.m3u` |
+| SD / unknown | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -30,14 +30,14 @@ Each list combines this language with a source category. Counts are stream entri
 | Kids | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/kids.m3u` |
 | Documentary | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/documentary.m3u` |
 | Series | 22 | 22 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/series.m3u` |
-| Entertainment | 16 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/entertainment.m3u` |
+| Entertainment | 17 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/entertainment.m3u` |
 | Animation | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/animation.m3u` |
 | Auto | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/auto.m3u` |
 | Classic | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/classic.m3u` |
 | Comedy | 14 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/comedy.m3u` |
 | Cooking | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/cooking.m3u` |
-| General | 7 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/general.m3u` |
-| Lifestyle | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/lifestyle.m3u` |
+| General | 7 | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/general.m3u` |
+| Lifestyle | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/lifestyle.m3u` |
 
 ## Included channels
 
@@ -64,8 +64,10 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Charterfeber | Charterfeber.se | 720p | 1 |
 | Dallas Cowboys Cheerleaders | DallasCowboysCheerleaders.se | 720p | 1 |
 | Dating Naked UK | DatingNakedUK.se | 720p | 1 |
+| Discovery Channel | DiscoveryChannel.no | 1080p | 1 |
 | Eventyrlig Oppussing | EventyrligOppussing.se | 720p | 1 |
 | Everybody Hates Chris | EverybodyHatesChris.se | 720p | 1 |
+| FEM | FEM.no | 1080p | 1 |
 | Frikanalen | Frikanalen.no | 720p | 1 |
 | Geordie Shore | GeordieShore.se | 720p | 1 |
 | House of Lies | HouseofLies.se | 720p | 1 |
@@ -83,8 +85,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Nordisk krim fra Viaplay | NordiskkrimfraViaplay.se | 720p | 1 |
 | NRK Super | NRKSuper.no | 1080i | 1 |
 | NRK Tegnsprak | NRKTegnsprak.no | 1080i | 1 |
-| NRK1 | NRK1.no | 1080i, 720p | 11 |
-| NRK2 | NRK2.no | 1080i | 1 |
+| NRK1 | NRK1.no | 1080i, 576i, 720p | 12 |
+| NRK2 | NRK2.no | 1080i, 576i | 2 |
 | NRK3 | NRK3.no | 1080i | 1 |
 | Paradise Hotel | ParadiseHotel.se | 720p | 1 |
 | Pluto TV Bud &amp; Terence | PlutoTVBudTerence.se | 720p | 1 |
@@ -108,6 +110,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Ridiculousness: Nye episoder | RidiculousnessNyeepisoder.se | 720p | 1 |
 | Sabrina the Teenage Witch | SabrinatheTeenageWitch.se | 720p | 1 |
 | Scorpion | Scorpion.se | 720p | 1 |
+| SF-kanalen | SFkanalen.se | 1080p | 1 |
 | Skjonnhetsfellen Danmark | SkjonnhetsfellenDanmark.se | 720p | 1 |
 | South Park Armageddon | SouthParkArmageddon.se | 720p | 1 |
 | South Park Rockin&#x27; Out | SouthParkRockinOut.se | 720p | 1 |
@@ -123,6 +126,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | The Twilight Zone | TheTwilightZone.se | 720p | 1 |
 | TV Ostfold | TVOstfold.no | 1080p | 1 |
 | TVModum | TVModum.no | 720p | 1 |
+| TVNorge | TVNorge.no | 1080p | 1 |
 | Unga Mammor | UngaMammor.se | 720p | 1 |
 | Viafree Movies | ViafreeMovies.se | 720p | 1 |
 | Wildfire | Wildfire.se | 720p | 1 |

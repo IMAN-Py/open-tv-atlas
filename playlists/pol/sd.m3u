@@ -1,7 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="4FunDance.pl" tvg-name="4 Fun Dance" group-title="Music" tvg-language="pol" tvg-quality="576i",4 Fun Dance
-http://92.114.85.87:8018/play/a00k/index.m3u8
-
 #EXTINF:-1 tvg-id="4FunKids.pl" tvg-name="4 Fun Kids" group-title="Kids" tvg-language="pol" tvg-quality="576i",4 Fun Kids
 https://stream.4fun.tv:8889/hd/kids_hd_high.m3u8
 
@@ -10,13 +7,6 @@ https://stream.4fun.tv:8889/hls/4fk.m3u8
 
 #EXTINF:-1 tvg-id="4FunTV.pl" tvg-name="4 Fun TV" group-title="Music" tvg-language="pol" tvg-quality="288p",4 Fun TV
 https://stream.4fun.tv:8888/hls/4f.m3u8
-
-#EXTINF:-1 tvg-id="AntenaHD.pl" tvg-name="Antena HD" group-title="Entertainment" tvg-language="pol" tvg-quality="576i",Antena HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://92.114.85.87:8010/play/a00g/index.m3u8
-
-#EXTINF:-1 tvg-id="AXNBlack.pl" tvg-name="AXN Black" group-title="Series" tvg-language="pol" tvg-quality="576i",AXN Black
-http://92.114.85.87:8014/play/a00h/index.m3u8
 
 #EXTINF:-1 tvg-id="AXNBlack.us" tvg-name="AXN Black" group-title="Movies" tvg-language="pol" tvg-quality="576p",AXN Black
 http://185.227.34.179:8080/axn-black/index.m3u8
@@ -34,32 +24,11 @@ https://polska.hach.workers.dev/14847.m3u8
 #EXTINF:-1 tvg-id="AXNSpin.hu" tvg-name="AXN Spin" group-title="Entertainment" tvg-language="hrv;pol;ron;srp" tvg-quality="576i",AXN Spin
 https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8
 
-#EXTINF:-1 tvg-id="AXNWhite.pl" tvg-name="AXN White" group-title="Movies;Series" tvg-language="pol" tvg-quality="576i",AXN White
-http://92.114.85.87:8014/play/a004/index.m3u8
-
 #EXTINF:-1 tvg-id="AXNWhite.us" tvg-name="AXN White" group-title="Entertainment" tvg-language="pol" tvg-quality="576p",AXN White
 http://185.227.34.179:8080/axn-white/index.m3u8
 
-#EXTINF:-1 tvg-id="CANALPlus360.pl" tvg-name="CANAL+ 360" group-title="Family" tvg-language="pol" tvg-quality="576i",CANAL+ 360
-http://92.114.85.87:8019/play/a003/index.m3u8
-
-#EXTINF:-1 tvg-id="CanalPlusDomo.pl" tvg-name="Canal+ Domo" group-title="Uncategorized" tvg-language="pol" tvg-quality="576i",Canal+ Domo
-http://92.114.85.87:8019/play/a008/index.m3u8
-
-#EXTINF:-1 tvg-id="CanalPlusKuchnia.pl" tvg-name="Canal+ Kuchnia" group-title="Cooking" tvg-language="pol" tvg-quality="576i",Canal+ Kuchnia
-http://92.114.85.87:8019/play/a009/index.m3u8
-
-#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk" tvg-name="Cartoon Network CEE" group-title="Animation;Kids" tvg-language="pol" tvg-quality="576i",Cartoon Network CEE
-http://92.114.85.87:8007/play/a009
-
-#EXTINF:-1 tvg-id="CBeebies.pl" tvg-name="CBeebies" group-title="Kids" tvg-language="eng;pol" tvg-quality="576p",CBeebies
-http://92.114.85.87:8017/play/a004/index.m3u8
-
 #EXTINF:-1 tvg-id="CBeebies.pl" tvg-name="CBeebies" group-title="Kids" tvg-language="eng;pol" tvg-quality="360p",CBeebies
 https://gist.githubusercontent.com/xykt-fix/e01ce187bbad74d0a0c5a86e0fc1b885/raw/eb00491161b819c2321733e929a27aeb2972b416/cbeeb-stream.m3u8
-
-#EXTINF:-1 tvg-id="CrimePlusInvestigationPolsat.pl" tvg-name="Crime + Investigation Polsat" group-title="Entertainment" tvg-language="pol" tvg-quality="576i",Crime + Investigation Polsat
-http://92.114.85.87:8015/play/a00d/index.m3u8
 
 #EXTINF:-1 tvg-id="CTVDlaCiebieTV.ee" tvg-name="CTV Dla Ciebie TV" group-title="Series" tvg-language="pol;ukr" tvg-quality="576i",CTV Dla Ciebie TV
 http://90.183.52.46:4000/play/a065/index.m3u8
@@ -77,21 +46,6 @@ http://185.227.34.179:8080/disney-xd/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://205.237.104.26:8080/stream/356/index.m3u8
 
-#EXTINF:-1 tvg-id="FightBox.nl" tvg-name="FightBox" group-title="Sports" tvg-language="pol" tvg-quality="576i",FightBox
-http://92.114.85.87:8003/play/a00b/index.m3u8
-
-#EXTINF:-1 tvg-id="FILMBOXPlusFestival.pl" tvg-name="FILMBOX+ Festival" group-title="Movies" tvg-language="pol" tvg-quality="576i",FILMBOX+ Festival
-http://92.114.85.87:8018/play/a009/index.m3u8
-
-#EXTINF:-1 tvg-id="FILMBOXPlusHits.pl" tvg-name="FILMBOX+ Hits" group-title="Movies" tvg-language="pol" tvg-quality="576i",FILMBOX+ Hits
-http://92.114.85.87:8008/play/a00a/index.m3u8
-
-#EXTINF:-1 tvg-id="FokusTV.pl" tvg-name="Fokus TV" group-title="General" tvg-language="pol" tvg-quality="576i",Fokus TV
-http://92.114.85.87:8018/play/a00i/index.m3u8
-
-#EXTINF:-1 tvg-id="HomeTV.pl" tvg-name="Home TV" group-title="Uncategorized" tvg-language="pol" tvg-quality="576i",Home TV
-http://92.114.85.87:8010/play/a00h/index.m3u8
-
 #EXTINF:-1 tvg-id="ITVNEurope.pl" tvg-name="ITVN Europe" group-title="General" tvg-language="pol" tvg-quality="576i",ITVN Europe
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1724362
 
@@ -103,21 +57,6 @@ http://46.149.222.219:18002/mtvpolskahd
 
 #EXTINF:-1 tvg-id="MusicTVPL.pl" tvg-name="Music TV PL" group-title="Uncategorized" tvg-language="pol" tvg-quality="576p",Music TV PL
 http://edge01.cdn.omxx.net/live/pl/pl/unit/nuta_tv/index.m3u8
-
-#EXTINF:-1 tvg-id="NatGeoPeople.pl" tvg-name="Nat Geo People" group-title="Culture" tvg-language="pol" tvg-quality="576i",Nat Geo People
-http://92.114.85.87:8016/play/a003/index.m3u8
-
-#EXTINF:-1 tvg-id="NationalGeographicWild.pl" tvg-name="National Geographic Wild" group-title="Documentary" tvg-language="pol" tvg-quality="576i",National Geographic Wild
-http://92.114.85.87:8010/play/a005/index.m3u8
-
-#EXTINF:-1 tvg-id="NewsmaxPolska.pl" tvg-name="Newsmax Polska" group-title="News" tvg-language="pol" tvg-quality="576i",Newsmax Polska
-http://92.114.85.87:8014/play/a006/index.m3u8
-
-#EXTINF:-1 tvg-id="NickJr.pl" tvg-name="Nick Jr." group-title="Kids" tvg-language="pol" tvg-quality="576i",Nick Jr.
-http://92.114.85.87:8013/play/a004/index.m3u8
-
-#EXTINF:-1 tvg-id="Polonia1.pl" tvg-name="Polonia 1" group-title="Uncategorized" tvg-language="pol" tvg-quality="576i",Polonia 1
-http://92.114.85.87:8012/play/a006/index.m3u8
 
 #EXTINF:-1 tvg-id="Polonia1.pl" tvg-name="Polonia 1" group-title="Uncategorized" tvg-language="pol" tvg-quality="576p",Polonia 1
 http://edge01.cdn.omxx.net/live/pl/pl/unit/polonia_1/index.m3u8
@@ -131,73 +70,23 @@ https://raw.githubusercontent.com/yaskar661-lgtm/poland-iptv/refs/heads/main/tes
 #EXTINF:-1 tvg-id="PolsatJimJam.pl" tvg-name="Polsat JimJam" group-title="Kids" tvg-language="eng;pol" tvg-quality="576p",Polsat JimJam
 http://185.227.34.179:8080/jimjam/index.m3u8
 
-#EXTINF:-1 tvg-id="PolsatJimJam.pl" tvg-name="Polsat JimJam" group-title="Kids" tvg-language="eng;pol" tvg-quality="576i",Polsat JimJam
-http://92.114.85.87:8014/play/a00d/index.m3u8
-
-#EXTINF:-1 tvg-id="PolsatSportFight.pl" tvg-name="Polsat Sport Fight" group-title="Sports" tvg-language="pol" tvg-quality="576i",Polsat Sport Fight
-http://92.114.85.87:8016/play/a00b/index.m3u8
-
 #EXTINF:-1 tvg-id="PolsatSportPremium1.pl" tvg-name="Polsat Sport Premium 1" group-title="Sports" tvg-language="pol" tvg-quality="576i",Polsat Sport Premium 1
 http://46.149.222.219:18002/polsatsportpremium1
 
 #EXTINF:-1 tvg-id="PolsatSportPremium2.pl" tvg-name="Polsat Sport Premium 2" group-title="Sports" tvg-language="pol" tvg-quality="576i",Polsat Sport Premium 2
 http://46.149.222.219:18002/polsatsportpremium2
 
-#EXTINF:-1 tvg-id="PolsatViasatExplore.pl" tvg-name="Polsat Viasat Explore" group-title="Documentary" tvg-language="pol" tvg-quality="576i",Polsat Viasat Explore
-http://92.114.85.87:8014/play/a00g/index.m3u8
-
-#EXTINF:-1 tvg-id="PolsatViasatHistory.pl" tvg-name="Polsat Viasat History" group-title="Documentary" tvg-language="pol" tvg-quality="576i",Polsat Viasat History
-http://92.114.85.87:8015/play/a005/index.m3u8
-
-#EXTINF:-1 tvg-id="PolsatViasatNature.pl" tvg-name="Polsat Viasat Nature" group-title="Documentary" tvg-language="pol" tvg-quality="576i",Polsat Viasat Nature
-http://92.114.85.87:8016/play/a004/index.m3u8
-
 #EXTINF:-1 tvg-id="PolsatX.pl" tvg-name="Polsat X" group-title="Uncategorized" tvg-language="pol" tvg-quality="576i",Polsat X
 https://bingbang.kotmiuaczek.workers.dev/?id=1594464
 
-#EXTINF:-1 tvg-id="PowerTV.pl" tvg-name="Power TV" group-title="Uncategorized" tvg-language="pol" tvg-quality="576i",Power TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://92.114.85.87:8010/play/a00k/index.m3u8
-
-#EXTINF:-1 tvg-id="RomanceTV.pl" tvg-name="Romance TV" group-title="Uncategorized" tvg-language="pol" tvg-quality="576i",Romance TV
-http://92.114.85.87:8009/play/a00a/index.m3u8
-
 #EXTINF:-1 tvg-id="SferaTV.pl" tvg-name="Sfera TV" group-title="Uncategorized" tvg-language="pol" tvg-quality="480p",Sfera TV
 https://stream.sferatv.pl/sferatvlive/live.m3u8
-
-#EXTINF:-1 tvg-id="StopklatkaTV.pl" tvg-name="Stopklatka TV" group-title="Uncategorized" tvg-language="pol" tvg-quality="576i",Stopklatka TV
-http://92.114.85.87:8018/play/a004/index.m3u8
-
-#EXTINF:-1 tvg-id="SundanceTV.pl" tvg-name="Sundance TV" group-title="Movies" tvg-language="pol" tvg-quality="576i",Sundance TV
-http://92.114.85.87:8003/play/a004/index.m3u8
-
-#EXTINF:-1 tvg-id="SuperPolsat.pl" tvg-name="Super Polsat" group-title="General" tvg-language="pol" tvg-quality="576i",Super Polsat
-http://92.114.85.87:8004/play/a00c/index.m3u8
-
-#EXTINF:-1 tvg-id="SzlagierTV.pl" tvg-name="Szlagier TV" group-title="General" tvg-language="pol" tvg-quality="576i",Szlagier TV
-http://92.114.85.87:8010/play/a00l/index.m3u8
-
-#EXTINF:-1 tvg-id="Tele5.pl" tvg-name="Tele5" group-title="Uncategorized" tvg-language="pol" tvg-quality="576i",Tele5
-http://92.114.85.87:8012/play/a005/index.m3u8
 
 #EXTINF:-1 tvg-id="TelewizjaRegionalnaZary.pl" tvg-name="Telewizja Regionalna Zary" group-title="General" tvg-language="pol" tvg-quality="576i",Telewizja Regionalna Zary
 https://tvregfull.mailfull.pl/tvregfull/memfs/e64b3e05-649c-4939-9ff6-584e79285ccd_output_0.m3u8
 
 #EXTINF:-1 tvg-id="TVKujawy.pl" tvg-name="TV Kujawy" group-title="Uncategorized" tvg-language="pol" tvg-quality="576p",TV Kujawy
 http://stream.tvkujawy.pl:8080/live/broadcast.m3u8
-
-#EXTINF:-1 tvg-id="TVOkazje.pl" tvg-name="TV Okazje" group-title="Uncategorized" tvg-language="pol" tvg-quality="576i",TV Okazje
-http://92.114.85.87:8014/play/a008/index.m3u8
-
-#EXTINF:-1 tvg-id="TVRepublika.pl" tvg-name="TV Republika" group-title="Uncategorized" tvg-language="pol" tvg-quality="576i",TV Republika
-http://92.114.85.87:8018/play/a008/index.m3u8
-
-#EXTINF:-1 tvg-id="TVC.pl" tvg-name="TVC" group-title="Uncategorized" tvg-language="pol" tvg-quality="576i",TVC
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://92.114.85.87:8010/play/a00m/index.m3u8
-
-#EXTINF:-1 tvg-id="TVCSuper.pl" tvg-name="TVC Super" group-title="Uncategorized" tvg-language="pol" tvg-quality="576i",TVC Super
-http://92.114.85.87:8010/play/a00n/index.m3u8
 
 #EXTINF:-1 tvg-id="TVKStella.pl" tvg-name="TVK Stella" group-title="General;News" tvg-language="pol" tvg-quality="576p",TVK Stella
 https://stream.tvkstella.pl/stella/stella.m3u8
@@ -217,19 +106,9 @@ https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/tvp_polonia/live.livx/playl
 #EXTINF:-1 tvg-id="TVPRozrywka.pl" tvg-name="TVP Rozrywka" group-title="Uncategorized" tvg-language="pol" tvg-quality="576p",TVP Rozrywka
 http://185.227.34.179:8080/tvp-rozrywka/index.m3u8
 
-#EXTINF:-1 tvg-id="TVP1.pl" tvg-name="TVP1" group-title="Uncategorized" tvg-language="pol" tvg-quality="576i",TVP1
-http://92.114.85.87:8009/play/a009/index.m3u8
-
 #EXTINF:-1 tvg-id="TVP2.pl" tvg-name="TVP2" group-title="Uncategorized" tvg-language="pol" tvg-quality="576i",TVP2
 http://46.149.222.219:18002/tvp2hd
 
-#EXTINF:-1 tvg-id="TVS.pl" tvg-name="TVS" group-title="Uncategorized" tvg-language="pol" tvg-quality="576i",TVS
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-http://92.114.85.87:8010/play/a00e/index.m3u8
-
 #EXTINF:-1 tvg-id="TVTZgorzelec.pl" tvg-name="TVT Zgorzelec" group-title="Uncategorized" tvg-language="pol" tvg-quality="576p",TVT Zgorzelec
 http://gargoyle.tomkow.pl/hls/tvt.m3u8
-
-#EXTINF:-1 tvg-id="WPTV.pl" tvg-name="WP TV" group-title="Uncategorized" tvg-language="pol" tvg-quality="576i",WP TV
-http://92.114.85.87:8002/play/a008/index.m3u8
 

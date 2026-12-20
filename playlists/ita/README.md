@@ -4,7 +4,7 @@
 
 Find free Italian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**360 channels · 463 stream entries**
+**364 channels · 470 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/ita/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 463 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/all.m3u` |
-| HD | 326 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/hd.m3u` |
+| All channels | 470 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/all.m3u` |
+| HD | 333 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/hd.m3u` |
 | SD / unknown | 137 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/sd.m3u` |
 
 <a id="categories"></a>
@@ -25,11 +25,11 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 23 | 34 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/sports.m3u` |
-| Movies | 32 | 34 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/movies.m3u` |
+| Sports | 26 | 38 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/sports.m3u` |
+| Movies | 33 | 35 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/movies.m3u` |
 | News | 17 | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/news.m3u` |
 | Music | 25 | 30 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/music.m3u` |
-| Kids | 18 | 22 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/kids.m3u` |
+| Kids | 18 | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/kids.m3u` |
 | Documentary | 8 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/documentary.m3u` |
 | Series | 11 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/series.m3u` |
 | Entertainment | 18 | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/entertainment.m3u` |
@@ -186,7 +186,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | MTV | MTV.it | 576i | 1 |
 | Nautical Channel | NauticalChannel.it | 576p, 720p | 4 |
 | Nick Jr. | NickJr.it | 576i, 720p | 2 |
-| Nickelodeon | Nickelodeon.it | 576i | 1 |
+| Nickelodeon | Nickelodeon.it | 576i, 720p | 2 |
 | Nove | Nove.it | 1080p | 1 |
 | NTN | NTN.it | 720p | 1 |
 | Odeon 24 | Odeon24.it | 288p, 576p | 2 |
@@ -271,7 +271,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Rai World Premium | RaiWorldPremium.it | 1080p | 1 |
 | Rai Yoyo | RaiYoyo.it | 1080p, 576i, 720p | 3 |
 | RDS Social TV | RDSSocialTV.it | 720p | 1 |
-| Real Time | RealTime.it | 1080p, 720p | 2 |
+| Real Time | RealTime.it | 1080p, 720p | 3 |
 | ReggioTV | ReggioTV.it | 480p | 1 |
 | Rei TV | ReiTV.it | 1080p | 1 |
 | Rete 4 | Rete4.it | 1080i, 720p | 2 |
@@ -315,12 +315,15 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Sky Primafila 1 | SkyPrimafila1.it | 1080p | 1 |
 | Sky Primafila 10 | SkyPrimafila10.it | 1080p | 1 |
 | Sky Primafila 16 | SkyPrimafila16.it | 1080p | 1 |
+| Sky Primafila 18 | SkyPrimafila18.it | 1080p | 1 |
 | Sky Primafila 2 | SkyPrimafila2.it | 1080p | 1 |
 | Sky Primafila 4 | SkyPrimafila4.it | 1080p | 1 |
 | Sky Primafila 5 | SkyPrimafila5.it | 1080p | 1 |
 | Sky Serie | SkySerie.it | 1080p | 1 |
 | Sky Sport Max | SkySportMax.it | 1080p | 1 |
 | Sky Sport Moto GP | SkySportMotoGP.it | 1080p | 1 |
+| Sky Sport Tennis | SkySportTennis.it | 1080p | 2 |
+| Sky Sport Uno | SkySportUno.it | 1080p | 1 |
 | Sophia TV | SophiaTV.it | 720p | 1 |
 | Sportitalia | Sportitalia.it | 1080p | 3 |
 | Sportitalia 24 | Sportitalia24.it | 720p | 1 |
@@ -416,3 +419,4 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Visual Radio | VisualRadio.it | 576p | 1 |
 | Wedding TV | WeddingTV.it | 576i | 1 |
 | wedotv Big Stories | wedotvBigStories.ch | 1080p, 720p | 2 |
+| Zona DAZN | ZonaDAZN.it | 1080p | 1 |

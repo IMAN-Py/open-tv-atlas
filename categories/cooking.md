@@ -4,7 +4,7 @@
 
 Browse live cooking channels from the iptv-org collection. Use the worldwide M3U playlist or choose a language below. English appears first, followed by Farsi, then the other available languages.
 
-**57 channels · 94 stream entries**
+**56 channels · 93 stream entries**
 
 ## All languages
 
@@ -31,7 +31,6 @@ https://iman-py.github.io/open-tv-atlas/categories/cooking.m3u
 | [Indonesian](../playlists/ind/README.md) | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/cooking.m3u` |
 | [Italian](../playlists/ita/README.md) | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/cooking.m3u` |
 | [Norwegian](../playlists/nor/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/cooking.m3u` |
-| [Polish](../playlists/pol/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/cooking.m3u` |
 | [Portuguese](../playlists/por/README.md) | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/por/cooking.m3u` |
 | [Romanian](../playlists/ron/README.md) | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/cooking.m3u` |
 | [Russian](../playlists/rus/README.md) | 4 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/cooking.m3u` |

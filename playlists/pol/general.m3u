@@ -23,9 +23,6 @@ https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae0
 #EXTINF:-1 tvg-id="Echo24.pl" tvg-name="Echo24" group-title="General" tvg-language="pol" tvg-quality="720p",Echo24
 https://echo24new.pl/LiveAppStreamECHO24/streams/GL0VksiIgQUS1672825288490.m3u8
 
-#EXTINF:-1 tvg-id="FokusTV.pl" tvg-name="Fokus TV" group-title="General" tvg-language="pol" tvg-quality="576i",Fokus TV
-http://92.114.85.87:8018/play/a00i/index.m3u8
-
 #EXTINF:-1 tvg-id="ITVNEurope.pl" tvg-name="ITVN Europe" group-title="General" tvg-language="pol" tvg-quality="576i",ITVN Europe
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1724362
 
@@ -37,9 +34,6 @@ https://1409502578.rsc.cdn77.org/live/stream-1/chunklist.m3u8
 
 #EXTINF:-1 tvg-id="NewTV.pl" tvg-name="NewTV" group-title="General" tvg-language="pol" tvg-quality="1080p",NewTV
 https://1409502578.rsc.cdn77.org/live/stream-1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="NowaTV.pl" tvg-name="Nowa TV" group-title="General" tvg-language="pol" tvg-quality="1080p",Nowa TV
-http://92.114.85.87:8001/play/a013/index.m3u8
 
 #EXTINF:-1 tvg-id="PanerexTV.pl" tvg-name="PanerexTV" group-title="General" tvg-language="pol" tvg-quality="720p",PanerexTV
 https://panerextv.rudd-adhara.ts.net/hls/stream.m3u8
@@ -58,12 +52,6 @@ https://raw.githubusercontent.com/yaskar661-lgtm/poland-iptv/refs/heads/main/tes
 
 #EXTINF:-1 tvg-id="Polsat2.pl" tvg-name="Polsat 2" group-title="General" tvg-language="pol" tvg-quality="1080p",Polsat 2
 http://57.128.210.196:8080/208/index.m3u8
-
-#EXTINF:-1 tvg-id="SuperPolsat.pl" tvg-name="Super Polsat" group-title="General" tvg-language="pol" tvg-quality="576i",Super Polsat
-http://92.114.85.87:8004/play/a00c/index.m3u8
-
-#EXTINF:-1 tvg-id="SzlagierTV.pl" tvg-name="Szlagier TV" group-title="General" tvg-language="pol" tvg-quality="576i",Szlagier TV
-http://92.114.85.87:8010/play/a00l/index.m3u8
 
 #EXTINF:-1 tvg-id="TelewizjaImperium.pl" tvg-name="Telewizja Imperium" group-title="General" tvg-language="pol" tvg-quality="1080p",Telewizja Imperium
 https://str10.imperiummedia.pl/TVIMPERIUM/index.m3u8

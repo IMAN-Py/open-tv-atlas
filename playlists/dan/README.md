@@ -4,7 +4,7 @@
 
 Find free Danish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**110 channels · 111 stream entries**
+**111 channels · 112 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/dan/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 111 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/all.m3u` |
-| HD | 111 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/hd.m3u` |
+| All channels | 112 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/all.m3u` |
+| HD | 112 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/hd.m3u` |
 | SD / unknown | 0 | No matching streams |
 
 <a id="categories"></a>
@@ -138,6 +138,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Robinson Ekspeditionen | RobinsonEkspeditionen.se | 720p | 1 |
 | Sabrina the Teenage Witch | SabrinatheTeenageWitch.se | 720p | 1 |
 | Scorpion | Scorpion.se | 720p | 1 |
+| SF-kanalen | SFkanalen.se | 1080p | 1 |
 | Skonne ombygninger | Skonneombygninger.se | 720p | 1 |
 | South Park Armageddon | SouthParkArmageddon.se | 720p | 1 |
 | South Park Rockin&#x27; Out | SouthParkRockinOut.se | 720p | 1 |

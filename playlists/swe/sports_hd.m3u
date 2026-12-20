@@ -14,6 +14,15 @@ https://jmp2.uk/plu-68ac56363efb41cd979a8005.m3u8
 #EXTINF:-1 tvg-id="PlutoTVSport.se" tvg-name="Pluto TV Sport" group-title="Sports" tvg-language="eng;swe" tvg-quality="720p",Pluto TV Sport
 https://jmp2.uk/plu-62cd74e38f6f0d000798cd93.m3u8
 
+#EXTINF:-1 tvg-id="TV4Hockey.se" tvg-name="TV4 Hockey" group-title="Sports" tvg-language="swe" tvg-quality="720p",TV4 Hockey
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_hockey/index.m3u8
+
+#EXTINF:-1 tvg-id="TV4Motor.se" tvg-name="TV4 Motor" group-title="Sports" tvg-language="swe" tvg-quality="720p",TV4 Motor
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_motor/index.m3u8
+
+#EXTINF:-1 tvg-id="TV4Tennis.se" tvg-name="TV4 Tennis" group-title="Sports" tvg-language="swe" tvg-quality="1080p",TV4 Tennis
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8
+
 #EXTINF:-1 tvg-id="VSportMotor.se" tvg-name="V Sport Motor" group-title="Sports" tvg-language="swe" tvg-quality="1080p",V Sport Motor
 http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_motor/index.m3u8
 

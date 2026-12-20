@@ -4,7 +4,7 @@
 
 Find free Hindi live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**321 channels · 790 stream entries**
+**322 channels · 791 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/hin/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 790 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/all.m3u` |
-| HD | 296 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/hd.m3u` |
+| All channels | 791 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/all.m3u` |
+| HD | 297 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/hd.m3u` |
 | SD / unknown | 494 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/sd.m3u` |
 
 <a id="categories"></a>
@@ -44,6 +44,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Lifestyle | 3 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/lifestyle.m3u` |
 | Outdoor | 1 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/outdoor.m3u` |
 | Religious | 52 | 122 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/religious.m3u` |
+| Science | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/science.m3u` |
 | Travel | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/travel.m3u` |
 | Weather | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/weather.m3u` |
 
@@ -138,6 +139,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | DD Uttarakhand | DDUttarakhand.in | 504p, 576p, 720p | 3 |
 | Dharm Sandesh | DharmSandesh.in | 576p, 720p | 3 |
 | Dheeran TV | DheeranTV.in | 576p | 1 |
+| Discovery Science | DiscoveryScience.in | 576p | 1 |
 | Disha TV | DishaTV.in | 396p | 1 |
 | Diya TV | DiyaTV.us | 1080p | 1 |
 | DNN | DNN.in | 576p | 3 |
@@ -231,7 +233,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Nation News | NationNews.in | 720p | 1 |
 | Naxatra News Hindi | NaxatraNewsHindi.in | 576p | 1 |
 | NDTV Good Times | NDTVGoodTimes.in | 1080p, 396p, 576p | 3 |
-| NDTV India | NDTVIndia.in | 1080p, 480p, 576p, 720p | 8 |
+| NDTV India | NDTVIndia.in | 1080p, 480p, 576p, 720p | 9 |
 | NDTV Madhya Pradesh Chhattisgarh | NDTVMadhyaPradeshChhattisgarh.in | 1080p, 576p | 4 |
 | NDTV Rajasthan | NDTVRajasthan.in | 1080p, 576p, 720p | 6 |
 | NE News | NENews.in | 576p | 2 |
@@ -239,7 +241,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | News 1 India | News1India.in | 396p, 576p | 4 |
 | News 11 | News11.in | 396p, 576p | 4 |
 | News 21 | News21.in | 1080p | 1 |
-| News 24 | News24.in | 576p, 720p | 8 |
+| News 24 | News24.in | 576p, 720p | 7 |
 | News 24 MP &amp; Chhattisgarh | News24MPChhattisgarh.in | 576p | 2 |
 | News Daily 24 | NewsDaily24.in | 576p | 3 |
 | News Hour | NewsHour.in | 576p | 1 |

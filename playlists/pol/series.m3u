@@ -1,10 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="AXNBlack.pl" tvg-name="AXN Black" group-title="Series" tvg-language="pol" tvg-quality="576i",AXN Black
-http://92.114.85.87:8014/play/a00h/index.m3u8
-
-#EXTINF:-1 tvg-id="AXNWhite.pl" tvg-name="AXN White" group-title="Movies;Series" tvg-language="pol" tvg-quality="576i",AXN White
-http://92.114.85.87:8014/play/a004/index.m3u8
-
 #EXTINF:-1 tvg-id="CTVDlaCiebieTV.ee" tvg-name="CTV Dla Ciebie TV" group-title="Series" tvg-language="pol;ukr" tvg-quality="576i",CTV Dla Ciebie TV
 http://90.183.52.46:4000/play/a065/index.m3u8
 
@@ -16,10 +10,4 @@ http://edge01.cdn.omxx.net/live/pl/pl/unit/paramount_channel_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="PolsatSeriale.pl" tvg-name="Polsat Seriale" group-title="Series" tvg-language="pol" tvg-quality="1080p",Polsat Seriale
 http://57.128.210.196:8080/196/index.m3u8
-
-#EXTINF:-1 tvg-id="PolsatSeriale.pl" tvg-name="Polsat Seriale" group-title="Series" tvg-language="pol" tvg-quality="1080i",Polsat Seriale
-http://92.114.85.87:8014/play/a00a/index.m3u8
-
-#EXTINF:-1 tvg-id="ViasatEpicDrama.uk" tvg-name="Viasat Epic Drama" group-title="Series" tvg-language="pol" tvg-quality="1080p",Viasat Epic Drama
-http://92.114.85.87:8001/play/a00x/index.m3u8
 

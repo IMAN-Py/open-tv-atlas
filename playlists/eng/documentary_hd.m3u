@@ -11,6 +11,9 @@ https://autentic-adventure-earth-1-gb.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="AmericanHeroesChannel.us" tvg-name="American Heroes Channel" group-title="Documentary" tvg-language="eng" tvg-quality="720p",American Heroes Channel
 http://23.237.104.106:8080/USA_AMERICAN_HEROES/index.m3u8
 
+#EXTINF:-1 tvg-id="AmericanHeroesChannel.us" tvg-name="American Heroes Channel" group-title="Documentary" tvg-language="eng" tvg-quality="1080p",American Heroes Channel
+http://edge02.cdn.omxx.net/live/en/us/unit/american_heroes_channel_hd/index.m3u8
+
 #EXTINF:-1 tvg-id="AnimalPlanet.uk" tvg-name="Animal Planet" group-title="Documentary" tvg-language="eng" tvg-quality="720p",Animal Planet
 http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
 
@@ -339,6 +342,9 @@ https://amg01515-amg01515c43-samsung-gb-9038.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="OSNMezze.ae" tvg-name="OSN Mezze" group-title="Documentary" tvg-language="eng" tvg-quality="1080p",OSN Mezze
 http://edge01.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8
 
+#EXTINF:-1 tvg-id="OxygenTrueCrime.us" tvg-name="Oxygen True Crime" group-title="Documentary" tvg-language="eng" tvg-quality="720p",Oxygen True Crime
+http://edge02.cdn.omxx.net/live/en/us/unit/oxygen/index.m3u8
+
 #EXTINF:-1 tvg-id="PlutoTVAlienInvasion.de" tvg-name="Pluto TV Alien Invasion" group-title="Documentary" tvg-language="eng" tvg-quality="720p",Pluto TV Alien Invasion
 https://jmp2.uk/plu-6462190b7cb4b1000862dd60.m3u8
 
@@ -383,6 +389,9 @@ https://jmp2.uk/plu-677d3ad04bd63600082f7c54.m3u8
 
 #EXTINF:-1 tvg-id="PlutoTVVerdenskrigene.se" tvg-name="Pluto TV Verdenskrigene" group-title="Documentary" tvg-language="eng;nor" tvg-quality="720p",Pluto TV Verdenskrigene
 https://jmp2.uk/plu-677d3a424bd63600082f7baf.m3u8
+
+#EXTINF:-1 tvg-id="Reelz.us" tvg-name="Reelz" group-title="Documentary" tvg-language="eng" tvg-quality="720p",Reelz
+http://edge02.cdn.omxx.net/live/en/us/unit/reelz/index.m3u8
 
 #EXTINF:-1 tvg-id="Reelz.us" tvg-name="Reelz" group-title="Documentary" tvg-language="eng" tvg-quality="720p",Reelz
 https://a-cdn.klowdtv.com/live2/reelz_720p/playlist.m3u8

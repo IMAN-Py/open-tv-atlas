@@ -243,3 +243,6 @@ https://verginanews.gr:8443/hls_live/stream1.m3u8
 #EXTINF:-1 tvg-id="VouliTV.cy" tvg-name="Vouli TV" group-title="News" tvg-language="ell" tvg-quality="1080p",Vouli TV
 https://dev.aftermind.xyz/edge-hls/unitrust/voulitv/index.m3u8?token=8TXWzhY3h6jrzqEqx
 
+#EXTINF:-1 tvg-id="ZouglaTV.gr" tvg-name="Zougla TV" group-title="Uncategorized" tvg-language="ell" tvg-quality="720p",Zougla TV
+https://zouglacam-mdc-secure.akamaized.net/zouglalive/backup/playlist.m3u8
+

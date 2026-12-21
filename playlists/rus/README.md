@@ -4,7 +4,7 @@
 
 Find free Russian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**539 channels · 1164 stream entries**
+**540 channels · 1166 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 1164 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u` |
-| HD | 519 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/hd.m3u` |
+| All channels | 1166 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u` |
+| HD | 521 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/hd.m3u` |
 | SD / unknown | 645 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/sd.m3u` |
 
 <a id="categories"></a>
@@ -29,7 +29,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 96 | 134 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/movies.m3u` |
 | News | 30 | 143 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/news.m3u` |
 | Music | 43 | 71 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/music.m3u` |
-| Kids | 29 | 58 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/kids.m3u` |
+| Kids | 30 | 60 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/kids.m3u` |
 | Documentary | 17 | 33 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/documentary.m3u` |
 | Series | 26 | 37 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/series.m3u` |
 | Entertainment | 26 | 70 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/entertainment.m3u` |
@@ -461,6 +461,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Simferopol 24 | Simferopol24.ru | 576i | 1 |
 | Simon | Simon.ua | 720p | 1 |
 | Skoraya pomoshch | Skorayapomoshch.ru | 1080p | 1 |
+| Smile TV | SmileTV.ru | 1080i, 720p | 2 |
 | Smotrim 100% Detskoe | Smotrim100Detskoe.ru | 1080p, 576i, 720p | 3 |
 | Smotrim 100% Fakty | Smotrim100Fakty.ru | 1080p, 576i, 720p | 3 |
 | Smotrim 100% Gorkogo | Smotrim100Gorkogo.ru | 1080p | 1 |

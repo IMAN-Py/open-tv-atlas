@@ -4,7 +4,7 @@
 
 Find free Italian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**364 channels · 470 stream entries**
+**365 channels · 472 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/ita/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 470 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/all.m3u` |
-| HD | 333 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/hd.m3u` |
+| All channels | 472 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/all.m3u` |
+| HD | 335 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/hd.m3u` |
 | SD / unknown | 137 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/sd.m3u` |
 
 <a id="categories"></a>
@@ -28,7 +28,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Sports | 26 | 38 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/sports.m3u` |
 | Movies | 33 | 35 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/movies.m3u` |
 | News | 17 | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/news.m3u` |
-| Music | 25 | 30 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/music.m3u` |
+| Music | 26 | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/music.m3u` |
 | Kids | 18 | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/kids.m3u` |
 | Documentary | 8 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/documentary.m3u` |
 | Series | 11 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/series.m3u` |
@@ -244,6 +244,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Radio Ibiza TV | RadioIbizaTV.it | 720p | 1 |
 | Radio Iglesias | RadioIglesias.it | 576p | 1 |
 | Radio Iglesias Sardegna | RadioIglesiasSardegna.it | 576p | 1 |
+| Radio Italia Trend TV | RadioItaliaTrendTV.it | 720p | 2 |
 | Radio Italia TV | RadioItaliaTV.it | 576p | 1 |
 | Radio Monte Carlo TV | RadioMonteCarloTV.it | 576i | 1 |
 | Radio Norba TV | RadioNorbaTV.it | 1080p | 1 |

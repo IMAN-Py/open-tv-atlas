@@ -2,3 +2,7 @@
 #EXTINF:-1 tvg-id="KalacTV.gn" tvg-name="Kalac TV" group-title="General" tvg-language="fra;ful;jad;mnk;sus" tvg-quality="1080p",Kalac TV
 https://edge13.vedge.infomaniak.com/livecast/ik:kalactv/chunklist_w280736538.m3u8
 
+#EXTINF:-1 tvg-id="ORTBTV.bj" tvg-name="ORTB TV" group-title="General" tvg-language="bba;fon;fra;ful;gej;guw" tvg-quality="1080i",ORTB TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36
+https://strhls.streamakaci.tv/ortb/ortb1-multi/playlist.m3u8
+

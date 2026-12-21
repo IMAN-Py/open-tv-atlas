@@ -235,6 +235,9 @@ http://200.35.176.154:8000/play/a064/index.m3u8
 #EXTINF:-1 tvg-id="AztecaHonduras.hn" tvg-name="Azteca Honduras" group-title="General" tvg-language="spa" tvg-quality="720p",Azteca Honduras
 https://mdstrm.com/live-stream-playlist/65a1d2fd7e7f14355550d570.m3u8
 
+#EXTINF:-1 tvg-id="AztecaHonduras.hn" tvg-name="Azteca Honduras" group-title="General" tvg-language="spa" tvg-quality="720p",Azteca Honduras
+https://streaming.onnethn.com/AZTECA_HONDURAS/playlist.m3u8
+
 #EXTINF:-1 tvg-id="AztecaUno.mx" tvg-name="Azteca Uno" group-title="General" tvg-language="spa" tvg-quality="1080p",Azteca Uno
 http://38.44.109.41:8003/play/a033/index.m3u8
 
@@ -477,6 +480,9 @@ https://edge.enhdtv.com/nexthd/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal2000.es" tvg-name="Canal 2000" group-title="General" tvg-language="spa" tvg-quality="720p",Canal 2000
 http://canal2000.berkano-systems.net/streaming/streams/canal2000.m3u8
+
+#EXTINF:-1 tvg-id="Canal21Huancayo.pe" tvg-name="Canal 21 Huancayo" group-title="General" tvg-language="spa" tvg-quality="720p",Canal 21 Huancayo
+https://live-evg11.tv360.bitel.com.pe/bitel/tvwanka/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Canal21Huancayo.pe" tvg-name="Canal 21 Huancayo" group-title="General" tvg-language="spa" tvg-quality="720p",Canal 21 Huancayo
 https://play.agenciastreaming.com:8081/tvwanka/tracks-v1/index.fmp4.m3u8
@@ -1152,6 +1158,9 @@ https://ss2.tvrdomi.com:1936/digitalvision/digitalvision/playlist.m3u8
 #EXTINF:-1 tvg-id="DistritoTV.es" tvg-name="Distrito TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Distrito TV
 https://nlb2-live.emitstream.com/hls/3mn7wpcv7hbmxmdzaxap/master.m3u8
 
+#EXTINF:-1 tvg-id="DKISS.es" tvg-name="DKISS" group-title="General" tvg-language="spa" tvg-quality="1080p",DKISS
+http://edge02.cdn.omxx.net/live/es/es/unit/dkiss/index.m3u8
+
 #EXTINF:-1 tvg-id="DmodaChannel.bo" tvg-name="Dmoda Channel" group-title="General" tvg-language="spa" tvg-quality="1080p",Dmoda Channel
 https://master.tucableip.com/dmoda/index.m3u8
 
@@ -1820,6 +1829,9 @@ https://cdn.streamingcpanel.com:3526/live/teleraiceslive.m3u8
 http://187.102.210.46/NATIVATV/index.m3u8
 
 #EXTINF:-1 tvg-id="Nativa.pe" tvg-name="Nativa" group-title="General" tvg-language="spa" tvg-quality="720p",Nativa
+http://190.93.224.42/NATIVA-TV/index.m3u8
+
+#EXTINF:-1 tvg-id="Nativa.pe" tvg-name="Nativa" group-title="General" tvg-language="spa" tvg-quality="720p",Nativa
 https://oneplay.iptvperu.tv:1936/static/nativa1.stream/chunks.m3u8
 
 #EXTINF:-1 tvg-id="NativaTVSatipo.pe" tvg-name="Nativa TV Satipo" group-title="General" tvg-language="spa" tvg-quality="720p",Nativa TV Satipo
@@ -2316,6 +2328,9 @@ https://tv.centaurychile.com/magicatv/streams/22AdscM3Y6Un17Zo4747081346569358.m
 #EXTINF:-1 tvg-id="StreamForce360.co" tvg-name="StreamForce 360" group-title="Entertainment;General" tvg-language="spa" tvg-quality="1080p",StreamForce 360
 https://sistemastr.tropicalmoonmedia.com/live/9E495C5FDA503D7F71037F2D2C5D3FA3/16.m3u8
 
+#EXTINF:-1 tvg-id="StudioPlusTV.ec" tvg-name="Studio + TV" group-title="General" tvg-language="spa" tvg-quality="720p",Studio + TV
+https://cloudvideo.servers10.com:8081/8184/index.m3u8
+
 #EXTINF:-1 tvg-id="StudioPlusTV.ec" tvg-name="Studio + TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Studio + TV
 https://vd01.streaminghd.net.ar:3113/hybrid/play.m3u8
 
@@ -2538,6 +2553,9 @@ https://live4.telemicro.com.do/live/telecentrocast_1080p/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TeleCibaoHD.do" tvg-name="TeleCibaoHD" group-title="General" tvg-language="spa" tvg-quality="720p",TeleCibaoHD
 https://edge.essastream.com/telecibaotv/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-id="Telecinco.es" tvg-name="Telecinco" group-title="General" tvg-language="spa" tvg-quality="1080p",Telecinco
+http://edge02.cdn.omxx.net/live/es/es/unit/telecinco_fhd/index.m3u8
 
 #EXTINF:-1 tvg-id="TelecolorYurimaguas.pe" tvg-name="Telecolor Yurimaguas" group-title="General" tvg-language="spa" tvg-quality="720p",Telecolor Yurimaguas
 https://live.obslivestream.com/telecolormux/index.m3u8

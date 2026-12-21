@@ -138,6 +138,9 @@ https://mediaserver1.castpin.com/hls/taltv/index.m3u8
 #EXTINF:-1 tvg-id="TeleBoston.us" tvg-name="Tele Boston" group-title="Entertainment" tvg-language="acf;eng;fra" tvg-quality="480p",Tele Boston
 https://tv2.fastcast4u.com:3238/live/radiotelebostonlive.m3u8
 
+#EXTINF:-1 tvg-id="TeleMaroc.ma" tvg-name="Tele Maroc" group-title="Culture;Entertainment;News" tvg-language="ara;fra" tvg-quality="1080p",Tele Maroc
+http://edge02.cdn.omxx.net/live/ar/ma/xx/tele_maroc/index.m3u8
+
 #EXTINF:-1 tvg-id="TeleMIX.us" tvg-name="TeleMIX" group-title="Entertainment" tvg-language="fra" tvg-quality="720p",TeleMIX
 https://haititivi.com/haiti/telemix1/index.m3u8
 

@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="AflamTV.ma" tvg-name="Aflam TV" group-title="Movies" tvg-language="ara;fra" tvg-quality="720p",Aflam TV
+http://edge02.cdn.omxx.net/live/ar/ma/xx/aflam/index.m3u8
+
 #EXTINF:-1 tvg-id="AnimationVideoPhotoWebTV.fr" tvg-name="AnimationVideoPhoto WebTV" group-title="Culture;Entertainment;Movies;Music" tvg-language="eng;fra" tvg-quality="720p",AnimationVideoPhoto WebTV
 https://direct.animationvideophoto.fr/avptv/auto/index.m3u8
 

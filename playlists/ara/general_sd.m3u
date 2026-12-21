@@ -2,6 +2,9 @@
 #EXTINF:-1 tvg-id="2M.ma" tvg-name="2M" group-title="General" tvg-language="ara" tvg-quality="576p",2M
 http://185.9.2.18/chid_218/index.m3u8
 
+#EXTINF:-1 tvg-id="2MMENA.ma" tvg-name="2M MENA" group-title="General" tvg-language="ara" tvg-quality="576p",2M MENA
+http://edge02.cdn.omxx.net/live/ar/ma/xx/2m/index.m3u8
+
 #EXTINF:-1 tvg-id="2MMonde.ma" tvg-name="2M Monde" group-title="General" tvg-language="ara;fra" tvg-quality="360p",2M Monde
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:134.0) Gecko/20100101 Firefox/134.0
 #EXTVLCOPT:http-referrer=http://www.radio2m.ma/
@@ -33,6 +36,9 @@ https://qmcconnect.qa/api/StreamServices/arabictvsyria2/master.m3u8
 
 #EXTINF:-1 tvg-id="AttessiaTV.tn" tvg-name="Attessia TV" group-title="General" tvg-language="ara" tvg-quality="576p",Attessia TV
 http://edge01.cdn.omxx.net/live/ar/tn/xx/attessia/index.m3u8
+
+#EXTINF:-1 tvg-id="ChadaTV.ma" tvg-name="Chada TV" group-title="General" tvg-language="ara" tvg-quality="576p",Chada TV
+http://edge02.cdn.omxx.net/live/ar/ma/xx/chada/index.m3u8
 
 #EXTINF:-1 tvg-id="ERiTV1.er" tvg-name="ERi-TV 1" group-title="General" tvg-language="ara;eng;tig;tir" tvg-quality="576p",ERi-TV 1
 https://jmc-live.ercdn.net/eritreatv/eritreatv.m3u8
@@ -78,6 +84,9 @@ https://streaming.zaytonatube.com:8081/radioalbalad/radioalbalad/index.m3u8
 
 #EXTINF:-1 tvg-id="RASDTV.eh" tvg-name="RASD TV" group-title="General" tvg-language="ara;spa" tvg-quality="404p",RASD TV
 https://cloud.streamingconnect.tv/hls/rasdtv/rasdtv.m3u8
+
+#EXTINF:-1 tvg-id="TamazightTV.ma" tvg-name="Tamazight TV" group-title="General" tvg-language="ara;rif;shi;tzm" tvg-quality="576p",Tamazight TV
+http://edge02.cdn.omxx.net/live/ar/ma/xx/tamazight/index.m3u8
 
 #EXTINF:-1 tvg-id="TaybaTV.sd" tvg-name="Tayba TV" group-title="General" tvg-language="ara" tvg-quality="576p",Tayba TV
 http://edge01.cdn.omxx.net/live/ar/sd/xx/tayba_tv/index.m3u8

@@ -53,6 +53,9 @@ https://live.relentlessinnovations.net:1936/afghannobel/afghannobel/playlist.m3u
 #EXTINF:-1 tvg-id="Aflam.sa" tvg-name="Aflam" group-title="Movies" tvg-language="ara;arz" tvg-quality="1080p",Aflam
 https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
 
+#EXTINF:-1 tvg-id="AflamTV.ma" tvg-name="Aflam TV" group-title="Movies" tvg-language="ara;fra" tvg-quality="720p",Aflam TV
+http://edge02.cdn.omxx.net/live/ar/ma/xx/aflam/index.m3u8
+
 #EXTINF:-1 tvg-id="AfraFilm.ir" tvg-name="Afra Film" group-title="Movies" tvg-language="fas" tvg-quality="720p",Afra Film
 https://afrafhls.wns.live/hls/stream.m3u8
 
@@ -301,6 +304,9 @@ http://138.121.15.230:9002/AXN/index.m3u8
 
 #EXTINF:-1 tvg-id="AXNLatinAmerica.us" tvg-name="AXN Latin America" group-title="Movies" tvg-language="spa" tvg-quality="1080p",AXN Latin America
 http://181.78.8.199:8000/play/a0cu/index.m3u8
+
+#EXTINF:-1 tvg-id="AXNLatinAmerica.us" tvg-name="AXN Latin America" group-title="Movies" tvg-language="spa" tvg-quality="1080p",AXN Latin America
+http://190.121.140.222:8081/AXN/index.m3u8
 
 #EXTINF:-1 tvg-id="AXNLatinAmerica.us" tvg-name="AXN Latin America" group-title="Movies" tvg-language="spa" tvg-quality="1080p",AXN Latin America
 http://200.115.96.61:9090/play/a045/index.m3u8
@@ -692,6 +698,9 @@ http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8
 #EXTINF:-1 tvg-id="Cinema2.ae" tvg-name="Cinema 2" group-title="Movies" tvg-language="ara" tvg-quality="540p",Cinema 2
 http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8
 
+#EXTINF:-1 tvg-id="CinemaOne.ph" tvg-name="Cinema One" group-title="Movies" tvg-language="eng;tgl" tvg-quality="720p",Cinema One
+http://edge02.cdn.omxx.net/live/ar/ae/osn/c1/index.m3u8
+
 #EXTINF:-1 tvg-id="CineMaraton.ro" tvg-name="CineMaraton" group-title="Movies" tvg-language="ron" tvg-quality="480p",CineMaraton
 https://live.colatvromania.com/cinemaraton/manifest
 
@@ -938,9 +947,6 @@ http://31.148.48.15/Feniks_plus_kino/index.m3u8
 #EXTINF:-1 tvg-id="FilmArts.ar" tvg-name="Film & Arts" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Film & Arts
 http://200.115.120.1:8000/play/ca131/index.m3u8
 
-#EXTINF:-1 tvg-id="FilmArts.ar" tvg-name="Film & Arts" group-title="Movies" tvg-language="spa" tvg-quality="480p",Film & Arts
-http://45.228.234.9:8000/play/a06g/index.m3u8
-
 #EXTINF:-1 tvg-id="FilmArts.ar" tvg-name="Film & Arts" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Film & Arts
 https://cdnbarinas.tvzamora.com/filmyarts/index.m3u8
 
@@ -1025,8 +1031,8 @@ http://88.212.15.50/live/test_film_boxpremium_hd_hevc/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/fb_premium_hungary/index.m3u8
 
-#EXTINF:-1 tvg-id="FILMBOXPlusHits.pl" tvg-name="FILMBOX+ Hits" group-title="Movies" tvg-language="pol" tvg-quality="720p",FILMBOX+ Hits
-https://cdn.bulgariatv.workers.dev/filmboxplus.m3u8
+#EXTINF:-1 tvg-id="FILMBOXPlusHits.pl" tvg-name="FILMBOX+ Hits" group-title="Movies" tvg-language="pol" tvg-quality="576i",FILMBOX+ Hits
+http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_premium_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="FILMBOXPlusHits.pl" tvg-name="FILMBOX+ Hits" group-title="Movies" tvg-language="ron" tvg-quality="576p",FILMBOX+ Hits
 https://nosignal1.antenaplay.ro/hls/fb-hits-sd/index.m3u8
@@ -1605,7 +1611,7 @@ https://w2.manasat.com/kcine/smil:kcine.smil/playlist.m3u8
 http://27.124.71.27/Sun_Bangla/index.m3u8
 
 #EXTINF:-1 tvg-id="LifetimeMovies.us" tvg-name="Lifetime Movies" group-title="Movies" tvg-language="eng;spa" tvg-quality="1080p",Lifetime Movies
-https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzODkiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5NV82M18zXzYzXzEzMzkiLCJ0cyI6MTc5NjkzMzY5NTk4MX0
+http://23.237.104.27:8080/USA_LMN/index.m3u8
 
 #EXTINF:-1 tvg-id="LollywoodHDTV.cd" tvg-name="Lollywood HD TV" group-title="Movies" tvg-language="fra" tvg-quality="576i",Lollywood HD TV
 https://stream.berosat.live/hls/lollywood-hd/lollywood-hd.m3u8
@@ -1682,6 +1688,9 @@ https://183.giatvcdn.com/giatvplayout7/giatv-208817/playlist.m3u8
 
 #EXTINF:-1 tvg-id="MaxcineKids.us" tvg-name="Maxcine Kids" group-title="Movies" tvg-language="spa" tvg-quality="720p",Maxcine Kids
 https://183.giatvcdn.com/giatvplayout7/giatv-209909/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MBC2.ae" tvg-name="MBC 2" group-title="Movies" tvg-language="ara;eng" tvg-quality="1080p",MBC 2
+http://185.9.2.18/chid_375/index.m3u8
 
 #EXTINF:-1 tvg-id="MBCBollywood.ae" tvg-name="MBC Bollywood" group-title="Movies" tvg-language="ara;eng;hin" tvg-quality="1080p",MBC Bollywood
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
@@ -2419,8 +2428,8 @@ https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-id="Primired.ar" tvg-name="Primired" group-title="Entertainment;Movies;Series" tvg-language="spa" tvg-quality="1080p",Primired
 https://cdn.kift.live/webtv/Primired/index.m3u8
 
-#EXTINF:-1 tvg-id="ProCinema.ro" tvg-name="Pro Cinema" group-title="Movies" tvg-language="ron" tvg-quality="480p",Pro Cinema
-https://live.colatvromania.com/procinema/manifest
+#EXTINF:-1 tvg-id="ProCinema.ro" tvg-name="Pro Cinema" group-title="Movies" tvg-language="ron" tvg-quality="576i",Pro Cinema
+http://edge01.cdn.omxx.net/live/ro/ro/unit/pro_cinema/index.m3u8
 
 #EXTINF:-1 tvg-id="Prokino.ua" tvg-name="Prokino" group-title="Movies" tvg-language="ukr" tvg-quality="360p",Prokino
 http://dtv.vol.net.ua/ProKino/index.m3u8
@@ -2570,6 +2579,12 @@ https://fta.ektv.in/live/21/master.m3u8
 
 #EXTINF:-1 tvg-id="ShemarooJosh.in" tvg-name="Shemaroo Josh" group-title="Movies" tvg-language="hin" tvg-quality="576p",Shemaroo Josh
 https://mumt04.tangotv.in/m18aqlK4SHEMAROOJOSH/index.m3u8
+
+#EXTINF:-1 tvg-id="Showtime2.us" tvg-name="Showtime 2" group-title="Movies;Series" tvg-language="eng" tvg-quality="480p",Showtime 2
+http://edge02.cdn.omxx.net/live/en/us/unit/showtime_2/index.m3u8
+
+#EXTINF:-1 tvg-id="ShowtimeShowcase.us" tvg-name="Showtime Showcase" group-title="Movies" tvg-language="eng" tvg-quality="480p",Showtime Showcase
+http://edge02.cdn.omxx.net/live/en/us/unit/showtime_showcase/index.m3u8
 
 #EXTINF:-1 tvg-id="ShubhCinemaTV.in" tvg-name="Shubh Cinema TV" group-title="Movies" tvg-language="hin" tvg-quality="720p",Shubh Cinema TV
 https://d393sxaxig6bax.cloudfront.net/out/v1/589cf2cf44bf42bb941e817a2240d62e/index.m3u8
@@ -2803,6 +2818,15 @@ https://fs.uplink.kz/start_world/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="Starz.us" tvg-name="Starz" group-title="Movies" tvg-language="eng;spa" tvg-quality="720p",Starz
 http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
 
+#EXTINF:-1 tvg-id="Starz.us" tvg-name="Starz" group-title="Movies" tvg-language="eng;spa" tvg-quality="720p",Starz
+http://23.237.104.27:8080/USA_STARZ/index.m3u8
+
+#EXTINF:-1 tvg-id="StarzEdge.us" tvg-name="Starz Edge" group-title="Movies" tvg-language="eng;spa" tvg-quality="480p",Starz Edge
+http://edge02.cdn.omxx.net/live/en/us/unit/starz_edge/index.m3u8
+
+#EXTINF:-1 tvg-id="StarzEncore.us" tvg-name="Starz Encore" group-title="Movies" tvg-language="eng;spa" tvg-quality="1080p",Starz Encore
+http://edge02.cdn.omxx.net/live/en/us/unit/starz_encore/index.m3u8
+
 #EXTINF:-1 tvg-id="StarzEncoreSpanish.us" tvg-name="Starz Encore Spanish" group-title="Movies" tvg-language="spa" tvg-quality="720p",Starz Encore Spanish
 http://168.228.44.241:9998/play/a0e1/index.m3u8
 
@@ -2822,6 +2846,9 @@ https://mumt04.tangotv.in/m18aqlK4STUDIOONEPLUS/index.m3u8
 #EXTINF:-1 tvg-id="StudioOnePlus.in" tvg-name="Studio One +" group-title="Movies" tvg-language="tel" tvg-quality="576p",Studio One +
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/StudioOnePlus.m3u8
 
+#EXTINF:-1 tvg-id="SundanceTV.us" tvg-name="Sundance TV" group-title="Movies" tvg-language="eng" tvg-quality="1080p",Sundance TV
+http://edge02.cdn.omxx.net/live/en/us/unit/sundance_hd/index.m3u8
+
 #EXTINF:-1 tvg-id="SuriyanTV.in" tvg-name="Suriyan TV" group-title="Movies" tvg-language="tam" tvg-quality="576p",Suriyan TV
 https://hlslive.olidigital.in/suriyantv/suriyantv/index.m3u8
 
@@ -2839,6 +2866,9 @@ https://ncdn.telewebion.ir/hdtest/live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TCM.es" tvg-name="TCM" group-title="Movies" tvg-language="eng" tvg-quality="1080p",TCM
 http://edge01.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8
+
+#EXTINF:-1 tvg-id="TCM.us" tvg-name="TCM" group-title="Classic;Movies" tvg-language="eng" tvg-quality="720p",TCM
+http://edge01.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8
 
 #EXTINF:-1 tvg-id="TCM.us" tvg-name="TCM" group-title="Classic;Movies" tvg-language="eng" tvg-quality="720p",TCM
 https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
@@ -2888,6 +2918,9 @@ https://streams2.sofast.tv/ptnr-khabriya/title-THALAA-TV-TAM_Khabriya/v1/master/
 
 #EXTINF:-1 tvg-id="ThalaaTV.in" tvg-name="Thalaa TV" group-title="Movies" tvg-language="tam" tvg-quality="1080p",Thalaa TV
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2069c593-3c07-4d62-9d44-746be5c3a5d6/manifest.m3u8
+
+#EXTINF:-1 tvg-id="TheMovieChannel.us" tvg-name="The Movie Channel" group-title="Movies" tvg-language="eng" tvg-quality="720p",The Movie Channel
+http://edge02.cdn.omxx.net/live/en/us/unit/the_movie_channel/index.m3u8
 
 #EXTINF:-1 tvg-id="TheMovieClub.in" tvg-name="The Movie Club" group-title="Movies" tvg-language="hin" tvg-quality="1080p",The Movie Club
 https://d3gnyty2vddhsg.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ytipwjqub3kf8/TMC2_IN.m3u8?ads.ads_cdn=cf&ads.cdn=cf
@@ -3081,6 +3114,9 @@ https://tinyurl.com/COLwarnerchannel
 
 #EXTINF:-1 tvg-id="WarnerTV.cz" tvg-name="Warner TV" group-title="Movies" tvg-language="ces" tvg-quality="576i",Warner TV
 http://88.212.15.50/live/warner_tv/index.m3u8
+
+#EXTINF:-1 tvg-id="WarnerTV.fr" tvg-name="Warner TV" group-title="Movies" tvg-language="fra" tvg-quality="576i",Warner TV
+http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8
 
 #EXTINF:-1 tvg-id="WarnerTV.ro" tvg-name="Warner TV" group-title="Movies" tvg-language="eng;ron" tvg-quality="576i",Warner TV
 http://91.235.165.117:8001/play/a08h/index.m3u8

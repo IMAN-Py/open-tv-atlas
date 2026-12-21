@@ -4,7 +4,7 @@
 
 Find free Hindi live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**322 channels · 791 stream entries**
+**323 channels · 792 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/hin/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 791 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/all.m3u` |
-| HD | 297 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/hd.m3u` |
+| All channels | 792 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/all.m3u` |
+| HD | 298 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/hd.m3u` |
 | SD / unknown | 494 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/sd.m3u` |
 
 <a id="categories"></a>
@@ -27,10 +27,10 @@ Each list combines this language with a source category. Counts are stream entri
 | --- | ---: | ---: | --- |
 | Sports | 3 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/sports.m3u` |
 | Movies | 30 | 66 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/movies.m3u` |
-| News | 117 | 303 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/news.m3u` |
+| News | 118 | 304 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/news.m3u` |
 | Music | 21 | 57 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/music.m3u` |
 | Kids | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/kids.m3u` |
-| Documentary | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/documentary.m3u` |
+| Documentary | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/documentary.m3u` |
 | Entertainment | 29 | 70 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/entertainment.m3u` |
 | Animation | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/animation.m3u` |
 | Business | 3 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/business.m3u` |
@@ -187,6 +187,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | India News Rajasthan | IndiaNewsRajasthan.in | 576p | 1 |
 | India News Uttar Pradesh | IndiaNewsUttarPradesh.in | 576p | 1 |
 | India TV | IndiaTV.in | 1080p, 576p, 720p | 5 |
+| India TV Aap Ki Adalat | IndiaTVAapKiAdalat.in | 1080p | 1 |
 | India TV Speed News | IndiaTVSpeedNews.in | 1080p | 2 |
 | India Voice | IndiaVoice.in | 576p | 3 |
 | INH 24x7 | INH24x7.in | 360p, 396p, 576p | 4 |

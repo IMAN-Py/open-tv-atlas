@@ -185,9 +185,6 @@ https://livea2cnn.digicom.al/live/smil:a2cnnweb.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="A2CNN.al" tvg-name="A2 CNN" group-title="News" tvg-language="sqi" tvg-quality="576i",A2 CNN
 https://tv.a2news.com/live/smil:a2cnnweb.stream.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="A24.ar" tvg-name="A24" group-title="News" tvg-language="spa" tvg-quality="1080p",A24
-http://138.59.227.20:8000/play/a05u/index.m3u8
-
 #EXTINF:-1 tvg-id="A24.ar" tvg-name="A24" group-title="News" tvg-language="spa" tvg-quality="720p",A24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/109.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vmf.edge-apps.net/
@@ -826,6 +823,9 @@ https://ext.cdn.nashnet.tv/228.0.2.165/index.m3u8
 https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ARB24.az" tvg-name="ARB 24" group-title="News" tvg-language="aze" tvg-quality="576i",ARB 24
+http://185.32.44.154/arb24/index.m3u8
+
+#EXTINF:-1 tvg-id="ARB24.az" tvg-name="ARB 24" group-title="News" tvg-language="aze" tvg-quality="576i",ARB 24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://tvstream.az/
 https://az.tvstream.az/hls/stream5/stream.m3u8
@@ -1392,6 +1392,9 @@ https://reflect-stream-bronxnet.cablecast.tv/live-8/live/stream-4/live.m3u8
 #EXTINF:-1 tvg-id="C10.in" tvg-name="C-10" group-title="News" tvg-language="hin" tvg-quality="576p",C-10
 https://samitaorigin.tangotv.in/C10/SAMITAORIGIN/index.m3u8
 
+#EXTINF:-1 tvg-id="C5N.ar" tvg-name="C5N" group-title="News" tvg-language="spa" tvg-quality="1080p",C5N
+http://200.50.155.180:8010/play/a0h22/index.m3u8
+
 #EXTINF:-1 tvg-id="Cablenoticias.co" tvg-name="Cablenoticias" group-title="News" tvg-language="spa" tvg-quality="1080p",Cablenoticias
 http://181.78.211.244:8005/play/a09u/index.m3u8
 
@@ -1444,6 +1447,9 @@ https://ss2.tvrdomi.com:1936/carivision/carivision/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CatamarcaTV.ar" tvg-name="Catamarca TV" group-title="Culture;News" tvg-language="spa" tvg-quality="720p",Catamarca TV
 https://stream.arcast.com.ar/canal7catamarca/ngrp:canal7catamarca_all/playlist.m3u8?DVR=
+
+#EXTINF:-1 tvg-id="CBC.az" tvg-name="CBC" group-title="News" tvg-language="aze" tvg-quality="576i",CBC
+http://185.118.50.218/cbc/video.m3u8
 
 #EXTINF:-1 tvg-id="CBCNewsNetwork.ca" tvg-name="CBC News Network" group-title="News" tvg-language="eng" tvg-quality="1080p",CBC News Network
 https://aka-live1050.delivery.roku.com/0c24a9ef-e9c3-485c-bf68-3f1ae5ef3e85/t2-origin/out/v1/live.m3u8
@@ -2141,6 +2147,9 @@ http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/entertainment.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="ELatinAmerica.us" tvg-name="E! Latin America" group-title="Entertainment;News" tvg-language="spa" tvg-quality="1080p",E! Latin America
 https://cdnbarinas.tvzamora.com/entertainment/index.m3u8
 
+#EXTINF:-1 tvg-id="ELatinAmerica.us" tvg-name="E! Latin America" group-title="Entertainment;News" tvg-language="spa" tvg-quality="720p",E! Latin America
+https://streaming.onnethn.com/E_ENTERTAINMENT/playlist.m3u8
+
 #EXTINF:-1 tvg-id="etvNewsSport.za" tvg-name="e.tv News & Sport" group-title="News" tvg-language="afr" tvg-quality="720p",e.tv News & Sport
 https://origin2.afxp.telemedia.co.za/abr_kapang/enterepreneur/playlist.m3u8
 
@@ -2824,6 +2833,9 @@ https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
 #EXTINF:-1 tvg-id="HC2TV.bj" tvg-name="HC2 TV" group-title="News" tvg-language="fra" tvg-quality="576i",HC2 TV
 https://stream.hc2tv.bj/2/live/stream.m3u8
 
+#EXTINF:-1 tvg-id="HCH.hn" tvg-name="HCH" group-title="News" tvg-language="spa" tvg-quality="1080p",HCH
+http://190.124.20.69/HCH/index.m3u8
+
 #EXTINF:-1 tvg-id="HCH.hn" tvg-name="HCH" group-title="News" tvg-language="spa" tvg-quality="720p",HCH
 https://streaming.onnethn.com/HCH/playlist.m3u8
 
@@ -3081,6 +3093,9 @@ https://streams.tangotv.in/INDIATV/ORIGIN/index.m3u8
 
 #EXTINF:-1 tvg-id="IndiaTV.in" tvg-name="India TV" group-title="News" tvg-language="hin" tvg-quality="1080p",India TV
 https://vg-indiatv-waves.vgcdn.net/vglive-sk-394591/playlist.m3u8
+
+#EXTINF:-1 tvg-id="IndiaTVAapKiAdalat.in" tvg-name="India TV Aap Ki Adalat" group-title="Documentary;News" tvg-language="hin" tvg-quality="1080p",India TV Aap Ki Adalat
+https://amg01550-amg01550c6-samsung-in-4679.playouts.now.amagi.tv/playlist/amg01550-indiatvfast-indiatvakasamsung-samsungin/playlist.m3u8
 
 #EXTINF:-1 tvg-id="IndiaTVSpeedNews.in" tvg-name="India TV Speed News" group-title="News" tvg-language="hin" tvg-quality="1080p",India TV Speed News
 https://cc-lyf4c0hwzg5dd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lyf4c0hwzg5dd/v1/vglive-sk-479089/main.m3u8
@@ -6020,6 +6035,9 @@ https://live.tcm10.com.br/tcm10hd/stream.m3u8
 #EXTINF:-1 tvg-id="TDMInformation.mo" tvg-name="TDM Information" group-title="News" tvg-language="zho" tvg-quality="720p",TDM Information
 https://live3.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8
 
+#EXTINF:-1 tvg-id="TeleMaroc.ma" tvg-name="Tele Maroc" group-title="Culture;Entertainment;News" tvg-language="ara;fra" tvg-quality="1080p",Tele Maroc
+http://edge02.cdn.omxx.net/live/ar/ma/xx/tele_maroc/index.m3u8
+
 #EXTINF:-1 tvg-id="Telecanal.cl" tvg-name="Telecanal" group-title="News" tvg-language="spa" tvg-quality="720p",Telecanal
 http://45.232.210.1:8029/play/a00s/index.m3u8
 
@@ -6488,6 +6506,10 @@ https://live.enhdtv.com:8081/8190/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="UNWebTV.us" tvg-name="UN Web TV" group-title="News" tvg-language="eng" tvg-quality="540p",UN Web TV
 https://cdnapi.kaltura.com/p/2503451/sp/250345100/playManifest/entryId/1_gb6tjmle/protocol/https/format/applehttp/a.m3u8
 
+#EXTINF:-1 tvg-id="UN24.ve" tvg-name="UN24" group-title="News" tvg-language="spa" tvg-quality="720p",UN24
+#EXTVLCOPT:http-referrer=https://un24.tv/
+https://59d39900ebfb8.streamlock.net/untv-720/untv-720/playlist.m3u8
+
 #EXTINF:-1 tvg-id="UNETV.hn" tvg-name="UNE TV" group-title="News" tvg-language="spa" tvg-quality="1080p",UNE TV
 http://45.166.93.156:9999/play/a0jo/index.m3u8
 
@@ -6581,6 +6603,9 @@ https://player.smotrim.ru/iframe/stream/live_id/0487fd79-60e6-4333-a545-909d6e01
 
 #EXTINF:-1 tvg-id="VestiFM.ru" tvg-name="Vesti FM" group-title="News" tvg-language="rus" tvg-quality="720p",Vesti FM
 https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8
+
+#EXTINF:-1 tvg-id="VinhLongTV1.vn" tvg-name="Vinh Long TV 1" group-title="General;News" tvg-language="vie" tvg-quality="576p",Vinh Long TV 1
+http://125hvt.ddns.net:21585/thvl1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="VinhLongTV1.vn" tvg-name="Vinh Long TV 1" group-title="General;News" tvg-language="vie" tvg-quality="720p",Vinh Long TV 1
 https://dethich.pw/thvl1/index.m3u8

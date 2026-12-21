@@ -48,6 +48,9 @@ https://jmp2.uk/plu-62bdaa32a1b2fd00076693e8.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a03r
 
+#EXTINF:-1 tvg-id="History.us" tvg-name="History" group-title="Documentary" tvg-language="eng" tvg-quality="360p",History
+http://edge02.cdn.omxx.net/live/en/us/unit/history/index.m3u8
+
 #EXTINF:-1 tvg-id="InkMaster.us" tvg-name="Ink Master" group-title="Documentary" tvg-language="eng" tvg-quality="480i",Ink Master
 https://jmp2.uk/plu-60807fd5db701400078219c2.m3u8
 

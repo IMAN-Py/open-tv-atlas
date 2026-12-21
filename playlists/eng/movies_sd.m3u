@@ -176,9 +176,18 @@ https://jmp2.uk/plu-5b4e94282d4ec87bdcbb87cd.m3u8
 #EXTINF:-1 tvg-id="Runtime.us" tvg-name="Runtime" group-title="Movies" tvg-language="eng" tvg-quality="480i",Runtime
 https://jmp2.uk/plu-62c5d32e2c48f9000715b6e9.m3u8
 
+#EXTINF:-1 tvg-id="Showtime2.us" tvg-name="Showtime 2" group-title="Movies;Series" tvg-language="eng" tvg-quality="480p",Showtime 2
+http://edge02.cdn.omxx.net/live/en/us/unit/showtime_2/index.m3u8
+
+#EXTINF:-1 tvg-id="ShowtimeShowcase.us" tvg-name="Showtime Showcase" group-title="Movies" tvg-language="eng" tvg-quality="480p",Showtime Showcase
+http://edge02.cdn.omxx.net/live/en/us/unit/showtime_showcase/index.m3u8
+
 #EXTINF:-1 tvg-id="StarChannel.bg" tvg-name="Star Channel" group-title="Movies" tvg-language="bul;eng" tvg-quality="576i",Star Channel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a0c9
+
+#EXTINF:-1 tvg-id="StarzEdge.us" tvg-name="Starz Edge" group-title="Movies" tvg-language="eng;spa" tvg-quality="480p",Starz Edge
+http://edge02.cdn.omxx.net/live/en/us/unit/starz_edge/index.m3u8
 
 #EXTINF:-1 tvg-id="TCM.us" tvg-name="TCM" group-title="Classic;Movies" tvg-language="eng" tvg-quality="432p",TCM
 https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_3_1928000.m3u8

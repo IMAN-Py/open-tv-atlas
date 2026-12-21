@@ -4,7 +4,7 @@
 
 Find free Turkish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**177 channels · 202 stream entries**
+**178 channels · 203 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 202 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u` |
-| HD | 180 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/hd.m3u` |
+| All channels | 203 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u` |
+| HD | 181 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/hd.m3u` |
 | SD / unknown | 22 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/sd.m3u` |
 
 <a id="categories"></a>
@@ -25,7 +25,7 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 13 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/sports.m3u` |
+| Sports | 14 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/sports.m3u` |
 | Movies | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/movies.m3u` |
 | News | 21 | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/news.m3u` |
 | Music | 14 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/music.m3u` |
@@ -74,6 +74,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | beIN Sports 1 Turk | beINSports1Turk.tr | 1080p | 1 |
 | beIN Sports 2 Turk | beINSports2Turk.tr | 1080p | 1 |
 | beIN Sports 3 Turk | beINSports3Turk.tr | 1080p | 1 |
+| beIN Sports 4 Turk | beINSports4Turk.tr | 1080p | 1 |
 | Benguturk TV | BenguturkTV.tr | 720p | 1 |
 | Beyaz TV | BeyazTV.tr | 1080p | 1 |
 | Bi Kanal | BiKanal.tr | 1080p | 1 |

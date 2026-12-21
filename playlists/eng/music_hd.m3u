@@ -126,6 +126,9 @@ https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="JuiceTV.nz" tvg-name="Juice TV" group-title="Music" tvg-language="eng" tvg-quality="1080p",Juice TV
 https://juicex.nz/hls/mystream.m3u8
 
+#EXTINF:-1 tvg-id="JuiceTV.nz" tvg-name="Juice TV" group-title="Music" tvg-language="eng" tvg-quality="1080p",Juice TV
+https://ptvlive.kordia.net.nz/out/v1/3fc2254c865a457c8d7fbbce227a2aae/index.m3u8
+
 #EXTINF:-1 tvg-id="KaraokeChannel.il" tvg-name="Karaoke Channel" group-title="Music" tvg-language="eng;heb" tvg-quality="1080p",Karaoke Channel
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/karaoke/live.livx/playlist.m3u8
 
@@ -149,6 +152,9 @@ https://d18fcxaqfnwjhj.cloudfront.net/CDN_Ingest/MCN6_MUSIC.smil/Playlist.m3u8
 
 #EXTINF:-1 tvg-id="MemoriasTVClassic.co" tvg-name="Memorias TV Classic" group-title="Music" tvg-language="eng;spa" tvg-quality="1080p",Memorias TV Classic
 http://190.60.41.52:25000/play/a050/index.m3u8
+
+#EXTINF:-1 tvg-id="Mezzo.fr" tvg-name="Mezzo" group-title="Music" tvg-language="eng;fra" tvg-quality="1080p",Mezzo
+http://edge02.cdn.omxx.net/live/fr/fr/unit/mezzo/index.m3u8
 
 #EXTINF:-1 tvg-id="MovieMusicbyStingray.ca" tvg-name="Movie Music by Stingray" group-title="Music" tvg-language="eng" tvg-quality="1080p",Movie Music by Stingray
 https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8
@@ -294,6 +300,9 @@ https://cdnlive.myspirit.tv/LS-ATL-43240-2/index.m3u8
 #EXTINF:-1 tvg-id="Star101FM.gu" tvg-name="Star 101 FM" group-title="Music" tvg-language="eng" tvg-quality="720p",Star 101 FM
 https://live2.tensila.com/knut-v-1.choice/hls/master.m3u8
 
+#EXTINF:-1 tvg-id="StingrayAlternative.ca" tvg-name="Stingray Alternative" group-title="Music" tvg-language="eng" tvg-quality="1080p",Stingray Alternative
+https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8
+
 #EXTINF:-1 tvg-id="StingrayCityscapes.ca" tvg-name="Stingray Cityscapes" group-title="Music" tvg-language="eng" tvg-quality="1080p",Stingray Cityscapes
 https://aka-live1050.delivery.roku.com/7572d640-7373-4137-8b14-a3afff395349/t2-origin/out/v1/live.m3u8
 
@@ -356,9 +365,6 @@ https://lotus.stingray.com/manifest/ose-142ads-montreal/samsungtvplus/master.m3u
 
 #EXTINF:-1 tvg-id="StingrayPopAdult.ca" tvg-name="Stingray Pop Adult" group-title="Music" tvg-language="eng" tvg-quality="1080p",Stingray Pop Adult
 https://lotus.stingray.com/manifest/ose-104ads-montreal/samsungtvplus/master.m3u8
-
-#EXTINF:-1 tvg-id="StingrayRockAlternative.ca" tvg-name="Stingray Rock Alternative" group-title="Music" tvg-language="eng" tvg-quality="1080p",Stingray Rock Alternative
-https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8
 
 #EXTINF:-1 tvg-id="StingrayRomanceLatino.ca" tvg-name="Stingray Romance Latino" group-title="Music" tvg-language="eng" tvg-quality="1080p",Stingray Romance Latino
 https://lotus.stingray.com/manifest/ose-202ads-montreal/samsungtvplus/master.m3u8

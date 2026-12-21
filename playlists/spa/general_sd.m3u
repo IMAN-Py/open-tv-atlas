@@ -132,9 +132,6 @@ https://www.canal10.com.ni/envivo
 #EXTINF:-1 tvg-id="Canal11TuTV.sv" tvg-name="Canal 11 TuTV" group-title="General" tvg-language="spa" tvg-quality="349p",Canal 11 TuTV
 https://stream.giostreaming.app/canal11/canal11.m3u8
 
-#EXTINF:-1 tvg-id="Canal12.ni" tvg-name="Canal 12" group-title="General" tvg-language="spa" tvg-quality="576p",Canal 12
-http://45.228.234.9:8000/play/a06s/index.m3u8
-
 #EXTINF:-1 tvg-id="Canal15ElZamorano.sv" tvg-name="Canal 15 El Zamorano" group-title="General" tvg-language="spa" tvg-quality="576i",Canal 15 El Zamorano
 https://vdo.tecnoservix.stream:3007/live/canal15zamoranolive.m3u8
 
@@ -270,6 +267,9 @@ https://617c5175c970b.streamlock.net:4444/13max2/live13maxtv2026/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CTV.bo" tvg-name="CTV" group-title="General" tvg-language="spa" tvg-quality="480i",CTV
 https://live.ctvbolivia.com/hls/ctv.m3u8
+
+#EXTINF:-1 tvg-id="Cuatro.es" tvg-name="Cuatro" group-title="General" tvg-language="spa" tvg-quality="576p",Cuatro
+http://edge02.cdn.omxx.net/live/es/es/unit/cuatro_fhd/index.m3u8
 
 #EXTINF:-1 tvg-id="CVVisionTV.do" tvg-name="CV Vision TV" group-title="General" tvg-language="spa" tvg-quality="288p",CV Vision TV
 https://eu1.servers10.com:8081/8128/index.m3u8
@@ -585,6 +585,9 @@ https://teleola.ddns.net/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="TelePosadas.ar" tvg-name="Tele Posadas" group-title="General" tvg-language="spa" tvg-quality="576p",Tele Posadas
 https://iptv.ixfo.com.ar:30443/live/TelePosadasTv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TelePosadas.ar" tvg-name="Tele Posadas" group-title="General" tvg-language="spa" tvg-quality="576p",Tele Posadas
+https://lbgo.bozztv.com/giatv/giatv-teleposadastv/teleposadastv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TeleAragua.ve" tvg-name="TeleAragua" group-title="General" tvg-language="spa" tvg-quality="480p",TeleAragua
 http://45.173.198.59:8080/hls/nginx3.m3u8?tla=

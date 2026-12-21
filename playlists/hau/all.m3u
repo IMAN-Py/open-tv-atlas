@@ -8,6 +8,9 @@ https://live20.bozztv.com/dvrfl06/astv/astv-douniatv/index.m3u8
 #EXTINF:-1 tvg-id="HMTV.ng" tvg-name="HMTV" group-title="Music" tvg-language="eng;hau" tvg-quality="720p",HMTV
 https://customer-yzxu6n447dx2x45h.cloudflarestream.com/f255a1e5ef17a8277e15e5f409951e98/manifest/video.m3u8
 
+#EXTINF:-1 tvg-id="SaraouniaTV.ne" tvg-name="Saraounia TV" group-title="General" tvg-language="dje;fra;hau" tvg-quality="576i",Saraounia TV
+https://live20.bozztv.com/dvrfl06/astv/astv-saraouna/index.m3u8
+
 #EXTINF:-1 tvg-id="TalTV.ne" tvg-name="Tal TV" group-title="Entertainment" tvg-language="dje;fra;hau;tmh" tvg-quality="1080p",Tal TV
 https://mediaserver1.castpin.com/hls/taltv/index.m3u8
 

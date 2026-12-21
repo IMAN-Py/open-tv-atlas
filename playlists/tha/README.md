@@ -4,7 +4,7 @@
 
 Find free Thai live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**74 channels · 97 stream entries**
+**74 channels · 98 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/tha/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 97 | `https://iman-py.github.io/open-tv-atlas/playlists/tha/all.m3u` |
+| All channels | 98 | `https://iman-py.github.io/open-tv-atlas/playlists/tha/all.m3u` |
 | HD | 55 | `https://iman-py.github.io/open-tv-atlas/playlists/tha/hd.m3u` |
-| SD / unknown | 42 | `https://iman-py.github.io/open-tv-atlas/playlists/tha/sd.m3u` |
+| SD / unknown | 43 | `https://iman-py.github.io/open-tv-atlas/playlists/tha/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -33,7 +33,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Entertainment | 6 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/tha/entertainment.m3u` |
 | Animation | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tha/animation.m3u` |
 | Education | 18 | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/tha/education.m3u` |
-| General | 15 | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/tha/general.m3u` |
+| General | 15 | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/tha/general.m3u` |
 | Legislative | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tha/legislative.m3u` |
 | Religious | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/tha/religious.m3u` |
 
@@ -83,7 +83,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Lanthung TV | LanthungTV.th | 576p | 1 |
 | Mangorn | Mangorn.th | 720p | 1 |
 | Maya Channel | MayaChannel.th | 576i | 1 |
-| MCOT HD | MCOTHD.th | 576i, 576p | 2 |
+| MCOT HD | MCOTHD.th | 576i, 576p | 3 |
 | MONO 29 | MONO29.th | 576i, 576p | 3 |
 | NAT TV | NATTV.us | 1080p | 1 |
 | Nation TV | NationTV.th | 576i, 576p | 2 |

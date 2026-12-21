@@ -4,7 +4,7 @@
 
 Find free Arabic live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**458 channels · 605 stream entries**
+**466 channels · 616 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 605 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u` |
-| HD | 495 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/hd.m3u` |
-| SD / unknown | 110 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/sd.m3u` |
+| All channels | 616 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u` |
+| HD | 503 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/hd.m3u` |
+| SD / unknown | 113 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,23 +25,23 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 47 | 47 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/sports.m3u` |
-| Movies | 18 | 20 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/movies.m3u` |
-| News | 87 | 148 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/news.m3u` |
-| Music | 27 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/music.m3u` |
+| Sports | 47 | 48 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/sports.m3u` |
+| Movies | 20 | 22 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/movies.m3u` |
+| News | 88 | 149 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/news.m3u` |
+| Music | 27 | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/music.m3u` |
 | Kids | 20 | 22 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/kids.m3u` |
 | Documentary | 8 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/documentary.m3u` |
 | Series | 10 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/series.m3u` |
-| Entertainment | 13 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/entertainment.m3u` |
+| Entertainment | 15 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/entertainment.m3u` |
 | Animation | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/animation.m3u` |
 | Business | 5 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/business.m3u` |
 | Classic | 2 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/classic.m3u` |
 | Comedy | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/comedy.m3u` |
 | Cooking | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/cooking.m3u` |
-| Culture | 9 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/culture.m3u` |
+| Culture | 10 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/culture.m3u` |
 | Education | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/education.m3u` |
 | Family | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/family.m3u` |
-| General | 99 | 148 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/general.m3u` |
+| General | 103 | 152 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/general.m3u` |
 | Lifestyle | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/lifestyle.m3u` |
 | Religious | 78 | 93 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/religious.m3u` |
 
@@ -52,6 +52,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Channel | Channel ID | Reported quality | Streams |
 | --- | --- | --- | ---: |
 | 2M | 2M.ma | 576p | 1 |
+| 2M MENA | 2MMENA.ma | 576p | 1 |
 | 2M Monde | 2MMonde.ma | 1080i, 1080p, 360p | 3 |
 | 3.16 Channel | 316Channel.sa | 1080p | 1 |
 | 4Kids TV | 4KidsTV.dz | 1080p | 1 |
@@ -61,6 +62,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Afaq TV | AfaqTV.iq | 576i | 1 |
 | Afghanistan International | AfghanistanInternational.uk | 720p | 1 |
 | Aflam | Aflam.sa | 1080p | 1 |
+| Aflam TV | AflamTV.ma | 720p | 1 |
 | Aghani Aghani TV | AghaniAghaniTV.lb | 1080p | 1 |
 | Aghapy TV | AghapyTV.eg | 1080p | 1 |
 | AIC TV | AICTV.ye | 576p | 1 |
@@ -240,7 +242,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | CBC Sofra | CBCSofra.eg | 720p | 1 |
 | CGTN Arabic | CGTNArabic.cn | 1080p, 576i | 2 |
 | Ch4Teen Documentary | Ch4TeenDocumentary.kw | 1080p | 1 |
-| Chada TV | ChadaTV.ma | 720p | 2 |
+| Chada TV | ChadaTV.ma | 576p, 720p | 3 |
 | Channel8 | Channel8.iq | 720p | 1 |
 | Charity TV | CharityTV.lb | 1080p | 2 |
 | Cinema 1 | Cinema1.ae | 540p | 1 |
@@ -264,7 +266,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | El Radio 9090 FM | ElRadio9090FM.eg | 480p | 1 |
 | El Watania 1 | ElWatania1.tn | 1080i, 1080p | 3 |
 | El Watania 2 | ElWatania2.tn | 1080p | 1 |
-| El-Heddaf TV | ElHeddafTV.dz | 1080p | 1 |
+| El-Heddaf TV | ElHeddafTV.dz | 1080p | 2 |
 | Elbeshara GTV | ElbesharaGTV.us | 1080p | 1 |
 | Elhiwar Ettounsi TV | ElhiwarEttounsiTV.tn | 720p | 1 |
 | Elsharq TV | ElsharqTV.tr | 1080p | 1 |
@@ -330,6 +332,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Kurdistan TV | KurdistanTV.iq | 720p | 1 |
 | Kurdsat | Kurdsat.iq | 1080p, 576p | 2 |
 | Kurdsat News | KurdsatNews.iq | 1080p | 1 |
+| Laayoune TV | LaayouneTV.ma | 720p | 1 |
 | Lana TV | LanaTV.lb | 576p | 1 |
 | LBC | LBC.sa | 1080p, 540p, 576p | 3 |
 | LBC International | LBCInternational.lb | 1080p | 1 |
@@ -353,10 +356,12 @@ Availability is not verified. Use your browser’s Find command to search this t
 | MBC 1 | MBC1.ae | 1080p | 1 |
 | MBC 1 Egypt | MBC1Egypt.eg | 1080p | 1 |
 | MBC 1 USA | MBC1USA.us | 1080p | 1 |
+| MBC 2 | MBC2.ae | 1080p | 1 |
 | MBC 3 | MBC3.ae | 1080p | 2 |
 | MBC 3 USA | MBC3USA.us | 1080p | 1 |
 | MBC 4 | MBC4.ae | 1080p | 1 |
 | MBC 5 | MBC5.ae | 1080p | 1 |
+| MBC Action | MBCAction.ae | 1080p | 2 |
 | MBC Bollywood | MBCBollywood.ae | 1080p | 1 |
 | MBC Drama | MBCDrama.ae | 1080p | 1 |
 | MBC Drama USA | MBCDramaUSA.us | 1080p | 1 |
@@ -366,7 +371,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | MBC Masr Drama | MBCMasrDrama.sa | 1080p | 1 |
 | MBC Masr USA | MBCMasrUSA.us | 1080p | 1 |
 | MBC Max | MBCMax.sa | 1080p | 1 |
-| MBC Mood | MBCMood.sa | 1080p | 1 |
+| MBC Mood | MBCMood.sa | 1080p | 2 |
 | MBC+ Drama | MBCPlusDrama.sa | 1080p | 2 |
 | MBC+ Variety | MBCPlusVariety.ae | 1080p | 1 |
 | Medi1TV Arabic | Medi1TVArabic.ma | 1080p | 2 |
@@ -389,7 +394,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | MTA3 Al-Arabia | MTA3AlArabia.uk | 1080p | 1 |
 | MTA6 Asia | MTA6Asia.uk | 1080p | 1 |
 | MTA7 Asia | MTA7Asia.uk | 1080p | 1 |
-| MTV Lebanon | MTVLebanon.lb | 1080p, 540p | 2 |
+| MTV Lebanon | MTVLebanon.lb | 540p | 1 |
 | Musawa Channel | MusawaChannel.ps | 1080p | 1 |
 | Muslim Network TV | MuslimNetworkTV.us | 480i | 1 |
 | Nabaa TV | NabaaTV.lb | 720p | 3 |
@@ -482,10 +487,12 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Syrian News Channel | SyrianNewsChannel.sy | 1080p | 1 |
 | Taha TV | TahaTV.lb | 576p | 1 |
 | Takbeer TV | TakbeerTV.uk | 720p | 1 |
+| Tamazight TV | TamazightTV.ma | 576p | 1 |
 | Tanasuh TV | TanasuhTV.ly | 1080p | 3 |
 | Tarab | Tarab.sa | 1080p | 1 |
 | Tayba TV | TaybaTV.sd | 576p | 1 |
 | Tele Liban | TeleLiban.lb | 720p | 1 |
+| Tele Maroc | TeleMaroc.ma | 1080p | 1 |
 | Tele Tchad | TeleTchad.td | 1080p, 576i | 2 |
 | Telvza TV | TelvzaTV.tn | 720p | 1 |
 | Thaqalayn TV | ThaqalaynTV.tr | 480p | 1 |
@@ -493,6 +500,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TRT Arabi | TRTArabi.tr | 1080p | 1 |
 | Tunisna TV | TunisnaTV.tn | 576p | 1 |
 | Turkmenistan | Turkmenistan.tm | 406p | 2 |
+| TV1 | TV1.dz | 1080p | 1 |
 | TV2 | TV2.dz | 1080p, 576i | 3 |
 | TV3 | TV3.dz | 1080p | 1 |
 | UNews | UNews.lb | 1080p | 1 |

@@ -4,7 +4,7 @@
 
 Find free Central Atlas Tamazight live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**1 channels · 1 stream entries**
+**2 channels · 2 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/tzm/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tzm/all.m3u` |
+| All channels | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tzm/all.m3u` |
 | HD | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tzm/hd.m3u` |
-| SD / unknown | 0 | No matching streams |
+| SD / unknown | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tzm/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -26,6 +26,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Culture | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tzm/culture.m3u` |
+| General | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tzm/general.m3u` |
 
 ## Included channels
 
@@ -34,3 +35,4 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Channel | Channel ID | Reported quality | Streams |
 | --- | --- | --- | ---: |
 | StoryChannel TV | StoryChannelTV.ma | 720p | 1 |
+| Tamazight TV | TamazightTV.ma | 576p | 1 |

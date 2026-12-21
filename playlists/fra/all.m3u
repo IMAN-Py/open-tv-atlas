@@ -61,6 +61,9 @@ https://tvlocales-live.freecaster.com/live/95d2f733-1bc2-4bd5-9b96-c53ed3fc450f/
 #EXTINF:-1 tvg-id="ADNTVPlus.fr" tvg-name="ADN TV+" group-title="Animation" tvg-language="fra" tvg-quality="720p",ADN TV+
 https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/adn.m3u8
 
+#EXTINF:-1 tvg-id="AflamTV.ma" tvg-name="Aflam TV" group-title="Movies" tvg-language="ara;fra" tvg-quality="720p",Aflam TV
+http://edge02.cdn.omxx.net/live/ar/ma/xx/aflam/index.m3u8
+
 #EXTINF:-1 tvg-id="Africa24.fr" tvg-name="Africa 24" group-title="News" tvg-language="fra" tvg-quality="1080p",Africa 24
 https://africa24.vedge.infomaniak.com/livecast/ik:africa24/manifest.m3u8
 
@@ -901,6 +904,9 @@ https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a
 #EXTINF:-1 tvg-id="LEquipe.fr" tvg-name="L'Equipe" group-title="Sports" tvg-language="fra" tvg-quality="1080p",L'Equipe
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/l_equipe/live.livx/playlist.m3u8
 
+#EXTINF:-1 tvg-id="LaayouneTV.ma" tvg-name="Laayoune TV" group-title="General" tvg-language="ara;fra" tvg-quality="720p",Laayoune TV
+http://edge02.cdn.omxx.net/live/ar/ma/xx/laayoune/index.m3u8
+
 #EXTINF:-1 tvg-id="LauraDaveMediaTV.cm" tvg-name="Laura Dave Media TV" group-title="General" tvg-language="fra" tvg-quality="720p",Laura Dave Media TV
 https://streaming.lauradavemedia.com/ldm/index.m3u8
 
@@ -1040,16 +1046,8 @@ https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist_d
 #EXTINF:-1 tvg-id="Melody.fr" tvg-name="Melody" group-title="Music" tvg-language="fra" tvg-quality="720p",Melody
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/melody/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Mezzo.fr" tvg-name="Mezzo" group-title="Music" tvg-language="eng;fra" tvg-quality="576i",Mezzo
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://92.180.26.103/stream/62/index.m3u8
-
-#EXTINF:-1 tvg-id="MezzoLive.fr" tvg-name="Mezzo Live" group-title="Music" tvg-language="eng;fra" tvg-quality="576i",Mezzo Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://45.84.187.172:3001/udp/239.10.10.76:5000
-
-#EXTINF:-1 tvg-id="MezzoLive.fr" tvg-name="Mezzo Live" group-title="Music" tvg-language="eng;fra" tvg-quality="576i",Mezzo Live
-https://test.946985.filegear-sg.me/proxy/749755700e4ed9c6
+#EXTINF:-1 tvg-id="Mezzo.fr" tvg-name="Mezzo" group-title="Music" tvg-language="eng;fra" tvg-quality="1080p",Mezzo
+http://edge02.cdn.omxx.net/live/fr/fr/unit/mezzo/index.m3u8
 
 #EXTINF:-1 tvg-id="MGGTV.fr" tvg-name="MGG TV" group-title="Sports" tvg-language="fra" tvg-quality="576i",MGG TV
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mgg_tv/live.livx/playlist.m3u8
@@ -1168,6 +1166,10 @@ https://jmp2.uk/plu-6380c94947c72b0007ee9a13.m3u8
 
 #EXTINF:-1 tvg-id="ONETV.cd" tvg-name="ONE-TV" group-title="Religious" tvg-language="fra" tvg-quality="720p",ONE-TV
 https://core.live-apc.eu:5443/LiveApp/streams/backup.m3u8
+
+#EXTINF:-1 tvg-id="ORTBTV.bj" tvg-name="ORTB TV" group-title="General" tvg-language="bba;fon;fra;ful;gej;guw" tvg-quality="1080i",ORTB TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36
+https://strhls.streamakaci.tv/ortb/ortb1-multi/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ORTM1.ml" tvg-name="ORTM 1" group-title="General" tvg-language="bam;fra" tvg-quality="540p",ORTM 1
 http://69.64.57.208/ortm/playlist.m3u8
@@ -1424,7 +1426,7 @@ http://197.243.19.131:1935/rtv25/rtv/chunklist.m3u8
 #EXTINF:-1 tvg-id="RwandaTV.rw" tvg-name="Rwanda TV" group-title="General" tvg-language="eng;fra;kin" tvg-quality="480p",Rwanda TV
 https://5c46fa289c89f.streamlock.net/rtv25/rtv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="SaraouniaTV.ne" tvg-name="Saraounia TV" group-title="General" tvg-language="fra" tvg-quality="576i",Saraounia TV
+#EXTINF:-1 tvg-id="SaraouniaTV.ne" tvg-name="Saraounia TV" group-title="General" tvg-language="dje;fra;hau" tvg-quality="576i",Saraounia TV
 https://live20.bozztv.com/dvrfl06/astv/astv-saraouna/index.m3u8
 
 #EXTINF:-1 tvg-id="SavaneTV.bf" tvg-name="Savane TV" group-title="General" tvg-language="fra;mos" tvg-quality="576i",Savane TV
@@ -1546,6 +1548,9 @@ http://66.175.238.147:1935/live/myStream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TeleLouange.ht" tvg-name="Tele Louange" group-title="Religious" tvg-language="fra;hat" tvg-quality="1080p",Tele Louange
 https://5790d294af2dc.streamlock.net/8124/8124/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TeleMaroc.ma" tvg-name="Tele Maroc" group-title="Culture;Entertainment;News" tvg-language="ara;fra" tvg-quality="1080p",Tele Maroc
+http://edge02.cdn.omxx.net/live/ar/ma/xx/tele_maroc/index.m3u8
 
 #EXTINF:-1 tvg-id="TeleMB.be" tvg-name="Tele MB" group-title="Uncategorized" tvg-language="fra" tvg-quality="504p",Tele MB
 https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/d14f1e64/index.m3u8
@@ -1821,6 +1826,9 @@ https://production-fast-mcrtv.content.okast.tv/channels/2116dc08-1959-465d-857f-
 #EXTINF:-1 tvg-id="TVMulhouse.fr" tvg-name="TV Mulhouse" group-title="General" tvg-language="fra" tvg-quality="1080p",TV Mulhouse
 https://tvs.kasumay.international/hls/radiomulhouse.m3u8
 
+#EXTINF:-1 tvg-id="TV1.dz" tvg-name="TV1" group-title="General" tvg-language="ara;fra" tvg-quality="1080p",TV1
+http://edge02.cdn.omxx.net/live/ar/dz/xx/program_national/index.m3u8
+
 #EXTINF:-1 tvg-id="TV2.dz" tvg-name="TV2" group-title="General" tvg-language="ara;eng;fra" tvg-quality="1080p",TV2
 http://185.9.2.18/chid_347/index.m3u8
 
@@ -2024,6 +2032,9 @@ https://jmp2.uk/plu-62a0b114a1c8650007e93688.m3u8
 
 #EXTINF:-1 tvg-id="WalkerTexasRanger.us" tvg-name="Walker Texas Ranger" group-title="Series" tvg-language="fra" tvg-quality="576i",Walker Texas Ranger
 https://jmp2.uk/plu-635659445b4c4700076d2ad1.m3u8
+
+#EXTINF:-1 tvg-id="WarnerTV.fr" tvg-name="Warner TV" group-title="Movies" tvg-language="fra" tvg-quality="576i",Warner TV
+http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8
 
 #EXTINF:-1 tvg-id="Yaquelaveritequicompte.us" tvg-name="Y'a que la verite qui compte" group-title="Entertainment" tvg-language="fra" tvg-quality="576i",Y'a que la verite qui compte
 https://jmp2.uk/plu-612e044c970e6f00083bcf3b.m3u8

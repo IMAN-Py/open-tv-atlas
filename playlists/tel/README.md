@@ -4,7 +4,7 @@
 
 Find free Telugu live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**65 channels · 191 stream entries**
+**65 channels · 192 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/tel/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 191 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/all.m3u` |
-| HD | 78 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/hd.m3u` |
+| All channels | 192 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/all.m3u` |
+| HD | 79 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/hd.m3u` |
 | SD / unknown | 113 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/sd.m3u` |
 
 <a id="categories"></a>
@@ -28,7 +28,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Sports | 1 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/sports.m3u` |
 | Movies | 4 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/movies.m3u` |
 | News | 25 | 84 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/news.m3u` |
-| Music | 3 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/music.m3u` |
+| Music | 3 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/music.m3u` |
 | Documentary | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/documentary.m3u` |
 | Entertainment | 11 | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/entertainment.m3u` |
 | Comedy | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/comedy.m3u` |
@@ -67,7 +67,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | ETV Comedy | ETVComedy.in | 1080p | 2 |
 | ETV Josh | ETVJosh.in | 1080p | 2 |
 | ETV Life | ETVLife.in | 1080p | 3 |
-| ETV Music | ETVMusic.in | 1080p | 4 |
+| ETV Music | ETVMusic.in | 1080p | 5 |
 | ETV News | ETVNews.in | 1080p | 1 |
 | ETV Plus | ETVPlus.in | 1080p, 396p | 5 |
 | ETV Telangana | ETVTelangana.in | 1080p, 720p | 4 |

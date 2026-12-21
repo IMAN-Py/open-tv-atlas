@@ -71,6 +71,9 @@ https://1011154949.vnns.net/CDN-FPT02/HTV7-HD-1080p/playlist.m3u8
 #EXTINF:-1 tvg-id="HTV7.vn" tvg-name="HTV7" group-title="General" tvg-language="vie" tvg-quality="720p",HTV7
 https://dethich.pw/htv7/index.m3u8
 
+#EXTINF:-1 tvg-id="HTV7.vn" tvg-name="HTV7" group-title="General" tvg-language="vie" tvg-quality="1080p",HTV7
+https://freem3u.xyz/api/live/play.m3u8?vid=193
+
 #EXTINF:-1 tvg-id="HTV9.vn" tvg-name="HTV9" group-title="General;News" tvg-language="vie" tvg-quality="720p",HTV9
 https://dethich.pw/htv9/index.m3u8
 
@@ -80,8 +83,14 @@ https://freem3u.xyz/api/live/play.m3u8?vid=194
 #EXTINF:-1 tvg-id="LangSonTV.vn" tvg-name="Lang Son TV" group-title="General" tvg-language="vie" tvg-quality="720p",Lang Son TV
 https://stream.langsontv.vn/live/285c78da0c246524c90917842f8de03bd21/playlist.m3u8
 
+#EXTINF:-1 tvg-id="LaoCaiTV.vn" tvg-name="Lao Cai TV" group-title="General" tvg-language="vie" tvg-quality="1080p",Lao Cai TV
+https://live.baolaocai.vn/channel2/stream.m3u8
+
 #EXTINF:-1 tvg-id="NgheAnTV.vn" tvg-name="Nghe An TV" group-title="General" tvg-language="vie" tvg-quality="720p",Nghe An TV
 https://67tz1gnwrvxic.cmccdn.net/hls/NGHEANTV/03.m3u8
+
+#EXTINF:-1 tvg-id="NgheAnTV.vn" tvg-name="Nghe An TV" group-title="General" tvg-language="vie" tvg-quality="1080p",Nghe An TV
+https://live.mediatech.vn/live/2859591eef2e92249b682db021f4247c364/chunklist.m3u8
 
 #EXTINF:-1 tvg-id="OhMuangLaoTV.la" tvg-name="Oh Muang Lao TV" group-title="General" tvg-language="vie" tvg-quality="720p",Oh Muang Lao TV
 https://livefta.malimarcdn.com/ftaedge00/ohmuanglao.stream/playlist.m3u8

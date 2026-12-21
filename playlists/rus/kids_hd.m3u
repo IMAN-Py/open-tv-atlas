@@ -33,6 +33,12 @@ http://88.212.15.50/live/test_telekanal_o/playlist.m3u8
 #EXTINF:-1 tvg-id="RUTVKids.ru" tvg-name="RU.TV Kids" group-title="Kids" tvg-language="rus" tvg-quality="720p",RU.TV Kids
 https://rutvkids.ru/live/efir/index.m3u8
 
+#EXTINF:-1 tvg-id="SmileTV.ru" tvg-name="Smile TV" group-title="Kids" tvg-language="rus" tvg-quality="720p",Smile TV
+https://5d23269b3ec0c.streamlock.net/WEB_Smilik/ngrp:Smilik.stream-adaptive/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SmileTV.ru" tvg-name="Smile TV" group-title="Kids" tvg-language="rus" tvg-quality="1080i",Smile TV
+https://5f05e059699ae.streamlock.net/WEB_Smilik/ngrp:Smilik.stream-adaptive/playlist.m3u8
+
 #EXTINF:-1 tvg-id="Smotrim100Detskoe.ru" tvg-name="Smotrim 100% Detskoe" group-title="Kids" tvg-language="rus" tvg-quality="720p",Smotrim 100% Detskoe
 https://stream.smotrim.ru/hls/fasttv05/playlist_3.m3u8
 

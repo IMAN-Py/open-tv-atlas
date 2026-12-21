@@ -126,6 +126,12 @@ https://rutvkids.ru/live/efir/index.m3u8
 #EXTINF:-1 tvg-id="Ryzhiy.ru" tvg-name="Ryzhiy" group-title="Kids" tvg-language="rus" tvg-quality="576p",Ryzhiy
 http://31.148.48.15/Rizhiy/index.m3u8
 
+#EXTINF:-1 tvg-id="SmileTV.ru" tvg-name="Smile TV" group-title="Kids" tvg-language="rus" tvg-quality="720p",Smile TV
+https://5d23269b3ec0c.streamlock.net/WEB_Smilik/ngrp:Smilik.stream-adaptive/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SmileTV.ru" tvg-name="Smile TV" group-title="Kids" tvg-language="rus" tvg-quality="1080i",Smile TV
+https://5f05e059699ae.streamlock.net/WEB_Smilik/ngrp:Smilik.stream-adaptive/playlist.m3u8
+
 #EXTINF:-1 tvg-id="Smotrim100Detskoe.ru" tvg-name="Smotrim 100% Detskoe" group-title="Kids" tvg-language="rus" tvg-quality="576i",Smotrim 100% Detskoe
 https://player.smotrim.ru/iframe/stream/live_id/29d87e02-f367-48b1-b63e-6ce7923ab089
 

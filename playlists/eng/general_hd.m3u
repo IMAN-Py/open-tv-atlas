@@ -687,6 +687,9 @@ https://reflect-vod-fcgov.cablecast.tv/live-9/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-id="FilAmTVNetwork.us" tvg-name="FilAmTV Network" group-title="General" tvg-language="eng;tgl" tvg-quality="1080p",FilAmTV Network
 https://cdn.vegasplus.us/vegas/ftv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Fox.us" tvg-name="Fox" group-title="General" tvg-language="eng" tvg-quality="1080p",Fox
+http://23.237.104.27:8080/USA_FOX/index.m3u8
+
 #EXTINF:-1 tvg-id="Fox.us" tvg-name="Fox" group-title="General" tvg-language="eng" tvg-quality="720p",Fox
 http://stream.cammonitorplus.net/1799/index.m3u8
 

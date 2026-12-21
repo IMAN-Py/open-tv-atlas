@@ -4,7 +4,7 @@
 
 Browse live family channels from the iptv-org collection. Use the worldwide M3U playlist or choose a language below. English appears first, followed by Farsi, then the other available languages.
 
-**52 channels · 104 stream entries**
+**53 channels · 105 stream entries**
 
 ## All languages
 
@@ -18,7 +18,7 @@ https://iman-py.github.io/open-tv-atlas/categories/family.m3u
 
 | Language | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| [English](../playlists/eng/README.md) | 18 | 40 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/family.m3u` |
+| [English](../playlists/eng/README.md) | 19 | 41 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/family.m3u` |
 | [فارسی · Farsi / Persian](../playlists/fas/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/family.m3u` |
 | [Arabic](../playlists/ara/README.md) | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/family.m3u` |
 | [Bengali](../playlists/ben/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/family.m3u` |

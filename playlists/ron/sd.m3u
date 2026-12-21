@@ -105,15 +105,6 @@ https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/crymeinv2/usergen9o4
 #EXTINF:-1 tvg-id="DeParintiro.ro" tvg-name="DeParinti.ro" group-title="Education;Kids" tvg-language="ron" tvg-quality="576p",DeParinti.ro
 https://live77cdn2.antenaplay.ro/live2_fast/ch4/stream.m3u8
 
-#EXTINF:-1 tvg-id="DigiAnimalWorld.ro" tvg-name="Digi Animal World" group-title="Outdoor" tvg-language="ron" tvg-quality="480p",Digi Animal World
-https://live.colatvromania.com/digianimalw/manifest
-
-#EXTINF:-1 tvg-id="DigiLife.ro" tvg-name="Digi Life" group-title="Uncategorized" tvg-language="ron" tvg-quality="480p",Digi Life
-https://live.colatvromania.com/digilife/manifest
-
-#EXTINF:-1 tvg-id="DigiWorld.ro" tvg-name="Digi World" group-title="General" tvg-language="ron" tvg-quality="480p",Digi World
-https://live.colatvromania.com/digiworld/manifest
-
 #EXTINF:-1 tvg-id="DisneyChannel.ro" tvg-name="Disney Channel" group-title="Kids" tvg-language="ron" tvg-quality="576i",Disney Channel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
 #EXTVLCOPT:http-referrer=https://cool-tv.net/
@@ -281,9 +272,6 @@ https://live77cdn2.antenaplay.ro/live_ObservatorNews/live_ObservatorNews.m3u8
 #EXTINF:-1 tvg-id="OrizontTV.ro" tvg-name="Orizont TV" group-title="Music" tvg-language="ron" tvg-quality="576i",Orizont TV
 https://hls01ns.antenaplay.ro/hls/orizont-tv-sd/index.m3u8
 
-#EXTINF:-1 tvg-id="PrimaComedy.ro" tvg-name="Prima Comedy" group-title="Comedy" tvg-language="ron" tvg-quality="480p",Prima Comedy
-https://live.colatvromania.com/primacomedy/manifest
-
 #EXTINF:-1 tvg-id="PrimaNews.ro" tvg-name="Prima News" group-title="News" tvg-language="ron" tvg-quality="576i",Prima News
 https://hls02ns.antenaplay.ro/hls/prima-news-hd/index.m3u8
 
@@ -302,8 +290,8 @@ http://91.235.165.117:8001/play/a080/index.m3u8
 #EXTINF:-1 tvg-id="PrimaTV.ro" tvg-name="Prima TV" group-title="General" tvg-language="ron" tvg-quality="576i",Prima TV
 http://89.44.231.73:7000/primatv
 
-#EXTINF:-1 tvg-id="ProCinema.ro" tvg-name="Pro Cinema" group-title="Movies" tvg-language="ron" tvg-quality="480p",Pro Cinema
-https://live.colatvromania.com/procinema/manifest
+#EXTINF:-1 tvg-id="ProCinema.ro" tvg-name="Pro Cinema" group-title="Movies" tvg-language="ron" tvg-quality="576i",Pro Cinema
+http://edge01.cdn.omxx.net/live/ro/ro/unit/pro_cinema/index.m3u8
 
 #EXTINF:-1 tvg-id="PROTVChisinau.md" tvg-name="PRO TV Chisinau" group-title="General;News" tvg-language="ron" tvg-quality="576p",PRO TV Chisinau
 http://178.76.68.60:7442/15/mpegts

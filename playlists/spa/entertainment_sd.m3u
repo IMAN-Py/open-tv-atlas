@@ -8,6 +8,9 @@ https://turnerlive.warnermediacdn.com/hls/live/2023185/aswest/noslate/VIDEO_3_19
 #EXTINF:-1 tvg-id="AltMediaTV.py" tvg-name="Alt Media TV" group-title="Entertainment" tvg-language="spa" tvg-quality="576i",Alt Media TV
 https://video.hostingcaaguazu.com:19360/altmedia/altmedia.m3u8
 
+#EXTINF:-1 tvg-id="AMCBreak.es" tvg-name="AMC Break" group-title="Entertainment" tvg-language="spa" tvg-quality="540p",AMC Break
+http://edge02.cdn.omxx.net/live/es/es/unit/blaze/index.m3u8
+
 #EXTINF:-1 tvg-id="AntaresTelevision.pe" tvg-name="Antares Television" group-title="Entertainment" tvg-language="spa" tvg-quality="480i",Antares Television
 https://5949aa132c8fb.streamlock.net:1963/iptvantares/liveantarestv/playlist.m3u8
 

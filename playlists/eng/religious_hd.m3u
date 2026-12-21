@@ -198,6 +198,9 @@ http://45.5.118.152:8000/play/a026/index.m3u8
 #EXTINF:-1 tvg-id="Enlace.cr" tvg-name="Enlace" group-title="Religious" tvg-language="eng;spa" tvg-quality="720p",Enlace
 https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Enlace.cr" tvg-name="Enlace" group-title="Religious" tvg-language="eng;spa" tvg-quality="720p",Enlace
+https://streaming.onnethn.com/ENLACE/playlist.m3u8
+
 #EXTINF:-1 tvg-id="EWTN.us" tvg-name="EWTN" group-title="Religious" tvg-language="eng" tvg-quality="720p",EWTN
 https://cdn3.wowza.com/1/QjRzVXJtVml5SUVx/WGJRSWxz/hls/live/playlist.m3u8
 
@@ -347,6 +350,9 @@ https://jlt-jltv-xumo.otteravision.com/jlt/jltv/jltv.m3u8
 
 #EXTINF:-1 tvg-id="JoelOsteenNetwork.us" tvg-name="Joel Osteen Network" group-title="Religious" tvg-language="eng" tvg-quality="1080p",Joel Osteen Network
 https://linear-860.frequency.stream/dist/xumo/860/hls/master/playlist.m3u8
+
+#EXTINF:-1 tvg-id="JoelOsteenNetwork.us" tvg-name="Joel Osteen Network" group-title="Religious" tvg-language="eng" tvg-quality="1080p",Joel Osteen Network
+https://linear-860.frequency.stream/mt/vizio/860/hls/master/playlist.m3u8
 
 #EXTINF:-1 tvg-id="JoshuaTV.pk" tvg-name="Joshua TV" group-title="Religious" tvg-language="eng" tvg-quality="720p",Joshua TV
 https://livecdn.live247stream.com/joshua/tv/playlist.m3u8

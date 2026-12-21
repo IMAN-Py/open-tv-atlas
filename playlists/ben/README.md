@@ -4,7 +4,7 @@
 
 Find free Bengali live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**90 channels · 155 stream entries**
+**90 channels · 156 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/ben/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 155 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/all.m3u` |
-| HD | 86 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/hd.m3u` |
+| All channels | 156 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/all.m3u` |
+| HD | 87 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/hd.m3u` |
 | SD / unknown | 69 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/sd.m3u` |
 
 <a id="categories"></a>
@@ -36,7 +36,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Classic | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/classic.m3u` |
 | Culture | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/culture.m3u` |
 | Family | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/family.m3u` |
-| General | 18 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/general.m3u` |
+| General | 18 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/general.m3u` |
 | Relax | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/relax.m3u` |
 | Religious | 9 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/religious.m3u` |
 | Travel | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/travel.m3u` |
@@ -113,7 +113,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | R Plus | RPlus.in | 1080p, 576p, 768p | 4 |
 | R Plus Gold | RPlusGold.in | 1080p, 576p, 720p | 7 |
 | Raatdin Bangla | RaatdinBangla.in | 720p | 1 |
-| Rajdhani TV | RajdhaniTV.bd | 1080p | 1 |
+| Rajdhani TV | RajdhaniTV.bd | 1080p | 2 |
 | Republic Bangla | RepublicBangla.in | 576p | 3 |
 | RTV | RTV.bd | 480p, 720p | 3 |
 | Rupashi Bangla TV | RupashiBanglaTV.bd | 720p | 1 |

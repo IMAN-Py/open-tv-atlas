@@ -899,6 +899,9 @@ https://cdn.vegasplus.us/vegas/ftv/playlist.m3u8
 #EXTINF:-1 tvg-id="FortisTV.ng" tvg-name="Fortis TV" group-title="General" tvg-language="eng" tvg-quality="576i",Fortis TV
 https://stream.fortistv.com/hls/fortis-news/index.m3u8
 
+#EXTINF:-1 tvg-id="Fox.us" tvg-name="Fox" group-title="General" tvg-language="eng" tvg-quality="1080p",Fox
+http://23.237.104.27:8080/USA_FOX/index.m3u8
+
 #EXTINF:-1 tvg-id="Fox.us" tvg-name="Fox" group-title="General" tvg-language="eng" tvg-quality="720p",Fox
 http://stream.cammonitorplus.net/1799/index.m3u8
 

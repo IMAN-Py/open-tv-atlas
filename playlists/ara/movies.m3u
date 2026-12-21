@@ -2,6 +2,9 @@
 #EXTINF:-1 tvg-id="Aflam.sa" tvg-name="Aflam" group-title="Movies" tvg-language="ara;arz" tvg-quality="1080p",Aflam
 https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
 
+#EXTINF:-1 tvg-id="AflamTV.ma" tvg-name="Aflam TV" group-title="Movies" tvg-language="ara;fra" tvg-quality="720p",Aflam TV
+http://edge02.cdn.omxx.net/live/ar/ma/xx/aflam/index.m3u8
+
 #EXTINF:-1 tvg-id="beINMovies1Premiere.qa" tvg-name="beIN Movies 1 Premiere" group-title="Movies" tvg-language="ara" tvg-quality="720p",beIN Movies 1 Premiere
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8
 
@@ -22,6 +25,9 @@ http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8
 
 #EXTINF:-1 tvg-id="iFilmArabic.ir" tvg-name="iFilm Arabic" group-title="Movies" tvg-language="ara" tvg-quality="576i",iFilm Arabic
 https://live.presstv.co.uk/hls/ifilmar.m3u8
+
+#EXTINF:-1 tvg-id="MBC2.ae" tvg-name="MBC 2" group-title="Movies" tvg-language="ara;eng" tvg-quality="1080p",MBC 2
+http://185.9.2.18/chid_375/index.m3u8
 
 #EXTINF:-1 tvg-id="MBCBollywood.ae" tvg-name="MBC Bollywood" group-title="Movies" tvg-language="ara;eng;hin" tvg-quality="1080p",MBC Bollywood
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8

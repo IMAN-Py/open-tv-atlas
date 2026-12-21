@@ -2,6 +2,9 @@
 #EXTINF:-1 tvg-id="2M.ma" tvg-name="2M" group-title="General" tvg-language="ara" tvg-quality="576p",2M
 http://185.9.2.18/chid_218/index.m3u8
 
+#EXTINF:-1 tvg-id="2MMENA.ma" tvg-name="2M MENA" group-title="General" tvg-language="ara" tvg-quality="576p",2M MENA
+http://edge02.cdn.omxx.net/live/ar/ma/xx/2m/index.m3u8
+
 #EXTINF:-1 tvg-id="2MMonde.ma" tvg-name="2M Monde" group-title="General" tvg-language="ara;fra" tvg-quality="360p",2M Monde
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:134.0) Gecko/20100101 Firefox/134.0
 #EXTVLCOPT:http-referrer=http://www.radio2m.ma/
@@ -119,6 +122,9 @@ http://149.100.11.252:8000/play/a056/index.m3u8
 
 #EXTINF:-1 tvg-id="CGTNArabic.cn" tvg-name="CGTN Arabic" group-title="News" tvg-language="ara" tvg-quality="576i",CGTN Arabic
 https://dash3.antik.sk/live/test_cgtn_arb_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ChadaTV.ma" tvg-name="Chada TV" group-title="General" tvg-language="ara" tvg-quality="576p",Chada TV
+http://edge02.cdn.omxx.net/live/ar/ma/xx/chada/index.m3u8
 
 #EXTINF:-1 tvg-id="Cinema1.ae" tvg-name="Cinema 1" group-title="Movies" tvg-language="ara" tvg-quality="540p",Cinema 1
 http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8
@@ -307,6 +313,9 @@ https://cdn-globecast.akamaized.net/live/eds/sudan_tv/hls_roku/index.m3u8
 
 #EXTINF:-1 tvg-id="TahaTV.lb" tvg-name="Taha TV" group-title="Kids" tvg-language="ara" tvg-quality="576p",Taha TV
 https://stream.starmenajo.com/hls/app/live/ts:fhd.m3u8
+
+#EXTINF:-1 tvg-id="TamazightTV.ma" tvg-name="Tamazight TV" group-title="General" tvg-language="ara;rif;shi;tzm" tvg-quality="576p",Tamazight TV
+http://edge02.cdn.omxx.net/live/ar/ma/xx/tamazight/index.m3u8
 
 #EXTINF:-1 tvg-id="TaybaTV.sd" tvg-name="Tayba TV" group-title="General" tvg-language="ara" tvg-quality="576p",Tayba TV
 http://edge01.cdn.omxx.net/live/ar/sd/xx/tayba_tv/index.m3u8

@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="MTV3.fi" tvg-name="MTV3" group-title="General" tvg-language="fin;swe" tvg-quality="576p",MTV3
+#EXTVLCOPT:http-referrer=http://195.222.7.17:8002/
+http://195.222.7.17:8002/ch352
+
 #EXTINF:-1 tvg-id="STARChannel.fi" tvg-name="STAR Channel" group-title="Uncategorized" tvg-language="fin" tvg-quality="576i",STAR Channel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
 https://live-fi.tvkaista.net/star-channel/live.m3u8?src=freetv

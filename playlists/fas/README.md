@@ -4,7 +4,7 @@
 
 Find free Persian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**163 channels · 196 stream entries**
+**166 channels · 201 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/fas/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 196 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/all.m3u` |
-| HD | 116 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/hd.m3u` |
-| SD / unknown | 80 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/sd.m3u` |
+| All channels | 201 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/all.m3u` |
+| HD | 118 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/hd.m3u` |
+| SD / unknown | 83 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/sd.m3u` |
 
 لینک‌های اصلی فارسی بدون تغییر باقی مانده‌اند: [همه](../../playlist.m3u)، [HD](../../playlist_hd.m3u)، [SD](../../playlist_sd.m3u). برای استفاده در پلیر، لینک کامل جدول بالا را کپی کنید. فقط فیدهای تک‌زبانه فارسی در این صفحه قرار دارند.
 
@@ -42,7 +42,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Education · آموزش | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/education.m3u` |
 | Family · خانواده | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/family.m3u` |
 | General · عمومی | 34 | 36 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/general.m3u` |
-| Religious · مذهبی | 20 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/religious.m3u` |
+| Religious · مذهبی | 20 | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/religious.m3u` |
 
 ## Included channels
 
@@ -79,6 +79,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Channel One | ChannelOne.us | 480i | 1 |
 | Classic TV | ClassicTV.ir | 720p | 1 |
 | Datis TV | DatisTV.ir | 720p | 1 |
+| Dej TV | DejTV.ir | 720p | 1 |
 | Dena TV | DenaTV.ir | 576p | 1 |
 | Didgah TV | DidgahTV.us | 576p | 1 |
 | Energy | Energy.ir | 1080p | 1 |
@@ -121,7 +122,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | IRINN 2 | IRINN2.ir | 1080p | 1 |
 | Isfahan TV | IsfahanTV.ir | 576p | 1 |
 | Jahanbin TV | JahanbinTV.ir | 576p | 1 |
-| Kalemeh TV | KalemehTV.uk | 576i | 1 |
+| Kalemeh TV | KalemehTV.uk | 576i | 2 |
 | Kanal Jadid | KanalJadid.uk | 576i | 1 |
 | Kerman TV | KermanTV.ir | 1080p | 1 |
 | Khalij-e Fars TV | KhalijeFarsTV.ir | 576p | 1 |
@@ -139,7 +140,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Meta Film TV | MetaFilmTV.ir | 576i | 1 |
 | Mihan TV | MihanTV.ir | 1080p | 1 |
 | Mohabat TV | MohabatTV.ir | 540p | 2 |
-| Mohabat TV | MohabatTV.us | 540p | 1 |
+| Mohabat TV | MohabatTV.us | 480i, 540p | 2 |
 | MTC | MTC.us | 720p | 1 |
 | Namayesh TV | NamayeshTV.ir | 1080p, 576p | 2 |
 | Nasim | Nasim.ir | 1080p, 576p | 2 |
@@ -190,6 +191,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Sat 7 Pars | Sat7Pars.cy | 576i | 1 |
 | Semnan TV | SemnanTV.ir | 576p | 1 |
 | Sepehr TV | SepehrTV.ir | 720p | 1 |
+| Setareh TV | SetarehTV.uk | 576i | 1 |
 | Shabakeh 7 | Shabakeh7.us | 480i | 1 |
 | Simaye Azadi | SimayeAzadi.uk | 1080p | 1 |
 | SL 1 | SL1.ir | 576i | 1 |
@@ -213,3 +215,4 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Yazd TV | YazdTV.ir | 576p | 1 |
 | YourTime TV | YourTimeTV.ir | 576i | 2 |
 | Zagros TV | ZagrosTV.ir | 576p | 1 |
+| Zed TV | ZedTV.ir | 720p | 1 |

@@ -433,6 +433,9 @@ https://svs.itworkscdn.net/syriatvlive/syriatv.smil/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="SyrianNewsChannel.sy" tvg-name="Syrian News Channel" group-title="News" tvg-language="ara" tvg-quality="1080p",Syrian News Channel
 http://edge01.cdn.omxx.net/live/ar/sy/xx/syria_news/index.m3u8
 
+#EXTINF:-1 tvg-id="TeleMaroc.ma" tvg-name="Tele Maroc" group-title="Culture;Entertainment;News" tvg-language="ara;fra" tvg-quality="1080p",Tele Maroc
+http://edge02.cdn.omxx.net/live/ar/ma/xx/tele_maroc/index.m3u8
+
 #EXTINF:-1 tvg-id="TRTArabi.tr" tvg-name="TRT Arabi" group-title="News" tvg-language="ara;tur" tvg-quality="1080p",TRT Arabi
 https://tv-trtarabi.medya.trt.com.tr/master.m3u8
 

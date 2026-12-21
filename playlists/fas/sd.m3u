@@ -86,6 +86,9 @@ https://ncdn.telewebion.ir/jahanbin/live/playlist.m3u8
 #EXTINF:-1 tvg-id="KalemehTV.uk" tvg-name="Kalemeh TV" group-title="Religious" tvg-language="fas" tvg-quality="576i",Kalemeh TV
 https://kalemeh.tv/live/hls/gate.php?p=/live/ngrp:kalemeh_all/playlist.m3u8
 
+#EXTINF:-1 tvg-id="KalemehTV.uk" tvg-name="Kalemeh TV" group-title="Religious" tvg-language="fas" tvg-quality="576i",Kalemeh TV
+https://klmhls.wns.live/hls/stream.m3u8
+
 #EXTINF:-1 tvg-id="KanalJadid.uk" tvg-name="Kanal Jadid" group-title="General" tvg-language="fas" tvg-quality="576i",Kanal Jadid
 https://kjhls.wns.live/hls/stream.m3u8
 
@@ -118,6 +121,9 @@ https://5acf9f9415a10.streamlock.net/live_transcoder/ngrp:mohabat.stream_all/pla
 
 #EXTINF:-1 tvg-id="MohabatTV.us" tvg-name="Mohabat TV" group-title="Religious" tvg-language="fas" tvg-quality="540p",Mohabat TV
 http://media.mohabat.tv:1935/live_transcoder/ngrp:mohabat.stream_all/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MohabatTV.us" tvg-name="Mohabat TV" group-title="Religious" tvg-language="fas" tvg-quality="480i",Mohabat TV
+https://mohabathls.wns.live/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="NamayeshTV.ir" tvg-name="Namayesh TV" group-title="Entertainment" tvg-language="fas" tvg-quality="576p",Namayesh TV
 http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_namayesh/index.m3u8
@@ -190,6 +196,9 @@ https://sat7phls.wns.live/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="SemnanTV.ir" tvg-name="Semnan TV" group-title="Uncategorized" tvg-language="fas" tvg-quality="576p",Semnan TV
 https://ncdn.telewebion.ir/semnan/live/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SetarehTV.uk" tvg-name="Setareh TV" group-title="Uncategorized" tvg-language="fas" tvg-quality="576i",Setareh TV
+https://setarehhls.wns.live/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="Shabakeh7.us" tvg-name="Shabakeh 7" group-title="Entertainment" tvg-language="fas" tvg-quality="480i",Shabakeh 7
 https://sh7hls.wns.live/hls/stream.m3u8

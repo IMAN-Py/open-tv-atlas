@@ -14,6 +14,9 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
 #EXTINF:-1 tvg-id="DiscoveryHomeHealthLatinAmerica.mx" tvg-name="Discovery Home & Health Latin America" group-title="Lifestyle" tvg-language="spa" tvg-quality="1080p",Discovery Home & Health Latin America
 https://cdnbarinas.tvzamora.com/homehealth/index.m3u8
 
+#EXTINF:-1 tvg-id="Divinity.es" tvg-name="Divinity" group-title="Lifestyle" tvg-language="spa" tvg-quality="720p",Divinity
+http://edge02.cdn.omxx.net/live/es/es/unit/divinity/index.m3u8
+
 #EXTINF:-1 tvg-id="DMAX.es" tvg-name="DMAX" group-title="Lifestyle" tvg-language="spa" tvg-quality="576i",DMAX
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://90.163.85.113:8093/stream/51/index.m3u8

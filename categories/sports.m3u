@@ -217,6 +217,9 @@ http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8
 #EXTINF:-1 tvg-id="beINSports4.qa" tvg-name="beIN Sports 4" group-title="Sports" tvg-language="ara" tvg-quality="1080p",beIN Sports 4
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8
 
+#EXTINF:-1 tvg-id="beINSports4Turk.tr" tvg-name="beIN Sports 4 Turk" group-title="Sports" tvg-language="tur" tvg-quality="1080p",beIN Sports 4 Turk
+http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_4/index.m3u8
+
 #EXTINF:-1 tvg-id="beINSports5.qa" tvg-name="beIN Sports 5" group-title="Sports" tvg-language="ara" tvg-quality="1080p",beIN Sports 5
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8
 
@@ -406,9 +409,6 @@ http://168.196.127.137:6001/play/a08r/index.m3u8
 #EXTINF:-1 tvg-id="ClaroSports.mx" tvg-name="Claro Sports" group-title="Sports" tvg-language="spa" tvg-quality="1080p",Claro Sports
 http://45.171.64.30:6060/play/a00w/index.m3u8
 
-#EXTINF:-1 tvg-id="ClaroSports.mx" tvg-name="Claro Sports" group-title="Sports" tvg-language="spa" tvg-quality="1080p",Claro Sports
-http://45.228.234.9:8000/play/a06i/index.m3u8
-
 #EXTINF:-1 tvg-id="ClaroSports.mx" tvg-name="Claro Sports" group-title="Sports" tvg-language="spa" tvg-quality="720p",Claro Sports
 #EXTVLCOPT:http-referrer=https://www.clarosports.com/
 https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
@@ -444,11 +444,20 @@ https://live1.acangroup.org:1929/publiclive/crtv_sport/playlist.m3u8
 #EXTINF:-1 tvg-id="CTSport.cz" tvg-name="CT Sport" group-title="Sports" tvg-language="ces" tvg-quality="720p",CT Sport
 http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8
 
+#EXTINF:-1 tvg-id="DAZN1.uk" tvg-name="DAZN 1" group-title="Sports" tvg-language="eng" tvg-quality="576i",DAZN 1
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_1_fhd/index.m3u8
+
+#EXTINF:-1 tvg-id="DAZN3.uk" tvg-name="DAZN 3" group-title="Sports" tvg-language="eng" tvg-quality="1080p",DAZN 3
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_3/index.m3u8
+
 #EXTINF:-1 tvg-id="DAZNCombat.uk" tvg-name="DAZN Combat" group-title="Sports" tvg-language="eng" tvg-quality="684p",DAZN Combat
 https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8
 
 #EXTINF:-1 tvg-id="DAZNDartsxPlutoTV.de" tvg-name="DAZN Darts x Pluto TV" group-title="Sports" tvg-language="deu" tvg-quality="720p",DAZN Darts x Pluto TV
 https://jmp2.uk/plu-64b67f0424ade50008a3be17.m3u8
+
+#EXTINF:-1 tvg-id="DAZNF1.uk" tvg-name="DAZN F1" group-title="Sports" tvg-language="spa" tvg-quality="1080p",DAZN F1
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_f1_fhd/index.m3u8
 
 #EXTINF:-1 tvg-id="DAZNHeldinnenxPlutoTV.de" tvg-name="DAZN Heldinnen x Pluto TV" group-title="Sports" tvg-language="deu" tvg-quality="720p",DAZN Heldinnen x Pluto TV
 https://jmp2.uk/plu-64afe50c5dc16600087f3227.m3u8
@@ -525,6 +534,9 @@ https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8
 http://186.33.57.100:8000/play/a2bk/index.m3u8
 
 #EXTINF:-1 tvg-id="ElHeddafTV.dz" tvg-name="El-Heddaf TV" group-title="Sports" tvg-language="ara" tvg-quality="1080p",El-Heddaf TV
+http://edge02.cdn.omxx.net/live/ar/dz/xx/el_heddaf/index.m3u8
+
+#EXTINF:-1 tvg-id="ElHeddafTV.dz" tvg-name="El-Heddaf TV" group-title="Sports" tvg-language="ara" tvg-quality="1080p",El-Heddaf TV
 https://live.elheddaftv.com:8081/elheddaftv/index.m3u8
 
 #EXTINF:-1 tvg-id="EntelGolPlus.bo" tvg-name="Entel Gol+" group-title="Sports" tvg-language="spa" tvg-quality="1080p",Entel Gol+
@@ -548,8 +560,14 @@ https://streaming.sattvgo.com.br/ESPN_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="ESPN.us" tvg-name="ESPN" group-title="Sports" tvg-language="eng" tvg-quality="720p",ESPN
 http://212.5.144.156:8080/espn/index.m3u8
 
+#EXTINF:-1 tvg-id="ESPN.us" tvg-name="ESPN" group-title="Sports" tvg-language="eng" tvg-quality="1080p",ESPN
+http://23.237.104.27:8080/USA_ESPN1/index.m3u8
+
 #EXTINF:-1 tvg-id="ESPN.us" tvg-name="ESPN" group-title="Sports" tvg-language="eng" tvg-quality="720p",ESPN
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPN2.us" tvg-name="ESPN 2" group-title="Sports" tvg-language="eng" tvg-quality="1080p",ESPN 2
+http://23.237.104.27:8080/USA_ESPN2/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPN2.us" tvg-name="ESPN 2" group-title="Sports" tvg-language="eng" tvg-quality="720p",ESPN 2
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
@@ -641,6 +659,9 @@ https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
 
 #EXTINF:-1 tvg-id="ESPNU.us" tvg-name="ESPNU" group-title="Sports" tvg-language="eng" tvg-quality="720p",ESPNU
 http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPNU.us" tvg-name="ESPNU" group-title="Sports" tvg-language="eng" tvg-quality="720p",ESPNU
+http://edge02.cdn.omxx.net/live/en/us/unit/espnu/index.m3u8
 
 #EXTINF:-1 tvg-id="Esport3.es" tvg-name="Esport3" group-title="Public;Sports" tvg-language="cat" tvg-quality="1080p",Esport3
 https://directes-tv-cat.3catdirectes.cat/live-content/esport3-hls/master.m3u8
@@ -749,6 +770,9 @@ https://fs.uplink.kz/extreme_sports/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="F1Channel.ie" tvg-name="F1 Channel" group-title="Sports" tvg-language="eng" tvg-quality="1080p",F1 Channel
 https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FanDuelTV.us" tvg-name="FanDuel TV" group-title="Sports" tvg-language="eng" tvg-quality="720p",FanDuel TV
+http://edge02.cdn.omxx.net/live/en/us/unit/fox_sports_racing/index.m3u8
 
 #EXTINF:-1 tvg-id="FastFunBox.nl" tvg-name="Fast&FunBox" group-title="Sports" tvg-language="eng" tvg-quality="576i",Fast&FunBox
 https://dash3.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8
@@ -893,14 +917,14 @@ http://186.33.57.100:8000/play/a2r5/index.m3u8
 #EXTINF:-1 tvg-id="FoxDeportes.us" tvg-name="Fox Deportes" group-title="Sports" tvg-language="eng;spa" tvg-quality="720p",Fox Deportes
 https://live-manifest.production-public.tubi.io/live/d906efca-1302-4e29-b0d9-9a1d7a305d69/playlist.m3u8
 
-#EXTINF:-1 tvg-id="FoxSports.ar" tvg-name="Fox Sports" group-title="Sports" tvg-language="spa" tvg-quality="1080p",Fox Sports
-http://138.59.227.20:8000/play/a085/index.m3u8
-
 #EXTINF:-1 tvg-id="FoxSports.ar" tvg-name="Fox Sports" group-title="Sports" tvg-language="spa" tvg-quality="1080i",Fox Sports
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8
 
 #EXTINF:-1 tvg-id="FoxSports1.us" tvg-name="Fox Sports 1" group-title="Sports" tvg-language="eng" tvg-quality="720p",Fox Sports 1
 http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
+
+#EXTINF:-1 tvg-id="FoxSports2.us" tvg-name="Fox Sports 2" group-title="Sports" tvg-language="eng" tvg-quality="1080p",Fox Sports 2
+http://23.237.104.27:8080/USA_FS1/index.m3u8
 
 #EXTINF:-1 tvg-id="FoxSportsNews.au" tvg-name="Fox Sports News" group-title="News;Sports" tvg-language="eng" tvg-quality="1080p",Fox Sports News
 https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
@@ -946,9 +970,6 @@ https://live.teleradiocom.tj/8/3m.m3u8
 
 #EXTINF:-1 tvg-id="FUTV.cr" tvg-name="FUTV" group-title="Sports" tvg-language="spa" tvg-quality="720p",FUTV
 http://186.33.57.100:8000/play/a179/index.m3u8
-
-#EXTINF:-1 tvg-id="FUTV.cr" tvg-name="FUTV" group-title="Sports" tvg-language="spa" tvg-quality="1080p",FUTV
-http://45.228.234.9:8000/play/a06o/index.m3u8
 
 #EXTINF:-1 tvg-id="GamePlus.ca" tvg-name="Game+" group-title="Sports" tvg-language="eng" tvg-quality="720p",Game+
 https://a-cdn.klowdtv.com/live2/fntsy_720p/playlist.m3u8
@@ -1327,11 +1348,20 @@ https://jmp2.uk/plu-6549306c83595c000815a696.m3u8
 #EXTINF:-1 tvg-id="NBCSportsNOW.us" tvg-name="NBC Sports NOW" group-title="Sports" tvg-language="eng" tvg-quality="1080p",NBC Sports NOW
 https://xumo-xumoent-vc-122-sjv70.fast.nbcuni.com/live/master.m3u8
 
+#EXTINF:-1 tvg-id="NESN.us" tvg-name="NESN" group-title="Sports" tvg-language="eng" tvg-quality="1080p",NESN
+http://23.237.104.106:8080/USA_NESN/index.m3u8
+
 #EXTINF:-1 tvg-id="NFLChannel.us" tvg-name="NFL Channel" group-title="Sports" tvg-language="eng" tvg-quality="720p",NFL Channel
 https://jmp2.uk/plu-5ced7d5df64be98e07ed47b6.m3u8
 
 #EXTINF:-1 tvg-id="NFLChannel.us" tvg-name="NFL Channel" group-title="Sports" tvg-language="eng" tvg-quality="1080p",NFL Channel
 https://pb-we3ltka9xobj6.akamaized.net/master.m3u8
+
+#EXTINF:-1 tvg-id="NFLNetwork.us" tvg-name="NFL Network" group-title="Sports" tvg-language="eng" tvg-quality="1080p",NFL Network
+http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
+
+#EXTINF:-1 tvg-id="NHLAntenaPlay.ro" tvg-name="NHL AntenaPlay" group-title="Sports" tvg-language="eng" tvg-quality="576p",NHL AntenaPlay
+https://stream1.antenaplay.ro/promo/nhl-19-2012/chunklist.m3u8
 
 #EXTINF:-1 tvg-id="NHLAntenaPlay.ro" tvg-name="NHL AntenaPlay" group-title="Sports" tvg-language="eng" tvg-quality="576p",NHL AntenaPlay
 https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8
@@ -1510,6 +1540,12 @@ http://46.149.222.219:18002/polsatsportpremium2
 #EXTINF:-1 tvg-id="PremierSports.ph" tvg-name="Premier Sports" group-title="Sports" tvg-language="eng" tvg-quality="1080p",Premier Sports
 https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8
 
+#EXTINF:-1 tvg-id="PremierSports1.ie" tvg-name="Premier Sports 1" group-title="Sports" tvg-language="eng" tvg-quality="1080p",Premier Sports 1
+http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8
+
+#EXTINF:-1 tvg-id="PremierSports2.ie" tvg-name="Premier Sports 2" group-title="Sports" tvg-language="eng" tvg-quality="720p",Premier Sports 2
+http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8
+
 #EXTINF:-1 tvg-id="PremierSports2.ph" tvg-name="Premier Sports 2" group-title="Sports" tvg-language="eng" tvg-quality="1080p",Premier Sports 2
 https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8
 
@@ -1528,6 +1564,9 @@ http://91.235.165.117:8001/play/a080/index.m3u8
 #EXTINF:-1 tvg-id="PrimaSport4.ro" tvg-name="Prima Sport 4" group-title="Sports" tvg-language="ron" tvg-quality="1080i",Prima Sport 4
 https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuk4%2Fusergendx3j2x4tqrnd-got.htm
 
+#EXTINF:-1 tvg-id="PrimaSport5.ro" tvg-name="Prima Sport 5" group-title="Sports" tvg-language="ron" tvg-quality="1080i",Prima Sport 5
+http://edge01.cdn.omxx.net/live/ro/ro/unit/prima_sport_5/index.m3u8
+
 #EXTINF:-1 tvg-id="PrimaSportCzechia.cz" tvg-name="Prima Sport Czechia" group-title="Sports" tvg-language="cze" tvg-quality="576i",Prima Sport Czechia
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/prima_sport/live_mq?offsetSeconds=0
 
@@ -1542,6 +1581,9 @@ https://qazsporttv-stream.qazcdn.com/qazsporttv/qazsporttv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RACERInternational.pl" tvg-name="RACER International" group-title="Sports" tvg-language="eng" tvg-quality="1080p",RACER International
 https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RacerNetwork.us" tvg-name="Racer Network" group-title="Sports" tvg-language="eng" tvg-quality="1080p",Racer Network
+http://23.237.104.106:8080/USA_MAV_TV/index.m3u8
 
 #EXTINF:-1 tvg-id="RacerNetwork.us" tvg-name="Racer Network" group-title="Sports" tvg-language="eng" tvg-quality="1080p",Racer Network
 https://amg00378-mavtv-amg00378c2-samsung-au-1790.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-samsungau/playlist.m3u8
@@ -1689,6 +1731,9 @@ https://d2hrvno5bw6tg2.cloudfront.net/smrtv-ch02/smil:ch-02.smil/master.m3u8
 #EXTINF:-1 tvg-id="SECNetwork.us" tvg-name="SEC Network" group-title="Sports" tvg-language="eng" tvg-quality="1080p",SEC Network
 http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8
 
+#EXTINF:-1 tvg-id="SECNetwork.us" tvg-name="SEC Network" group-title="Sports" tvg-language="eng" tvg-quality="720p",SEC Network
+http://edge02.cdn.omxx.net/live/en/us/unit/sec_network/index.m3u8
+
 #EXTINF:-1 tvg-id="SetantaSports3.ge" tvg-name="Setanta Sports 3" group-title="Sports" tvg-language="kat" tvg-quality="1080p",Setanta Sports 3
 http://85.117.61.84/setanta3/index.m3u8
 
@@ -1751,9 +1796,6 @@ http://94.130.48.67:8042/stream/50/index.m3u8
 
 #EXTINF:-1 tvg-id="SkySportUno.it" tvg-name="Sky Sport Uno" group-title="Sports" tvg-language="ita" tvg-quality="1080p",Sky Sport Uno
 http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-uno/index.m3u8
-
-#EXTINF:-1 tvg-id="SkySports1.mx" tvg-name="Sky Sports 1" group-title="Sports" tvg-language="spa" tvg-quality="1080p",Sky Sports 1
-http://45.228.234.9:8000/play/a06b/index.m3u8
 
 #EXTINF:-1 tvg-id="SkySports2.mx" tvg-name="Sky Sports 2" group-title="Sports" tvg-language="spa" tvg-quality="1080p",Sky Sports 2
 http://200.115.120.1:8000/play/ca82266/index.m3u8
@@ -2196,6 +2238,18 @@ http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_hockey/index.m3u8
 #EXTINF:-1 tvg-id="TV4Motor.se" tvg-name="TV4 Motor" group-title="Sports" tvg-language="swe" tvg-quality="720p",TV4 Motor
 http://edge02.cdn.omxx.net/live/se/se/unit/tv4_motor/index.m3u8
 
+#EXTINF:-1 tvg-id="TV4SportLive1.se" tvg-name="TV4 Sport Live 1" group-title="Sports" tvg-language="swe" tvg-quality="1080p",TV4 Sport Live 1
+http://edge01.cdn.omxx.net/live/se/se/unit/tv4_sport_live_1/index.m3u8
+
+#EXTINF:-1 tvg-id="TV4SportLive2.se" tvg-name="TV4 Sport Live 2" group-title="Sports" tvg-language="swe" tvg-quality="1080p",TV4 Sport Live 2
+http://edge01.cdn.omxx.net/live/se/se/unit/tv4_sport_live_2/index.m3u8
+
+#EXTINF:-1 tvg-id="TV4SportLive3.se" tvg-name="TV4 Sport Live 3" group-title="Sports" tvg-language="swe" tvg-quality="720p",TV4 Sport Live 3
+http://edge01.cdn.omxx.net/live/se/se/unit/c_more_live_3/index.m3u8
+
+#EXTINF:-1 tvg-id="TV4SportLive4.se" tvg-name="TV4 Sport Live 4" group-title="Sports" tvg-language="swe" tvg-quality="720p",TV4 Sport Live 4
+http://edge01.cdn.omxx.net/live/se/se/unit/c_more_live_4/index.m3u8
+
 #EXTINF:-1 tvg-id="TV4Sportkanalen.se" tvg-name="TV4 Sportkanalen" group-title="Sports" tvg-language="swe" tvg-quality="576i",TV4 Sportkanalen
 http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sportkanalen/index.m3u8
 
@@ -2331,6 +2385,9 @@ https://amg01269-amg01269c1-sportstribal-emea-5204.playouts.now.amagi.tv/ts-eu-w
 #EXTINF:-1 tvg-id="WillowSports.us" tvg-name="Willow Sports" group-title="Sports" tvg-language="eng" tvg-quality="1080p",Willow Sports
 https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8
 
+#EXTINF:-1 tvg-id="WillowSports.us" tvg-name="Willow Sports" group-title="Sports" tvg-language="eng" tvg-quality="1080p",Willow Sports
+https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
+
 #EXTINF:-1 tvg-id="WillowSports.us" tvg-name="Willow Sports" group-title="Sports" tvg-language="eng" tvg-quality="720p",Willow Sports
 https://jmp2.uk/plu-6972546cc62833833a187f50.m3u8
 
@@ -2417,6 +2474,27 @@ https://lana.psm.mv/live/yes.m3u8
 
 #EXTINF:-1 tvg-id="YesNetwork.us" tvg-name="Yes Network" group-title="Sports" tvg-language="eng" tvg-quality="720p",Yes Network
 http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8
+
+#EXTINF:-1 tvg-id="YesNetwork.us" tvg-name="Yes Network" group-title="Sports" tvg-language="eng" tvg-quality="720p",Yes Network
+http://edge02.cdn.omxx.net/live/en/us/unit/yes_network/index.m3u8
+
+#EXTINF:-1 tvg-id="ZiggoSport.nl" tvg-name="Ziggo Sport" group-title="Sports" tvg-language="nld" tvg-quality="1080p",Ziggo Sport
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_1/index.m3u8
+
+#EXTINF:-1 tvg-id="ZiggoSport2.nl" tvg-name="Ziggo Sport 2" group-title="Sports" tvg-language="nld" tvg-quality="1080p",Ziggo Sport 2
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_2/index.m3u8
+
+#EXTINF:-1 tvg-id="ZiggoSport3.nl" tvg-name="Ziggo Sport 3" group-title="Sports" tvg-language="nld" tvg-quality="1080p",Ziggo Sport 3
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_3/index.m3u8
+
+#EXTINF:-1 tvg-id="ZiggoSport4.nl" tvg-name="Ziggo Sport 4" group-title="Sports" tvg-language="nld" tvg-quality="720p",Ziggo Sport 4
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_4/index.m3u8
+
+#EXTINF:-1 tvg-id="ZiggoSport5.nl" tvg-name="Ziggo Sport 5" group-title="Sports" tvg-language="nld" tvg-quality="720p",Ziggo Sport 5
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_5/index.m3u8
+
+#EXTINF:-1 tvg-id="ZiggoSport6.nl" tvg-name="Ziggo Sport 6" group-title="Sports" tvg-language="nld" tvg-quality="1080p",Ziggo Sport 6
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_6/index.m3u8
 
 #EXTINF:-1 tvg-id="ZonaDAZN.it" tvg-name="Zona DAZN" group-title="Sports" tvg-language="ita" tvg-quality="1080p",Zona DAZN
 http://edge02.cdn.omxx.net/live/it/it/dazn/dazn-1/index.m3u8

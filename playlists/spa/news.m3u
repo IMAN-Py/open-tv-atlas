@@ -37,9 +37,6 @@ https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8
 #EXTINF:-1 tvg-id="4DmasNoticiasTV.py" tvg-name="4Dmas Noticias TV" group-title="News" tvg-language="spa" tvg-quality="1080p",4Dmas Noticias TV
 https://rds3.desdeparaguay.net/4dmasnoticiastv/4dmasnoticiastv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="A24.ar" tvg-name="A24" group-title="News" tvg-language="spa" tvg-quality="1080p",A24
-http://138.59.227.20:8000/play/a05u/index.m3u8
-
 #EXTINF:-1 tvg-id="A24.ar" tvg-name="A24" group-title="News" tvg-language="spa" tvg-quality="720p",A24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/109.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vmf.edge-apps.net/
@@ -104,6 +101,9 @@ https://novacasthd.com/hls/buendiamundo/index.m3u8
 
 #EXTINF:-1 tvg-id="BuendiaTV.hn" tvg-name="Buendia TV" group-title="News" tvg-language="spa" tvg-quality="576i",Buendia TV
 https://servilive.com:3508/stream/play.m3u8
+
+#EXTINF:-1 tvg-id="C5N.ar" tvg-name="C5N" group-title="News" tvg-language="spa" tvg-quality="1080p",C5N
+http://200.50.155.180:8010/play/a0h22/index.m3u8
 
 #EXTINF:-1 tvg-id="Cablenoticias.co" tvg-name="Cablenoticias" group-title="News" tvg-language="spa" tvg-quality="1080p",Cablenoticias
 http://181.78.211.244:8005/play/a09u/index.m3u8
@@ -234,6 +234,9 @@ http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/entertainment.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="ELatinAmerica.us" tvg-name="E! Latin America" group-title="Entertainment;News" tvg-language="spa" tvg-quality="1080p",E! Latin America
 https://cdnbarinas.tvzamora.com/entertainment/index.m3u8
 
+#EXTINF:-1 tvg-id="ELatinAmerica.us" tvg-name="E! Latin America" group-title="Entertainment;News" tvg-language="spa" tvg-quality="720p",E! Latin America
+https://streaming.onnethn.com/E_ENTERTAINMENT/playlist.m3u8
+
 #EXTINF:-1 tvg-id="EcotelTV.ec" tvg-name="Ecotel TV" group-title="News" tvg-language="spa" tvg-quality="720p",Ecotel TV
 https://ecoteltv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8
 
@@ -357,6 +360,9 @@ http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/Guatevision.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Guatevision.gt" tvg-name="Guatevision" group-title="News" tvg-language="spa" tvg-quality="720p",Guatevision
 https://mdstrm.com/live-stream-playlist/69f8df22a762c9b1ab3eabca.m3u8
+
+#EXTINF:-1 tvg-id="HCH.hn" tvg-name="HCH" group-title="News" tvg-language="spa" tvg-quality="1080p",HCH
+http://190.124.20.69/HCH/index.m3u8
 
 #EXTINF:-1 tvg-id="HCH.hn" tvg-name="HCH" group-title="News" tvg-language="spa" tvg-quality="720p",HCH
 https://streaming.onnethn.com/HCH/playlist.m3u8
@@ -662,6 +668,10 @@ https://edge.enhdtv.com/8190/index.m3u8
 #EXTINF:-1 tvg-id="UMSATVULP.bo" tvg-name="UMSA TVU LP" group-title="Culture;Education;News" tvg-language="spa" tvg-quality="720p",UMSA TVU LP
 #EXTVLCOPT:http-referrer=https://tvu.umsa.bo/en-vivo
 https://live.enhdtv.com:8081/8190/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-id="UN24.ve" tvg-name="UN24" group-title="News" tvg-language="spa" tvg-quality="720p",UN24
+#EXTVLCOPT:http-referrer=https://un24.tv/
+https://59d39900ebfb8.streamlock.net/untv-720/untv-720/playlist.m3u8
 
 #EXTINF:-1 tvg-id="UNETV.hn" tvg-name="UNE TV" group-title="News" tvg-language="spa" tvg-quality="1080p",UNE TV
 http://45.166.93.156:9999/play/a0jo/index.m3u8

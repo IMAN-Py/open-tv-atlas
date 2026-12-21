@@ -15,8 +15,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/pol/all.m3u
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
 | All channels | 134 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/all.m3u` |
-| HD | 98 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/hd.m3u` |
-| SD / unknown | 36 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/sd.m3u` |
+| HD | 97 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/hd.m3u` |
+| SD / unknown | 37 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -82,7 +82,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Eurosport 2 Polska | Eurosport2Polska.pl | 1080p | 1 |
 | EWTN Poland | EWTNPoland.pl | 1080p | 1 |
 | FightBox | FightBox.nl | 576p | 1 |
-| FILMBOX+ Hits | FILMBOXPlusHits.pl | 720p | 1 |
+| FILMBOX+ Hits | FILMBOXPlusHits.pl | 576i | 1 |
 | Grjngo | Grjngo.pl | 720p | 1 |
 | HBO 2 | HBO2.pl | 1080p | 1 |
 | HBO 3 | HBO3.pl | 1080p | 1 |

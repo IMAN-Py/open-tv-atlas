@@ -14,6 +14,12 @@ https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8
 #EXTINF:-1 tvg-id="MBC4.ae" tvg-name="MBC 4" group-title="Entertainment" tvg-language="ara" tvg-quality="1080p",MBC 4
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8
 
+#EXTINF:-1 tvg-id="MBCAction.ae" tvg-name="MBC Action" group-title="Entertainment" tvg-language="ara;eng" tvg-quality="1080p",MBC Action
+http://185.9.2.18/chid_378/index.m3u8
+
+#EXTINF:-1 tvg-id="MBCAction.ae" tvg-name="MBC Action" group-title="Entertainment" tvg-language="ara;eng" tvg-quality="1080p",MBC Action
+http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_action/index.m3u8
+
 #EXTINF:-1 tvg-id="MBCDrama.ae" tvg-name="MBC Drama" group-title="Entertainment" tvg-language="ara" tvg-quality="1080p",MBC Drama
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8
 
@@ -28,4 +34,7 @@ http://edge01.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8
 
 #EXTINF:-1 tvg-id="OSNYahala.ae" tvg-name="OSN Yahala" group-title="Entertainment" tvg-language="ara;tur" tvg-quality="1080p",OSN Yahala
 http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8
+
+#EXTINF:-1 tvg-id="TeleMaroc.ma" tvg-name="Tele Maroc" group-title="Culture;Entertainment;News" tvg-language="ara;fra" tvg-quality="1080p",Tele Maroc
+http://edge02.cdn.omxx.net/live/ar/ma/xx/tele_maroc/index.m3u8
 

@@ -80,6 +80,9 @@ https://clshls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="DatisTV.ir" tvg-name="Datis TV" group-title="Uncategorized" tvg-language="fas" tvg-quality="720p",Datis TV
 https://ronhls.wns.live/hls/stream.m3u8
 
+#EXTINF:-1 tvg-id="DejTV.ir" tvg-name="Dej TV" group-title="Uncategorized" tvg-language="fas" tvg-quality="720p",Dej TV
+https://rdejhls.wns.live/hls/stream.m3u8
+
 #EXTINF:-1 tvg-id="Energy.ir" tvg-name="Energy" group-title="Uncategorized" tvg-language="fas" tvg-quality="1080p",Energy
 https://ncdn.telewebion.ir/baenergy/live/playlist.m3u8
 
@@ -346,4 +349,7 @@ https://ncdn.telewebion.ir/velayat/live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="VoATVPersian.us" tvg-name="VoA TV Persian" group-title="News" tvg-language="fas" tvg-quality="1080p",VoA TV Persian
 https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ZedTV.ir" tvg-name="Zed TV" group-title="Uncategorized" tvg-language="fas" tvg-quality="720p",Zed TV
+https://zedhls.wns.live/hls/stream.m3u8
 

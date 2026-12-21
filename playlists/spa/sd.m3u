@@ -108,6 +108,9 @@ https://servilive.com:3199/live/amazoniatvlive.m3u8
 #EXTINF:-1 tvg-id="AmazonicaTV.pe" tvg-name="Amazonica TV" group-title="General" tvg-language="spa" tvg-quality="576i",Amazonica TV
 https://videoserver.tmcreativos.com:19360/amazonicatv/amazonicatv.m3u8
 
+#EXTINF:-1 tvg-id="AMCBreak.es" tvg-name="AMC Break" group-title="Entertainment" tvg-language="spa" tvg-quality="540p",AMC Break
+http://edge02.cdn.omxx.net/live/es/es/unit/blaze/index.m3u8
+
 #EXTINF:-1 tvg-id="AMCSeriesLatinAmerica.us" tvg-name="AMC Series Latin America" group-title="Series" tvg-language="spa" tvg-quality="480i",AMC Series Latin America
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://45.5.118.231:5001/stream/41/index.m3u8
@@ -219,9 +222,6 @@ https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium_abr/bitel/bicolorprem
 #EXTINF:-1 tvg-id="bitMe.mx" tvg-name="bitMe" group-title="Entertainment" tvg-language="spa" tvg-quality="576p",bitMe
 http://200.229.147.210:9999/play/a01y/index.m3u8
 
-#EXTINF:-1 tvg-id="Boing.es" tvg-name="Boing" group-title="Kids" tvg-language="spa" tvg-quality="576i",Boing
-http://digisat.ddns.net:4022/udp/239.0.5.177:8208
-
 #EXTINF:-1 tvg-id="BoliviaTV.bo" tvg-name="Bolivia TV" group-title="General" tvg-language="spa" tvg-quality="576p",Bolivia TV
 http://190.181.61.93:8000/play/a00u/index.m3u8
 
@@ -272,9 +272,6 @@ https://g1.mc-hor.transport.edge-access.net/a12/ngrp:canal10mdq-100044_all/Playl
 
 #EXTINF:-1 tvg-id="Canal11TuTV.sv" tvg-name="Canal 11 TuTV" group-title="General" tvg-language="spa" tvg-quality="349p",Canal 11 TuTV
 https://stream.giostreaming.app/canal11/canal11.m3u8
-
-#EXTINF:-1 tvg-id="Canal12.ni" tvg-name="Canal 12" group-title="General" tvg-language="spa" tvg-quality="576p",Canal 12
-http://45.228.234.9:8000/play/a06s/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal12Web.ar" tvg-name="Canal 12 Web" group-title="Uncategorized" tvg-language="spa" tvg-quality="576i",Canal 12 Web
 https://nd106.republicaservers.com:4433/c7827.mp4
@@ -649,6 +646,9 @@ https://live.ctvbolivia.com/hls/ctv.m3u8
 #EXTINF:-1 tvg-id="CTV.us" tvg-name="CTV" group-title="Uncategorized" tvg-language="eng;spa" tvg-quality="480p",CTV
 https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/calabasas/G0009_003/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Cuatro.es" tvg-name="Cuatro" group-title="General" tvg-language="spa" tvg-quality="576p",Cuatro
+http://edge02.cdn.omxx.net/live/es/es/unit/cuatro_fhd/index.m3u8
+
 #EXTINF:-1 tvg-id="CurroJimenez.us" tvg-name="Curro Jimenez" group-title="Series" tvg-language="spa" tvg-quality="576i",Curro Jimenez
 https://jmp2.uk/plu-5f1acd36779de70007a680d1.m3u8
 
@@ -803,9 +803,6 @@ http://186.33.57.100:8000/play/a20k/index.m3u8
 http://45.167.1.138:8000/play/a01m
 
 #EXTINF:-1 tvg-id="EWTN.us" tvg-name="EWTN" group-title="Religious" tvg-language="spa" tvg-quality="480p",EWTN
-http://45.228.234.9:8000/play/a06v/index.m3u8
-
-#EXTINF:-1 tvg-id="EWTN.us" tvg-name="EWTN" group-title="Religious" tvg-language="spa" tvg-quality="480p",EWTN
 https://streaming.sattvgo.com.br/EWTN/playlist.m3u8
 
 #EXTINF:-1 tvg-id="FAPTV.bo" tvg-name="FAP TV" group-title="General" tvg-language="spa" tvg-quality="480p",FAP TV
@@ -816,9 +813,6 @@ https://stream.farra.com.py/live/farra_low.m3u8
 
 #EXTINF:-1 tvg-id="FeViviente.gt" tvg-name="Fe Viviente" group-title="Religious" tvg-language="spa" tvg-quality="480p",Fe Viviente
 https://stream.oursnetworktv.com/latin/feVivienteGtm/playlist.m3u8
-
-#EXTINF:-1 tvg-id="FilmArts.ar" tvg-name="Film & Arts" group-title="Movies" tvg-language="spa" tvg-quality="480p",Film & Arts
-http://45.228.234.9:8000/play/a06g/index.m3u8
 
 #EXTINF:-1 tvg-id="FlexStudioRadioTV.bz" tvg-name="Flex Studio Radio TV" group-title="Music" tvg-language="spa" tvg-quality="576i",Flex Studio Radio TV
 https://live20.bozztv.com/akamaissh101/ssh101/fsradiotv/playlist.m3u8
@@ -1571,6 +1565,12 @@ https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8
 #EXTINF:-1 tvg-id="StarChannelLatinAmerica.us" tvg-name="Star Channel Latin America" group-title="Movies;Series" tvg-language="spa" tvg-quality="480i",Star Channel Latin America
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8
 
+#EXTINF:-1 tvg-id="StarzComedy.us" tvg-name="Starz Comedy" group-title="Comedy" tvg-language="eng;spa" tvg-quality="480p",Starz Comedy
+http://edge02.cdn.omxx.net/live/en/us/unit/starz_comedy/index.m3u8
+
+#EXTINF:-1 tvg-id="StarzEdge.us" tvg-name="Starz Edge" group-title="Movies" tvg-language="eng;spa" tvg-quality="480p",Starz Edge
+http://edge02.cdn.omxx.net/live/en/us/unit/starz_edge/index.m3u8
+
 #EXTINF:-1 tvg-id="StingrayClassica.ca" tvg-name="Stingray Classica" group-title="Music" tvg-language="deu;eng;fra;spa" tvg-quality="480i",Stingray Classica
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
@@ -1593,6 +1593,9 @@ http://45.170.130.224:8000/play/a036/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="SurenaTV.cl" tvg-name="Surena TV" group-title="General" tvg-language="spa" tvg-quality="576i",Surena TV
 https://vs20.live.opencaster.com/surenatv_187f915a/index.m3u8
+
+#EXTINF:-1 tvg-id="Syfy.es" tvg-name="Syfy" group-title="Uncategorized" tvg-language="spa" tvg-quality="406p",Syfy
+http://edge02.cdn.omxx.net/live/es/es/unit/syfy_fhd/index.m3u8
 
 #EXTINF:-1 tvg-id="TVinet.cl" tvg-name="T-Vinet" group-title="Uncategorized" tvg-language="spa" tvg-quality="480p",T-Vinet
 https://unlimited1-us.dps.live/inet2/inet2.smil/playlist.m3u8
@@ -1648,6 +1651,9 @@ https://teleola.ddns.net/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="TelePosadas.ar" tvg-name="Tele Posadas" group-title="General" tvg-language="spa" tvg-quality="576p",Tele Posadas
 https://iptv.ixfo.com.ar:30443/live/TelePosadasTv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TelePosadas.ar" tvg-name="Tele Posadas" group-title="General" tvg-language="spa" tvg-quality="576p",Tele Posadas
+https://lbgo.bozztv.com/giatv/giatv-teleposadastv/teleposadastv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TeleSaltillo.mx" tvg-name="Tele Saltillo" group-title="Uncategorized" tvg-language="spa" tvg-quality="480i",Tele Saltillo
 https://servilive.com:3879/live/telesaltillolive.m3u8

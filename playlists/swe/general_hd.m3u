@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="MTV3.fi" tvg-name="MTV3" group-title="General" tvg-language="fin;swe" tvg-quality="720p",MTV3
+https://live-fi.tvkaista.net/mtv3/live.m3u8
+
 #EXTINF:-1 tvg-id="TheMillers.se" tvg-name="The Millers" group-title="General" tvg-language="eng;swe" tvg-quality="720p",The Millers
 https://jmp2.uk/plu-69afef4b0306b277744de1e4.m3u8
 

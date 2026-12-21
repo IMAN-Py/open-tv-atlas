@@ -4,7 +4,7 @@
 
 Find free Spanish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**2360 channels · 3329 stream entries**
+**2374 channels · 3351 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/spa/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 3329 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/all.m3u` |
-| HD | 2643 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/hd.m3u` |
-| SD / unknown | 686 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/sd.m3u` |
+| All channels | 3351 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/all.m3u` |
+| HD | 2663 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/hd.m3u` |
+| SD / unknown | 688 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,26 +25,26 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 74 | 125 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/sports.m3u` |
-| Movies | 102 | 160 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/movies.m3u` |
-| News | 132 | 222 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/news.m3u` |
-| Music | 201 | 233 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/music.m3u` |
-| Kids | 53 | 105 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/kids.m3u` |
+| Sports | 74 | 122 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/sports.m3u` |
+| Movies | 104 | 163 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/movies.m3u` |
+| News | 134 | 225 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/news.m3u` |
+| Music | 202 | 235 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/music.m3u` |
+| Kids | 54 | 105 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/kids.m3u` |
 | Documentary | 23 | 52 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/documentary.m3u` |
-| Series | 70 | 105 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/series.m3u` |
-| Entertainment | 187 | 286 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/entertainment.m3u` |
-| Animation | 38 | 70 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/animation.m3u` |
+| Series | 70 | 104 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/series.m3u` |
+| Entertainment | 191 | 293 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/entertainment.m3u` |
+| Animation | 38 | 69 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/animation.m3u` |
 | Auto | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/auto.m3u` |
 | Business | 5 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/business.m3u` |
 | Classic | 8 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/classic.m3u` |
-| Comedy | 18 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/comedy.m3u` |
+| Comedy | 18 | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/comedy.m3u` |
 | Cooking | 4 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/cooking.m3u` |
-| Culture | 42 | 49 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/culture.m3u` |
+| Culture | 41 | 48 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/culture.m3u` |
 | Education | 38 | 43 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/education.m3u` |
 | Family | 12 | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/family.m3u` |
-| General | 946 | 1324 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/general.m3u` |
+| General | 948 | 1331 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/general.m3u` |
 | Legislative | 33 | 38 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/legislative.m3u` |
-| Lifestyle | 16 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/lifestyle.m3u` |
+| Lifestyle | 17 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/lifestyle.m3u` |
 | Outdoor | 12 | 18 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/outdoor.m3u` |
 | Public | 25 | 48 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/public.m3u` |
 | Relax | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/relax.m3u` |
@@ -95,7 +95,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | A Punt | APunt.es | 720p | 1 |
 | A&amp;E Latin America | AELatinAmerica.us | 1080p | 4 |
 | A&amp;R Canal | ARCanal.pa | 720p | 1 |
-| A24 | A24.ar | 1080p, 720p | 3 |
+| A24 | A24.ar | 720p | 2 |
 | A24 Paraguay | A24Paraguay.py | 1080p, 576i | 2 |
 | A7 TV | A7TV.do | 720p | 1 |
 | ABC Teleshow | ABCTeleshow.pe | 720p | 1 |
@@ -148,6 +148,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | AM Canal | AMCanal.cl | 480i | 1 |
 | Amazonia TV | AmazoniaTV.pe | 480i | 1 |
 | Amazonica TV | AmazonicaTV.pe | 576i, 720p | 2 |
+| AMC Break | AMCBreak.es | 540p | 1 |
 | AMC en Espanol | AMCenEspanol.us | 1080p, 720p | 3 |
 | AMC Europe | AMCEurope.uk | 720p | 1 |
 | AMC Latin America | AMCLatinAmerica.us | 1080p | 2 |
@@ -222,7 +223,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Avivamiento TV | AvivamientoTV.co | 1080p | 1 |
 | Awapa Sports TV | AwapaSportsTV.sv | 1080p | 1 |
 | AXN | AXN.es | 720p | 1 |
-| AXN Latin America | AXNLatinAmerica.us | 1080p, 480i | 8 |
+| AXN Latin America | AXNLatinAmerica.us | 1080p, 480i | 9 |
 | AyM Sports | AyMSports.mx | 1080p | 1 |
 | AYNI TV | AYNITV.bo | 1080p, 720p | 2 |
 | Aysen TV | AysenTV.cl | 720p | 1 |
@@ -233,7 +234,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Azahares Radiovisual Multimedia | AzaharesRadiovisualMultimedia.ar | 720p | 1 |
 | Azteca 7 | Azteca7.mx | 1080p, 720p | 2 |
 | Azteca Deportes Network | AztecaDeportesNetwork.mx | 576p, 720p | 3 |
-| Azteca Honduras | AztecaHonduras.hn | 720p | 1 |
+| Azteca Honduras | AztecaHonduras.hn | 720p | 2 |
 | Azteca Internacional | AztecaInternacional.mx | 1080p | 1 |
 | Azteca Uno | AztecaUno.mx | 1080p, 720p | 2 |
 | B15 Fresnillo | B15Fresnillo.mx | 1080p | 1 |
@@ -274,7 +275,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Bob Esponja | BobEsponja.de | 720p | 1 |
 | Bob Esponja Pantalones Cuadrados | BobEsponjaPantalonesCuadrados.us | 720p | 1 |
 | Boca Chica TV | BocaChicaTV.do | 720p | 1 |
-| Boing | Boing.es | 576i | 1 |
+| Boing | Boing.es | 720p | 1 |
 | Bolivia Punto TV | BoliviaPuntoTV.bo | 1080p | 1 |
 | Bolivia TV | BoliviaTV.bo | 1080p, 576p, 720p | 3 |
 | Bolivision | Bolivision.bo | 1080p | 2 |
@@ -295,6 +296,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Buin Somos Todos | BuinSomosTodos.cl | 720p | 1 |
 | BUM Television | BUMTelevision.co | 720p | 2 |
 | BVC | BVC.ar | 576i | 1 |
+| C5N | C5N.ar | 1080p | 1 |
 | Cable Imagen Armstrong | CableImagenArmstrong.ar | 540p | 1 |
 | Cablenoticias | Cablenoticias.co | 1080p | 2 |
 | CAD TV | CADTV.py | 576i | 1 |
@@ -306,6 +308,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Caldera Vision | CalderaVision.cl | 720p | 1 |
 | California Medios TV | CaliforniaMediosTV.mx | 720p | 1 |
 | CaliTV | CaliTV.co | 1080p | 1 |
+| Calle 13 Universal | Calle13Universal.es | 1080p | 1 |
 | Campo Abierto TV | CampoAbiertoTV.cl | 720p | 1 |
 | Campus TV | CampusTV.hn | 480p | 1 |
 | CampusTV | CampusTV.cl | 720p | 1 |
@@ -329,7 +332,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Canal 11 de la Costa | Canal11delaCosta.ar | 1080p | 1 |
 | Canal 11 Machagai | Canal11Machagai.ar | 1080i | 1 |
 | Canal 11 TuTV | Canal11TuTV.sv | 349p | 1 |
-| Canal 12 | Canal12.ni | 576p | 1 |
 | Canal 12 Valledupar | Canal12Valledupar.co | 1080p | 1 |
 | Canal 12 Venado Tuerto | Canal12VenadoTuerto.ar | 1080i | 1 |
 | Canal 12 Web | Canal12Web.ar | 576i, 720p | 2 |
@@ -364,7 +366,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Canal 2 Quellon | Canal2Quellon.cl | 1080p | 1 |
 | Canal 20 Villa Maria | Canal20VillaMaria.ar | 1080p | 1 |
 | Canal 2000 | Canal2000.es | 720p | 1 |
-| Canal 21 Huancayo | Canal21Huancayo.pe | 720p | 1 |
+| Canal 21 Huancayo | Canal21Huancayo.pe | 720p | 2 |
 | Canal 21 Tachira | Canal21Tachira.ve | 360p | 1 |
 | Canal 21 TV | Canal21TV.ar | 1080p | 1 |
 | Canal 22 | Canal22.ar | 1080p, 720p | 2 |
@@ -547,7 +549,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Caritas TV | CaritasTV.py | 1080p | 1 |
 | Carivision | Carivision.do | 1080p | 1 |
 | Cartago Medios TV | CartagoMediosTV.cr | 720p | 1 |
-| Cartoon Network | CartoonNetwork.us | 1080p, 432p, 720p | 3 |
+| Cartoon Network | CartoonNetwork.us | 1080p, 432p, 720p | 4 |
 | Cartoon Network Latin America | CartoonNetworkLatinAmerica.us | 1080i, 1080p, 576p | 5 |
 | Cartoonito Latin America | CartoonitoLatinAmerica.us | 1080p, 720p | 4 |
 | Cascara TV | CascaraTV.do | 720p | 1 |
@@ -619,7 +621,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Clan Internacional | ClanInternacional.es | 1080p | 2 |
 | Claro Cinema | ClaroCinema.mx | 1080p | 2 |
 | Claro Musica TV | ClaroMusicaTV.co | 1080p | 2 |
-| Claro Sports | ClaroSports.mx | 1080p, 720p | 4 |
+| Claro Sports | ClaroSports.mx | 1080p, 720p | 3 |
 | Claro Television Dominicana | ClaroTelevisionDominicana.do | 360p | 1 |
 | Claro Vision TV | ClaroVisionTV.do | 720p | 1 |
 | Club TV | ClubTV.cl | 720p | 1 |
@@ -696,6 +698,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | CTT Canal 49 | CTTCanal49.do | 1080p | 1 |
 | CTV | CTV.bo | 1080p, 480i, 720p | 4 |
 | CTV | CTV.us | 480p | 1 |
+| Cuatro | Cuatro.es | 576p | 1 |
 | Cubavision | Cubavision.cu | 720p | 1 |
 | Cubavision Internacional | CubavisionInternacional.cu | 1080p, 720p | 2 |
 | Cultura 24 | Cultura24.pe | 720p | 1 |
@@ -712,6 +715,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Dance TV | DanceTV.ar | 576i | 2 |
 | Daria | Daria.us | 720p | 1 |
 | Daystar TV Espanol | DaystarTVEspanol.us | 720p | 1 |
+| DAZN F1 | DAZNF1.uk | 1080p | 1 |
 | DCH TV | DCHTV.cl | 1080p | 1 |
 | De Pelicula Latin America | DePeliculaLatinAmerica.mx | 1080p, 720p | 4 |
 | De Pelicula Plus | DePeliculaPlus.mx | 1080p | 1 |
@@ -742,11 +746,15 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Discovery Turbo Latin America | DiscoveryTurboLatinAmerica.us | 1080p | 2 |
 | Discovery World | DiscoveryWorld.us | 1080p | 3 |
 | Dismar Radio TV | DismarRadioTV.py | 720p | 1 |
-| Disney Channel Latin America | DisneyChannelLatinAmerica.ar | 1080p, 480i, 576p, 720p | 10 |
+| Disney Channel | DisneyChannel.us | 1080p | 1 |
+| Disney Channel Latin America | DisneyChannelLatinAmerica.ar | 1080p, 480i, 576p, 720p | 9 |
 | Disney Jr. Latin America | DisneyJrLatinAmerica.ar | 1080p, 576i | 6 |
-| Disney Junior | DisneyJunior.us | 576p, 720p | 2 |
+| Disney Junior | DisneyJunior.us | 576p | 1 |
+| Disney XD | DisneyXD.us | 720p | 1 |
 | Distrito Comedia | DistritoComedia.mx | 1080p, 720p | 5 |
 | Distrito TV | DistritoTV.es | 1080p | 1 |
+| Divinity | Divinity.es | 720p | 1 |
+| DKISS | DKISS.es | 1080p | 1 |
 | DMAX | DMAX.es | 576i | 1 |
 | Dmoda Channel | DmodaChannel.bo | 1080p | 1 |
 | Doble C Television | DobleCTelevision.pe | 720p | 1 |
@@ -760,7 +768,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Duende Tv | DuendeTv.ec | 720p | 1 |
 | Duran TV | DuranTV.ec | 480p | 1 |
 | DW | DW.de | 1080p, 720p | 4 |
-| E! Latin America | ELatinAmerica.us | 1080p, 720p | 4 |
+| E! Latin America | ELatinAmerica.us | 1080p, 720p | 5 |
 | E40 | E40.py | 1080p | 1 |
 | Ebenezer TV | EbenezerTV.hn | 1080p | 1 |
 | EBN Television | EBNTelevision.pr | 1080p | 1 |
@@ -816,12 +824,11 @@ Availability is not verified. Use your browser’s Find command to search this t
 | En el punto de mira | Enelpuntodemira.us | 576i | 1 |
 | En Linea Maule | EnLineaMaule.cl | 720p | 1 |
 | En Vivo TV | EnVivoTV.bo | 1080p | 1 |
-| Encuentro | Encuentro.ar | 720p | 1 |
 | EnerGeek | EnerGeek.cl | 1080p | 1 |
 | EnerGeek FAN | EnerGeekFAN.cl | 720p | 1 |
 | EnerGeek Radio | EnerGeekRadio.cl | 720p | 1 |
 | Enfoque Digital TV | EnfoqueDigitalTV.cl | 1080p | 1 |
-| Enlace | Enlace.cr | 1080p, 576p, 720p | 10 |
+| Enlace | Enlace.cr | 1080p, 576p, 720p | 11 |
 | Enlace Juvenil | EnlaceJuvenil.cr | 720p | 1 |
 | Enlace Television | EnlaceTelevision.co | 1080p | 1 |
 | Enntivision | Enntivision.do | 1080p | 1 |
@@ -858,9 +865,9 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Eureka | Eureka.co | 1080p | 1 |
 | Eurochannel | Eurochannel.uk | 576i | 1 |
 | Euronews Spanish | EuronewsSpanish.fr | 1080p, 684p, 720p | 5 |
-| Europa Europa | EuropaEuropa.ar | 1080p | 4 |
+| Europa Europa | EuropaEuropa.ar | 1080p | 3 |
 | Evolucion TV | EvolucionTV.pe | 576p | 1 |
-| EWTN | EWTN.us | 1080p, 480p, 576p, 720p | 7 |
+| EWTN | EWTN.us | 1080p, 480p, 576p, 720p | 6 |
 | EWTN Espana | EWTNEspana.es | 1080p | 1 |
 | EXC TV | EXCTV.ve | 720p | 1 |
 | Exitosa TV | ExitosaTV.pe | 1080p, 720p | 4 |
@@ -879,7 +886,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Femenina TV | FemeninaTV.do | 1080p | 1 |
 | Fierro a Fondo TV | FierroaFondoTV.us | 1080p | 1 |
 | FIFA+ | FIFAPlus.uk | 720p | 2 |
-| Film &amp; Arts | FilmArts.ar | 1080p, 480p | 3 |
+| Film &amp; Arts | FilmArts.ar | 1080p | 2 |
 | Filmex | Filmex.mx | 1080p | 1 |
 | Filmex Clasico | FilmexClasico.mx | 1080p | 1 |
 | Flex Studio Radio TV | FlexStudioRadioTV.bz | 576i | 1 |
@@ -896,7 +903,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | FOX | FOX.mx | 1080i, 1080p | 2 |
 | FOX Central | FOXCentral.mx | 1080p | 6 |
 | Fox Deportes | FoxDeportes.us | 720p | 1 |
-| Fox Sports | FoxSports.ar | 1080i, 1080p | 2 |
+| Fox Sports | FoxSports.ar | 1080i | 1 |
 | France 24 | France24.fr | 1080p, 360p, 576p, 720p | 11 |
 | Franchs TV | FranchsTV.gt | 720p | 1 |
 | FRATA TV | FRATATV.do | 1080p | 1 |
@@ -909,7 +916,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Fuengirola TV | FuengirolaTV.es | 720p | 1 |
 | Fuerteventura TV | FuerteventuraTV.es | 1080p | 1 |
 | FunBox | FunBox.cl | 1080p | 1 |
-| FUTV | FUTV.cr | 1080p, 720p | 2 |
+| FUTV | FUTV.cr | 720p | 1 |
 | FX Latin America | FXLatinAmerica.us | 1080p, 480i | 7 |
 | Galactica TV | GalacticaTV.pe | 480i | 1 |
 | Galavision | Galavision.us | 1080p, 720p | 3 |
@@ -941,7 +948,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | GO TV | GOTV.py | 720p | 1 |
 | GoGoPlayTV | GoGoPlayTV.bo | 1080p, 720p | 2 |
 | Goiena Eus | GoienaEus.es | 720p | 1 |
-| Golden | Golden.mx | 1080p, 240p, 720p | 7 |
+| Golden | Golden.mx | 1080p, 240p, 720p | 8 |
 | Golden Edge | GoldenEdge.mx | 1080p | 6 |
 | Golden Plus | GoldenPlus.mx | 1080p | 1 |
 | Golden Premier | GoldenPremier.mx | 1080p | 2 |
@@ -967,7 +974,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | HBO Pop Latin America | HBOPopLatinAmerica.us | 1080p | 2 |
 | HBO Xtreme Latin America | HBOXtremeLatinAmerica.us | 1080p, 480i | 4 |
 | HBO+ Latin America | HBOPlusLatinAmerica.us | 1080p, 720p | 2 |
-| HCH | HCH.hn | 720p | 1 |
+| HCH | HCH.hn | 1080p, 720p | 2 |
 | Hechos Ecuador | HechosEcuador.ec | 1080p | 1 |
 | HEi Now | HEiNow.py | 1080p | 1 |
 | Hermanas Mirabal TV | HermanasMirabalTV.do | 720p | 1 |
@@ -989,7 +996,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Hope Channel PROYECTO JA | HopeChannelPROYECTOJA.cr | 360p | 1 |
 | Horizons Wild | HorizonsWild.us | 1080p | 1 |
 | Hosanna Vision | HosannaVision.pa | 720p | 1 |
-| HTV | HTV.us | 720p | 2 |
+| HTV | HTV.us | 1080p, 720p | 3 |
 | HTV Live | HTVLive.do | 1080p | 1 |
 | Huacho Peru TV | HuachoPeruTV.pe | 480i | 1 |
 | Huelva TV | HuelvaTV.es | 1080p | 1 |
@@ -1101,6 +1108,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | La Rosa de Guadalupe | LaRosadeGuadalupe.us | 576p | 1 |
 | La Ruta TV | LaRutaTV.do | 720p | 1 |
 | La Septima | LaSeptima.es | 1080p | 1 |
+| La Sexta | LaSexta.es | 1080p | 1 |
 | La Tele | LaTele.pe | 1080p | 2 |
 | La Tele Tuya | LaTeleTuya.ve | 576p | 1 |
 | La Top 102.9 | LaTop1029.hn | 720p | 1 |
@@ -1192,7 +1200,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | MasMusica FM | MasMusicaFM.co | 720p | 2 |
 | Master TV | MasterTV.pe | 480p, 720p | 2 |
 | Master Video | MasterVideo.pr | 1080p | 1 |
-| MAX Anime | MAXAnime.ve | 1080p, 720p | 2 |
+| MAX Anime | MAXAnime.ve | 1080p | 1 |
 | Maxcine | Maxcine.us | 720p | 1 |
 | Maxcine 2 | Maxcine2.us | 720p | 1 |
 | Maxcine Comedy | MaxcineComedy.us | 720p | 1 |
@@ -1328,7 +1336,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Naruto Shippuden | NarutoShippuden.us | 720p | 2 |
 | National Geographic | NationalGeographic.mx | 1080p | 1 |
 | National Geographic Latin America | NationalGeographicLatinAmerica.us | 1080p, 480i | 6 |
-| Nativa | Nativa.pe | 720p | 2 |
+| Nativa | Nativa.pe | 720p | 3 |
 | Nativa TV Satipo | NativaTVSatipo.pe | 720p | 2 |
 | NatureTime | NatureTime.ca | 1080p, 684p, 720p | 4 |
 | Navarrete Television | NavarreteTelevision.do | 1080p | 1 |
@@ -1338,6 +1346,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Negocios TV | NegociosTV.es | 1080p | 2 |
 | Neo TV | NeoTV.ar | 576i | 1 |
 | Neo TV | NeoTV.pe | 720p | 2 |
+| Neox | Neox.es | 720p | 1 |
 | Neox TV | NeoxTV.ar | 576i | 1 |
 | NET TV | NETTV.ar | 1080p, 720p | 3 |
 | News of the World | NewsoftheWorld.us | 1080p | 1 |
@@ -1415,7 +1424,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Oxigeno TV | OxigenoTV.ve | 360p | 1 |
 | OxiTV | OxiTV.do | 720p | 1 |
 | Ozono TV | OzonoTV.pe | 576i, 720p | 2 |
-| Pakapaka | Pakapaka.ar | 1080p | 1 |
 | Palenque TV | PalenqueTV.bo | 480i, 576p | 2 |
 | Palmar TV | PalmarTV.do | 720p | 1 |
 | PalMundo FM | PalMundoFM.cl | 1080p, 720p | 2 |
@@ -1427,7 +1435,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Paraiso TV | ParaisoTV.pr | 720p | 1 |
 | Paravision | Paravision.py | 576i | 2 |
 | Parranda Vallenata | ParrandaVallenata.co | 720p | 1 |
-| Pasiones Latin America | PasionesLatinAmerica.us | 1080p, 480i, 720p | 6 |
+| Pasiones Latin America | PasionesLatinAmerica.us | 1080p, 480i, 720p | 7 |
 | PAT | PAT.bo | 576p | 1 |
 | Patagonia Radio TV | PatagoniaRadioTV.cl | 720p | 1 |
 | Pauta | Pauta.cl | 1080p | 1 |
@@ -1793,7 +1801,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Siscom TV | SiscomTV.pe | 576i | 1 |
 | Sistema Michoacano de TV | SistemaMichoacanodeTV.mx | 1080p | 1 |
 | SiTV | SiTV.do | 1080p | 1 |
-| Sky Sports 1 | SkySports1.mx | 1080p | 1 |
 | Sky Sports 2 | SkySports2.mx | 1080p | 1 |
 | Smithsonian Channel Pluto TV | SmithsonianChannelPlutoTV.us | 720p | 1 |
 | SNT | SNT.py | 576i, 720p | 2 |
@@ -1824,7 +1831,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | South Park: Coleccion Kyle | SouthParkColeccionKyle.us | 720p | 1 |
 | South Park: Coleccion Stan | SouthParkColeccionStan.us | 720p | 1 |
 | SOY Plancha TV | SOYPlanchaTV.cr | 720p | 1 |
-| Space | Space.ar | 1080p, 720p | 3 |
+| Space | Space.ar | 1080p, 720p | 4 |
 | SPC Canal 15 | SPCCanal15.bo | 1080p, 720p | 2 |
 | SpektraTV | SpektraTV.es | 720p | 1 |
 | SportsMax News | SportsMaxNews.ve | 1080p | 1 |
@@ -1833,16 +1840,20 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Squirrel | Squirrel.es | 576p | 1 |
 | Squirrel 2 | Squirrel2.es | 576p | 1 |
 | Star Channel | StarChannel.cl | 720p | 1 |
+| Star Channel | StarChannel.es | 1080p | 1 |
 | Star Channel Latin America | StarChannelLatinAmerica.us | 1080i, 1080p, 480i | 5 |
+| STAR RADIO SHOW TV | STARRADIOSHOWTV.us | 1080p | 1 |
 | Star Trek | StarTrek.us | 720p | 1 |
-| Starz | Starz.us | 720p | 1 |
-| Starz Comedy | StarzComedy.us | 1080p | 1 |
+| Starz | Starz.us | 720p | 2 |
+| Starz Comedy | StarzComedy.us | 1080p, 480p | 2 |
+| Starz Edge | StarzEdge.us | 480p | 1 |
+| Starz Encore | StarzEncore.us | 1080p | 1 |
 | Starz Encore Spanish | StarzEncoreSpanish.us | 720p | 1 |
 | Starz Kids &amp; Family | StarzKidsFamily.us | 1080p | 1 |
 | Stingray Classica | StingrayClassica.ca | 1080p, 480i | 2 |
 | Stingray iConcerts | StingrayiConcerts.ca | 1080i | 1 |
 | StreamForce 360 | StreamForce360.co | 1080p | 1 |
-| Studio + TV | StudioPlusTV.ec | 1080p | 1 |
+| Studio + TV | StudioPlusTV.ec | 1080p, 720p | 2 |
 | Studio Pasco TV | StudioPascoTV.pe | 720p | 1 |
 | Studio Universal Latin America | StudioUniversalLatinAmerica.us | 1080p, 480i | 6 |
 | STVE Telebasica | STVETelebasica.hn | 1080p | 1 |
@@ -1869,6 +1880,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Surena TV | SurenaTV.cl | 576i | 1 |
 | Suyai TV | SuyaiTV.cl | 1080p | 1 |
 | Suyapa TV | SuyapaTV.hn | 1080p | 1 |
+| Syfy | Syfy.es | 406p | 1 |
 | T-Vinet | TVinet.cl | 480p | 1 |
 | T13 En Vivo | T13EnVivo.cl | 1080p | 1 |
 | T5 Satelital | T5Satelital.ar | 576i | 1 |
@@ -1881,7 +1893,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TBN Espana | TBNEspana.es | 576p | 1 |
 | TBS | TBS.us | 360p, 480p, 720p | 8 |
 | TC Television | TCTelevision.ec | 1080p, 480i | 3 |
-| TCM Latin America | TCMLatinAmerica.us | 1080p | 5 |
+| TCM Latin America | TCMLatinAmerica.us | 1080p | 6 |
 | TDI Colombia | TDIColombia.co | 1080p | 1 |
 | TDN Medios | TDNMedios.do | 720p | 1 |
 | TDT Multimedia | TDTMultimedia.bo | 720p | 2 |
@@ -1900,7 +1912,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Tele Mocoa Canal 10 | TeleMocoaCanal10.co | 720p | 1 |
 | Tele Ola 44 | TeleOla44.do | 576i | 1 |
 | Tele Poder TV | TelePoderTV.do | 720p | 1 |
-| Tele Posadas | TelePosadas.ar | 576p | 1 |
+| Tele Posadas | TelePosadas.ar | 576p | 2 |
 | Tele Proyecto TV | TeleProyectoTV.do | 720p | 1 |
 | Tele Safor | TeleSafor.es | 720p | 1 |
 | Tele Saltillo | TeleSaltillo.mx | 480i | 1 |
@@ -1933,6 +1945,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Telecentro | Telecentro.ve | 480p | 1 |
 | TeleCibaoHD | TeleCibaoHD.do | 720p | 1 |
 | Telecinco | Telecinco.ar | 240p | 1 |
+| Telecinco | Telecinco.es | 1080p | 1 |
 | Telecolor Yurimaguas | TelecolorYurimaguas.pe | 720p | 1 |
 | Telecomercio TV | TelecomercioTV.do | 720p | 1 |
 | Telecontacto | Telecontacto.do | 480i | 1 |
@@ -2061,7 +2074,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TNI Canal51 | TNICanal51.do | 1080p | 1 |
 | TNO Radio | TNORadio.ve | 720p | 1 |
 | TNT | TNT.us | 360p, 480p, 720p | 9 |
-| TNT Latin America | TNTLatinAmerica.us | 1080p, 480i | 5 |
+| TNT Latin America | TNTLatinAmerica.us | 1080p, 480i | 6 |
 | TNT Novelas | TNTNovelas.us | 1080p, 576i | 3 |
 | TNT Series Latin America | TNTSeriesLatinAmerica.us | 1080p, 480i | 3 |
 | TNT Sports | TNTSports.cl | 480p | 2 |
@@ -2258,6 +2271,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | UMSA TVU Internacional | UMSATVUInternacional.bo | 720p | 2 |
 | UMSA TVU LP | UMSATVULP.bo | 576p, 720p | 3 |
 | UMTV | UMTV.mx | 1080p | 1 |
+| UN24 | UN24.ve | 720p | 1 |
 | UNAH UTV | UNAHUTV.hn | 360p | 1 |
 | Uncion TV | UncionTV.hn | 1080p | 1 |
 | Uncion TV | UncionTV.us | 1080p | 1 |

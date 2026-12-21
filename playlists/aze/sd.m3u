@@ -1,5 +1,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="ARB24.az" tvg-name="ARB 24" group-title="News" tvg-language="aze" tvg-quality="576i",ARB 24
+http://185.32.44.154/arb24/index.m3u8
+
+#EXTINF:-1 tvg-id="ARB24.az" tvg-name="ARB 24" group-title="News" tvg-language="aze" tvg-quality="576i",ARB 24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://tvstream.az/
 https://az.tvstream.az/hls/stream5/stream.m3u8
@@ -20,6 +23,9 @@ https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/mai
 https://live.livestreamtv.ca/azstar/ngrp:azstar/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AzTV.az" tvg-name="Az TV" group-title="General" tvg-language="aze" tvg-quality="576i",Az TV
+http://185.32.44.154/aztv/index.m3u8
+
+#EXTINF:-1 tvg-id="AzTV.az" tvg-name="Az TV" group-title="General" tvg-language="aze" tvg-quality="576i",Az TV
 https://operativmm.az/tvs/az/stream9/index.m3u8
 
 #EXTINF:-1 tvg-id="BakuTV.az" tvg-name="Baku.TV" group-title="News" tvg-language="aze" tvg-quality="576i",Baku.TV
@@ -27,6 +33,9 @@ https://rtmp.baku.tv/hls/bakutv.m3u8
 
 #EXTINF:-1 tvg-id="BakuTV.az" tvg-name="Baku.TV" group-title="News" tvg-language="aze" tvg-quality="576i",Baku.TV
 https://rtmp.baku.tv/hls/bakutv_1080p.m3u8
+
+#EXTINF:-1 tvg-id="CBC.az" tvg-name="CBC" group-title="News" tvg-language="aze" tvg-quality="576i",CBC
+http://185.118.50.218/cbc/video.m3u8
 
 #EXTINF:-1 tvg-id="DunyaTV.az" tvg-name="Dunya TV" group-title="General" tvg-language="aze" tvg-quality="576i",Dunya TV
 http://185.118.50.218/dunyatv/video.m3u8

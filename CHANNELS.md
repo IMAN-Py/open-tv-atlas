@@ -2,11 +2,11 @@
 
 [← Farsi playlists and categories](playlists/fas/README.md) · [Other languages](DIRECTORY.md)
 
-**215 languages · 29 categories**
+**218 languages · 29 categories**
 
-**English: 2490 channels · 4413 stream entries · 3417 HD · 996 SD / unknown**
+**English: 2520 channels · 4466 stream entries · 3461 HD · 1005 SD / unknown**
 
-**Farsi: 163 channels · 196 stream entries · 116 HD · 80 SD / unknown**
+**Farsi: 166 channels · 201 stream entries · 118 HD · 83 SD / unknown**
 
 Counts describe playlist entries, not verified live streams.
 
@@ -43,6 +43,7 @@ Generated from the published Farsi playlist. Alternative stream URLs can belong 
 | Channel One | ChannelOne.us | 480i | 1 |
 | Classic TV | ClassicTV.ir | 720p | 1 |
 | Datis TV | DatisTV.ir | 720p | 1 |
+| Dej TV | DejTV.ir | 720p | 1 |
 | Dena TV | DenaTV.ir | 576p | 1 |
 | Didgah TV | DidgahTV.us | 576p | 1 |
 | Energy | Energy.ir | 1080p | 1 |
@@ -85,7 +86,7 @@ Generated from the published Farsi playlist. Alternative stream URLs can belong 
 | IRINN 2 | IRINN2.ir | 1080p | 1 |
 | Isfahan TV | IsfahanTV.ir | 576p | 1 |
 | Jahanbin TV | JahanbinTV.ir | 576p | 1 |
-| Kalemeh TV | KalemehTV.uk | 576i | 1 |
+| Kalemeh TV | KalemehTV.uk | 576i | 2 |
 | Kanal Jadid | KanalJadid.uk | 576i | 1 |
 | Kerman TV | KermanTV.ir | 1080p | 1 |
 | Khalij-e Fars TV | KhalijeFarsTV.ir | 576p | 1 |
@@ -103,7 +104,7 @@ Generated from the published Farsi playlist. Alternative stream URLs can belong 
 | Meta Film TV | MetaFilmTV.ir | 576i | 1 |
 | Mihan TV | MihanTV.ir | 1080p | 1 |
 | Mohabat TV | MohabatTV.ir | 540p | 2 |
-| Mohabat TV | MohabatTV.us | 540p | 1 |
+| Mohabat TV | MohabatTV.us | 480i, 540p | 2 |
 | MTC | MTC.us | 720p | 1 |
 | Namayesh TV | NamayeshTV.ir | 1080p, 576p | 2 |
 | Nasim | Nasim.ir | 1080p, 576p | 2 |
@@ -154,6 +155,7 @@ Generated from the published Farsi playlist. Alternative stream URLs can belong 
 | Sat 7 Pars | Sat7Pars.cy | 576i | 1 |
 | Semnan TV | SemnanTV.ir | 576p | 1 |
 | Sepehr TV | SepehrTV.ir | 720p | 1 |
+| Setareh TV | SetarehTV.uk | 576i | 1 |
 | Shabakeh 7 | Shabakeh7.us | 480i | 1 |
 | Simaye Azadi | SimayeAzadi.uk | 1080p | 1 |
 | SL 1 | SL1.ir | 576i | 1 |
@@ -177,3 +179,4 @@ Generated from the published Farsi playlist. Alternative stream URLs can belong 
 | Yazd TV | YazdTV.ir | 576p | 1 |
 | YourTime TV | YourTimeTV.ir | 576i | 2 |
 | Zagros TV | ZagrosTV.ir | 576p | 1 |
+| Zed TV | ZedTV.ir | 720p | 1 |

@@ -18,12 +18,12 @@ https://iman-py.github.io/open-tv-atlas/categories/music.m3u
 
 | Language | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| [English](../playlists/eng/README.md) | 168 | 247 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/music.m3u` |
+| [English](../playlists/eng/README.md) | 168 | 248 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/music.m3u` |
 | [فارسی · Farsi / Persian](../playlists/fas/README.md) | 12 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/music.m3u` |
 | [Afrikaans](../playlists/afr/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/afr/music.m3u` |
 | [Albanian](../playlists/sqi/README.md) | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/sqi/music.m3u` |
 | [Amharic](../playlists/amh/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/amh/music.m3u` |
-| [Arabic](../playlists/ara/README.md) | 27 | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/music.m3u` |
+| [Arabic](../playlists/ara/README.md) | 27 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/music.m3u` |
 | [Azerbaijani](../playlists/aze/README.md) | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/aze/music.m3u` |
 | [Bengali](../playlists/ben/README.md) | 5 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/music.m3u` |
 | [Bhojpuri](../playlists/bho/README.md) | 1 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/bho/music.m3u` |

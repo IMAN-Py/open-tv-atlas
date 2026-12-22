@@ -5,14 +5,14 @@ https://stream.4fun.tv:8888/hls/4f.m3u8
 #EXTINF:-1 tvg-id="DiscoPoloMusic.pl" tvg-name="Disco Polo Music" group-title="Music" tvg-language="pol" tvg-quality="1080p",Disco Polo Music
 http://185.227.34.179:8080/disco-polo-music/index.m3u8
 
-#EXTINF:-1 tvg-id="EskaRockTV.pl" tvg-name="Eska Rock TV" group-title="Music" tvg-language="pol" tvg-quality="1080p",Eska Rock TV
-http://46.149.222.219:18002/eskarocktv
+#EXTINF:-1 tvg-id="EskaRockTV.pl" tvg-name="Eska Rock TV" group-title="Music" tvg-language="pol" tvg-quality="720p",Eska Rock TV
+http://edge02.cdn.omxx.net/live/pl/pl/unit/eska_rock_tv/index.m3u8
 
-#EXTINF:-1 tvg-id="EskaTV.pl" tvg-name="Eska TV" group-title="Music" tvg-language="pol" tvg-quality="1080p",Eska TV
-http://46.149.222.219:18002/eskatvhd
+#EXTINF:-1 tvg-id="EskaTV.pl" tvg-name="Eska TV" group-title="Music" tvg-language="pol" tvg-quality="720p",Eska TV
+http://edge02.cdn.omxx.net/live/pl/pl/unit/eska_tv/index.m3u8
 
 #EXTINF:-1 tvg-id="EskaTVExtra.pl" tvg-name="Eska TV Extra" group-title="Music" tvg-language="pol" tvg-quality="1080p",Eska TV Extra
-http://46.149.222.219:18002/eskatvextrahd
+http://edge02.cdn.omxx.net/live/pl/pl/unit/eska_tv_extra/index.m3u8
 
 #EXTINF:-1 tvg-id="RADIOCLUBDJTV.pl" tvg-name="RADIO CLUB DJ TV" group-title="Music" tvg-language="pol" tvg-quality="1080p",RADIO CLUB DJ TV
 https://radioclubdj.pro/stream/tv.m3u8

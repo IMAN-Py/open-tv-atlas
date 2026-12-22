@@ -173,8 +173,8 @@ https://emisja2.btb.j00r.us/iptv/session/4/live.m3u8
 #EXTINF:-1 tvg-id="BTBInfo.pl" tvg-name="BTB Info" group-title="Documentary;News" tvg-language="eng;pol" tvg-quality="1080p",BTB Info
 https://panel.btb.j00r.us/memfs/928cfb64-fed7-4c27-9937-f5ad72d9d73c.m3u8
 
-#EXTINF:-1 tvg-id="CanalPlusDocs.fr" tvg-name="Canal+ Docs" group-title="Documentary" tvg-language="fra" tvg-quality="720p",Canal+ Docs
-http://edge01.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8
+#EXTINF:-1 tvg-id="CanalPlusDocs.fr" tvg-name="Canal+ Docs" group-title="Documentary" tvg-language="fra" tvg-quality="1080p",Canal+ Docs
+http://edge02.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="CCTV9.cn" tvg-name="CCTV-9" group-title="Documentary" tvg-language="zho" tvg-quality="576i",CCTV-9
 https://xykt-fix.github.io/Y77.m3u8
@@ -543,8 +543,8 @@ http://88.212.7.14/live/id_hun/index.m3u8
 #EXTINF:-1 tvg-id="InvestigationDiscovery.us" tvg-name="Investigation Discovery" group-title="Documentary" tvg-language="eng" tvg-quality="1080p",Investigation Discovery
 http://212.5.144.156:8080/id/index.m3u8
 
-#EXTINF:-1 tvg-id="InvestigationDiscoveryEurope.us" tvg-name="Investigation Discovery Europe" group-title="Documentary" tvg-language="ara;bul;ces;eng;hun;por;rus;tur" tvg-quality="720p",Investigation Discovery Europe
-http://edge01.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8
+#EXTINF:-1 tvg-id="InvestigationDiscoveryEurope.us" tvg-name="Investigation Discovery Europe" group-title="Documentary" tvg-language="ara;bul;ces;eng;hun;por;rus;tur" tvg-quality="1080p",Investigation Discovery Europe
+http://edge02.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8
 
 #EXTINF:-1 tvg-id="InvestigationDiscoveryLatinAmerica.us" tvg-name="Investigation Discovery Latin America" group-title="Documentary" tvg-language="spa" tvg-quality="1080p",Investigation Discovery Latin America
 http://38.250.174.39:8199/play/a03f/index.m3u8

@@ -743,9 +743,6 @@ https://turnerlive.warnermediacdn.com/hls/live/2023181/toonwest/noslate/VIDEO_3_
 http://88.212.15.50/live/test_cnn_1200_atk/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CNNInternational.us" tvg-name="CNN International" group-title="News" tvg-language="eng" tvg-quality="576p",CNN International
-http://edge01.cdn.omxx.net/live/ar/xx/xx/cnn/index.m3u8
-
-#EXTINF:-1 tvg-id="CNNInternational.us" tvg-name="CNN International" group-title="News" tvg-language="eng" tvg-quality="576p",CNN International
 https://vid.hls.protv.ro/liveibu8/liveibu8_highw/index.m3u8?1
 
 #EXTINF:-1 tvg-id="ComedyCentralAnimation.us" tvg-name="Comedy Central Animation" group-title="Comedy" tvg-language="eng" tvg-quality="480i",Comedy Central Animation
@@ -894,9 +891,6 @@ https://jmp2.uk/plu-62bdaf3470f09a000714a2f6.m3u8
 
 #EXTINF:-1 tvg-id="DerTV.uk" tvg-name="Der TV" group-title="General" tvg-language="eng" tvg-quality="576i",Der TV
 https://stream.berosat.live/hls/der-tv/der-tv.m3u8
-
-#EXTINF:-1 tvg-id="DiscoveryScience.in" tvg-name="Discovery Science" group-title="Science" tvg-language="eng;hin" tvg-quality="576p",Discovery Science
-http://edge01.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8
 
 #EXTINF:-1 tvg-id="DisneyChannel.bg" tvg-name="Disney Channel" group-title="Kids" tvg-language="bul;eng" tvg-quality="576i",Disney Channel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
@@ -1751,9 +1745,6 @@ https://streams.adapto.kz/hls/live/muzzone/main_stream.m3u8
 https://op-group1-swiftservehd-1.dens.tv/h/h192/index.m3u8
 
 #EXTINF:-1 tvg-id="MyCinemaEurope.ch" tvg-name="My Cinema Europe" group-title="Movies" tvg-language="eng" tvg-quality="576i",My Cinema Europe
-https://op-group1-densxvisionhd-1.dens.tv/h/h18/index.m3u8
-
-#EXTINF:-1 tvg-id="MyCinemaEurope.ch" tvg-name="My Cinema Europe" group-title="Movies" tvg-language="eng" tvg-quality="576i",My Cinema Europe
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 https://op-group1-swiftservehd-1.dens.tv/h/h18/index.m3u8
@@ -2379,9 +2370,6 @@ https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_029/Stream/playlist.m3u
 
 #EXTINF:-1 tvg-id="SkyNews.ie" tvg-name="Sky News" group-title="News" tvg-language="eng" tvg-quality="576i",Sky News
 https://dash4.antik.sk/live/test_skynews/playlist.m3u8
-
-#EXTINF:-1 tvg-id="SkyNewsExtra1.au" tvg-name="Sky News Extra 1" group-title="News" tvg-language="eng" tvg-quality="540p",Sky News Extra 1
-https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3u8
 
 #EXTINF:-1 tvg-id="SkyNewsExtra2.au" tvg-name="Sky News Extra 2" group-title="News" tvg-language="eng" tvg-quality="540p",Sky News Extra 2
 https://skynewsau-live.akamaized.net/hls/live/2002690/skynewsau-extra2/master.m3u8

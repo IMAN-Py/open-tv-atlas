@@ -128,7 +128,7 @@ http://186.148.196.82:8001/play/a0a4
 #EXTINF:-1 tvg-id="CineSony.us" tvg-name="Cine Sony" group-title="Movies" tvg-language="eng;spa" tvg-quality="720p",Cine Sony
 https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8
 
-#EXTINF:-1 tvg-id="CinemaOne.ph" tvg-name="Cinema One" group-title="Movies" tvg-language="eng;tgl" tvg-quality="720p",Cinema One
+#EXTINF:-1 tvg-id="CinemaOneGlobal.ph" tvg-name="Cinema One Global" group-title="Movies" tvg-language="eng;tgl" tvg-quality="720p",Cinema One Global
 http://edge02.cdn.omxx.net/live/ar/ae/osn/c1/index.m3u8
 
 #EXTINF:-1 tvg-id="CinemaWorld.my" tvg-name="CinemaWorld" group-title="Movies" tvg-language="eng;vie" tvg-quality="720p",CinemaWorld
@@ -440,9 +440,6 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionmystery-ta
 https://op-group1-swiftservehd-1.dens.tv/h/h192/index.m3u8
 
 #EXTINF:-1 tvg-id="MyCinemaEurope.ch" tvg-name="My Cinema Europe" group-title="Movies" tvg-language="eng" tvg-quality="576i",My Cinema Europe
-https://op-group1-densxvisionhd-1.dens.tv/h/h18/index.m3u8
-
-#EXTINF:-1 tvg-id="MyCinemaEurope.ch" tvg-name="My Cinema Europe" group-title="Movies" tvg-language="eng" tvg-quality="576i",My Cinema Europe
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 https://op-group1-swiftservehd-1.dens.tv/h/h18/index.m3u8
@@ -714,6 +711,9 @@ https://a-cdn.klowdtv.com/live1/smc_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="StarAction.us" tvg-name="Star Action" group-title="Movies" tvg-language="eng" tvg-quality="720p",Star Action
 http://85.237.89.159:3342/ar-s/STAR-Action-HD/index.m3u8
 
+#EXTINF:-1 tvg-id="StarAction.us" tvg-name="Star Action" group-title="Movies" tvg-language="eng" tvg-quality="720p",Star Action
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_star_action_hd/index.m3u8
+
 #EXTINF:-1 tvg-id="StarChannel.bg" tvg-name="Star Channel" group-title="Movies" tvg-language="bul;eng" tvg-quality="576i",Star Channel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a0c9
@@ -763,11 +763,14 @@ http://edge02.cdn.omxx.net/live/en/us/unit/sundance_hd/index.m3u8
 #EXTINF:-1 tvg-id="SYFY.us" tvg-name="SYFY" group-title="Movies;Series" tvg-language="eng" tvg-quality="720p",SYFY
 http://23.237.104.106:8080/USA_SYFY/index.m3u8
 
+#EXTINF:-1 tvg-id="SYFY.us" tvg-name="SYFY" group-title="Movies;Series" tvg-language="eng" tvg-quality="1080p",SYFY
+http://edge02.cdn.omxx.net/live/en/us/unit/syfy/index.m3u8
+
 #EXTINF:-1 tvg-id="TCM.es" tvg-name="TCM" group-title="Movies" tvg-language="eng" tvg-quality="1080p",TCM
 http://edge01.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8
 
 #EXTINF:-1 tvg-id="TCM.us" tvg-name="TCM" group-title="Classic;Movies" tvg-language="eng" tvg-quality="720p",TCM
-http://edge01.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8
+http://edge02.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8
 
 #EXTINF:-1 tvg-id="TCM.us" tvg-name="TCM" group-title="Classic;Movies" tvg-language="eng" tvg-quality="720p",TCM
 https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
@@ -781,14 +784,14 @@ https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5
 #EXTINF:-1 tvg-id="TCM.us" tvg-name="TCM" group-title="Classic;Movies" tvg-language="eng" tvg-quality="432p",TCM
 https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_3_1928000.m3u8
 
-#EXTINF:-1 tvg-id="TCMCinema.fr" tvg-name="TCM Cinema" group-title="Movies" tvg-language="eng;fra" tvg-quality="720p",TCM Cinema
-http://edge01.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
+#EXTINF:-1 tvg-id="TCMCinema.fr" tvg-name="TCM Cinema" group-title="Movies" tvg-language="eng;fra" tvg-quality="1080p",TCM Cinema
+http://edge02.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
 
 #EXTINF:-1 tvg-id="TCMMiddleEast.us" tvg-name="TCM Middle East" group-title="Movies" tvg-language="eng" tvg-quality="1080p",TCM Middle East
-http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8
 
-#EXTINF:-1 tvg-id="TCMMiddleEast.us" tvg-name="TCM Middle East" group-title="Movies" tvg-language="eng" tvg-quality="720p",TCM Middle East
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_tcm_hd/index.m3u8
+#EXTINF:-1 tvg-id="TCMMiddleEast.us" tvg-name="TCM Middle East" group-title="Movies" tvg-language="eng" tvg-quality="1080p",TCM Middle East
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_tcm_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="TheMovieChannel.us" tvg-name="The Movie Channel" group-title="Movies" tvg-language="eng" tvg-quality="720p",The Movie Channel
 http://edge02.cdn.omxx.net/live/en/us/unit/the_movie_channel/index.m3u8

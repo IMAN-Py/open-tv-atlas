@@ -647,8 +647,8 @@ https://live-hls-web-ajm2-fa.getaj.net/AJM2/index.m3u8
 #EXTINF:-1 tvg-id="AlJazeeraMubasherBroadcast2.qa" tvg-name="Al Jazeera Mubasher Broadcast 2" group-title="News" tvg-language="ara" tvg-quality="1080p",Al Jazeera Mubasher Broadcast 2
 https://live-hls-web-ajm2-fa.thehlive.com/AJM2/index.m3u8
 
-#EXTINF:-1 tvg-id="AlMamlakaTV.jo" tvg-name="Al Mamlaka TV" group-title="News" tvg-language="ara" tvg-quality="720p",Al Mamlaka TV
-http://edge01.cdn.omxx.net/live/ar/jo/xx/almamlaka/index.m3u8
+#EXTINF:-1 tvg-id="AlMamlakaTV.jo" tvg-name="Al Mamlaka TV" group-title="News" tvg-language="ara" tvg-quality="1080p",Al Mamlaka TV
+http://edge02.cdn.omxx.net/live/ar/jo/xx/almamlaka/index.m3u8
 
 #EXTINF:-1 tvg-id="AlMasarTV.ly" tvg-name="Al Masar TV" group-title="News" tvg-language="ara" tvg-quality="576p",Al Masar TV
 https://starmenajo.com/hls/almasar/index.m3u8
@@ -669,7 +669,7 @@ https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8
 https://streaming.najah.edu:8443/hls/AlNajah.m3u8
 
 #EXTINF:-1 tvg-id="AlQaheraNews.eg" tvg-name="Al Qahera News" group-title="News" tvg-language="ara" tvg-quality="1080p",Al Qahera News
-http://edge01.cdn.omxx.net/live/ar/eg/xx/alqahera_news/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/eg/xx/alqahera_news/index.m3u8
 
 #EXTINF:-1 tvg-id="AlSafwa.ae" tvg-name="Al Safwa" group-title="Culture;News" tvg-language="ara" tvg-quality="540p",Al Safwa
 http://edge01.cdn.omxx.net/live/ar/ae/osn/safwah/index.m3u8
@@ -1685,6 +1685,9 @@ https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8
 #EXTINF:-1 tvg-id="CGTNSpanish.cn" tvg-name="CGTN Spanish" group-title="News" tvg-language="spa" tvg-quality="576i",CGTN Spanish
 https://h5cul1yar48um3t.wcetv.com/hls/cgtne.m3u8
 
+#EXTINF:-1 tvg-id="ChangshaNewsChannel.cn" tvg-name="Changsha News Channel" group-title="News" tvg-language="zho" tvg-quality="576i",Changsha News Channel
+https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8?auth_key=1827562249-0-0-3d20ddee1ec840d7460ac6e3a9cb32e2&extra_key=fOKBT4wd6Ly9yyWc2DnUZK9Ki3jOG8lMk2JyW3IB3Vw2Qz0n2GmuEDSAwOXwT1MQep7g8bjXc48HDDQRGQYbrCBTwhc3JvN3RvVVvNll6R0V0XR8XapWcdErfz_T8Oen711krdRrOjqh-TsA5tzmoGXmgSo1mGkqM6UUtZsAilo
+
 #EXTINF:-1 tvg-id="Channel24.ua" tvg-name="Channel 24" group-title="News" tvg-language="ukr" tvg-quality="1080p",Channel 24
 https://streamvideol1.luxnet.ua/news24/smil:news24.stream.smil/playlist.m3u8
 
@@ -1872,8 +1875,8 @@ http://168.228.44.241:9997/play/a073/index.m3u8
 #EXTINF:-1 tvg-id="CNNInternational.us" tvg-name="CNN International" group-title="News" tvg-language="eng" tvg-quality="576i",CNN International
 http://88.212.15.50/live/test_cnn_1200_atk/playlist.m3u8
 
-#EXTINF:-1 tvg-id="CNNInternational.us" tvg-name="CNN International" group-title="News" tvg-language="eng" tvg-quality="576p",CNN International
-http://edge01.cdn.omxx.net/live/ar/xx/xx/cnn/index.m3u8
+#EXTINF:-1 tvg-id="CNNInternational.us" tvg-name="CNN International" group-title="News" tvg-language="eng" tvg-quality="1080p",CNN International
+http://edge02.cdn.omxx.net/live/ar/xx/xx/cnn/index.m3u8
 
 #EXTINF:-1 tvg-id="CNNInternational.us" tvg-name="CNN International" group-title="News" tvg-language="eng" tvg-quality="1080p",CNN International
 https://d2sybdl23b9psq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bocx3i7bjz0dg/CNNFAST_GB.m3u8
@@ -2171,7 +2174,7 @@ http://seb.sason.top/sc/dscjxw_fhd.m3u8
 http://seb.sason.top/sc/dsxw_fhd.m3u8
 
 #EXTINF:-1 tvg-id="EchoroukNews.dz" tvg-name="Echorouk News" group-title="News" tvg-language="ara" tvg-quality="1080p",Echorouk News
-http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk_news/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/dz/xx/echoruk_news/index.m3u8
 
 #EXTINF:-1 tvg-id="EcotelTV.ec" tvg-name="Ecotel TV" group-title="News" tvg-language="spa" tvg-quality="720p",Ecotel TV
 https://ecoteltv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8
@@ -2209,7 +2212,7 @@ https://redirector.dps.live/hls/pinguinotv/playlist.m3u8
 https://tv.elyssatv.com/live/master.m3u8
 
 #EXTINF:-1 tvg-id="EnnaharTV.dz" tvg-name="Ennahar TV" group-title="News" tvg-language="ara;fra" tvg-quality="1080p",Ennahar TV
-http://edge01.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8
 
 #EXTINF:-1 tvg-id="EntertainmentTonight.us" tvg-name="Entertainment Tonight" group-title="Entertainment;News" tvg-language="eng" tvg-quality="1080p",Entertainment Tonight
 https://enterbcef94b.airspace-cdn.cbsivideo.com/master.m3u8
@@ -2422,10 +2425,10 @@ https://luna-4-video.mediaserver.digital/exitosatv_233b-4b49-a726-5a451262/index
 https://cdn0-03837-liveedge0.dna.ip-only.net/03837-liveedge0/smil:03837-tx2/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ExtraLive.eg" tvg-name="Extra Live" group-title="News" tvg-language="ara" tvg-quality="1080p",Extra Live
-http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_live/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/eg/xx/extra_live/index.m3u8
 
 #EXTINF:-1 tvg-id="ExtraNews.eg" tvg-name="Extra News" group-title="News" tvg-language="ara" tvg-quality="1080p",Extra News
-http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_news/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/eg/xx/extra_news/index.m3u8
 
 #EXTINF:-1 tvg-id="ExtraProNews.gr" tvg-name="Extra ProNews" group-title="Entertainment;News;Shop" tvg-language="ell" tvg-quality="576p",Extra ProNews
 http://62.1.176.18:8888/extra/index.m3u8
@@ -2881,6 +2884,9 @@ https://cdnlive.presstv.ir/live/smil:live.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="HLN.us" tvg-name="HLN" group-title="News" tvg-language="eng;spa" tvg-quality="1080p",HLN
 http://23.237.104.106:8080/USA_HLN/index.m3u8
+
+#EXTINF:-1 tvg-id="HLN.us" tvg-name="HLN" group-title="News" tvg-language="eng;spa" tvg-quality="1080p",HLN
+http://edge02.cdn.omxx.net/live/en/us/unit/hln/index.m3u8
 
 #EXTINF:-1 tvg-id="HLNLive.be" tvg-name="HLN Live" group-title="News" tvg-language="nld" tvg-quality="720p",HLN Live
 https://dpg-eventstreams.akamaized.net/hlnlivesrt-xmr/streamx/hlnlivesrt_720p.m3u8
@@ -3962,8 +3968,8 @@ https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main
 #EXTINF:-1 tvg-id="NDTVIndia.in" tvg-name="NDTV India" group-title="News" tvg-language="hin" tvg-quality="576p",NDTV India
 http://58.147.140.106:8000/play/a0fn/index.m3u8
 
-#EXTINF:-1 tvg-id="NDTVIndia.in" tvg-name="NDTV India" group-title="News" tvg-language="hin" tvg-quality="720p",NDTV India
-http://edge01.cdn.omxx.net/live/in/in/unit/ndtv_india/index.m3u8
+#EXTINF:-1 tvg-id="NDTVIndia.in" tvg-name="NDTV India" group-title="News" tvg-language="hin" tvg-quality="1080p",NDTV India
+http://edge02.cdn.omxx.net/live/in/in/unit/ndtv_india/index.m3u8
 
 #EXTINF:-1 tvg-id="NDTVIndia.in" tvg-name="NDTV India" group-title="News" tvg-language="hin" tvg-quality="1080p",NDTV India
 https://backupndtvindiaelemarchana.akamaized.net/hls/live/2004134/ndtvindia/master_1.m3u8
@@ -5881,9 +5887,6 @@ https://live-stream.skynewsarabia.com/c-vertical-channel/vertical-stream/index.m
 #EXTINF:-1 tvg-id="SkyNewsArabiaVertical.ae" tvg-name="Sky News Arabia Vertical" group-title="News" tvg-language="ara" tvg-quality="1280p",Sky News Arabia Vertical
 https://stream.skynewsarabia.com/vertical/vertical.m3u8
 
-#EXTINF:-1 tvg-id="SkyNewsExtra1.au" tvg-name="Sky News Extra 1" group-title="News" tvg-language="eng" tvg-quality="540p",Sky News Extra 1
-https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3u8
-
 #EXTINF:-1 tvg-id="SkyNewsExtra2.au" tvg-name="Sky News Extra 2" group-title="News" tvg-language="eng" tvg-quality="540p",Sky News Extra 2
 https://skynewsau-live.akamaized.net/hls/live/2002690/skynewsau-extra2/master.m3u8
 
@@ -6313,7 +6316,7 @@ https://mumt04.tangotv.in/m18aqlK4TV27/index.m3u8
 https://stream.ottlive.co.in/tv27/index.m3u8
 
 #EXTINF:-1 tvg-id="TV3.dz" tvg-name="TV3" group-title="News" tvg-language="ara" tvg-quality="1080p",TV3
-http://edge01.cdn.omxx.net/live/ar/dz/xx/a3/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/dz/xx/a3/index.m3u8
 
 #EXTINF:-1 tvg-id="TV30India.in" tvg-name="TV30 India" group-title="News" tvg-language="hin" tvg-quality="1080p",TV30 India
 https://stream.tv30bharat.com/hls/shree/bhattji.m3u8

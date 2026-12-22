@@ -80,8 +80,8 @@ http://edge01.cdn.omxx.net/live/ar/sy/xx/syria_2/index.m3u8
 #EXTINF:-1 tvg-id="Althania.sy" tvg-name="Althania" group-title="General" tvg-language="ara" tvg-quality="1080p",Althania
 https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="AmmanTV.jo" tvg-name="Amman TV" group-title="General" tvg-language="ara" tvg-quality="720p",Amman TV
-http://edge01.cdn.omxx.net/live/ar/jo/xx/amman/index.m3u8
+#EXTINF:-1 tvg-id="AmmanTV.jo" tvg-name="Amman TV" group-title="General" tvg-language="ara" tvg-quality="1080p",Amman TV
+http://edge02.cdn.omxx.net/live/ar/jo/xx/amman/index.m3u8
 
 #EXTINF:-1 tvg-id="AmmanTV.jo" tvg-name="Amman TV" group-title="General" tvg-language="ara" tvg-quality="720p",Amman TV
 https://ammantv-live.ercdn.net/ammantvhd/ammantvhd.m3u8
@@ -89,17 +89,14 @@ https://ammantv-live.ercdn.net/ammantvhd/ammantvhd.m3u8
 #EXTINF:-1 tvg-id="AmmanTV.jo" tvg-name="Amman TV" group-title="General" tvg-language="ara" tvg-quality="720p",Amman TV
 https://htvnksdtmy.erbvr.com/ammantvhd/ammantvhd.m3u8
 
-#EXTINF:-1 tvg-id="BahiaTV.dz" tvg-name="Bahia TV" group-title="General" tvg-language="ara" tvg-quality="1080p",Bahia TV
-http://edge01.cdn.omxx.net/live/ar/dz/xx/bahia/index.m3u8
-
 #EXTINF:-1 tvg-id="BahrainInternational.bh" tvg-name="Bahrain International" group-title="General" tvg-language="ara;eng" tvg-quality="1080p",Bahrain International
-http://edge01.cdn.omxx.net/live/ar/bh/xx/bahrain_international/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/bh/xx/bahrain_international/index.m3u8
 
 #EXTINF:-1 tvg-id="BahrainInternational.bh" tvg-name="Bahrain International" group-title="General" tvg-language="ara;eng" tvg-quality="720p",Bahrain International
 https://5c7b683162943.streamlock.net/live/ngrp:bahraininternational_all/playlist.m3u8
 
 #EXTINF:-1 tvg-id="BahrainTV.bh" tvg-name="Bahrain TV" group-title="General" tvg-language="ara" tvg-quality="1080p",Bahrain TV
-http://edge01.cdn.omxx.net/live/ar/bh/xx/bahrain/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/bh/xx/bahrain/index.m3u8
 
 #EXTINF:-1 tvg-id="BahrainTV.bh" tvg-name="Bahrain TV" group-title="General" tvg-language="ara" tvg-quality="720p",Bahrain TV
 https://5c7b683162943.streamlock.net/live/ngrp:bahraintvmain_all/playlist.m3u8
@@ -108,7 +105,7 @@ https://5c7b683162943.streamlock.net/live/ngrp:bahraintvmain_all/playlist.m3u8
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_4k_hdr/index.m3u8
 
 #EXTINF:-1 tvg-id="CBC.eg" tvg-name="CBC" group-title="General" tvg-language="ara" tvg-quality="1080p",CBC
-http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8
 
 #EXTINF:-1 tvg-id="ChadaTV.ma" tvg-name="Chada TV" group-title="General" tvg-language="ara" tvg-quality="720p",Chada TV
 https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8
@@ -116,8 +113,8 @@ https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8
 #EXTINF:-1 tvg-id="ChadaTV.ma" tvg-name="Chada TV" group-title="General" tvg-language="ara" tvg-quality="720p",Chada TV
 https://edge19.vedge.infomaniak.com/livecast/ik:chadatv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="DMC.eg" tvg-name="DMC" group-title="General" tvg-language="ara" tvg-quality="720p",DMC
-http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc/index.m3u8
+#EXTINF:-1 tvg-id="DMC.eg" tvg-name="DMC" group-title="General" tvg-language="ara" tvg-quality="1080p",DMC
+http://edge02.cdn.omxx.net/live/ar/eg/dmc/dmc/index.m3u8
 
 #EXTINF:-1 tvg-id="DrPalTV.sa" tvg-name="Dr Pal TV" group-title="General" tvg-language="ara;eng" tvg-quality="720p",Dr Pal TV
 https://stream.cisk.tech/drpal/index.m3u8
@@ -129,10 +126,10 @@ http://185.9.2.18/chid_139/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8
 
 #EXTINF:-1 tvg-id="ElBiladTV.dz" tvg-name="El Bilad TV" group-title="General" tvg-language="ara" tvg-quality="1080p",El Bilad TV
-http://edge01.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8
 
 #EXTINF:-1 tvg-id="ElHayatTV.dz" tvg-name="El Hayat TV" group-title="General" tvg-language="ara" tvg-quality="1080p",El Hayat TV
-http://edge01.cdn.omxx.net/live/ar/dz/xx/el_hayat_algerie/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/dz/xx/el_hayat_algerie/index.m3u8
 
 #EXTINF:-1 tvg-id="ElWatania1.tn" tvg-name="El Watania 1" group-title="General" tvg-language="ara" tvg-quality="1080i",El Watania 1
 https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8
@@ -221,6 +218,9 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-usa/cd8d40acdab28aac
 
 #EXTINF:-1 tvg-id="MojTV.tr" tvg-name="Moj TV" group-title="General" tvg-language="ara" tvg-quality="1080p",Moj TV
 https://mojhls.wns.live/hls/stream.m3u8
+
+#EXTINF:-1 tvg-id="MTVLebanon.lb" tvg-name="MTV Lebanon" group-title="General" tvg-language="ara" tvg-quality="1080p",MTV Lebanon
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mtv-lebanon/b8ebb2a5affb812f1541712adde10e26/index.m3u8
 
 #EXTINF:-1 tvg-id="MusawaChannel.ps" tvg-name="Musawa Channel" group-title="General" tvg-language="ara" tvg-quality="1080p",Musawa Channel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.131 Safari/537.36
@@ -329,7 +329,7 @@ http://edge02.cdn.omxx.net/live/ar/dz/xx/program_national/index.m3u8
 http://185.9.2.18/chid_347/index.m3u8
 
 #EXTINF:-1 tvg-id="TV2.dz" tvg-name="TV2" group-title="General" tvg-language="ara;eng;fra" tvg-quality="1080p",TV2
-http://edge01.cdn.omxx.net/live/ar/dz/xx/canal_algerie/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/dz/xx/canal_algerie/index.m3u8
 
 #EXTINF:-1 tvg-id="WasatTV.ly" tvg-name="Wasat TV" group-title="General" tvg-language="ara" tvg-quality="1080p",Wasat TV
 #EXTVLCOPT:http-referrer=https://alwasat.ly/

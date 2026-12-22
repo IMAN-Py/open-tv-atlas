@@ -336,7 +336,7 @@ https://dash4.antik.sk/live/test_arte_avc_25p/playlist.m3u8
 http://5.180.164.197:8080/ARTEFR/index.m3u8
 
 #EXTINF:-1 tvg-id="arte.fr" tvg-name="arte" group-title="Entertainment" tvg-language="fra" tvg-quality="1080p",arte
-http://edge01.cdn.omxx.net/live/fr/fr/unit/arte/index.m3u8
+http://edge02.cdn.omxx.net/live/fr/fr/unit/arte/index.m3u8
 
 #EXTINF:-1 tvg-id="arte.fr" tvg-name="arte" group-title="Entertainment" tvg-language="fra" tvg-quality="720p",arte
 https://artesimulcast.akamaized.net/hls/live/2031003/artelive_fr/index.m3u8
@@ -612,10 +612,13 @@ https://buzzr-vizio.amagi.tv/playlist.m3u8
 https://buzzrota-ono.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Buzzr.us" tvg-name="Buzzr" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",Buzzr
+https://buzzrota-ono.amagi.tv/playlist720p.m3u8
+
+#EXTINF:-1 tvg-id="Buzzr.us" tvg-name="Buzzr" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",Buzzr
 https://jmp2.uk/plu-5812bfbe4ced4f7b601b12e6.m3u8
 
 #EXTINF:-1 tvg-id="CStar.fr" tvg-name="C Star" group-title="Entertainment" tvg-language="fra" tvg-quality="1080p",C Star
-http://edge01.cdn.omxx.net/live/fr/fr/unit/c_star/index.m3u8
+http://edge02.cdn.omxx.net/live/fr/fr/unit/c_star/index.m3u8
 
 #EXTINF:-1 tvg-id="CStar.fr" tvg-name="C Star" group-title="Entertainment" tvg-language="fra" tvg-quality="720p",C Star
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8
@@ -657,8 +660,8 @@ https://liveingesta118.cdnmedia.tv/canaltro2live/smil:troplus.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalWomtv.co" tvg-name="Canal Womtv" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",Canal Womtv
 https://live.amelbatv.co:81/womtvlive/index.m3u8
 
-#EXTINF:-1 tvg-id="CanalPlus.fr" tvg-name="Canal+" group-title="Entertainment" tvg-language="fra" tvg-quality="720p",Canal+
-http://edge01.cdn.omxx.net/live/fr/fr/unit/canal/index.m3u8
+#EXTINF:-1 tvg-id="CanalPlus.fr" tvg-name="Canal+" group-title="Entertainment" tvg-language="fra" tvg-quality="1080p",Canal+
+http://edge02.cdn.omxx.net/live/fr/fr/unit/canal/index.m3u8
 
 #EXTINF:-1 tvg-id="Canale5.it" tvg-name="Canale 5" group-title="Entertainment" tvg-language="ita" tvg-quality="1080i",Canale 5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -997,8 +1000,8 @@ http://125.227.210.55:1004/VideoInput/play.ts
 #EXTINF:-1 tvg-id="DiscoveryChannel.bg" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="bul" tvg-quality="576i",Discovery Channel
 http://213.91.179.28:8000/play/a044
 
-#EXTINF:-1 tvg-id="DiscoveryChannel.fr" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="fra" tvg-quality="576i",Discovery Channel
-http://edge01.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannel.fr" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="fra" tvg-quality="1080p",Discovery Channel
+http://edge02.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryChannel.hu" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="hun" tvg-quality="576i",Discovery Channel
 http://88.212.7.14/live/discovery_hungary/index.m3u8
@@ -1011,9 +1014,6 @@ https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out
 
 #EXTINF:-1 tvg-id="DiscoveryChannel.no" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="nor" tvg-quality="1080p",Discovery Channel
 http://edge02.cdn.omxx.net/live/no/no/discovery/discovery_channel_hd/index.m3u8
-
-#EXTINF:-1 tvg-id="DiscoveryChannel.pl" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="pol" tvg-quality="576i",Discovery Channel
-http://46.149.222.219:18002/discoverychannel
 
 #EXTINF:-1 tvg-id="DiscoveryChannel.uk" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",Discovery Channel
 http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8
@@ -1042,8 +1042,8 @@ http://85.237.89.159:3342/ar-s/Discovery-HD/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannelSoutheastAsia.sg" tvg-name="Discovery Channel Southeast Asia" group-title="Entertainment" tvg-language="eng;kor;vie;zho" tvg-quality="720p",Discovery Channel Southeast Asia
 http://antm.dynu.net:14285/rtp/232.84.1.47:8262
 
-#EXTINF:-1 tvg-id="DiscoveryFamilyMiddleEast.us" tvg-name="Discovery Family Middle East" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",Discovery Family Middle East
-http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_discovery_family/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryFamilyMiddleEast.us" tvg-name="Discovery Family Middle East" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Discovery Family Middle East
+http://edge02.cdn.omxx.net/live/ar/ae/osn/osn_discovery_family/index.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryWorld.us" tvg-name="Discovery World" group-title="Entertainment" tvg-language="por" tvg-quality="720p",Discovery World
 http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8
@@ -1098,6 +1098,9 @@ https://mumt04.tangotv.in/m18aqlK4E24/index.m3u8
 
 #EXTINF:-1 tvg-id="E.us" tvg-name="E!" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",E!
 http://23.237.104.106:8080/USA_E/index.m3u8
+
+#EXTINF:-1 tvg-id="E.us" tvg-name="E!" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",E!
+http://edge02.cdn.omxx.net/live/en/us/unit/e/index.m3u8
 
 #EXTINF:-1 tvg-id="EKeepingUp.us" tvg-name="E! Keeping Up" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",E! Keeping Up
 https://xumo-xumoent-vc-117-a3ga4.fast.nbcuni.com/live/master.m3u8
@@ -1686,8 +1689,8 @@ https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66
 #EXTINF:-1 tvg-id="HunanEntertainmentChannel.cn" tvg-name="Hunan Entertainment Channel" group-title="Entertainment" tvg-language="zho" tvg-quality="576i",Hunan Entertainment Channel
 http://192.151.150.154/live/hnyl.m3u8
 
-#EXTINF:-1 tvg-id="HyaTV.eg" tvg-name="Hya TV" group-title="Entertainment" tvg-language="ara" tvg-quality="576p",Hya TV
-http://edge01.cdn.omxx.net/live/ar/eg/xx/hya/index.m3u8
+#EXTINF:-1 tvg-id="HyaTV.eg" tvg-name="Hya TV" group-title="Entertainment" tvg-language="ara" tvg-quality="1080p",Hya TV
+http://edge02.cdn.omxx.net/live/ar/eg/xx/hya/index.m3u8
 
 #EXTINF:-1 tvg-id="IERTBCSCanal82.mx" tvg-name="IERTBCS Canal 8.2" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",IERTBCS Canal 8.2
 https://s5.mexside.net:1936/xhbzc82/xhbzc82/playlist.m3u8
@@ -1737,6 +1740,9 @@ https://pb-tcsruiaw9dc0i.akamaized.net/Ion_Plus_US.m3u8
 
 #EXTINF:-1 tvg-id="IONTV.us" tvg-name="ION TV" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",ION TV
 http://23.237.104.106:8080/USA_ION/index.m3u8
+
+#EXTINF:-1 tvg-id="IONTV.us" tvg-name="ION TV" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",ION TV
+http://edge02.cdn.omxx.net/live/en/us/unit/ion_tv/index.m3u8
 
 #EXTINF:-1 tvg-id="IONTV.us" tvg-name="ION TV" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",ION TV
 https://pb-xhb3ic8b61whm.akamaized.net/Ion_US.m3u8
@@ -1964,6 +1970,9 @@ https://cablered.iptvperu.tv:1936/cablered/la_tele.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="LaTeleTuya.ve" tvg-name="La Tele Tuya" group-title="Entertainment" tvg-language="spa" tvg-quality="576p",La Tele Tuya
 http://181.78.8.199:8000/play/a0fs/index.m3u8
 
+#EXTINF:-1 tvg-id="LaUne.be" tvg-name="La Une" group-title="Entertainment" tvg-language="fra" tvg-quality="1080p",La Une
+http://41.205.93.154/LA-UNE/index.m3u8
+
 #EXTINF:-1 tvg-id="La5.it" tvg-name="La5" group-title="Entertainment" tvg-language="ita" tvg-quality="1080p",La5
 https://live02-seg.msf.cdn.mediaset.net/live/ch-ka/ka-clr.isml/index.m3u8
 
@@ -2064,7 +2073,7 @@ http://88.212.7.14/live/m2_hun/index.m3u8
 http://99.27.51.147:8080/M6/index.m3u8
 
 #EXTINF:-1 tvg-id="M6.fr" tvg-name="M6" group-title="Entertainment" tvg-language="fra" tvg-quality="1080p",M6
-http://edge01.cdn.omxx.net/live/fr/fr/unit/m6_international/index.m3u8
+http://edge02.cdn.omxx.net/live/fr/fr/unit/m6_international/index.m3u8
 
 #EXTINF:-1 tvg-id="M6.fr" tvg-name="M6" group-title="Entertainment" tvg-language="fra" tvg-quality="1080p",M6
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8
@@ -2318,11 +2327,11 @@ https://jmp2.uk/plu-643814ef479f6400086ff043.m3u8
 #EXTINF:-1 tvg-id="MiTV.py" tvg-name="MiTV" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",MiTV
 https://rds3.desdeparaguay.net/mitv/mitv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="MixBelAraby.eg" tvg-name="Mix Bel Araby" group-title="Entertainment" tvg-language="ara" tvg-quality="720p",Mix Bel Araby
-http://edge01.cdn.omxx.net/live/ar/eg/xx/mix_bel_araby/index.m3u8
+#EXTINF:-1 tvg-id="MixBelAraby.eg" tvg-name="Mix Bel Araby" group-title="Entertainment" tvg-language="ara" tvg-quality="1080p",Mix Bel Araby
+http://edge02.cdn.omxx.net/live/ar/eg/xx/mix_bel_araby/index.m3u8
 
-#EXTINF:-1 tvg-id="MixOne.eg" tvg-name="Mix One" group-title="Entertainment" tvg-language="ara" tvg-quality="576p",Mix One
-http://edge01.cdn.omxx.net/live/ar/eg/xx/mix_one/index.m3u8
+#EXTINF:-1 tvg-id="MixOne.eg" tvg-name="Mix One" group-title="Entertainment" tvg-language="ara" tvg-quality="1080p",Mix One
+http://edge02.cdn.omxx.net/live/ar/eg/xx/mix_one/index.m3u8
 
 #EXTINF:-1 tvg-id="MIXIATV.es" tvg-name="MIXIA TV" group-title="Entertainment;General" tvg-language="spa" tvg-quality="720p",MIXIA TV
 https://51-170-59-73.sslip.io/tv/mixiatv.m3u8
@@ -2382,14 +2391,14 @@ https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=177622
 #EXTINF:-1 tvg-id="MTV.jp" tvg-name="MTV" group-title="Entertainment" tvg-language="eng;jpn" tvg-quality="480i",MTV
 http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun
 
-#EXTINF:-1 tvg-id="MTV.pl" tvg-name="MTV" group-title="Entertainment" tvg-language="pol" tvg-quality="576i",MTV
-http://46.149.222.219:18002/mtvpolskahd
-
 #EXTINF:-1 tvg-id="MTV.uk" tvg-name="MTV" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",MTV
 http://85.237.89.70:9590/uk-s/MTV-Music/index.m3u8
 
 #EXTINF:-1 tvg-id="MTV.us" tvg-name="MTV" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",MTV
 http://23.237.104.106:8080/USA_MTV/index.m3u8
+
+#EXTINF:-1 tvg-id="MTV.us" tvg-name="MTV" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",MTV
+http://edge02.cdn.omxx.net/live/en/us/unit/mtv/index.m3u8
 
 #EXTINF:-1 tvg-id="MTVAva.fi" tvg-name="MTV Ava" group-title="Entertainment" tvg-language="fin" tvg-quality="720p",MTV Ava
 https://live-fi.tvkaista.net/ava/live.m3u8
@@ -2712,7 +2721,7 @@ https://tv.vietanhtv.top/vieon/vieon.php?id=vie-giai-tri-hd
 https://live.ekamraott.com/onepaschima/onepaschima/index.m3u8
 
 #EXTINF:-1 tvg-id="OneTV.dz" tvg-name="One TV" group-title="Entertainment" tvg-language="ara" tvg-quality="1080p",One TV
-http://edge01.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8
 
 #EXTINF:-1 tvg-id="OSNYahala.ae" tvg-name="OSN Yahala" group-title="Entertainment" tvg-language="ara;tur" tvg-quality="1080p",OSN Yahala
 http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8
@@ -4036,7 +4045,7 @@ https://tv.westream.cloud/VozdiBonaireTV/VozdiBonaireTV.m3u8
 https://sistemavrt.vrtchannel.tv.br:3473/stream/play.m3u8
 
 #EXTINF:-1 tvg-id="W9.fr" tvg-name="W9" group-title="Entertainment" tvg-language="fra" tvg-quality="1080p",W9
-http://edge01.cdn.omxx.net/live/fr/fr/unit/w9/index.m3u8
+http://edge02.cdn.omxx.net/live/fr/fr/unit/w9/index.m3u8
 
 #EXTINF:-1 tvg-id="W9.fr" tvg-name="W9" group-title="Entertainment" tvg-language="fra" tvg-quality="720p",W9
 https://origin-m6web.live.6cloud.fr/out/v1/6play/6play-w9/cmaf_q2hyb21h/hls-short-hd720.m3u8
@@ -4145,6 +4154,9 @@ https://tele-stream.telecasa.net/live/st1/yunavision-hd/index.m3u8
 
 #EXTINF:-1 tvg-id="ZAZ.mx" tvg-name="ZAZ" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",ZAZ
 https://cloud.fastchannel.es/mic/manifiest/hls/zaztv/zaztv.m3u8
+
+#EXTINF:-1 tvg-id="ZeeAlwan.ae" tvg-name="Zee Alwan" group-title="Entertainment;Series" tvg-language="ara" tvg-quality="1080p",Zee Alwan
+https://amg01117-amg01117c8-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c8-amgplt0643/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ZeeBangla.in" tvg-name="Zee Bangla" group-title="Entertainment" tvg-language="ben" tvg-quality="720p",Zee Bangla
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8

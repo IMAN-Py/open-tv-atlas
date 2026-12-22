@@ -11,11 +11,11 @@ http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8
 #EXTINF:-1 tvg-id="beINSeries2.qa" tvg-name="beIN Series 2" group-title="Series" tvg-language="ara" tvg-quality="720p",beIN Series 2
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8
 
-#EXTINF:-1 tvg-id="CBCDrama.eg" tvg-name="CBC Drama" group-title="Series" tvg-language="ara" tvg-quality="720p",CBC Drama
-http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8
+#EXTINF:-1 tvg-id="CBCDrama.eg" tvg-name="CBC Drama" group-title="Series" tvg-language="ara" tvg-quality="1080p",CBC Drama
+http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8
 
-#EXTINF:-1 tvg-id="DMCDrama.eg" tvg-name="DMC Drama" group-title="Series" tvg-language="ara" tvg-quality="720p",DMC Drama
-http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8
+#EXTINF:-1 tvg-id="DMCDrama.eg" tvg-name="DMC Drama" group-title="Series" tvg-language="ara" tvg-quality="1080p",DMC Drama
+http://edge02.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8
 
 #EXTINF:-1 tvg-id="Maraya.sa" tvg-name="Maraya" group-title="Series" tvg-language="ara" tvg-quality="1080p",Maraya
 https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8
@@ -29,4 +29,7 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6
 #EXTINF:-1 tvg-id="RotanaDrama.sa" tvg-name="Rotana Drama" group-title="Series" tvg-language="ara" tvg-quality="1080p",Rotana Drama
 #EXTVLCOPT:http-referrer=https://rotana.net/
 https://rotana.hibridcdn.net/rotananet/drama_net-7Y83PP5adWixDF93/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ZeeAlwan.ae" tvg-name="Zee Alwan" group-title="Entertainment;Series" tvg-language="ara" tvg-quality="1080p",Zee Alwan
+https://amg01117-amg01117c8-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c8-amgplt0643/playlist.m3u8
 

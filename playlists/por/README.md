@@ -170,7 +170,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Filmes Suspense | FilmesSuspense.us | 720p | 1 |
 | Fish TV | FishTV.br | 720p | 2 |
 | Fonte TV | FonteTV.br | 1080p, 480i | 2 |
-| Food Network EMEA | FoodNetworkEMEA.us | 720p | 1 |
+| Food Network EMEA | FoodNetworkEMEA.us | 1080p | 1 |
 | Food Network Latin America | FoodNetworkLatinAmerica.us | 720p | 1 |
 | Fora Tedio TV | ForaTedioTV.br | 720p | 1 |
 | Geekdot | Geekdot.br | 720p | 1 |
@@ -195,7 +195,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | iCarly | iCarly.us | 720p | 1 |
 | IMPD TV Worldwide | IMPDTVWorldwide.br | 1080p | 1 |
 | Investigation Discovery | InvestigationDiscovery.br | 720p | 1 |
-| Investigation Discovery Europe | InvestigationDiscoveryEurope.us | 720p | 1 |
+| Investigation Discovery Europe | InvestigationDiscoveryEurope.us | 1080p | 1 |
 | ISTV | ISTV.br | 720p | 1 |
 | J3NEWS TV | J3NEWSTV.br | 480i | 1 |
 | JimJam Europe | JimJamEurope.uk | 720p | 1 |

@@ -98,7 +98,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | FILMBOX+ One | FILMBOXPlusOne.pl | 576i | 1 |
 | FIX TV | FIXTV.hu | 720p | 1 |
 | Food Network | FoodNetwork.hu | 576i | 1 |
-| Food Network EMEA | FoodNetworkEMEA.us | 720p | 1 |
+| Food Network EMEA | FoodNetworkEMEA.us | 1080p | 1 |
 | Galaxy4 | Galaxy4.hu | 576i | 1 |
 | Globo TV | GloboTV.hu | 720p | 1 |
 | Golya TV | GolyaTV.hu | 480p | 1 |
@@ -113,7 +113,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Hir TV | HirTV.hu | 576i | 1 |
 | History | History.hu | 576i | 1 |
 | Investigation Discovery | InvestigationDiscovery.hu | 576i | 1 |
-| Investigation Discovery Europe | InvestigationDiscoveryEurope.us | 720p | 1 |
+| Investigation Discovery Europe | InvestigationDiscoveryEurope.us | 1080p | 1 |
 | Izaura TV | IzauraTV.hu | 1080p | 1 |
 | Jaszsagi Tersegi TV | JaszsagiTersegiTV.hu | 440p | 1 |
 | JimJam | JimJam.hu | 576i | 1 |

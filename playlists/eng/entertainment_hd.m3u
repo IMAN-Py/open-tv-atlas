@@ -165,6 +165,9 @@ https://buzzr-vizio.amagi.tv/playlist.m3u8
 https://buzzrota-ono.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Buzzr.us" tvg-name="Buzzr" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",Buzzr
+https://buzzrota-ono.amagi.tv/playlist720p.m3u8
+
+#EXTINF:-1 tvg-id="Buzzr.us" tvg-name="Buzzr" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",Buzzr
 https://jmp2.uk/plu-5812bfbe4ced4f7b601b12e6.m3u8
 
 #EXTINF:-1 tvg-id="CampKulinaris.se" tvg-name="Camp Kulinaris" group-title="Entertainment" tvg-language="eng;nor" tvg-quality="720p",Camp Kulinaris
@@ -254,14 +257,17 @@ http://85.237.89.159:3342/ar-s/Discovery-HD/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannelSoutheastAsia.sg" tvg-name="Discovery Channel Southeast Asia" group-title="Entertainment" tvg-language="eng;kor;vie;zho" tvg-quality="720p",Discovery Channel Southeast Asia
 http://antm.dynu.net:14285/rtp/232.84.1.47:8262
 
-#EXTINF:-1 tvg-id="DiscoveryFamilyMiddleEast.us" tvg-name="Discovery Family Middle East" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",Discovery Family Middle East
-http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_discovery_family/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryFamilyMiddleEast.us" tvg-name="Discovery Family Middle East" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Discovery Family Middle East
+http://edge02.cdn.omxx.net/live/ar/ae/osn/osn_discovery_family/index.m3u8
 
 #EXTINF:-1 tvg-id="Diva.ro" tvg-name="Diva" group-title="Entertainment" tvg-language="eng;ron" tvg-quality="1080i",Diva
 http://92.83.151.161:8808/play/a052/index.m3u8
 
 #EXTINF:-1 tvg-id="E.us" tvg-name="E!" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",E!
 http://23.237.104.106:8080/USA_E/index.m3u8
+
+#EXTINF:-1 tvg-id="E.us" tvg-name="E!" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",E!
+http://edge02.cdn.omxx.net/live/en/us/unit/e/index.m3u8
 
 #EXTINF:-1 tvg-id="EKeepingUp.us" tvg-name="E! Keeping Up" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",E! Keeping Up
 https://xumo-xumoent-vc-117-a3ga4.fast.nbcuni.com/live/master.m3u8
@@ -424,6 +430,9 @@ https://pb-tcsruiaw9dc0i.akamaized.net/Ion_Plus_US.m3u8
 http://23.237.104.106:8080/USA_ION/index.m3u8
 
 #EXTINF:-1 tvg-id="IONTV.us" tvg-name="ION TV" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",ION TV
+http://edge02.cdn.omxx.net/live/en/us/unit/ion_tv/index.m3u8
+
+#EXTINF:-1 tvg-id="IONTV.us" tvg-name="ION TV" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",ION TV
 https://pb-xhb3ic8b61whm.akamaized.net/Ion_US.m3u8
 
 #EXTINF:-1 tvg-id="IONTV.us" tvg-name="ION TV" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",ION TV
@@ -551,6 +560,9 @@ http://85.237.89.70:9590/uk-s/MTV-Music/index.m3u8
 
 #EXTINF:-1 tvg-id="MTV.us" tvg-name="MTV" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",MTV
 http://23.237.104.106:8080/USA_MTV/index.m3u8
+
+#EXTINF:-1 tvg-id="MTV.us" tvg-name="MTV" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",MTV
+http://edge02.cdn.omxx.net/live/en/us/unit/mtv/index.m3u8
 
 #EXTINF:-1 tvg-id="MTVCatfish.us" tvg-name="MTV Catfish" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",MTV Catfish
 https://jmp2.uk/plu-64f8a2a23a0d700008a6ed7b.m3u8

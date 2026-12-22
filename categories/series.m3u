@@ -347,8 +347,8 @@ https://jmp2.uk/plu-6964b9e19bf57be1537fc7d7.m3u8
 #EXTINF:-1 tvg-id="CagneyLacey.de" tvg-name="Cagney & Lacey" group-title="Series" tvg-language="eng" tvg-quality="720p",Cagney & Lacey
 https://jmp2.uk/plu-6960c5a906d76f50db2816dc.m3u8
 
-#EXTINF:-1 tvg-id="CBCDrama.eg" tvg-name="CBC Drama" group-title="Series" tvg-language="ara" tvg-quality="720p",CBC Drama
-http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8
+#EXTINF:-1 tvg-id="CBCDrama.eg" tvg-name="CBC Drama" group-title="Series" tvg-language="ara" tvg-quality="1080p",CBC Drama
+http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8
 
 #EXTINF:-1 tvg-id="CelebrityNameGame.us" tvg-name="Celebrity Name Game" group-title="Series" tvg-language="eng" tvg-quality="1080p",Celebrity Name Game
 https://amg00353-amg00353c19-xumo-us-2608.playouts.now.amagi.tv/lionsgate-clbng/playlist.m3u8
@@ -503,8 +503,8 @@ https://amg00353-amg00353c40-xumo-us-4839.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="DiffrentStrokesArnold.us" tvg-name="Diff'rent Strokes Arnold" group-title="Series" tvg-language="por" tvg-quality="480i",Diff'rent Strokes Arnold
 https://jmp2.uk/plu-61f1d27a189ed10007b7393e.m3u8
 
-#EXTINF:-1 tvg-id="DMCDrama.eg" tvg-name="DMC Drama" group-title="Series" tvg-language="ara" tvg-quality="720p",DMC Drama
-http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8
+#EXTINF:-1 tvg-id="DMCDrama.eg" tvg-name="DMC Drama" group-title="Series" tvg-language="ara" tvg-quality="1080p",DMC Drama
+http://edge02.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8
 
 #EXTINF:-1 tvg-id="DocMartin.us" tvg-name="Doc Martin" group-title="Series" tvg-language="eng" tvg-quality="720p",Doc Martin
 https://jmp2.uk/plu-62e922f6675f71000736db3b.m3u8
@@ -1281,8 +1281,8 @@ https://samsungau-nosey-intl-1-samsungau-50d5x.amagi.tv/playlist/samsungau-nosey
 #EXTINF:-1 tvg-id="NovelaChannel.ci" tvg-name="Novela Channel" group-title="Series" tvg-language="fra" tvg-quality="720p",Novela Channel
 https://video1.getstreamhosting.com:1936/8284/8284/playlist.m3u8
 
-#EXTINF:-1 tvg-id="NovelasTV.fr" tvg-name="Novelas TV" group-title="Series" tvg-language="fra" tvg-quality="504p",Novelas TV
-http://edge01.cdn.omxx.net/live/fr/fr/unit/novelas_tv_hd/index.m3u8
+#EXTINF:-1 tvg-id="NovelasTV.fr" tvg-name="Novelas TV" group-title="Series" tvg-language="fra" tvg-quality="1080p",Novelas TV
+http://edge02.cdn.omxx.net/live/fr/fr/unit/novelas_tv_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="Novelisima.us" tvg-name="Novelisima" group-title="Series" tvg-language="spa" tvg-quality="1080p",Novelisima
 http://138.59.177.78:9999/play/a0gg/index.m3u8
@@ -1383,8 +1383,8 @@ https://cdn-dvr.ntv.ru/Perviy_otdel/index.m3u8
 #EXTINF:-1 tvg-id="Pes.ru" tvg-name="Pes" group-title="Series" tvg-language="rus" tvg-quality="1080p",Pes
 https://cdn-dvr.ntv.ru/Pes/index.m3u8
 
-#EXTINF:-1 tvg-id="PlanetePlusCrime.fr" tvg-name="Planete+ Crime" group-title="Series" tvg-language="fra" tvg-quality="504p",Planete+ Crime
-http://edge01.cdn.omxx.net/live/fr/fr/unit/plan_te_crime/index.m3u8
+#EXTINF:-1 tvg-id="PlanetePlusCrime.fr" tvg-name="Planete+ Crime" group-title="Series" tvg-language="fra" tvg-quality="1080p",Planete+ Crime
+http://edge02.cdn.omxx.net/live/fr/fr/unit/plan_te_crime/index.m3u8
 
 #EXTINF:-1 tvg-id="PlutoClassicMovieWesterns.us" tvg-name="Pluto Classic Movie Westerns" group-title="Movies;Series" tvg-language="eng" tvg-quality="720p",Pluto Classic Movie Westerns
 https://jmp2.uk/plu-66dad50215d2c60008d7afbd.m3u8
@@ -1817,6 +1817,9 @@ https://jmp2.uk/plu-6874ac742704ca31d815b8ed.m3u8
 #EXTINF:-1 tvg-id="SYFY.us" tvg-name="SYFY" group-title="Movies;Series" tvg-language="eng" tvg-quality="720p",SYFY
 http://23.237.104.106:8080/USA_SYFY/index.m3u8
 
+#EXTINF:-1 tvg-id="SYFY.us" tvg-name="SYFY" group-title="Movies;Series" tvg-language="eng" tvg-quality="1080p",SYFY
+http://edge02.cdn.omxx.net/live/en/us/unit/syfy/index.m3u8
+
 #EXTINF:-1 tvg-id="Telecyan.us" tvg-name="Telecyan" group-title="Comedy;Series" tvg-language="eng" tvg-quality="720p",Telecyan
 https://183.giatvcdn.com/giatvplayout7/giatv-211227/playlist.m3u8
 
@@ -2177,4 +2180,7 @@ https://jmp2.uk/plu-62beb7d7fbf54600076abc7b.m3u8
 
 #EXTINF:-1 tvg-id="XPTVUS.es" tvg-name="XPTV US" group-title="Series" tvg-language="eng" tvg-quality="720p",XPTV US
 https://janus.xpbroadcasting.com:8443/hls/xptvUS.m3u8
+
+#EXTINF:-1 tvg-id="ZeeAlwan.ae" tvg-name="Zee Alwan" group-title="Entertainment;Series" tvg-language="ara" tvg-quality="1080p",Zee Alwan
+https://amg01117-amg01117c8-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c8-amgplt0643/playlist.m3u8
 

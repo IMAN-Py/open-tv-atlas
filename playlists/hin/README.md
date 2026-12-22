@@ -15,8 +15,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/hin/all.m3u
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
 | All channels | 792 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/all.m3u` |
-| HD | 298 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/hd.m3u` |
-| SD / unknown | 494 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/sd.m3u` |
+| HD | 299 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/hd.m3u` |
+| SD / unknown | 493 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -139,7 +139,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | DD Uttarakhand | DDUttarakhand.in | 504p, 576p, 720p | 3 |
 | Dharm Sandesh | DharmSandesh.in | 576p, 720p | 3 |
 | Dheeran TV | DheeranTV.in | 576p | 1 |
-| Discovery Science | DiscoveryScience.in | 576p | 1 |
+| Discovery Science | DiscoveryScience.in | 1080p | 1 |
 | Disha TV | DishaTV.in | 396p | 1 |
 | Diya TV | DiyaTV.us | 1080p | 1 |
 | DNN | DNN.in | 576p | 3 |

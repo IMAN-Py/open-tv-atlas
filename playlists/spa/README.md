@@ -4,7 +4,7 @@
 
 Find free Spanish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**2374 channels · 3351 stream entries**
+**2374 channels · 3353 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/spa/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 3351 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/all.m3u` |
-| HD | 2663 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/hd.m3u` |
+| All channels | 3353 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/all.m3u` |
+| HD | 2665 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/hd.m3u` |
 | SD / unknown | 688 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/sd.m3u` |
 
 <a id="categories"></a>
@@ -27,9 +27,9 @@ Each list combines this language with a source category. Counts are stream entri
 | --- | ---: | ---: | --- |
 | Sports | 74 | 122 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/sports.m3u` |
 | Movies | 104 | 163 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/movies.m3u` |
-| News | 134 | 225 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/news.m3u` |
+| News | 134 | 226 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/news.m3u` |
 | Music | 202 | 235 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/music.m3u` |
-| Kids | 54 | 105 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/kids.m3u` |
+| Kids | 54 | 106 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/kids.m3u` |
 | Documentary | 23 | 52 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/documentary.m3u` |
 | Series | 70 | 104 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/series.m3u` |
 | Entertainment | 191 | 293 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/entertainment.m3u` |
@@ -746,10 +746,10 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Discovery Turbo Latin America | DiscoveryTurboLatinAmerica.us | 1080p | 2 |
 | Discovery World | DiscoveryWorld.us | 1080p | 3 |
 | Dismar Radio TV | DismarRadioTV.py | 720p | 1 |
-| Disney Channel | DisneyChannel.us | 1080p | 1 |
+| Disney Channel | DisneyChannel.us | 720p | 1 |
 | Disney Channel Latin America | DisneyChannelLatinAmerica.ar | 1080p, 480i, 576p, 720p | 9 |
 | Disney Jr. Latin America | DisneyJrLatinAmerica.ar | 1080p, 576i | 6 |
-| Disney Junior | DisneyJunior.us | 576p | 1 |
+| Disney Junior | DisneyJunior.us | 576p, 720p | 2 |
 | Disney XD | DisneyXD.us | 720p | 1 |
 | Distrito Comedia | DistritoComedia.mx | 1080p, 720p | 5 |
 | Distrito TV | DistritoTV.es | 1080p | 1 |
@@ -988,7 +988,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | History 2 Latin America | History2LatinAmerica.us | 1080p | 4 |
 | History Latin America | HistoryLatinAmerica.us | 1080p, 480i | 5 |
 | Hits 360 TV | Hits360TV.do | 720p | 1 |
-| HLN | HLN.us | 1080p | 1 |
+| HLN | HLN.us | 1080p | 2 |
 | Hogar TV | HogarTV.co | 1080p | 2 |
 | Hola! TV Latin America | HolaTVLatinAmerica.us | 720p | 1 |
 | Holvoet TV | HolvoetTV.cl | 720p | 1 |

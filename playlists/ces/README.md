@@ -75,7 +75,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Eurosport 4K Czechia | Eurosport4KCzechia.cz | 2160p | 1 |
 | Film+ | FilmPlus.cz | 576i | 1 |
 | Food Network | FoodNetwork.cz | 576i | 1 |
-| Food Network EMEA | FoodNetworkEMEA.us | 720p | 1 |
+| Food Network EMEA | FoodNetworkEMEA.us | 1080p | 1 |
 | Golf Channel | GolfChannel.cz | 576i | 1 |
 | HBO | HBO.cz | 576i | 1 |
 | HBO 2 | HBO2.cz | 576i | 1 |
@@ -85,7 +85,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | iHypnosis TV | iHypnosisTV.uk | 360p | 1 |
 | Investigation Discovery | InvestigationDiscovery.cz | 576i | 1 |
 | Investigation Discovery | InvestigationDiscovery.hu | 576i | 1 |
-| Investigation Discovery Europe | InvestigationDiscoveryEurope.us | 720p | 1 |
+| Investigation Discovery Europe | InvestigationDiscoveryEurope.us | 1080p | 1 |
 | JC1 | JC1.cz | 1080p | 1 |
 | Jihoceska televize | Jihoceskatelevize.cz | 1080p | 1 |
 | JimJam Europe | JimJamEurope.uk | 720p | 1 |

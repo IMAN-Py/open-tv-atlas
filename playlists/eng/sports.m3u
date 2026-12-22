@@ -14,6 +14,9 @@ https://raycom-accdn-firetv.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ACCNetwork.us" tvg-name="ACC Network" group-title="Sports" tvg-language="eng" tvg-quality="1080p",ACC Network
 http://23.237.104.106:8080/USA_ACCN/index.m3u8
 
+#EXTINF:-1 tvg-id="ACCNetwork.us" tvg-name="ACC Network" group-title="Sports" tvg-language="eng" tvg-quality="720p",ACC Network
+http://edge02.cdn.omxx.net/live/en/us/unit/acc_network/index.m3u8
+
 #EXTINF:-1 tvg-id="ACLCornholeTV.us" tvg-name="ACL Cornhole TV" group-title="Sports" tvg-language="eng" tvg-quality="1080p",ACL Cornhole TV
 https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8
 
@@ -67,6 +70,9 @@ https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8
 
 #EXTINF:-1 tvg-id="BigTenNetwork.us" tvg-name="Big Ten Network" group-title="Sports" tvg-language="eng" tvg-quality="720p",Big Ten Network
 http://23.237.104.106:8080/USA_BTN/index.m3u8
+
+#EXTINF:-1 tvg-id="BigTenNetwork.us" tvg-name="Big Ten Network" group-title="Sports" tvg-language="eng" tvg-quality="1080p",Big Ten Network
+http://edge02.cdn.omxx.net/live/en/us/unit/big_ten_network/index.m3u8
 
 #EXTINF:-1 tvg-id="BilliardTV.us" tvg-name="Billiard TV" group-title="Sports" tvg-language="eng" tvg-quality="1080p",Billiard TV
 https://pb-wm04vonaerv0k.akamaized.net/billi.m3u8
@@ -129,11 +135,17 @@ http://23.237.104.27:8080/USA_ESPN1/index.m3u8
 #EXTINF:-1 tvg-id="ESPN.us" tvg-name="ESPN" group-title="Sports" tvg-language="eng" tvg-quality="720p",ESPN
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 
+#EXTINF:-1 tvg-id="ESPN.us" tvg-name="ESPN" group-title="Sports" tvg-language="eng" tvg-quality="1080p",ESPN
+http://edge02.cdn.omxx.net/live/en/us/unit/espn/index.m3u8
+
 #EXTINF:-1 tvg-id="ESPN2.us" tvg-name="ESPN 2" group-title="Sports" tvg-language="eng" tvg-quality="1080p",ESPN 2
 http://23.237.104.27:8080/USA_ESPN2/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPN2.us" tvg-name="ESPN 2" group-title="Sports" tvg-language="eng" tvg-quality="720p",ESPN 2
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPN2.us" tvg-name="ESPN 2" group-title="Sports" tvg-language="eng" tvg-quality="1080p",ESPN 2
+http://edge02.cdn.omxx.net/live/en/us/unit/espn2/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPN8TheOcho.us" tvg-name="ESPN8: The Ocho" group-title="Sports" tvg-language="eng" tvg-quality="1080p",ESPN8: The Ocho
 https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
@@ -394,6 +406,9 @@ https://amg00556-amg00556c3-firetv-us-6060.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="NBATV.us" tvg-name="NBA TV" group-title="Sports" tvg-language="eng" tvg-quality="1080p",NBA TV
 https://pb-5pdyic0cu7tri.akamaized.net/NBA.m3u8
 
+#EXTINF:-1 tvg-id="NBATVCanada.ca" tvg-name="NBA TV Canada" group-title="Sports" tvg-language="eng" tvg-quality="1080p",NBA TV Canada
+http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8
+
 #EXTINF:-1 tvg-id="NBCSportsNOW.us" tvg-name="NBC Sports NOW" group-title="Sports" tvg-language="eng" tvg-quality="1080p",NBC Sports NOW
 https://d1m1xk35ma8qfl.cloudfront.net/master.m3u8
 
@@ -409,6 +424,9 @@ https://xumo-xumoent-vc-122-sjv70.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 tvg-id="NESN.us" tvg-name="NESN" group-title="Sports" tvg-language="eng" tvg-quality="1080p",NESN
 http://23.237.104.106:8080/USA_NESN/index.m3u8
 
+#EXTINF:-1 tvg-id="NESN.us" tvg-name="NESN" group-title="Sports" tvg-language="eng" tvg-quality="1080p",NESN
+http://edge02.cdn.omxx.net/live/en/us/unit/nesn/index.m3u8
+
 #EXTINF:-1 tvg-id="NFLChannel.us" tvg-name="NFL Channel" group-title="Sports" tvg-language="eng" tvg-quality="720p",NFL Channel
 https://jmp2.uk/plu-5ced7d5df64be98e07ed47b6.m3u8
 
@@ -417,6 +435,9 @@ https://pb-we3ltka9xobj6.akamaized.net/master.m3u8
 
 #EXTINF:-1 tvg-id="NFLNetwork.us" tvg-name="NFL Network" group-title="Sports" tvg-language="eng" tvg-quality="1080p",NFL Network
 http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
+
+#EXTINF:-1 tvg-id="NFLNetwork.us" tvg-name="NFL Network" group-title="Sports" tvg-language="eng" tvg-quality="1080p",NFL Network
+http://edge02.cdn.omxx.net/live/en/us/unit/nfl_network/index.m3u8
 
 #EXTINF:-1 tvg-id="NHLAntenaPlay.ro" tvg-name="NHL AntenaPlay" group-title="Sports" tvg-language="eng" tvg-quality="576p",NHL AntenaPlay
 https://stream1.antenaplay.ro/promo/nhl-19-2012/chunklist.m3u8
@@ -777,6 +798,9 @@ http://138.59.177.78:9999/play/a0gl/index.m3u8
 
 #EXTINF:-1 tvg-id="TennisChannel.us" tvg-name="Tennis Channel" group-title="Sports" tvg-language="eng" tvg-quality="1080p",Tennis Channel
 http://23.237.104.106:8080/USA_TENNIS/index.m3u8
+
+#EXTINF:-1 tvg-id="TennisChannel.us" tvg-name="Tennis Channel" group-title="Sports" tvg-language="eng" tvg-quality="1080p",Tennis Channel
+http://edge02.cdn.omxx.net/live/en/us/unit/tennis_channel/index.m3u8
 
 #EXTINF:-1 tvg-id="TennisChannel.us" tvg-name="Tennis Channel" group-title="Sports" tvg-language="eng" tvg-quality="1080p",Tennis Channel
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8

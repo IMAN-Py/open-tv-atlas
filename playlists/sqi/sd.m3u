@@ -9,9 +9,6 @@ https://vs.sednastream.com:1936/alportv/alportv/playlist.m3u8
 https://vipottbpkstream.vip.hr/Content/onevip-hls/Live/Channel(Alsat_M)/index.m3u8
 
 #EXTINF:-1 tvg-id="BangBang.al" tvg-name="Bang Bang" group-title="Kids" tvg-language="sqi" tvg-quality="576p",Bang Bang
-http://edge01.cdn.omxx.net/live/al/al/unit/bang_bang/index.m3u8
-
-#EXTINF:-1 tvg-id="BangBang.al" tvg-name="Bang Bang" group-title="Kids" tvg-language="sqi" tvg-quality="576p",Bang Bang
 http://edge02.cdn.omxx.net/live/al/al/unit/bang_bang/index.m3u8
 
 #EXTINF:-1 tvg-id="CNA.al" tvg-name="CNA" group-title="News" tvg-language="sqi" tvg-quality="576i",CNA
@@ -21,9 +18,6 @@ https://live1.mediadesk.al/cnatv.php
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 https://op-group1-swiftservehd-1.dens.tv/h/h29/index.m3u8
-
-#EXTINF:-1 tvg-id="Cufo.al" tvg-name="Cufo" group-title="Kids" tvg-language="sqi" tvg-quality="576p",Cufo
-http://edge01.cdn.omxx.net/live/al/al/unit/cufo/index.m3u8
 
 #EXTINF:-1 tvg-id="Cufo.al" tvg-name="Cufo" group-title="Kids" tvg-language="sqi" tvg-quality="576p",Cufo
 http://edge02.cdn.omxx.net/live/al/al/unit/cufo/index.m3u8

@@ -4,7 +4,7 @@
 
 Find free German live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**299 channels · 393 stream entries**
+**298 channels · 392 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/deu/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 393 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/all.m3u` |
+| All channels | 392 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/all.m3u` |
 | HD | 298 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/hd.m3u` |
-| SD / unknown | 95 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/sd.m3u` |
+| SD / unknown | 94 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -44,7 +44,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Lifestyle | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/lifestyle.m3u` |
 | Outdoor | 3 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/outdoor.m3u` |
 | Religious | 11 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/religious.m3u` |
-| Shop | 11 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/shop.m3u` |
+| Shop | 10 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/shop.m3u` |
 | Travel | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/travel.m3u` |
 | Weather | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/weather.m3u` |
 
@@ -54,7 +54,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 
 | Channel | Channel ID | Reported quality | Streams |
 | --- | --- | --- | ---: |
-| 1-2-3.tv | 123tv.de | 270p | 1 |
 | 3sat | 3sat.de | 576i, 720p | 2 |
 | 90210 | 90210.de | 720p | 1 |
 | Adria Music Television | AdriaMusicTelevision.de | 576i | 1 |

@@ -37,7 +37,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Channel | Channel ID | Reported quality | Streams |
 | --- | --- | --- | ---: |
 | CCTN 47 | CCTN47.ph | 1080p | 1 |
-| Cinema One | CinemaOne.ph | 720p | 1 |
+| Cinema One Global | CinemaOneGlobal.ph | 720p | 1 |
 | CLTV 36 | CLTV36.ph | 720p | 1 |
 | FilAmTV Network | FilAmTVNetwork.us | 1080p | 1 |
 | God Stands TV | GodStandsTV.pk | 480i | 1 |
@@ -46,5 +46,5 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Living Asia Channel | LivingAsiaChannel.ph | 1080p | 1 |
 | Mindanow Network | MindanowNetwork.ph | 1080p | 1 |
 | SMNI | SMNI.ph | 720p | 1 |
-| The Filipino Channel Middle East | TheFilipinoChannelMiddleEast.us | 720p | 1 |
+| The Filipino Channel Middle East | TheFilipinoChannelMiddleEast.us | 1080p | 1 |
 | Vegas Life TV | VegasLifeTV.us | 1080p | 1 |

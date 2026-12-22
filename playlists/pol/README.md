@@ -4,7 +4,7 @@
 
 Find free Polish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**113 channels · 134 stream entries**
+**112 channels · 134 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -15,8 +15,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/pol/all.m3u
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
 | All channels | 134 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/all.m3u` |
-| HD | 97 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/hd.m3u` |
-| SD / unknown | 37 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/sd.m3u` |
+| HD | 101 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/hd.m3u` |
+| SD / unknown | 33 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,17 +25,17 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/sports.m3u` |
+| Sports | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/sports.m3u` |
 | Movies | 7 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/movies.m3u` |
 | News | 7 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/news.m3u` |
 | Music | 7 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/music.m3u` |
 | Kids | 7 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/kids.m3u` |
 | Documentary | 2 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/documentary.m3u` |
 | Series | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/series.m3u` |
-| Entertainment | 10 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/entertainment.m3u` |
+| Entertainment | 8 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/entertainment.m3u` |
 | Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/auto.m3u` |
 | Business | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/business.m3u` |
-| General | 20 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/general.m3u` |
+| General | 20 | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/general.m3u` |
 | Legislative | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/legislative.m3u` |
 | Religious | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/religious.m3u` |
 | Shop | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/shop.m3u` |
@@ -65,7 +65,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Crime + Investigation Polsat | CrimePlusInvestigationPolsat.pl | 1080p | 1 |
 | CTV Dla Ciebie TV | CTVDlaCiebieTV.ee | 576i | 1 |
 | Disco Polo Music | DiscoPoloMusic.pl | 1080p | 1 |
-| Discovery Channel | DiscoveryChannel.pl | 576i | 1 |
 | Disney Channel | DisneyChannel.pl | 1080p | 1 |
 | Disney Junior | DisneyJunior.pl | 576p | 1 |
 | Disney XD | DisneyXD.pl | 576p | 1 |
@@ -74,8 +73,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | EbS | EbS.be | 1080p | 1 |
 | EbS+ | EbSPlus.be | 1080p | 1 |
 | Echo24 | Echo24.pl | 720p | 1 |
-| Eska Rock TV | EskaRockTV.pl | 1080p | 1 |
-| Eska TV | EskaTV.pl | 1080p | 1 |
+| Eska Rock TV | EskaRockTV.pl | 720p | 1 |
+| Eska TV | EskaTV.pl | 720p | 1 |
 | Eska TV Extra | EskaTVExtra.pl | 1080p | 1 |
 | Euronews | Euronews.pl | 720p | 1 |
 | Eurosport 1 Polska | Eurosport1Polska.pl | 1080p | 1 |
@@ -90,14 +89,13 @@ Availability is not verified. Use your browser’s Find command to search this t
 | ITVN Extra | ITVNExtra.pl | 576i | 1 |
 | Mango | Mango.pl | 1080p | 1 |
 | Moconomy | Moconomy.pl | 720p | 1 |
-| MTV | MTV.pl | 576i | 1 |
 | Music TV PL | MusicTVPL.pl | 576p | 1 |
 | NewTV | NewTV.pl | 1080p | 2 |
 | PanerexTV | PanerexTV.pl | 720p | 1 |
 | Paramount Network | ParamountNetwork.pl | 1080p | 1 |
 | Polonia 1 | Polonia1.pl | 576p | 1 |
-| Polsat | Polsat.pl | 1080p | 2 |
-| Polsat 1 | Polsat1.pl | 576i | 2 |
+| Polsat | Polsat.pl | 1080p | 1 |
+| Polsat 1 | Polsat1.pl | 576i | 1 |
 | Polsat 2 | Polsat2.pl | 1080p | 1 |
 | Polsat Film | PolsatFilm.pl | 1080i | 1 |
 | Polsat Games | PolsatGames.pl | 1080p | 2 |
@@ -110,8 +108,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Polsat Sport 1 | PolsatSport1.pl | 1080p | 2 |
 | Polsat Sport 2 | PolsatSport2.pl | 1080p | 1 |
 | Polsat Sport 3 | PolsatSport3.pl | 1080p | 1 |
-| Polsat Sport Premium 1 | PolsatSportPremium1.pl | 576i | 1 |
-| Polsat Sport Premium 2 | PolsatSportPremium2.pl | 576i | 1 |
 | Polsat Viasat History | PolsatViasatHistory.pl | 1080p | 1 |
 | Polsat X | PolsatX.pl | 576i | 1 |
 | Puls 2 | Puls2.pl | 1080p | 2 |
@@ -138,7 +134,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TV Regionalna Lubin | TVRegionalnaLubin.pl | 1080p | 1 |
 | TV Torun | TVTorun.pl | 1080p | 1 |
 | TV Trwam | TVTrwam.pl | 1080p | 1 |
-| TV4 | TV4.pl | 1080p | 2 |
+| TV4 | TV4.pl | 1080p | 1 |
 | TV6 | TV6.pl | 1080p | 1 |
 | TVK SMNT | TVKSMNT.pl | 1080p | 1 |
 | TVK Stella | TVKStella.pl | 576p | 1 |
@@ -148,11 +144,14 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TVN Style | TVNStyle.pl | 720p | 1 |
 | TVN Turbo | TVNTurbo.pl | 720p | 1 |
 | TVN24 | TVN24.pl | 720p | 1 |
-| TVP Info | TVPInfo.pl | 576i | 1 |
+| TVP Dokument | TVPDokument.pl | 576i | 1 |
+| TVP Historia | TVPHistoria.pl | 1080p | 1 |
+| TVP Info | TVPInfo.pl | 1080p, 576i | 2 |
+| TVP Nauka | TVPNauka.pl | 1080p | 1 |
 | TVP Polonia | TVPPolonia.pl | 576i, 576p | 2 |
-| TVP Rozrywka | TVPRozrywka.pl | 576p | 1 |
-| TVP Sport | TVPSport.pl | 720p | 1 |
-| TVP1 | TVP1.pl | 1080p | 1 |
+| TVP Rozrywka | TVPRozrywka.pl | 1080p, 576p | 2 |
+| TVP Sport | TVPSport.pl | 1080p, 720p | 2 |
+| TVP1 | TVP1.pl | 1080p | 2 |
 | TVP2 | TVP2.pl | 576i | 1 |
 | TVT | TVT.pl | 720p | 1 |
 | TVT Zgorzelec | TVTZgorzelec.pl | 576p | 1 |

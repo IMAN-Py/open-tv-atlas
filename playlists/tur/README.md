@@ -124,7 +124,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Icel TV | IcelTV.tr | 1080p | 1 |
 | Ilke TV | IlkeTV.tr | 1080p | 1 |
 | Imam Hussein TV 5 | ImamHusseinTV5.iq | 720p | 1 |
-| Investigation Discovery Europe | InvestigationDiscoveryEurope.us | 720p | 1 |
+| Investigation Discovery Europe | InvestigationDiscoveryEurope.us | 1080p | 1 |
 | Kanal 12 | Kanal12.tr | 720p | 1 |
 | Kanal 15 | Kanal15.tr | 720p | 1 |
 | Kanal 23 | Kanal23.tr | 1080p, 720p | 2 |

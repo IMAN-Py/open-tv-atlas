@@ -20,8 +20,8 @@ https://bamlive.tv/hls/bamtv.m3u8
 #EXTINF:-1 tvg-id="BAMTV.be" tvg-name="BAM-TV" group-title="Culture" tvg-language="fra" tvg-quality="576i",BAM-TV
 https://belafrikamediatv.vedge.infomaniak.com/livecast/ik:belafrikamediatv/manifest.m3u8
 
-#EXTINF:-1 tvg-id="BerbereTV.fr" tvg-name="Berbere TV" group-title="Culture" tvg-language="ara;fra;kab" tvg-quality="720p",Berbere TV
-http://edge01.cdn.omxx.net/live/fr/fr/unit/berbere_tv/index.m3u8
+#EXTINF:-1 tvg-id="BerbereTV.fr" tvg-name="Berbere TV" group-title="Culture" tvg-language="ara;fra;kab" tvg-quality="1080p",Berbere TV
+http://edge02.cdn.omxx.net/live/fr/fr/unit/berbere_tv/index.m3u8
 
 #EXTINF:-1 tvg-id="ChineMerveille.cn" tvg-name="Chine Merveille" group-title="Culture;Documentary" tvg-language="fra;zho" tvg-quality="1080p",Chine Merveille
 https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index.m3u8

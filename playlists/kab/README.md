@@ -33,5 +33,5 @@ Availability is not verified. Use your browser’s Find command to search this t
 
 | Channel | Channel ID | Reported quality | Streams |
 | --- | --- | --- | ---: |
-| Berbere TV | BerbereTV.fr | 720p | 1 |
+| Berbere TV | BerbereTV.fr | 1080p | 1 |
 | StoryChannel TV | StoryChannelTV.ma | 720p | 1 |

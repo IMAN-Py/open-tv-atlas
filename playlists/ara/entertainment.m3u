@@ -8,8 +8,8 @@ http://edge01.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8
 #EXTINF:-1 tvg-id="FujairahTV.ae" tvg-name="Fujairah TV" group-title="Entertainment" tvg-language="ara" tvg-quality="720p",Fujairah TV
 https://live.kwikmotion.com/fujairahlive/fujairah.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="HyaTV.eg" tvg-name="Hya TV" group-title="Entertainment" tvg-language="ara" tvg-quality="576p",Hya TV
-http://edge01.cdn.omxx.net/live/ar/eg/xx/hya/index.m3u8
+#EXTINF:-1 tvg-id="HyaTV.eg" tvg-name="Hya TV" group-title="Entertainment" tvg-language="ara" tvg-quality="1080p",Hya TV
+http://edge02.cdn.omxx.net/live/ar/eg/xx/hya/index.m3u8
 
 #EXTINF:-1 tvg-id="Kurdsat.iq" tvg-name="Kurdsat" group-title="Entertainment" tvg-language="ara;kur" tvg-quality="576p",Kurdsat
 http://185.9.2.18/chid_1/index.m3u8
@@ -32,14 +32,14 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678
 #EXTINF:-1 tvg-id="MBCPlusVariety.ae" tvg-name="MBC+ Variety" group-title="Entertainment" tvg-language="ara;eng" tvg-quality="1080p",MBC+ Variety
 http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8
 
-#EXTINF:-1 tvg-id="MixBelAraby.eg" tvg-name="Mix Bel Araby" group-title="Entertainment" tvg-language="ara" tvg-quality="720p",Mix Bel Araby
-http://edge01.cdn.omxx.net/live/ar/eg/xx/mix_bel_araby/index.m3u8
+#EXTINF:-1 tvg-id="MixBelAraby.eg" tvg-name="Mix Bel Araby" group-title="Entertainment" tvg-language="ara" tvg-quality="1080p",Mix Bel Araby
+http://edge02.cdn.omxx.net/live/ar/eg/xx/mix_bel_araby/index.m3u8
 
-#EXTINF:-1 tvg-id="MixOne.eg" tvg-name="Mix One" group-title="Entertainment" tvg-language="ara" tvg-quality="576p",Mix One
-http://edge01.cdn.omxx.net/live/ar/eg/xx/mix_one/index.m3u8
+#EXTINF:-1 tvg-id="MixOne.eg" tvg-name="Mix One" group-title="Entertainment" tvg-language="ara" tvg-quality="1080p",Mix One
+http://edge02.cdn.omxx.net/live/ar/eg/xx/mix_one/index.m3u8
 
 #EXTINF:-1 tvg-id="OneTV.dz" tvg-name="One TV" group-title="Entertainment" tvg-language="ara" tvg-quality="1080p",One TV
-http://edge01.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8
 
 #EXTINF:-1 tvg-id="OSNYahala.ae" tvg-name="OSN Yahala" group-title="Entertainment" tvg-language="ara;tur" tvg-quality="1080p",OSN Yahala
 http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8
@@ -49,4 +49,7 @@ https://659605a54e9a6.streamlock.net:8443/live/livestream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TeleMaroc.ma" tvg-name="Tele Maroc" group-title="Culture;Entertainment;News" tvg-language="ara;fra" tvg-quality="1080p",Tele Maroc
 http://edge02.cdn.omxx.net/live/ar/ma/xx/tele_maroc/index.m3u8
+
+#EXTINF:-1 tvg-id="ZeeAlwan.ae" tvg-name="Zee Alwan" group-title="Entertainment;Series" tvg-language="ara" tvg-quality="1080p",Zee Alwan
+https://amg01117-amg01117c8-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c8-amgplt0643/playlist.m3u8
 

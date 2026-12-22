@@ -15,8 +15,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/bul/all.m3u
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
 | All channels | 116 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/all.m3u` |
-| HD | 37 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/hd.m3u` |
-| SD / unknown | 79 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/sd.m3u` |
+| HD | 40 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/hd.m3u` |
+| SD / unknown | 76 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -64,10 +64,10 @@ Availability is not verified. Use your browser’s Find command to search this t
 | AXN CEE | AXNCEE.es | 576i | 1 |
 | AXN White | AXNWhite.us | 576i | 1 |
 | Bloomberg TV Bulgaria | BloombergTVBulgaria.bg | 576i | 1 |
-| BNT 1 | BNT1.bg | 1080p, 576i, 576p | 3 |
-| BNT 2 | BNT2.bg | 1080p, 576i, 720p | 3 |
+| BNT 1 | BNT1.bg | 1080p, 576i | 3 |
+| BNT 2 | BNT2.bg | 1080p, 576i | 3 |
 | BNT 3 | BNT3.bg | 1080p, 576i | 3 |
-| BNT 4 | BNT4.bg | 1080p, 576i, 576p | 3 |
+| BNT 4 | BNT4.bg | 1080p, 576i | 3 |
 | BOX TV | BOXTV.bg | 576i | 1 |
 | bTV | bTV.bg | 576i, 576p | 2 |
 | bTV Action | bTVAction.bg | 576i | 1 |
@@ -100,13 +100,13 @@ Availability is not verified. Use your browser’s Find command to search this t
 | FILMBOX+ Emotion | FILMBOXPlusEmotion.pl | 576i | 1 |
 | FILMBOX+ Love &amp; Crime | FILMBOXPlusLoveCrime.pl | 576i | 1 |
 | FILMBOX+ One | FILMBOXPlusOne.pl | 576i | 1 |
-| Food Network EMEA | FoodNetworkEMEA.us | 720p | 1 |
+| Food Network EMEA | FoodNetworkEMEA.us | 1080p | 1 |
 | H2 | H2.bg | 576i | 1 |
 | History | History.bg | 576i | 1 |
 | Hit Mix Music | HitMixMusic.bg | 576i | 1 |
 | Hope Channel Bulgaria | HopeChannelBulgaria.bg | 576i | 1 |
 | ID | ID.bg | 576i | 2 |
-| Investigation Discovery Europe | InvestigationDiscoveryEurope.us | 720p | 1 |
+| Investigation Discovery Europe | InvestigationDiscoveryEurope.us | 1080p | 1 |
 | Kanal 0 | Kanal0.bg | 576i | 1 |
 | Kino Nova | KinoNova.bg | 576i | 1 |
 | Light Channel | LightChannel.bg | 480p | 1 |

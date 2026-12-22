@@ -242,7 +242,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | First Music Channel Russia | FirstMusicChannelRussia.by | 1080p, 576p | 2 |
 | FON Music | FONMusic.ru | 576p | 1 |
 | FON TV | FONTV.ru | 1080p | 2 |
-| Food Network EMEA | FoodNetworkEMEA.us | 720p | 1 |
+| Food Network EMEA | FoodNetworkEMEA.us | 1080p | 1 |
 | FREEDOM | FREEDOM.ua | 1080p, 576i, 720p | 3 |
 | Friday! | Friday.ru | 540p, 576p | 6 |
 | Friday! International | FridayInternational.ru | 576p | 1 |
@@ -263,7 +263,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Indiyskoye Kino | IndiyskoyeKino.ru | 576p | 3 |
 | Ingushetia | Ingushetia.ru | 1080p | 1 |
 | Inter+ | InterPlus.ua | 576i | 1 |
-| Investigation Discovery Europe | InvestigationDiscoveryEurope.us | 720p | 1 |
+| Investigation Discovery Europe | InvestigationDiscoveryEurope.us | 1080p | 1 |
 | Istoki | Istoki.ru | 1080p | 1 |
 | Istoriya | Istoriya.ru | 576p | 2 |
 | Izvestia | Izvestia.ru | 1080p | 1 |

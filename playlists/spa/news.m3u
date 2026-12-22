@@ -376,6 +376,9 @@ https://cdnlive.presstv.ir/live/smil:live.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="HLN.us" tvg-name="HLN" group-title="News" tvg-language="eng;spa" tvg-quality="1080p",HLN
 http://23.237.104.106:8080/USA_HLN/index.m3u8
 
+#EXTINF:-1 tvg-id="HLN.us" tvg-name="HLN" group-title="News" tvg-language="eng;spa" tvg-quality="1080p",HLN
+http://edge02.cdn.omxx.net/live/en/us/unit/hln/index.m3u8
+
 #EXTINF:-1 tvg-id="ICNDigital.hn" tvg-name="ICN Digital" group-title="News" tvg-language="spa" tvg-quality="576i",ICN Digital
 https://streaming.icndigital.com/live_output/icn_live_stream_1.m3u8
 

@@ -23,9 +23,6 @@ http://74.91.26.218:82/live/cctv1hd.m3u8
 #EXTINF:-1 tvg-id="CCTV1.cn" tvg-name="CCTV-1" group-title="General" tvg-language="zho" tvg-quality="576i",CCTV-1
 https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8
 
-#EXTINF:-1 tvg-id="CCTV4America.cn" tvg-name="CCTV-4 America" group-title="General" tvg-language="eng;zho" tvg-quality="576p",CCTV-4 America
-https://cdnbarinas.tvzamora.com/cctv/index.m3u8
-
 #EXTINF:-1 tvg-id="CCTV4America.cn" tvg-name="CCTV-4 America" group-title="General" tvg-language="eng;zho" tvg-quality="576i",CCTV-4 America
 https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
 
@@ -51,7 +48,7 @@ http://113.64.146.48:1688/hls/4/index.m3u8
 http://live.cztv.cc:85/live/ggpd.m3u8
 
 #EXTINF:-1 tvg-id="CreaTVChannel15.us" tvg-name="CreaTV Channel 15" group-title="General" tvg-language="eng;zho" tvg-quality="720p",CreaTV Channel 15
-https://reflect-creatv.cablecast.tv/live-13/live/live.m3u8
+https://reflect-creatv.cablecast.tv/live-13/live/stream-1/live.m3u8
 
 #EXTINF:-1 tvg-id="CTiVariety.tw" tvg-name="CTi Variety" group-title="General" tvg-language="zho" tvg-quality="720p",CTi Variety
 http://23.237.10.66:16372

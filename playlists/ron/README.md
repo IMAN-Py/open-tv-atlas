@@ -4,7 +4,7 @@
 
 Find free Romanian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**234 channels · 273 stream entries**
+**233 channels · 272 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/ron/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 273 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/all.m3u` |
+| All channels | 272 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/all.m3u` |
 | HD | 114 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/hd.m3u` |
-| SD / unknown | 159 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/sd.m3u` |
+| SD / unknown | 158 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -28,7 +28,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Sports | 16 | 22 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/sports.m3u` |
 | Movies | 19 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/movies.m3u` |
 | News | 19 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/news.m3u` |
-| Music | 41 | 44 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/music.m3u` |
+| Music | 40 | 43 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/music.m3u` |
 | Kids | 9 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/kids.m3u` |
 | Documentary | 5 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/documentary.m3u` |
 | Series | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/series.m3u` |
@@ -40,7 +40,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Cooking | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/cooking.m3u` |
 | Culture | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/culture.m3u` |
 | Education | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/education.m3u` |
-| General | 66 | 77 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/general.m3u` |
+| General | 65 | 76 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/general.m3u` |
 | Legislative | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/legislative.m3u` |
 | Lifestyle | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/lifestyle.m3u` |
 | Outdoor | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/outdoor.m3u` |
@@ -213,7 +213,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Radio Romania Antena Satelor | RadioRomaniaAntenaSatelor.ro | 720p | 1 |
 | Radio Romania Iasi | RadioRomaniaIasi.ro | 576p | 1 |
 | Radio Romania Oltenia-Craiova | RadioRomaniaOlteniaCraiova.ro | 576p | 1 |
-| Radio Romania Resita | RadioRomaniaResita.ro | 576p | 1 |
 | Radio Romania Targu Mures | RadioRomaniaTarguMures.ro | 576p | 1 |
 | Radio ZU | RadioZU.ro | 720p | 1 |
 | Rapsodia TV | RapsodiaTV.ro | 576i | 1 |

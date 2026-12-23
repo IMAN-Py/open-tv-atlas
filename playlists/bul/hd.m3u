@@ -81,9 +81,6 @@ http://213.91.179.28:8000/play/a0ar
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://shift03.isp.bg/MovieStar/index.m3u8
 
-#EXTINF:-1 tvg-id="MyZenTV.fr" tvg-name="MyZen TV" group-title="Relax" tvg-language="bul;eng;fra;rus;spa;tur" tvg-quality="1080p",MyZen TV
-https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01255-secomcofites-my-myzen-samsungen-samsungit/playlist.m3u8
-
 #EXTINF:-1 tvg-id="MyZenTV.fr" tvg-name="MyZen TV" group-title="Relax" tvg-language="bul;eng;fra;rus;spa;tur" tvg-quality="720p",MyZen TV
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/myzen_tv/live.livx/playlist.m3u8
 
@@ -107,7 +104,7 @@ https://bss1.neterra.tv/thevoice/thevoice.m3u8
 https://streamer103.neterra.tv/thisisbulgaria/live.m3u8
 
 #EXTINF:-1 tvg-id="TravelChannelEMEA.uk" tvg-name="Travel Channel EMEA" group-title="Travel" tvg-language="bul;ces;ell;eng;hun;rus;ukr" tvg-quality="720p",Travel Channel EMEA
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="TV1.bg" tvg-name="TV 1" group-title="General" tvg-language="bul" tvg-quality="720p",TV 1
 https://tv1.cloudcdn.bg/temp/livestream.m3u8

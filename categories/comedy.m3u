@@ -168,9 +168,6 @@ http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
 #EXTINF:-1 tvg-id="ComedyCentralLatinAmerica.us" tvg-name="Comedy Central Latin America" group-title="Comedy" tvg-language="spa" tvg-quality="1080p",Comedy Central Latin America
 http://38.250.174.39:8199/play/a01d/index.m3u8
 
-#EXTINF:-1 tvg-id="ComedyCentralLatinAmerica.us" tvg-name="Comedy Central Latin America" group-title="Comedy" tvg-language="spa" tvg-quality="1080p",Comedy Central Latin America
-https://cdnbarinas.tvzamora.com/comedy_central/index.m3u8
-
 #EXTINF:-1 tvg-id="ComedyCentralPlutoTV.us" tvg-name="Comedy Central Pluto TV" group-title="Comedy" tvg-language="eng" tvg-quality="720p",Comedy Central Pluto TV
 https://jmp2.uk/plu-5ca671f215a62078d2ec0abf.m3u8
 
@@ -215,9 +212,6 @@ http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8
 
 #EXTINF:-1 tvg-id="DistritoComedia.mx" tvg-name="Distrito Comedia" group-title="Comedy" tvg-language="eng;spa" tvg-quality="1080p",Distrito Comedia
 http://45.5.57.58:8000/play/a07n/index.m3u8
-
-#EXTINF:-1 tvg-id="DistritoComedia.mx" tvg-name="Distrito Comedia" group-title="Comedy" tvg-language="eng;spa" tvg-quality="1080p",Distrito Comedia
-https://cdnbarinas.tvzamora.com/distritocomedia/index.m3u8
 
 #EXTINF:-1 tvg-id="DistritoComedia.mx" tvg-name="Distrito Comedia" group-title="Comedy" tvg-language="eng;spa" tvg-quality="720p",Distrito Comedia
 https://streaming.onnethn.com/DISTRITO_COMEDIA_HD/playlist.m3u8
@@ -334,10 +328,6 @@ http://edge02.cdn.omxx.net/live/en/us/unit/hbo_comedy/index.m3u8
 #EXTINF:-1 tvg-id="HBOPopLatinAmerica.us" tvg-name="HBO Pop Latin America" group-title="Comedy" tvg-language="spa" tvg-quality="1080p",HBO Pop Latin America
 http://15.204.246.24:8080/HBOPOPHD/index.m3u8
 
-#EXTINF:-1 tvg-id="HBOPopLatinAmerica.us" tvg-name="HBO Pop Latin America" group-title="Comedy" tvg-language="spa" tvg-quality="1080p",HBO Pop Latin America
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://cdnbarinas.tvzamora.com/hbopop/index.m3u8
-
 #EXTINF:-1 tvg-id="HumorMill.us" tvg-name="Humor Mill" group-title="Comedy" tvg-language="eng" tvg-quality="1080p",Humor Mill
 https://damkf751d85s1.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/HumorMill-PLEX/152.m3u8
 
@@ -421,9 +411,6 @@ https://jmp2.uk/plu-65cba7573ba51e00084d76e1.m3u8
 
 #EXTINF:-1 tvg-id="KeyPeele.se" tvg-name="Key & Peele" group-title="Comedy" tvg-language="eng;swe" tvg-quality="720p",Key & Peele
 https://jmp2.uk/plu-65cba798d77d450008d056e5.m3u8
-
-#EXTINF:-1 tvg-id="Kinokomedija.ru" tvg-name="Kinokomedija" group-title="Comedy" tvg-language="rus" tvg-quality="576p",Kinokomedija
-https://fs.uplink.kz/kinokomedia/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="Klovn.se" tvg-name="Klovn" group-title="Comedy" tvg-language="eng;swe" tvg-quality="720p",Klovn
 https://jmp2.uk/plu-65a63ff00d9ab400080b101c.m3u8
@@ -717,9 +704,6 @@ https://jmp2.uk/plu-6565fefdc917a50008485cc6.m3u8
 
 #EXTINF:-1 tvg-id="TheChatShowChannel.uk" tvg-name="The Chat Show Channel" group-title="Comedy;Series" tvg-language="eng" tvg-quality="1080p",The Chat Show Channel
 https://amg00426-lds-amg00426c11-rakuten-uk-3888.playouts.now.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TheChatShowChannel.uk" tvg-name="The Chat Show Channel" group-title="Comedy;Series" tvg-language="eng" tvg-quality="1080p",The Chat Show Channel
-https://amg00426-littledotstudio-thechatshow-samsungnz-uqmtt.amagi.tv/playlist/amg00426-littledotstudio-thechatshow-samsungnz/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TheConners.us" tvg-name="The Conners" group-title="Comedy;Series" tvg-language="eng" tvg-quality="1080p",The Conners
 https://amg00353-amg00353c36-xumo-us-3803.playouts.now.amagi.tv/playlist.m3u8

@@ -5,17 +5,11 @@ https://streaming.thestream.cyou/live/7001.m3u8
 #EXTINF:-1 tvg-id="ExtremeSportsChannel.ru" tvg-name="Extreme Sports Channel" group-title="Sports" tvg-language="rus" tvg-quality="576p",Extreme Sports Channel
 http://46.32.176.50/extremesport/index.m3u8
 
-#EXTINF:-1 tvg-id="ExtremeSportsChannel.ru" tvg-name="Extreme Sports Channel" group-title="Sports" tvg-language="rus" tvg-quality="576p",Extreme Sports Channel
-https://fs.uplink.kz/extreme_sports/mono.m3u8?token=onlinetv
-
 #EXTINF:-1 tvg-id="FightBox.nl" tvg-name="FightBox" group-title="Sports" tvg-language="rus" tvg-quality="576i",FightBox
 http://194.213.121.1:4321/udp/228.0.0.229:1234
 
 #EXTINF:-1 tvg-id="KHL.ru" tvg-name="KHL" group-title="Sports" tvg-language="rus" tvg-quality="576p",KHL
 http://176.118.197.101/KHL/index.m3u8
-
-#EXTINF:-1 tvg-id="KHL.ru" tvg-name="KHL" group-title="Sports" tvg-language="rus" tvg-quality="576p",KHL
-https://fs.uplink.kz/telekanal_khl/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="MatchArena.ru" tvg-name="Match! Arena" group-title="Sports" tvg-language="rus" tvg-quality="576p",Match! Arena
 http://31.148.48.15/Match_Arena/index.m3u8
@@ -25,9 +19,6 @@ http://31.148.48.15/Match_Boec/index.m3u8
 
 #EXTINF:-1 tvg-id="MatchIgra.ru" tvg-name="Match! Igra" group-title="Sports" tvg-language="rus" tvg-quality="576p",Match! Igra
 http://31.148.48.15/Match_Igra/index.m3u8
-
-#EXTINF:-1 tvg-id="MatchPlaneta.ru" tvg-name="Match! Planeta" group-title="Sports" tvg-language="rus" tvg-quality="576p",Match! Planeta
-https://fs.uplink.kz/match_planeta/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="MatchPremier.ru" tvg-name="Match! Premier" group-title="Sports" tvg-language="rus" tvg-quality="576p",Match! Premier
 http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
@@ -47,12 +38,6 @@ http://flussonic.linkintel.ru/match/index.m3u8
 #EXTINF:-1 tvg-id="MatchUltra.ru" tvg-name="Match! Ultra" group-title="Sports" tvg-language="rus" tvg-quality="576p",Match! Ultra
 http://tv.tuva.ru/machtv/index.m3u8
 
-#EXTINF:-1 tvg-id="MatchUltra.ru" tvg-name="Match! Ultra" group-title="Sports" tvg-language="rus" tvg-quality="576p",Match! Ultra
-https://fs.uplink.kz/match/mono.m3u8?token=onlinetv
-
-#EXTINF:-1 tvg-id="MMATVcom.ru" tvg-name="MMA-TV.com" group-title="Sports" tvg-language="eng;rus" tvg-quality="576p",MMA-TV.com
-https://fs.uplink.kz/mma/mono.m3u8?token=onlinetv
-
 #EXTINF:-1 tvg-id="OkkoFutbol.ru" tvg-name="Okko Futbol" group-title="Sports" tvg-language="rus" tvg-quality="576p",Okko Futbol
 http://178.124.179.122:8080/Setanta1/index.m3u8
 
@@ -64,7 +49,4 @@ https://st2.mediabay.tv/KG_KTRK-Sport/index.m3u8
 
 #EXTINF:-1 tvg-id="vijuPlusSport.ru" tvg-name="viju+ Sport" group-title="Sports" tvg-language="rus" tvg-quality="576p",viju+ Sport
 http://31.148.5.241/Viasat_Sport/index.m3u8
-
-#EXTINF:-1 tvg-id="vijuPlusSport.ru" tvg-name="viju+ Sport" group-title="Sports" tvg-language="rus" tvg-quality="576p",viju+ Sport
-https://fs.uplink.kz/viju_sport/mono.m3u8?token=onlinetv
 

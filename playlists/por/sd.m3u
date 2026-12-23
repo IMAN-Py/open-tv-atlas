@@ -169,9 +169,6 @@ https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8
 #EXTINF:-1 tvg-id="Record.br" tvg-name="Record" group-title="General" tvg-language="por" tvg-quality="576p",Record
 https://media.cdntvms.com.br/record_nacional_sat/index.m3u8
 
-#EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News" group-title="News" tvg-language="por" tvg-quality="480i",Record News
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=2116
-
 #EXTINF:-1 tvg-id="RecordTVInteriorSP.br" tvg-name="RecordTV Interior SP" group-title="General" tvg-language="por" tvg-quality="480i",RecordTV Interior SP
 http://200.77.176.130:8000/udp/224.0.0.4:49152
 
@@ -339,9 +336,6 @@ http://tv02.logicahost.com.br:1935/tvdigitalbirigui/tvdigitalbirigui/live.m3u8
 #EXTINF:-1 tvg-id="TVBirigui.br" tvg-name="TV Birigui" group-title="General" tvg-language="por" tvg-quality="640p",TV Birigui
 https://59f2354c05961.streamlock.net:1443/tvdigitalbirigui/_definst_/tvdigitalbirigui/playlist.m3u8
 
-#EXTINF:-1 tvg-id="TVBirigui.br" tvg-name="TV Birigui" group-title="General" tvg-language="por" tvg-quality="320p",TV Birigui
-https://59f2354c05961.streamlock.net:1443/tvdigitalbirigui/tvdigitalbirigui/playlist.m3u8
-
 #EXTINF:-1 tvg-id="TVCamaraSalvador.br" tvg-name="TV Camara Salvador" group-title="Legislative" tvg-language="por" tvg-quality="288p",TV Camara Salvador
 https://596639ebdd89b.streamlock.net/8114/8114/playlist.m3u8
 
@@ -448,4 +442,7 @@ http://online.tvm.co.mz:1935/live/smil:Channel2.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="UniTVPortoAlegre.br" tvg-name="UniTV Porto Alegre" group-title="Education" tvg-language="por" tvg-quality="480p",UniTV Porto Alegre
 http://unitvaovivo.ufrgs.br:8080/live.ogg
+
+#EXTINF:-1 tvg-id="Xsports.br" tvg-name="Xsports" group-title="Sports" tvg-language="por" tvg-quality="576i",Xsports
+http://186.219.52.187/zoomoo/index.m3u8
 

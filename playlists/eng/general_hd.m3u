@@ -176,32 +176,20 @@ https://live.approvaltv.com/approvaltv/index.m3u8
 #EXTINF:-1 tvg-id="ApprovalTV.ng" tvg-name="Approval TV" group-title="General;Religious" tvg-language="eng" tvg-quality="720p",Approval TV
 https://tv.bigicloud.com/hls/approvaltv/approvaltv.m3u8
 
-#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="eng" tvg-quality="1080p",Arirang TV
-http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ArirangRadio.kr" tvg-name="Arirang Radio" group-title="General" tvg-language="eng;kor" tvg-quality="720p",Arirang Radio
+http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="eng" tvg-quality="720p",Arirang TV
-http://amdlive-ch02.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ArirangRadio.kr" tvg-name="Arirang Radio" group-title="General" tvg-language="eng;kor" tvg-quality="720p",Arirang Radio
+http://amdlive-ch02.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="eng" tvg-quality="720p",Arirang TV
-http://amdlive-ch03.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ArirangRadio.kr" tvg-name="Arirang Radio" group-title="General" tvg-language="eng;kor" tvg-quality="720p",Arirang Radio
+http://amdlive-ch03.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="eng" tvg-quality="720p",Arirang TV
-http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ArirangRadio.kr" tvg-name="Arirang Radio" group-title="General" tvg-language="eng;kor" tvg-quality="720p",Arirang Radio
+http://amdlive.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="eng" tvg-quality="720p",Arirang TV
-https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="eng" tvg-quality="720p",Arirang TV
-https://amdlive-ch02-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="eng" tvg-quality="720p",Arirang TV
-https://amdlive-ch03-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="eng" tvg-quality="1080i",Arirang TV
-https://dash3.antik.sk/live/test_arirang/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="eng" tvg-quality="1080p",Arirang TV
-https://freem3u.xyz/api/live/play.m3u8?vid=111
+#EXTINF:-1 tvg-id="ArirangRadio.kr" tvg-name="Arirang Radio" group-title="General" tvg-language="eng;kor" tvg-quality="720p",Arirang Radio
+https://amdlive-ch02-ctnd-com.akamaized.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AsiaTV.lk" tvg-name="Asia TV" group-title="Entertainment;Family;General" tvg-language="eng;sin;tam" tvg-quality="720p",Asia TV
 https://stream.asiatvnet.com/1/live/master.m3u8
@@ -599,20 +587,17 @@ https://livestream.telvue.com/cmap5/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlis
 #EXTINF:-1 tvg-id="CMTV.us" tvg-name="CMTV" group-title="General" tvg-language="eng" tvg-quality="720p",CMTV
 https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/costamesa/G0075_002/playlist.m3u8
 
-#EXTINF:-1 tvg-id="CommunityTVChannel189.us" tvg-name="CommunityTV Channel 189" group-title="General" tvg-language="eng" tvg-quality="1080p",CommunityTV Channel 189
-https://reflect-tacm.cablecast.tv/live-3/live/live.m3u8
-
 #EXTINF:-1 tvg-id="ConcordTV.us" tvg-name="Concord TV" group-title="General" tvg-language="eng" tvg-quality="720p",Concord TV
 https://concordca.cablecast.tv/live/stream-2/live.m3u8
 
 #EXTINF:-1 tvg-id="CreaTVChannel15.us" tvg-name="CreaTV Channel 15" group-title="General" tvg-language="eng;zho" tvg-quality="720p",CreaTV Channel 15
-https://reflect-creatv.cablecast.tv/live-13/live/live.m3u8
+https://reflect-creatv.cablecast.tv/live-13/live/stream-1/live.m3u8
 
 #EXTINF:-1 tvg-id="CreaTVChannel27.us" tvg-name="CreaTV Channel 27" group-title="General" tvg-language="eng" tvg-quality="720p",CreaTV Channel 27
-https://reflect-creatv.cablecast.tv/live-19/live/live.m3u8
+https://reflect-creatv.cablecast.tv/live-19/live/stream-4/live.m3u8
 
 #EXTINF:-1 tvg-id="CreaTVChannel30.us" tvg-name="CreaTV Channel 30" group-title="General" tvg-language="eng;spa" tvg-quality="720p",CreaTV Channel 30
-https://reflect-creatv.cablecast.tv/live-16/live/live.m3u8
+https://reflect-creatv.cablecast.tv/live-16/live/stream-3/live.m3u8
 
 #EXTINF:-1 tvg-id="CRTV.cm" tvg-name="CRTV" group-title="General" tvg-language="eng;fra" tvg-quality="1080p",CRTV
 https://10gb1.acangroup.org:1929/crtv/crtv_all/playlist.m3u8
@@ -948,8 +933,8 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-wfld-lgus/playlist
 #EXTINF:-1 tvg-id="MNT.us" tvg-name="MNT" group-title="General" tvg-language="eng" tvg-quality="720p",MNT
 https://live-streaming-mcdn.api.graylive.quickplay.com/woio-xos1-input-1/woio-xos1-input-1.isml/woio-xos1-input-1-audio_eng=96000-video=388000.m3u8
 
-#EXTINF:-1 tvg-id="MonroeCommunityMediaPublicAccessChannel.us" tvg-name="Monroe Community Media Public Access Channel" group-title="General" tvg-language="eng" tvg-quality="1920p",Monroe Community Media Public Access Channel
-https://reflect-monroe-public-access.cablecast.tv/live-3/live/live.m3u8
+#EXTINF:-1 tvg-id="MonroeCommunityMediaPublicAccessChannel.us" tvg-name="Monroe Community Media Public Access Channel" group-title="General" tvg-language="eng" tvg-quality="1080p",Monroe Community Media Public Access Channel
+https://reflect-monroe-public-access.cablecast.tv/live-3/live/stream-1/live.m3u8
 
 #EXTINF:-1 tvg-id="MontgomeryChannel.us" tvg-name="Montgomery Channel" group-title="General" tvg-language="eng" tvg-quality="1080p",Montgomery Channel
 https://reflect-montgomerycommunitymedia.cablecast.tv/live-11/live/stream-4/live.m3u8
@@ -1115,10 +1100,10 @@ https://d25tgymtnqzu8s.cloudfront.net/smil:okey/playlist.m3u8?id=3
 https://lb1-live-mv.v2h-cdn.com/hls/ffba/yogvfi/yogvfi.m3u8
 
 #EXTINF:-1 tvg-id="OSNShowcase.ae" tvg-name="OSN Showcase" group-title="General" tvg-language="eng" tvg-quality="720p",OSN Showcase
-http://edge01.cdn.omxx.net/live/ar/ae/osn/showcase/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/ae/osn/showcase/index.m3u8
 
 #EXTINF:-1 tvg-id="OSNShowcaseClassics.ae" tvg-name="OSN Showcase Classics" group-title="General" tvg-language="eng" tvg-quality="1080p",OSN Showcase Classics
-http://edge01.cdn.omxx.net/live/ar/ae/osn/showcase_classics/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/ae/osn/showcase_classics/index.m3u8
 
 #EXTINF:-1 tvg-id="OTV.lb" tvg-name="OTV" group-title="General" tvg-language="ara;eng;fra;hye" tvg-quality="1080p",OTV
 https://otv.hibridcdn.net/otv/tv_abr/playlist.m3u8
@@ -1187,7 +1172,7 @@ https://stream.smashmalta.com:25463/live/webplayer/livestream/47.m3u8
 https://livestream.telvue.com/santamariactv3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SSBCTV.ss" tvg-name="SSBC TV" group-title="General" tvg-language="ara;eng;pga" tvg-quality="1080p",SSBC TV
-http://edge01.cdn.omxx.net/live/ar/sd/xx/ssbc/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/sd/xx/ssbc/index.m3u8
 
 #EXTINF:-1 tvg-id="TAPTVChannel24.us" tvg-name="TAP TV Channel 24" group-title="General" tvg-language="eng" tvg-quality="720p",TAP TV Channel 24
 https://livestream.telvue.com/lompoccmttv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8

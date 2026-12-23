@@ -68,9 +68,6 @@ https://tv.ensonhaber.com/tv24/tv24.m3u8
 #EXTINF:-1 tvg-id="247CanaldeNoticias.ar" tvg-name="24/7 Canal de Noticias" group-title="News" tvg-language="spa" tvg-quality="360p",24/7 Canal de Noticias
 https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8
 
-#EXTINF:-1 tvg-id="24KZ.kz" tvg-name="24KZ" group-title="News" tvg-language="kaz;rus" tvg-quality="576p",24KZ
-https://fs.uplink.kz/24KZ/mono.m3u8?token=onlinetv
-
 #EXTINF:-1 tvg-id="2GB.au" tvg-name="2GB" group-title="News" tvg-language="eng" tvg-quality="1080p",2GB
 https://2gblive.akamaized.net/hls/live/2033805/2GB/index.m3u8
 
@@ -672,7 +669,7 @@ https://streaming.najah.edu:8443/hls/AlNajah.m3u8
 http://edge02.cdn.omxx.net/live/ar/eg/xx/alqahera_news/index.m3u8
 
 #EXTINF:-1 tvg-id="AlSafwa.ae" tvg-name="Al Safwa" group-title="Culture;News" tvg-language="ara" tvg-quality="540p",Al Safwa
-http://edge01.cdn.omxx.net/live/ar/ae/osn/safwah/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/ae/osn/safwah/index.m3u8
 
 #EXTINF:-1 tvg-id="AlSharqiyaNews.iq" tvg-name="Al Sharqiya News" group-title="News" tvg-language="ara" tvg-quality="1080p",Al Sharqiya News
 https://indexforce.com/newshighres/mystream/playlist.m3u8
@@ -842,42 +839,6 @@ https://mumt05.tangotv.in/87NeALx2ARGUSNEWS/index.m3u8
 #EXTINF:-1 tvg-id="ArgusNews.in" tvg-name="Argus News" group-title="News" tvg-language="hin" tvg-quality="576p",Argus News
 https://stream.ottlive.co.in/argus/index.m3u8
 
-#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="eng" tvg-quality="480i",Arirang TV
-http://202.80.222.20/cdn/iptv/Tvod/001/channel2000034/1024.m3u8
-
-#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="eng" tvg-quality="1080p",Arirang TV
-http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="eng" tvg-quality="720p",Arirang TV
-http://amdlive-ch02.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="eng" tvg-quality="720p",Arirang TV
-http://amdlive-ch03.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="eng" tvg-quality="720p",Arirang TV
-http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="eng" tvg-quality="720p",Arirang TV
-https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="eng" tvg-quality="720p",Arirang TV
-https://amdlive-ch02-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="eng" tvg-quality="720p",Arirang TV
-https://amdlive-ch03-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="eng" tvg-quality="576p",Arirang TV
-https://cdn-01.bonus-tv.ru/arirang_edge/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="eng" tvg-quality="1080i",Arirang TV
-https://dash3.antik.sk/live/test_arirang/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="eng" tvg-quality="1080p",Arirang TV
-https://freem3u.xyz/api/live/play.m3u8?vid=111
-
-#EXTINF:-1 tvg-id="ArirangUN.kr" tvg-name="Arirang UN" group-title="News" tvg-language="eng" tvg-quality="1080p",Arirang UN
-https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
-
 #EXTINF:-1 tvg-id="ArmyTV.ua" tvg-name="Army TV" group-title="News" tvg-language="ukr" tvg-quality="576p",Army TV
 http://195.54.52.40/test/index.m3u8
 
@@ -1002,9 +963,6 @@ http://45.177.114.115/BAND_NEWS/index.m3u8
 
 #EXTINF:-1 tvg-id="BandNews.br" tvg-name="BandNews" group-title="News" tvg-language="por" tvg-quality="1080p",BandNews
 https://cdn-5.nxplay.com.br/BAND_NEWS/index.m3u8
-
-#EXTINF:-1 tvg-id="BandNews.br" tvg-name="BandNews" group-title="News" tvg-language="por" tvg-quality="720p",BandNews
-https://streaming.sattvgo.com.br/BAND_NEWS_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-id="BanglaJago.in" tvg-name="Bangla Jago" group-title="News" tvg-language="ben" tvg-quality="720p",Bangla Jago
 https://banglajagotv.livebox.co.in/banglajagohls/24x7.m3u8
@@ -1517,17 +1475,11 @@ https://cbsn-bos.cbsnstream.cbsnews.com/out/v1/589d66ec6eb8434c96c28de0370d1326/
 #EXTINF:-1 tvg-id="CBSNewsBoston.us" tvg-name="CBS News Boston" group-title="News" tvg-language="eng" tvg-quality="720p",CBS News Boston
 https://dai.google.com/linear/hls/event/dHA193vxQ_WqZNVoC-W5MA/master.m3u8
 
-#EXTINF:-1 tvg-id="CBSNewsBoston.us" tvg-name="CBS News Boston" group-title="News" tvg-language="eng" tvg-quality="480i",CBS News Boston
-https://dai.google.com/linear/hls/pa/event/dHA193vxQ_WqZNVoC-W5MA/stream/a5c859d1-7a36-4b61-95cc-11483d47c553:DLS/variant/690e51db471925c66012ed30bccdf901/bandwidth/416086.m3u8
-
 #EXTINF:-1 tvg-id="CBSNewsBoston.us" tvg-name="CBS News Boston" group-title="News" tvg-language="eng" tvg-quality="720p",CBS News Boston
 https://jmp2.uk/plu-5eb1af2ad345340008fccd1e.m3u8
 
 #EXTINF:-1 tvg-id="CBSNewsChicago.us" tvg-name="CBS News Chicago" group-title="News" tvg-language="eng" tvg-quality="720p",CBS News Chicago
 https://cbsn-chi.cbsnstream.cbsnews.com/out/v1/b2fc0d5715d54908adf07f97d2616646/master.m3u8
-
-#EXTINF:-1 tvg-id="CBSNewsChicago.us" tvg-name="CBS News Chicago" group-title="News" tvg-language="eng" tvg-quality="480i",CBS News Chicago
-https://dai.google.com/linear/hls/pa/event/_xQBtL7ZSEClkNebaXzn8w/stream/355dbf8d-f7c8-48c1-bbdd-ef31a9556b27:DLS/variant/89482eec38cbebea5d44d9d4d9caa0eb/bandwidth/2121266.m3u8
 
 #EXTINF:-1 tvg-id="CBSNewsChicago.us" tvg-name="CBS News Chicago" group-title="News" tvg-language="eng" tvg-quality="720p",CBS News Chicago
 https://jmp2.uk/plu-5eb1aeb2fd4b8a00076c2047.m3u8
@@ -1540,9 +1492,6 @@ https://jmp2.uk/plu-5eb1b12146cba40007aa7e5d.m3u8
 
 #EXTINF:-1 tvg-id="CBSNewsDetroit.us" tvg-name="CBS News Detroit" group-title="News" tvg-language="eng" tvg-quality="720p",CBS News Detroit
 https://cbsn-det.cbsnstream.cbsnews.com/out/v1/169f5c001bc74fa7a179b19c20fea069/master.m3u8
-
-#EXTINF:-1 tvg-id="CBSNewsDetroit.us" tvg-name="CBS News Detroit" group-title="News" tvg-language="eng" tvg-quality="480i",CBS News Detroit
-https://dai.google.com/linear/hls/pa/event/xnyAMOsfSV2J1b-A3nROFQ/stream/4ddae584-853c-44d3-991c-8fb7016445d8:ATL/variant/4a67114449d85860f85a221caebb985a/bandwidth/416204.m3u8
 
 #EXTINF:-1 tvg-id="CBSNewsDetroit.us" tvg-name="CBS News Detroit" group-title="News" tvg-language="eng" tvg-quality="720p",CBS News Detroit
 https://jmp2.uk/plu-634f2610d5023700078f7dee.m3u8
@@ -1576,9 +1525,6 @@ https://jmp2.uk/plu-5eb1b0bf2240d8000732a09c.m3u8
 
 #EXTINF:-1 tvg-id="CBSNewsNewYork.us" tvg-name="CBS News New York" group-title="News" tvg-language="eng" tvg-quality="720p",CBS News New York
 https://cbsn-ny.cbsnstream.cbsnews.com/out/v1/ec3897d58a9b45129a77d67aa247d136/master.m3u8
-
-#EXTINF:-1 tvg-id="CBSNewsNewYork.us" tvg-name="CBS News New York" group-title="News" tvg-language="eng" tvg-quality="480i",CBS News New York
-https://dai.google.com/linear/hls/pa/event/jeTDC610T-OSPdiWhcl0Pg/stream/67b84198-17c3-4469-9294-92447e1ef8bf:CHS/variant/8abba06fc58700dc51d38101ab44d8fd/bandwidth/2121077.m3u8
 
 #EXTINF:-1 tvg-id="CBSNewsNewYork.us" tvg-name="CBS News New York" group-title="News" tvg-language="eng" tvg-quality="720p",CBS News New York
 https://jmp2.uk/plu-5dc48170e280c80009a861ab.m3u8
@@ -1672,9 +1618,6 @@ http://45.186.106.147:8880/play/a06f/index.m3u8
 
 #EXTINF:-1 tvg-id="CGTNSpanish.cn" tvg-name="CGTN Spanish" group-title="News" tvg-language="spa" tvg-quality="1080p",CGTN Spanish
 https://amg01314-cgtn-amg01314c3-rakuten-uk-1318.playouts.now.amagi.tv/cgtn-es-rakuten/playlist.m3u8
-
-#EXTINF:-1 tvg-id="CGTNSpanish.cn" tvg-name="CGTN Spanish" group-title="News" tvg-language="spa" tvg-quality="576p",CGTN Spanish
-https://cdnbarinas.tvzamora.com/cgtn/index.m3u8
 
 #EXTINF:-1 tvg-id="CGTNSpanish.cn" tvg-name="CGTN Spanish" group-title="News" tvg-language="spa" tvg-quality="576i",CGTN Spanish
 https://dash4.antik.sk/live/test_cgtn_esp_tizen/playlist.m3u8
@@ -1985,7 +1928,7 @@ https://d5.tv360.ca:3453/live/cd5live.m3u8
 https://d5channel.akamaized.net/D5Channel/master.m3u8
 
 #EXTINF:-1 tvg-id="DabangaTV.sd" tvg-name="Dabanga TV" group-title="Education;News" tvg-language="ara" tvg-quality="1080p",Dabanga TV
-http://edge01.cdn.omxx.net/live/ar/sd/xx/dabanga/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/sd/xx/dabanga/index.m3u8
 
 #EXTINF:-1 tvg-id="DabangaTV.sd" tvg-name="Dabanga TV" group-title="Education;News" tvg-language="ara" tvg-quality="1080p",Dabanga TV
 https://hls.dabangasudan.org/hls/stream.m3u8
@@ -2146,9 +2089,6 @@ http://72.1.184.5:8089/play/a05d/index.m3u8
 
 #EXTINF:-1 tvg-id="ELatinAmerica.us" tvg-name="E! Latin America" group-title="Entertainment;News" tvg-language="spa" tvg-quality="1080p",E! Latin America
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/entertainment.stream/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ELatinAmerica.us" tvg-name="E! Latin America" group-title="Entertainment;News" tvg-language="spa" tvg-quality="1080p",E! Latin America
-https://cdnbarinas.tvzamora.com/entertainment/index.m3u8
 
 #EXTINF:-1 tvg-id="ELatinAmerica.us" tvg-name="E! Latin America" group-title="Entertainment;News" tvg-language="spa" tvg-quality="720p",E! Latin America
 https://streaming.onnethn.com/E_ENTERTAINMENT/playlist.m3u8
@@ -2471,8 +2411,8 @@ https://tv.cdn.xsg.ge/c4635/TVFormula/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://usnewson.com
 https://p14.usnlive.com/stream/foxnews.m3u8
 
-#EXTINF:-1 tvg-id="FoxNewsChannel.us" tvg-name="Fox News Channel" group-title="News" tvg-language="eng" tvg-quality="1080p",Fox News Channel
-https://tvsen6.aynaott.com/foxnews/index.m3u8
+#EXTINF:-1 tvg-id="FoxNewsInternational.us" tvg-name="Fox News International" group-title="News" tvg-language="eng" tvg-quality="1080p",Fox News International
+http://138.59.177.78:9999/play/a0fx/index.m3u8
 
 #EXTINF:-1 tvg-id="FoxNewsRadio.us" tvg-name="Fox News Radio" group-title="News" tvg-language="eng" tvg-quality="720p",Fox News Radio
 https://radiovid.foxnews.com/hls/live/661547/RADIOVID/index.m3u8
@@ -2829,6 +2769,9 @@ https://tv.hamdardtv.com/hamdard/index.m3u8
 
 #EXTINF:-1 tvg-id="HarKhabar.in" tvg-name="Har Khabar" group-title="News" tvg-language="hin" tvg-quality="576p",Har Khabar
 https://samitaorigin.tangotv.in/HARKHABAR/SAMITAORIGIN/index.m3u8
+
+#EXTINF:-1 tvg-id="HarbinComprehensiveNewsChannel.cn" tvg-name="Harbin Comprehensive News Channel" group-title="News" tvg-language="zho" tvg-quality="576i",Harbin Comprehensive News Channel
+http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8
 
 #EXTINF:-1 tvg-id="HarbinComprehensiveNewsChannel.cn" tvg-name="Harbin Comprehensive News Channel" group-title="News" tvg-language="zho" tvg-quality="576i",Harbin Comprehensive News Channel
 https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
@@ -3391,7 +3334,7 @@ https://vodzong.mjunoon.tv:8087/streamtest/KTNNews-151/playlist.m3u8
 https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="KTV2.kw" tvg-name="KTV 2" group-title="Culture;News" tvg-language="eng" tvg-quality="1080p",KTV 2
-http://edge01.cdn.omxx.net/live/ar/kw/xx/kuwait_2/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/kw/xx/kuwait_2/index.m3u8
 
 #EXTINF:-1 tvg-id="KTV2.kw" tvg-name="KTV 2" group-title="Culture;News" tvg-language="eng" tvg-quality="1080p",KTV 2
 https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist.m3u8
@@ -3554,7 +3497,7 @@ https://goliveafrica.media:9998/live/62580e144eb43/index.m3u8
 https://stream-live.lrt.lt/radijas/master.m3u8
 
 #EXTINF:-1 tvg-id="LuaLuaTV.uk" tvg-name="LuaLua TV" group-title="News" tvg-language="ara" tvg-quality="1080p",LuaLua TV
-http://edge01.cdn.omxx.net/live/ar/bh/xx/lualua/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/bh/xx/lualua/index.m3u8
 
 #EXTINF:-1 tvg-id="MNaduTV.in" tvg-name="M Nadu TV" group-title="News" tvg-language="tam" tvg-quality="576p",M Nadu TV
 https://cloudcdnplayer.mslivestream.net/mslivecdn/mnadu/index.m3u8
@@ -4518,9 +4461,6 @@ https://samitaorigin.tangotv.in/NEWSXWORLD/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="Newsy.us" tvg-name="Newsy" group-title="News" tvg-language="eng" tvg-quality="1080p",Newsy
 https://547f72e6652371c3.mediapackage.us-east-1.amazonaws.com/out/v1/e3e6e29095844c4ba7d887f01e44a5ef/index.m3u8
 
-#EXTINF:-1 tvg-id="Newsy.us" tvg-name="Newsy" group-title="News" tvg-language="eng" tvg-quality="480i",Newsy
-https://linear-460.frequency.stream/dist/vix/460/hls/master/playlist.m3u8
-
 #EXTINF:-1 tvg-id="NH.nl" tvg-name="NH" group-title="General;News" tvg-language="nld" tvg-quality="1080p",NH
 https://takeoff.jetstre.am/?account=nhnieuws&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live
 
@@ -4712,7 +4652,7 @@ https://stream.ocionews.com/ocionews/index.m3u8
 https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8
 
 #EXTINF:-1 tvg-id="OmanTVMubashir.om" tvg-name="Oman TV Mubashir" group-title="News" tvg-language="ara" tvg-quality="1080p",Oman TV Mubashir
-http://edge01.cdn.omxx.net/live/ar/om/xx/oman_live/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/om/xx/oman_live/index.m3u8
 
 #EXTINF:-1 tvg-id="OmanTVMubashir.om" tvg-name="Oman TV Mubashir" group-title="News" tvg-language="ara" tvg-quality="1080p",Oman TV Mubashir
 https://partwota.cdn.mgmlcdn.com/omlive/smil:omlive.stream.smil/chunklist.m3u8
@@ -4930,7 +4870,7 @@ https://cloud.odysee.live/content/26bcbcc342a5b143578f27dbfaf000201f06e417/maste
 https://live.presstv.co.uk/hls/presstv.m3u8
 
 #EXTINF:-1 tvg-id="PressTVFrench.ir" tvg-name="Press TV French" group-title="News" tvg-language="fra" tvg-quality="576i",Press TV French
-http://edge01.cdn.omxx.net/live/ir/ir/unit/press_tv/index.m3u8
+http://edge02.cdn.omxx.net/live/ir/ir/unit/press_tv/index.m3u8
 
 #EXTINF:-1 tvg-id="PressTVFrench.ir" tvg-name="Press TV French" group-title="News" tvg-language="fra" tvg-quality="1080p",Press TV French
 https://live4.presstv.ir/live/smil:presstvfr.smil/playlist.m3u8
@@ -5103,7 +5043,7 @@ https://panel2.videocontentstreaming.com/live/4fd37e086394ac7e11a87acbc55e8f91.m
 https://live-evg7.tv360.bitel.com.pe/bitel/radiounotv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RaiNews24.it" tvg-name="Rai News 24" group-title="News" tvg-language="ita" tvg-quality="1080p",Rai News 24
-http://edge01.cdn.omxx.net/live/it/it/unit/rai-news-24/index.m3u8
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-news-24/index.m3u8
 
 #EXTINF:-1 tvg-id="RaiNews24.it" tvg-name="Rai News 24" group-title="News" tvg-language="ita" tvg-quality="1080p",Rai News 24
 https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8
@@ -5173,12 +5113,6 @@ http://45.177.114.115/RECORD_NEWS/index.m3u8
 
 #EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News" group-title="News" tvg-language="por" tvg-quality="720p",Record News
 https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8
-
-#EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News" group-title="News" tvg-language="por" tvg-quality="480i",Record News
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=2116
-
-#EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News" group-title="News" tvg-language="por" tvg-quality="720p",Record News
-https://streaming.sattvgo.com.br/RECORD_NEWS_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RedTVLebanon.lb" tvg-name="Red TV Lebanon" group-title="News" tvg-language="ara" tvg-quality="1080p",Red TV Lebanon
 https://live.kwikmotion.com/redtvlive/redtv.smil/playlist.m3u8
@@ -5887,10 +5821,13 @@ https://live-stream.skynewsarabia.com/c-vertical-channel/vertical-stream/index.m
 #EXTINF:-1 tvg-id="SkyNewsArabiaVertical.ae" tvg-name="Sky News Arabia Vertical" group-title="News" tvg-language="ara" tvg-quality="1280p",Sky News Arabia Vertical
 https://stream.skynewsarabia.com/vertical/vertical.m3u8
 
+#EXTINF:-1 tvg-id="SkyNewsExtra1.au" tvg-name="Sky News Extra 1" group-title="News" tvg-language="eng" tvg-quality="540p",Sky News Extra 1
+https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3u8
+
 #EXTINF:-1 tvg-id="SkyNewsExtra2.au" tvg-name="Sky News Extra 2" group-title="News" tvg-language="eng" tvg-quality="540p",Sky News Extra 2
 https://skynewsau-live.akamaized.net/hls/live/2002690/skynewsau-extra2/master.m3u8
 
-#EXTINF:-1 tvg-id="SkyNewsExtra3.au" tvg-name="Sky News Extra 3" group-title="News" tvg-language="eng" tvg-quality="1080p",Sky News Extra 3
+#EXTINF:-1 tvg-id="SkyNewsExtra3.au" tvg-name="Sky News Extra 3" group-title="News" tvg-language="eng" tvg-quality="540p",Sky News Extra 3
 https://skynewsau-live.akamaized.net/hls/live/2002691/skynewsau-extra3/master.m3u8
 
 #EXTINF:-1 tvg-id="SkyNewsUrdu.pk" tvg-name="Sky News Urdu" group-title="News" tvg-language="urd" tvg-quality="720p",Sky News Urdu
@@ -5999,7 +5936,7 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=6017
 https://svs.itworkscdn.net/syriatvlive/syriatv.smil/playlist_dvr.m3u8
 
 #EXTINF:-1 tvg-id="SyrianNewsChannel.sy" tvg-name="Syrian News Channel" group-title="News" tvg-language="ara" tvg-quality="1080p",Syrian News Channel
-http://edge01.cdn.omxx.net/live/ar/sy/xx/syria_news/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/sy/xx/syria_news/index.m3u8
 
 #EXTINF:-1 tvg-id="TNews.in" tvg-name="T News" group-title="News" tvg-language="tel" tvg-quality="720p",T News
 https://cdn.pishow.tv/ott/live/385/master.m3u8
@@ -6034,9 +5971,6 @@ https://stream.ottlive.co.in/taratv/index.m3u8
 
 #EXTINF:-1 tvg-id="TCM10HD.br" tvg-name="TCM 10 HD" group-title="News" tvg-language="por" tvg-quality="1080p",TCM 10 HD
 https://live.tcm10.com.br/tcm10hd/stream.m3u8
-
-#EXTINF:-1 tvg-id="TDMInformation.mo" tvg-name="TDM Information" group-title="News" tvg-language="zho" tvg-quality="720p",TDM Information
-https://live3.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TeleMaroc.ma" tvg-name="Tele Maroc" group-title="Culture;Entertainment;News" tvg-language="ara;fra" tvg-quality="1080p",Tele Maroc
 http://edge02.cdn.omxx.net/live/ar/ma/xx/tele_maroc/index.m3u8
@@ -6082,9 +6016,6 @@ https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TelevisiondelEste.do" tvg-name="Television del Este" group-title="News" tvg-language="spa" tvg-quality="1080p",Television del Este
 https://edge.essastream.com/televisiondeleste/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-id="Ternopil1.ua" tvg-name="Ternopil 1" group-title="News" tvg-language="ukr" tvg-quality="720p",Ternopil 1
-https://ott.columbus.te.ua/ternopil1/index.m3u8
 
 #EXTINF:-1 tvg-id="TGCom24.it" tvg-name="TGCom24" group-title="News" tvg-language="ita" tvg-quality="720p",TGCom24
 https://d3k8wzt41aflvx.cloudfront.net/TGCOM24/Live.m3u8
@@ -6217,9 +6148,6 @@ https://content.uplynk.com/channel/33c48f602cfd4474b957eb4ad999caf8.m3u8
 
 #EXTINF:-1 tvg-id="Trailers.es" tvg-name="Trailers" group-title="News" tvg-language="eng" tvg-quality="1080p",Trailers
 https://amg01821-lovetvchannels-lovemagazineuk-samsungse-p1sf1.amagi.tv/playlist/amg01821-lovetvchannels-lovemagazineuk-samsungse/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TribunaTV.sv" tvg-name="Tribuna TV" group-title="News" tvg-language="spa" tvg-quality="720p",Tribuna TV
-https://cloudflare.streamgato.us:3300/live/tribunatvlive.m3u8
 
 #EXTINF:-1 tvg-id="TRT.gr" tvg-name="TRT" group-title="News" tvg-language="ell" tvg-quality="720p",TRT
 https://av.hellasnet.tv/rst/trt/main_stream.m3u8
@@ -6706,9 +6634,6 @@ https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 
 #EXTINF:-1 tvg-id="WION.in" tvg-name="WION" group-title="News" tvg-language="eng" tvg-quality="1080p",WION
 https://raw.githubusercontent.com/Alstruit/adaptive-streams/alstruit-10_23_in/streams/in/WION.in.m3u8
-
-#EXTINF:-1 tvg-id="WION.in" tvg-name="WION" group-title="News" tvg-language="eng" tvg-quality="720p",WION
-https://wion-klowdtv.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="WorldPunjabiTV.in" tvg-name="World Punjabi TV" group-title="News" tvg-language="pan" tvg-quality="1080p",World Punjabi TV
 https://live1.ottlive.co.in/worldpunjabitv/worldpunjabitv/index.m3u8

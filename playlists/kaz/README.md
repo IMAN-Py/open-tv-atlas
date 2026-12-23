@@ -4,7 +4,7 @@
 
 Find free Kazakh live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**31 channels · 50 stream entries**
+**18 channels · 31 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/kaz/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 50 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/all.m3u` |
-| HD | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/hd.m3u` |
-| SD / unknown | 34 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/sd.m3u` |
+| All channels | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/all.m3u` |
+| HD | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/hd.m3u` |
+| SD / unknown | 18 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,14 +25,13 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/sports.m3u` |
-| Movies | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/movies.m3u` |
-| News | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/news.m3u` |
+| Sports | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/sports.m3u` |
+| Movies | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/movies.m3u` |
 | Music | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/music.m3u` |
-| Kids | 3 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/kids.m3u` |
-| Entertainment | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/entertainment.m3u` |
-| Culture | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/culture.m3u` |
-| General | 14 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/general.m3u` |
+| Kids | 3 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/kids.m3u` |
+| Entertainment | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/entertainment.m3u` |
+| Culture | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/culture.m3u` |
+| General | 8 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/kaz/general.m3u` |
 
 ## Included channels
 
@@ -40,34 +39,21 @@ Availability is not verified. Use your browser’s Find command to search this t
 
 | Channel | Channel ID | Reported quality | Streams |
 | --- | --- | --- | ---: |
-| 24KZ | 24KZ.kz | 576p | 1 |
-| 31 Kanal | 31Kanal.kz | 576i, 576p | 2 |
-| Abai TV | AbaiTV.kz | 576p, 720p | 2 |
-| Alau TV | AlauTV.kz | 576p | 1 |
-| Almaty TV | AlmatyTV.kz | 576p | 1 |
-| Astana TV | AstanaTV.kz | 576p | 1 |
-| Balapan | Balapan.kz | 1080p, 576p | 2 |
+| 31 Kanal | 31Kanal.kz | 576i | 1 |
+| Abai TV | AbaiTV.kz | 720p | 1 |
+| Balapan | Balapan.kz | 1080p | 1 |
 | Balapan International | BalapanInternational.kz | 1080p | 1 |
-| Channel 7 | Channel7.kz | 576p | 1 |
-| Channel One Eurasia | ChannelOneEurasia.kz | 576p | 1 |
-| Friday! International | FridayInternational.ru | 576p | 1 |
-| Jibek Joly | JibekJoly.kz | 1080p, 576p | 2 |
-| Khabar | Khabar.kz | 576p | 1 |
-| KinoBoevik | KinoBoevik.kz | 1080p | 1 |
-| KTK | KTK.kz | 576p, 720p | 3 |
-| Mirovoe kino | Mirovoekino.kz | 1080p | 1 |
+| Jibek Joly | JibekJoly.kz | 1080p | 1 |
+| KTK | KTK.kz | 720p | 2 |
 | Mult | Mult.ru | 1080p, 576p | 3 |
 | MuzzOne | MuzzOne.kz | 576i | 1 |
-| Novoe televidenie | Novoetelevidenie.kz | 576i, 576p, 720p | 4 |
-| NTK | NTK.kz | 576p | 1 |
+| Novoe televidenie | Novoetelevidenie.kz | 576i, 576p, 720p | 3 |
 | Qazaqstan | Qazaqstan.kz | 1080p, 576i, 576p | 4 |
 | QazSport | QazSport.kz | 480p | 1 |
 | Qonaev Media | QonaevMedia.kz | 576i | 1 |
 | Rika TV | RikaTV.kz | 480p | 1 |
 | Silk Way | SilkWay.kz | 1080p, 576i | 2 |
 | Silk Way Cinema | SilkWayCinema.kz | 1080p | 1 |
-| Sport+ Qazaqstan | SportPlusQazaqstan.kz | 1080p | 1 |
-| Turan TV | TuranTV.kz | 576p | 1 |
 | Ulytau | Ulytau.kz | 720p | 1 |
 | Xinjiang TV 3 | XinjiangTV3.cn | 576i | 5 |
 | Xinjiang TV 8 | XinjiangTV8.cn | 576i | 1 |

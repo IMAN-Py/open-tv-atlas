@@ -36,7 +36,7 @@ https://fuse-backstage-xumo.amagi.tv/playlist.m3u8
 https://fusexl-vizio.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="BBCEarth.uk" tvg-name="BBC Earth" group-title="Documentary" tvg-language="eng" tvg-quality="720p",BBC Earth
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="BBCEarth.uk" tvg-name="BBC Earth" group-title="Documentary" tvg-language="eng" tvg-quality="1080p",BBC Earth
 https://amg00793-amg00793c6-firetv-us-4067.playouts.now.amagi.tv/playlist.m3u8
@@ -193,12 +193,6 @@ https://d1kx9y4yhe8h6h.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="DocumentaryPlus.us" tvg-name="Documentary+" group-title="Documentary" tvg-language="eng" tvg-quality="1080p",Documentary+
 https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Docurama.us" tvg-name="Docurama" group-title="Documentary" tvg-language="eng" tvg-quality="1080p",Docurama
-https://docurama-plex-ingest.cinedigm.com/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Docurama.us" tvg-name="Docurama" group-title="Documentary" tvg-language="eng" tvg-quality="1080p",Docurama
-https://docurama-tcl.amagi.tv/playlist.m3u8
-
 #EXTINF:-1 tvg-id="Getfactual.us" tvg-name="Get.factual" group-title="Documentary" tvg-language="eng" tvg-quality="720p",Get.factual
 https://d1nhni5l2n8hjt.cloudfront.net/gf.m3u8
 
@@ -328,7 +322,7 @@ http://212.5.144.156:8080/natgeo/index.m3u8
 http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8
 
 #EXTINF:-1 tvg-id="NationalGeographicWildMiddleEast.uk" tvg-name="National Geographic Wild Middle East" group-title="Documentary" tvg-language="eng" tvg-quality="720p",National Geographic Wild Middle East
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="NatureTime.ca" tvg-name="NatureTime" group-title="Documentary" tvg-language="eng" tvg-quality="1080p",NatureTime
 https://amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv/playlist/amg00090-blueantllc-lovenature-au-samsungau/playlist.m3u8
@@ -340,7 +334,7 @@ https://amg00090-blueantllc-lovenatureau-samsungnz-r3iaz.amagi.tv/playlist/amg00
 https://amg01515-amg01515c43-samsung-gb-9038.playouts.now.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="OSNMezze.ae" tvg-name="OSN Mezze" group-title="Documentary" tvg-language="eng" tvg-quality="1080p",OSN Mezze
-http://edge01.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8
 
 #EXTINF:-1 tvg-id="OxygenTrueCrime.us" tvg-name="Oxygen True Crime" group-title="Documentary" tvg-language="eng" tvg-quality="720p",Oxygen True Crime
 http://edge02.cdn.omxx.net/live/en/us/unit/oxygen/index.m3u8

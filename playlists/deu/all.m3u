@@ -360,9 +360,6 @@ https://dash4.antik.sk/live/test_kabel_eins_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="kabeleinsDoku.de" tvg-name="kabel eins Doku" group-title="Documentary" tvg-language="deu" tvg-quality="720p",kabel eins Doku
 https://wer.hopslan.com/dokuX/index.m3u8
 
-#EXTINF:-1 tvg-id="Kanal12SprembergTV.de" tvg-name="Kanal12 Spremberg TV" group-title="General" tvg-language="deu" tvg-quality="404p",Kanal12 Spremberg TV
-https://58de7a369a9c4.streamlock.net/sprembergtv/live/playlist.m3u8
-
 #EXTINF:-1 tvg-id="KaufBeiTV.de" tvg-name="KaufBei TV" group-title="Shop" tvg-language="deu" tvg-quality="576p",KaufBei TV
 https://api.alpaca.t62a.com/hls/9103/index.m3u8
 
@@ -649,9 +646,6 @@ https://bttv-live-z.r53.cdn.tv1.eu/13014bundestag-hk2/_definst_/live/video/hk2_d
 #EXTINF:-1 tvg-id="Parlamentsfernsehen3.de" tvg-name="Parlamentsfernsehen 3" group-title="Legislative" tvg-language="deu" tvg-quality="1080p",Parlamentsfernsehen 3
 https://bttv-live-z.r53.cdn.tv1.eu/13014bundestag-hk3/_definst_/live/video/hk3_de.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Parlamentsfernsehen4.de" tvg-name="Parlamentsfernsehen 4" group-title="Legislative" tvg-language="deu" tvg-quality="1080p",Parlamentsfernsehen 4
-https://bttv-live-z.r53.cdn.tv1.eu/13014bundestag-hk4/_definst_/live/video/hk4_de.smil/playlist.m3u8
-
 #EXTINF:-1 tvg-id="PeerTVSudtirol.it" tvg-name="Peer TV Sudtirol" group-title="Outdoor;Travel" tvg-language="deu" tvg-quality="1080p",Peer TV Sudtirol
 https://iptv.peer.biz/live/peertv.m3u8
 
@@ -766,21 +760,6 @@ https://5857499ee635b.streamlock.net/radiowesertv-live/mp4:livestreamTV/playlist
 #EXTINF:-1 tvg-id="RaiSudtirol.it" tvg-name="Rai Sudtirol" group-title="Uncategorized" tvg-language="deu" tvg-quality="1080p",Rai Sudtirol
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://wzstreaming.rai.it/TVlive/smil:liveStream.smil/index.m3u8
-
-#EXTINF:-1 tvg-id="RakutenTVActionMovies.es" tvg-name="Rakuten TV Action Movies" group-title="Movies" tvg-language="deu" tvg-quality="720p",Rakuten TV Action Movies
-https://0f846627524f4dd2995e93581379db82.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung-at_RakutenActionMovies-1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="RakutenTVComedyMovies.es" tvg-name="Rakuten TV Comedy Movies" group-title="Movies" tvg-language="deu" tvg-quality="720p",Rakuten TV Comedy Movies
-https://7ed752b220a441b7b22bdf697c6c4df8.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung-at_RakutenComedyMovies-1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="RakutenTVDramaMovies.es" tvg-name="Rakuten TV Drama Movies" group-title="Movies" tvg-language="deu" tvg-quality="720p",Rakuten TV Drama Movies
-https://df1aa472ff5b4780a8d91fe319778b4d.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung-at_RakutenTVShows-1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="RakutenTVFamilyMovies.es" tvg-name="Rakuten TV Family Movies" group-title="Family;Movies" tvg-language="deu" tvg-quality="720p",Rakuten TV Family Movies
-https://9fa8baba055e4a52b0a8d1ae7d78bed8.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung-at_RakutenFamily-1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="RakutenTVFamilyMovies.es" tvg-name="Rakuten TV Family Movies" group-title="Family;Movies" tvg-language="deu" tvg-quality="720p",Rakuten TV Family Movies
-https://a24daf1125344b9cab66eed2fcff8821.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung-ch_RakutenFamily-1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RAN1.de" tvg-name="RAN1" group-title="Uncategorized" tvg-language="deu" tvg-quality="1080p",RAN1
 http://58bd5b7a98e04.streamlock.net/medienasa-live/ran1_high/playlist.m3u8
@@ -959,9 +938,6 @@ http://euvia.cdn.ses-ps.com/HLS-Live/index.m3u8
 #EXTINF:-1 tvg-id="SonusFM.de" tvg-name="Sonus FM" group-title="Uncategorized" tvg-language="deu" tvg-quality="1080p",Sonus FM
 http://www.sonus.fm:1935/public/stream_source/playlist.m3u8
 
-#EXTINF:-1 tvg-id="SonusFM.de" tvg-name="Sonus FM" group-title="Uncategorized" tvg-language="deu" tvg-quality="1080p",Sonus FM
-https://60015180a7f57.streamlock.net:444/public/stream_source/playlist.m3u8
-
 #EXTINF:-1 tvg-id="SophiaTV.de" tvg-name="Sophia TV" group-title="Religious" tvg-language="deu" tvg-quality="720p",Sophia TV
 https://bild-und-ton.stream/sophiatv-en/smil:sophia-tv-en.smil/playlist.m3u8
 
@@ -1038,9 +1014,6 @@ https://53ff3982.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheH
 
 #EXTINF:-1 tvg-id="TerraMaterWILD.de" tvg-name="Terra Mater WILD" group-title="Documentary" tvg-language="deu" tvg-quality="720p",Terra Mater WILD
 https://jmp2.uk/plu-65b923f90cb1a100088a03ab.m3u8
-
-#EXTINF:-1 tvg-id="TheCyclingChannel.at" tvg-name="The Cycling Channel" group-title="Sports" tvg-language="deu;eng" tvg-quality="576i",The Cycling Channel
-https://cyclingtv.playout.vju.tv/cyclingtv/main.m3u8
 
 #EXTINF:-1 tvg-id="TheLWordWennFrauenlieben.de" tvg-name="The L Word – Wenn Frauen lieben" group-title="Series" tvg-language="deu" tvg-quality="720p",The L Word – Wenn Frauen lieben
 https://jmp2.uk/plu-68d2759a59fd82da3226492d.m3u8

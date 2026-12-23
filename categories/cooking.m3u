@@ -18,7 +18,7 @@ https://freem3u.xyz/api/live/play.m3u8?vid=215
 https://d1e9r0b71zfwk7.cloudfront.net/playlist.m3u8
 
 #EXTINF:-1 tvg-id="beINGourmet.qa" tvg-name="beIN Gourmet" group-title="Cooking" tvg-language="ara" tvg-quality="720p",beIN Gourmet
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_gourmet_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_gourmet_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="Boligkjopiblinde.se" tvg-name="Boligkjop i blinde" group-title="Cooking;Lifestyle" tvg-language="eng;nor" tvg-quality="720p",Boligkjop i blinde
 https://jmp2.uk/plu-63c6a1c46d126a000760b91c.m3u8
@@ -77,13 +77,10 @@ http://190.61.101.11:7050/play/a09s/index.m3u8?hls
 http://38.250.174.39:8199/play/a01e/index.m3u8
 
 #EXTINF:-1 tvg-id="ElGourmet.ar" tvg-name="El Gourmet" group-title="Cooking" tvg-language="spa" tvg-quality="1080p",El Gourmet
-https://cdnbarinas.tvzamora.com/elgourmet/index.m3u8
-
-#EXTINF:-1 tvg-id="ElGourmet.ar" tvg-name="El Gourmet" group-title="Cooking" tvg-language="spa" tvg-quality="1080p",El Gourmet
 https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="Fatafeat.ae" tvg-name="Fatafeat" group-title="Cooking" tvg-language="ara" tvg-quality="720p",Fatafeat
-http://edge01.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8
 
 #EXTINF:-1 tvg-id="FoodFood.in" tvg-name="Food Food" group-title="Cooking;Lifestyle" tvg-language="hin" tvg-quality="576p",Food Food
 https://cdn.pishow.tv/ott/live/267/master.m3u8
@@ -122,6 +119,9 @@ http://212.5.144.156:8080/foodnetwork/index.m3u8
 #EXTINF:-1 tvg-id="FoodNetwork.us" tvg-name="Food Network" group-title="Cooking" tvg-language="eng" tvg-quality="720p",Food Network
 http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
 
+#EXTINF:-1 tvg-id="FoodNetwork.us" tvg-name="Food Network" group-title="Cooking" tvg-language="eng" tvg-quality="480p",Food Network
+http://edge02.cdn.omxx.net/live/en/us/unit/food_network/index.m3u8
+
 #EXTINF:-1 tvg-id="FoodNetworkEMEA.us" tvg-name="Food Network EMEA" group-title="Cooking" tvg-language="bul;ces;eng;hun;por;rus" tvg-quality="1080p",Food Network EMEA
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_food_network_hd/index.m3u8
 
@@ -130,9 +130,6 @@ http://168.196.127.137:6001/play/a09v/index.m3u8
 
 #EXTINF:-1 tvg-id="FoodNetworkLatinAmerica.us" tvg-name="Food Network Latin America" group-title="Cooking" tvg-language="por" tvg-quality="720p",Food Network Latin America
 https://cdn-6.nxplay.com.br/FOOD_NETWORK/index.m3u8
-
-#EXTINF:-1 tvg-id="FoodNetworkLatinAmerica.us" tvg-name="Food Network Latin America" group-title="Cooking" tvg-language="spa" tvg-quality="1080p",Food Network Latin America
-https://cdnbarinas.tvzamora.com/food_network/index.m3u8
 
 #EXTINF:-1 tvg-id="Foodxp.uk" tvg-name="Foodxp" group-title="Cooking" tvg-language="hin" tvg-quality="1080p",Foodxp
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/154.0.0.0 Safari/537.36
@@ -254,9 +251,6 @@ https://tastemade-tdint-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TastemadeBrasil.us" tvg-name="Tastemade Brasil" group-title="Cooking" tvg-language="por" tvg-quality="720p",Tastemade Brasil
 https://jmp2.uk/plu-5fd1419a3b4f4b000773ba85.m3u8
 
-#EXTINF:-1 tvg-id="TastemadeenEspanol.us" tvg-name="Tastemade en Espanol" group-title="Cooking" tvg-language="spa" tvg-quality="1080p",Tastemade en Espanol
-https://tastemadees16us-xumo.amagi.tv/playlist.m3u8
-
 #EXTINF:-1 tvg-id="TastemadeTravel.us" tvg-name="Tastemade Travel" group-title="Cooking" tvg-language="eng" tvg-quality="1080p",Tastemade Travel
 https://amg00047-tastemade-amg00047c3-cineverse-us-1360.playouts.now.amagi.tv/playlist/amg00047-tastemadefast-tastemadetravel-cineverseus/playlist.m3u8
 
@@ -275,9 +269,6 @@ http://88.212.15.50/live/test_telecafe_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Telecafe.ru" tvg-name="Telecafe" group-title="Cooking" tvg-language="rus" tvg-quality="720p",Telecafe
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/Telecafe/HLSv3-FTA/Telecafe.m3u8
-
-#EXTINF:-1 tvg-id="Telecafe.ru" tvg-name="Telecafe" group-title="Cooking" tvg-language="rus" tvg-quality="576p",Telecafe
-https://fs.uplink.kz/telecafe/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="TilMiddagHos.se" tvg-name="Til Middag Hos" group-title="Cooking;Lifestyle" tvg-language="dan;eng" tvg-quality="720p",Til Middag Hos
 https://jmp2.uk/plu-61c1a05ef30f5d0007e562f3.m3u8

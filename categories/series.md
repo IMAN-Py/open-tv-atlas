@@ -4,7 +4,7 @@
 
 Browse live series channels from the iptv-org collection. Use the worldwide M3U playlist or choose a language below. English appears first, followed by Farsi, then the other available languages.
 
-**387 channels · 722 stream entries**
+**385 channels · 712 stream entries**
 
 ## All languages
 
@@ -18,7 +18,7 @@ https://iman-py.github.io/open-tv-atlas/categories/series.m3u
 
 | Language | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| [English](../playlists/eng/README.md) | 193 | 442 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/series.m3u` |
+| [English](../playlists/eng/README.md) | 193 | 441 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/series.m3u` |
 | [فارسی · Farsi / Persian](../playlists/fas/README.md) | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/series.m3u` |
 | [Arabic](../playlists/ara/README.md) | 11 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/series.m3u` |
 | [Bulgarian](../playlists/bul/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/series.m3u` |
@@ -35,11 +35,11 @@ https://iman-py.github.io/open-tv-atlas/categories/series.m3u
 | [Mandarin Chinese](../playlists/cmn/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/cmn/series.m3u` |
 | [Norwegian](../playlists/nor/README.md) | 22 | 22 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/series.m3u` |
 | [Polish](../playlists/pol/README.md) | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/series.m3u` |
-| [Portuguese](../playlists/por/README.md) | 29 | 30 | `https://iman-py.github.io/open-tv-atlas/playlists/por/series.m3u` |
+| [Portuguese](../playlists/por/README.md) | 25 | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/por/series.m3u` |
 | [Romanian](../playlists/ron/README.md) | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/series.m3u` |
 | [Russian](../playlists/rus/README.md) | 26 | 37 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/series.m3u` |
 | [Serbian](../playlists/srp/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/srp/series.m3u` |
-| [Spanish](../playlists/spa/README.md) | 70 | 104 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/series.m3u` |
+| [Spanish](../playlists/spa/README.md) | 70 | 99 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/series.m3u` |
 | [Swedish](../playlists/swe/README.md) | 20 | 20 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/series.m3u` |
 | [Thai](../playlists/tha/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tha/series.m3u` |
 | [Turkish](../playlists/tur/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/series.m3u` |

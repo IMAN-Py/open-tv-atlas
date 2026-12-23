@@ -4,7 +4,7 @@
 
 Find free Arabic live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**467 channels · 617 stream entries**
+**468 channels · 618 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 617 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u` |
-| HD | 506 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/hd.m3u` |
+| All channels | 618 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u` |
+| HD | 507 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/hd.m3u` |
 | SD / unknown | 111 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/sd.m3u` |
 
 <a id="categories"></a>
@@ -41,7 +41,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 10 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/culture.m3u` |
 | Education | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/education.m3u` |
 | Family | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/family.m3u` |
-| General | 102 | 152 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/general.m3u` |
+| General | 103 | 153 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/general.m3u` |
 | Lifestyle | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/lifestyle.m3u` |
 | Religious | 78 | 93 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/religious.m3u` |
 
@@ -372,6 +372,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | MBC Max | MBCMax.sa | 1080p | 1 |
 | MBC Mood | MBCMood.sa | 1080p | 1 |
 | MBC+ Drama | MBCPlusDrama.sa | 1080p | 2 |
+| MBC+ Etisalat | MBCPlusEtisalat.ae | 720p | 1 |
 | MBC+ Variety | MBCPlusVariety.ae | 1080p | 1 |
 | Medi1TV Arabic | Medi1TVArabic.ma | 1080p | 2 |
 | Medi1TV Maghreb | Medi1TVMaghreb.ma | 1080p | 2 |
@@ -499,7 +500,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TRT Arabi | TRTArabi.tr | 1080p | 1 |
 | Tunisna TV | TunisnaTV.tn | 576p | 1 |
 | Turkmenistan | Turkmenistan.tm | 406p | 2 |
-| TV1 | TV1.dz | 1080p | 1 |
+| TV1 | TV1.dz | 720p | 1 |
 | TV2 | TV2.dz | 1080p, 576i | 3 |
 | TV3 | TV3.dz | 1080p | 1 |
 | UNews | UNews.lb | 1080p | 1 |

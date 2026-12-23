@@ -8,9 +8,6 @@ https://castus-vod-dev.s3.amazonaws.com/vod_clients/athens/live/ch2/video.m3u8
 #EXTINF:-1 tvg-id="ANTV.ve" tvg-name="ANTV" group-title="Legislative" tvg-language="spa" tvg-quality="720p",ANTV
 http://181.78.8.199:8000/play/a0fo/index.m3u8
 
-#EXTINF:-1 tvg-id="ANTV.ve" tvg-name="ANTV" group-title="Legislative" tvg-language="spa" tvg-quality="480p",ANTV
-https://cdnbarinas.tvzamora.com/antv/index.m3u8
-
 #EXTINF:-1 tvg-id="ARTV.pt" tvg-name="ARTV" group-title="Legislative" tvg-language="por" tvg-quality="720p",ARTV
 https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/playlist.m3u8
 
@@ -133,9 +130,6 @@ https://congresodirecto.akamaized.net/hls/live/2038278/canal5/master.m3u8
 
 #EXTINF:-1 tvg-id="ContraCostaTV.us" tvg-name="Contra Costa TV" group-title="Legislative" tvg-language="eng" tvg-quality="480i",Contra Costa TV
 https://reflect-contra-costa.cablecast.tv/live-7/live/live.m3u8
-
-#EXTINF:-1 tvg-id="CortsValencianes.es" tvg-name="Corts Valencianes" group-title="Legislative" tvg-language="cat;spa" tvg-quality="480p",Corts Valencianes
-https://streamserver3.seneca.tv/cval_live/cdn_enc_3/master.m3u8
 
 #EXTINF:-1 tvg-id="COStv.us" tvg-name="COStv" group-title="Legislative" tvg-language="eng" tvg-quality="1080p",COStv
 https://irctv.cablecast.tv/live/stream-1/live.m3u8
@@ -412,9 +406,6 @@ https://bttv-live-z.r53.cdn.tv1.eu/13014bundestag-hk2/_definst_/live/video/hk2_d
 #EXTINF:-1 tvg-id="Parlamentsfernsehen3.de" tvg-name="Parlamentsfernsehen 3" group-title="Legislative" tvg-language="deu" tvg-quality="1080p",Parlamentsfernsehen 3
 https://bttv-live-z.r53.cdn.tv1.eu/13014bundestag-hk3/_definst_/live/video/hk3_de.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Parlamentsfernsehen4.de" tvg-name="Parlamentsfernsehen 4" group-title="Legislative" tvg-language="deu" tvg-quality="1080p",Parlamentsfernsehen 4
-https://bttv-live-z.r53.cdn.tv1.eu/13014bundestag-hk4/_definst_/live/video/hk4_de.smil/playlist.m3u8
-
 #EXTINF:-1 tvg-id="ParliamentofMalta.mt" tvg-name="Parliament of Malta" group-title="Legislative" tvg-language="mlt" tvg-quality="576i",Parliament of Malta
 http://80.79.6.221:25461/smash/public/23
 
@@ -497,9 +488,6 @@ https://livestream.telvue.com/santamariactv1/f7b44cfafd5c52223d5498196c8a2e7b.sd
 
 #EXTINF:-1 tvg-id="SPTV.us" tvg-name="SPTV" group-title="Legislative" tvg-language="eng" tvg-quality="360p",SPTV
 https://cdn3.wowza.com/5/RXJNMFI3VlVkOEFP/stpete/G0187_003/playlist.m3u8
-
-#EXTINF:-1 tvg-id="StocktonGovTV.us" tvg-name="Stockton Gov TV" group-title="Legislative" tvg-language="eng" tvg-quality="720p",Stockton Gov TV
-https://cdn3.wowza.com/5/dk84U1p2UUdoMGxT/stockton/G0044_008/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ThaiParliamentTelevision.th" tvg-name="Thai Parliament Television" group-title="Legislative" tvg-language="tha" tvg-quality="1080p",Thai Parliament Television
 https://tv-live.tpchannel.org/live/tv.m3u8

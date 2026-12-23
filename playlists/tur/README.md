@@ -4,7 +4,7 @@
 
 Find free Turkish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**178 channels · 203 stream entries**
+**178 channels · 202 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 203 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u` |
-| HD | 181 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/hd.m3u` |
+| All channels | 202 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u` |
+| HD | 180 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/hd.m3u` |
 | SD / unknown | 22 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/sd.m3u` |
 
 <a id="categories"></a>
@@ -41,7 +41,7 @@ Each list combines this language with a source category. Counts are stream entri
 | General | 47 | 49 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/general.m3u` |
 | Lifestyle | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/lifestyle.m3u` |
 | Outdoor | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/outdoor.m3u` |
-| Relax | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/relax.m3u` |
+| Relax | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/relax.m3u` |
 | Religious | 7 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/religious.m3u` |
 | Science | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/science.m3u` |
 | Travel | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/travel.m3u` |
@@ -158,7 +158,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Minika Cocuk | MinikaCocuk.tr | 576p, 720p | 2 |
 | Minika Go | MinikaGo.tr | 576p, 720p | 2 |
 | MTurk TV | MTurkTV.tr | 720p | 1 |
-| MyZen TV | MyZenTV.fr | 1080p, 720p | 2 |
+| MyZen TV | MyZenTV.fr | 720p | 1 |
 | NOW | NOW.tr | 720p | 3 |
 | NTV | NTV.tr | 1080p | 1 |
 | Number 1 Ask | Number1Ask.tr | 720p | 1 |

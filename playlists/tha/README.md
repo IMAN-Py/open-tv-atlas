@@ -4,7 +4,7 @@
 
 Find free Thai live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**74 channels · 98 stream entries**
+**73 channels · 97 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/tha/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 98 | `https://iman-py.github.io/open-tv-atlas/playlists/tha/all.m3u` |
-| HD | 55 | `https://iman-py.github.io/open-tv-atlas/playlists/tha/hd.m3u` |
+| All channels | 97 | `https://iman-py.github.io/open-tv-atlas/playlists/tha/all.m3u` |
+| HD | 54 | `https://iman-py.github.io/open-tv-atlas/playlists/tha/hd.m3u` |
 | SD / unknown | 43 | `https://iman-py.github.io/open-tv-atlas/playlists/tha/sd.m3u` |
 
 <a id="categories"></a>
@@ -116,4 +116,3 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Workpoint TV | WorkpointTV.th | 1080p, 576i, 576p | 3 |
 | World Entertainment TV 42 | WorldEntertainmentTV42.th | 576i | 1 |
 | Zabb Channel | ZabbChannel.th | 720p | 1 |
-| Zee Nung | ZeeNung.th | 1080p | 1 |

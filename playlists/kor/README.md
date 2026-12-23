@@ -4,7 +4,7 @@
 
 Find free Korean live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**80 channels · 94 stream entries**
+**79 channels · 93 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/kor/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 94 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/all.m3u` |
-| HD | 61 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/hd.m3u` |
+| All channels | 93 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/all.m3u` |
+| HD | 60 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/hd.m3u` |
 | SD / unknown | 33 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/sd.m3u` |
 
 <a id="categories"></a>
@@ -36,7 +36,7 @@ Each list combines this language with a source category. Counts are stream entri
 | General | 30 | 42 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/general.m3u` |
 | Legislative | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/legislative.m3u` |
 | Religious | 7 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/religious.m3u` |
-| Shop | 15 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/shop.m3u` |
+| Shop | 14 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/shop.m3u` |
 
 ## Included channels
 
@@ -109,7 +109,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | NBS | NBS.kr | 720p | 1 |
 | NHTV | NHTV.kr | 720p | 1 |
 | NS Home Shopping | NSHomeShopping.kr | 720p | 1 |
-| NS Shop+ | NSShopPlus.kr | 720p | 1 |
 | OUN | OUN.kr | 1080p | 1 |
 | Persiana Korea | PersianaKorea.fr | 576i | 1 |
 | RTV | RTV.kr | 720p | 1 |

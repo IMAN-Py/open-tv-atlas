@@ -4,7 +4,7 @@
 
 Find free Indonesian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**131 channels · 202 stream entries**
+**131 channels · 201 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/ind/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 202 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/all.m3u` |
+| All channels | 201 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/all.m3u` |
 | HD | 132 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/hd.m3u` |
-| SD / unknown | 70 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/sd.m3u` |
+| SD / unknown | 69 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -163,7 +163,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Sultra TV | SultraTV.id | 720p | 1 |
 | Surau TV | SurauTV.id | 576i, 720p | 2 |
 | TATV | TATV.id | 720p | 1 |
-| Tegar TV Lampung | TegarTVLampung.id | 480p | 2 |
+| Tegar TV Lampung | TegarTVLampung.id | 480p | 1 |
 | Trans TV | TransTV.id | 720p | 1 |
 | Trans7 | Trans7.id | 720p | 1 |
 | TV 9 Nusantara | TV9Nusantara.id | 720p | 1 |

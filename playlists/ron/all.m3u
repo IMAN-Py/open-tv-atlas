@@ -483,7 +483,7 @@ http://91.235.165.117:8001/play/a080/index.m3u8
 https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fpuk4%2Fusergendx3j2x4tqrnd-got.htm
 
 #EXTINF:-1 tvg-id="PrimaSport5.ro" tvg-name="Prima Sport 5" group-title="Sports" tvg-language="ron" tvg-quality="1080i",Prima Sport 5
-http://edge01.cdn.omxx.net/live/ro/ro/unit/prima_sport_5/index.m3u8
+http://edge02.cdn.omxx.net/live/ro/ro/unit/prima_sport_5/index.m3u8
 
 #EXTINF:-1 tvg-id="PrimaTV.ro" tvg-name="Prima TV" group-title="General" tvg-language="ron" tvg-quality="576i",Prima TV
 http://89.44.231.73:7000/primatv
@@ -495,7 +495,7 @@ https://cachestar.privesc.eu/liniar/moldova/playlist.m3u8
 http://91.235.165.117:8001/play/a082/index.m3u8
 
 #EXTINF:-1 tvg-id="ProCinema.ro" tvg-name="Pro Cinema" group-title="Movies" tvg-language="ron" tvg-quality="576i",Pro Cinema
-http://edge01.cdn.omxx.net/live/ro/ro/unit/pro_cinema/index.m3u8
+http://edge02.cdn.omxx.net/live/ro/ro/unit/pro_cinema/index.m3u8
 
 #EXTINF:-1 tvg-id="PROTV.ro" tvg-name="PRO TV" group-title="Uncategorized" tvg-language="eng;ron" tvg-quality="1080p",PRO TV
 http://91.235.165.117:8001/play/a08s/index.m3u8
@@ -550,9 +550,6 @@ https://stream3.srr.ro/live/radio-iasi/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RadioRomaniaOlteniaCraiova.ro" tvg-name="Radio Romania Oltenia-Craiova" group-title="General;Music" tvg-language="ron" tvg-quality="576p",Radio Romania Oltenia-Craiova
 https://stream3.srr.ro/live/Radio-Oltenia/playlist.m3u8
-
-#EXTINF:-1 tvg-id="RadioRomaniaResita.ro" tvg-name="Radio Romania Resita" group-title="General;Music" tvg-language="ron" tvg-quality="576p",Radio Romania Resita
-https://stream3.srr.ro/RadioResita/live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RadioRomaniaTarguMures.ro" tvg-name="Radio Romania Targu Mures" group-title="General;Music" tvg-language="ron" tvg-quality="576p",Radio Romania Targu Mures
 https://stream3.srr.ro/live/radio-muresr/playlist.m3u8

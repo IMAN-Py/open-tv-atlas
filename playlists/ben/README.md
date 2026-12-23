@@ -4,7 +4,7 @@
 
 Find free Bengali live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**90 channels · 156 stream entries**
+**91 channels · 158 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/ben/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 156 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/all.m3u` |
-| HD | 87 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/hd.m3u` |
-| SD / unknown | 69 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/sd.m3u` |
+| All channels | 158 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/all.m3u` |
+| HD | 88 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/hd.m3u` |
+| SD / unknown | 70 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -31,7 +31,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Music | 5 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/music.m3u` |
 | Kids | 2 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/kids.m3u` |
 | Documentary | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/documentary.m3u` |
-| Entertainment | 13 | 30 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/entertainment.m3u` |
+| Entertainment | 14 | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/entertainment.m3u` |
 | Business | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/business.m3u` |
 | Classic | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/classic.m3u` |
 | Culture | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/culture.m3u` |
@@ -73,6 +73,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | DesheBideshe TV | DesheBidesheTV.ca | 480i | 1 |
 | Deshi TV | DeshiTV.ca | 720p | 1 |
 | Dhoom Music | DhoomMusic.in | 576p, 720p | 4 |
+| Discovery Channel | DiscoveryChannel.in | 1080p, 576p | 2 |
 | Doyel TV | DoyelTV.ca | 1080p | 1 |
 | Duronto TV | DurontoTV.bd | 720p | 3 |
 | Ekhon TV | EkhonTV.bd | 1080p | 1 |

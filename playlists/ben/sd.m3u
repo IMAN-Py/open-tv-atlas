@@ -80,6 +80,9 @@ https://fta.ektv.in/live/378/master.m3u8
 #EXTINF:-1 tvg-id="DhoomMusic.in" tvg-name="Dhoom Music" group-title="Music" tvg-language="ben" tvg-quality="576p",Dhoom Music
 https://mumt06.tangotv.in/qYyB8fXVDHOOMMUSIC/index.m3u8
 
+#EXTINF:-1 tvg-id="DiscoveryChannel.in" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="ben;eng;hin;kan;mal;mar;tam;tel" tvg-quality="576p",Discovery Channel
+http://45.251.32.131:8096/DISCOVERY_CHANNEL/index.m3u8
+
 #EXTINF:-1 tvg-id="EkusheyTV.bd" tvg-name="Ekushey TV" group-title="News" tvg-language="ben" tvg-quality="480p",Ekushey TV
 https://ekusheyserver.com/etvlivesn.m3u8
 

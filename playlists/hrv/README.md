@@ -4,7 +4,7 @@
 
 Find free Croatian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**28 channels · 33 stream entries**
+**28 channels · 32 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/hrv/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 33 | `https://iman-py.github.io/open-tv-atlas/playlists/hrv/all.m3u` |
-| HD | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/hrv/hd.m3u` |
+| All channels | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/hrv/all.m3u` |
+| HD | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/hrv/hd.m3u` |
 | SD / unknown | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/hrv/sd.m3u` |
 
 <a id="categories"></a>
@@ -33,7 +33,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Entertainment | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/hrv/entertainment.m3u` |
 | Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/hrv/auto.m3u` |
 | Culture | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/hrv/culture.m3u` |
-| General | 10 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/hrv/general.m3u` |
+| General | 10 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/hrv/general.m3u` |
 | Legislative | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/hrv/legislative.m3u` |
 
 ## Included channels
@@ -48,7 +48,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Diadora TV | DiadoraTV.hr | 720p | 1 |
 | EbS | EbS.be | 1080p | 1 |
 | EbS+ | EbSPlus.be | 1080p | 1 |
-| HRT 1 | HRT1.hr | 1080p, 720p | 2 |
+| HRT 1 | HRT1.hr | 720p | 1 |
 | HRT 2 | HRT2.hr | 1080p, 720p | 2 |
 | HRT 3 | HRT3.hr | 720p | 2 |
 | HRT 4 | HRT4.hr | 720p | 1 |

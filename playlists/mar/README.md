@@ -4,7 +4,7 @@
 
 Find free Marathi live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**22 channels · 50 stream entries**
+**23 channels · 51 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/mar/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 50 | `https://iman-py.github.io/open-tv-atlas/playlists/mar/all.m3u` |
+| All channels | 51 | `https://iman-py.github.io/open-tv-atlas/playlists/mar/all.m3u` |
 | HD | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/mar/hd.m3u` |
-| SD / unknown | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/mar/sd.m3u` |
+| SD / unknown | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/mar/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -28,7 +28,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/mar/movies.m3u` |
 | News | 11 | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/mar/news.m3u` |
 | Music | 2 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/mar/music.m3u` |
-| Entertainment | 4 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/mar/entertainment.m3u` |
+| Entertainment | 5 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/mar/entertainment.m3u` |
 | General | 2 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/mar/general.m3u` |
 
 ## Included channels
@@ -42,6 +42,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Colors Marathi | ColorsMarathi.in | 720p | 1 |
 | DD Goa | DDGoa.in | 504p, 576p | 2 |
 | DD Sahyadri | DDSahyadri.in | 504p, 576p | 2 |
+| Discovery Channel | DiscoveryChannel.in | 576p | 1 |
 | Fakt Marathi | FaktMarathi.in | 576p, 720p | 3 |
 | Jai Maharashtra | JaiMaharashtra.in | 576p | 1 |
 | Lokshahi News | LokshahiNews.in | 576p | 1 |

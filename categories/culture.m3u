@@ -5,9 +5,6 @@ https://origin.dpsgo.com/ssai/event/GI-9cp_bT8KcerLpZwkuhw/master.m3u8
 #EXTINF:-1 tvg-id="AbaiTV.kz" tvg-name="Abai TV" group-title="Culture" tvg-language="kaz" tvg-quality="720p",Abai TV
 https://abaitv-stream.qazcdn.com/abaitv/abaitv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="AbaiTV.kz" tvg-name="Abai TV" group-title="Culture" tvg-language="kaz" tvg-quality="576p",Abai TV
-https://fs.uplink.kz/abai_tv/mono.m3u8?token=onlinetv
-
 #EXTINF:-1 tvg-id="AfroMagicChannel.ci" tvg-name="Afro Magic Channel" group-title="Culture" tvg-language="fra" tvg-quality="576i",Afro Magic Channel
 https://video1.getstreamhosting.com:1936/8306/8306/playlist.m3u8
 
@@ -18,7 +15,7 @@ https://video1.getstreamhosting.com:1936/8490/8490/playlist.m3u8
 https://streamtv.cmediahosthosting.net:3836/live/myafroculturelive.m3u8
 
 #EXTINF:-1 tvg-id="AlSafwa.ae" tvg-name="Al Safwa" group-title="Culture;News" tvg-language="ara" tvg-quality="540p",Al Safwa
-http://edge01.cdn.omxx.net/live/ar/ae/osn/safwah/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/ae/osn/safwah/index.m3u8
 
 #EXTINF:-1 tvg-id="AlternaTV.ar" tvg-name="AlternaTV" group-title="Culture;Documentary;Entertainment;General;Movies;Music" tvg-language="spa" tvg-quality="720p",AlternaTV
 https://tv.alterna.ar/web/live.m3u8
@@ -74,9 +71,6 @@ https://bamlive.tv/hls/bamtv.m3u8
 
 #EXTINF:-1 tvg-id="BAMTV.be" tvg-name="BAM-TV" group-title="Culture" tvg-language="fra" tvg-quality="576i",BAM-TV
 https://belafrikamediatv.vedge.infomaniak.com/livecast/ik:belafrikamediatv/manifest.m3u8
-
-#EXTINF:-1 tvg-id="BBCFour.uk" tvg-name="BBC Four" group-title="Culture;Documentary" tvg-language="eng" tvg-quality="576i",BBC Four
-https://cdn.stmify.com/bbc/stream/BBC_FOUR/hevc_iptv_mse_v0.mpd
 
 #EXTINF:-1 tvg-id="BBCFour.uk" tvg-name="BBC Four" group-title="Culture;Documentary" tvg-language="eng" tvg-quality="720p",BBC Four
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_four/live.livx/playlist.m3u8
@@ -310,7 +304,7 @@ https://jalworldiptv.vercel.app/iptv/imaitv/playlist.m3u8
 http://streamipcf.akamaized.net/live/_definst_/smil:liveabr.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="IRIB4.ir" tvg-name="IRIB 4" group-title="Culture" tvg-language="fas" tvg-quality="576p",IRIB 4
-http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_4/index.m3u8
+http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_4/index.m3u8
 
 #EXTINF:-1 tvg-id="IRIB4.ir" tvg-name="IRIB 4" group-title="Culture" tvg-language="fas" tvg-quality="576p",IRIB 4
 https://ncdn.telewebion.ir/tv4/live/playlist.m3u8
@@ -370,7 +364,7 @@ https://komhls.wns.live/hls/stream.m3u8
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8
 
 #EXTINF:-1 tvg-id="KTV2.kw" tvg-name="KTV 2" group-title="Culture;News" tvg-language="eng" tvg-quality="1080p",KTV 2
-http://edge01.cdn.omxx.net/live/ar/kw/xx/kuwait_2/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/kw/xx/kuwait_2/index.m3u8
 
 #EXTINF:-1 tvg-id="KTV2.kw" tvg-name="KTV 2" group-title="Culture;News" tvg-language="eng" tvg-quality="1080p",KTV 2
 https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist.m3u8
@@ -461,9 +455,6 @@ https://vipottbpkstream.vip.hr/Content/onevip-hls/Live/Channel(MRT_2)/index.m3u8
 #EXTINF:-1 tvg-id="MRTVNRC.mm" tvg-name="MRTV NRC" group-title="Culture" tvg-language="mya" tvg-quality="480i",MRTV NRC
 https://mrtvott.com/cache/MRTV-NRC-HD/master.m3u8
 
-#EXTINF:-1 tvg-id="MuseumTVFrench.fr" tvg-name="Museum TV French" group-title="Culture" tvg-language="fra" tvg-quality="576i",Museum TV French
-https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01492-secomsasmediart-museumtv-eng-samsungit/playlist.m3u8
-
 #EXTINF:-1 tvg-id="NeiMonggolTV2MongolianCultureChannel.cn" tvg-name="Nei Monggol TV 2 Mongolian Culture Channel" group-title="Culture" tvg-language="mon;zho" tvg-quality="576i",Nei Monggol TV 2 Mongolian Culture Channel
 http://1.24.190.98:10080/hls/40/index.m3u8
 
@@ -526,7 +517,7 @@ https://zuzenean.oizmendi.eus/hls/z.m3u8
 https://cdn3.wowza.com/5/V2Y2VmhqMEFDTUkx/olelo/G0125_011/playlist.m3u8
 
 #EXTINF:-1 tvg-id="OmanTVCultural.om" tvg-name="Oman TV Cultural" group-title="Culture" tvg-language="ara" tvg-quality="1080p",Oman TV Cultural
-http://edge01.cdn.omxx.net/live/ar/om/xx/oman_culture/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/om/xx/oman_culture/index.m3u8
 
 #EXTINF:-1 tvg-id="OmanTVCultural.om" tvg-name="Oman TV Cultural" group-title="Culture" tvg-language="ara" tvg-quality="1080p",Oman TV Cultural
 https://partwota.cdn.mgmlcdn.com/omcultural/smil:omcultural.stream.smil/chunklist.m3u8
@@ -662,9 +653,6 @@ https://canli.sercemtv.com.tr/hls/0/stream.m3u8
 #EXTINF:-1 tvg-id="ShowVenTV.ve" tvg-name="ShowVen TV" group-title="Culture;Music" tvg-language="spa" tvg-quality="480p",ShowVen TV
 http://200.59.191.177:8000/play/a0lf/index.m3u8
 
-#EXTINF:-1 tvg-id="ShowVenTV.ve" tvg-name="ShowVen TV" group-title="Culture;Music" tvg-language="spa" tvg-quality="720p",ShowVen TV
-https://cdnbarinas.tvzamora.com/showven/index.m3u8
-
 #EXTINF:-1 tvg-id="SomosEntreRios.ar" tvg-name="Somos Entre Rios" group-title="Culture;Family;General" tvg-language="spa" tvg-quality="360p",Somos Entre Rios
 https://live20.bozztv.com/akamaissh101/ssh101/somosentrerios/playlist.m3u8
 
@@ -793,7 +781,7 @@ https://freem3u.xyz/api/live/play.m3u8?vid=91
 https://stream.cp.ets-sistemi.it:1936/profservtv/profservtv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="YemenShababChannel.ye" tvg-name="Yemen Shabab Channel" group-title="Culture" tvg-language="ara" tvg-quality="576p",Yemen Shabab Channel
-http://edge01.cdn.omxx.net/live/ar/ye/xx/sheba/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/ye/xx/sheba/index.m3u8
 
 #EXTINF:-1 tvg-id="YES.mv" tvg-name="YES" group-title="Culture;Entertainment;Sports" tvg-language="div" tvg-quality="576i",YES
 https://customer-ujex1meek7koqd9x.cloudflarestream.com/4f0b316cdb0fbb7f8ca93860ed11d38b/manifest/video.m3u8

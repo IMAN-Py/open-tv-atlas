@@ -11,9 +11,6 @@ http://190.93.224.42/AYE/index.m3u8
 #EXTINF:-1 tvg-id="AELatinAmerica.us" tvg-name="A&E Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",A&E Latin America
 http://38.250.174.39:8199/play/a012/index.m3u8
 
-#EXTINF:-1 tvg-id="AELatinAmerica.us" tvg-name="A&E Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",A&E Latin America
-https://cdnbarinas.tvzamora.com/aye/index.m3u8
-
 #EXTINF:-1 tvg-id="AbejalesTV.ve" tvg-name="AbejalesTV" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",AbejalesTV
 https://183.giatvcdn.com/giatv/giatv-AbejalesTV/AbejalesTV/playlist.m3u8
 
@@ -58,9 +55,6 @@ https://pb-fmbyorn1d0n1n.akamaized.net/v1/amc_amcespanol_3/samsungheadend_us/lat
 
 #EXTINF:-1 tvg-id="ANCTelevision.co" tvg-name="ANC Television" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",ANC Television
 https://live.amelbatv.co:81/anctvlive/index.m3u8
-
-#EXTINF:-1 tvg-id="AntaresTelevision.pe" tvg-name="Antares Television" group-title="Entertainment" tvg-language="spa" tvg-quality="480i",Antares Television
-https://5949aa132c8fb.streamlock.net:1963/iptvantares/liveantarestv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AntaresTelevision.pe" tvg-name="Antares Television" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",Antares Television
 https://5c3fb01839654.streamlock.net:1963/iptvantares/liveantarestv/playlist.m3u8
@@ -199,9 +193,6 @@ http://45.171.64.30:6060/play/a032/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannelLatinAmerica.us" tvg-name="Discovery Channel Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="480i",Discovery Channel Latin America
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/20.m3u8
 
-#EXTINF:-1 tvg-id="DiscoveryChannelLatinAmerica.us" tvg-name="Discovery Channel Latin America" group-title="Entertainment" tvg-language="eng;spa" tvg-quality="1080p",Discovery Channel Latin America
-https://cdnbarinas.tvzamora.com/discoverychannel/index.m3u8
-
 #EXTINF:-1 tvg-id="DiscoveryWorld.us" tvg-name="Discovery World" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Discovery World
 http://168.196.127.137:6001/play/a097/index.m3u8
 
@@ -219,9 +210,6 @@ http://72.1.184.5:8089/play/a05d/index.m3u8
 
 #EXTINF:-1 tvg-id="ELatinAmerica.us" tvg-name="E! Latin America" group-title="Entertainment;News" tvg-language="spa" tvg-quality="1080p",E! Latin America
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/entertainment.stream/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ELatinAmerica.us" tvg-name="E! Latin America" group-title="Entertainment;News" tvg-language="spa" tvg-quality="1080p",E! Latin America
-https://cdnbarinas.tvzamora.com/entertainment/index.m3u8
 
 #EXTINF:-1 tvg-id="ELatinAmerica.us" tvg-name="E! Latin America" group-title="Entertainment;News" tvg-language="spa" tvg-quality="720p",E! Latin America
 https://streaming.onnethn.com/E_ENTERTAINMENT/playlist.m3u8
@@ -304,12 +292,6 @@ http://38.250.174.39:8199/play/a03j/index.m3u8
 #EXTINF:-1 tvg-id="FXLatinAmerica.us" tvg-name="FX Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="480i",FX Latin America
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/fx-key/chunks.m3u8
-
-#EXTINF:-1 tvg-id="FXLatinAmerica.us" tvg-name="FX Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",FX Latin America
-https://barinaslive1.boldmss.com/FX/FX.isml/FX.m3u8
-
-#EXTINF:-1 tvg-id="FXLatinAmerica.us" tvg-name="FX Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",FX Latin America
-https://cdnbarinas.tvzamora.com/fx/index.m3u8
 
 #EXTINF:-1 tvg-id="GalaxiATeVe.do" tvg-name="GalaxiATeVe" group-title="Entertainment" tvg-language="spa" tvg-quality="360p",GalaxiATeVe
 https://streaming.grupomediosdelnorte.com:19360/galaxiateve/galaxiateve.m3u8
@@ -442,9 +424,6 @@ https://radio.libelulachile.cl:8443/memfs/cc535559-8b6e-4149-9e93-837d8aeeb91f.m
 http://138.121.15.230:9002/LIFETIME/index.m3u8
 
 #EXTINF:-1 tvg-id="LifetimeLatinAmerica.us" tvg-name="Lifetime Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Lifetime Latin America
-https://cdnbarinas.tvzamora.com/lifetime/index.m3u8
-
-#EXTINF:-1 tvg-id="LifetimeLatinAmerica.us" tvg-name="Lifetime Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Lifetime Latin America
 https://streaming.onnethn.com/LIFETIME/index.m3u8
 
 #EXTINF:-1 tvg-id="MagicaTv.ec" tvg-name="Magica Tv" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Magica Tv
@@ -474,6 +453,9 @@ https://video03.logicahost.com.br/maxivisiontv/maxivisiontv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="MaxTV.co" tvg-name="MaxTV" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",MaxTV
 https://inliveserver.com:1936/8078/8078/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Mega.es" tvg-name="Mega" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Mega
+http://edge02.cdn.omxx.net/live/es/es/unit/mega/index.m3u8
 
 #EXTINF:-1 tvg-id="MegaTVYacuiba.bo" tvg-name="MegaTV Yacuiba" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",MegaTV Yacuiba
 https://edge.enhdtv.com/8220/index.m3u8
@@ -535,9 +517,6 @@ http://181.78.79.131:8000/play/a0nc
 
 #EXTINF:-1 tvg-id="MTVLatinAmerica.us" tvg-name="MTV Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",MTV Latin America
 http://38.250.174.39:8199/play/a01m/index.m3u8
-
-#EXTINF:-1 tvg-id="MTVLatinAmerica.us" tvg-name="MTV Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",MTV Latin America
-https://cdnbarinas.tvzamora.com/mtv/index.m3u8
 
 #EXTINF:-1 tvg-id="MTVLatinAmerica.us" tvg-name="MTV Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",MTV Latin America
 https://streaming.onnethn.com/MTV/playlist.m3u8
@@ -602,9 +581,6 @@ http://45.224.97.181:9999/Pasiones/index.m3u8
 #EXTINF:-1 tvg-id="PasionesLatinAmerica.us" tvg-name="Pasiones Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="480i",Pasiones Latin America
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/pasiones/chunks.m3u8
-
-#EXTINF:-1 tvg-id="PasionesLatinAmerica.us" tvg-name="Pasiones Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Pasiones Latin America
-https://cdnbarinas.tvzamora.com/pasiones/index.m3u8
 
 #EXTINF:-1 tvg-id="PasionesLatinAmerica.us" tvg-name="Pasiones Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",Pasiones Latin America
 https://streaming.onnethn.com/PASIONES/playlist.m3u8
@@ -747,9 +723,6 @@ http://190.93.224.42/SONY-CHANNEL/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/sonychannel.stream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="SonyChannelAndes.us" tvg-name="Sony Channel Andes" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Sony Channel Andes
-https://cdnbarinas.tvzamora.com/sony/index.m3u8
-
 #EXTINF:-1 tvg-id="STARRADIOSHOWTV.us" tvg-name="STAR RADIO SHOW TV" group-title="Entertainment;Music" tvg-language="spa" tvg-quality="1080p",STAR RADIO SHOW TV
 https://novacasthd.com/hls/straradioshowtv/index.m3u8
 
@@ -814,9 +787,6 @@ http://45.171.64.30:6060/play/a03i/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/tnt/chunks.m3u8
 
-#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",TNT Latin America
-https://cdnbarinas.tvzamora.com/tnthd/index.m3u8
-
 #EXTINF:-1 tvg-id="TurismoHD.do" tvg-name="Turismo HD" group-title="Entertainment" tvg-language="eng;spa" tvg-quality="720p",Turismo HD
 https://183.giatvcdn.com/giatvplayout7/giatv-208343/playlist.m3u8
 
@@ -858,9 +828,6 @@ http://186.148.196.100:8000/play/a01d
 
 #EXTINF:-1 tvg-id="VePlus.ve" tvg-name="Ve Plus" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Ve Plus
 http://190.61.114.186:8000/play/a03i/index.m3u8
-
-#EXTINF:-1 tvg-id="VePlus.ve" tvg-name="Ve Plus" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",Ve Plus
-https://cdnbarinas.tvzamora.com/veplus/index.m3u8
 
 #EXTINF:-1 tvg-id="VisionNDV.do" tvg-name="Vision NDV" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",Vision NDV
 https://soportedvb.click:3891/live/visionndvlive.m3u8

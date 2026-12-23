@@ -2,14 +2,8 @@
 #EXTINF:-1 tvg-id="Doctor.ru" tvg-name="Doctor" group-title="Education;Lifestyle" tvg-language="rus" tvg-quality="576p",Doctor
 http://178.134.1.158:8081/doktor/index.m3u8
 
-#EXTINF:-1 tvg-id="DomashnieZhivotnye.ru" tvg-name="Domashnie Zhivotnye" group-title="Lifestyle" tvg-language="rus" tvg-quality="576p",Domashnie Zhivotnye
-https://fs.uplink.kz/domashnie_zhivotnie/mono.m3u8?token=onlinetv
-
 #EXTINF:-1 tvg-id="Domashniy.ru" tvg-name="Domashniy" group-title="Lifestyle" tvg-language="rus" tvg-quality="576p",Domashniy
 http://31.148.5.241/kanal_14/index.m3u8
-
-#EXTINF:-1 tvg-id="Domashniy.ru" tvg-name="Domashniy" group-title="Lifestyle" tvg-language="rus" tvg-quality="576p",Domashniy
-https://fs.uplink.kz/domashniy/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="Domashniy.ru" tvg-name="Domashniy" group-title="Lifestyle" tvg-language="rus" tvg-quality="576p",Domashniy
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
@@ -28,7 +22,4 @@ https://v4.proofix.ru/0mir/index.m3u8
 
 #EXTINF:-1 tvg-id="ZdorovoeTV.ru" tvg-name="Zdorovoe TV" group-title="Lifestyle" tvg-language="rus" tvg-quality="576p",Zdorovoe TV
 http://31.148.48.15/Zdorovoe_TV/index.m3u8
-
-#EXTINF:-1 tvg-id="Zhivi.ru" tvg-name="Zhivi!" group-title="Lifestyle" tvg-language="rus" tvg-quality="576p",Zhivi!
-https://fs.uplink.kz/zhivi/mono.m3u8?token=onlinetv
 

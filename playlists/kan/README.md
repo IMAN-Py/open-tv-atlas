@@ -4,7 +4,7 @@
 
 Find free Kannada live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**29 channels · 74 stream entries**
+**30 channels · 76 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/kan/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 74 | `https://iman-py.github.io/open-tv-atlas/playlists/kan/all.m3u` |
-| HD | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/kan/hd.m3u` |
-| SD / unknown | 51 | `https://iman-py.github.io/open-tv-atlas/playlists/kan/sd.m3u` |
+| All channels | 76 | `https://iman-py.github.io/open-tv-atlas/playlists/kan/all.m3u` |
+| HD | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/kan/hd.m3u` |
+| SD / unknown | 52 | `https://iman-py.github.io/open-tv-atlas/playlists/kan/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -29,7 +29,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/kan/movies.m3u` |
 | News | 13 | 37 | `https://iman-py.github.io/open-tv-atlas/playlists/kan/news.m3u` |
 | Music | 2 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/kan/music.m3u` |
-| Entertainment | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/kan/entertainment.m3u` |
+| Entertainment | 7 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/kan/entertainment.m3u` |
 | General | 2 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/kan/general.m3u` |
 | Lifestyle | 1 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/kan/lifestyle.m3u` |
 | Religious | 3 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/kan/religious.m3u` |
@@ -47,6 +47,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Colors Super | ColorsSuper.in | 396p | 1 |
 | DD Chandana | DDChandana.in | 504p, 576p | 2 |
 | DD Sports | DDSports.in | 1080p, 720p | 3 |
+| Discovery Channel | DiscoveryChannel.in | 1080p, 576p | 2 |
 | Guarantee News | GuaranteeNews.in | 1080p, 576p | 3 |
 | Karnataka News Beat | KarnatakaNewsBeat.in | 1080p | 2 |
 | Namma Bangalore | NammaBangalore.in | 1080p | 1 |

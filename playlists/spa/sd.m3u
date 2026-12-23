@@ -133,9 +133,6 @@ https://jmp2.uk/plu-5f1acce7f17797000718f9be.m3u8
 #EXTINF:-1 tvg-id="AndesTelevision.pe" tvg-name="Andes Television" group-title="Religious" tvg-language="spa" tvg-quality="480i",Andes Television
 https://stmv2.srvif.com/tvsicuani/tvsicuani/playlist.m3u8
 
-#EXTINF:-1 tvg-id="AntaresTelevision.pe" tvg-name="Antares Television" group-title="Entertainment" tvg-language="spa" tvg-quality="480i",Antares Television
-https://5949aa132c8fb.streamlock.net:1963/iptvantares/liveantarestv/playlist.m3u8
-
 #EXTINF:-1 tvg-id="Antena3Internacional.es" tvg-name="Antena 3 Internacional" group-title="General" tvg-language="spa" tvg-quality="576i",Antena 3 Internacional
 http://181.78.16.156:18000/play/a0db
 
@@ -145,14 +142,8 @@ http://200.115.96.61:9090/play/a0ie/index.m3u8
 #EXTINF:-1 tvg-id="Antena7.do" tvg-name="Antena 7" group-title="General" tvg-language="spa" tvg-quality="576p",Antena 7
 https://d1jagpxpm5efql.cloudfront.net/1_3/index.m3u8
 
-#EXTINF:-1 tvg-id="ANTV.ve" tvg-name="ANTV" group-title="Legislative" tvg-language="spa" tvg-quality="480p",ANTV
-https://cdnbarinas.tvzamora.com/antv/index.m3u8
-
 #EXTINF:-1 tvg-id="AnzoateguiTV.ve" tvg-name="Anzoategui TV" group-title="General" tvg-language="spa" tvg-quality="360p",Anzoategui TV
 https://vcp2.myplaytv.com/anzoateguitv/anzoateguitv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ArboldeVidaTV.sv" tvg-name="Arbol de Vida TV" group-title="Religious" tvg-language="spa" tvg-quality="240p",Arbol de Vida TV
-https://yupistream.top:19360/livearbol/livearbol.m3u8
 
 #EXTINF:-1 tvg-id="ArchivosForenses.us" tvg-name="Archivos Forenses" group-title="Documentary" tvg-language="spa" tvg-quality="576i",Archivos Forenses
 https://jmp2.uk/plu-5f984f4a09e92d0007d74647.m3u8
@@ -203,9 +194,6 @@ http://186.33.57.100:8000/play/a1x4/index.m3u8
 
 #EXTINF:-1 tvg-id="BabyFirst.us" tvg-name="BabyFirst" group-title="Kids" tvg-language="spa" tvg-quality="480p",BabyFirst
 http://181.78.106.127:5000/play/a0sa/index.m3u8
-
-#EXTINF:-1 tvg-id="BabyTV.uk" tvg-name="BabyTV" group-title="Kids" tvg-language="spa" tvg-quality="480p",BabyTV
-http://181.78.12.119:16123/play/ch01/index.m3u8
 
 #EXTINF:-1 tvg-id="BacanTeVeo.ec" tvg-name="Bacan Te Veo" group-title="Entertainment" tvg-language="spa" tvg-quality="360p",Bacan Te Veo
 https://stmv6.voxtvhd.com.br/vacantveo2/vacantveo2/playlist.m3u8
@@ -394,9 +382,6 @@ https://vivo.solumedia.com:19360/cardinal/cardinal.m3u8
 #EXTVLCOPT:http-referrer=https://canalalma.tv
 https://stmv1.voxtvhd.com.br/canalalmatv/canalalmatv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="CanalCapital.co" tvg-name="Canal Capital" group-title="General" tvg-language="spa" tvg-quality="480p",Canal Capital
-https://cdnbarinas.tvzamora.com/canalcapital/index.m3u8
-
 #EXTINF:-1 tvg-id="CanalCHD.co" tvg-name="Canal CHD" group-title="General" tvg-language="spa" tvg-quality="576i",Canal CHD
 https://vs20.live.opencaster.com/canalchd2025_8d99626c/index.m3u8
 
@@ -538,9 +523,6 @@ http://player.cetelmon.tv/protecteddfd43c2f3a8b41f3f28582bf8993aca6/992_high.m3u
 #EXTINF:-1 tvg-id="CGTNSpanish.cn" tvg-name="CGTN Spanish" group-title="News" tvg-language="spa" tvg-quality="576p",CGTN Spanish
 http://45.186.106.147:8880/play/a06f/index.m3u8
 
-#EXTINF:-1 tvg-id="CGTNSpanish.cn" tvg-name="CGTN Spanish" group-title="News" tvg-language="spa" tvg-quality="576p",CGTN Spanish
-https://cdnbarinas.tvzamora.com/cgtn/index.m3u8
-
 #EXTINF:-1 tvg-id="CGTNSpanish.cn" tvg-name="CGTN Spanish" group-title="News" tvg-language="spa" tvg-quality="576i",CGTN Spanish
 https://dash4.antik.sk/live/test_cgtn_esp_tizen/playlist.m3u8
 
@@ -576,9 +558,6 @@ https://edge.essastream.com/citricotv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CityTVChannel341.us" tvg-name="City TV Channel 3/41" group-title="Legislative" tvg-language="eng;spa" tvg-quality="360p",City TV Channel 3/41
 https://edge-f.swagit.com/live/chinohillsca/live-1-a/playlist.m3u8
-
-#EXTINF:-1 tvg-id="CitytvBogota.co" tvg-name="Citytv Bogota" group-title="General" tvg-language="spa" tvg-quality="480p",Citytv Bogota
-https://cdnbarinas.tvzamora.com/citytv/index.m3u8
 
 #EXTINF:-1 tvg-id="ClaroTelevisionDominicana.do" tvg-name="Claro Television Dominicana" group-title="General" tvg-language="spa" tvg-quality="360p",Claro Television Dominicana
 https://streamunoapp.com:3960/live/claroteledomlive.m3u8
@@ -621,9 +600,6 @@ https://sistemastr.tropicalmoonmedia.com/live/7FFCFEC3978B68D1A2ED0A38DE96AF76/1
 
 #EXTINF:-1 tvg-id="CorrientesTV.ar" tvg-name="Corrientes TV" group-title="General" tvg-language="spa" tvg-quality="352p",Corrientes TV
 https://617c5175c970b.streamlock.net:4444/13max2/live13maxtv2026/playlist.m3u8
-
-#EXTINF:-1 tvg-id="CortsValencianes.es" tvg-name="Corts Valencianes" group-title="Legislative" tvg-language="cat;spa" tvg-quality="480p",Corts Valencianes
-https://streamserver3.seneca.tv/cval_live/cdn_enc_3/master.m3u8
 
 #EXTINF:-1 tvg-id="CosmosTv.ar" tvg-name="Cosmos Tv" group-title="Movies;News" tvg-language="spa" tvg-quality="576i",Cosmos Tv
 https://canaletaplus.com:3922/live/cosmoslive.m3u8
@@ -802,9 +778,6 @@ http://186.33.57.100:8000/play/a20k/index.m3u8
 #EXTINF:-1 tvg-id="EWTN.us" tvg-name="EWTN" group-title="Religious" tvg-language="spa" tvg-quality="480p",EWTN
 http://45.167.1.138:8000/play/a01m
 
-#EXTINF:-1 tvg-id="EWTN.us" tvg-name="EWTN" group-title="Religious" tvg-language="spa" tvg-quality="480p",EWTN
-https://streaming.sattvgo.com.br/EWTN/playlist.m3u8
-
 #EXTINF:-1 tvg-id="FAPTV.bo" tvg-name="FAP TV" group-title="General" tvg-language="spa" tvg-quality="480p",FAP TV
 https://nd106.republicaservers.com/hls/c7284/index.m3u8
 
@@ -816,9 +789,6 @@ https://stream.oursnetworktv.com/latin/feVivienteGtm/playlist.m3u8
 
 #EXTINF:-1 tvg-id="FlexStudioRadioTV.bz" tvg-name="Flex Studio Radio TV" group-title="Music" tvg-language="spa" tvg-quality="576i",Flex Studio Radio TV
 https://live20.bozztv.com/akamaissh101/ssh101/fsradiotv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="FMTV.uk" tvg-name="FMTV" group-title="Music" tvg-language="spa" tvg-quality="576i",FMTV
-https://s2.tvdatta.com:3307/hybrid/play.m3u8
 
 #EXTINF:-1 tvg-id="FolcloreandoTV.ar" tvg-name="Folcloreando TV" group-title="General" tvg-language="spa" tvg-quality="576i",Folcloreando TV
 https://stmvideo6.livecastv.com/radioactivasanjuan/radioactivasanjuan/playlist.m3u8
@@ -1345,9 +1315,6 @@ https://streamtv.intervenhosting.net:3789/live/portutvlive.m3u8
 
 #EXTINF:-1 tvg-id="Primavera15.pe" tvg-name="Primavera 15" group-title="General" tvg-language="spa" tvg-quality="480i",Primavera 15
 https://mc.servidor.stream:19360/8244/8244.m3u8
-
-#EXTINF:-1 tvg-id="ProclamacionTV.ve" tvg-name="Proclamacion TV" group-title="Religious" tvg-language="spa" tvg-quality="480i",Proclamacion TV
-https://video2.getstreamhosting.com:19360/8000/8000.m3u8
 
 #EXTINF:-1 tvg-id="PromarTV.ve" tvg-name="PromarTV" group-title="General" tvg-language="spa" tvg-quality="576p",PromarTV
 https://vcp.myplaytv.com/promar/promar/playlist.m3u8
@@ -1911,9 +1878,6 @@ https://streaming007.gestec-video.com/hls/artequatreTVA.m3u8
 
 #EXTINF:-1 tvg-id="TVEInternacionalAmerica.es" tvg-name="TVE Internacional America" group-title="General;Public" tvg-language="spa" tvg-quality="576i",TVE Internacional America
 http://116.121.59.72:9981/stream/channel/75f703b52ec2465e4ed2934b98f0f77a
-
-#EXTINF:-1 tvg-id="TVEInternacionalAmerica.es" tvg-name="TVE Internacional America" group-title="General;Public" tvg-language="spa" tvg-quality="576p",TVE Internacional America
-https://cdnbarinas.tvzamora.com/tve/index.m3u8
 
 #EXTINF:-1 tvg-id="TVEInternacionalAmerica.es" tvg-name="TVE Internacional America" group-title="General;Public" tvg-language="spa" tvg-quality="576p",TVE Internacional America
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_576.m3u8

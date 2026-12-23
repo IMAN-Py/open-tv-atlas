@@ -86,15 +86,6 @@ https://online.godstands.tv:5443/WebRTCApp/streams/EnglishStreaming.m3u8
 #EXTINF:-1 tvg-id="GodStandsTV.pk" tvg-name="God Stands TV" group-title="Religious" tvg-language="eng;urd" tvg-quality="480i",God Stands TV
 https://online.godstands.tv:5443/WebRTCApp/streams/mainlive.m3u8
 
-#EXTINF:-1 tvg-id="GODTV.uk" tvg-name="GOD TV" group-title="Religious" tvg-language="eng" tvg-quality="576p",GOD TV
-https://cdn.pishow.tv/ott/live/1391/master.m3u8
-
-#EXTINF:-1 tvg-id="GODTV.uk" tvg-name="GOD TV" group-title="Religious" tvg-language="eng" tvg-quality="396p",GOD TV
-https://d1msejlow1t3l4.cloudfront.net/211125/godtv/chunks.m3u8
-
-#EXTINF:-1 tvg-id="GODTVAsia.uk" tvg-name="GOD TV Asia" group-title="Religious" tvg-language="eng" tvg-quality="576p",GOD TV Asia
-https://d1msejlow1t3l4.cloudfront.net/211125/godtv/playlist.m3u8
-
 #EXTINF:-1 tvg-id="GodsLearningChannel.us" tvg-name="God's Learning Channel" group-title="Religious" tvg-language="eng" tvg-quality="480p",God's Learning Channel
 https://2-fss-1.streamhoster.com/pl_122/200562-1176456-1/playlist.m3u8
 
@@ -112,9 +103,6 @@ https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestusa/d57ffba6564caea2fee3f4085f19
 
 #EXTINF:-1 tvg-id="HeavenBoundTV.ke" tvg-name="Heaven Bound TV" group-title="Religious" tvg-language="eng" tvg-quality="480p",Heaven Bound TV
 https://goliveafrica.media:9998/live/62580b337c021/index.m3u8
-
-#EXTINF:-1 tvg-id="HisGraceTV.ke" tvg-name="His Grace TV" group-title="Religious" tvg-language="eng" tvg-quality="480p",His Grace TV
-https://goliveafrica.media:9998/live/6593c35f9c090/index.m3u8
 
 #EXTINF:-1 tvg-id="HomebaseTV.za" tvg-name="Homebase TV" group-title="Religious" tvg-language="afr;eng" tvg-quality="480p",Homebase TV
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_022/Stream/playlist.m3u8

@@ -199,9 +199,6 @@ https://vivo.solumedia.com:19360/cardinal/cardinal.m3u8
 #EXTVLCOPT:http-referrer=https://canalalma.tv
 https://stmv1.voxtvhd.com.br/canalalmatv/canalalmatv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="CanalCapital.co" tvg-name="Canal Capital" group-title="General" tvg-language="spa" tvg-quality="480p",Canal Capital
-https://cdnbarinas.tvzamora.com/canalcapital/index.m3u8
-
 #EXTINF:-1 tvg-id="CanalCHD.co" tvg-name="Canal CHD" group-title="General" tvg-language="spa" tvg-quality="576i",Canal CHD
 https://vs20.live.opencaster.com/canalchd2025_8d99626c/index.m3u8
 
@@ -246,9 +243,6 @@ http://187.245.231.226:8000/play/a0ss/index.m3u8
 
 #EXTINF:-1 tvg-id="CerritosTV3.us" tvg-name="Cerritos TV3" group-title="General" tvg-language="eng;spa" tvg-quality="360p",Cerritos TV3
 https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/cerritos/G0010_002/playlist.m3u8
-
-#EXTINF:-1 tvg-id="CitytvBogota.co" tvg-name="Citytv Bogota" group-title="General" tvg-language="spa" tvg-quality="480p",Citytv Bogota
-https://cdnbarinas.tvzamora.com/citytv/index.m3u8
 
 #EXTINF:-1 tvg-id="ClaroTelevisionDominicana.do" tvg-name="Claro Television Dominicana" group-title="General" tvg-language="spa" tvg-quality="360p",Claro Television Dominicana
 https://streamunoapp.com:3960/live/claroteledomlive.m3u8
@@ -710,9 +704,6 @@ http://45.235.0.78/TV5_Monde/index.m3u8
 
 #EXTINF:-1 tvg-id="TVEInternacionalAmerica.es" tvg-name="TVE Internacional America" group-title="General;Public" tvg-language="spa" tvg-quality="576i",TVE Internacional America
 http://116.121.59.72:9981/stream/channel/75f703b52ec2465e4ed2934b98f0f77a
-
-#EXTINF:-1 tvg-id="TVEInternacionalAmerica.es" tvg-name="TVE Internacional America" group-title="General;Public" tvg-language="spa" tvg-quality="576p",TVE Internacional America
-https://cdnbarinas.tvzamora.com/tve/index.m3u8
 
 #EXTINF:-1 tvg-id="TVEInternacionalAmerica.es" tvg-name="TVE Internacional America" group-title="General;Public" tvg-language="spa" tvg-quality="576p",TVE Internacional America
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_576.m3u8

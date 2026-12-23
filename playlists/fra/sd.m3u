@@ -116,9 +116,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/chasse_et_peche/live.livx/playl
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://99.27.51.147/CineClassic/index.m3u8
 
-#EXTINF:-1 tvg-id="ClubbingTV.us" tvg-name="Clubbing TV" group-title="Music" tvg-language="eng;fra" tvg-quality="576i",Clubbing TV
-https://d1j2csarxnwazk.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-uze1m6xh4fiyr-ssai-prd/master.m3u8
-
 #EXTINF:-1 tvg-id="CNA.dz" tvg-name="CNA" group-title="Religious" tvg-language="ara;fra" tvg-quality="360p",CNA
 https://live.creacast.com/cna/smil:cna.smil/playlist.m3u8
 
@@ -161,9 +158,6 @@ https://vps122407.serveur-vps.net/hls/drtv.m3u8
 
 #EXTINF:-1 tvg-id="DynamicGospelTV.tg" tvg-name="Dynamic Gospel TV" group-title="Religious" tvg-language="fra" tvg-quality="480p",Dynamic Gospel TV
 https://ssh101stream.ssh101.com/akamaissh101/ssh101/tvdynamicstream/playlist.m3u8
-
-#EXTINF:-1 tvg-id="EcclesiaTV.ci" tvg-name="Ecclesia TV" group-title="Religious" tvg-language="fra" tvg-quality="576i",Ecclesia TV
-https://video1.getstreamhosting.com:1936/8294/8294/playlist.m3u8
 
 #EXTINF:-1 tvg-id="EdenTV.bj" tvg-name="Eden TV" group-title="General" tvg-language="ayb;fon;fra" tvg-quality="540p",Eden TV
 https://rtmp.edentv.bj/hls/stream.m3u8
@@ -365,9 +359,6 @@ http://51.254.199.122:8080/MIKUBATV/index.m3u8
 #EXTINF:-1 tvg-id="MontrealGreekTV.ca" tvg-name="Montreal Greek TV" group-title="Culture" tvg-language="ell;eng;fra" tvg-quality="480p",Montreal Greek TV
 http://live.greektv.ca/hls1/greektv.m3u8
 
-#EXTINF:-1 tvg-id="MuseumTVFrench.fr" tvg-name="Museum TV French" group-title="Culture" tvg-language="fra" tvg-quality="576i",Museum TV French
-https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01492-secomsasmediart-museumtv-eng-samsungit/playlist.m3u8
-
 #EXTINF:-1 tvg-id="NauticalChannel.it" tvg-name="Nautical Channel" group-title="Sports" tvg-language="eng;fra;ita" tvg-quality="576p",Nautical Channel
 https://cdn78-at.azotosolutions.com/cdnedge39/Canale2/master.m3u8
 
@@ -399,7 +390,7 @@ https://live20.bozztv.com/giatv/giatv-pmtv/pmtv/playlist.m3u8
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=902110
 
 #EXTINF:-1 tvg-id="PressTVFrench.ir" tvg-name="Press TV French" group-title="News" tvg-language="fra" tvg-quality="576i",Press TV French
-http://edge01.cdn.omxx.net/live/ir/ir/unit/press_tv/index.m3u8
+http://edge02.cdn.omxx.net/live/ir/ir/unit/press_tv/index.m3u8
 
 #EXTINF:-1 tvg-id="PSTVHD.cd" tvg-name="PSTV HD" group-title="General" tvg-language="fra" tvg-quality="480p",PSTV HD
 http://51.254.199.122:8080/PSTV/index.m3u8
@@ -519,7 +510,7 @@ https://mumbai-edge.smartplaytv.in/TraceLatina/index.m3u8
 https://mumbai-edge.smartplaytv.in/TraceSport/index.m3u8
 
 #EXTINF:-1 tvg-id="TunisnaTV.tn" tvg-name="Tunisna TV" group-title="General" tvg-language="ara;fra" tvg-quality="576p",Tunisna TV
-http://edge01.cdn.omxx.net/live/ar/tn/xx/tunisna/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/tn/xx/tunisna/index.m3u8
 
 #EXTINF:-1 tvg-id="Turkmenistan.tm" tvg-name="Turkmenistan" group-title="General" tvg-language="ara;cmn;eng;fra;rus;tuk" tvg-quality="406p",Turkmenistan
 https://alpha.tv.online.tm/hls/ch007.m3u8

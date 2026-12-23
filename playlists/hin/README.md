@@ -4,7 +4,7 @@
 
 Find free Hindi live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**323 channels · 792 stream entries**
+**324 channels · 794 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/hin/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 792 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/all.m3u` |
-| HD | 299 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/hd.m3u` |
-| SD / unknown | 493 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/sd.m3u` |
+| All channels | 794 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/all.m3u` |
+| HD | 300 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/hd.m3u` |
+| SD / unknown | 494 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -31,7 +31,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Music | 21 | 57 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/music.m3u` |
 | Kids | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/kids.m3u` |
 | Documentary | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/documentary.m3u` |
-| Entertainment | 29 | 70 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/entertainment.m3u` |
+| Entertainment | 30 | 72 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/entertainment.m3u` |
 | Animation | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/animation.m3u` |
 | Business | 3 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/business.m3u` |
 | Classic | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/classic.m3u` |
@@ -139,6 +139,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | DD Uttarakhand | DDUttarakhand.in | 504p, 576p, 720p | 3 |
 | Dharm Sandesh | DharmSandesh.in | 576p, 720p | 3 |
 | Dheeran TV | DheeranTV.in | 576p | 1 |
+| Discovery Channel | DiscoveryChannel.in | 1080p, 576p | 2 |
 | Discovery Science | DiscoveryScience.in | 1080p | 1 |
 | Disha TV | DishaTV.in | 396p | 1 |
 | Diya TV | DiyaTV.us | 1080p | 1 |

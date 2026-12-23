@@ -4,7 +4,7 @@
 
 Browse live legislative channels from the iptv-org collection. Use the worldwide M3U playlist or choose a language below. English appears first, followed by Farsi, then the other available languages.
 
-**177 channels · 206 stream entries**
+**174 channels · 202 stream entries**
 
 ## All languages
 
@@ -18,12 +18,11 @@ https://iman-py.github.io/open-tv-atlas/categories/legislative.m3u
 
 | Language | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| [English](../playlists/eng/README.md) | 113 | 122 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/legislative.m3u` |
+| [English](../playlists/eng/README.md) | 112 | 121 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/legislative.m3u` |
 | [Albanian](../playlists/sqi/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/sqi/legislative.m3u` |
 | [Bosnian](../playlists/bos/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/bos/legislative.m3u` |
 | [Bulgarian](../playlists/bul/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/legislative.m3u` |
 | [Burmese](../playlists/mya/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/mya/legislative.m3u` |
-| [Catalan](../playlists/cat/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/legislative.m3u` |
 | [Chinese](../playlists/zho/README.md) | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/legislative.m3u` |
 | [Croatian](../playlists/hrv/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/hrv/legislative.m3u` |
 | [Czech](../playlists/ces/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/legislative.m3u` |
@@ -32,7 +31,7 @@ https://iman-py.github.io/open-tv-atlas/categories/legislative.m3u
 | [Estonian](../playlists/est/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/est/legislative.m3u` |
 | [Finnish](../playlists/fin/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/fin/legislative.m3u` |
 | [French](../playlists/fra/README.md) | 4 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/legislative.m3u` |
-| [German](../playlists/deu/README.md) | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/legislative.m3u` |
+| [German](../playlists/deu/README.md) | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/legislative.m3u` |
 | [Greek](../playlists/ell/README.md) | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/legislative.m3u` |
 | [Hebrew](../playlists/heb/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/legislative.m3u` |
 | [Hindi](../playlists/hin/README.md) | 2 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/legislative.m3u` |
@@ -54,7 +53,7 @@ https://iman-py.github.io/open-tv-atlas/categories/legislative.m3u
 | [Serbian](../playlists/srp/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/srp/legislative.m3u` |
 | [Slovak](../playlists/slk/README.md) | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/slk/legislative.m3u` |
 | [Slovenian](../playlists/slv/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/slv/legislative.m3u` |
-| [Spanish](../playlists/spa/README.md) | 33 | 38 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/legislative.m3u` |
+| [Spanish](../playlists/spa/README.md) | 32 | 36 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/legislative.m3u` |
 | [Swedish](../playlists/swe/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/legislative.m3u` |
 | [Thai](../playlists/tha/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tha/legislative.m3u` |
 | [Ukrainian](../playlists/ukr/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/legislative.m3u` |

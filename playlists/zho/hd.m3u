@@ -181,7 +181,7 @@ http://live.cztv.cc:85/live/xwpd.m3u8
 https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8
 
 #EXTINF:-1 tvg-id="CreaTVChannel15.us" tvg-name="CreaTV Channel 15" group-title="General" tvg-language="eng;zho" tvg-quality="720p",CreaTV Channel 15
-https://reflect-creatv.cablecast.tv/live-13/live/live.m3u8
+https://reflect-creatv.cablecast.tv/live-13/live/stream-1/live.m3u8
 
 #EXTINF:-1 tvg-id="CTiVariety.tw" tvg-name="CTi Variety" group-title="General" tvg-language="zho" tvg-quality="720p",CTi Variety
 http://23.237.10.66:16372
@@ -488,9 +488,6 @@ https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
 
 #EXTINF:-1 tvg-id="TDMEntertainment.mo" tvg-name="TDM Entertainment" group-title="Entertainment" tvg-language="yue;zho" tvg-quality="720p",TDM Entertainment
 https://live3.tdm.com.mo/ch6/hd_ch6.live/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TDMInformation.mo" tvg-name="TDM Information" group-title="News" tvg-language="zho" tvg-quality="720p",TDM Information
-https://live3.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TDMOuMun.mo" tvg-name="TDM Ou Mun" group-title="General" tvg-language="zho" tvg-quality="720p",TDM Ou Mun
 http://61.244.22.4/ch1/ch1.live/playlist.m3u8

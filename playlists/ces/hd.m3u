@@ -78,9 +78,6 @@ http://88.212.15.50/live/test_prima_star_hevc_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="PrimaZoom.cz" tvg-name="Prima Zoom" group-title="Uncategorized" tvg-language="ces" tvg-quality="1080p",Prima Zoom
 http://88.212.15.50/live/prima_zoom_avc_25p/playlist.m3u8
 
-#EXTINF:-1 tvg-id="RTMPlus.cz" tvg-name="RTM+" group-title="Uncategorized" tvg-language="ces" tvg-quality="720p",RTM+
-https://www.rtmplus.cz/live/1-playlist.m3u8
-
 #EXTINF:-1 tvg-id="TelevizePrerov.cz" tvg-name="Televize Prerov" group-title="General" tvg-language="ces" tvg-quality="1080p",Televize Prerov
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 OPR/132.0.0.0
 #EXTVLCOPT:http-referrer=https://tvprerov.cz/
@@ -94,7 +91,7 @@ http://88.212.15.50/live/test_seznam_hevc_25p/playlist.m3u8
 http://88.212.7.14/live/fishing_hun/index.m3u8
 
 #EXTINF:-1 tvg-id="TravelChannelEMEA.uk" tvg-name="Travel Channel EMEA" group-title="Travel" tvg-language="bul;ces;ell;eng;hun;rus;ukr" tvg-quality="720p",Travel Channel EMEA
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="TVBrno1.cz" tvg-name="TV Brno 1" group-title="General" tvg-language="ces" tvg-quality="1080p",TV Brno 1
 https://stream.polar.cz/tvbrno1/tvbrno1live-1/playlist.m3u8

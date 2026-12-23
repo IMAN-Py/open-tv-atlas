@@ -24,7 +24,7 @@ https://2-fss-1.streamhoster.com/pl_122/amlst:201814-2122456/playlist.m3u8
 https://create.lls.pbs.org/index.m3u8
 
 #EXTINF:-1 tvg-id="CreaTVChannel28.us" tvg-name="CreaTV Channel 28" group-title="Education" tvg-language="eng" tvg-quality="720p",CreaTV Channel 28
-https://reflect-creatv.cablecast.tv/live-14/live/live.m3u8
+https://reflect-creatv.cablecast.tv/live-14/live/stream-2/live.m3u8
 
 #EXTINF:-1 tvg-id="CVCEducation.us" tvg-name="CVC Education" group-title="Education" tvg-language="eng" tvg-quality="480p",CVC Education
 https://dlttx48mxf9m3.cloudfront.net/vod_clients/bolton/live/ch2/video.m3u8
@@ -146,8 +146,8 @@ https://43wrzjnpqoxe-hls-live.wmncdn.net/marinebiztvlive/marinebiztvlive/playlis
 #EXTINF:-1 tvg-id="MidpenMediaCenterChannel28.us" tvg-name="Midpen Media Center Channel 28" group-title="Education" tvg-language="eng" tvg-quality="720p",Midpen Media Center Channel 28
 https://5c2974786200d.streamlock.net/live-chan28/ngrp:ch28_all/playlist.m3u8
 
-#EXTINF:-1 tvg-id="MonroeCommunityMediaEducationChannel.us" tvg-name="Monroe Community Media Education Channel" group-title="Education" tvg-language="eng" tvg-quality="1920p",Monroe Community Media Education Channel
-https://reflect-monroe-public-access.cablecast.tv/live-4/live/live.m3u8
+#EXTINF:-1 tvg-id="MonroeCommunityMediaEducationChannel.us" tvg-name="Monroe Community Media Education Channel" group-title="Education" tvg-language="eng" tvg-quality="1080p",Monroe Community Media Education Channel
+https://reflect-monroe-public-access.cablecast.tv/live-4/live/stream-2/live.m3u8
 
 #EXTINF:-1 tvg-id="MSTV.us" tvg-name="MSTV" group-title="Education" tvg-language="eng" tvg-quality="1080p",MSTV
 https://reflect-mcsb-vod.cablecast.tv/live-16/live/live.m3u8

@@ -4,7 +4,7 @@
 
 Browse live family channels from the iptv-org collection. Use the worldwide M3U playlist or choose a language below. English appears first, followed by Farsi, then the other available languages.
 
-**53 channels · 105 stream entries**
+**51 channels · 100 stream entries**
 
 ## All languages
 
@@ -25,13 +25,13 @@ https://iman-py.github.io/open-tv-atlas/categories/family.m3u
 | [Bulgarian](../playlists/bul/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/family.m3u` |
 | [Chinese](../playlists/zho/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/family.m3u` |
 | [French](../playlists/fra/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/family.m3u` |
-| [German](../playlists/deu/README.md) | 2 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/family.m3u` |
+| [German](../playlists/deu/README.md) | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/family.m3u` |
 | [Italian](../playlists/ita/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/family.m3u` |
 | [Kurdish](../playlists/kur/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/kur/family.m3u` |
-| [Portuguese](../playlists/por/README.md) | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/por/family.m3u` |
-| [Russian](../playlists/rus/README.md) | 9 | 20 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/family.m3u` |
+| [Portuguese](../playlists/por/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/por/family.m3u` |
+| [Russian](../playlists/rus/README.md) | 9 | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/family.m3u` |
 | [Sinhala](../playlists/sin/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/sin/family.m3u` |
-| [Spanish](../playlists/spa/README.md) | 12 | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/family.m3u` |
+| [Spanish](../playlists/spa/README.md) | 12 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/family.m3u` |
 | [Tamil](../playlists/tam/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/family.m3u` |
 | [Vietnamese](../playlists/vie/README.md) | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/family.m3u` |
 

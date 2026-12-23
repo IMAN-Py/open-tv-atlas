@@ -4,7 +4,7 @@
 
 Browse live relax channels from the iptv-org collection. Use the worldwide M3U playlist or choose a language below. English appears first, followed by Farsi, then the other available languages.
 
-**14 channels · 29 stream entries**
+**14 channels · 28 stream entries**
 
 ## All languages
 
@@ -18,14 +18,14 @@ https://iman-py.github.io/open-tv-atlas/categories/relax.m3u
 
 | Language | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| [English](../playlists/eng/README.md) | 12 | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/relax.m3u` |
+| [English](../playlists/eng/README.md) | 12 | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/relax.m3u` |
 | [Bengali](../playlists/ben/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/relax.m3u` |
-| [Bulgarian](../playlists/bul/README.md) | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/relax.m3u` |
+| [Bulgarian](../playlists/bul/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/relax.m3u` |
 | [Czech](../playlists/ces/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/relax.m3u` |
-| [French](../playlists/fra/README.md) | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/relax.m3u` |
-| [Russian](../playlists/rus/README.md) | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/relax.m3u` |
-| [Spanish](../playlists/spa/README.md) | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/relax.m3u` |
-| [Turkish](../playlists/tur/README.md) | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/relax.m3u` |
+| [French](../playlists/fra/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/relax.m3u` |
+| [Russian](../playlists/rus/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/relax.m3u` |
+| [Spanish](../playlists/spa/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/relax.m3u` |
+| [Turkish](../playlists/tur/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/relax.m3u` |
 
 ## How to use this playlist
 

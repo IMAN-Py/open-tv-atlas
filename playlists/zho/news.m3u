@@ -70,6 +70,9 @@ http://seb.sason.top/sc/dsxw_fhd.m3u8
 http://seb.sason.top/ptv/ftv.php?id=tw
 
 #EXTINF:-1 tvg-id="HarbinComprehensiveNewsChannel.cn" tvg-name="Harbin Comprehensive News Channel" group-title="News" tvg-language="zho" tvg-quality="576i",Harbin Comprehensive News Channel
+http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8
+
+#EXTINF:-1 tvg-id="HarbinComprehensiveNewsChannel.cn" tvg-name="Harbin Comprehensive News Channel" group-title="News" tvg-language="zho" tvg-quality="576i",Harbin Comprehensive News Channel
 https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
 
 #EXTINF:-1 tvg-id="HebiNewsChannel.cn" tvg-name="Hebi News Channel" group-title="News" tvg-language="zho" tvg-quality="480p",Hebi News Channel
@@ -112,9 +115,6 @@ http://video10.qtv.com.cn/drm/qtv1at/manifest.m3u8
 
 #EXTINF:-1 tvg-id="SETNews.tw" tvg-name="SET News" group-title="News" tvg-language="zho" tvg-quality="1080p",SET News
 http://seb.sason.top/sc/sllive_fhd.m3u8
-
-#EXTINF:-1 tvg-id="TDMInformation.mo" tvg-name="TDM Information" group-title="News" tvg-language="zho" tvg-quality="720p",TDM Information
-https://live3.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TonghuaTV.cn" tvg-name="Tonghua TV" group-title="News" tvg-language="zho" tvg-quality="576i",Tonghua TV
 http://139.211.217.79:9004/hls/75/index.m3u8

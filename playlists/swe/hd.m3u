@@ -102,10 +102,10 @@ https://jmp2.uk/plu-6728c8b45534bb0008b31f35.m3u8
 https://jmp2.uk/plu-6380c4ab81c8d2000790fbf3.m3u8
 
 #EXTINF:-1 tvg-id="Kanal5.se" tvg-name="Kanal 5" group-title="Entertainment" tvg-language="swe" tvg-quality="720p",Kanal 5
-http://edge01.cdn.omxx.net/live/se/se/unit/kanal_5/index.m3u8
+http://edge02.cdn.omxx.net/live/se/se/unit/kanal_5/index.m3u8
 
 #EXTINF:-1 tvg-id="Kanal9.se" tvg-name="Kanal 9" group-title="Entertainment" tvg-language="swe" tvg-quality="1080p",Kanal 9
-http://edge01.cdn.omxx.net/live/se/se/unit/kanal_9/index.m3u8
+http://edge02.cdn.omxx.net/live/se/se/unit/kanal_9/index.m3u8
 
 #EXTINF:-1 tvg-id="KeyPeele.se" tvg-name="Key & Peele" group-title="Comedy" tvg-language="eng;swe" tvg-quality="720p",Key & Peele
 https://jmp2.uk/plu-65cba798d77d450008d056e5.m3u8
@@ -270,13 +270,13 @@ https://jmp2.uk/plu-61f128f68a1dfc00086470af.m3u8
 https://svt-live-channel.akamaized.net/l6/se/svtb/master-fmp4.m3u8?defaultSubLang=1&format=hls
 
 #EXTINF:-1 tvg-id="SVT1.se" tvg-name="SVT1" group-title="Uncategorized" tvg-language="swe" tvg-quality="720p",SVT1
-http://edge01.cdn.omxx.net/live/se/se/unit/svt_1/index.m3u8
+http://edge02.cdn.omxx.net/live/se/se/unit/svt_1/index.m3u8
 
 #EXTINF:-1 tvg-id="SVT1.se" tvg-name="SVT1" group-title="Uncategorized" tvg-language="swe" tvg-quality="1080p",SVT1
 https://svt-live-channel.akamaized.net/l4/se/svt1/master-fmp4.m3u8?defaultSubLang=1&format=hls
 
 #EXTINF:-1 tvg-id="SVT2.se" tvg-name="SVT2" group-title="Uncategorized" tvg-language="swe" tvg-quality="720p",SVT2
-http://edge01.cdn.omxx.net/live/se/se/unit/svt_2/index.m3u8
+http://edge02.cdn.omxx.net/live/se/se/unit/svt_2/index.m3u8
 
 #EXTINF:-1 tvg-id="SVT2.se" tvg-name="SVT2" group-title="Uncategorized" tvg-language="swe" tvg-quality="1080p",SVT2
 https://svt-live-channel.akamaized.net/l6/se/svt2/master-fmp4.m3u8?defaultSubLang=1&format=hls
@@ -309,7 +309,7 @@ http://edge02.cdn.omxx.net/live/se/se/unit/tv4_film/index.m3u8
 http://edge02.cdn.omxx.net/live/se/se/unit/tv4_guld/index.m3u8
 
 #EXTINF:-1 tvg-id="TV4Hits.se" tvg-name="TV4 Hits" group-title="Uncategorized" tvg-language="swe" tvg-quality="1080p",TV4 Hits
-http://edge01.cdn.omxx.net/live/no/no/unit/c_more_hits_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/no/no/unit/c_more_hits_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="TV4Hockey.se" tvg-name="TV4 Hockey" group-title="Sports" tvg-language="swe" tvg-quality="720p",TV4 Hockey
 http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_hockey/index.m3u8
@@ -318,16 +318,16 @@ http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_hockey/index.m3u8
 http://edge02.cdn.omxx.net/live/se/se/unit/tv4_motor/index.m3u8
 
 #EXTINF:-1 tvg-id="TV4SportLive1.se" tvg-name="TV4 Sport Live 1" group-title="Sports" tvg-language="swe" tvg-quality="1080p",TV4 Sport Live 1
-http://edge01.cdn.omxx.net/live/se/se/unit/tv4_sport_live_1/index.m3u8
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sport_live_1/index.m3u8
 
 #EXTINF:-1 tvg-id="TV4SportLive2.se" tvg-name="TV4 Sport Live 2" group-title="Sports" tvg-language="swe" tvg-quality="1080p",TV4 Sport Live 2
-http://edge01.cdn.omxx.net/live/se/se/unit/tv4_sport_live_2/index.m3u8
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sport_live_2/index.m3u8
 
 #EXTINF:-1 tvg-id="TV4SportLive3.se" tvg-name="TV4 Sport Live 3" group-title="Sports" tvg-language="swe" tvg-quality="720p",TV4 Sport Live 3
-http://edge01.cdn.omxx.net/live/se/se/unit/c_more_live_3/index.m3u8
+http://edge02.cdn.omxx.net/live/se/se/unit/c_more_live_3/index.m3u8
 
 #EXTINF:-1 tvg-id="TV4SportLive4.se" tvg-name="TV4 Sport Live 4" group-title="Sports" tvg-language="swe" tvg-quality="720p",TV4 Sport Live 4
-http://edge01.cdn.omxx.net/live/se/se/unit/c_more_live_4/index.m3u8
+http://edge02.cdn.omxx.net/live/se/se/unit/c_more_live_4/index.m3u8
 
 #EXTINF:-1 tvg-id="TV4Tennis.se" tvg-name="TV4 Tennis" group-title="Sports" tvg-language="swe" tvg-quality="1080p",TV4 Tennis
 http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8
@@ -342,10 +342,10 @@ http://edge02.cdn.omxx.net/live/se/se/unit/v_film_hits/index.m3u8
 http://edge02.cdn.omxx.net/live/se/se/unit/v_series/index.m3u8
 
 #EXTINF:-1 tvg-id="VSportMotor.se" tvg-name="V Sport Motor" group-title="Sports" tvg-language="swe" tvg-quality="1080p",V Sport Motor
-http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_motor/index.m3u8
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_motor/index.m3u8
 
 #EXTINF:-1 tvg-id="VSportVinter.se" tvg-name="V Sport Vinter" group-title="Sports" tvg-language="swe" tvg-quality="1080p",V Sport Vinter
-http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_vinter/index.m3u8
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_vinter/index.m3u8
 
 #EXTINF:-1 tvg-id="ViafreeMovies.se" tvg-name="Viafree Movies" group-title="Movies" tvg-language="eng;swe" tvg-quality="720p",Viafree Movies
 https://jmp2.uk/plu-62f64ec9eb1045000728cad6.m3u8

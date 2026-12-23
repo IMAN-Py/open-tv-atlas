@@ -4,7 +4,7 @@
 
 Find free Papiamento live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**21 channels · 27 stream entries**
+**20 channels · 26 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/pap/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/pap/all.m3u` |
-| HD | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/pap/hd.m3u` |
+| All channels | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/pap/all.m3u` |
+| HD | 18 | `https://iman-py.github.io/open-tv-atlas/playlists/pap/hd.m3u` |
 | SD / unknown | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/pap/sd.m3u` |
 
 <a id="categories"></a>
@@ -26,7 +26,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Music | 9 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/pap/music.m3u` |
-| Entertainment | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/pap/entertainment.m3u` |
+| Entertainment | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/pap/entertainment.m3u` |
 | Culture | 2 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/pap/culture.m3u` |
 | General | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/pap/general.m3u` |
 
@@ -54,6 +54,5 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TV Direct 13 | TVDirect13.cw | 480p | 1 |
 | VAM TV | VAMTV.cw | 720p | 1 |
 | VIP TV | VIPTV.aw | 480i, 720p | 2 |
-| Voz Di Bonaire TV | VozDiBonaireTV.bq | 720p | 1 |
 | Wavez FM | WavezFM.aw | 576i | 1 |
 | X 102.7 FM | X1027FM.aw | 720p | 2 |

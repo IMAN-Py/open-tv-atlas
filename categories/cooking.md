@@ -4,7 +4,7 @@
 
 Browse live cooking channels from the iptv-org collection. Use the worldwide M3U playlist or choose a language below. English appears first, followed by Farsi, then the other available languages.
 
-**56 channels · 93 stream entries**
+**55 channels · 90 stream entries**
 
 ## All languages
 
@@ -18,7 +18,7 @@ https://iman-py.github.io/open-tv-atlas/categories/cooking.m3u
 
 | Language | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| [English](../playlists/eng/README.md) | 31 | 48 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/cooking.m3u` |
+| [English](../playlists/eng/README.md) | 31 | 49 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/cooking.m3u` |
 | [Arabic](../playlists/ara/README.md) | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/cooking.m3u` |
 | [Bulgarian](../playlists/bul/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/cooking.m3u` |
 | [Czech](../playlists/ces/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/cooking.m3u` |
@@ -33,9 +33,9 @@ https://iman-py.github.io/open-tv-atlas/categories/cooking.m3u
 | [Norwegian](../playlists/nor/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/cooking.m3u` |
 | [Portuguese](../playlists/por/README.md) | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/por/cooking.m3u` |
 | [Romanian](../playlists/ron/README.md) | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/cooking.m3u` |
-| [Russian](../playlists/rus/README.md) | 4 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/cooking.m3u` |
+| [Russian](../playlists/rus/README.md) | 4 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/cooking.m3u` |
 | [Serbian](../playlists/srp/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/srp/cooking.m3u` |
-| [Spanish](../playlists/spa/README.md) | 4 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/cooking.m3u` |
+| [Spanish](../playlists/spa/README.md) | 3 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/cooking.m3u` |
 | [Swedish](../playlists/swe/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/cooking.m3u` |
 | [Urdu](../playlists/urd/README.md) | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/cooking.m3u` |
 | [Vietnamese](../playlists/vie/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/cooking.m3u` |

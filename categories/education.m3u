@@ -112,9 +112,6 @@ http://117.161.133.51:81/gitv_live/G_CETV-2/G_CETV-2.m3u8?p=GITV
 #EXTINF:-1 tvg-id="CETV3.cn" tvg-name="CETV-3" group-title="Documentary;Education" tvg-language="zho" tvg-quality="576i",CETV-3
 http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
 
-#EXTINF:-1 tvg-id="CharanaTV.lk" tvg-name="Charana TV" group-title="Education;Entertainment" tvg-language="sin" tvg-quality="360p",Charana TV
-https://edge3-moblive.yuppcdn.net/transhd2/smil:chtv05.smil/index.m3u8
-
 #EXTINF:-1 tvg-id="ChuzhouScienceEducationChannel.cn" tvg-name="Chuzhou Science & Education Channel" group-title="Education;Science" tvg-language="zho" tvg-quality="400p",Chuzhou Science & Education Channel
 http://live.cztv.cc:85/live/sjpd.m3u8
 
@@ -140,16 +137,13 @@ https://2-fss-1.streamhoster.com/pl_122/amlst:201814-2122456/playlist.m3u8
 https://create.lls.pbs.org/index.m3u8
 
 #EXTINF:-1 tvg-id="CreaTVChannel28.us" tvg-name="CreaTV Channel 28" group-title="Education" tvg-language="eng" tvg-quality="720p",CreaTV Channel 28
-https://reflect-creatv.cablecast.tv/live-14/live/live.m3u8
+https://reflect-creatv.cablecast.tv/live-14/live/stream-2/live.m3u8
 
 #EXTINF:-1 tvg-id="CuriosityChannel.de" tvg-name="Curiosity Channel" group-title="Education" tvg-language="deu" tvg-quality="720p",Curiosity Channel
 https://jmp2.uk/plu-6576c20fb3801200084786c9.m3u8
 
 #EXTINF:-1 tvg-id="CVCEducation.us" tvg-name="CVC Education" group-title="Education" tvg-language="eng" tvg-quality="480p",CVC Education
 https://dlttx48mxf9m3.cloudfront.net/vod_clients/bolton/live/ch2/video.m3u8
-
-#EXTINF:-1 tvg-id="DaVinci.ru" tvg-name="Da Vinci" group-title="Education" tvg-language="rus" tvg-quality="576p",Da Vinci
-https://fs.uplink.kz/da_vinci/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="DaVinciAsia.de" tvg-name="Da Vinci Asia" group-title="Education" tvg-language="eng;vie" tvg-quality="1080p",Da Vinci Asia
 https://freem3u.xyz/api/live/play.m3u8?vid=214
@@ -158,7 +152,7 @@ https://freem3u.xyz/api/live/play.m3u8?vid=214
 https://vmttv.dpdns.org/tv360?id=davinci-hd
 
 #EXTINF:-1 tvg-id="DabangaTV.sd" tvg-name="Dabanga TV" group-title="Education;News" tvg-language="ara" tvg-quality="1080p",Dabanga TV
-http://edge01.cdn.omxx.net/live/ar/sd/xx/dabanga/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/sd/xx/dabanga/index.m3u8
 
 #EXTINF:-1 tvg-id="DabangaTV.sd" tvg-name="Dabanga TV" group-title="Education;News" tvg-language="ara" tvg-quality="1080p",Dabanga TV
 https://hls.dabangasudan.org/hls/stream.m3u8
@@ -402,8 +396,8 @@ https://43wrzjnpqoxe-hls-live.wmncdn.net/marinebiztvlive/marinebiztvlive/playlis
 #EXTINF:-1 tvg-id="MidpenMediaCenterChannel28.us" tvg-name="Midpen Media Center Channel 28" group-title="Education" tvg-language="eng" tvg-quality="720p",Midpen Media Center Channel 28
 https://5c2974786200d.streamlock.net/live-chan28/ngrp:ch28_all/playlist.m3u8
 
-#EXTINF:-1 tvg-id="MonroeCommunityMediaEducationChannel.us" tvg-name="Monroe Community Media Education Channel" group-title="Education" tvg-language="eng" tvg-quality="1920p",Monroe Community Media Education Channel
-https://reflect-monroe-public-access.cablecast.tv/live-4/live/live.m3u8
+#EXTINF:-1 tvg-id="MonroeCommunityMediaEducationChannel.us" tvg-name="Monroe Community Media Education Channel" group-title="Education" tvg-language="eng" tvg-quality="1080p",Monroe Community Media Education Channel
+https://reflect-monroe-public-access.cablecast.tv/live-4/live/stream-2/live.m3u8
 
 #EXTINF:-1 tvg-id="MSTV.us" tvg-name="MSTV" group-title="Education" tvg-language="eng" tvg-quality="1080p",MSTV
 https://reflect-mcsb-vod.cablecast.tv/live-16/live/live.m3u8

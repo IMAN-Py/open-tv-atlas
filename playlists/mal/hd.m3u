@@ -35,6 +35,9 @@ https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de
 #EXTINF:-1 tvg-id="CityChannelHD.in" tvg-name="City Channel HD" group-title="Entertainment" tvg-language="mal" tvg-quality="1080p",City Channel HD
 https://live.skystream.in/live/citytv2924/index.m3u8
 
+#EXTINF:-1 tvg-id="DiscoveryChannel.in" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="ben;eng;hin;kan;mal;tam;tel" tvg-quality="1080p",Discovery Channel
+http://45.251.32.131:8096/DISCOVERY_HD/index.m3u8
+
 #EXTINF:-1 tvg-id="HarvestTV.in" tvg-name="Harvest TV" group-title="Religious" tvg-language="mal" tvg-quality="720p",Harvest TV
 https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvesttvlive1/bbb19eae240ec100af921d511efc86a0.sdp/index.m3u8
 

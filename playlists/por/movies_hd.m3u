@@ -5,9 +5,6 @@ https://stream.ichibansys.com:3230/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="AXN.br" tvg-name="AXN" group-title="Movies" tvg-language="por" tvg-quality="720p",AXN
 http://170.83.16.50/AXN/index.m3u8
 
-#EXTINF:-1 tvg-id="AXN.br" tvg-name="AXN" group-title="Movies" tvg-language="por" tvg-quality="720p",AXN
-https://streaming.sattvgo.com.br/AXN_HD/playlist.m3u8
-
 #EXTINF:-1 tvg-id="AXN.pt" tvg-name="AXN" group-title="Movies" tvg-language="por" tvg-quality="1080p",AXN
 http://188.115.15.121:8000/play/a02z
 
@@ -21,29 +18,8 @@ https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
 #EXTINF:-1 tvg-id="CineTerror.us" tvg-name="Cine Terror" group-title="Movies" tvg-language="por" tvg-quality="720p",Cine Terror
 https://jmp2.uk/plu-5f12111c9e6c2c00078ef3bb.m3u8
 
-#EXTINF:-1 tvg-id="Cinemax.br" tvg-name="Cinemax" group-title="Movies" tvg-language="por" tvg-quality="720p",Cinemax
-https://streaming.sattvgo.com.br/CINEMAX/playlist.m3u8
-
 #EXTINF:-1 tvg-id="FilmesSuspense.us" tvg-name="Filmes Suspense" group-title="Movies" tvg-language="por" tvg-quality="720p",Filmes Suspense
 https://jmp2.uk/plu-5f171d3442a0500007362f22.m3u8
-
-#EXTINF:-1 tvg-id="HBO.br" tvg-name="HBO" group-title="Movies;Series" tvg-language="por" tvg-quality="720p",HBO
-https://streaming.sattvgo.com.br/HBO/playlist.m3u8
-
-#EXTINF:-1 tvg-id="HBO2.br" tvg-name="HBO 2" group-title="Movies;Series" tvg-language="por" tvg-quality="720p",HBO 2
-https://streaming.sattvgo.com.br/HBO2/playlist.m3u8
-
-#EXTINF:-1 tvg-id="HBOMundi.br" tvg-name="HBO Mundi" group-title="Movies" tvg-language="por" tvg-quality="720p",HBO Mundi
-https://streaming.sattvgo.com.br/HBO_MUNDI_HD/playlist.m3u8
-
-#EXTINF:-1 tvg-id="HBOPop.br" tvg-name="HBO Pop" group-title="Movies" tvg-language="por" tvg-quality="720p",HBO Pop
-https://streaming.sattvgo.com.br/HBO_POP_HD/playlist.m3u8
-
-#EXTINF:-1 tvg-id="HBOSignature.br" tvg-name="HBO Signature" group-title="Movies" tvg-language="por" tvg-quality="720p",HBO Signature
-https://streaming.sattvgo.com.br/HBO_SIGNATURE/playlist.m3u8
-
-#EXTINF:-1 tvg-id="HBOPlus.br" tvg-name="HBO+" group-title="Movies" tvg-language="por" tvg-quality="720p",HBO+
-https://streaming.sattvgo.com.br/HBO_PLUS/playlist.m3u8
 
 #EXTINF:-1 tvg-id="KuriakosCine.pt" tvg-name="Kuriakos Cine" group-title="Movies" tvg-language="por" tvg-quality="1080p",Kuriakos Cine
 https://w2.manasat.com/kcine/smil:kcine.smil/playlist.m3u8
@@ -110,7 +86,4 @@ http://45.177.114.115/SONY_MOVIES/index.m3u8
 
 #EXTINF:-1 tvg-id="TelecineAction.br" tvg-name="Telecine Action" group-title="Movies" tvg-language="por" tvg-quality="1080p",Telecine Action
 http://46.151.196.223:14326
-
-#EXTINF:-1 tvg-id="WarnerChannel.us" tvg-name="Warner Channel" group-title="Movies" tvg-language="por" tvg-quality="720p",Warner Channel
-https://streaming.sattvgo.com.br/WARNER_HD/playlist.m3u8
 

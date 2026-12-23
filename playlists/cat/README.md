@@ -4,7 +4,7 @@
 
 Find free Catalan live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**48 channels · 70 stream entries**
+**47 channels · 69 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/cat/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 70 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/all.m3u` |
+| All channels | 69 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/all.m3u` |
 | HD | 59 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/hd.m3u` |
-| SD / unknown | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/sd.m3u` |
+| SD / unknown | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -35,7 +35,6 @@ Each list combines this language with a source category. Counts are stream entri
 | Comedy | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/comedy.m3u` |
 | Culture | 1 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/culture.m3u` |
 | General | 35 | 39 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/general.m3u` |
-| Legislative | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/legislative.m3u` |
 | Public | 16 | 38 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/public.m3u` |
 | Weather | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/cat/weather.m3u` |
 
@@ -67,7 +66,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Canal Taronja Comarques Centrals | CanalTaronjaComarquesCentrals.es | 1080p | 1 |
 | Canal Taronja Osona i Moianes | CanalTaronjaOsonaiMoianes.es | 1080p | 1 |
 | Canal Terrassa | CanalTerrassa.es | 1080p | 1 |
-| Corts Valencianes | CortsValencianes.es | 480p | 1 |
 | El 33 | El33.es | 1080p | 4 |
 | Emporda TV | EmpordaTV.es | 1080p | 1 |
 | Esport3 | Esport3.es | 1080p | 4 |

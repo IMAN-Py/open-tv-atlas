@@ -413,20 +413,11 @@ http://92.253.233.136/uploads/playlist.m3u8
 #EXTINF:-1 tvg-id="TelekanalRAI.ua" tvg-name="Telekanal RAI" group-title="General" tvg-language="ukr" tvg-quality="480p",Telekanal RAI
 https://stream.rai.ua/rai/stream.m3u8
 
-#EXTINF:-1 tvg-id="Televsesvit.ua" tvg-name="Televsesvit" group-title="Uncategorized" tvg-language="ukr" tvg-quality="1080p",Televsesvit
-https://televsesvit.cdn-04.cosmonova.net.ua/hls/televsesvit_ua_hi/index.m3u8
-
-#EXTINF:-1 tvg-id="Ternopil1.ua" tvg-name="Ternopil 1" group-title="News" tvg-language="ukr" tvg-quality="720p",Ternopil 1
-https://ott.columbus.te.ua/ternopil1/index.m3u8
-
 #EXTINF:-1 tvg-id="TET.ua" tvg-name="TET" group-title="Uncategorized" tvg-language="ukr" tvg-quality="1080p",TET
-http://edge01.cdn.omxx.net/live/ua/ua/unit/tet/index.m3u8
-
-#EXTINF:-1 tvg-id="TISTV.ua" tvg-name="TIS TV" group-title="Uncategorized" tvg-language="ukr" tvg-quality="720p",TIS TV
-https://cdn10.live-tv.cloud/riood/tisod-abr/riood/tisod720/playlist.m3u8
+http://edge02.cdn.omxx.net/live/ua/ua/unit/tet/index.m3u8
 
 #EXTINF:-1 tvg-id="TravelChannelEMEA.uk" tvg-name="Travel Channel EMEA" group-title="Travel" tvg-language="bul;ces;ell;eng;hun;rus;ukr" tvg-quality="720p",Travel Channel EMEA
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="TRKAleks.ua" tvg-name="TRK Aleks" group-title="Uncategorized" tvg-language="ukr" tvg-quality="576p",TRK Aleks
 http://46.46.112.223/live/livestream1.m3u8

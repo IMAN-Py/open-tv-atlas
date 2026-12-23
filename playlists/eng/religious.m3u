@@ -330,15 +330,6 @@ https://online.godstands.tv:5443/WebRTCApp/streams/EnglishStreaming.m3u8
 #EXTINF:-1 tvg-id="GodStandsTV.pk" tvg-name="God Stands TV" group-title="Religious" tvg-language="eng;urd" tvg-quality="480i",God Stands TV
 https://online.godstands.tv:5443/WebRTCApp/streams/mainlive.m3u8
 
-#EXTINF:-1 tvg-id="GODTV.uk" tvg-name="GOD TV" group-title="Religious" tvg-language="eng" tvg-quality="576p",GOD TV
-https://cdn.pishow.tv/ott/live/1391/master.m3u8
-
-#EXTINF:-1 tvg-id="GODTV.uk" tvg-name="GOD TV" group-title="Religious" tvg-language="eng" tvg-quality="396p",GOD TV
-https://d1msejlow1t3l4.cloudfront.net/211125/godtv/chunks.m3u8
-
-#EXTINF:-1 tvg-id="GODTVAsia.uk" tvg-name="GOD TV Asia" group-title="Religious" tvg-language="eng" tvg-quality="576p",GOD TV Asia
-https://d1msejlow1t3l4.cloudfront.net/211125/godtv/playlist.m3u8
-
 #EXTINF:-1 tvg-id="GodsLearningChannel.us" tvg-name="God's Learning Channel" group-title="Religious" tvg-language="eng" tvg-quality="480p",God's Learning Channel
 https://2-fss-1.streamhoster.com/pl_122/200562-1176456-1/playlist.m3u8
 
@@ -380,9 +371,6 @@ https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestusa/d57ffba6564caea2fee3f4085f19
 
 #EXTINF:-1 tvg-id="HeavenBoundTV.ke" tvg-name="Heaven Bound TV" group-title="Religious" tvg-language="eng" tvg-quality="480p",Heaven Bound TV
 https://goliveafrica.media:9998/live/62580b337c021/index.m3u8
-
-#EXTINF:-1 tvg-id="HisGraceTV.ke" tvg-name="His Grace TV" group-title="Religious" tvg-language="eng" tvg-quality="480p",His Grace TV
-https://goliveafrica.media:9998/live/6593c35f9c090/index.m3u8
 
 #EXTINF:-1 tvg-id="HomebaseTV.za" tvg-name="Homebase TV" group-title="Religious" tvg-language="afr;eng" tvg-quality="480p",Homebase TV
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_022/Stream/playlist.m3u8
@@ -652,9 +640,6 @@ https://customer-ujex1meek7koqd9x.cloudflarestream.com/6a46f90ca384c7419efdbef3f
 #EXTINF:-1 tvg-id="MuslimNetworkTV.us" tvg-name="Muslim Network TV" group-title="Religious" tvg-language="ara;eng" tvg-quality="480i",Muslim Network TV
 https://afghantv.app/hls2/muslimnetwork/index.m3u8
 
-#EXTINF:-1 tvg-id="MwangazaTV.ke" tvg-name="Mwangaza TV" group-title="Religious" tvg-language="eng" tvg-quality="720p",Mwangaza TV
-https://goliveafrica.media:9998/live/6516be24a6bac/index.m3u8
-
 #EXTINF:-1 tvg-id="MyRighteousTV.cm" tvg-name="My Righteous TV" group-title="Religious" tvg-language="eng" tvg-quality="576i",My Righteous TV
 https://live20.bozztv.com/ssh101/ssh101/myrighteous/playlist.m3u8
 
@@ -730,9 +715,6 @@ https://651c69fa2ff4e.streamlock.net/3707/live1/chunklist.m3u8
 #EXTINF:-1 tvg-id="SafeerTV.uk" tvg-name="Safeer TV" group-title="Religious" tvg-language="ara;eng" tvg-quality="1080p",Safeer TV
 https://cdn3.wowza.com/1/YStGZlJRdktzZkdK/VXROZWNW/hls/live/playlist.m3u8
 
-#EXTINF:-1 tvg-id="SaltTV.ug" tvg-name="Salt TV" group-title="Religious" tvg-language="eng;lug" tvg-quality="1080p",Salt TV
-https://live.salttelevision.com/app/stream/abr.m3u8
-
 #EXTINF:-1 tvg-id="SaltTV.ug" tvg-name="Salt TV" group-title="Religious" tvg-language="eng;lug" tvg-quality="576i",Salt TV
 https://stream.salttelevision.com/hls/stream.m3u8
 
@@ -741,9 +723,6 @@ https://ktismaservers.in:3902/live/salvationtvlive.m3u8
 
 #EXTINF:-1 tvg-id="SankhyaTV.tt" tvg-name="Sankhya TV" group-title="Religious" tvg-language="eng" tvg-quality="720p",Sankhya TV
 https://5c59fd5680a05.streamlock.net/live/_definst_/ngrp:SANKHYATV.stream_all/playlist.m3u8
-
-#EXTINF:-1 tvg-id="SayareTV.ke" tvg-name="Sayare TV" group-title="Religious" tvg-language="eng" tvg-quality="720p",Sayare TV
-https://goliveafrica.media:9998/live/636dedfa327d7/index.m3u8
 
 #EXTINF:-1 tvg-id="SBNTV.us" tvg-name="SBN TV" group-title="Religious" tvg-language="eng;spa" tvg-quality="720p",SBN TV
 https://watch.sardius.media/channels/Ea867F3e1F56B06/site_c5402f016A/live.m3u8

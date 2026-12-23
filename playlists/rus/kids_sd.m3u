@@ -41,9 +41,6 @@ https://streaming.televizor-24-tochka.ru/live/232.m3u8
 #EXTVLCOPT:http-user-agent=WINK/1.44.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL/variant.m3u8
 
-#EXTINF:-1 tvg-id="CarouselInternational.ru" tvg-name="Carousel International" group-title="Kids" tvg-language="rus" tvg-quality="576p",Carousel International
-https://fs.uplink.kz/karusel/mono.m3u8?token=onlinetv
-
 #EXTINF:-1 tvg-id="CartoonClassics.ru" tvg-name="Cartoon Classics" group-title="Kids" tvg-language="rus" tvg-quality="576i",Cartoon Classics
 http://88.218.242.237:8001/Cartoon_Classics
 
@@ -68,17 +65,11 @@ http://31.148.48.15/Mult/index.m3u8
 #EXTINF:-1 tvg-id="Mult.ru" tvg-name="Mult" group-title="Kids" tvg-language="kaz;rus" tvg-quality="576p",Mult
 http://flussonic.linkintel.ru/Mult/index.m3u8
 
-#EXTINF:-1 tvg-id="Mult.ru" tvg-name="Mult" group-title="Kids" tvg-language="rus" tvg-quality="576p",Mult
-https://fs.uplink.kz/mult/mono.m3u8?token=onlinetv
-
 #EXTINF:-1 tvg-id="Multimuzyka.ru" tvg-name="Mult i muzyka" group-title="Kids" tvg-language="rus" tvg-quality="576p",Mult i muzyka
 http://31.148.48.15/Multimuzika/index.m3u8
 
 #EXTINF:-1 tvg-id="Multilandia.ru" tvg-name="Multilandia" group-title="Kids" tvg-language="rus" tvg-quality="576p",Multilandia
 http://31.148.48.15/Multilandiya/index.m3u8
-
-#EXTINF:-1 tvg-id="Multilandia.ru" tvg-name="Multilandia" group-title="Kids" tvg-language="rus" tvg-quality="576p",Multilandia
-https://fs.uplink.kz/multilandia/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 tvg-id="RadostMoya.ru" tvg-name="Radost Moya" group-title="Kids" tvg-language="rus" tvg-quality="576p",Radost Moya
 http://31.148.48.15/Radost_moya/index.m3u8
@@ -125,7 +116,4 @@ https://live-3.otcnet.ru/Tiji/index.m3u8
 
 #EXTINF:-1 tvg-id="Unikum.ru" tvg-name="Unikum" group-title="Kids" tvg-language="rus" tvg-quality="576p",Unikum
 http://31.148.48.15/Detskiy/index.m3u8
-
-#EXTINF:-1 tvg-id="Vgostyakhuskazki.ru" tvg-name="V gostyakh u skazki" group-title="Kids" tvg-language="rus" tvg-quality="576p",V gostyakh u skazki
-https://fs.uplink.kz/v_gostyah_u_skazki/mono.m3u8?token=onlinetv
 

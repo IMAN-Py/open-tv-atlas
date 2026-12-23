@@ -4,7 +4,7 @@
 
 Find free Chinese live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**225 channels · 384 stream entries**
+**224 channels · 383 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/zho/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 384 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/all.m3u` |
-| HD | 198 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/hd.m3u` |
+| All channels | 383 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/all.m3u` |
+| HD | 197 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/hd.m3u` |
 | SD / unknown | 186 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/sd.m3u` |
 
 <a id="categories"></a>
@@ -27,7 +27,7 @@ Each list combines this language with a source category. Counts are stream entri
 | --- | ---: | ---: | --- |
 | Sports | 8 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/sports.m3u` |
 | Movies | 14 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/movies.m3u` |
-| News | 29 | 43 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/news.m3u` |
+| News | 28 | 43 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/news.m3u` |
 | Music | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/music.m3u` |
 | Kids | 10 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/kids.m3u` |
 | Documentary | 10 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/documentary.m3u` |
@@ -38,7 +38,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 10 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/culture.m3u` |
 | Education | 10 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/education.m3u` |
 | Family | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/family.m3u` |
-| General | 54 | 93 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/general.m3u` |
+| General | 54 | 92 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/general.m3u` |
 | Legislative | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/legislative.m3u` |
 | Lifestyle | 10 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/lifestyle.m3u` |
 | Outdoor | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/outdoor.m3u` |
@@ -80,7 +80,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | CCTV-17 | CCTV17.cn | 1080p | 1 |
 | CCTV-2 | CCTV2.cn | 720p | 1 |
 | CCTV-3 | CCTV3.cn | 720p | 1 |
-| CCTV-4 America | CCTV4America.cn | 576i, 576p | 2 |
+| CCTV-4 America | CCTV4America.cn | 576i | 1 |
 | CCTV-4 Asia | CCTV4Asia.cn | 720p | 1 |
 | CCTV-4 Europe | CCTV4Europe.cn | 576i | 2 |
 | CCTV-4K | CCTV4K.cn | 1080p | 1 |
@@ -160,7 +160,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Guangzhou TV | GuangzhouTV.cn | 576i | 1 |
 | Guizhou TV | GuizhouTV.cn | 2160p, 360p, 576p | 4 |
 | Hakka TV | HakkaTV.tw | 480i | 1 |
-| Harbin Comprehensive News Channel | HarbinComprehensiveNewsChannel.cn | 576i | 1 |
+| Harbin Comprehensive News Channel | HarbinComprehensiveNewsChannel.cn | 576i | 2 |
 | Harbin Movie Channel | HarbinMovieChannel.cn | 576i | 1 |
 | Hebei TV | HebeiTV.cn | 540p | 1 |
 | Hebi News Channel | HebiNewsChannel.cn | 480p | 1 |
@@ -247,7 +247,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | SJTV | SJTV.tw | 480i | 1 |
 | Taiwan Indigenous TV | TaiwanIndigenousTV.tw | 480i, 720p | 2 |
 | TDM Entertainment | TDMEntertainment.mo | 720p | 1 |
-| TDM Information | TDMInformation.mo | 720p | 1 |
 | TDM Ou Mun | TDMOuMun.mo | 720p | 2 |
 | TDM Sports | TDMSports.mo | 720p | 1 |
 | TDM-Macau Satellite | TDMMacauSatellite.mo | 720p | 1 |

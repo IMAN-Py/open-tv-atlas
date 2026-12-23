@@ -96,9 +96,6 @@ https://stream.hyperadio.nl/tv/master.m3u8
 #EXTINF:-1 tvg-id="HypeVisualRadio.nl" tvg-name="Hype Visual Radio" group-title="Music" tvg-language="eng;nld" tvg-quality="1080p",Hype Visual Radio
 https://streammix.alsolnet.com/hyperadio/live/playlist.m3u8
 
-#EXTINF:-1 tvg-id="JoeFM.be" tvg-name="Joe FM" group-title="Music" tvg-language="nld" tvg-quality="720p",Joe FM
-https://dpp-streamlive-plain.medialaancdn.be/joe_kijklive/plain/hls_hd.m3u8
-
 #EXTINF:-1 tvg-id="KanaalZ.be" tvg-name="Kanaal Z" group-title="Business" tvg-language="nld" tvg-quality="1080p",Kanaal Z
 https://d1hz1p2gea2zy4.cloudfront.net/live/rmgtv/RMG-TRENDSZNL-LIVE/index.m3u8
 
@@ -515,9 +512,6 @@ https://sincerecloud.stream/loadbalancer/public/J9EmQQGf.m3u8
 
 #EXTINF:-1 tvg-id="VIPTV.aw" tvg-name="VIP TV" group-title="Music" tvg-language="eng;nld;pap" tvg-quality="720p",VIP TV
 https://ed5ov1.live.opencaster.com/bkyqeDgfaukC/index.m3u8
-
-#EXTINF:-1 tvg-id="VozDiBonaireTV.bq" tvg-name="Voz Di Bonaire TV" group-title="Entertainment" tvg-language="nld;pap" tvg-quality="720p",Voz Di Bonaire TV
-https://tv.westream.cloud/VozdiBonaireTV/VozdiBonaireTV.m3u8
 
 #EXTINF:-1 tvg-id="WeertFMTV.nl" tvg-name="WeertFM TV" group-title="General" tvg-language="nld" tvg-quality="720p",WeertFM TV
 https://ms2.mx-cd.net/tv/151-573495/WeertFM_TV.smil/playlist.m3u8

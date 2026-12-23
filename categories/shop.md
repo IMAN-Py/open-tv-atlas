@@ -4,7 +4,7 @@
 
 Browse live shop channels from the iptv-org collection. Use the worldwide M3U playlist or choose a language below. English appears first, followed by Farsi, then the other available languages.
 
-**79 channels · 100 stream entries**
+**78 channels · 99 stream entries**
 
 ## All languages
 
@@ -24,7 +24,7 @@ https://iman-py.github.io/open-tv-atlas/categories/shop.m3u
 | [Greek](../playlists/ell/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/shop.m3u` |
 | [Italian](../playlists/ita/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/shop.m3u` |
 | [Japanese](../playlists/jpn/README.md) | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/jpn/shop.m3u` |
-| [Korean](../playlists/kor/README.md) | 15 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/shop.m3u` |
+| [Korean](../playlists/kor/README.md) | 14 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/shop.m3u` |
 | [Lao](../playlists/lao/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/lao/shop.m3u` |
 | [Polish](../playlists/pol/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/shop.m3u` |
 | [Portuguese](../playlists/por/README.md) | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/por/shop.m3u` |

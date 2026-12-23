@@ -4,7 +4,7 @@
 
 Find free Tamil live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**102 channels · 194 stream entries**
+**103 channels · 196 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/tam/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 194 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/all.m3u` |
-| HD | 80 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/hd.m3u` |
-| SD / unknown | 114 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/sd.m3u` |
+| All channels | 196 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/all.m3u` |
+| HD | 81 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/hd.m3u` |
+| SD / unknown | 115 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -31,7 +31,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Music | 11 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/music.m3u` |
 | Kids | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/kids.m3u` |
 | Documentary | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/documentary.m3u` |
-| Entertainment | 20 | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/entertainment.m3u` |
+| Entertainment | 21 | 34 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/entertainment.m3u` |
 | Comedy | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/comedy.m3u` |
 | Culture | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/culture.m3u` |
 | Family | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tam/family.m3u` |
@@ -62,6 +62,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | DD Tamil | DDTamil.in | 1080p, 576p | 3 |
 | Dharsan TV | DharsanTV.in | 720p | 1 |
 | Dhool TV | DhoolTV.in | 576p | 2 |
+| Discovery Channel | DiscoveryChannel.in | 1080p, 576p | 2 |
 | EET TV | EETTV.ca | 1080p | 1 |
 | Gem TV | GemTV.in | 720p | 1 |
 | Hebron TV | HebronTV.in | 1080p | 1 |

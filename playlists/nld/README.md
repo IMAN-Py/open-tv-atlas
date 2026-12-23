@@ -4,7 +4,7 @@
 
 Find free Dutch live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**190 channels · 229 stream entries**
+**188 channels · 227 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/nld/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 229 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/all.m3u` |
-| HD | 184 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/hd.m3u` |
+| All channels | 227 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/all.m3u` |
+| HD | 182 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/hd.m3u` |
 | SD / unknown | 45 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/sd.m3u` |
 
 <a id="categories"></a>
@@ -28,11 +28,11 @@ Each list combines this language with a source category. Counts are stream entri
 | Sports | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/sports.m3u` |
 | Movies | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/movies.m3u` |
 | News | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/news.m3u` |
-| Music | 27 | 38 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/music.m3u` |
+| Music | 26 | 37 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/music.m3u` |
 | Kids | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/kids.m3u` |
 | Documentary | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/documentary.m3u` |
 | Series | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/series.m3u` |
-| Entertainment | 11 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/entertainment.m3u` |
+| Entertainment | 10 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/entertainment.m3u` |
 | Business | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/business.m3u` |
 | Classic | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/classic.m3u` |
 | Culture | 4 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/culture.m3u` |
@@ -85,7 +85,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Hype Radio TV | HypeRadioTV.cw | 1080p | 1 |
 | Hype Visual Radio | HypeVisualRadio.nl | 1080p | 1 |
 | Ideaal TV | IdeaalTV.nl | 480p | 1 |
-| Joe FM | JoeFM.be | 720p | 1 |
 | Kanaal Z | KanaalZ.be | 1080p | 1 |
 | KempenTV | KempenTV.nl | 480p | 2 |
 | Klara | Klara.be | 720p | 4 |
@@ -224,7 +223,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | VAM TV | VAMTV.cw | 720p | 1 |
 | Vechtdal TV | VechtdalTV.nl | 480p | 1 |
 | VIP TV | VIPTV.aw | 480i, 720p | 2 |
-| Voz Di Bonaire TV | VozDiBonaireTV.bq | 720p | 1 |
 | Wavez FM | WavezFM.aw | 576i | 1 |
 | WeertFM TV | WeertFMTV.nl | 720p | 1 |
 | WOS | WOS.nl | 1080p | 3 |

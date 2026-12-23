@@ -4,7 +4,7 @@
 
 Find free Dari (Parsi) live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**13 channels · 15 stream entries**
+**12 channels · 14 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/prd/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/prd/all.m3u` |
-| HD | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/prd/hd.m3u` |
+| All channels | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/prd/all.m3u` |
+| HD | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/prd/hd.m3u` |
 | SD / unknown | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/prd/sd.m3u` |
 
 <a id="categories"></a>
@@ -28,7 +28,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/prd/movies.m3u` |
 | News | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/prd/news.m3u` |
 | Education | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/prd/education.m3u` |
-| General | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/prd/general.m3u` |
+| General | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/prd/general.m3u` |
 | Religious | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/prd/religious.m3u` |
 
 ## Included channels
@@ -42,7 +42,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Afghan Nobel Movies | AfghanNobelMovies.ca | 720p | 1 |
 | Afghan Nobel TV | AfghanNobelTV.ca | 720p | 1 |
 | Amu TV | AmuTV.us | 480i | 1 |
-| Bahar TV | BaharTV.af | 720p | 1 |
 | BBC News Pashto | BBCNewsPashto.uk | 720p | 2 |
 | Dunya Naw TV | DunyaNawTV.af | 576p | 1 |
 | Payam-e-Afghan TV | PayameAfghanTV.us | 480p | 1 |

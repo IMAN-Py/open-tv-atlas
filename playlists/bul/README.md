@@ -4,7 +4,7 @@
 
 Find free Bulgarian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**96 channels · 116 stream entries**
+**96 channels · 115 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/bul/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 116 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/all.m3u` |
-| HD | 40 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/hd.m3u` |
+| All channels | 115 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/all.m3u` |
+| HD | 39 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/hd.m3u` |
 | SD / unknown | 76 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/sd.m3u` |
 
 <a id="categories"></a>
@@ -45,7 +45,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Legislative | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/legislative.m3u` |
 | Lifestyle | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/lifestyle.m3u` |
 | Outdoor | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/outdoor.m3u` |
-| Relax | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/relax.m3u` |
+| Relax | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/relax.m3u` |
 | Religious | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/religious.m3u` |
 | Travel | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/travel.m3u` |
 
@@ -119,7 +119,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Max Sport 3 | MaxSport3.bg | 720p | 1 |
 | Max Sport 4 | MaxSport4.bg | 576i | 1 |
 | Movie Star | MovieStar.bg | 576i, 720p | 2 |
-| MyZen TV | MyZenTV.fr | 1080p, 720p | 2 |
+| MyZen TV | MyZenTV.fr | 720p | 1 |
 | National Geographic | NationalGeographic.bg | 576i | 1 |
 | National Geographic Wild | NationalGeographicWild.bg | 576i | 1 |
 | Nickelodeon | Nickelodeon.bg | 576i | 2 |

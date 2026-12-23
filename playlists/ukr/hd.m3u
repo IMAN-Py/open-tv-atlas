@@ -182,20 +182,11 @@ https://cdn15.live-tv.cloud/suspvin/1080i/playlist.m3u8
 #EXTINF:-1 tvg-id="Svarozhychy.ua" tvg-name="Svarozhychy" group-title="Entertainment" tvg-language="ukr" tvg-quality="1080p",Svarozhychy
 http://svarozhichi.cdn-03.cosmonova.net.ua/mobile-app/main/svarozhichi/master.m3u8
 
-#EXTINF:-1 tvg-id="Televsesvit.ua" tvg-name="Televsesvit" group-title="Uncategorized" tvg-language="ukr" tvg-quality="1080p",Televsesvit
-https://televsesvit.cdn-04.cosmonova.net.ua/hls/televsesvit_ua_hi/index.m3u8
-
-#EXTINF:-1 tvg-id="Ternopil1.ua" tvg-name="Ternopil 1" group-title="News" tvg-language="ukr" tvg-quality="720p",Ternopil 1
-https://ott.columbus.te.ua/ternopil1/index.m3u8
-
 #EXTINF:-1 tvg-id="TET.ua" tvg-name="TET" group-title="Uncategorized" tvg-language="ukr" tvg-quality="1080p",TET
-http://edge01.cdn.omxx.net/live/ua/ua/unit/tet/index.m3u8
-
-#EXTINF:-1 tvg-id="TISTV.ua" tvg-name="TIS TV" group-title="Uncategorized" tvg-language="ukr" tvg-quality="720p",TIS TV
-https://cdn10.live-tv.cloud/riood/tisod-abr/riood/tisod720/playlist.m3u8
+http://edge02.cdn.omxx.net/live/ua/ua/unit/tet/index.m3u8
 
 #EXTINF:-1 tvg-id="TravelChannelEMEA.uk" tvg-name="Travel Channel EMEA" group-title="Travel" tvg-language="bul;ces;ell;eng;hun;rus;ukr" tvg-quality="720p",Travel Channel EMEA
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="TRKIldana.ua" tvg-name="TRK Ildana" group-title="General" tvg-language="ukr" tvg-quality="720p",TRK Ildana
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:97.0) Gecko/20100101 Firefox/97.0

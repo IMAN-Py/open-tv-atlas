@@ -124,9 +124,6 @@ https://live20.bozztv.com/akamaissh101/ssh101/fsradiotv/playlist.m3u8
 #EXTINF:-1 tvg-id="FMPlusTV.cl" tvg-name="FM Plus TV" group-title="Music" tvg-language="spa" tvg-quality="720p",FM Plus TV
 https://v2.tustreaming.cl/fmplus/index.m3u8
 
-#EXTINF:-1 tvg-id="FMTV.uk" tvg-name="FMTV" group-title="Music" tvg-language="spa" tvg-quality="576i",FMTV
-https://s2.tvdatta.com:3307/hybrid/play.m3u8
-
 #EXTINF:-1 tvg-id="FolkloreTV.pe" tvg-name="Folklore TV" group-title="Music" tvg-language="spa" tvg-quality="720p",Folklore TV
 https://play.folkloretv.pe/StreamSD/index.m3u8
 
@@ -520,9 +517,6 @@ http://190.124.20.69/RumbaTV/index.m3u8
 #EXTINF:-1 tvg-id="RumbaTV.co" tvg-name="Rumba TV" group-title="Music" tvg-language="spa" tvg-quality="1080p",Rumba TV
 http://38.134.250.110:8000/play/a01p/index.m3u8
 
-#EXTINF:-1 tvg-id="RumbaTV.co" tvg-name="Rumba TV" group-title="Music" tvg-language="spa" tvg-quality="1080p",Rumba TV
-https://cdnbarinas.tvzamora.com/rumbatv/index.m3u8
-
 #EXTINF:-1 tvg-id="RumbaMixTV.pe" tvg-name="RumbaMix TV" group-title="Music" tvg-language="spa" tvg-quality="720p",RumbaMix TV
 https://live-evg5.tv360.bitel.com.pe/bitel/mixtvSRT/playlist.m3u8
 
@@ -543,9 +537,6 @@ https://tvcosta.gleeze.com/memfs/4d48db09-0b1e-4803-8da7-22be388bdd7e.m3u8
 
 #EXTINF:-1 tvg-id="ShowVenTV.ve" tvg-name="ShowVen TV" group-title="Culture;Music" tvg-language="spa" tvg-quality="480p",ShowVen TV
 http://200.59.191.177:8000/play/a0lf/index.m3u8
-
-#EXTINF:-1 tvg-id="ShowVenTV.ve" tvg-name="ShowVen TV" group-title="Culture;Music" tvg-language="spa" tvg-quality="720p",ShowVen TV
-https://cdnbarinas.tvzamora.com/showven/index.m3u8
 
 #EXTINF:-1 tvg-id="SiembraTV.do" tvg-name="Siembra TV" group-title="Music" tvg-language="spa" tvg-quality="720p",Siembra TV
 https://streamunoapp.com:3809/live/siembratvlive.m3u8
@@ -599,9 +590,6 @@ http://186.148.196.100:8000/play/a01s
 
 #EXTINF:-1 tvg-id="TeleHit.mx" tvg-name="TeleHit" group-title="Music" tvg-language="eng;spa" tvg-quality="576p",TeleHit
 http://200.115.120.1:8000/play/ca048/index.m3u8
-
-#EXTINF:-1 tvg-id="TeleHit.mx" tvg-name="TeleHit" group-title="Music" tvg-language="eng;spa" tvg-quality="1080p",TeleHit
-https://cdnbarinas.tvzamora.com/telehit/index.m3u8
 
 #EXTINF:-1 tvg-id="TelehitMusica.mx" tvg-name="Telehit Musica" group-title="Music" tvg-language="spa" tvg-quality="480i",Telehit Musica
 http://190.61.55.34:2401/play/a06t/index.m3u8

@@ -1,7 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="ANTV.ve" tvg-name="ANTV" group-title="Legislative" tvg-language="spa" tvg-quality="480p",ANTV
-https://cdnbarinas.tvzamora.com/antv/index.m3u8
-
 #EXTINF:-1 tvg-id="ATL26.us" tvg-name="ATL 26" group-title="Legislative" tvg-language="eng;spa" tvg-quality="480i",ATL 26
 https://securestream11.champds.com/LIVE/AtlantaGALIVE/AtlantaGALIVE.m3u8
 
@@ -31,9 +28,6 @@ https://congresodirecto.akamaized.net/hls/live/2038277/canal4/master.m3u8
 
 #EXTINF:-1 tvg-id="CongresodelosDiputados5.es" tvg-name="Congreso de los Diputados 5" group-title="Legislative" tvg-language="spa" tvg-quality="360p",Congreso de los Diputados 5
 https://congresodirecto.akamaized.net/hls/live/2038278/canal5/master.m3u8
-
-#EXTINF:-1 tvg-id="CortsValencianes.es" tvg-name="Corts Valencianes" group-title="Legislative" tvg-language="cat;spa" tvg-quality="480p",Corts Valencianes
-https://streamserver3.seneca.tv/cval_live/cdn_enc_3/master.m3u8
 
 #EXTINF:-1 tvg-id="SenadoTV.py" tvg-name="Senado TV" group-title="Legislative" tvg-language="spa" tvg-quality="576p",Senado TV
 https://vid.hls.protv.ro/liveibu6/liveibu6_highw/index.m3u8?1

@@ -4,7 +4,7 @@
 
 Find free Spanish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**2357 channels · 3248 stream entries**
+**2357 channels · 3245 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/spa/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 3248 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/all.m3u` |
-| HD | 2572 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/hd.m3u` |
+| All channels | 3245 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/all.m3u` |
+| HD | 2569 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/hd.m3u` |
 | SD / unknown | 676 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/sd.m3u` |
 
 <a id="categories"></a>
@@ -25,7 +25,7 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 73 | 116 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/sports.m3u` |
+| Sports | 73 | 113 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/sports.m3u` |
 | Movies | 104 | 149 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/movies.m3u` |
 | News | 133 | 223 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/news.m3u` |
 | Music | 201 | 231 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/music.m3u` |
@@ -892,7 +892,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Foro TV | ForoTV.pe | 576p | 1 |
 | Fortaleza TV | FortalezaTV.cl | 1080p | 1 |
 | FOX | FOX.mx | 1080i, 1080p | 2 |
-| FOX Central | FOXCentral.mx | 1080p | 6 |
+| FOX Central | FOXCentral.mx | 1080p | 3 |
 | Fox Deportes | FoxDeportes.us | 720p | 1 |
 | Fox Sports | FoxSports.ar | 1080i | 1 |
 | France 24 | France24.fr | 1080p, 360p, 576p, 720p | 11 |

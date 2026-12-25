@@ -69,6 +69,9 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=1544
 #EXTINF:-1 tvg-id="FORTTV.ug" tvg-name="FORT TV" group-title="Entertainment" tvg-language="eng" tvg-quality="480p",FORT TV
 https://fort.co-works.org/memfs/87017643-274a-4bc0-a786-7767a0d159c2.m3u8
 
+#EXTINF:-1 tvg-id="Fox.pl" tvg-name="Fox" group-title="Entertainment" tvg-language="eng" tvg-quality="576i",Fox
+http://edge02.cdn.omxx.net/live/pl/pl/fox/fox_hd/index.m3u8
+
 #EXTINF:-1 tvg-id="GameShowCentral.us" tvg-name="Game Show Central" group-title="Entertainment" tvg-language="eng" tvg-quality="480i",Game Show Central
 https://jmp2.uk/plu-62e90e8cb05d2b0007f10a61.m3u8
 
@@ -93,6 +96,9 @@ https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hl
 
 #EXTINF:-1 tvg-id="LogoPlutoTV.us" tvg-name="Logo Pluto TV" group-title="Entertainment" tvg-language="eng" tvg-quality="480i",Logo Pluto TV
 https://jmp2.uk/plu-5ce5a8954311f992edbe1da2.m3u8
+
+#EXTINF:-1 tvg-id="MeTV.us" tvg-name="MeTV" group-title="Entertainment" tvg-language="eng" tvg-quality="480i",MeTV
+https://sr-live-weigel1.akamaized.net/out/v1/ec1a82ca1e6b438daf35445bfbec9ad8/index_5.m3u8
 
 #EXTINF:-1 tvg-id="MoreTVDrama.us" tvg-name="More TV Drama" group-title="Entertainment" tvg-language="eng" tvg-quality="480i",More TV Drama
 https://jmp2.uk/plu-613260e4bdb71c00070d63fa.m3u8

@@ -4,7 +4,7 @@
 
 Find free cze live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**14 channels · 14 stream entries**
+**13 channels · 13 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/cze/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/cze/all.m3u` |
+| All channels | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/cze/all.m3u` |
 | HD | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/cze/hd.m3u` |
-| SD / unknown | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/cze/sd.m3u` |
+| SD / unknown | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/cze/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -26,7 +26,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/cze/sports.m3u` |
-| Movies | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/cze/movies.m3u` |
+| Movies | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/cze/movies.m3u` |
 | Documentary | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/cze/documentary.m3u` |
 | Series | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/cze/series.m3u` |
 
@@ -38,7 +38,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | --- | --- | --- | ---: |
 | Ballcasterz | Ballcasterz.cz | 576i | 1 |
 | BBC Earth | BBCEarth.uk | 576i | 1 |
-| Canal+ Action Europe | CanalPlusActionEurope.nl | 576i | 1 |
 | DVTV Extra | DVTVExtra.cz | 576i | 1 |
 | FILMBOX+ Comedy | FILMBOXPlusComedy.pl | 576i | 1 |
 | FILMBOX+ Emotion | FILMBOXPlusEmotion.pl | 576i | 1 |

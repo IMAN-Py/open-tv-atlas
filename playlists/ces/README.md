@@ -25,11 +25,11 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 9 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/sports.m3u` |
+| Sports | 8 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/sports.m3u` |
 | Movies | 9 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/movies.m3u` |
 | News | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/news.m3u` |
 | Music | 9 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/music.m3u` |
-| Kids | 9 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/kids.m3u` |
+| Kids | 10 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/kids.m3u` |
 | Documentary | 11 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/documentary.m3u` |
 | Entertainment | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/entertainment.m3u` |
 | Animation | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/animation.m3u` |
@@ -88,6 +88,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Investigation Discovery Europe | InvestigationDiscoveryEurope.us | 1080p | 1 |
 | JC1 | JC1.cz | 1080p | 1 |
 | Jihoceska televize | Jihoceskatelevize.cz | 1080p | 1 |
+| JimJam | JimJam.hu | 576i | 1 |
 | JimJam Europe | JimJamEurope.uk | 720p | 1 |
 | Kino Barrandov | KinoBarrandov.cz | 576i | 1 |
 | Love Nature | LoveNature.ca | 1080p, 576i, 720p | 7 |
@@ -119,7 +120,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Spektrum Home | SpektrumHome.cz | 576i | 1 |
 | Sport1 | Sport1.cz | 576i | 2 |
 | Sport2 | Sport2.cz | 576i | 2 |
-| Sporty TV | SportyTV.cz | 576i | 1 |
 | Televize Prerov | TelevizePrerov.cz | 1080p | 1 |
 | Televize Seznam | TelevizeSeznam.cz | 1080p | 1 |
 | The Fishing &amp; Hunting Channel | TheFishingHuntingChannel.hu | 1080i, 576i | 2 |

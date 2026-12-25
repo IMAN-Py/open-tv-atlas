@@ -52,6 +52,12 @@ http://185.9.2.18/chid_391/mono.m3u8
 #EXTINF:-1 tvg-id="AlJadeed.lb" tvg-name="Al Jadeed" group-title="General" tvg-language="ara" tvg-quality="540p",Al Jadeed
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/al_jadeed/live.livx/playlist.m3u8
 
+#EXTINF:-1 tvg-id="AlKaheraWalNas.eg" tvg-name="Al Kahera Wal Nas" group-title="General" tvg-language="ara" tvg-quality="576p",Al Kahera Wal Nas
+http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas/index.m3u8
+
+#EXTINF:-1 tvg-id="AlKaheraWalNas2.eg" tvg-name="Al Kahera Wal Nas 2" group-title="General" tvg-language="ara" tvg-quality="576p",Al Kahera Wal Nas 2
+http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas_2/index.m3u8
+
 #EXTINF:-1 tvg-id="AlMaghribia.ma" tvg-name="Al Maghribia" group-title="General" tvg-language="ara" tvg-quality="1080p",Al Maghribia
 http://185.9.2.18/chid_205/index.m3u8
 
@@ -124,8 +130,38 @@ https://ammantv-live.ercdn.net/ammantvhd/ammantvhd.m3u8
 #EXTINF:-1 tvg-id="AmmanTV.jo" tvg-name="Amman TV" group-title="General" tvg-language="ara" tvg-quality="720p",Amman TV
 https://htvnksdtmy.erbvr.com/ammantvhd/ammantvhd.m3u8
 
+#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="ara;eng;ind;kor;rus;spa;zho" tvg-quality="1080p",Arirang TV
+http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="ara;eng;ind;kor;rus;spa;zho" tvg-quality="720p",Arirang TV
+http://amdlive-ch02.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="ara;eng;ind;kor;rus;spa;zho" tvg-quality="720p",Arirang TV
+http://amdlive-ch03.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="ara;eng;ind;kor;rus;spa;zho" tvg-quality="720p",Arirang TV
+http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="ara;eng;ind;kor;rus;spa;zho" tvg-quality="720p",Arirang TV
+https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="ara;eng;ind;kor;rus;spa;zho" tvg-quality="720p",Arirang TV
+https://amdlive-ch02-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="ara;eng;ind;kor;rus;spa;zho" tvg-quality="720p",Arirang TV
+https://amdlive-ch03-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="ara;eng;ind;kor;rus;spa;zho" tvg-quality="576p",Arirang TV
+https://cdn-01.bonus-tv.ru/arirang_edge/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="ara;eng;ind;kor;rus;spa;zho" tvg-quality="480i",Arirang TV
+https://dash3.antik.sk/live/test_arirang/playlist.m3u8
+
 #EXTINF:-1 tvg-id="AttessiaTV.tn" tvg-name="Attessia TV" group-title="General" tvg-language="ara" tvg-quality="576p",Attessia TV
 http://edge02.cdn.omxx.net/live/ar/tn/xx/attessia/index.m3u8
+
+#EXTINF:-1 tvg-id="BahiaTV.dz" tvg-name="Bahia TV" group-title="General" tvg-language="ara" tvg-quality="1080p",Bahia TV
+http://edge02.cdn.omxx.net/live/ar/dz/xx/bahia/index.m3u8
 
 #EXTINF:-1 tvg-id="BahrainInternational.bh" tvg-name="Bahrain International" group-title="General" tvg-language="ara;eng" tvg-quality="1080p",Bahrain International
 http://edge02.cdn.omxx.net/live/ar/bh/xx/bahrain_international/index.m3u8
@@ -374,9 +410,6 @@ https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=12830
 #EXTINF:-1 tvg-id="RojavaTV.sy" tvg-name="Rojava TV" group-title="General" tvg-language="ara;kur" tvg-quality="1080p",Rojava TV
 https://hlspackager.akamaized.net/live/DB/ROJAVA_HD/HLS/ROJAVA_HD.m3u8
 
-#EXTINF:-1 tvg-id="RoyaTV.jo" tvg-name="Roya TV" group-title="General" tvg-language="ara" tvg-quality="1080p",Roya TV
-https://live.kwikmotion.com/royatvpublic/royatv.smil/playlist.m3u8
-
 #EXTINF:-1 tvg-id="SBC.sa" tvg-name="SBC" group-title="General" tvg-language="ara" tvg-quality="1080p",SBC
 https://m3u8-byte.alwaysdata.net/live/1.m3u8
 
@@ -419,6 +452,9 @@ https://strhlslb01.streamakaci.tv/str_tchad_tchad/str_tchad_multi/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TelvzaTV.tn" tvg-name="Telvza TV" group-title="General" tvg-language="ara" tvg-quality="720p",Telvza TV
 http://edge02.cdn.omxx.net/live/ar/tn/xx/telvza/index.m3u8
+
+#EXTINF:-1 tvg-id="TeN.eg" tvg-name="TeN" group-title="General" tvg-language="ara" tvg-quality="576p",TeN
+http://edge02.cdn.omxx.net/live/ar/eg/xx/ten/index.m3u8
 
 #EXTINF:-1 tvg-id="TunisnaTV.tn" tvg-name="Tunisna TV" group-title="General" tvg-language="ara;fra" tvg-quality="576p",Tunisna TV
 http://edge02.cdn.omxx.net/live/ar/tn/xx/tunisna/index.m3u8

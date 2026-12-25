@@ -12,9 +12,6 @@ http://zntx.dyndns.org:8085/hls/disney.m3u8
 #EXTINF:-1 tvg-id="Gloob.br" tvg-name="Gloob" group-title="Kids" tvg-language="por" tvg-quality="576p",Gloob
 http://45.235.0.78/Gloob/playlist.m3u8
 
-#EXTINF:-1 tvg-id="GloobWeb.br" tvg-name="Gloob Web" group-title="Kids" tvg-language="por" tvg-quality="576i",Gloob Web
-https://vs20.live.opencaster.com/globiosat_73a904af/index.m3u8
-
 #EXTINF:-1 tvg-id="Nickelodeon.br" tvg-name="Nickelodeon" group-title="Kids" tvg-language="por" tvg-quality="480p",Nickelodeon
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8

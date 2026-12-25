@@ -152,6 +152,9 @@ https://moymir.ru/hls/onair.m3u8
 #EXTINF:-1 tvg-id="NSHomeShopping.kr" tvg-name="NS Home Shopping" group-title="Shop" tvg-language="kor" tvg-quality="720p",NS Home Shopping
 https://livestream.nsmall.com/IPHONE/nsmallMobile.m3u8
 
+#EXTINF:-1 tvg-id="NSShopPlus.kr" tvg-name="NS Shop+" group-title="Shop" tvg-language="kor" tvg-quality="720p",NS Shop+
+https://shoppstream.nsmall.com/IPHONE/mobile.m3u8
+
 #EXTINF:-1 tvg-id="OnTV4U.us" tvg-name="OnTV4U" group-title="Shop" tvg-language="eng" tvg-quality="1080p",OnTV4U
 https://ontv4u-orka.b-cdn.net/ONTV4U-ORKA/index.m3u8
 
@@ -242,9 +245,6 @@ https://cdn-shop-lc-01.vos360.video/Content/HLS_HLS/Live/channel(ShopLCStirrTV)/
 #EXTINF:-1 tvg-id="ShopLC.us" tvg-name="Shop LC" group-title="Shop" tvg-language="eng" tvg-quality="576p",Shop LC
 https://tvsen3.aynaott.com/zZ6EndAn/index.m3u8
 
-#EXTINF:-1 tvg-id="ShopOnTV.ro" tvg-name="Shop On TV" group-title="Shop" tvg-language="ron" tvg-quality="576i",Shop On TV
-https://vs2131.vcdn.biz/83fb49b0104556c361dcb36ea95fd934_megogo/live/hls/b/700_2490_4000/u_sid/0/o/183161731/rsid/e9596a33-a050-4b9b-8272-e207bba1bb6d/u_uid/0/u_vod/0/u_device/cms_webandroid/u_devicekey/_site_mobile/lip/86.120.126.73*asn/u_srvc/109126/u_did/web_00eb8979dc50e08f4572830b5a96f2db28ddd9581263144fcb95c26c90424491/type.live/chunklist-sid3820389301482790180-b4000000.m3u8
-
 #EXTINF:-1 tvg-id="ShoppingLive.ru" tvg-name="Shopping Live" group-title="Shop" tvg-language="rus" tvg-quality="576p",Shopping Live
 http://serv30.vintera.tv:8081/shoppinglive/shoppinglive_stream/playlist.m3u8
 
@@ -278,9 +278,6 @@ https://tuso.cdn-01.cosmonova.net.ua/hls/tuso_ua.m3u8
 
 #EXTINF:-1 tvg-id="TVSConsumerDirect.us" tvg-name="TVS Consumer Direct" group-title="Shop" tvg-language="eng" tvg-quality="720p",TVS Consumer Direct
 https://rpn.bozztv.com/gusa/gusa-ConsumerDirect/index.m3u8
-
-#EXTINF:-1 tvg-id="TVSN.au" tvg-name="TVSN" group-title="Shop" tvg-language="eng" tvg-quality="1080p",TVSN
-https://tvsnhlslivetest.akamaized.net/hls/live/2034711/TVSN-MSL4/master.m3u8
 
 #EXTINF:-1 tvg-id="TVSNBeauty.au" tvg-name="TVSN Beauty" group-title="Shop" tvg-language="eng" tvg-quality="1080p",TVSN Beauty
 https://live-tvsn.simplestreamcdn.com/live12/tvsnbeauty/bitrate1.isml/.m3u8

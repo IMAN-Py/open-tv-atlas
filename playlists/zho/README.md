@@ -4,7 +4,7 @@
 
 Find free Chinese live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**224 channels · 383 stream entries**
+**236 channels · 404 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/zho/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 383 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/all.m3u` |
-| HD | 197 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/hd.m3u` |
-| SD / unknown | 186 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/sd.m3u` |
+| All channels | 404 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/all.m3u` |
+| HD | 204 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/hd.m3u` |
+| SD / unknown | 200 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,20 +25,21 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 8 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/sports.m3u` |
-| Movies | 14 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/movies.m3u` |
-| News | 28 | 43 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/news.m3u` |
+| Sports | 9 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/sports.m3u` |
+| Movies | 18 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/movies.m3u` |
+| News | 29 | 52 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/news.m3u` |
 | Music | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/music.m3u` |
 | Kids | 10 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/kids.m3u` |
 | Documentary | 10 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/documentary.m3u` |
-| Entertainment | 11 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/entertainment.m3u` |
+| Series | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/series.m3u` |
+| Entertainment | 13 | 18 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/entertainment.m3u` |
 | Animation | 3 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/animation.m3u` |
 | Business | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/business.m3u` |
 | Classic | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/classic.m3u` |
 | Culture | 10 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/culture.m3u` |
 | Education | 10 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/education.m3u` |
 | Family | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/family.m3u` |
-| General | 54 | 92 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/general.m3u` |
+| General | 55 | 101 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/general.m3u` |
 | Legislative | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/legislative.m3u` |
 | Lifestyle | 10 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/lifestyle.m3u` |
 | Outdoor | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/outdoor.m3u` |
@@ -59,6 +60,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Angel TV | AngelTV.in | 720p | 1 |
 | Anhui TV | AnhuiTV.cn | 1080p | 1 |
 | Anshun Comprehensive News Channel | AnshunComprehensiveNewsChannel.cn | 576i | 1 |
+| Arirang TV | ArirangTV.kr | 1080p, 480i, 576p, 720p | 9 |
 | BabyFirst | BabyFirst.us | 720p | 1 |
 | Baicheng TV | BaichengTV.cn | 576i | 1 |
 | Beautiful Life TV | BeautifulLifeTV.tw | 720p | 1 |
@@ -102,6 +104,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | CCTV-Weapon &amp; Technology | CCTVWeaponTechnology.cn | 1080p | 1 |
 | CCTV-Women&#x27;s Fashion | CCTVWomensFashion.cn | 1080p, 576p | 2 |
 | CCTV-World Geography | CCTVWorldGeography.cn | 1080p | 1 |
+| Celestial Classic Movies | CelestialClassicMovies.hk | 576i | 1 |
 | Celestial Movies | CelestialMovies.hk | 576i | 1 |
 | CETV-1 | CETV1.cn | 576p | 1 |
 | CETV-2 | CETV2.cn | 576p | 1 |
@@ -127,6 +130,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | CND Film Discovery Channel | CNDFilmDiscoveryChannel.cn | 576i, 576p | 2 |
 | CND Film Middle School Channel | CNDFilmMiddleSchoolChannel.cn | 576i | 2 |
 | CreaTV Channel 15 | CreaTVChannel15.us | 720p | 1 |
+| CTi Entertainment | CTiEntertainment.tw | 480i | 1 |
 | CTi Variety | CTiVariety.tw | 720p | 1 |
 | CTS News | CTSNews.tw | 480i | 1 |
 | DaAi 1 | DaAi1.tw | 720p | 1 |
@@ -141,7 +145,9 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Dunhuang TV | DunhuangTV.cn | 1080p | 1 |
 | EBC Financial News | EBCFinancialNews.tw | 1080p | 1 |
 | EBC Foreign Movie | EBCForeignMovie.tw | 480i | 1 |
+| EBC Movie | EBCMovie.tw | 480i | 1 |
 | EBC News | EBCNews.tw | 1080p | 1 |
+| EBC Variety | EBCVariety.tw | 480i | 1 |
 | Fengshang Shopping Channel | FengshangShoppingChannel.cn | 1080p | 1 |
 | FTV | FTV.tw | 720p | 1 |
 | FTV One | FTVOne.tw | 720p | 1 |
@@ -211,6 +217,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Nei Monggol TV | NeiMonggolTV.cn | 1080i, 576i, 576p, 960p | 5 |
 | Nei Monggol TV 2 Mongolian Culture Channel | NeiMonggolTV2MongolianCultureChannel.cn | 1080i, 576i | 2 |
 | Ningxia Satellite Channel | NingxiaSatelliteChannel.cn | 540p, 576p | 6 |
+| now Baogu Movies | nowBaoguMovies.hk | 576i | 1 |
+| now Chinese Drama Channel | nowChineseDramaChannel.hk | 576i | 1 |
 | NTD TV | NTDTV.us | 1080p, 480i, 720p | 3 |
 | NTD TV Asia-Pacific | NTDTVAsiaPacific.us | 480i | 1 |
 | NTD TV Canada | NTDTVCanada.us | 480i | 2 |
@@ -260,7 +268,12 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TV2 | TV2.my | 1080p | 1 |
 | TVBS News | TVBSNews.tw | 480i | 1 |
 | TVBS-Asia | TVBSAsia.tw | 1080p | 1 |
-| ViuTV | ViuTV.hk | 1080i | 1 |
+| Videoland Drama | VideolandDrama.tw | 480i | 1 |
+| Videoland Max TV | VideolandMaxTV.tw | 480i | 1 |
+| Videoland Movie | VideolandMovie.tw | 480i | 1 |
+| Videoland Sports | VideolandSports.tw | 480i | 1 |
+| ViuTV | ViuTV.hk | 1080i, 576i | 2 |
+| ViuTVsix | ViuTVsix.hk | 576i | 1 |
 | VoA TV China | VoATVChina.cn | 1080p | 1 |
 | WCETV Digital Channel 31.8 | WCETVDigitalChannel318.us | 576i | 1 |
 | WXTV | WXTV.tw | 480p | 1 |

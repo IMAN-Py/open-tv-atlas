@@ -32,6 +32,9 @@ https://xumo-drct-ch812-n4996.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 tvg-id="beINSportsEnglish1.qa" tvg-name="beIN Sports English 1" group-title="Sports" tvg-language="eng" tvg-quality="1080p",beIN Sports English 1
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8
 
+#EXTINF:-1 tvg-id="beINSportsUSA.us" tvg-name="beIN Sports USA" group-title="Sports" tvg-language="eng" tvg-quality="1080p",beIN Sports USA
+http://edge02.cdn.omxx.net/live/en/us/unit/bein_sports/index.m3u8
+
 #EXTINF:-1 tvg-id="beINSPORTSXTRA.us" tvg-name="beIN SPORTS XTRA" group-title="Sports" tvg-language="eng" tvg-quality="1080p",beIN SPORTS XTRA
 https://bein-beinxtrasports-firetv.amagi.tv/playlist.m3u8
 
@@ -70,6 +73,9 @@ https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8
 
 #EXTINF:-1 tvg-id="CBSSportsHQ.us" tvg-name="CBS Sports HQ" group-title="Sports" tvg-language="eng" tvg-quality="1080p",CBS Sports HQ
 https://propee33f9c2.airspace-cdn.cbsivideo.com/index.m3u8
+
+#EXTINF:-1 tvg-id="CBSSportsNetworkUSA.us" tvg-name="CBS Sports Network USA" group-title="Sports" tvg-language="eng" tvg-quality="1080p",CBS Sports Network USA
+http://edge02.cdn.omxx.net/live/en/us/unit/cbs_sports_network/index.m3u8
 
 #EXTINF:-1 tvg-id="CricketGold.au" tvg-name="Cricket Gold" group-title="Sports" tvg-language="eng" tvg-quality="1080p",Cricket Gold
 https://d382r3rgbxdixq.cloudfront.net/scheduler/scheduleMaster/418.m3u8
@@ -274,6 +280,9 @@ https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdX
 #EXTINF:-1 tvg-id="GolazoNetwork.us" tvg-name="Golazo Network" group-title="Sports" tvg-language="eng" tvg-quality="720p",Golazo Network
 https://jmp2.uk/plu-63a0e33a45264d000850ed7e.m3u8
 
+#EXTINF:-1 tvg-id="GolfChannel.us" tvg-name="Golf Channel" group-title="Sports" tvg-language="eng" tvg-quality="1080p",Golf Channel
+http://edge02.cdn.omxx.net/live/en/us/unit/golf_channel/index.m3u8
+
 #EXTINF:-1 tvg-id="HardKnocks.ca" tvg-name="Hard Knocks" group-title="Sports" tvg-language="eng" tvg-quality="1080p",Hard Knocks
 https://d3uyzhwvmemdyf.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/HardKnocks-PLEX/121.m3u8
 
@@ -306,6 +315,9 @@ https://jmp2.uk/plu-5e66968a70f34c0007d050be.m3u8
 
 #EXTINF:-1 tvg-id="MLB.us" tvg-name="MLB" group-title="Sports" tvg-language="eng" tvg-quality="1080p",MLB
 https://pb-2y9ox4r1fy550.akamaized.net/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MLBNetwork.us" tvg-name="MLB Network" group-title="Sports" tvg-language="eng;spa" tvg-quality="1080p",MLB Network
+http://edge02.cdn.omxx.net/live/en/us/unit/mlb_network/index.m3u8
 
 #EXTINF:-1 tvg-id="MMATVcom.ru" tvg-name="MMA-TV.com" group-title="Sports" tvg-language="eng;rus" tvg-quality="1080p",MMA-TV.com
 https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
@@ -355,6 +367,12 @@ https://pb-5pdyic0cu7tri.akamaized.net/NBA.m3u8
 #EXTINF:-1 tvg-id="NBATVCanada.ca" tvg-name="NBA TV Canada" group-title="Sports" tvg-language="eng" tvg-quality="1080p",NBA TV Canada
 http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8
 
+#EXTINF:-1 tvg-id="NBCSportsBoston.us" tvg-name="NBC Sports Boston" group-title="Sports" tvg-language="eng" tvg-quality="1080p",NBC Sports Boston
+http://edge02.cdn.omxx.net/live/en/us/unit/nbc_sports_boston/index.m3u8
+
+#EXTINF:-1 tvg-id="NBCSportsCaliforniaPlus.us" tvg-name="NBC Sports California Plus" group-title="Sports" tvg-language="eng" tvg-quality="1080p",NBC Sports California Plus
+http://edge02.cdn.omxx.net/live/en/us/unit/nbc_sports_california/index.m3u8
+
 #EXTINF:-1 tvg-id="NBCSportsNOW.us" tvg-name="NBC Sports NOW" group-title="Sports" tvg-language="eng" tvg-quality="1080p",NBC Sports NOW
 https://d1m1xk35ma8qfl.cloudfront.net/master.m3u8
 
@@ -384,6 +402,12 @@ http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
 
 #EXTINF:-1 tvg-id="NFLNetwork.us" tvg-name="NFL Network" group-title="Sports" tvg-language="eng" tvg-quality="1080p",NFL Network
 http://edge02.cdn.omxx.net/live/en/us/unit/nfl_network/index.m3u8
+
+#EXTINF:-1 tvg-id="NFLRedZone.us" tvg-name="NFL RedZone" group-title="Sports" tvg-language="eng" tvg-quality="1080p",NFL RedZone
+http://edge02.cdn.omxx.net/live/en/us/unit/nfl_redzone/index.m3u8
+
+#EXTINF:-1 tvg-id="NHLNetwork.us" tvg-name="NHL Network" group-title="Sports" tvg-language="eng" tvg-quality="1080p",NHL Network
+http://edge02.cdn.omxx.net/live/en/us/unit/nhl_network/index.m3u8
 
 #EXTINF:-1 tvg-id="NHLNetwork.us" tvg-name="NHL Network" group-title="Sports" tvg-language="eng" tvg-quality="1080p",NHL Network
 https://nhl-firetv.amagi.tv/playlist.m3u8
@@ -777,6 +801,9 @@ https://unbeaten-tcl.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="USANetwork.us" tvg-name="USA Network" group-title="Comedy;Movies;Series;Sports" tvg-language="eng" tvg-quality="720p",USA Network
 http://200.32.231.178/USA_NETWORK/index.m3u8
 
+#EXTINF:-1 tvg-id="USANetwork.us" tvg-name="USA Network" group-title="Comedy;Movies;Series;Sports" tvg-language="eng" tvg-quality="1080p",USA Network
+http://edge02.cdn.omxx.net/live/en/us/unit/usa_network/index.m3u8
+
 #EXTINF:-1 tvg-id="Willow.us" tvg-name="Willow" group-title="Sports" tvg-language="eng" tvg-quality="720p",Willow
 https://tvsen5.aynaott.com/willowhd/index.m3u8
 
@@ -818,6 +845,9 @@ https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae0
 
 #EXTINF:-1 tvg-id="WorldPokerTour.us" tvg-name="World Poker Tour" group-title="Sports" tvg-language="eng" tvg-quality="1080p",World Poker Tour
 https://pb-41uwb26l8gvwx.akamaized.net/World_Poker_Tour.m3u8
+
+#EXTINF:-1 tvg-id="WWENetwork.us" tvg-name="WWE Network" group-title="Sports" tvg-language="eng" tvg-quality="1080p",WWE Network
+http://edge02.cdn.omxx.net/live/en/us/unit/wwe_network/index.m3u8
 
 #EXTINF:-1 tvg-id="XFCTV.us" tvg-name="XFC TV" group-title="Sports" tvg-language="eng" tvg-quality="720p",XFC TV
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2247

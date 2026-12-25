@@ -100,6 +100,9 @@ http://88.212.7.14/live/amc_hun/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://88.212.7.14/live/test_amc_25p/playlist.m3u8
 
+#EXTINF:-1 tvg-id="AMCEurope.uk" tvg-name="AMC Europe" group-title="Movies" tvg-language="spa" tvg-quality="1080p",AMC Europe
+http://edge02.cdn.omxx.net/live/en/us/unit/amc_hd/index.m3u8
+
 #EXTINF:-1 tvg-id="AMCEurope.uk" tvg-name="AMC Europe" group-title="Movies" tvg-language="spa" tvg-quality="720p",AMC Europe
 http://edge02.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8
 
@@ -114,9 +117,6 @@ https://amc-rushbyamc-1-us.vizio.wurl.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AmediaHit.ru" tvg-name="Amedia Hit" group-title="Movies;Series" tvg-language="rus" tvg-quality="720p",Amedia Hit
 http://31.148.48.15/Amedia_HIT_HD/index.m3u8
-
-#EXTINF:-1 tvg-id="AmediaHit.ru" tvg-name="Amedia Hit" group-title="Movies;Series" tvg-language="rus" tvg-quality="576p",Amedia Hit
-http://flussonic.linkintel.ru/amedia-hit/index.m3u8
 
 #EXTINF:-1 tvg-id="AmediaPremium.ru" tvg-name="Amedia Premium" group-title="Movies;Series" tvg-language="rus" tvg-quality="720p",Amedia Premium
 http://31.148.48.15/Amedia_Premium_HD/index.m3u8
@@ -480,9 +480,6 @@ http://edge02.cdn.omxx.net/live/ru/ru/unit/hollywood_hd/index.m3u8
 #EXTINF:-1 tvg-id="CanalPlusActionEurope.nl" tvg-name="Canal+ Action Europe" group-title="Movies" tvg-language="slk" tvg-quality="720p",Canal+ Action Europe
 http://151.80.18.177:86/Canal+_Family_HD/index.m3u8
 
-#EXTINF:-1 tvg-id="CanalPlusActionEurope.nl" tvg-name="Canal+ Action Europe" group-title="Movies" tvg-language="cze" tvg-quality="576i",Canal+ Action Europe
-http://46.149.191.219:9106/play/a01g
-
 #EXTINF:-1 tvg-id="CanalPlusBoxOffice.fr" tvg-name="Canal+ Box Office" group-title="Movies" tvg-language="fra" tvg-quality="1080p",Canal+ Box Office
 http://edge02.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8
 
@@ -500,6 +497,9 @@ http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub
 
 #EXTINF:-1 tvg-id="CCTVTheFirstTheater.cn" tvg-name="CCTV-The First Theater" group-title="Movies" tvg-language="zho" tvg-quality="1080p",CCTV-The First Theater
 http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub
+
+#EXTINF:-1 tvg-id="CelestialClassicMovies.hk" tvg-name="Celestial Classic Movies" group-title="Movies" tvg-language="ind;zho" tvg-quality="576i",Celestial Classic Movies
+http://70.39.201.210/gatt/?id=gat%3A%3Acccm
 
 #EXTINF:-1 tvg-id="CelestialMovies.hk" tvg-name="Celestial Movies" group-title="Movies" tvg-language="zho" tvg-quality="576i",Celestial Movies
 http://103.58.160.157:8278/720-CELESTIALMOVIES/playlist.m3u8
@@ -671,9 +671,6 @@ https://cdn4.skygo.mn/live/disk1/CinemaTV/HLSv3-FTA/CinemaTV.m3u8
 #EXTINF:-1 tvg-id="Cinema.ru" tvg-name="Cinema" group-title="Movies" tvg-language="rus" tvg-quality="576i",Cinema
 http://catchup.videoline.ru/cinema/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Cinema.ru" tvg-name="Cinema" group-title="Movies" tvg-language="rus" tvg-quality="576p",Cinema
-http://flussonic.linkintel.ru/cinema/index.m3u8
-
 #EXTINF:-1 tvg-id="Cinema1.ae" tvg-name="Cinema 1" group-title="Movies" tvg-language="ara" tvg-quality="540p",Cinema 1
 http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8
 
@@ -682,9 +679,6 @@ http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8
 
 #EXTINF:-1 tvg-id="CinemaOneGlobal.ph" tvg-name="Cinema One Global" group-title="Movies" tvg-language="eng;tgl" tvg-quality="720p",Cinema One Global
 http://edge02.cdn.omxx.net/live/ar/ae/osn/c1/index.m3u8
-
-#EXTINF:-1 tvg-id="CineMaraton.ro" tvg-name="CineMaraton" group-title="Movies" tvg-language="ron" tvg-quality="480p",CineMaraton
-https://live.colatvromania.com/cinemaraton/manifest
 
 #EXTINF:-1 tvg-id="CinemaratonPlus.ro" tvg-name="Cinemaraton Plus" group-title="Movies" tvg-language="ron" tvg-quality="1080i",Cinemaraton Plus
 https://hls02ns.antenaplay.ro/hls/cinemaraton-plus-hd/index.m3u8
@@ -707,9 +701,6 @@ http://88.212.15.50/live/test_cinemax2_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="Cinemax2.cz" tvg-name="Cinemax 2" group-title="Movies" tvg-language="ron" tvg-quality="576i",Cinemax 2
 https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/xmas2/usergendxt1v8klq6rnd.m3u8
 
-#EXTINF:-1 tvg-id="Cinemax2CentralEurope.hu" tvg-name="Cinemax 2 Central Europe" group-title="Movies" tvg-language="eng" tvg-quality="576i",Cinemax 2 Central Europe
-http://193.33.39.108:9009/play/a024
-
 #EXTINF:-1 tvg-id="CinemaxAsia.sg" tvg-name="Cinemax Asia" group-title="Movies" tvg-language="cmn;eng" tvg-quality="1080p",Cinemax Asia
 http://125.227.210.55:1001/VideoInput/play.ts
 
@@ -721,9 +712,6 @@ https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/107/107.mpd
 
 #EXTINF:-1 tvg-id="CinemaxAsia.sg" tvg-name="Cinemax Asia" group-title="Movies" tvg-language="eng" tvg-quality="720p",Cinemax Asia
 https://tinyurl.com/44efw2rx
-
-#EXTINF:-1 tvg-id="CinemaxCentralEurope.hu" tvg-name="Cinemax Central Europe" group-title="Movies" tvg-language="eng" tvg-quality="576i",Cinemax Central Europe
-http://193.33.39.108:9023/play/a01b
 
 #EXTINF:-1 tvg-id="CinemaxClassics.us" tvg-name="Cinemax Classics" group-title="Movies" tvg-language="eng" tvg-quality="1080p",Cinemax Classics
 http://23.237.104.106:8080/USA_5STARMAX/index.m3u8
@@ -855,6 +843,9 @@ https://dqi7ayt2o24fn.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="EBCForeignMovie.tw" tvg-name="EBC Foreign Movie" group-title="Movies" tvg-language="zho" tvg-quality="480i",EBC Foreign Movie
 http://111.59.139.85:11888/tsfile/live/1217_1.m3u8?key=txiptv
 
+#EXTINF:-1 tvg-id="EBCMovie.tw" tvg-name="EBC Movie" group-title="Movies" tvg-language="zho" tvg-quality="480i",EBC Movie
+http://70.39.201.210/gatt/?id=gat%3A%3Aebc-movie
+
 #EXTINF:-1 tvg-id="EbonyTVbyLionsgate.us" tvg-name="Ebony TV by Lionsgate" group-title="Movies;Series" tvg-language="eng" tvg-quality="1080p",Ebony TV by Lionsgate
 https://amg00353-lionsgatestudios-amg00353c11-xumo-us-2108.playouts.now.amagi.tv/EbonyTV-pl/playlist.m3u8
 
@@ -946,6 +937,9 @@ https://s3.ideationtec.live/Filmax/Filmax.m3u8
 #EXTINF:-1 tvg-id="Filmazia.pk" tvg-name="Filmazia" group-title="Movies" tvg-language="eng" tvg-quality="576p",Filmazia
 http://103.250.28.74:8000/play/a02k/index.m3u8
 
+#EXTINF:-1 tvg-id="FILMBOXPlusAction.pl" tvg-name="FILMBOX+ Action" group-title="Movies" tvg-language="eng" tvg-quality="720p",FILMBOX+ Action
+http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_action/index.m3u8
+
 #EXTINF:-1 tvg-id="FILMBOXPlusComedy.pl" tvg-name="FILMBOX+ Comedy" group-title="Movies" tvg-language="cze" tvg-quality="576i",FILMBOX+ Comedy
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://88.212.15.50/live/test_filmbox_family_atk_1200/playlist.m3u8
@@ -953,6 +947,9 @@ http://88.212.15.50/live/test_filmbox_family_atk_1200/playlist.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusComedy.pl" tvg-name="FILMBOX+ Comedy" group-title="Movies" tvg-language="hun" tvg-quality="576p",FILMBOX+ Comedy
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://88.212.15.50/live/test_filmbox_family_hun_atk_1200/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FILMBOXPlusComedy.pl" tvg-name="FILMBOX+ Comedy" group-title="Movies" tvg-language="pol" tvg-quality="720p",FILMBOX+ Comedy
+http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_family/index.m3u8
 
 #EXTINF:-1 tvg-id="FILMBOXPlusComedy.pl" tvg-name="FILMBOX+ Comedy" group-title="Movies" tvg-language="eng" tvg-quality="576i",FILMBOX+ Comedy
 https://nosignal1.antenaplay.ro/hls/fb-comedy-hd/index.m3u8
@@ -968,6 +965,9 @@ http://88.212.15.50/live/test_film_boxextra_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusEmotion.pl" tvg-name="FILMBOX+ Emotion" group-title="Movies" tvg-language="hun" tvg-quality="1080p",FILMBOX+ Emotion
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://88.212.15.50/live/test_filmbox_extra_hd_hun_atk_1200/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FILMBOXPlusEmotion.pl" tvg-name="FILMBOX+ Emotion" group-title="Movies" tvg-language="pol" tvg-quality="720p",FILMBOX+ Emotion
+http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_extra/index.m3u8
 
 #EXTINF:-1 tvg-id="FILMBOXPlusEmotion.pl" tvg-name="FILMBOX+ Emotion" group-title="Movies" tvg-language="eng" tvg-quality="720p",FILMBOX+ Emotion
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
@@ -1464,9 +1464,6 @@ http://31.148.48.15/Kino_TV/index.m3u8
 http://31.148.48.15/Kino_TV_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="KinoTV.ru" tvg-name="Kino TV" group-title="Movies" tvg-language="rus" tvg-quality="576p",Kino TV
-http://flussonic.linkintel.ru/kino-tv/index.m3u8
-
-#EXTINF:-1 tvg-id="KinoTV.ru" tvg-name="Kino TV" group-title="Movies" tvg-language="rus" tvg-quality="576p",Kino TV
 https://vod.tuva.ru/kinotv/index.m3u8
 
 #EXTINF:-1 tvg-id="Kinoman.ru" tvg-name="Kinoman" group-title="Movies" tvg-language="rus" tvg-quality="576p",Kinoman
@@ -1846,6 +1843,12 @@ https://hls02ns.antenaplay.ro/hls/nostalgia-hd/index.m3u8
 
 #EXTINF:-1 tvg-id="NovosilkyTV.ua" tvg-name="Novosilky TV" group-title="Movies" tvg-language="rus" tvg-quality="720p",Novosilky TV
 https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8
+
+#EXTINF:-1 tvg-id="nowBaoguMovies.hk" tvg-name="now Baogu Movies" group-title="Movies" tvg-language="zho" tvg-quality="576i",now Baogu Movies
+http://70.39.201.210/gatt/?id=gat%3A%3Anow-baogu-y
+
+#EXTINF:-1 tvg-id="nowBaoguSuperstars.hk" tvg-name="now Baogu Superstars" group-title="Movies" tvg-language="yue" tvg-quality="576i",now Baogu Superstars
+http://70.39.201.210/gatt/?id=gat%3A%3Anow-superstars-y
 
 #EXTINF:-1 tvg-id="ONMovies.vn" tvg-name="ON Movies" group-title="Movies" tvg-language="vie" tvg-quality="720p",ON Movies
 https://freem3u.xyz/api/live/play.m3u8?vid=181
@@ -2551,6 +2554,9 @@ https://stream.smotrim.ru/hls/fasttv03/playlist_3.m3u8
 #EXTINF:-1 tvg-id="Smotrim100Klassika.ru" tvg-name="Smotrim 100% Klassika" group-title="Classic;Movies" tvg-language="rus" tvg-quality="1080p",Smotrim 100% Klassika
 https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8
 
+#EXTINF:-1 tvg-id="Somos.es" tvg-name="Somos" group-title="Movies" tvg-language="spa" tvg-quality="576i",Somos
+http://edge02.cdn.omxx.net/live/es/es/unit/somos/index.m3u8
+
 #EXTINF:-1 tvg-id="SonarBangla.in" tvg-name="Sonar Bangla" group-title="Movies" tvg-language="ben" tvg-quality="360p",Sonar Bangla
 https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8
 
@@ -2876,6 +2882,9 @@ http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcomedy/playlist.m3u8
 #EXTINF:-1 tvg-id="USANetwork.us" tvg-name="USA Network" group-title="Comedy;Movies;Series;Sports" tvg-language="eng" tvg-quality="720p",USA Network
 http://200.32.231.178/USA_NETWORK/index.m3u8
 
+#EXTINF:-1 tvg-id="USANetwork.us" tvg-name="USA Network" group-title="Comedy;Movies;Series;Sports" tvg-language="eng" tvg-quality="1080p",USA Network
+http://edge02.cdn.omxx.net/live/en/us/unit/usa_network/index.m3u8
+
 #EXTINF:-1 tvg-id="VFilmHits.se" tvg-name="V Film Hits" group-title="Movies" tvg-language="swe" tvg-quality="1080p",V Film Hits
 http://edge02.cdn.omxx.net/live/se/se/unit/v_film_hits/index.m3u8
 
@@ -2931,6 +2940,9 @@ http://138.201.201.47/playlist.php?id=viasat_comedy
 #EXTINF:-1 tvg-id="ViasatKinoWorld.ua" tvg-name="Viasat Kino World" group-title="Movies" tvg-language="rus" tvg-quality="576i",Viasat Kino World
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://138.201.201.47/playlist.php?id=viasat_world
+
+#EXTINF:-1 tvg-id="VideolandMovie.tw" tvg-name="Videoland Movie" group-title="Movies" tvg-language="zho" tvg-quality="480i",Videoland Movie
+http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-movie
 
 #EXTINF:-1 tvg-id="vijuTV1000.ru" tvg-name="viju TV1000" group-title="Movies" tvg-language="rus" tvg-quality="576p",viju TV1000
 http://185.121.1.163:8083/TV1000/index.m3u8
@@ -3001,6 +3013,9 @@ https://stmv6.voxtvhd.com.br/cineclasico/cineclasico/playlist.m3u8
 #EXTINF:-1 tvg-id="XtremaTerror.ar" tvg-name="Xtrema Terror" group-title="Movies" tvg-language="spa" tvg-quality="576i",Xtrema Terror
 #EXTVLCOPT:http-referrer=https://xtrematv.com/?p=1456
 https://stmv6.voxtvhd.com.br/cineterror/cineterror/playlist.m3u8
+
+#EXTINF:-1 tvg-id="XTRM.es" tvg-name="XTRM" group-title="Movies" tvg-language="spa" tvg-quality="1080p",XTRM
+http://edge02.cdn.omxx.net/live/es/es/unit/xtrm_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="ZBCinema.in" tvg-name="ZB Cinema" group-title="Classic;Movies" tvg-language="ben" tvg-quality="1080p",ZB Cinema
 https://server.zillarbarta.com/ZBCINEMA/index.m3u8

@@ -5,6 +5,9 @@ http://181.78.8.199:8000/play/a0fo/index.m3u8
 #EXTINF:-1 tvg-id="ATL26.us" tvg-name="ATL 26" group-title="Legislative" tvg-language="eng;spa" tvg-quality="480i",ATL 26
 https://securestream11.champds.com/LIVE/AtlantaGALIVE/AtlantaGALIVE.m3u8
 
+#EXTINF:-1 tvg-id="Canal8.hn" tvg-name="Canal 8" group-title="Legislative" tvg-language="spa" tvg-quality="720p",Canal 8
+https://streaming.onnethn.com/TNH/index.m3u8
+
 #EXTINF:-1 tvg-id="Canal9CongresodelaRepublica.gt" tvg-name="Canal 9 Congreso de la Republica" group-title="Legislative" tvg-language="spa" tvg-quality="576i",Canal 9 Congreso de la Republica
 http://200.115.96.61:9090/play/a0l2/index.m3u8
 

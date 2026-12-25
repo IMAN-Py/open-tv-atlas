@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="AMCLiving.es" tvg-name="AMC Living" group-title="Lifestyle;Travel" tvg-language="spa" tvg-quality="576i",AMC Living
+http://edge02.cdn.omxx.net/live/es/es/unit/decasa/index.m3u8
+
 #EXTINF:-1 tvg-id="ArubaTV.aw" tvg-name="Aruba.TV" group-title="Travel" tvg-language="eng;spa" tvg-quality="1080p",Aruba.TV
 https://cdn01.setar.aw/Canal49/canal49/playlist.m3u8
 
@@ -179,6 +182,9 @@ http://31.148.48.15/Teleputeshestviya/index.m3u8
 
 #EXTINF:-1 tvg-id="Teletur.do" tvg-name="Teletur" group-title="Travel" tvg-language="spa" tvg-quality="720p",Teletur
 https://fox.hostlagarto.com:8081/teleturtv/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-id="TravelChannel.us" tvg-name="Travel Channel" group-title="Travel" tvg-language="eng" tvg-quality="1080p",Travel Channel
+http://edge02.cdn.omxx.net/live/en/us/unit/travel_channel/index.m3u8
 
 #EXTINF:-1 tvg-id="TravelChannelEMEA.uk" tvg-name="Travel Channel EMEA" group-title="Travel" tvg-language="bul;ces;ell;eng;hun;rus;ukr" tvg-quality="720p",Travel Channel EMEA
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8

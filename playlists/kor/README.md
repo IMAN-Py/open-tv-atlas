@@ -4,7 +4,7 @@
 
 Find free Korean live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**79 channels · 93 stream entries**
+**81 channels · 105 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/kor/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 93 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/all.m3u` |
-| HD | 60 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/hd.m3u` |
-| SD / unknown | 33 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/sd.m3u` |
+| All channels | 105 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/all.m3u` |
+| HD | 70 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/hd.m3u` |
+| SD / unknown | 35 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -27,16 +27,16 @@ Each list combines this language with a source category. Counts are stream entri
 | --- | ---: | ---: | --- |
 | Sports | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/sports.m3u` |
 | Movies | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/movies.m3u` |
-| News | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/news.m3u` |
+| News | 3 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/news.m3u` |
 | Music | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/music.m3u` |
 | Kids | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/kids.m3u` |
 | Entertainment | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/entertainment.m3u` |
 | Culture | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/culture.m3u` |
 | Education | 8 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/education.m3u` |
-| General | 30 | 42 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/general.m3u` |
+| General | 31 | 53 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/general.m3u` |
 | Legislative | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/legislative.m3u` |
 | Religious | 7 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/religious.m3u` |
-| Shop | 14 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/shop.m3u` |
+| Shop | 15 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/shop.m3u` |
 
 ## Included channels
 
@@ -46,6 +46,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | --- | --- | --- | ---: |
 | ABN | ABN.kr | 720p | 1 |
 | Arirang Radio | ArirangRadio.kr | 720p | 5 |
+| Arirang TV | ArirangTV.kr | 1080p, 480i, 576p, 720p | 11 |
 | BabyFirst | BabyFirst.us | 720p | 1 |
 | BBS TV | BBSTV.kr | 1080p | 1 |
 | BTN TV | BTNTV.kr | 1080p | 1 |
@@ -109,6 +110,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | NBS | NBS.kr | 720p | 1 |
 | NHTV | NHTV.kr | 720p | 1 |
 | NS Home Shopping | NSHomeShopping.kr | 720p | 1 |
+| NS Shop+ | NSShopPlus.kr | 720p | 1 |
 | OUN | OUN.kr | 1080p | 1 |
 | Persiana Korea | PersianaKorea.fr | 576i | 1 |
 | RTV | RTV.kr | 720p | 1 |

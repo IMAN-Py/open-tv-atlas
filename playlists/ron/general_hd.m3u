@@ -41,6 +41,9 @@ https://cdn.streamnet.pro/musceltv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="NasulTV.ro" tvg-name="Nasul TV" group-title="General" tvg-language="ron" tvg-quality="720p",Nasul TV
 https://live.nasul.tv/live/stream.m3u8
 
+#EXTINF:-1 tvg-id="PrimaTV.ro" tvg-name="Prima TV" group-title="General" tvg-language="ron" tvg-quality="1080i",Prima TV
+http://edge02.cdn.omxx.net/live/ro/ro/unit/prima_tv/index.m3u8
+
 #EXTINF:-1 tvg-id="PROFI24TV.ro" tvg-name="PROFI 24 TV" group-title="General" tvg-language="ron" tvg-quality="720p",PROFI 24 TV
 https://live.ro24tv.ro/hls/stream.m3u8
 

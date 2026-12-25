@@ -4,7 +4,7 @@
 
 Find free German live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**291 channels · 383 stream entries**
+**291 channels · 390 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/deu/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 383 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/all.m3u` |
+| All channels | 390 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/all.m3u` |
 | HD | 291 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/hd.m3u` |
-| SD / unknown | 92 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/sd.m3u` |
+| SD / unknown | 99 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -27,9 +27,9 @@ Each list combines this language with a source category. Counts are stream entri
 | --- | ---: | ---: | --- |
 | Sports | 19 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/sports.m3u` |
 | Movies | 12 | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/movies.m3u` |
-| News | 5 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/news.m3u` |
+| News | 5 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/news.m3u` |
 | Music | 25 | 30 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/music.m3u` |
-| Kids | 14 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/kids.m3u` |
+| Kids | 15 | 18 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/kids.m3u` |
 | Documentary | 12 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/documentary.m3u` |
 | Series | 17 | 22 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/series.m3u` |
 | Entertainment | 11 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/entertainment.m3u` |
@@ -39,9 +39,9 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/culture.m3u` |
 | Education | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/education.m3u` |
 | Family | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/family.m3u` |
-| General | 56 | 95 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/general.m3u` |
+| General | 56 | 96 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/general.m3u` |
 | Legislative | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/legislative.m3u` |
-| Lifestyle | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/lifestyle.m3u` |
+| Lifestyle | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/lifestyle.m3u` |
 | Outdoor | 3 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/outdoor.m3u` |
 | Religious | 11 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/religious.m3u` |
 | Shop | 10 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/shop.m3u` |
@@ -85,10 +85,11 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Bibel TV Musik | BibelTVMusik.de | 720p | 1 |
 | BIG BROTHER CLASSIC | BIGBROTHERCLASSIC.de | 720p | 1 |
 | BLK Regional TV | BLKRegionalTV.de | 1080p | 3 |
-| BR Fernsehen | BRFernsehen.de | 1080p, 720p | 2 |
+| BR Fernsehen | BRFernsehen.de | 1080p, 360p, 720p | 4 |
 | Canal Alpha Jura | CanalAlphaJura.ch | 1080p | 1 |
 | Canal Alpha Neuchatel | CanalAlphaNeuchatel.ch | 1080p | 1 |
 | Cartoon Network CEE | CartoonNetworkCEE.uk | 576i | 1 |
+| Cartoonito CEE | CartoonitoCEE.uk | 576p | 1 |
 | CC Pluto TV | CCPlutoTV.de | 720p | 1 |
 | Chaos City | ChaosCity.us | 576i | 1 |
 | Comedy Central | ComedyCentral.de | 576i | 1 |
@@ -103,7 +104,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | DHA | DHA.tr | 720p | 1 |
 | Die Neue Zeit TV | DieNeueZeitTV.ch | 576p | 1 |
 | Disney TV | DisneyTV.de | 576p | 1 |
-| DMAX | DMAX.de | 576p | 2 |
+| DMAX | DMAX.de | 576p | 1 |
 | DMF | DMF.de | 1080p | 1 |
 | Dokusat | Dokusat.de | 1080p | 1 |
 | Drake &amp; Josh | DrakeJosh.de | 720p | 1 |
@@ -156,7 +157,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | MC TV | MCTV.de | 720p | 1 |
 | McLeods Tochter | McLeodsTochter.de | 720p | 1 |
 | MDF.1 | MDF1.de | 1080p | 1 |
-| MDR Fernsehen | MDRFernsehen.de | 1080p, 576i | 4 |
+| MDR Fernsehen | MDRFernsehen.de | 1080p, 360p, 576i | 5 |
 | Meteonews | Meteonews.ch | 1080p | 1 |
 | More Than Sports TV | MoreThanSportsTV.de | 1080p | 1 |
 | Moviedome | Moviedome.us | 720p | 1 |
@@ -249,7 +250,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | R9 | R9.at | 720p | 1 |
 | Radio 21 TV | Radio21TV.de | 720p | 1 |
 | Radio 3i | Radio3i.ch | 720p | 1 |
-| Radio Bremen Fernsehen | RadioBremenFernsehen.de | 1080p | 1 |
+| Radio Bremen Fernsehen | RadioBremenFernsehen.de | 1080p, 360p | 2 |
 | Radio Weser TV Bremen | RadioWeserTVBremen.de | 576p | 2 |
 | Rai Sudtirol | RaiSudtirol.it | 1080p | 1 |
 | RAN1 | RAN1.de | 1080p | 2 |
@@ -266,7 +267,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Rockland TV | RocklandTV.de | 480p | 1 |
 | RT DE | RTDE.de | 1080p | 2 |
 | RTL | RTL.de | 576i | 1 |
-| RTL Super | RTLSuper.de | 576p | 1 |
 | RTL Zwee | RTLZwee.lu | 1080p | 1 |
 | RTL Zwei | RTLZwei.de | 540p, 576i, 576p | 3 |
 | RTLup | RTLup.de | 576p | 1 |
@@ -279,7 +279,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Sachsen Fernsehen Dresden | SachsenFernsehenDresden.de | 1080p | 1 |
 | Sachsen Fernsehen Leipzig | SachsenFernsehenLeipzig.de | 1080p | 1 |
 | Salve TV | SalveTV.de | 720p | 1 |
-| SAT.1 Gold | SAT1Gold.de | 576p | 1 |
+| SAT.1 Gold | SAT1Gold.de | 576p | 2 |
 | Schladming-Dachstein TV | SchladmingDachsteinTV.at | 720p | 1 |
 | Seenluft24 | Seenluft24.de | 1080p | 1 |
 | Sender Neu Jerusalem | SenderNeuJerusalem.de | 576p | 1 |
@@ -311,7 +311,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | SWR Fernsehen Rheinland-Pfalz | SWRFernsehenRheinlandPfalz.de | 720p | 1 |
 | tagesschau24 | tagesschau24.de | 720p | 1 |
 | Takeshi&#x27;s Castle | TakeshisCastle.de | 720p | 1 |
-| TELE 5 | TELE5.de | 576p | 1 |
+| TELE 5 | TELE5.de | 576p | 2 |
 | Tele M1 | TeleM1.ch | 720p | 1 |
 | TeleZuri | TeleZuri.ch | 720p | 1 |
 | teltOwkanal | teltOwkanal.de | 1080p | 1 |
@@ -331,12 +331,12 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Uppera Balkan | UpperaBalkan.at | 720p | 1 |
 | Volksmusik TV | VolksmusikTV.de | 1080p | 1 |
 | VOX | VOX.de | 576i | 1 |
-| Voxup | Voxup.de | 576p | 1 |
+| Voxup | Voxup.de | 576p | 2 |
 | W24 | W24.at | 720p | 1 |
 | WDR 1 Live | WDR1Live.de | 720p | 2 |
 | WDR Fernsehen | WDRFernsehen.de | 576i, 720p | 13 |
 | wedotv Big Stories | wedotvBigStories.ch | 1080p, 720p | 2 |
-| WELT | WELT.de | 576i | 1 |
+| WELT | WELT.de | 576i, 576p | 2 |
 | Welt der Wunder TV | WeltderWunderTV.de | 576p | 1 |
 | World of Freesports | WorldofFreesports.de | 1080p | 1 |
 | World Poker Tour | WorldPokerTour.us | 576i | 1 |

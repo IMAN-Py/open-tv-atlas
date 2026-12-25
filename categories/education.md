@@ -37,7 +37,8 @@ https://iman-py.github.io/open-tv-atlas/categories/education.m3u
 | [Malayalam](../playlists/mal/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/mal/education.m3u` |
 | [Mongolian](../playlists/mon/README.md) | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/mon/education.m3u` |
 | [Pashto](../playlists/pus/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pus/education.m3u` |
-| [Portuguese](../playlists/por/README.md) | 22 | 28 | `https://iman-py.github.io/open-tv-atlas/playlists/por/education.m3u` |
+| [Polish](../playlists/pol/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/education.m3u` |
+| [Portuguese](../playlists/por/README.md) | 21 | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/por/education.m3u` |
 | [Romanian](../playlists/ron/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/education.m3u` |
 | [Russian](../playlists/rus/README.md) | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/education.m3u` |
 | [Spanish](../playlists/spa/README.md) | 38 | 43 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/education.m3u` |

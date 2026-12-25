@@ -111,6 +111,9 @@ https://videoserver.tmcreativos.com:19360/amazonicatv/amazonicatv.m3u8
 #EXTINF:-1 tvg-id="AMCBreak.es" tvg-name="AMC Break" group-title="Entertainment" tvg-language="spa" tvg-quality="540p",AMC Break
 http://edge02.cdn.omxx.net/live/es/es/unit/blaze/index.m3u8
 
+#EXTINF:-1 tvg-id="AMCLiving.es" tvg-name="AMC Living" group-title="Lifestyle;Travel" tvg-language="spa" tvg-quality="576i",AMC Living
+http://edge02.cdn.omxx.net/live/es/es/unit/decasa/index.m3u8
+
 #EXTINF:-1 tvg-id="AMCSeriesLatinAmerica.us" tvg-name="AMC Series Latin America" group-title="Series" tvg-language="spa" tvg-quality="480i",AMC Series Latin America
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://45.5.118.231:5001/stream/41/index.m3u8
@@ -153,6 +156,12 @@ https://stream1.sersat.com/hls/argentinisima.m3u8
 
 #EXTINF:-1 tvg-id="AricaTV.cl" tvg-name="Arica TV" group-title="General" tvg-language="spa" tvg-quality="480p",Arica TV
 https://5eff35271151c.streamlock.net:1936/8002/8002/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="ara;eng;ind;kor;rus;spa;zho" tvg-quality="576p",Arirang TV
+https://cdn-01.bonus-tv.ru/arirang_edge/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="ara;eng;ind;kor;rus;spa;zho" tvg-quality="480i",Arirang TV
+https://dash3.antik.sk/live/test_arirang/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Asomavision.ec" tvg-name="Asomavision" group-title="Religious" tvg-language="spa" tvg-quality="614p",Asomavision
 https://asomatv.cloud-ip.cc/livestream/stream.m3u8
@@ -904,6 +913,9 @@ https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/HBO_Xtreme/chunks.m3u8
 #EXTINF:-1 tvg-id="HispanTV.ir" tvg-name="Hispan TV" group-title="News" tvg-language="spa" tvg-quality="576i",Hispan TV
 https://cdnlive.presstv.ir/live/smil:live.smil/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Historia.es" tvg-name="Historia" group-title="Entertainment" tvg-language="spa" tvg-quality="576p",Historia
+http://edge02.cdn.omxx.net/live/es/es/unit/historia/index.m3u8
+
 #EXTINF:-1 tvg-id="HistoryLatinAmerica.us" tvg-name="History Latin America" group-title="Documentary" tvg-language="spa" tvg-quality="480i",History Latin America
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/37.m3u8
 
@@ -1472,6 +1484,9 @@ https://server.asilivehd.com/live/canal4tv.m3u8
 #EXTINF:-1 tvg-id="SemillitasTV.us" tvg-name="Semillitas TV" group-title="Uncategorized" tvg-language="spa" tvg-quality="576p",Semillitas TV
 http://45.5.117.99:8000/play/a0g3/index.m3u8
 
+#EXTINF:-1 tvg-id="SemillitasTV.us" tvg-name="Semillitas TV" group-title="Uncategorized" tvg-language="spa" tvg-quality="480p",Semillitas TV
+https://streaming.onnethn.com/SEMILLITAS/index.m3u8
+
 #EXTINF:-1 tvg-id="SenadoTV.py" tvg-name="Senado TV" group-title="Legislative" tvg-language="spa" tvg-quality="576p",Senado TV
 https://vid.hls.protv.ro/liveibu6/liveibu6_highw/index.m3u8?1
 
@@ -1510,6 +1525,9 @@ https://5ff3d9babae13.streamlock.net/8000/8000/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SoloBailalo.cl" tvg-name="Solo Bailalo" group-title="Music" tvg-language="spa" tvg-quality="480p",Solo Bailalo
 https://5ff3d9babae13.streamlock.net/8016/8016/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Somos.es" tvg-name="Somos" group-title="Movies" tvg-language="spa" tvg-quality="576i",Somos
+http://edge02.cdn.omxx.net/live/es/es/unit/somos/index.m3u8
 
 #EXTINF:-1 tvg-id="SomosEntreRios.ar" tvg-name="Somos Entre Rios" group-title="Culture;Family;General" tvg-language="spa" tvg-quality="360p",Somos Entre Rios
 https://live20.bozztv.com/akamaissh101/ssh101/somosentrerios/playlist.m3u8
@@ -2024,6 +2042,9 @@ https://media.streambrothers.com:19360/8308/8308.m3u8
 
 #EXTINF:-1 tvg-id="WarnerChannel.us" tvg-name="Warner Channel" group-title="Movies" tvg-language="spa" tvg-quality="480i",Warner Channel
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/68.m3u8
+
+#EXTINF:-1 tvg-id="WarnerTV.es" tvg-name="Warner TV" group-title="Uncategorized" tvg-language="eng;spa" tvg-quality="576i",Warner TV
+http://edge02.cdn.omxx.net/live/es/es/unit/warner_tv/index.m3u8
 
 #EXTINF:-1 tvg-id="WataVision.ve" tvg-name="Wata Vision" group-title="General" tvg-language="spa" tvg-quality="576i",Wata Vision
 https://live20.bozztv.com/giatv/giatv-watavision/watavision/chunks.m3u8

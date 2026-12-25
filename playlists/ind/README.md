@@ -4,7 +4,7 @@
 
 Find free Indonesian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**131 channels · 201 stream entries**
+**133 channels · 211 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/ind/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 201 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/all.m3u` |
-| HD | 132 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/hd.m3u` |
-| SD / unknown | 69 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/sd.m3u` |
+| All channels | 211 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/all.m3u` |
+| HD | 139 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/hd.m3u` |
+| SD / unknown | 72 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -26,8 +26,8 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/sports.m3u` |
-| Movies | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/movies.m3u` |
-| News | 10 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/news.m3u` |
+| Movies | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/movies.m3u` |
+| News | 11 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/news.m3u` |
 | Music | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/music.m3u` |
 | Kids | 5 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/kids.m3u` |
 | Series | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/series.m3u` |
@@ -36,7 +36,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Cooking | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/cooking.m3u` |
 | Culture | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/culture.m3u` |
 | Education | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/education.m3u` |
-| General | 40 | 85 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/general.m3u` |
+| General | 41 | 94 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/general.m3u` |
 | Interactive | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/interactive.m3u` |
 | Legislative | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/legislative.m3u` |
 | Lifestyle | 4 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/lifestyle.m3u` |
@@ -56,6 +56,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Al-Iman TV | AlImanTV.id | 720p | 1 |
 | Angel TV | AngelTV.in | 720p | 1 |
 | ANTV | ANTV.id | 720p | 1 |
+| Arirang TV | ArirangTV.kr | 1080p, 480i, 576p, 720p | 9 |
 | Ashiil TV | AshiilTV.id | 480p | 2 |
 | Astha TV | AsthaTV.id | 1080p | 1 |
 | Astro Blitar TV | AstroBlitarTV.id | 720p | 1 |
@@ -78,6 +79,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Caruban TV | CarubanTV.id | 1080p | 1 |
 | CCTV-15 | CCTV15.cn | 720p | 1 |
 | Celebes TV | CelebesTV.id | 576i | 1 |
+| Celestial Classic Movies | CelestialClassicMovies.hk | 576i | 1 |
 | CNBC Indonesia | CNBCIndonesia.id | 576i | 1 |
 | CNN Indonesia | CNNIndonesia.id | 576i | 1 |
 | Davika TV | DavikaTV.id | 480p | 1 |

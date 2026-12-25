@@ -129,6 +129,9 @@ https://stream.jc1.cz/hls/jc1.m3u8
 #EXTINF:-1 tvg-id="Jihoceskatelevize.cz" tvg-name="Jihoceska televize" group-title="General" tvg-language="ces" tvg-quality="1080p",Jihoceska televize
 https://vysilani.zaktv.cz/broadcast/hls/jtv/index.m3u8
 
+#EXTINF:-1 tvg-id="JimJam.hu" tvg-name="JimJam" group-title="Kids" tvg-language="ces" tvg-quality="576i",JimJam
+http://88.212.15.50/live/test_jim_jam/playlist.m3u8
+
 #EXTINF:-1 tvg-id="JimJamEurope.uk" tvg-name="JimJam Europe" group-title="Kids" tvg-language="ces;eng;heb;por;slk" tvg-quality="720p",JimJam Europe
 http://212.5.144.156:8080/jimjam/index.m3u8
 
@@ -271,9 +274,6 @@ http://88.212.15.50/live/test_sport_2/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Sport2.cz" tvg-name="Sport2" group-title="Sports" tvg-language="ces;slk" tvg-quality="576i",Sport2
 http://88.212.7.14/live/sport2_cz_avc_25p/playlist.m3u8
-
-#EXTINF:-1 tvg-id="SportyTV.cz" tvg-name="Sporty TV" group-title="Sports" tvg-language="ces" tvg-quality="576i",Sporty TV
-https://dash2.antik.sk/live/sporty_tv/index.m3u8
 
 #EXTINF:-1 tvg-id="TelevizePrerov.cz" tvg-name="Televize Prerov" group-title="General" tvg-language="ces" tvg-quality="1080p",Televize Prerov
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 OPR/132.0.0.0

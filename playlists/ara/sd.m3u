@@ -48,6 +48,12 @@ https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/al_jazeera_arabic/live.livx
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 https://op-group1-swiftservehd-1.dens.tv/s/s16/index.m3u8
 
+#EXTINF:-1 tvg-id="AlKaheraWalNas.eg" tvg-name="Al Kahera Wal Nas" group-title="General" tvg-language="ara" tvg-quality="576p",Al Kahera Wal Nas
+http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas/index.m3u8
+
+#EXTINF:-1 tvg-id="AlKaheraWalNas2.eg" tvg-name="Al Kahera Wal Nas 2" group-title="General" tvg-language="ara" tvg-quality="576p",Al Kahera Wal Nas 2
+http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas_2/index.m3u8
+
 #EXTINF:-1 tvg-id="AlMasarTV.ly" tvg-name="Al Masar TV" group-title="News" tvg-language="ara" tvg-quality="576p",Al Masar TV
 https://starmenajo.com/hls/almasar/index.m3u8
 
@@ -104,6 +110,12 @@ https://qmcconnect.qa/api/StreamServices/arabictvsyria2/master.m3u8
 
 #EXTINF:-1 tvg-id="AmouYazidTV.dz" tvg-name="Amou Yazid TV" group-title="Kids" tvg-language="ara;fra" tvg-quality="576p",Amou Yazid TV
 http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="ara;eng;ind;kor;rus;spa;zho" tvg-quality="576p",Arirang TV
+https://cdn-01.bonus-tv.ru/arirang_edge/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="ara;eng;ind;kor;rus;spa;zho" tvg-quality="480i",Arirang TV
+https://dash3.antik.sk/live/test_arirang/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AsilTV.ir" tvg-name="Asil TV" group-title="Uncategorized" tvg-language="ara" tvg-quality="576p",Asil TV
 https://live.asil.tv/asiltv/index.m3u8
@@ -316,6 +328,9 @@ http://edge02.cdn.omxx.net/live/ar/sd/xx/tayba_tv/index.m3u8
 
 #EXTINF:-1 tvg-id="TeleTchad.td" tvg-name="Tele Tchad" group-title="General" tvg-language="ara;fra" tvg-quality="576i",Tele Tchad
 http://176.65.153.84:7013/play/a069/index.m3u8
+
+#EXTINF:-1 tvg-id="TeN.eg" tvg-name="TeN" group-title="General" tvg-language="ara" tvg-quality="576p",TeN
+http://edge02.cdn.omxx.net/live/ar/eg/xx/ten/index.m3u8
 
 #EXTINF:-1 tvg-id="ThaqalaynTV.tr" tvg-name="Thaqalayn TV" group-title="Religious" tvg-language="ara" tvg-quality="480p",Thaqalayn TV
 http://62.60.207.173:8080/hls/thaqalayn/index.m3u8

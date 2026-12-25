@@ -5,6 +5,9 @@ https://jmp2.uk/plu-61b793ccf571b80007b7a610.m3u8
 #EXTINF:-1 tvg-id="AlternaTV.ar" tvg-name="AlternaTV" group-title="Culture;Documentary;Entertainment;General;Movies;Music" tvg-language="spa" tvg-quality="720p",AlternaTV
 https://tv.alterna.ar/web/live.m3u8
 
+#EXTINF:-1 tvg-id="AMCEurope.uk" tvg-name="AMC Europe" group-title="Movies" tvg-language="spa" tvg-quality="1080p",AMC Europe
+http://edge02.cdn.omxx.net/live/en/us/unit/amc_hd/index.m3u8
+
 #EXTINF:-1 tvg-id="AMCEurope.uk" tvg-name="AMC Europe" group-title="Movies" tvg-language="spa" tvg-quality="720p",AMC Europe
 http://edge02.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8
 
@@ -383,6 +386,9 @@ https://run-rt-uh-roku.otteravision.com/run/rt_uh/rt_uh.m3u8
 #EXTINF:-1 tvg-id="SensaCineTVxPluto.de" tvg-name="SensaCine TV x Pluto" group-title="Movies" tvg-language="spa" tvg-quality="720p",SensaCine TV x Pluto
 https://jmp2.uk/plu-676e7b4a4bd636000819c6a7.m3u8
 
+#EXTINF:-1 tvg-id="Somos.es" tvg-name="Somos" group-title="Movies" tvg-language="spa" tvg-quality="576i",Somos
+http://edge02.cdn.omxx.net/live/es/es/unit/somos/index.m3u8
+
 #EXTINF:-1 tvg-id="SonyCanalNovelas.us" tvg-name="Sony Canal Novelas" group-title="Movies" tvg-language="spa" tvg-quality="480i",Sony Canal Novelas
 https://a89829b8dca2471ab52ea9a57bc28a35.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/CanelaTV_SonyCanalNovelas/playlist.m3u8
 
@@ -458,4 +464,7 @@ https://stmv6.voxtvhd.com.br/cineclasico/cineclasico/playlist.m3u8
 #EXTINF:-1 tvg-id="XtremaTerror.ar" tvg-name="Xtrema Terror" group-title="Movies" tvg-language="spa" tvg-quality="576i",Xtrema Terror
 #EXTVLCOPT:http-referrer=https://xtrematv.com/?p=1456
 https://stmv6.voxtvhd.com.br/cineterror/cineterror/playlist.m3u8
+
+#EXTINF:-1 tvg-id="XTRM.es" tvg-name="XTRM" group-title="Movies" tvg-language="spa" tvg-quality="1080p",XTRM
+http://edge02.cdn.omxx.net/live/es/es/unit/xtrm_hd/index.m3u8
 

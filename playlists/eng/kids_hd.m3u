@@ -87,8 +87,14 @@ http://antm.dynu.net:14285/rtp/232.84.1.16:8070
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
 
+#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk" tvg-name="Cartoon Network CEE" group-title="Animation;Kids" tvg-language="eng" tvg-quality="720p",Cartoon Network CEE
+http://edge02.cdn.omxx.net/live/no/no/cartoon_network/cartoon_network_hd/index.m3u8
+
 #EXTINF:-1 tvg-id="CartoonNetworkMENA.uk" tvg-name="Cartoon Network MENA" group-title="Animation;Kids" tvg-language="eng" tvg-quality="720p",Cartoon Network MENA
 http://edge02.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8
+
+#EXTINF:-1 tvg-id="CartoonNetworkMENA.uk" tvg-name="Cartoon Network MENA" group-title="Animation;Kids" tvg-language="eng" tvg-quality="720p",Cartoon Network MENA
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_cartoon_network_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="CartoonitoAsia.sg" tvg-name="Cartoonito Asia" group-title="Animation;Kids" tvg-language="eng" tvg-quality="720p",Cartoonito Asia
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
@@ -96,6 +102,9 @@ http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8
 
 #EXTINF:-1 tvg-id="CartoonitoMENA.uk" tvg-name="Cartoonito MENA" group-title="Animation;Kids" tvg-language="ara;ell;eng" tvg-quality="720p",Cartoonito MENA
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="CBBC.uk" tvg-name="CBBC" group-title="Kids" tvg-language="eng" tvg-quality="1080i",CBBC
+http://41.180.140.146:4202/bysid/6972
 
 #EXTINF:-1 tvg-id="CBBC.uk" tvg-name="CBBC" group-title="Kids" tvg-language="eng" tvg-quality="720p",CBBC
 https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbbc_hd/iptv_hd_abr_v1.mpd
@@ -129,6 +138,9 @@ http://media3.smc-host.com:1935/cycnow.com/smil:cyc.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ChristianYouthChannelCYC.us" tvg-name="Christian Youth Channel CYC" group-title="Kids;Religious" tvg-language="eng" tvg-quality="1080p",Christian Youth Channel CYC
 https://m1.livecdn.io/redirect/cycnow.com/cyc.smil?type=m3u8
+
+#EXTINF:-1 tvg-id="DisneyChannel.fr" tvg-name="Disney Channel" group-title="Kids" tvg-language="eng;fra" tvg-quality="720p",Disney Channel
+http://edge02.cdn.omxx.net/live/no/no/disney/disney_channel_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="DisneyChannel.us" tvg-name="Disney Channel" group-title="Kids" tvg-language="eng;spa" tvg-quality="720p",Disney Channel
 http://edge02.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8
@@ -223,6 +235,9 @@ https://d18fcxaqfnwjhj.cloudfront.net/CDN_Ingest/MCN6_MUSIC.smil/Playlist.m3u8
 
 #EXTINF:-1 tvg-id="MinikaGo.tr" tvg-name="Minika Go" group-title="Kids" tvg-language="eng;tur" tvg-quality="720p",Minika Go
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
+
+#EXTINF:-1 tvg-id="MoonbugKids.uk" tvg-name="Moonbug Kids" group-title="Kids" tvg-language="eng" tvg-quality="1080p",Moonbug Kids
+http://edge02.cdn.omxx.net/live/ar/ae/osn/moonbug_kids/index.m3u8
 
 #EXTINF:-1 tvg-id="MoonbugKids.uk" tvg-name="Moonbug Kids" group-title="Kids" tvg-language="eng" tvg-quality="1080p",Moonbug Kids
 https://dq2a9ghraf7sw.cloudfront.net/Moonbug.m3u8
@@ -517,6 +532,9 @@ https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01553-blueantmediaasi-zoomoonz-sa
 
 #EXTINF:-1 tvg-id="ZooMoo.sg" tvg-name="ZooMoo" group-title="Kids" tvg-language="eng" tvg-quality="1080p",ZooMoo
 https://d1bpufuvfayfg8.cloudfront.net/ZooMoo.m3u8
+
+#EXTINF:-1 tvg-id="ZooMoo.sg" tvg-name="ZooMoo" group-title="Kids" tvg-language="eng" tvg-quality="720p",ZooMoo
+https://streaming.onnethn.com/ZooMoo/index.m3u8
 
 #EXTINF:-1 tvg-id="ZooMoo.sg" tvg-name="ZooMoo" group-title="Kids" tvg-language="eng" tvg-quality="1080p",ZooMoo
 https://zoomoo-samsungau.amagi.tv/playlist.m3u8

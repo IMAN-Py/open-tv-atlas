@@ -68,6 +68,11 @@ http://58bd5b7a98e04.streamlock.net/medienasa-live/mdf1_high/playlist.m3u8
 #EXTINF:-1 tvg-id="MDRFernsehen.de" tvg-name="MDR Fernsehen" group-title="General" tvg-language="deu" tvg-quality="576i",MDR Fernsehen
 https://dash4.antik.sk/live/test_mdr_tizen/playlist.m3u8
 
+#EXTINF:-1 tvg-id="MDRFernsehen.de" tvg-name="MDR Fernsehen" group-title="General" tvg-language="deu" tvg-quality="360p",MDR Fernsehen
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=mdr-live.ard-mcdn.de
+https://mdr-live.ard-mcdn.de/mdr/live/hls/de/master360p1200.m3u8
+
 #EXTINF:-1 tvg-id="MDRFernsehen.de" tvg-name="MDR Fernsehen" group-title="General" tvg-language="deu" tvg-quality="1080p",MDR Fernsehen
 https://mdrtvsahls.akamaized.net/hls/live/2016879/mdrtvsa/index.m3u8
 

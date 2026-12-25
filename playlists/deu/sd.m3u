@@ -21,9 +21,22 @@ http://46.244.99.71:8181/stream/35/index.m3u8
 #EXTINF:-1 tvg-id="BBCTravel.us" tvg-name="BBC Travel" group-title="Lifestyle" tvg-language="deu" tvg-quality="576i",BBC Travel
 https://jmp2.uk/plu-60e4519e6873180007d3cddb.m3u8
 
+#EXTINF:-1 tvg-id="BRFernsehen.de" tvg-name="BR Fernsehen" group-title="Uncategorized" tvg-language="deu" tvg-quality="360p",BR Fernsehen
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=mcdn.br.de
+https://mcdn.br.de/br/fs/bfs_nord/hls/de/master360p1200.m3u8
+
+#EXTINF:-1 tvg-id="BRFernsehen.de" tvg-name="BR Fernsehen" group-title="Uncategorized" tvg-language="deu" tvg-quality="360p",BR Fernsehen
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=mcdn.br.de
+https://mcdn.br.de/br/fs/bfs_sued/hls/de/master360p1200.m3u8
+
 #EXTINF:-1 tvg-id="CartoonNetworkCEE.uk" tvg-name="Cartoon Network CEE" group-title="Animation;Kids" tvg-language="deu" tvg-quality="576i",Cartoon Network CEE
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://94.130.48.67:8042/stream/109/index.m3u8
+
+#EXTINF:-1 tvg-id="CartoonitoCEE.uk" tvg-name="Cartoonito CEE" group-title="Kids" tvg-language="deu" tvg-quality="576p",Cartoonito CEE
+http://edge02.cdn.omxx.net/live/de/de/unit/cartoonito/index.m3u8
 
 #EXTINF:-1 tvg-id="ChaosCity.us" tvg-name="Chaos City" group-title="Series" tvg-language="deu" tvg-quality="576i",Chaos City
 https://jmp2.uk/plu-60afbad343e3840007164348.m3u8
@@ -39,9 +52,6 @@ https://wer.hopslan.com/disneyX/index.m3u8
 
 #EXTINF:-1 tvg-id="DMAX.de" tvg-name="DMAX" group-title="Lifestyle" tvg-language="deu" tvg-quality="576p",DMAX
 http://5.180.164.197:8080/DMAX/index.m3u8
-
-#EXTINF:-1 tvg-id="DMAX.de" tvg-name="DMAX" group-title="Lifestyle" tvg-language="deu" tvg-quality="576p",DMAX
-https://wer.hopslan.com/dmaxX/index.m3u8
 
 #EXTINF:-1 tvg-id="ErzTVStollberg.de" tvg-name="Erz-TV Stollberg" group-title="General" tvg-language="deu" tvg-quality="576p",Erz-TV Stollberg
 https://5acade5fc0c29.streamlock.net/kabeljournal/live2020.stream/playlist.m3u8
@@ -110,6 +120,11 @@ http://streamer1.streamhost.org:1935/salive/lctvde/playlist.m3u8
 #EXTINF:-1 tvg-id="MDRFernsehen.de" tvg-name="MDR Fernsehen" group-title="General" tvg-language="deu" tvg-quality="576i",MDR Fernsehen
 https://dash4.antik.sk/live/test_mdr_tizen/playlist.m3u8
 
+#EXTINF:-1 tvg-id="MDRFernsehen.de" tvg-name="MDR Fernsehen" group-title="General" tvg-language="deu" tvg-quality="360p",MDR Fernsehen
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=mdr-live.ard-mcdn.de
+https://mdr-live.ard-mcdn.de/mdr/live/hls/de/master360p1200.m3u8
+
 #EXTINF:-1 tvg-id="ntv.de" tvg-name="n-tv" group-title="General" tvg-language="deu" tvg-quality="576i",n-tv
 https://dash4.antik.sk/live/test_ntv_tizen/playlist.m3u8
 
@@ -171,6 +186,11 @@ https://qvcde-live.akamaized.net/hls/live/2097104/qby/master.m3u8
 #EXTINF:-1 tvg-id="QVCZwei.de" tvg-name="QVC Zwei" group-title="Shop" tvg-language="deu" tvg-quality="540p",QVC Zwei
 https://qvcde-live.akamaized.net/hls/live/2097104/qps/master.m3u8
 
+#EXTINF:-1 tvg-id="RadioBremenFernsehen.de" tvg-name="Radio Bremen Fernsehen" group-title="Uncategorized" tvg-language="deu" tvg-quality="360p",Radio Bremen Fernsehen
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=rbhlslive.akamaized.net
+https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master-360p-1200.m3u8
+
 #EXTINF:-1 tvg-id="RadioWeserTVBremen.de" tvg-name="Radio Weser TV Bremen" group-title="Music" tvg-language="deu" tvg-quality="576p",Radio Weser TV Bremen
 https://5857499ee635b.streamlock.net/radiowesertv-live/_definst_/mp4:livestreamTV/playlist.m3u8
 
@@ -192,9 +212,6 @@ https://live.creacast.com/rockland-radio/smil:rockland-radio.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="RTL.de" tvg-name="RTL" group-title="Uncategorized" tvg-language="deu" tvg-quality="576i",RTL
 https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8
 
-#EXTINF:-1 tvg-id="RTLSuper.de" tvg-name="RTL Super" group-title="Uncategorized" tvg-language="deu" tvg-quality="576p",RTL Super
-https://wer.hopslan.com/superX/index.m3u8
-
 #EXTINF:-1 tvg-id="RTLZwei.de" tvg-name="RTL Zwei" group-title="Uncategorized" tvg-language="deu" tvg-quality="576i",RTL Zwei
 https://dash4.antik.sk/live/test_rtl_zwei_tizen/playlist.m3u8
 
@@ -205,10 +222,15 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtlzwei_ch/live.livx/playlist.m
 https://wer.hopslan.com/3/index.m3u8
 
 #EXTINF:-1 tvg-id="RTLup.de" tvg-name="RTLup" group-title="Uncategorized" tvg-language="deu" tvg-quality="576p",RTLup
-https://wer.hopslan.com/2/index.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://w1.hopslan.com
+https://w1.hopslan.com/RTLup0/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="SAT1Gold.de" tvg-name="SAT.1 Gold" group-title="Uncategorized" tvg-language="deu" tvg-quality="576p",SAT.1 Gold
 https://dash4.antik.sk/live/test_sat_eins_gold_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SAT1Gold.de" tvg-name="SAT.1 Gold" group-title="Uncategorized" tvg-language="deu" tvg-quality="576p",SAT.1 Gold
+https://s5.hopslan.com/SAT1GOLD0/index.m3u8
 
 #EXTINF:-1 tvg-id="SenderNeuJerusalem.de" tvg-name="Sender Neu Jerusalem" group-title="Uncategorized" tvg-language="deu" tvg-quality="576p",Sender Neu Jerusalem
 https://bild-und-ton.stream/snj-de/snj-de.smil/.m3u8
@@ -255,6 +277,11 @@ https://op-group1-swiftservehd-1.dens.tv/h/h229/index2.m3u8
 https://dash4.antik.sk/live/test_swr_tizen/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TELE5.de" tvg-name="TELE 5" group-title="Uncategorized" tvg-language="deu;eng" tvg-quality="576p",TELE 5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://w1.hopslan.com/
+https://w1.hopslan.com/TELE50/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-id="TELE5.de" tvg-name="TELE 5" group-title="Uncategorized" tvg-language="deu;eng" tvg-quality="576p",TELE 5
 https://wer.hopslan.com/tele5X/index.m3u8
 
 #EXTINF:-1 tvg-id="TLC.de" tvg-name="TLC" group-title="Lifestyle" tvg-language="deu" tvg-quality="576p",TLC
@@ -264,6 +291,11 @@ https://wer.hopslan.com/tlcX/index.m3u8
 https://dash4.antik.sk/live/test_vox_tizen/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Voxup.de" tvg-name="Voxup" group-title="Uncategorized" tvg-language="deu" tvg-quality="576p",Voxup
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://w1.hopslan.com/
+https://w1.hopslan.com/VOXup0/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-id="Voxup.de" tvg-name="Voxup" group-title="Uncategorized" tvg-language="deu" tvg-quality="576p",Voxup
 https://wer.hopslan.com/5/index.m3u8
 
 #EXTINF:-1 tvg-id="WDRFernsehen.de" tvg-name="WDR Fernsehen" group-title="General" tvg-language="deu" tvg-quality="576i",WDR Fernsehen
@@ -271,6 +303,11 @@ https://dash3.antik.sk/live/test_wdr_tizen/playlist.m3u8
 
 #EXTINF:-1 tvg-id="WELT.de" tvg-name="WELT" group-title="News" tvg-language="deu" tvg-quality="576i",WELT
 https://dash4.antik.sk/live/test_welt_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-id="WELT.de" tvg-name="WELT" group-title="News" tvg-language="deu" tvg-quality="576p",WELT
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://s5.hopslan.com
+https://s5.hopslan.com/N240/tracks-v1a1/rewind-150.m3u8
 
 #EXTINF:-1 tvg-id="WeltderWunderTV.de" tvg-name="Welt der Wunder TV" group-title="Uncategorized" tvg-language="deu" tvg-quality="576p",Welt der Wunder TV
 https://wdw.iptv-playoutcenter.de/wdw/wdw1/playlist.m3u8

@@ -4,7 +4,7 @@
 
 Find free Yue Chinese live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**10 channels · 12 stream entries**
+**14 channels · 17 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/yue/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/yue/all.m3u` |
+| All channels | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/yue/all.m3u` |
 | HD | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/yue/hd.m3u` |
-| SD / unknown | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/yue/sd.m3u` |
+| SD / unknown | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/yue/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,8 +25,11 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
+| Movies | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/yue/movies.m3u` |
+| News | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/yue/news.m3u` |
 | Entertainment | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/yue/entertainment.m3u` |
-| General | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/yue/general.m3u` |
+| Business | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/yue/business.m3u` |
+| General | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/yue/general.m3u` |
 | Shop | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/yue/shop.m3u` |
 
 ## Included channels
@@ -38,10 +41,14 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Asian Drama | AsianDrama.hk | 1080p | 1 |
 | BSTV | BSTV.hk | 576p | 1 |
 | Golden Jade | GoldenJade.hk | 1080p | 1 |
+| HOY 76 | HOY76.hk | 576i | 1 |
+| HOY 77 | HOY77.hk | 576i | 1 |
+| HOY 78 | HOY78.hk | 576i | 1 |
 | HOY Infotainment | HOYInfotainment.hk | 1080p | 1 |
 | HOY TV | HOYTV.hk | 1080p | 1 |
 | Jade | Jade.hk | 1080p | 1 |
 | Lotus TV | LotusTV.mo | 576i, 720p | 2 |
+| now Baogu Superstars | nowBaoguSuperstars.hk | 576i | 1 |
 | Pet Club TV | PetClubTV.hk | 1080p | 2 |
 | TDM Entertainment | TDMEntertainment.mo | 720p | 1 |
-| ViuTV | ViuTV.hk | 1080i | 1 |
+| ViuTV | ViuTV.hk | 1080i, 576i | 2 |

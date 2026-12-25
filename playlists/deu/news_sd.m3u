@@ -2,3 +2,8 @@
 #EXTINF:-1 tvg-id="WELT.de" tvg-name="WELT" group-title="News" tvg-language="deu" tvg-quality="576i",WELT
 https://dash4.antik.sk/live/test_welt_tizen/playlist.m3u8
 
+#EXTINF:-1 tvg-id="WELT.de" tvg-name="WELT" group-title="News" tvg-language="deu" tvg-quality="576p",WELT
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://s5.hopslan.com
+https://s5.hopslan.com/N240/tracks-v1a1/rewind-150.m3u8
+

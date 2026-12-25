@@ -230,7 +230,7 @@ https://feeds.intoday.in/aajtak/api/master.m3u8
 #EXTINF:-1 tvg-id="AajTak.in" tvg-name="Aaj Tak" group-title="News" tvg-language="hin" tvg-quality="1080p",Aaj Tak
 https://livehub-voidnet.onrender.com/cluster/streamcore/in/AAJTAK_REDIS.m3u8
 
-#EXTINF:-1 tvg-id="AbanteTV.ph" tvg-name="Abante TV" group-title="News" tvg-language="eng" tvg-quality="1080p",Abante TV
+#EXTINF:-1 tvg-id="AbanteNewsTV.ph" tvg-name="Abante News TV" group-title="News" tvg-language="eng;fil" tvg-quality="1080p",Abante News TV
 https://amg19223-amg19223c12-amgplt0352.playout.now3.amagi.tv/playlist/amg19223-amg19223c12-amgplt0352/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AbbTakk.pk" tvg-name="Abb Takk" group-title="News" tvg-language="urd" tvg-quality="576p",Abb Takk
@@ -779,6 +779,9 @@ https://mumbai-edge.smartplaytv.in/AnjaliTV/index.m3u8
 #EXTINF:-1 tvg-id="AnshunComprehensiveNewsChannel.cn" tvg-name="Anshun Comprehensive News Channel" group-title="News" tvg-language="zho" tvg-quality="576i",Anshun Comprehensive News Channel
 https://hplayer1.juyun.tv/camera/154379194.m3u8
 
+#EXTINF:-1 tvg-id="Antena3CNN.ro" tvg-name="Antena 3 CNN" group-title="News" tvg-language="ron" tvg-quality="576i",Antena 3 CNN
+http://edge02.cdn.omxx.net/live/ro/ro/unit/antena_3/index.m3u8
+
 #EXTINF:-1 tvg-id="Antena3CNN.ro" tvg-name="Antena 3 CNN" group-title="News" tvg-language="ron" tvg-quality="1080p",Antena 3 CNN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36 Edg/155.0.0.0
 https://live3vox.antenaplay.ro/a3free/a3free.m3u8
@@ -838,6 +841,39 @@ https://mumt05.tangotv.in/87NeALx2ARGUSNEWS/index.m3u8
 
 #EXTINF:-1 tvg-id="ArgusNews.in" tvg-name="Argus News" group-title="News" tvg-language="hin" tvg-quality="576p",Argus News
 https://stream.ottlive.co.in/argus/index.m3u8
+
+#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="ara;eng;ind;kor;rus;spa;zho" tvg-quality="1080p",Arirang TV
+http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="ara;eng;ind;kor;rus;spa;zho" tvg-quality="720p",Arirang TV
+http://amdlive-ch02.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="ara;eng;ind;kor;rus;spa;zho" tvg-quality="720p",Arirang TV
+http://amdlive-ch03.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="ara;eng;ind;kor;rus;spa;zho" tvg-quality="720p",Arirang TV
+http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="ara;eng;ind;kor;rus;spa;zho" tvg-quality="720p",Arirang TV
+https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="ara;eng;ind;kor;rus;spa;zho" tvg-quality="720p",Arirang TV
+https://amdlive-ch02-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="eng;kor" tvg-quality="1080p",Arirang TV
+https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="ara;eng;ind;kor;rus;spa;zho" tvg-quality="720p",Arirang TV
+https://amdlive-ch03-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="eng;kor" tvg-quality="1080p",Arirang TV
+https://amdlive-ch04-ctnd-com.akamaized.net/arirang_4ch/smil:arirang_4ch.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="ara;eng;ind;kor;rus;spa;zho" tvg-quality="576p",Arirang TV
+https://cdn-01.bonus-tv.ru/arirang_edge/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="ara;eng;ind;kor;rus;spa;zho" tvg-quality="480i",Arirang TV
+https://dash3.antik.sk/live/test_arirang/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ArmyTV.ua" tvg-name="Army TV" group-title="News" tvg-language="ukr" tvg-quality="576p",Army TV
 http://195.54.52.40/test/index.m3u8
@@ -1275,9 +1311,6 @@ https://flv.intechmedia.net/live/ch112.m3u8
 
 #EXTINF:-1 tvg-id="BotflixNewsNetwork.us" tvg-name="Botflix News Network" group-title="News" tvg-language="eng" tvg-quality="1080p",Botflix News Network
 https://hls.botflix.tv/bnn/index.m3u8
-
-#EXTINF:-1 tvg-id="BR8TV.br" tvg-name="BR8 TV" group-title="News" tvg-language="por" tvg-quality="480i",BR8 TV
-https://cdn.live.br1.jmvstream.com/w/LVW-11668/ngrp:LVW11668_wiJpjbMrks_all/playlist.m3u8
 
 #EXTINF:-1 tvg-id="BrianTV.la" tvg-name="Brian TV" group-title="News" tvg-language="vie" tvg-quality="720p",Brian TV
 https://livefta.malimarcdn.com/ftaedge00/briantv.sdp/playlist.m3u8
@@ -2052,6 +2085,9 @@ https://cdn-7.pishow.tv/live/431/master.m3u8
 
 #EXTINF:-1 tvg-id="DW.de" tvg-name="DW" group-title="News" tvg-language="eng" tvg-quality="1080p",DW
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
+
+#EXTINF:-1 tvg-id="DW.de" tvg-name="DW" group-title="News" tvg-language="eng" tvg-quality="720p",DW
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream02/streamPlaylist.m3u8
 
 #EXTINF:-1 tvg-id="DW.de" tvg-name="DW" group-title="News" tvg-language="ara" tvg-quality="1080p",DW
 https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8
@@ -2874,6 +2910,9 @@ https://fta.ektv.in/live/710/master.m3u8
 #EXTINF:-1 tvg-id="HornbillTV.in" tvg-name="Hornbill TV" group-title="News" tvg-language="eng" tvg-quality="576p",Hornbill TV
 https://mumt01.tangotv.in/O5aw8Zn3HORNBILLTV/index.m3u8
 
+#EXTINF:-1 tvg-id="HOY78.hk" tvg-name="HOY 78" group-title="News" tvg-language="yue" tvg-quality="576i",HOY 78
+http://70.39.201.210/gatt/?id=gat%3A%3Ahoy78
+
 #EXTINF:-1 tvg-id="HRT4.hr" tvg-name="HRT 4" group-title="News" tvg-language="hrv" tvg-quality="720p",HRT 4
 https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/HRT4/default/index.mpd
 
@@ -3480,6 +3519,9 @@ https://vcpout-lw-wdc-01-sp.ceflixcdn.com/ln247/stream6/playlist.m3u8
 
 #EXTINF:-1 tvg-id="LN24SA.za" tvg-name="LN24SA" group-title="News" tvg-language="eng" tvg-quality="1080p",LN24SA
 https://cdnstack.internetmultimediaonline.org/ln24/ln24.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="LocalNow.us" tvg-name="Local Now" group-title="News" tvg-language="eng" tvg-quality="480i",Local Now
+https://3d09ae6be3ae489c9c7886da2331f0a5.mediatailor.us-east-1.amazonaws.com/v1/manifest/385c85a93929f94966d0fb186fc33b431e6f1eb9/DIST_LocalNow_SelectTV/4a923a6e-b992-41f0-9dd0-aa780f95d0c3/0.m3u8
 
 #EXTINF:-1 tvg-id="LocalNow.us" tvg-name="Local Now" group-title="News" tvg-language="eng" tvg-quality="720p",Local Now
 https://localnow-vizio.amagi.tv/playlist.m3u8
@@ -4584,9 +4626,6 @@ https://ntd02.akamaized.net/NTDA/index.m3u8
 #EXTINF:-1 tvg-id="NTN24.co" tvg-name="NTN24" group-title="News" tvg-language="spa" tvg-quality="720p",NTN24
 http://181.224.200.5:2277/play/a026/index.m3u8
 
-#EXTINF:-1 tvg-id="NTN24.co" tvg-name="NTN24" group-title="News" tvg-language="spa" tvg-quality="720p",NTN24
-http://181.78.12.119:16123/play/ch80/index.m3u8
-
 #EXTINF:-1 tvg-id="NTN24.co" tvg-name="NTN24" group-title="News" tvg-language="spa" tvg-quality="576p",NTN24
 http://181.78.8.199:8000/play/a0a6/index.m3u8
 
@@ -5369,9 +5408,6 @@ http://176.118.197.101/Rossiya24/index.m3u8
 
 #EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" group-title="News" tvg-language="rus" tvg-quality="576p",Russia-24
 http://31.148.48.15/Rossiya_24/index.m3u8
-
-#EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" group-title="News" tvg-language="rus" tvg-quality="576p",Russia-24
-http://31.148.5.241/kanal_7/index.m3u8
 
 #EXTINF:-1 tvg-id="Russia24.ru" tvg-name="Russia-24" group-title="News" tvg-language="rus" tvg-quality="1080p",Russia-24
 http://77.232.131.211/Rossiya24/index.m3u8
@@ -6180,6 +6216,9 @@ http://181.114.57.246:4000/play/9w2G3HTtuTmrtgPZ/index.m3u8
 #EXTINF:-1 tvg-id="TSi.hn" tvg-name="TSi" group-title="News" tvg-language="spa" tvg-quality="720p",TSi
 https://mdstrm.com/live-stream-playlist/6287fdc9303e3008289ab711.m3u8
 
+#EXTINF:-1 tvg-id="TSi.hn" tvg-name="TSi" group-title="News" tvg-language="spa" tvg-quality="720p",TSi
+https://streaming.onnethn.com/TSI/index.m3u8
+
 #EXTINF:-1 tvg-id="TSNTeleSondrioNews.it" tvg-name="TSN TeleSondrio News" group-title="News" tvg-language="ita" tvg-quality="480p",TSN TeleSondrio News
 http://wms.shared.streamshow.it/tsn/tsn_mobile/playlist.m3u8
 
@@ -6195,9 +6234,6 @@ https://edge.taksimbilisim.com/turkhaber/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="Turno.cl" tvg-name="Turno" group-title="News" tvg-language="spa" tvg-quality="720p",Turno
 https://redirector.dps.live/hls/turno/playlist.m3u8
 
-#EXTINF:-1 tvg-id="TVAFolha.br" tvg-name="TV A Folha" group-title="News" tvg-language="por" tvg-quality="720p",TV A Folha
-https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8
-
 #EXTINF:-1 tvg-id="TVArta.xk" tvg-name="TV Arta" group-title="News" tvg-language="sqi" tvg-quality="720p",TV Arta
 https://gjirafa-video-live.gjirafa.net/gjvideo-live/mps-vgx-u9p-qv1/index.m3u8
 
@@ -6210,9 +6246,6 @@ https://tvjadran.stream.agatin.hr:3412/live/tvjadranlive.m3u8
 #EXTINF:-1 tvg-id="TVNatal.br" tvg-name="TV Natal" group-title="Entertainment;General;News" tvg-language="por" tvg-quality="1080p",TV Natal
 http://185.228.163.146:8000/play/a01y/index.m3u8
 
-#EXTINF:-1 tvg-id="TVParaense.br" tvg-name="TV Paraense" group-title="Entertainment;Family;General;News" tvg-language="por" tvg-quality="720p",TV Paraense
-https://video09.logicahost.com.br/tvparaense/tvparaense/playlist.m3u
-
 #EXTINF:-1 tvg-id="TVPeruNoticias.pe" tvg-name="TV Peru Noticias" group-title="News" tvg-language="spa" tvg-quality="1080p",TV Peru Noticias
 http://190.93.224.42/TV-PERU-NOTICIAS/index.m3u8
 
@@ -6221,12 +6254,6 @@ http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/tvperunoticias.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TVPunjab.ca" tvg-name="TV Punjab" group-title="News" tvg-language="pan" tvg-quality="720p",TV Punjab
 https://932y483pdjv8-hls-live.5centscdn.com/stream/deb10bae362f810630ec3abedcae5894.sdp/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TVSimCachoeiro.br" tvg-name="TV Sim Cachoeiro" group-title="News" tvg-language="por" tvg-quality="720p",TV Sim Cachoeiro
-https://5cf4a2c2512a2.streamlock.net/8104/8104/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TVSimSaoMateus.br" tvg-name="TV Sim Sao Mateus" group-title="News" tvg-language="por" tvg-quality="720p",TV Sim Sao Mateus
-https://5cf4a2c2512a2.streamlock.net/8236/8236/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TVSUD.ro" tvg-name="TV SUD" group-title="News" tvg-language="ron" tvg-quality="1080p",TV SUD
 https://stream2.live-stream.ro/WebRTCApp/streams/118334672595255049029831.m3u8
@@ -6607,6 +6634,11 @@ https://stream.badinan.xyz/welat/tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="WELT.de" tvg-name="WELT" group-title="News" tvg-language="deu" tvg-quality="576i",WELT
 https://dash4.antik.sk/live/test_welt_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-id="WELT.de" tvg-name="WELT" group-title="News" tvg-language="deu" tvg-quality="576p",WELT
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://s5.hopslan.com
+https://s5.hopslan.com/N240/tracks-v1a1/rewind-150.m3u8
 
 #EXTINF:-1 tvg-id="WFTSTV321.us" tvg-name="WFTS-TV 32.1" group-title="News" tvg-language="eng" tvg-quality="1080p",WFTS-TV 32.1
 https://amg01438-amg01438c12-vizio-us-10904.playouts.now.amagi.tv/playlist.m3u8

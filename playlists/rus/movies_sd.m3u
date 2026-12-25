@@ -2,9 +2,6 @@
 #EXTINF:-1 tvg-id="312Kino.kg" tvg-name="312 Kino" group-title="Movies" tvg-language="kir;rus" tvg-quality="406p",312 Kino
 http://176.126.166.43:1935/live/312kino/playlist.m3u8
 
-#EXTINF:-1 tvg-id="AmediaHit.ru" tvg-name="Amedia Hit" group-title="Movies;Series" tvg-language="rus" tvg-quality="576p",Amedia Hit
-http://flussonic.linkintel.ru/amedia-hit/index.m3u8
-
 #EXTINF:-1 tvg-id="Bollywood.ru" tvg-name="Bollywood" group-title="Movies" tvg-language="rus" tvg-quality="576p",Bollywood
 http://176.118.197.101/Bollywood_HD/index.m3u8
 
@@ -13,9 +10,6 @@ https://xykt-fix.github.io/cinerama_edge01/hls/BOLLYWOOD_RU/Movie009.m3u8
 
 #EXTINF:-1 tvg-id="Cinema.ru" tvg-name="Cinema" group-title="Movies" tvg-language="rus" tvg-quality="576i",Cinema
 http://catchup.videoline.ru/cinema/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Cinema.ru" tvg-name="Cinema" group-title="Movies" tvg-language="rus" tvg-quality="576p",Cinema
-http://flussonic.linkintel.ru/cinema/index.m3u8
 
 #EXTINF:-1 tvg-id="Domkino.ru" tvg-name="Dom kino" group-title="Movies" tvg-language="rus" tvg-quality="576p",Dom kino
 http://185.121.1.163:8083/DomKino/index.m3u8
@@ -76,9 +70,6 @@ http://185.121.1.163:8083/KinoTV/index.m3u8
 
 #EXTINF:-1 tvg-id="KinoTV.ru" tvg-name="Kino TV" group-title="Movies" tvg-language="rus" tvg-quality="576p",Kino TV
 http://31.148.48.15/Kino_TV/index.m3u8
-
-#EXTINF:-1 tvg-id="KinoTV.ru" tvg-name="Kino TV" group-title="Movies" tvg-language="rus" tvg-quality="576p",Kino TV
-http://flussonic.linkintel.ru/kino-tv/index.m3u8
 
 #EXTINF:-1 tvg-id="KinoTV.ru" tvg-name="Kino TV" group-title="Movies" tvg-language="rus" tvg-quality="576p",Kino TV
 https://vod.tuva.ru/kinotv/index.m3u8

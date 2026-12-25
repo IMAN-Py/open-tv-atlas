@@ -327,9 +327,6 @@ http://live.stream.cdn.pamirtv.com/ptv/d0dbe915091d400bd8ee7f27f0791303.sdp/inde
 #EXTINF:-1 tvg-id="PartyMix.ro" tvg-name="Party Mix" group-title="Music" tvg-language="eng" tvg-quality="1080p",Party Mix
 https://hls02ns.antenaplay.ro/hls/party-mix-hd/index.m3u8
 
-#EXTINF:-1 tvg-id="PleasantProgramming.us" tvg-name="Pleasant Programming" group-title="Music;Relax" tvg-language="eng" tvg-quality="1080p",Pleasant Programming
-https://hls.botflix.tv/pleasant-programming/index.m3u8
-
 #EXTINF:-1 tvg-id="POPWorldTV.es" tvg-name="POP World TV" group-title="Music" tvg-language="eng" tvg-quality="720p",POP World TV
 https://janus.xpbroadcasting.com:8443/hls/popworld.m3u8
 
@@ -514,6 +511,9 @@ https://a-cdn.klowdtv.com/live2/countrytv_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="TheCountryNetwork.us" tvg-name="The Country Network" group-title="Music" tvg-language="eng" tvg-quality="1080p",The Country Network
 https://amg00600-amg00600c1-thecountrynetwork-us-5497.playouts.now.amagi.tv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="TheIndieBeatTelevision.us" tvg-name="The Indie Beat Television" group-title="Animation;Music" tvg-language="eng" tvg-quality="720p",The Indie Beat Television
+https://tv.theindiebeat.fm/hls/stream.m3u8
+
 #EXTINF:-1 tvg-id="TheRetroChannel.pr" tvg-name="The Retro Channel" group-title="Music" tvg-language="eng;spa" tvg-quality="1080p",The Retro Channel
 https://583ed2f226ac2.streamlock.net/theretrochannel/stream/playlist.m3u8
 
@@ -527,6 +527,11 @@ https://stream.rtl.lu/data/live/tele/rtltodayradio/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://trace.plus
 https://channels.trace.plus/Traceprod/AFRICA_FR_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="TraceChristmas.fr" tvg-name="Trace Christmas" group-title="Music" tvg-language="eng" tvg-quality="576i",Trace Christmas
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://trace.plus
+https://channels.trace.plus/Traceprod/TRACE_CHRISTMAS/index.m3u8
 
 #EXTINF:-1 tvg-id="TraceGospel.fr" tvg-name="Trace Gospel" group-title="Music;Religious" tvg-language="eng" tvg-quality="1080p",Trace Gospel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36

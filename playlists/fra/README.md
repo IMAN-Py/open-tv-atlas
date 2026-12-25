@@ -4,7 +4,7 @@
 
 Find free French live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**496 channels · 657 stream entries**
+**497 channels · 658 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 657 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u` |
-| HD | 459 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/hd.m3u` |
+| All channels | 658 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u` |
+| HD | 460 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/hd.m3u` |
 | SD / unknown | 198 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sd.m3u` |
 
 <a id="categories"></a>
@@ -29,7 +29,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 33 | 37 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/movies.m3u` |
 | News | 57 | 89 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/news.m3u` |
 | Music | 44 | 66 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/music.m3u` |
-| Kids | 26 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/kids.m3u` |
+| Kids | 27 | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/kids.m3u` |
 | Documentary | 13 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/documentary.m3u` |
 | Series | 26 | 33 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/series.m3u` |
 | Entertainment | 44 | 58 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/entertainment.m3u` |
@@ -194,6 +194,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Digital Congo TV | DigitalCongoTV.cd | 576i | 1 |
 | Discovery Channel | DiscoveryChannel.fr | 1080p | 1 |
 | Disney Channel | DisneyChannel.be | 576i | 1 |
+| Disney Channel | DisneyChannel.fr | 720p | 1 |
 | Disney Jr. | DisneyJr.fr | 1080p, 576p | 2 |
 | Dossiers FBI | DossiersFBI.us | 576i | 1 |
 | Dounia TV | DouniaTV.ne | 576i | 1 |

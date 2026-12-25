@@ -4,7 +4,7 @@
 
 Find free Norwegian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**85 channels · 98 stream entries**
+**86 channels · 99 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/nor/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 98 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/all.m3u` |
-| HD | 96 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/hd.m3u` |
+| All channels | 99 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/all.m3u` |
+| HD | 97 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/hd.m3u` |
 | SD / unknown | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/sd.m3u` |
 
 <a id="categories"></a>
@@ -27,7 +27,7 @@ Each list combines this language with a source category. Counts are stream entri
 | --- | ---: | ---: | --- |
 | Sports | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/sports.m3u` |
 | Movies | 14 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/movies.m3u` |
-| Kids | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/kids.m3u` |
+| Kids | 7 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/kids.m3u` |
 | Documentary | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/documentary.m3u` |
 | Series | 22 | 22 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/series.m3u` |
 | Entertainment | 17 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/entertainment.m3u` |
@@ -60,6 +60,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Camp Kulinaris | CampKulinaris.se | 720p | 1 |
 | Canal Motor | CanalMotor.no | 720p | 2 |
 | Caroline in the City | CarolineintheCity.se | 720p | 1 |
+| Cartoonito Western Europe | CartoonitoWesternEurope.uk | 720p | 1 |
 | Chappelle&#x27;s Show | ChappellesShow.se | 720p | 1 |
 | Charterfeber | Charterfeber.se | 720p | 1 |
 | Dallas Cowboys Cheerleaders | DallasCowboysCheerleaders.se | 720p | 1 |

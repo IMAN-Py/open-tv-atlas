@@ -14,6 +14,33 @@ https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8
 #EXTINF:-1 tvg-id="AnshunComprehensiveNewsChannel.cn" tvg-name="Anshun Comprehensive News Channel" group-title="News" tvg-language="zho" tvg-quality="576i",Anshun Comprehensive News Channel
 https://hplayer1.juyun.tv/camera/154379194.m3u8
 
+#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="ara;eng;ind;kor;rus;spa;zho" tvg-quality="1080p",Arirang TV
+http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="ara;eng;ind;kor;rus;spa;zho" tvg-quality="720p",Arirang TV
+http://amdlive-ch02.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="ara;eng;ind;kor;rus;spa;zho" tvg-quality="720p",Arirang TV
+http://amdlive-ch03.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="ara;eng;ind;kor;rus;spa;zho" tvg-quality="720p",Arirang TV
+http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="ara;eng;ind;kor;rus;spa;zho" tvg-quality="720p",Arirang TV
+https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="ara;eng;ind;kor;rus;spa;zho" tvg-quality="720p",Arirang TV
+https://amdlive-ch02-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="ara;eng;ind;kor;rus;spa;zho" tvg-quality="720p",Arirang TV
+https://amdlive-ch03-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="ara;eng;ind;kor;rus;spa;zho" tvg-quality="576p",Arirang TV
+https://cdn-01.bonus-tv.ru/arirang_edge/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="ara;eng;ind;kor;rus;spa;zho" tvg-quality="480i",Arirang TV
+https://dash3.antik.sk/live/test_arirang/playlist.m3u8
+
 #EXTINF:-1 tvg-id="BabyFirst.us" tvg-name="BabyFirst" group-title="Kids" tvg-language="ara;deu;eng;fra;heb;hun;jpn;kor;pol;por;ron;rus;spa;tur;zho" tvg-quality="720p",BabyFirst
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
 
@@ -184,6 +211,9 @@ http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CCTVWorldGeography.cn" tvg-name="CCTV-World Geography" group-title="Education" tvg-language="zho" tvg-quality="1080p",CCTV-World Geography
 http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub
 
+#EXTINF:-1 tvg-id="CelestialClassicMovies.hk" tvg-name="Celestial Classic Movies" group-title="Movies" tvg-language="ind;zho" tvg-quality="576i",Celestial Classic Movies
+http://70.39.201.210/gatt/?id=gat%3A%3Acccm
+
 #EXTINF:-1 tvg-id="CelestialMovies.hk" tvg-name="Celestial Movies" group-title="Movies" tvg-language="zho" tvg-quality="576i",Celestial Movies
 http://103.58.160.157:8278/720-CELESTIALMOVIES/playlist.m3u8
 
@@ -283,6 +313,9 @@ http://live2.rxip.sc96655.com/live/zxs_4000.m3u8?A=&E=&K=&P=&S=&U=
 #EXTINF:-1 tvg-id="CreaTVChannel15.us" tvg-name="CreaTV Channel 15" group-title="General" tvg-language="eng;zho" tvg-quality="720p",CreaTV Channel 15
 https://reflect-creatv.cablecast.tv/live-13/live/stream-1/live.m3u8
 
+#EXTINF:-1 tvg-id="CTiEntertainment.tw" tvg-name="CTi Entertainment" group-title="Entertainment" tvg-language="zho" tvg-quality="480i",CTi Entertainment
+http://70.39.201.210/gatt/?id=gat%3A%3Acti-yule
+
 #EXTINF:-1 tvg-id="CTiVariety.tw" tvg-name="CTi Variety" group-title="General" tvg-language="zho" tvg-quality="720p",CTi Variety
 http://23.237.10.66:16372
 
@@ -338,8 +371,14 @@ http://seb.sason.top/sc/dscjxw_fhd.m3u8
 #EXTINF:-1 tvg-id="EBCForeignMovie.tw" tvg-name="EBC Foreign Movie" group-title="Movies" tvg-language="zho" tvg-quality="480i",EBC Foreign Movie
 http://111.59.139.85:11888/tsfile/live/1217_1.m3u8?key=txiptv
 
+#EXTINF:-1 tvg-id="EBCMovie.tw" tvg-name="EBC Movie" group-title="Movies" tvg-language="zho" tvg-quality="480i",EBC Movie
+http://70.39.201.210/gatt/?id=gat%3A%3Aebc-movie
+
 #EXTINF:-1 tvg-id="EBCNews.tw" tvg-name="EBC News" group-title="News" tvg-language="zho" tvg-quality="1080p",EBC News
 http://seb.sason.top/sc/dsxw_fhd.m3u8
+
+#EXTINF:-1 tvg-id="EBCVariety.tw" tvg-name="EBC Variety" group-title="Uncategorized" tvg-language="zho" tvg-quality="480i",EBC Variety
+http://70.39.201.210/gatt/?id=gat%3A%3Aebc-metro
 
 #EXTINF:-1 tvg-id="FengshangShoppingChannel.cn" tvg-name="Fengshang Shopping Channel" group-title="Shop" tvg-language="zho" tvg-quality="1080p",Fengshang Shopping Channel
 http://183.207.248.71/cntv/live1/fengshanggw/fengshanggw
@@ -733,6 +772,12 @@ http://223.110.245.151/ott.js.chinamobile.com/PLTV/3/224/3221225842/index.m3u8
 #EXTINF:-1 tvg-id="NingxiaSatelliteChannel.cn" tvg-name="Ningxia Satellite Channel" group-title="Entertainment" tvg-language="zho" tvg-quality="576p",Ningxia Satellite Channel
 http://39.134.115.163:8080/PLTV/88888910/224/3221225726/index.m3u8
 
+#EXTINF:-1 tvg-id="nowBaoguMovies.hk" tvg-name="now Baogu Movies" group-title="Movies" tvg-language="zho" tvg-quality="576i",now Baogu Movies
+http://70.39.201.210/gatt/?id=gat%3A%3Anow-baogu-y
+
+#EXTINF:-1 tvg-id="nowChineseDramaChannel.hk" tvg-name="now Chinese Drama Channel" group-title="Entertainment" tvg-language="zho" tvg-quality="576i",now Chinese Drama Channel
+http://70.39.201.210/gatt/?id=gat%3A%3Anow-chinese-drama
+
 #EXTINF:-1 tvg-id="NTDTV.us" tvg-name="NTD TV" group-title="General" tvg-language="eng;zho" tvg-quality="480i",NTD TV
 https://live.ntdtv.com/uwlive990/playlist.m3u8
 
@@ -1043,8 +1088,26 @@ http://seb.sason.top/sc/tvbsxw_fhd.m3u8
 #EXTINF:-1 tvg-id="TVBSAsia.tw" tvg-name="TVBS-Asia" group-title="Entertainment" tvg-language="zho" tvg-quality="1080p",TVBS-Asia
 http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 
+#EXTINF:-1 tvg-id="VideolandDrama.tw" tvg-name="Videoland Drama" group-title="Series" tvg-language="zho" tvg-quality="480i",Videoland Drama
+http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-drama
+
+#EXTINF:-1 tvg-id="VideolandMaxTV.tw" tvg-name="Videoland Max TV" group-title="Uncategorized" tvg-language="zho" tvg-quality="480i",Videoland Max TV
+http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-yule
+
+#EXTINF:-1 tvg-id="VideolandMovie.tw" tvg-name="Videoland Movie" group-title="Movies" tvg-language="zho" tvg-quality="480i",Videoland Movie
+http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-movie
+
+#EXTINF:-1 tvg-id="VideolandSports.tw" tvg-name="Videoland Sports" group-title="Sports" tvg-language="eng;zho" tvg-quality="480i",Videoland Sports
+http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-sport
+
+#EXTINF:-1 tvg-id="ViuTV.hk" tvg-name="ViuTV" group-title="Uncategorized" tvg-language="yue;zho" tvg-quality="576i",ViuTV
+http://70.39.201.210/gatt/?id=gat%3A%3Aviutv
+
 #EXTINF:-1 tvg-id="ViuTV.hk" tvg-name="ViuTV" group-title="Uncategorized" tvg-language="yue;zho" tvg-quality="1080i",ViuTV
 http://php.jdshipin.com/TVOD/iptv.php?id=viutv
+
+#EXTINF:-1 tvg-id="ViuTVsix.hk" tvg-name="ViuTVsix" group-title="Uncategorized" tvg-language="zho" tvg-quality="576i",ViuTVsix
+http://70.39.201.210/gatt/?id=gat%3A%3Aviutv6
 
 #EXTINF:-1 tvg-id="VoATVChina.cn" tvg-name="VoA TV China" group-title="Uncategorized" tvg-language="zho" tvg-quality="1080p",VoA TV China
 https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8

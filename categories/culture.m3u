@@ -390,6 +390,9 @@ https://stream-live.lrt.lt/plius/master.m3u8
 #EXTINF:-1 tvg-id="LuysTV.tr" tvg-name="Luys TV" group-title="Culture" tvg-language="hye;tur" tvg-quality="1080p",Luys TV
 https://b01c02nl.mediatriple.net/videoonlylive/mtpayqrfkgirxelive/broadcast_5e91c5ac96898.smil/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Madaniyat.kg" tvg-name="Madaniyat" group-title="Culture" tvg-language="kir;rus" tvg-quality="576i",Madaniyat
+https://stream.utrk.kg/tv/madanyat/playlist.m3u8
+
 #EXTINF:-1 tvg-id="MalchinTV.mn" tvg-name="Malchin TV" group-title="Culture" tvg-language="mon" tvg-quality="1080p",Malchin TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/Malchin/DASH-FTA/Malchin.mpd
@@ -581,9 +584,6 @@ https://edge13.vedge.infomaniak.com/livecast/ik:rtb3-1/manifest.m3u8
 
 #EXTINF:-1 tvg-id="RTS2.rs" tvg-name="RTS 2" group-title="Culture" tvg-language="srp" tvg-quality="720p",RTS 2
 https://webtvstream.bhtelecom.ba/rts2.m3u8
-
-#EXTINF:-1 tvg-id="RussiaK.ru" tvg-name="Russia-K" group-title="Culture" tvg-language="rus" tvg-quality="576p",Russia-K
-http://31.148.5.241/kanal_6/index.m3u8
 
 #EXTINF:-1 tvg-id="RussiaK.ru" tvg-name="Russia-K" group-title="Culture" tvg-language="rus" tvg-quality="450p",Russia-K
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer

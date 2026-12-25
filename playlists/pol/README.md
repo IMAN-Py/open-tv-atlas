@@ -4,7 +4,7 @@
 
 Find free Polish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**113 channels · 135 stream entries**
+**117 channels · 139 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/pol/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 135 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/all.m3u` |
-| HD | 102 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/hd.m3u` |
+| All channels | 139 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/all.m3u` |
+| HD | 106 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/hd.m3u` |
 | SD / unknown | 33 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/sd.m3u` |
 
 <a id="categories"></a>
@@ -26,16 +26,18 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/sports.m3u` |
-| Movies | 8 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/movies.m3u` |
+| Movies | 10 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/movies.m3u` |
 | News | 7 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/news.m3u` |
 | Music | 7 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/music.m3u` |
-| Kids | 7 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/kids.m3u` |
+| Kids | 8 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/kids.m3u` |
 | Documentary | 2 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/documentary.m3u` |
-| Series | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/series.m3u` |
-| Entertainment | 8 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/entertainment.m3u` |
+| Series | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/series.m3u` |
+| Entertainment | 9 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/entertainment.m3u` |
+| Animation | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/animation.m3u` |
 | Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/auto.m3u` |
 | Business | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/business.m3u` |
-| General | 20 | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/general.m3u` |
+| Education | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/education.m3u` |
+| General | 18 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/general.m3u` |
 | Legislative | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/legislative.m3u` |
 | Religious | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/religious.m3u` |
 | Shop | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/shop.m3u` |
@@ -46,6 +48,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 
 | Channel | Channel ID | Reported quality | Streams |
 | --- | --- | --- | ---: |
+| 13 Ulica | 13Ulica.pl | 1080p | 1 |
 | 4 Fun Kids | 4FunKids.pl | 576i | 2 |
 | 4 Fun TV | 4FunTV.pl | 288p | 1 |
 | AMC Europe | AMCEurope.uk | 720p | 1 |
@@ -61,9 +64,10 @@ Availability is not verified. Use your browser’s Find command to search this t
 | BTB 3 | BTB3.pl | 1080p | 1 |
 | BTB Info | BTBInfo.pl | 1080p | 3 |
 | Car City Adventures | CarCityAdventures.pl | 720p | 1 |
-| CBeebies | CBeebies.pl | 360p | 1 |
+| Cartoon Network CEE | CartoonNetworkCEE.uk | 720p | 1 |
 | Crime + Investigation Polsat | CrimePlusInvestigationPolsat.pl | 1080p | 1 |
 | CTV Dla Ciebie TV | CTVDlaCiebieTV.ee | 576i | 1 |
+| Da Vinci | DaVinci.pl | 404p | 1 |
 | Disco Polo Music | DiscoPoloMusic.pl | 1080p | 1 |
 | Disney Channel | DisneyChannel.pl | 1080p | 1 |
 | Disney Junior | DisneyJunior.pl | 576p | 1 |
@@ -81,6 +85,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Eurosport 2 Polska | Eurosport2Polska.pl | 1080p | 1 |
 | EWTN Poland | EWTNPoland.pl | 1080p | 1 |
 | FightBox | FightBox.nl | 576p | 1 |
+| FILMBOX+ Comedy | FILMBOXPlusComedy.pl | 720p | 1 |
+| FILMBOX+ Emotion | FILMBOXPlusEmotion.pl | 720p | 1 |
 | FILMBOX+ Hits | FILMBOXPlusHits.pl | 576i | 1 |
 | FILMBOX+ One | FILMBOXPlusOne.pl | 1080p | 1 |
 | Grjngo | Grjngo.pl | 720p | 1 |
@@ -92,12 +98,11 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Moconomy | Moconomy.pl | 720p | 1 |
 | Music TV PL | MusicTVPL.pl | 576p | 1 |
 | NewTV | NewTV.pl | 1080p | 2 |
+| Nickelodeon | Nickelodeon.pl | 404p | 1 |
 | PanerexTV | PanerexTV.pl | 720p | 1 |
 | Paramount Network | ParamountNetwork.pl | 1080p | 1 |
 | Polonia 1 | Polonia1.pl | 576p | 1 |
 | Polsat | Polsat.pl | 1080p | 1 |
-| Polsat 1 | Polsat1.pl | 576i | 1 |
-| Polsat 2 | Polsat2.pl | 1080p | 1 |
 | Polsat Film | PolsatFilm.pl | 1080i | 1 |
 | Polsat Games | PolsatGames.pl | 1080p | 2 |
 | Polsat JimJam | PolsatJimJam.pl | 576p | 1 |
@@ -157,5 +162,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TVT | TVT.pl | 720p | 1 |
 | TVT Zgorzelec | TVTZgorzelec.pl | 576p | 1 |
 | Twoja.TV | TwojaTV.pl | 1080p | 2 |
+| Viasat Epic Drama | ViasatEpicDrama.uk | 1080p | 1 |
 | Viasat Explore Classic | ViasatExploreClassic.pl | 720p | 1 |
 | W Polsce PL | WPolscePL.pl | 720p | 1 |

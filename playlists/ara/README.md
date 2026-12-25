@@ -4,7 +4,7 @@
 
 Find free Arabic live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**468 channels · 618 stream entries**
+**472 channels · 630 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 618 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u` |
-| HD | 507 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/hd.m3u` |
-| SD / unknown | 111 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/sd.m3u` |
+| All channels | 630 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u` |
+| HD | 514 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/hd.m3u` |
+| SD / unknown | 116 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -27,7 +27,7 @@ Each list combines this language with a source category. Counts are stream entri
 | --- | ---: | ---: | --- |
 | Sports | 47 | 48 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/sports.m3u` |
 | Movies | 21 | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/movies.m3u` |
-| News | 88 | 149 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/news.m3u` |
+| News | 89 | 158 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/news.m3u` |
 | Music | 27 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/music.m3u` |
 | Kids | 20 | 22 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/kids.m3u` |
 | Documentary | 8 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/documentary.m3u` |
@@ -41,7 +41,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 10 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/culture.m3u` |
 | Education | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/education.m3u` |
 | Family | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/family.m3u` |
-| General | 103 | 153 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/general.m3u` |
+| General | 107 | 165 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/general.m3u` |
 | Lifestyle | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/lifestyle.m3u` |
 | Religious | 78 | 93 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/religious.m3u` |
 
@@ -92,6 +92,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Al Jazeera Mubasher | AlJazeeraMubasher.qa | 1080p | 4 |
 | Al Jazeera Mubasher 24 | AlJazeeraMubasher24.qa | 1080p | 3 |
 | Al Jazeera Mubasher Broadcast 2 | AlJazeeraMubasherBroadcast2.qa | 1080p | 3 |
+| Al Kahera Wal Nas | AlKaheraWalNas.eg | 576p | 1 |
+| Al Kahera Wal Nas 2 | AlKaheraWalNas2.eg | 576p | 1 |
 | Al Maaref TV | AlMaarefTV.qa | 1080p | 1 |
 | Al Madina | AlMadina.ps | 720p | 1 |
 | Al Maghribia | AlMaghribia.ma | 1080p | 1 |
@@ -182,6 +184,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Amou Yazid TV | AmouYazidTV.dz | 576p | 1 |
 | Anwar TV2 | AnwarTV2.iq | 720p | 1 |
 | Arabica TV | ArabicaTV.lb | 720p | 1 |
+| Arirang TV | ArirangTV.kr | 1080p, 480i, 576p, 720p | 9 |
 | Arryadia | Arryadia.ma | 720p | 1 |
 | Asharq Discovery | AsharqDiscovery.sa | 1080p | 1 |
 | Asharq Documentary | AsharqDocumentary.sa | 1080p | 1 |
@@ -195,6 +198,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Bab Al Hara | BabAlHara.sa | 1080p | 1 |
 | BabyFirst | BabyFirst.us | 720p | 1 |
 | BabyTV | BabyTV.uk | 720p | 1 |
+| Bahia TV | BahiaTV.dz | 1080p | 1 |
 | Bahrain International | BahrainInternational.bh | 1080p, 720p | 2 |
 | Bahrain Quran | BahrainQuran.bh | 720p | 1 |
 | Bahrain Sports 1 | BahrainSports1.bh | 720p | 1 |
@@ -457,7 +461,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Rotana Music | RotanaMusic.sa | 1080p, 576i | 2 |
 | Rotana Radio Jordan Studio | RotanaRadioJordanStudio.jo | 1080p | 1 |
 | Rotana Tarab Jordan City View | RotanaTarabJordanCityView.jo | 720p | 1 |
-| Roya TV | RoyaTV.jo | 1080p | 1 |
 | RT Arabic | RTArabic.ru | 1080p | 2 |
 | Safeer TV | SafeerTV.uk | 1080p | 1 |
 | Sahara 24 | Sahara24.mr | 1080p | 1 |
@@ -495,6 +498,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Tele Maroc | TeleMaroc.ma | 1080p | 1 |
 | Tele Tchad | TeleTchad.td | 1080p, 576i | 2 |
 | Telvza TV | TelvzaTV.tn | 720p | 1 |
+| TeN | TeN.eg | 576p | 1 |
 | Thaqalayn TV | ThaqalaynTV.tr | 480p | 1 |
 | Thikrayat TV | ThikrayatTV.sa | 1080p | 2 |
 | TRT Arabi | TRTArabi.tr | 1080p | 1 |

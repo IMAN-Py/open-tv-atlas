@@ -34,13 +34,14 @@ https://iman-py.github.io/open-tv-atlas/categories/business.m3u
 | [Letzeburgesch](../playlists/ltz/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ltz/business.m3u` |
 | [Mongolian](../playlists/mon/README.md) | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/mon/business.m3u` |
 | [Polish](../playlists/pol/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/business.m3u` |
-| [Portuguese](../playlists/por/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/por/business.m3u` |
+| [Portuguese](../playlists/por/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/por/business.m3u` |
 | [Romanian](../playlists/ron/README.md) | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/business.m3u` |
 | [Russian](../playlists/rus/README.md) | 3 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/business.m3u` |
 | [Spanish](../playlists/spa/README.md) | 5 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/business.m3u` |
 | [Turkish](../playlists/tur/README.md) | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/business.m3u` |
 | [Ukrainian](../playlists/ukr/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/business.m3u` |
 | [Vietnamese](../playlists/vie/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/business.m3u` |
+| [Yue Chinese](../playlists/yue/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/yue/business.m3u` |
 
 ## How to use this playlist
 

@@ -237,13 +237,25 @@ https://reflect-npa.cablecast.tv/live-8/live/live.m3u8
 https://cdn3.wowza.com/5/cXdyRHF0Z3kxN0k2/citynmb/G2044_002/playlist.m3u8
 
 #EXTINF:-1 tvg-id="OireachtasTVCommitteeRoom1.ie" tvg-name="Oireachtas TV Committee Room 1" group-title="Legislative" tvg-language="eng" tvg-quality="720p",Oireachtas TV Committee Room 1
+https://cr1.oireachtas.ie/hls.m3u8
+
+#EXTINF:-1 tvg-id="OireachtasTVCommitteeRoom1.ie" tvg-name="Oireachtas TV Committee Room 1" group-title="Legislative" tvg-language="eng" tvg-quality="720p",Oireachtas TV Committee Room 1
 https://d33zah5htxvoxb.cloudfront.net/el/live/cr1/hls.m3u8
+
+#EXTINF:-1 tvg-id="OireachtasTVCommitteeRoom2.ie" tvg-name="Oireachtas TV Committee Room 2" group-title="Legislative" tvg-language="eng" tvg-quality="720p",Oireachtas TV Committee Room 2
+https://cr2.oireachtas.ie/hls.m3u8
 
 #EXTINF:-1 tvg-id="OireachtasTVCommitteeRoom2.ie" tvg-name="Oireachtas TV Committee Room 2" group-title="Legislative" tvg-language="eng" tvg-quality="720p",Oireachtas TV Committee Room 2
 https://d33zah5htxvoxb.cloudfront.net/el/live/cr2/hls.m3u8
 
 #EXTINF:-1 tvg-id="OireachtasTVCommitteeRoom3.ie" tvg-name="Oireachtas TV Committee Room 3" group-title="Legislative" tvg-language="eng" tvg-quality="720p",Oireachtas TV Committee Room 3
+https://cr3.oireachtas.ie/hls.m3u8
+
+#EXTINF:-1 tvg-id="OireachtasTVCommitteeRoom3.ie" tvg-name="Oireachtas TV Committee Room 3" group-title="Legislative" tvg-language="eng" tvg-quality="720p",Oireachtas TV Committee Room 3
 https://d33zah5htxvoxb.cloudfront.net/el/live/cr3/hls.m3u8
+
+#EXTINF:-1 tvg-id="OireachtasTVCommitteeRoom4.ie" tvg-name="Oireachtas TV Committee Room 4" group-title="Legislative" tvg-language="eng" tvg-quality="720p",Oireachtas TV Committee Room 4
+https://cr4.oireachtas.ie/hls.m3u8
 
 #EXTINF:-1 tvg-id="OireachtasTVCommitteeRoom4.ie" tvg-name="Oireachtas TV Committee Room 4" group-title="Legislative" tvg-language="eng" tvg-quality="720p",Oireachtas TV Committee Room 4
 https://d33zah5htxvoxb.cloudfront.net/el/live/cr4/hls.m3u8
@@ -251,8 +263,14 @@ https://d33zah5htxvoxb.cloudfront.net/el/live/cr4/hls.m3u8
 #EXTINF:-1 tvg-id="OireachtasTVDailEireann.ie" tvg-name="Oireachtas TV Dail Eireann" group-title="Legislative" tvg-language="eng" tvg-quality="720p",Oireachtas TV Dail Eireann
 https://d33zah5htxvoxb.cloudfront.net/el/live/dail/hls.m3u8
 
+#EXTINF:-1 tvg-id="OireachtasTVDailEireann.ie" tvg-name="Oireachtas TV Dail Eireann" group-title="Legislative" tvg-language="eng" tvg-quality="720p",Oireachtas TV Dail Eireann
+https://dail.oireachtas.ie/hls.m3u8
+
 #EXTINF:-1 tvg-id="OireachtasTVSeanadEireann.ie" tvg-name="Oireachtas TV Seanad Eireann" group-title="Legislative" tvg-language="eng" tvg-quality="720p",Oireachtas TV Seanad Eireann
 https://d33zah5htxvoxb.cloudfront.net/el/live/seanad/hls.m3u8
+
+#EXTINF:-1 tvg-id="OireachtasTVSeanadEireann.ie" tvg-name="Oireachtas TV Seanad Eireann" group-title="Legislative" tvg-language="eng" tvg-quality="720p",Oireachtas TV Seanad Eireann
+https://seanad.oireachtas.ie/hls.m3u8
 
 #EXTINF:-1 tvg-id="Olelo49.us" tvg-name="Olelo 49" group-title="Legislative" tvg-language="eng" tvg-quality="720p",Olelo 49
 https://cdn3.wowza.com/5/V2Y2VmhqMEFDTUkx/olelo/G0125_009/playlist.m3u8

@@ -12,6 +12,9 @@ http://213.91.179.28:8000/play/a059
 #EXTINF:-1 tvg-id="DisneyChannel.bg" tvg-name="Disney Channel" group-title="Kids" tvg-language="bul;eng" tvg-quality="576i",Disney Channel
 http://87.120.179.187:8000/play/a010
 
+#EXTINF:-1 tvg-id="DisneyJunior.bg" tvg-name="Disney Junior" group-title="Kids" tvg-language="bul" tvg-quality="576i",Disney Junior
+http://edge02.cdn.omxx.net/live/bg/bg/disney/disney_junior/index.m3u8
+
 #EXTINF:-1 tvg-id="EKids.bg" tvg-name="EKids" group-title="Kids" tvg-language="bul" tvg-quality="576p",EKids
 http://78.108.244.134:8899/ekids
 

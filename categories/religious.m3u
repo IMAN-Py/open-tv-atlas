@@ -1339,6 +1339,18 @@ https://online.godstands.tv:5443/WebRTCApp/streams/chineselive.m3u8
 #EXTINF:-1 tvg-id="GodStandsTV.pk" tvg-name="God Stands TV" group-title="Religious" tvg-language="eng;urd" tvg-quality="480i",God Stands TV
 https://online.godstands.tv:5443/WebRTCApp/streams/mainlive.m3u8
 
+#EXTINF:-1 tvg-id="GODTV.uk" tvg-name="GOD TV" group-title="Religious" tvg-language="eng" tvg-quality="576p",GOD TV
+https://cdn.pishow.tv/ott/live/1391/master.m3u8
+
+#EXTINF:-1 tvg-id="GODTV.uk" tvg-name="GOD TV" group-title="Religious" tvg-language="eng" tvg-quality="396p",GOD TV
+https://d1msejlow1t3l4.cloudfront.net/211125/godtv/chunks.m3u8
+
+#EXTINF:-1 tvg-id="GODTV.uk" tvg-name="GOD TV" group-title="Religious" tvg-language="eng" tvg-quality="576p",GOD TV
+https://d1msejlow1t3l4.cloudfront.net/211125/godtv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="GODTV.uk" tvg-name="GOD TV" group-title="Religious" tvg-language="eng" tvg-quality="720p",GOD TV
+https://ott.god.tv/live/us/master.m3u8
+
 #EXTINF:-1 tvg-id="GodsLearningChannel.us" tvg-name="God's Learning Channel" group-title="Religious" tvg-language="eng" tvg-quality="480p",God's Learning Channel
 https://2-fss-1.streamhoster.com/pl_122/200562-1176456-1/playlist.m3u8
 
@@ -2894,9 +2906,6 @@ https://bild-und-ton.stream/sophiatv-fr/smil:sophia-tv-fr.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Soyuz.ru" tvg-name="Soyuz" group-title="Religious" tvg-language="rus" tvg-quality="576p",Soyuz
 https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Spas.ru" tvg-name="Spas" group-title="Religious" tvg-language="rus" tvg-quality="576p",Spas
-http://31.148.5.241/kanal_12/index.m3u8
 
 #EXTINF:-1 tvg-id="Spas.ru" tvg-name="Spas" group-title="Religious" tvg-language="rus" tvg-quality="576p",Spas
 https://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8

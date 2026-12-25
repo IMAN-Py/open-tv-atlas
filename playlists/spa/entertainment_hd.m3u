@@ -184,6 +184,9 @@ http://streaming.multicontenidos.cl:8081/live/canalfeliz/playlist.m3u8
 #EXTINF:-1 tvg-id="EmocionTV.cl" tvg-name="Emocion TV" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",Emocion TV
 https://v1.tustreaming.cl/emociontv/index.m3u8
 
+#EXTINF:-1 tvg-id="Energy.es" tvg-name="Energy" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Energy
+http://edge02.cdn.omxx.net/live/es/es/unit/energy/index.m3u8
+
 #EXTINF:-1 tvg-id="ENTChannel.uk" tvg-name="ENT Channel" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",ENT Channel
 https://cdn.global.elektamedia.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8
 
@@ -235,6 +238,9 @@ https://estrellatv-xumo.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="EstrellaTV.us" tvg-name="Estrella TV" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",Estrella TV
 https://jmp2.uk/plu-5cf0622da00ca1e2f6fac712.m3u8
 
+#EXTINF:-1 tvg-id="FX.mx" tvg-name="FX" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",FX
+http://edge02.cdn.omxx.net/live/en/us/unit/fxm/index.m3u8
+
 #EXTINF:-1 tvg-id="FXLatinAmerica.us" tvg-name="FX Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",FX Latin America
 http://15.204.246.24:8080/FXHD/index.m3u8
 
@@ -279,9 +285,6 @@ https://stream.guarotv.net:3592/hybrid/play.m3u8
 
 #EXTINF:-1 tvg-id="Historia.es" tvg-name="Historia" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Historia
 https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8
-
-#EXTINF:-1 tvg-id="Historia.es" tvg-name="Historia" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Historia
-https://d1k3vzh2ivy22k.cloudfront.net/Historia1080.m3u8
 
 #EXTINF:-1 tvg-id="HolaTVLatinAmerica.us" tvg-name="Hola! TV Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",Hola! TV Latin America
 https://streaming.onnethn.com/HOLA_TV/playlist.m3u8

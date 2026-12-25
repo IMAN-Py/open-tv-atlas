@@ -4,7 +4,7 @@
 
 Find free Pashto live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**23 channels · 26 stream entries**
+**24 channels · 27 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/pus/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/pus/all.m3u` |
+| All channels | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/pus/all.m3u` |
 | HD | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/pus/hd.m3u` |
-| SD / unknown | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/pus/sd.m3u` |
+| SD / unknown | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/pus/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -30,7 +30,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Entertainment | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/pus/entertainment.m3u` |
 | Culture | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pus/culture.m3u` |
 | Education | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pus/education.m3u` |
-| General | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/pus/general.m3u` |
+| General | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/pus/general.m3u` |
 | Religious | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/pus/religious.m3u` |
 
 ## Included channels
@@ -39,6 +39,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 
 | Channel | Channel ID | Reported quality | Streams |
 | --- | --- | --- | ---: |
+| 11 TV | 11TV.af | 576i | 1 |
 | 4 Afghanistan | 4Afghanistan.fr | 576i | 2 |
 | ABN Afghanistan | ABNAfghanistan.us | 540p | 1 |
 | Afghanistan International | AfghanistanInternational.uk | 720p | 1 |

@@ -41,6 +41,9 @@ https://cdn3.wowza.com/5/cXdyRHF0Z3kxN0k2/brevardfl/G2111_002/playlist.m3u8
 #EXTINF:-1 tvg-id="CameradeiDeputati.it" tvg-name="Camera dei Deputati" group-title="Legislative" tvg-language="ita" tvg-quality="240p",Camera dei Deputati
 https://video-ar.radioradicale.it/diretta/camera2/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Canal8.hn" tvg-name="Canal 8" group-title="Legislative" tvg-language="spa" tvg-quality="720p",Canal 8
+https://streaming.onnethn.com/TNH/index.m3u8
+
 #EXTINF:-1 tvg-id="Canal9CongresodelaRepublica.gt" tvg-name="Canal 9 Congreso de la Republica" group-title="Legislative" tvg-language="spa" tvg-quality="576i",Canal 9 Congreso de la Republica
 http://200.115.96.61:9090/play/a0l2/index.m3u8
 
@@ -349,14 +352,29 @@ https://cdn3.wowza.com/5/cXdyRHF0Z3kxN0k2/citynmb/G2044_002/playlist.m3u8
 #EXTINF:-1 tvg-id="OireachtasTV.ie" tvg-name="Oireachtas TV" group-title="Legislative" tvg-language="gle" tvg-quality="720p",Oireachtas TV
 https://d33zah5htxvoxb.cloudfront.net/el/live/oirtv/hls.m3u8
 
+#EXTINF:-1 tvg-id="OireachtasTV.ie" tvg-name="Oireachtas TV" group-title="Legislative" tvg-language="gle" tvg-quality="720p",Oireachtas TV
+https://oirtv.oireachtas.ie/hls.m3u8
+
+#EXTINF:-1 tvg-id="OireachtasTVCommitteeRoom1.ie" tvg-name="Oireachtas TV Committee Room 1" group-title="Legislative" tvg-language="eng" tvg-quality="720p",Oireachtas TV Committee Room 1
+https://cr1.oireachtas.ie/hls.m3u8
+
 #EXTINF:-1 tvg-id="OireachtasTVCommitteeRoom1.ie" tvg-name="Oireachtas TV Committee Room 1" group-title="Legislative" tvg-language="eng" tvg-quality="720p",Oireachtas TV Committee Room 1
 https://d33zah5htxvoxb.cloudfront.net/el/live/cr1/hls.m3u8
+
+#EXTINF:-1 tvg-id="OireachtasTVCommitteeRoom2.ie" tvg-name="Oireachtas TV Committee Room 2" group-title="Legislative" tvg-language="eng" tvg-quality="720p",Oireachtas TV Committee Room 2
+https://cr2.oireachtas.ie/hls.m3u8
 
 #EXTINF:-1 tvg-id="OireachtasTVCommitteeRoom2.ie" tvg-name="Oireachtas TV Committee Room 2" group-title="Legislative" tvg-language="eng" tvg-quality="720p",Oireachtas TV Committee Room 2
 https://d33zah5htxvoxb.cloudfront.net/el/live/cr2/hls.m3u8
 
 #EXTINF:-1 tvg-id="OireachtasTVCommitteeRoom3.ie" tvg-name="Oireachtas TV Committee Room 3" group-title="Legislative" tvg-language="eng" tvg-quality="720p",Oireachtas TV Committee Room 3
+https://cr3.oireachtas.ie/hls.m3u8
+
+#EXTINF:-1 tvg-id="OireachtasTVCommitteeRoom3.ie" tvg-name="Oireachtas TV Committee Room 3" group-title="Legislative" tvg-language="eng" tvg-quality="720p",Oireachtas TV Committee Room 3
 https://d33zah5htxvoxb.cloudfront.net/el/live/cr3/hls.m3u8
+
+#EXTINF:-1 tvg-id="OireachtasTVCommitteeRoom4.ie" tvg-name="Oireachtas TV Committee Room 4" group-title="Legislative" tvg-language="eng" tvg-quality="720p",Oireachtas TV Committee Room 4
+https://cr4.oireachtas.ie/hls.m3u8
 
 #EXTINF:-1 tvg-id="OireachtasTVCommitteeRoom4.ie" tvg-name="Oireachtas TV Committee Room 4" group-title="Legislative" tvg-language="eng" tvg-quality="720p",Oireachtas TV Committee Room 4
 https://d33zah5htxvoxb.cloudfront.net/el/live/cr4/hls.m3u8
@@ -364,8 +382,14 @@ https://d33zah5htxvoxb.cloudfront.net/el/live/cr4/hls.m3u8
 #EXTINF:-1 tvg-id="OireachtasTVDailEireann.ie" tvg-name="Oireachtas TV Dail Eireann" group-title="Legislative" tvg-language="eng" tvg-quality="720p",Oireachtas TV Dail Eireann
 https://d33zah5htxvoxb.cloudfront.net/el/live/dail/hls.m3u8
 
+#EXTINF:-1 tvg-id="OireachtasTVDailEireann.ie" tvg-name="Oireachtas TV Dail Eireann" group-title="Legislative" tvg-language="eng" tvg-quality="720p",Oireachtas TV Dail Eireann
+https://dail.oireachtas.ie/hls.m3u8
+
 #EXTINF:-1 tvg-id="OireachtasTVSeanadEireann.ie" tvg-name="Oireachtas TV Seanad Eireann" group-title="Legislative" tvg-language="eng" tvg-quality="720p",Oireachtas TV Seanad Eireann
 https://d33zah5htxvoxb.cloudfront.net/el/live/seanad/hls.m3u8
+
+#EXTINF:-1 tvg-id="OireachtasTVSeanadEireann.ie" tvg-name="Oireachtas TV Seanad Eireann" group-title="Legislative" tvg-language="eng" tvg-quality="720p",Oireachtas TV Seanad Eireann
+https://seanad.oireachtas.ie/hls.m3u8
 
 #EXTINF:-1 tvg-id="Olelo49.us" tvg-name="Olelo 49" group-title="Legislative" tvg-language="eng" tvg-quality="720p",Olelo 49
 https://cdn3.wowza.com/5/V2Y2VmhqMEFDTUkx/olelo/G0125_009/playlist.m3u8
@@ -524,9 +548,6 @@ http://45.170.130.224:8000/play/a03x/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="TVCamara.py" tvg-name="TV Camara" group-title="Legislative" tvg-language="spa" tvg-quality="576i",TV Camara
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/119.m3u8
-
-#EXTINF:-1 tvg-id="TVCamara2.br" tvg-name="TV Camara 2" group-title="Legislative" tvg-language="por" tvg-quality="1080p",TV Camara 2
-https://stream3.camara.gov.br/tv2/manifest.m3u8
 
 #EXTINF:-1 tvg-id="TVCamaraSalvador.br" tvg-name="TV Camara Salvador" group-title="Legislative" tvg-language="por" tvg-quality="288p",TV Camara Salvador
 https://596639ebdd89b.streamlock.net/8114/8114/playlist.m3u8

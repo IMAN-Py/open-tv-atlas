@@ -31,9 +31,6 @@ https://media.cdntvms.com.br/band_sat/index.m3u8
 #EXTINF:-1 tvg-id="Blitstv.br" tvg-name="Blitstv" group-title="Entertainment" tvg-language="por" tvg-quality="480i",Blitstv
 https://stmv1.transmissaodigital.com/blitstv/blitstv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="BR8TV.br" tvg-name="BR8 TV" group-title="News" tvg-language="por" tvg-quality="480i",BR8 TV
-https://cdn.live.br1.jmvstream.com/w/LVW-11668/ngrp:LVW11668_wiJpjbMrks_all/playlist.m3u8
-
 #EXTINF:-1 tvg-id="Canal25Jundiai.br" tvg-name="Canal 25 Jundiai" group-title="Uncategorized" tvg-language="por" tvg-quality="404p",Canal 25 Jundiai
 https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8
 
@@ -111,9 +108,6 @@ https://stmv.video.expressolider.com.br/ghostv/ghostv/playlist.m3u8
 #EXTINF:-1 tvg-id="Gloob.br" tvg-name="Gloob" group-title="Kids" tvg-language="por" tvg-quality="576p",Gloob
 http://45.235.0.78/Gloob/playlist.m3u8
 
-#EXTINF:-1 tvg-id="GloobWeb.br" tvg-name="Gloob Web" group-title="Kids" tvg-language="por" tvg-quality="576i",Gloob Web
-https://vs20.live.opencaster.com/globiosat_73a904af/index.m3u8
-
 #EXTINF:-1 tvg-id="GospelCartoon.br" tvg-name="Gospel Cartoon" group-title="Religious" tvg-language="por" tvg-quality="360p",Gospel Cartoon
 https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8
 
@@ -125,9 +119,6 @@ https://video01.brascast.com/d92ebb4f/d92ebb4f/playlist.m3u8
 
 #EXTINF:-1 tvg-id="KpopTVPlay.br" tvg-name="KpopTV Play" group-title="Music" tvg-language="kor;por" tvg-quality="576p",KpopTV Play
 https://giatv.bozztv.com/giatv/giatv-kpoptvplay/kpoptvplay/playlist.m3u8
-
-#EXTINF:-1 tvg-id="LaboralTV.br" tvg-name="Laboral TV" group-title="Business" tvg-language="por" tvg-quality="360p",Laboral TV
-https://tv.laboralsst.com.br/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="MasterChef.us" tvg-name="MasterChef" group-title="Series" tvg-language="por" tvg-quality="480i",MasterChef
 https://jmp2.uk/plu-5e3ddbd27091820009f86dd9.m3u8
@@ -379,17 +370,11 @@ https://stmv7.samcast.com.br/sistemaencontrodasaguas/sistemaencontrodasaguas/pla
 #EXTINF:-1 tvg-id="TVEvangelizar.br" tvg-name="TV Evangelizar" group-title="Religious" tvg-language="por" tvg-quality="480p",TV Evangelizar
 https://5f593df7851db.streamlock.net/evangelizar/tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="TVFronteira.br" tvg-name="TV Fronteira" group-title="Uncategorized" tvg-language="por" tvg-quality="480i",TV Fronteira
-https://tvfronteira.brasilstream.com.br/hls/tvfronteira/index.m3u8
-
 #EXTINF:-1 tvg-id="TVInterlagos.br" tvg-name="TV Interlagos" group-title="Uncategorized" tvg-language="por" tvg-quality="360p",TV Interlagos
 https://v8.ciclano.io:1443/tvinterlagos/_definst_/tvinterlagos/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TVMackenzie.br" tvg-name="TV Mackenzie" group-title="Education" tvg-language="por" tvg-quality="480p",TV Mackenzie
 https://player.internetaovivo.com:8443/live_tvmackenzieabr/tvmackenzieabr/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TVPantanalMS.br" tvg-name="TV Pantanal MS" group-title="Uncategorized" tvg-language="por" tvg-quality="360p",TV Pantanal MS
-https://5a2b083e9f360.streamlock.net/tvpantanal/tvpantanal.sdp/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TVProfissao.br" tvg-name="TV Profissao" group-title="Uncategorized" tvg-language="por" tvg-quality="480i",TV Profissao
 https://stmv.webtvninjas.com.br/tvprofissao/tvprofissao/playlist.m3u8
@@ -399,12 +384,6 @@ https://stmv1.voxtvhd.com.br/9030/9030/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TVSeries.br" tvg-name="TV Series" group-title="Series" tvg-language="por" tvg-quality="480p",TV Series
 https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TVSolComunidade.br" tvg-name="TV Sol Comunidade" group-title="Uncategorized" tvg-language="por" tvg-quality="480p",TV Sol Comunidade
-http://streaming03.zas.media:1935/tvsol/tvsol/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TVSulBahia.br" tvg-name="TV Sul Bahia" group-title="Uncategorized" tvg-language="por" tvg-quality="320p",TV Sul Bahia
-https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TVTerceiroAnjo.br" tvg-name="TV Terceiro Anjo" group-title="Religious" tvg-language="por" tvg-quality="360p",TV Terceiro Anjo
 https://streamer1.streamhost.org/salive/GMI3anjoh/playlist.m3u8
@@ -418,9 +397,6 @@ http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="TVPlusPet.br" tvg-name="TV+Pet" group-title="Entertainment" tvg-language="por" tvg-quality="576i",TV+Pet
 https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8
 
-#EXTINF:-1 tvg-id="TVCRio.br" tvg-name="TVC-Rio" group-title="General" tvg-language="por" tvg-quality="480i",TVC-Rio
-https://video05.logicahost.com.br/comunitariario/comunitariario/playlist.m3u8
-
 #EXTINF:-1 tvg-id="TVCOMMaceio.br" tvg-name="TVCOM Maceio" group-title="General" tvg-language="por" tvg-quality="480p",TVCOM Maceio
 https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8
 
@@ -430,15 +406,6 @@ http://zntx.dyndns.org:8085/hls/tvi.m3u8
 
 #EXTINF:-1 tvg-id="TVM.mz" tvg-name="TVM" group-title="General" tvg-language="por" tvg-quality="480p",TVM
 http://196.28.226.121:1935/live/smil:Channel1.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TVM.mz" tvg-name="TVM" group-title="General" tvg-language="por" tvg-quality="480p",TVM
-http://online.tvm.co.mz:1935/live/smil:Channel1.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TVM.mz" tvg-name="TVM" group-title="General" tvg-language="por" tvg-quality="576i",TVM
-https://stream.tvm.co.mz/hls/tvm/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TVMInternacional.mz" tvg-name="TVM Internacional" group-title="General" tvg-language="por" tvg-quality="480p",TVM Internacional
-http://online.tvm.co.mz:1935/live/smil:Channel2.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="UniTVPortoAlegre.br" tvg-name="UniTV Porto Alegre" group-title="Education" tvg-language="por" tvg-quality="480p",UniTV Porto Alegre
 http://unitvaovivo.ufrgs.br:8080/live.ogg

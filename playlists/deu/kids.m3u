@@ -6,6 +6,9 @@ https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://94.130.48.67:8042/stream/109/index.m3u8
 
+#EXTINF:-1 tvg-id="CartoonitoCEE.uk" tvg-name="Cartoonito CEE" group-title="Kids" tvg-language="deu" tvg-quality="576p",Cartoonito CEE
+http://edge02.cdn.omxx.net/live/de/de/unit/cartoonito/index.m3u8
+
 #EXTINF:-1 tvg-id="DisneyTV.de" tvg-name="Disney TV" group-title="Kids" tvg-language="deu" tvg-quality="576p",Disney TV
 https://wer.hopslan.com/disneyX/index.m3u8
 

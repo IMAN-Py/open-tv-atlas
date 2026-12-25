@@ -51,6 +51,9 @@ https://streaming.grupomediosdelnorte.com:19360/galaxiateve/galaxiateve.m3u8
 #EXTINF:-1 tvg-id="GaviotaTV.ec" tvg-name="Gaviota TV" group-title="Entertainment" tvg-language="spa" tvg-quality="480i",Gaviota TV
 https://gaviotatv.streamseguro.com:3195/live/gaviotatvlive.m3u8
 
+#EXTINF:-1 tvg-id="Historia.es" tvg-name="Historia" group-title="Entertainment" tvg-language="spa" tvg-quality="576p",Historia
+http://edge02.cdn.omxx.net/live/es/es/unit/historia/index.m3u8
+
 #EXTINF:-1 tvg-id="ImpactoTelevision.pe" tvg-name="Impacto Television" group-title="Entertainment" tvg-language="spa" tvg-quality="360p",Impacto Television
 https://cloudvideo.servers10.com:8081/impactotv/index.m3u8
 

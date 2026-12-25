@@ -29,6 +29,9 @@ http://web.onair-radio.eu:1935/groovytv/groovytv/playlist.m3u8
 #EXTINF:-1 tvg-id="HellenicParliamentTV.gr" tvg-name="Hellenic Parliament TV" group-title="Legislative" tvg-language="ell" tvg-quality="360p",Hellenic Parliament TV
 https://streamer-cache.grnet.gr/parliament/parltv.sdp/master.m3u8
 
+#EXTINF:-1 tvg-id="MadTV.gr" tvg-name="Mad TV" group-title="Music" tvg-language="ell" tvg-quality="406p",Mad TV
+http://edge02.cdn.omxx.net/live/gr/gr/unit/mad_hd/index.m3u8
+
 #EXTINF:-1 tvg-id="MontrealGreekTV.ca" tvg-name="Montreal Greek TV" group-title="Culture" tvg-language="ell;eng;fra" tvg-quality="480p",Montreal Greek TV
 http://live.greektv.ca/hls1/greektv.m3u8
 

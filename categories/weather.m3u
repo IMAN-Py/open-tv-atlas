@@ -57,6 +57,9 @@ https://skynewsau-live-premium.akamaized.net/hls/live/2105305/skynewsweather/liv
 #EXTINF:-1 tvg-id="NorCastWeather.us" tvg-name="NorCast Weather" group-title="Weather" tvg-language="eng" tvg-quality="1080p",NorCast Weather
 https://norcast-weather.streamology.live/api/v1/streams/c1b5b114698e1ad4687153c4402d5ef0/live.m3u8
 
+#EXTINF:-1 tvg-id="TheWeatherChannel.us" tvg-name="The Weather Channel" group-title="Weather" tvg-language="eng" tvg-quality="1080p",The Weather Channel
+http://edge02.cdn.omxx.net/live/en/us/unit/cw_hd/index.m3u8
+
 #EXTINF:-1 tvg-id="TheWeatherChannel.us" tvg-name="The Weather Channel" group-title="Weather" tvg-language="eng" tvg-quality="720p",The Weather Channel
 https://a-cdn.klowdtv.com/live2/theweatherchannel_720p/playlist.m3u8
 

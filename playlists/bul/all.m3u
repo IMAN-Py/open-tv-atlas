@@ -155,6 +155,9 @@ http://213.91.179.28:8000/play/a059
 #EXTINF:-1 tvg-id="DisneyChannel.bg" tvg-name="Disney Channel" group-title="Kids" tvg-language="bul;eng" tvg-quality="576i",Disney Channel
 http://87.120.179.187:8000/play/a010
 
+#EXTINF:-1 tvg-id="DisneyJunior.bg" tvg-name="Disney Junior" group-title="Kids" tvg-language="bul" tvg-quality="576i",Disney Junior
+http://edge02.cdn.omxx.net/live/bg/bg/disney/disney_junior/index.m3u8
+
 #EXTINF:-1 tvg-id="DSTV.bg" tvg-name="DSTV" group-title="Music" tvg-language="bul" tvg-quality="614p",DSTV
 http://46.249.95.140:8081/hls/data.m3u8
 

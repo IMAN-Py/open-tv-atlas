@@ -4,7 +4,7 @@
 
 Find free Portuguese live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**458 channels · 602 stream entries**
+**434 channels · 576 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 602 | `https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u` |
-| HD | 464 | `https://iman-py.github.io/open-tv-atlas/playlists/por/hd.m3u` |
-| SD / unknown | 138 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sd.m3u` |
+| All channels | 576 | `https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u` |
+| HD | 449 | `https://iman-py.github.io/open-tv-atlas/playlists/por/hd.m3u` |
+| SD / unknown | 127 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,25 +25,25 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 21 | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sports.m3u` |
+| Sports | 20 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sports.m3u` |
 | Movies | 36 | 38 | `https://iman-py.github.io/open-tv-atlas/playlists/por/movies.m3u` |
-| News | 32 | 46 | `https://iman-py.github.io/open-tv-atlas/playlists/por/news.m3u` |
+| News | 27 | 41 | `https://iman-py.github.io/open-tv-atlas/playlists/por/news.m3u` |
 | Music | 17 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/por/music.m3u` |
-| Kids | 30 | 44 | `https://iman-py.github.io/open-tv-atlas/playlists/por/kids.m3u` |
+| Kids | 29 | 42 | `https://iman-py.github.io/open-tv-atlas/playlists/por/kids.m3u` |
 | Documentary | 12 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/por/documentary.m3u` |
 | Series | 25 | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/por/series.m3u` |
-| Entertainment | 43 | 50 | `https://iman-py.github.io/open-tv-atlas/playlists/por/entertainment.m3u` |
-| Animation | 19 | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/por/animation.m3u` |
+| Entertainment | 42 | 49 | `https://iman-py.github.io/open-tv-atlas/playlists/por/entertainment.m3u` |
+| Animation | 19 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/por/animation.m3u` |
 | Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/por/auto.m3u` |
-| Business | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/por/business.m3u` |
-| Classic | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/por/classic.m3u` |
+| Business | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/por/business.m3u` |
+| Classic | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/por/classic.m3u` |
 | Comedy | 12 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/por/comedy.m3u` |
 | Cooking | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/por/cooking.m3u` |
 | Culture | 8 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/por/culture.m3u` |
-| Education | 22 | 28 | `https://iman-py.github.io/open-tv-atlas/playlists/por/education.m3u` |
-| Family | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/por/family.m3u` |
-| General | 98 | 125 | `https://iman-py.github.io/open-tv-atlas/playlists/por/general.m3u` |
-| Legislative | 9 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/por/legislative.m3u` |
+| Education | 21 | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/por/education.m3u` |
+| Family | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/por/family.m3u` |
+| General | 90 | 116 | `https://iman-py.github.io/open-tv-atlas/playlists/por/general.m3u` |
+| Legislative | 8 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/por/legislative.m3u` |
 | Lifestyle | 7 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/por/lifestyle.m3u` |
 | Outdoor | 7 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/por/outdoor.m3u` |
 | Public | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/por/public.m3u` |
@@ -89,13 +89,11 @@ Availability is not verified. Use your browser’s Find command to search this t
 | BM&amp;C News | BMCNews.br | 720p | 1 |
 | Boas Novas | BoasNovas.br | 1080p | 1 |
 | Bob Esponja Calca Quadrada | BobEsponjaCalcaQuadrada.us | 720p | 1 |
-| BR8 TV | BR8TV.br | 480i | 1 |
 | Cabo Frio TV | CaboFrioTV.br | 720p | 1 |
 | Canal 25 Jundiai | Canal25Jundiai.br | 404p | 1 |
 | Canal 38 | Canal38.br | 720p | 1 |
 | Canal do Boi | CanaldoBoi.br | 720p | 2 |
 | Canal do Criador | CanaldoCriador.br | 1080p | 1 |
-| Canal do Inter | CanaldoInter.br | 720p | 1 |
 | Canal Educacao | CanalEducacao.br | 720p | 2 |
 | Canal FDR | CanalFDR.br | 1080p | 1 |
 | Canal Futura | CanalFutura.br | 720p | 2 |
@@ -169,7 +167,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | GloboNews | GloboNews.br | 1080p | 1 |
 | Globoplay Novelas | GloboplayNovelas.br | 1080p | 3 |
 | Gloob | Gloob.br | 576p | 1 |
-| Gloob Web | GloobWeb.br | 576i | 1 |
 | GNT | GNT.br | 1080p | 1 |
 | Gospel Cartoon | GospelCartoon.br | 360p | 1 |
 | Gospel Movie TV | GospelMovieTV.br | 360p | 1 |
@@ -193,7 +190,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Kuriakos Music | KuriakosMusic.pt | 1080p | 1 |
 | Kuriakos TV | KuriakosTV.pt | 1080p | 1 |
 | L!ke | Lke.br | 1080p | 1 |
-| Laboral TV | LaboralTV.br | 360p | 1 |
 | Lamore Rock Show WebTV | LamoreRockShowWebTV.br | 720p | 1 |
 | Lifetime Latin America | LifetimeLatinAmerica.us | 720p | 1 |
 | Loading | Loading.br | 720p | 1 |
@@ -225,7 +221,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Nickelodeon Classico | NickelodeonClassico.us | 720p | 1 |
 | Nickelodeon Teen | NickelodeonTeen.us | 720p | 1 |
 | Nickelodeon Toons | NickelodeonToons.us | 720p | 1 |
-| NickOnline | NickOnline.br | 720p | 2 |
+| NickOnline | NickOnline.br | 720p | 1 |
 | NickOnline Bob Esponja | NickOnlineBobEsponja.br | 720p | 2 |
 | Nova Era TV | NovaEraTV.br | 1080p | 1 |
 | Novo Tempo | NovoTempo.br | 720p | 1 |
@@ -319,7 +315,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Rede Vida | RedeVida.br | 576p, 720p | 4 |
 | RedeTV! Parana | RedeTVParana.br | 1080p | 1 |
 | Reino Infantil | ReinoInfantil.mz | 576i | 1 |
-| Retro Cartoon | RetroCartoon.br | 720p | 1 |
 | RFPtv | RFPtv.pt | 360p | 1 |
 | RIT TV | RITTV.br | 1080p, 720p | 4 |
 | RTP 1 | RTP1.pt | 720p | 1 |
@@ -396,7 +391,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Turma da Monica | TurmadaMonica.us | 720p | 1 |
 | TV 3 Curitiba | TV3Curitiba.br | 720p | 1 |
 | TV A Critica | TVACritica.br | 1080p | 1 |
-| TV A Folha | TVAFolha.br | 720p | 1 |
 | TV Aldeia | TVAldeia.br | 720p | 1 |
 | TV Alianca Catarinense | TVAliancaCatarinense.br | 720p | 1 |
 | TV Alternativa | TVAlternativa.br | 410p | 1 |
@@ -411,12 +405,10 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TV BRICS Portuguese | TVBRICSPortuguese.br | 1080p | 1 |
 | TV Brusque | TVBrusque.br | 720p | 1 |
 | TV Camara | TVCamara.br | 1080p, 720p | 2 |
-| TV Camara 2 | TVCamara2.br | 1080p | 1 |
 | TV Camara Salvador | TVCamaraSalvador.br | 288p | 1 |
 | TV Cancao Nova | TVCancaoNova.br | 720p | 2 |
 | TV Caravelas | TVCaravelas.br | 1080p | 1 |
 | TV Cidade | TVCidade.cv | 576i | 1 |
-| TV Cidade de Petropolis | TVCidadedePetropolis.br | 1080p | 1 |
 | TV Cidade Verde Cuiaba | TVCidadeVerdeCuiaba.br | 480i | 1 |
 | TV Clube | TVClube.br | 720p | 1 |
 | TV Comunitaria | TVComunitaria.br | 360p | 1 |
@@ -426,26 +418,20 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TV Destak | TVDestak.br | 320p, 360p | 3 |
 | TV Diario Macapa | TVDiarioMacapa.br | 1080p | 1 |
 | TV Difusao | TVDifusao.br | 720p | 1 |
-| TV Difusora Leste | TVDifusoraLeste.br | 1080p | 1 |
 | TV Digital Birigui | TVDigitalBirigui.br | 640p | 1 |
 | TV Empire | TVEmpire.br | 720p | 1 |
 | TV Encontro das Aguas | TVEncontrodasAguas.br | 480i | 1 |
 | TV Evangelizar | TVEvangelizar.br | 480p, 720p | 3 |
-| TV Fronteira | TVFronteira.br | 480i | 1 |
-| TV Futuro | TVFuturo.br | 1080p | 1 |
 | TV Gazeta | TVGazeta.br | 720p | 2 |
 | TV Gideoes | TVGideoes.br | 1080p | 1 |
 | TV Globo Brasilia | TVGloboBrasilia.br | 1080p | 1 |
 | TV Globo Sao Paulo | TVGloboSaoPaulo.br | 720p | 3 |
 | TV GRANDE NATAL HDTV BRASIL | TVGRANDENATALHDTVBRASIL.br | 1080p | 1 |
-| TV Grao Para | TVGraoPara.br | 720p | 1 |
 | TV Guara | TVGuara.br | 720p | 1 |
 | TV Guarapari | TVGuarapari.br | 720p | 1 |
 | TV Interlagos | TVInterlagos.br | 360p | 1 |
 | TV Justica | TVJustica.br | 720p | 2 |
-| TV Liberdade | TVLiberdade.br | 720p | 1 |
 | TV Life America | TVLifeAmerica.br | 720p | 1 |
-| TV Litoral RN | TVLitoralRN.br | 720p | 1 |
 | TV Maanaim | TVMaanaim.br | 720p | 1 |
 | TV Mackenzie | TVMackenzie.br | 480p | 1 |
 | TV Mais Marica | TVMaisMarica.br | 1080p | 1 |
@@ -459,8 +445,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TV Natal | TVNatal.br | 1080p | 1 |
 | TV Padre Cicero | TVPadreCicero.br | 720p | 1 |
 | TV Pai Eterno | TVPaiEterno.br | 720p | 2 |
-| TV Pantanal MS | TVPantanalMS.br | 360p | 1 |
-| TV Paraense | TVParaense.br | 720p | 1 |
 | TV Parana Turismo | TVParanaTurismo.br | 720p | 1 |
 | TV Passo Fundo | TVPassoFundo.br | 720p | 1 |
 | TV Petropolis | TVPetropolis.br | 720p | 1 |
@@ -470,14 +454,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TV Senado | TVSenado.br | 720p | 2 |
 | TV Series | TVSeries.br | 480p | 1 |
 | TV Show Fortaleza | TVShowFortaleza.br | 720p | 1 |
-| TV Sim Cachoeiro | TVSimCachoeiro.br | 720p | 1 |
-| TV Sim Sao Mateus | TVSimSaoMateus.br | 720p | 1 |
-| TV Sol Comunidade | TVSolComunidade.br | 480p | 1 |
-| TV Sul Bahia | TVSulBahia.br | 320p | 1 |
-| TV Sul de Minas | TVSuldeMinas.br | 720p | 1 |
 | TV Terceiro Anjo | TVTerceiroAnjo.br | 360p | 1 |
-| TV Thathi | TVThathi.br | 720p | 1 |
-| TV UFG | TVUFG.br | 720p | 1 |
 | TV UFOP | TVUFOP.br | 1080p | 1 |
 | TV Universal | TVUniversal.br | 480p | 1 |
 | TV Vicosa | TVVicosa.br | 480p | 1 |
@@ -486,7 +463,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TV Zimbo | TVZimbo.ao | 1080p | 1 |
 | TV Zoom | TVZoom.br | 720p | 1 |
 | TV+Pet | TVPlusPet.br | 576i | 1 |
-| TVC-Rio | TVCRio.br | 480i | 1 |
 | TVCOM Maceio | TVCOMMaceio.br | 480p | 1 |
 | TVE Bahia | TVEBahia.br | 1080p | 2 |
 | TVE RS | TVERS.br | 1080p | 1 |
@@ -496,8 +472,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TVideoNews | TVideoNews.br | 720p | 1 |
 | TVitape | TVitape.br | 720p | 1 |
 | TVLatinaSat | TVLatinaSat.br | 720p | 1 |
-| TVM | TVM.mz | 480p, 576i | 3 |
-| TVM Internacional | TVMInternacional.mz | 480p | 1 |
+| TVM | TVM.mz | 1080p, 480p | 2 |
+| TVM Internacional | TVMInternacional.mz | 1080p | 1 |
 | TVMatic Comedy | TVMaticComedy.br | 720p | 1 |
 | TVMatic Crafts | TVMaticCrafts.br | 720p | 1 |
 | TVMatic Facebook | TVMaticFacebook.br | 720p | 1 |

@@ -12,14 +12,14 @@ https://atr-live.cdn-01.cosmonova.net.ua/hls/atr_ua_hi/index.m3u8
 #EXTINF:-1 tvg-id="Belarus3.by" tvg-name="Belarus-3" group-title="Culture" tvg-language="bel;rus" tvg-quality="1080p",Belarus-3
 https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus3.smil/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Madaniyat.kg" tvg-name="Madaniyat" group-title="Culture" tvg-language="kir;rus" tvg-quality="576i",Madaniyat
+https://stream.utrk.kg/tv/madanyat/playlist.m3u8
+
 #EXTINF:-1 tvg-id="Ministerstvoidey.ru" tvg-name="Ministerstvo idey" group-title="Culture" tvg-language="rus" tvg-quality="1080p",Ministerstvo idey
 https://live-minidey.cdnvideo.ru/minidey-srt/minidey/playlist.m3u8
 
 #EXTINF:-1 tvg-id="PatefonaTV.il" tvg-name="Patefona TV" group-title="Classic;Culture" tvg-language="eng;rus" tvg-quality="720p",Patefona TV
 https://tv.patefona.com/tv/live.m3u8
-
-#EXTINF:-1 tvg-id="RussiaK.ru" tvg-name="Russia-K" group-title="Culture" tvg-language="rus" tvg-quality="576p",Russia-K
-http://31.148.5.241/kanal_6/index.m3u8
 
 #EXTINF:-1 tvg-id="RussiaK.ru" tvg-name="Russia-K" group-title="Culture" tvg-language="rus" tvg-quality="450p",Russia-K
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer

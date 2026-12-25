@@ -4,7 +4,7 @@
 
 Find free Russian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**512 channels · 1089 stream entries**
+**512 channels · 1052 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 1089 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u` |
-| HD | 516 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/hd.m3u` |
-| SD / unknown | 573 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/sd.m3u` |
+| All channels | 1052 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u` |
+| HD | 520 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/hd.m3u` |
+| SD / unknown | 532 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,29 +25,29 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 24 | 38 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/sports.m3u` |
-| Movies | 91 | 115 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/movies.m3u` |
-| News | 29 | 142 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/news.m3u` |
-| Music | 43 | 67 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/music.m3u` |
-| Kids | 28 | 56 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/kids.m3u` |
-| Documentary | 15 | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/documentary.m3u` |
-| Series | 26 | 37 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/series.m3u` |
-| Entertainment | 24 | 66 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/entertainment.m3u` |
+| Sports | 22 | 33 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/sports.m3u` |
+| Movies | 91 | 112 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/movies.m3u` |
+| News | 30 | 150 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/news.m3u` |
+| Music | 43 | 66 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/music.m3u` |
+| Kids | 29 | 50 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/kids.m3u` |
+| Documentary | 14 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/documentary.m3u` |
+| Series | 26 | 36 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/series.m3u` |
+| Entertainment | 24 | 57 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/entertainment.m3u` |
 | Animation | 7 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/animation.m3u` |
 | Auto | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/auto.m3u` |
 | Business | 3 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/business.m3u` |
 | Classic | 12 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/classic.m3u` |
-| Comedy | 10 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/comedy.m3u` |
+| Comedy | 10 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/comedy.m3u` |
 | Cooking | 4 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/cooking.m3u` |
-| Culture | 7 | 20 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/culture.m3u` |
+| Culture | 8 | 20 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/culture.m3u` |
 | Education | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/education.m3u` |
-| Family | 9 | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/family.m3u` |
-| General | 102 | 342 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/general.m3u` |
+| Family | 9 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/family.m3u` |
+| General | 104 | 339 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/general.m3u` |
 | Legislative | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/legislative.m3u` |
-| Lifestyle | 8 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/lifestyle.m3u` |
+| Lifestyle | 8 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/lifestyle.m3u` |
 | Outdoor | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/outdoor.m3u` |
 | Relax | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/relax.m3u` |
-| Religious | 14 | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/religious.m3u` |
+| Religious | 14 | 18 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/religious.m3u` |
 | Science | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/science.m3u` |
 | Shop | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/shop.m3u` |
 | Travel | 6 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/travel.m3u` |
@@ -82,10 +82,10 @@ Availability is not verified. Use your browser’s Find command to search this t
 | AIST TV | AISTTV.ru | 1080p, 576p | 2 |
 | Ala-Too 24 | AlaToo24.kg | 480p | 1 |
 | alpha Cinema | alphaCinema.ru | 1080p | 1 |
-| Amedia Hit | AmediaHit.ru | 576p, 720p | 2 |
+| Amedia Hit | AmediaHit.ru | 720p | 1 |
 | Amedia Premium | AmediaPremium.ru | 720p | 1 |
 | Angel TV | AngelTV.in | 720p | 1 |
-| Ani | Ani.ru | 576p | 3 |
+| Ani | Ani.ru | 576p | 2 |
 | ANTENNA 2000s Movies | ANTENNA2000sMovies.ru | 1080p | 1 |
 | ANTENNA 70s Movies | ANTENNA70sMovies.ru | 1080p | 1 |
 | ANTENNA 80s Movies | ANTENNA80sMovies.ru | 1080p | 1 |
@@ -117,6 +117,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | ANTENNA War | ANTENNAWar.ru | 1080p | 1 |
 | ANTENNA Westerns | ANTENNAWesterns.ru | 1080p | 1 |
 | Apsua TV | ApsuaTV.ge | 1080p | 1 |
+| Arirang TV | ArirangTV.kr | 1080p, 480i, 576p, 720p | 9 |
 | Aris 24 | Aris24.ru | 720p | 1 |
 | Arkhyz 24 | Arkhyz24.ru | 1080p | 1 |
 | Arktika 24 | Arktika24.ru | 1080p | 1 |
@@ -131,13 +132,14 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Baby Time | BabyTime.ru | 576p | 2 |
 | BabyFirst | BabyFirst.us | 720p | 1 |
 | Balabol | Balabol.ru | 1080p | 1 |
+| Balastan | Balastan.kg | 576i | 1 |
 | Bashkortostan 24 | Bashkortostan24.ru | 1080p | 1 |
 | Belarus-1 | Belarus1.by | 1080p, 720p | 3 |
 | Belarus-2 | Belarus2.by | 1080p | 1 |
 | Belarus-24 | Belarus24.by | 1080p, 576p | 4 |
 | Belarus-3 | Belarus3.by | 1080p | 1 |
 | Belarus-4 | Belarus4.by | 1080p | 2 |
-| Belarus-5 | Belarus5.by | 1080p, 576p | 5 |
+| Belarus-5 | Belarus5.by | 1080p, 576p | 4 |
 | Belgorod 24 | Belgorod24.ru | 1080p | 1 |
 | Belsat TV | BelsatTV.pl | 576i | 1 |
 | Big Asia | BigAsia.ru | 720p | 2 |
@@ -160,24 +162,24 @@ Availability is not verified. Use your browser’s Find command to search this t
 | BRIDGE Symphony | BRIDGESymphony.ru | 720p | 1 |
 | BRIDGE Vostok | BRIDGEVostok.ru | 720p | 1 |
 | BST | BST.ru | 1080p, 576p | 2 |
-| Carousel | Carousel.ru | 1080p, 540p, 576p, 720p | 10 |
+| Carousel | Carousel.ru | 1080p, 540p, 576p, 720p | 8 |
 | Cartoon Classics | CartoonClassics.ru | 576i | 1 |
 | Cartoon Network CEE | CartoonNetworkCEE.uk | 576p | 1 |
 | CGTN Russian | CGTNRussian.cn | 1080p, 576i | 2 |
 | Channel 10 | Channel10.ru | 576i | 1 |
 | Channel 12 | Channel12.ru | 1080p, 576p | 3 |
 | Channel 4 | Channel4.ru | 1080p, 576p | 2 |
-| Channel 5 | Channel5.ru | 540p, 576p | 3 |
+| Channel 5 | Channel5.ru | 540p, 576p | 2 |
 | Channel 5 International | Channel5International.ru | 576i | 1 |
 | Channel 8 | Channel8.ru | 576p | 4 |
 | Channel 8 International | Channel8International.ru | 576p | 1 |
 | Channel 8 Novosibirsk | Channel8Novosibirsk.ru | 480i | 1 |
 | Channel 9 | Channel9.il | 1080p | 1 |
-| Channel One | ChannelOne.ru | 1080p, 450p, 480p, 576p, 720p | 10 |
+| Channel One | ChannelOne.ru | 1080p, 450p, 480p, 576p, 720p | 9 |
 | Channel-16 | Channel16.ru | 406p | 1 |
 | Chasse &amp; Peche | ChassePeche.fr | 540p | 1 |
-| Che! | Che.ru | 540p, 576p | 3 |
-| Cinema | Cinema.ru | 576i, 576p | 2 |
+| Che! | Che.ru | 540p, 576p | 2 |
+| Cinema | Cinema.ru | 576i | 1 |
 | City Eden AutoGid | CityEdenAutoGid.ru | 1080p | 1 |
 | City Eden Birma Play | CityEdenBirmaPlay.ru | 1080p | 1 |
 | City Eden Classic Music | CityEdenClassicMusic.ru | 1080p | 1 |
@@ -208,7 +210,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | DocuBox | DocuBox.nl | 576i | 2 |
 | Dom kino | Domkino.ru | 576p | 3 |
 | Dom kino Premium | DomkinoPremium.ru | 1080p, 576p | 2 |
-| Domashniy | Domashniy.ru | 540p, 576p | 3 |
+| Domashniy | Domashniy.ru | 540p, 576p | 2 |
 | Don 24 | Don24.ru | 1080p | 1 |
 | Dorama | Dorama.ru | 576p | 1 |
 | Duma TV | DumaTV.ru | 1080p, 720p | 2 |
@@ -234,13 +236,13 @@ Availability is not verified. Use your browser’s Find command to search this t
 | FON TV | FONTV.ru | 1080p | 2 |
 | Food Network EMEA | FoodNetworkEMEA.us | 1080p | 1 |
 | FREEDOM | FREEDOM.ua | 1080p, 576i, 720p | 3 |
-| Friday! | Friday.ru | 540p, 576p | 6 |
+| Friday! | Friday.ru | 540p, 576p | 4 |
 | Gorodskoy telekanal | Gorodskoytelekanal.ru | 720p | 1 |
 | Govorit Moskva | GovoritMoskva.ru | 720p | 1 |
 | Gribu visu zinat | Gribuvisuzinat.lv | 576p | 1 |
 | Groznyj | Groznyj.ru | 720p | 1 |
 | Gubernia Samara | GuberniaSamara.ru | 576p | 1 |
-| Gulli Girl | GulliGirl.ru | 576p | 2 |
+| Gulli Girl | GulliGirl.ru | 576p | 1 |
 | Hit FM | HitFM.md | 1080p | 1 |
 | Hollywood | Hollywood.ru | 1080p, 576p | 2 |
 | Home 4K | Home4K.ru | 576i | 1 |
@@ -263,7 +265,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Kineko | Kineko.ru | 1080p, 576p | 2 |
 | Kino 1 | Kino1.ru | 480p | 2 |
 | Kino 24 | Kino24.ru | 720p | 1 |
-| Kino TV | KinoTV.ru | 1080p, 576p, 720p | 6 |
+| Kino TV | KinoTV.ru | 1080p, 576p, 720p | 5 |
 | Kinoman | Kinoman.ru | 576p | 1 |
 | Kinomix | Kinomix.ru | 576p | 2 |
 | Kinopokaz | Kinopokaz.ru | 576p | 1 |
@@ -281,7 +283,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Kuban 24 | Kuban24.ru | 480p, 576i | 2 |
 | Kulinar TV | KulinarTV.ru | 576p | 1 |
 | Kuraj-TV | KurajTV.ru | 576p | 1 |
-| KVN TV | KVNTV.ru | 576p | 3 |
+| KVN TV | KVNTV.ru | 576p | 2 |
 | LDPR TV | LDPRTV.ru | 1080p, 480p, 720p | 3 |
 | Legendarnyy 24 | Legendarnyy24.ru | 576i | 1 |
 | LenTV24 | LenTV24.ru | 540p, 576i | 2 |
@@ -290,20 +292,21 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Love Nature | LoveNature.ca | 1080p, 720p | 5 |
 | Lugansk 24 | Lugansk24.ua | 576p | 1 |
 | Luxe TV | LuxeTV.lu | 1080p | 1 |
+| Madaniyat | Madaniyat.kg | 576i | 1 |
 | Magnat | Magnat.ru | 1080p | 1 |
 | Maidan | Maidan.ru | 720p | 1 |
-| Mama | Mama.ru | 576p | 2 |
+| Mama | Mama.ru | 576p | 1 |
 | Mana Tserkov&#x27; Onlayn | ManaTserkovOnlayn.pt | 1080p | 1 |
 | Match! Arena | MatchArena.ru | 576p, 720p | 2 |
 | Match! Boets | MatchBoets.ru | 576p | 1 |
 | Match! Igra | MatchIgra.ru | 576p, 720p | 2 |
 | Match! Premier | MatchPremier.ru | 576p | 1 |
 | Match! Strana | MatchStrana.ru | 576p, 720p | 3 |
-| Match! Ultra | MatchUltra.ru | 1080p, 576p | 4 |
+| Match! Ultra | MatchUltra.ru | 576p | 2 |
 | Millet | Millet.ru | 720p | 1 |
 | Mini Disco | MiniDisco.ru | 720p | 1 |
 | Ministerstvo idey | Ministerstvoidey.ru | 1080p | 1 |
-| Mir | Mir.ru | 1080p, 450p, 540p, 576p, 720p | 13 |
+| Mir | Mir.ru | 1080p, 450p, 540p, 576p, 720p | 12 |
 | Mir 24 | Mir24.ru | 1080p, 576p | 2 |
 | Mir Belogorya | MirBelogorya.ru | 720p | 2 |
 | Mir Seriala | MirSeriala.ru | 576p | 2 |
@@ -318,12 +321,12 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Moya Planeta | MoyaPlaneta.ru | 720p | 1 |
 | MTRK | MTRK.kz | 576p | 2 |
 | MTV Volgograd | MTVVolgograd.ru | 720p | 1 |
-| Mult | Mult.ru | 1080p, 576p | 3 |
+| Mult | Mult.ru | 1080p, 576p | 2 |
 | Mult i muzyka | Multimuzyka.ru | 576p | 1 |
 | Multilandia | Multilandia.ru | 576p | 1 |
 | Music | Music.kg | 480p | 1 |
 | Muz Soyuz | MuzSoyuz.ru | 576p | 1 |
-| Muz-TV | MuzTV.ru | 450p, 576p | 7 |
+| Muz-TV | MuzTV.ru | 450p, 576p | 6 |
 | Muzhskoe kino | Muzhskoekino.ru | 576p | 1 |
 | Muzhskoy | Muzhskoy.ru | 1080p | 1 |
 | Muzyka 1 | Muzyka1.ru | 480p | 2 |
@@ -349,7 +352,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | NTK 21 | NTK21.ru | 1080i | 1 |
 | NTM | NTM.ru | 720p | 1 |
 | NTS | NTS.ru | 1080p | 1 |
-| NTV | NTV.ru | 1080p, 540p, 576p | 15 |
+| NTV | NTV.ru | 1080p, 540p, 576p | 13 |
 | NTV Law | NTVLaw.ru | 576p | 1 |
 | NTV Series | NTVSeries.ru | 576p | 1 |
 | NTV Sledstviye veli | NTVSledstviyeveli.ru | 1080p | 1 |
@@ -361,14 +364,13 @@ Availability is not verified. Use your browser’s Find command to search this t
 | o2tv | o2tv.ru | 720p | 1 |
 | Obshchestvennoe Nezavisimoe Televidenie | ObshchestvennoeNezavisimoeTelevidenie.ua | 576p | 1 |
 | Okhota i rybalka | Okhotairybalka.ru | 576p | 1 |
-| Okko Futbol | OkkoFutbol.ru | 576p | 1 |
 | Oplot 2 | Oplot2.ru | 720p | 1 |
 | Oplot TV | OplotTV.ru | 1080p | 2 |
 | Osetiya-Iryston | OsetiyaIryston.ru | 1080p | 1 |
 | Osh Pirim | OshPirim.kg | 1080p | 1 |
 | OSN | OSN.ru | 1080p | 1 |
 | Otkritiy mir. Zdorove | OtkritiymirZdorove.ru | 576p | 1 |
-| OTR | OTR.ru | 450p, 576p | 4 |
+| OTR | OTR.ru | 450p, 576p | 2 |
 | OTV | OTV.ee | 576i | 1 |
 | OTV-Prim | OTVPrim.ru | 720p | 1 |
 | Patefona TV | PatefonaTV.il | 720p | 1 |
@@ -396,7 +398,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | RAZ 3 International | RAZ3International.ua | 576i | 1 |
 | RBK-TV | RBKTV.ru | 1080p, 560p, 576p | 6 |
 | Red Line | RedLine.ru | 288p, 480p | 2 |
-| REN TV | RENTV.ru | 540p, 576p | 5 |
+| REN TV | RENTV.ru | 540p, 576p | 3 |
 | Retro | Retro.ru | 576p | 1 |
 | Rika TV | RikaTV.kz | 480p | 1 |
 | Rodnoe Kino | RodnoeKino.ru | 576p | 1 |
@@ -410,10 +412,9 @@ Availability is not verified. Use your browser’s Find command to search this t
 | RTVi US | RTViUS.us | 1080p | 1 |
 | RU.TV | RUTV.ru | 1080p, 576p | 3 |
 | RU.TV Kids | RUTVKids.ru | 720p | 1 |
-| Rus | Rus.ru | 576p | 1 |
-| Russia-1 | Russia1.ru | 1080p, 450p, 576p | 155 |
-| Russia-24 | Russia24.ru | 1080p, 450p, 576i, 576p, 720p | 99 |
-| Russia-K | RussiaK.ru | 1080p, 450p, 540p, 576p | 12 |
+| Russia-1 | Russia1.ru | 1080p, 450p, 576p | 154 |
+| Russia-24 | Russia24.ru | 1080p, 450p, 576i, 576p, 720p | 98 |
+| Russia-K | RussiaK.ru | 1080p, 450p, 540p, 576p | 11 |
 | Russian Extreme | RussianExtreme.ru | 576p | 1 |
 | Russkiy Bestseller | RusskiyBestseller.ru | 576p | 1 |
 | Russkiy Detektiv | RusskiyDetektiv.ru | 576p | 1 |
@@ -458,8 +459,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Solovyov Live | SolovyovLive.ru | 1080p, 576i | 2 |
 | SONGTV Russia | SONGTVRussia.ru | 576i | 1 |
 | Soyuz | Soyuz.ru | 576p | 1 |
-| Soyuzny | Soyuzny.ru | 480p, 576p | 2 |
-| Spas | Spas.ru | 450p, 576p | 3 |
+| Soyuzny | Soyuzny.ru | 576p | 1 |
+| Spas | Spas.ru | 450p, 576p | 2 |
 | Sport | Sport.kg | 480p | 1 |
 | Sportivnyy | Sportivnyy.ru | 1080p | 1 |
 | Star Cinema | StarCinema.ru | 576i | 1 |
@@ -467,7 +468,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | START Air | STARTAir.ru | 1080p | 1 |
 | Start Triumf | StartTriumf.ru | 1080p | 1 |
 | Strana FM | StranaFM.ru | 720p | 2 |
-| STS | STS.ru | 540p, 576p | 9 |
+| STS | STS.ru | 540p, 576p | 7 |
 | STS kids | STSkids.ru | 1080p | 1 |
 | STS Love | STSLove.ru | 540p, 576i, 576p | 3 |
 | STV | STV.by | 720p | 2 |
@@ -488,11 +489,11 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Telplus | Telplus.ru | 360p | 1 |
 | TERRA | TERRA.ru | 576p, 720p | 2 |
 | The Explorers | TheExplorers.ru | 1080p | 1 |
-| TiJi | TiJi.ru | 576p | 2 |
+| TiJi | TiJi.ru | 576p | 1 |
 | TKR | TKR.ru | 1080p | 1 |
-| TNT | TNT.ru | 1080p, 540p, 576p | 9 |
+| TNT | TNT.ru | 1080p, 540p, 576p | 7 |
 | TNT International | TNTInternational.ru | 480p | 1 |
-| TNT4 | TNT4.ru | 450p, 576p | 4 |
+| TNT4 | TNT4.ru | 450p, 576p | 3 |
 | TNV-Planet | TNVPlanet.ru | 576p | 1 |
 | TNV-Tatarstan | TNVTatarstan.ru | 720p | 1 |
 | Tochka TV | TochkaTV.ru | 576p | 1 |
@@ -506,11 +507,11 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Turkmenistan | Turkmenistan.tm | 406p | 2 |
 | TV 21 | TV21.ru | 576p | 1 |
 | TV BRICS Russian | TVBRICSRussian.ru | 1080p | 2 |
-| TV Centr | TVCentr.ru | 450p, 480p, 576p | 8 |
+| TV Centr | TVCentr.ru | 450p, 480p, 576p | 6 |
 | TV Mana Russkiy | TVManaRusskiy.pt | 1080p | 1 |
 | TV PRO | TVPRO.ru | 576i | 1 |
 | TV Rain | TVRain.nl | 1080p | 1 |
-| TV-3 | TV3.ru | 540p, 576p | 6 |
+| TV-3 | TV3.ru | 540p, 576p | 3 |
 | TV1.KG | TV1KG.kg | 1080p | 1 |
 | TV1000 Russian Kino Global | TV1000RussianKinoGlobal.ru | 576i | 1 |
 | TV15 | TV15.kg | 1080p | 1 |
@@ -526,6 +527,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Univer TV | UniverTV.ru | 1080p | 2 |
 | Unknown Russia | UnknownRussia.ru | 1080p | 2 |
 | Ural 24 | Ural24.ru | 1080p | 1 |
+| UTRK | UTRK.kg | 576i | 1 |
 | Velvet. European Movies | VelvetEuropeanMovies.ru | 1080p | 1 |
 | Velvet. Golden Collection | VelvetGoldenCollection.ru | 1080p | 1 |
 | Velvet. Mentovskiye Serialy | VelvetMentovskiyeSerialy.ru | 1080p | 1 |
@@ -543,11 +545,9 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Viasat Kino Action | ViasatKinoAction.ua | 576i | 1 |
 | Viasat Kino Comedy | ViasatKinoComedy.ua | 576i | 1 |
 | Viasat Kino World | ViasatKinoWorld.ua | 576i | 1 |
-| viju History | vijuHistory.ru | 576p | 1 |
 | viju TV1000 | vijuTV1000.ru | 576p | 1 |
 | viju TV1000 action | vijuTV1000action.ru | 1080p | 1 |
 | viju TV1000 russkoe | vijuTV1000russkoe.ru | 576p | 2 |
-| viju+ Sport | vijuPlusSport.ru | 576p | 1 |
 | Vital Drive | VitalDrive.ru | 720p | 2 |
 | Vitebsk | Vitebsk.by | 720p | 1 |
 | Vitrina TV | VitrinaTV.ru | 720p | 1 |
@@ -568,5 +568,5 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Zhivaya Planeta | ZhivayaPlaneta.ru | 576p | 1 |
 | Zhivi! | Zhivi.ru | 1080p | 1 |
 | Zoo TV | ZooTV.ru | 576p | 1 |
-| Zvezda | Zvezda.ru | 1080p, 450p, 576p | 9 |
+| Zvezda | Zvezda.ru | 1080p, 450p, 576p | 7 |
 | Zvezda Plus | ZvezdaPlus.ru | 1080p | 1 |

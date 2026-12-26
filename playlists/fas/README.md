@@ -15,8 +15,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/fas/all.m3u
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
 | All channels | 201 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/all.m3u` |
-| HD | 118 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/hd.m3u` |
-| SD / unknown | 83 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/sd.m3u` |
+| HD | 121 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/hd.m3u` |
+| SD / unknown | 80 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/sd.m3u` |
 
 لینک‌های اصلی فارسی بدون تغییر باقی مانده‌اند: [همه](../../playlist.m3u)، [HD](../../playlist_hd.m3u)، [SD](../../playlist_sd.m3u). برای استفاده در پلیر، لینک کامل جدول بالا را کپی کنید. فقط فیدهای تک‌زبانه فارسی در این صفحه قرار دارند.
 
@@ -67,7 +67,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Arko TV | ArkoTV.ir | 720p | 1 |
 | Arvan TV | ArvanTV.ir | 720p | 2 |
 | Atrina TV | AtrinaTV.ir | 720p | 1 |
-| AVA Family | AVAFamily.ir | 576i | 1 |
+| AVA Family | AVAFamily.ir | 1080p | 1 |
 | AVA Series | AVASeries.ir | 576i | 1 |
 | Avang TV | AvangTV.us | 1080p | 1 |
 | Baran TV | BaranTV.ir | 1080p | 1 |
@@ -172,7 +172,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Persiana Teen | PersianaTeen.fr | 720p | 1 |
 | Persiana Travel | PersianaTravel.fr | 720p | 2 |
 | Persiana Vibe | PersianaVibe.fr | 720p | 1 |
-| PMC | PMC.ae | 576i | 1 |
+| PMC | PMC.ae | 1080p | 1 |
 | PMC Royale | PMCRoyale.ae | 1080p | 1 |
 | Pooya TV | PooyaTV.ir | 1080p, 576i | 2 |
 | Pooya TV Plus | PooyaTVPlus.ir | 576p | 1 |
@@ -213,6 +213,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Velayat TV Network | VelayatTVNetwork.us | 480p | 1 |
 | VoA TV Persian | VoATVPersian.us | 1080p, 480i | 2 |
 | Yazd TV | YazdTV.ir | 576p | 1 |
-| YourTime TV | YourTimeTV.ir | 576i | 2 |
+| YourTime TV | YourTimeTV.ir | 1080p, 576i | 2 |
 | Zagros TV | ZagrosTV.ir | 576p | 1 |
 | Zed TV | ZedTV.ir | 720p | 1 |

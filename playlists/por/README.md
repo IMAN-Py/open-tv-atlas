@@ -4,7 +4,7 @@
 
 Find free Portuguese live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**434 channels · 576 stream entries**
+**435 channels · 577 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 576 | `https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u` |
-| HD | 449 | `https://iman-py.github.io/open-tv-atlas/playlists/por/hd.m3u` |
-| SD / unknown | 127 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sd.m3u` |
+| All channels | 577 | `https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u` |
+| HD | 451 | `https://iman-py.github.io/open-tv-atlas/playlists/por/hd.m3u` |
+| SD / unknown | 126 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -26,12 +26,12 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 20 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sports.m3u` |
-| Movies | 36 | 38 | `https://iman-py.github.io/open-tv-atlas/playlists/por/movies.m3u` |
+| Movies | 37 | 39 | `https://iman-py.github.io/open-tv-atlas/playlists/por/movies.m3u` |
 | News | 27 | 41 | `https://iman-py.github.io/open-tv-atlas/playlists/por/news.m3u` |
 | Music | 17 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/por/music.m3u` |
 | Kids | 29 | 42 | `https://iman-py.github.io/open-tv-atlas/playlists/por/kids.m3u` |
 | Documentary | 12 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/por/documentary.m3u` |
-| Series | 25 | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/por/series.m3u` |
+| Series | 26 | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/por/series.m3u` |
 | Entertainment | 42 | 49 | `https://iman-py.github.io/open-tv-atlas/playlists/por/entertainment.m3u` |
 | Animation | 19 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/por/animation.m3u` |
 | Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/por/auto.m3u` |
@@ -42,7 +42,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 8 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/por/culture.m3u` |
 | Education | 21 | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/por/education.m3u` |
 | Family | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/por/family.m3u` |
-| General | 90 | 116 | `https://iman-py.github.io/open-tv-atlas/playlists/por/general.m3u` |
+| General | 91 | 117 | `https://iman-py.github.io/open-tv-atlas/playlists/por/general.m3u` |
 | Legislative | 8 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/por/legislative.m3u` |
 | Lifestyle | 7 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/por/lifestyle.m3u` |
 | Outdoor | 7 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/por/outdoor.m3u` |
@@ -308,13 +308,14 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Rede Minas | RedeMinas.br | 1080p, 720p | 2 |
 | Rede NGT | RedeNGT.br | 1080p | 1 |
 | Rede RC | RedeRC.br | 720p | 1 |
+| REDE SBC | REDESBC.br | 1080p | 1 |
 | Rede Seculo 21 | RedeSeculo21.br | 720p | 1 |
 | Rede SPTV | RedeSPTV.br | 360p | 1 |
 | Rede TV! | RedeTV.br | 720p | 3 |
 | Rede TV! Mais | RedeTVMais.br | 720p | 1 |
 | Rede Vida | RedeVida.br | 576p, 720p | 4 |
 | RedeTV! Parana | RedeTVParana.br | 1080p | 1 |
-| Reino Infantil | ReinoInfantil.mz | 576i | 1 |
+| Reino Infantil | ReinoInfantil.mz | 1080p | 1 |
 | RFPtv | RFPtv.pt | 360p | 1 |
 | RIT TV | RITTV.br | 1080p, 720p | 4 |
 | RTP 1 | RTP1.pt | 720p | 1 |

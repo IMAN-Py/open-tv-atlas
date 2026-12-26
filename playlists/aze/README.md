@@ -15,8 +15,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/aze/all.m3u
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
 | All channels | 33 | `https://iman-py.github.io/open-tv-atlas/playlists/aze/all.m3u` |
-| HD | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/aze/hd.m3u` |
-| SD / unknown | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/aze/sd.m3u` |
+| HD | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/aze/hd.m3u` |
+| SD / unknown | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/aze/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -39,11 +39,11 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Channel | Channel ID | Reported quality | Streams |
 | --- | --- | --- | ---: |
 | ARB 24 | ARB24.az | 576i | 3 |
-| Ayaz TV | AyazTV.az | 576i | 3 |
+| Ayaz TV | AyazTV.az | 1080p, 576i | 3 |
 | Az Star TV | AzStarTV.ca | 1080p, 240p | 2 |
-| Az TV | AzTV.az | 1080p, 576i | 3 |
+| Az TV | AzTV.az | 1080p, 576i, 720p | 3 |
 | Aznews TV | AznewsTV.se | 720p | 1 |
-| Baku.TV | BakuTV.az | 576i | 2 |
+| Baku.TV | BakuTV.az | 1080p, 576i | 2 |
 | CBC | CBC.az | 576i | 1 |
 | CBC Sport | CBCSport.az | 1080i | 1 |
 | Dunya TV | DunyaTV.az | 576i | 1 |
@@ -56,7 +56,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Real TV | RealTV.az | 576i | 1 |
 | Ses TV | SesTV.az | 576i | 1 |
 | Show Plus TV | ShowPlusTV.az | 576i | 1 |
-| Space TV | SpaceTV.az | 576i | 2 |
+| Space TV | SpaceTV.az | 1080p, 576i | 2 |
 | Vilayet TV | VilayetTV.az | 576i | 1 |
 | West Azerbaijan TV | WestAzerbaijanTV.ir | 576p | 1 |
 | Xezer TV | XezerTV.az | 1080p, 576i | 2 |

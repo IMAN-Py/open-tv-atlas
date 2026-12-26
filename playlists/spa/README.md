@@ -4,7 +4,7 @@
 
 Find free Spanish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**2366 channels · 3259 stream entries**
+**2365 channels · 3256 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/spa/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 3259 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/all.m3u` |
-| HD | 2576 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/hd.m3u` |
-| SD / unknown | 683 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/sd.m3u` |
+| All channels | 3256 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/all.m3u` |
+| HD | 2579 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/hd.m3u` |
+| SD / unknown | 677 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -26,12 +26,12 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 73 | 111 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/sports.m3u` |
-| Movies | 106 | 152 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/movies.m3u` |
+| Movies | 106 | 150 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/movies.m3u` |
 | News | 134 | 232 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/news.m3u` |
 | Music | 199 | 227 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/music.m3u` |
 | Kids | 54 | 95 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/kids.m3u` |
 | Documentary | 23 | 47 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/documentary.m3u` |
-| Series | 71 | 100 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/series.m3u` |
+| Series | 71 | 98 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/series.m3u` |
 | Entertainment | 194 | 284 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/entertainment.m3u` |
 | Animation | 37 | 62 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/animation.m3u` |
 | Auto | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/auto.m3u` |
@@ -42,7 +42,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 41 | 47 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/culture.m3u` |
 | Education | 38 | 43 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/education.m3u` |
 | Family | 12 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/family.m3u` |
-| General | 941 | 1318 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/general.m3u` |
+| General | 940 | 1317 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/general.m3u` |
 | Legislative | 33 | 37 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/legislative.m3u` |
 | Lifestyle | 19 | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/lifestyle.m3u` |
 | Outdoor | 12 | 18 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/outdoor.m3u` |
@@ -152,7 +152,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | AMC en Espanol | AMCenEspanol.us | 1080p, 720p | 3 |
 | AMC Europe | AMCEurope.uk | 1080p, 720p | 2 |
 | AMC Latin America | AMCLatinAmerica.us | 1080p | 1 |
-| AMC Living | AMCLiving.es | 576i | 1 |
+| AMC Living | AMCLiving.es | 1080p | 1 |
 | AMC Series Latin America | AMCSeriesLatinAmerica.us | 1080p, 480i | 3 |
 | Ame 47 | Ame47.do | 576p | 1 |
 | America Internacional | AmericaInternacional.pe | 720p | 1 |
@@ -967,7 +967,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | HBO Latin America | HBOLatinAmerica.us | 1080p, 720p | 3 |
 | HBO Mundi Latin America | HBOMundiLatinAmerica.us | 480i | 1 |
 | HBO Pop Latin America | HBOPopLatinAmerica.us | 1080p | 1 |
-| HBO Xtreme Latin America | HBOXtremeLatinAmerica.us | 1080p, 480i | 3 |
+| HBO Xtreme Latin America | HBOXtremeLatinAmerica.us | 480i | 1 |
 | HBO+ Latin America | HBOPlusLatinAmerica.us | 720p | 1 |
 | HCH | HCH.hn | 1080p, 720p | 2 |
 | Hechos Ecuador | HechosEcuador.ec | 1080p | 1 |
@@ -1239,7 +1239,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Metro TV | MetroTV.ar | 576i, 720p | 3 |
 | Metro TV | MetroTV.hn | 720p | 1 |
 | Metropoli Medios TV | MetropoliMediosTV.ec | 720p | 1 |
-| Metropolitana del Cuzco | MetropolitanadelCuzco.pe | 480i | 1 |
+| Metropolitana del Cuzco | MetropolitanadelCuzco.pe | 768p | 1 |
 | Mexiquense TV | MexiquenseTV.mx | 720p | 1 |
 | Mi Musica Hits | MiMusicaHits.us | 720p | 1 |
 | Mi Musica Popular | MiMusicaPopular.us | 1080p | 1 |
@@ -1270,7 +1270,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Montecristi Digital 8 | MontecristiDigital8.do | 720p | 1 |
 | Monterrico TV | MonterricoTV.pe | 480i | 1 |
 | Montones TV | MontonesTV.do | 720p | 1 |
-| Monumental TV | MonumentalTV.py | 1080p | 1 |
 | Morazan TV | MorazanTV.sv | 720p | 1 |
 | MorroTV | MorroTV.do | 720p | 1 |
 | Movistar Deportes | MovistarDeportes.pe | 1080p | 2 |
@@ -1807,7 +1806,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | SolTV | SolTV.gq | 720p | 1 |
 | SolTV | SolTV.pe | 720p | 1 |
 | SolTV | SolTV.sv | 1080p, 720p | 2 |
-| Somos | Somos.es | 576i | 1 |
+| Somos | Somos.es | 720p | 1 |
 | Somos Entre Rios | SomosEntreRios.ar | 360p | 1 |
 | Somos TV | SomosTV.ve | 720p | 1 |
 | Sono Onda TV | SonoOndaTV.ec | 720p | 1 |
@@ -2033,7 +2032,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TEN Canal 10 | TENCanal10.hn | 720p | 1 |
 | Tenarenses TV | TenarensesTV.do | 1080p | 1 |
 | Tendencias Prime | TendenciasPrime.cl | 720p | 1 |
-| Tenerife Plus TV | TenerifePlusTV.es | 1080i | 1 |
+| Tenerife Plus TV | TenerifePlusTV.es | 1080p | 1 |
 | Teve Empresa | TeveEmpresa.pe | 720p | 1 |
 | Teve Vida Network | TeveVidaNetwork.us | 480p | 1 |
 | TeveColombia | TeveColombia.co | 720p | 1 |
@@ -2325,12 +2324,12 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Via X | ViaX.cl | 576p | 1 |
 | Vida Mejor TV | VidaMejorTV.us | 480p | 1 |
 | Vida Nueva TV | VidaNuevaTV.cl | 576i | 1 |
-| Video Tour Channel | VideoTourChannel.cr | 480i, 480p | 2 |
+| Video Tour Channel | VideoTourChannel.cr | 1080p, 480p | 2 |
 | Villa Altagracia TV | VillaAltagraciaTV.do | 1080p | 1 |
 | Villa Elisa Radio TV | VillaElisaRadioTV.py | 1080p | 1 |
 | Villa Mantero TV | VillaManteroTV.ar | 576i | 1 |
 | Vintage Music | VintageMusic.cr | 720p | 1 |
-| VinTV | VinTV.es | 1080i | 1 |
+| VinTV | VinTV.es | 720p | 1 |
 | Vinx TV | VinxTV.es | 1080p | 1 |
 | Vision | Vision.pe | 480p | 1 |
 | Vision 3000 | Vision3000.do | 720p | 1 |
@@ -2368,7 +2367,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | WAPA-TV 4.2 | WAPATV42.pr | 720p | 1 |
 | Wapp | Wapp.cl | 720p | 1 |
 | Warner Channel | WarnerChannel.us | 1080p, 480i, 720p | 6 |
-| Warner TV | WarnerTV.es | 576i | 1 |
+| Warner TV | WarnerTV.es | 720p | 1 |
 | Wata Vision | WataVision.ve | 1080p, 576i | 2 |
 | Wayra TV | WayraTV.pe | 720p | 1 |
 | WCLO 50.1 | WCLO501.pr | 720p | 1 |

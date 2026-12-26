@@ -36,7 +36,7 @@ https://avers.pp.ua/hls/efir.m3u8
 
 #EXTINF:-1 tvg-id="AvtoradioUkraine.ua" tvg-name="Avtoradio Ukraine" group-title="Auto" tvg-language="ukr" tvg-quality="576i",Avtoradio Ukraine
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://138.201.201.47//playlist.php?id=avtoradio_fm
+http://138.201.201.47/playlist.php?id=avtoradio_fm
 
 #EXTINF:-1 tvg-id="BaltaTV.ua" tvg-name="Balta TV" group-title="General" tvg-language="ukr" tvg-quality="768p",Balta TV
 http://194.50.51.34/playlist.m3u8
@@ -279,7 +279,7 @@ https://pravdatytkievshina.cdn-02.cosmonova.net.ua/hls/pravdatytkievshina_ua.m3u
 
 #EXTINF:-1 tvg-id="PravdaTUTLviv.ua" tvg-name="PravdaTUT Lviv" group-title="Uncategorized" tvg-language="ukr" tvg-quality="576i",PravdaTUT Lviv
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://138.201.201.47//playlist.php?id=pravda_lviv
+http://138.201.201.47/playlist.php?id=pravda_lviv
 
 #EXTINF:-1 tvg-id="Prokino.ua" tvg-name="Prokino" group-title="Movies" tvg-language="ukr" tvg-quality="360p",Prokino
 http://dtv.vol.net.ua/ProKino/index.m3u8

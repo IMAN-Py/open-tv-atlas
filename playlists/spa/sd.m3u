@@ -111,9 +111,6 @@ https://videoserver.tmcreativos.com:19360/amazonicatv/amazonicatv.m3u8
 #EXTINF:-1 tvg-id="AMCBreak.es" tvg-name="AMC Break" group-title="Entertainment" tvg-language="spa" tvg-quality="540p",AMC Break
 http://edge02.cdn.omxx.net/live/es/es/unit/blaze/index.m3u8
 
-#EXTINF:-1 tvg-id="AMCLiving.es" tvg-name="AMC Living" group-title="Lifestyle;Travel" tvg-language="spa" tvg-quality="576i",AMC Living
-http://edge02.cdn.omxx.net/live/es/es/unit/decasa/index.m3u8
-
 #EXTINF:-1 tvg-id="AMCSeriesLatinAmerica.us" tvg-name="AMC Series Latin America" group-title="Series" tvg-language="spa" tvg-quality="480i",AMC Series Latin America
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://45.5.118.231:5001/stream/41/index.m3u8
@@ -906,10 +903,6 @@ https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/cinemax.stream/chunks.m3u8
 #EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us" tvg-name="HBO Xtreme Latin America" group-title="Movies;Series" tvg-language="spa" tvg-quality="480i",HBO Xtreme Latin America
 http://181.78.61.202:8000/play/a02a
 
-#EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us" tvg-name="HBO Xtreme Latin America" group-title="Movies;Series" tvg-language="spa" tvg-quality="480i",HBO Xtreme Latin America
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
-https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/HBO_Xtreme/chunks.m3u8
-
 #EXTINF:-1 tvg-id="HispanTV.ir" tvg-name="Hispan TV" group-title="News" tvg-language="spa" tvg-quality="576i",Hispan TV
 https://cdnlive.presstv.ir/live/smil:live.smil/playlist.m3u8
 
@@ -1107,9 +1100,6 @@ https://op-group1-swiftservehd-1.dens.tv/h/h12/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 https://op-group1-swiftservehd-1.dens.tv/h/h211/index.m3u8
-
-#EXTINF:-1 tvg-id="MetropolitanadelCuzco.pe" tvg-name="Metropolitana del Cuzco" group-title="Music" tvg-language="spa" tvg-quality="480i",Metropolitana del Cuzco
-https://video1.earthcam.com/myearthcam/075ff02f78c35af55564cf3af3b3f750.flv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="MilenialTV.pe" tvg-name="Milenial TV" group-title="General" tvg-language="spa" tvg-quality="480i",Milenial TV
 https://www.milenial.news/salida/milenial.m3u8
@@ -1525,9 +1515,6 @@ https://5ff3d9babae13.streamlock.net/8000/8000/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SoloBailalo.cl" tvg-name="Solo Bailalo" group-title="Music" tvg-language="spa" tvg-quality="480p",Solo Bailalo
 https://5ff3d9babae13.streamlock.net/8016/8016/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Somos.es" tvg-name="Somos" group-title="Movies" tvg-language="spa" tvg-quality="576i",Somos
-http://edge02.cdn.omxx.net/live/es/es/unit/somos/index.m3u8
 
 #EXTINF:-1 tvg-id="SomosEntreRios.ar" tvg-name="Somos Entre Rios" group-title="Culture;Family;General" tvg-language="spa" tvg-quality="360p",Somos Entre Rios
 https://live20.bozztv.com/akamaissh101/ssh101/somosentrerios/playlist.m3u8
@@ -2013,9 +2000,6 @@ https://mc.servidor.stream:19360/8240/8240.m3u8
 #EXTINF:-1 tvg-id="VideoTourChannel.cr" tvg-name="Video Tour Channel" group-title="Music" tvg-language="spa" tvg-quality="480p",Video Tour Channel
 http://k4.usastreams.com/videotour/videotour/playlist.m3u8
 
-#EXTINF:-1 tvg-id="VideoTourChannel.cr" tvg-name="Video Tour Channel" group-title="Music" tvg-language="spa" tvg-quality="480i",Video Tour Channel
-https://59ef525c24caa.streamlock.net/videotour/videotour/playlist.m3u8
-
 #EXTINF:-1 tvg-id="VillaManteroTV.ar" tvg-name="Villa Mantero TV" group-title="Uncategorized" tvg-language="spa" tvg-quality="576i",Villa Mantero TV
 https://micanal.ovh/livestreams/515.AUTOOAAZ721F.m3u8
 
@@ -2042,9 +2026,6 @@ https://media.streambrothers.com:19360/8308/8308.m3u8
 
 #EXTINF:-1 tvg-id="WarnerChannel.us" tvg-name="Warner Channel" group-title="Movies" tvg-language="spa" tvg-quality="480i",Warner Channel
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/68.m3u8
-
-#EXTINF:-1 tvg-id="WarnerTV.es" tvg-name="Warner TV" group-title="Uncategorized" tvg-language="eng;spa" tvg-quality="576i",Warner TV
-http://edge02.cdn.omxx.net/live/es/es/unit/warner_tv/index.m3u8
 
 #EXTINF:-1 tvg-id="WataVision.ve" tvg-name="Wata Vision" group-title="General" tvg-language="spa" tvg-quality="576i",Wata Vision
 https://live20.bozztv.com/giatv/giatv-watavision/watavision/chunks.m3u8

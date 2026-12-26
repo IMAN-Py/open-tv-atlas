@@ -57,9 +57,9 @@ https://iman-py.github.io/open-tv-atlas/playlist.m3u
 <!-- playlist-stats:start -->
 **218 languages · 29 categories**
 
-**English: 2518 channels · 4472 stream entries · 3476 HD · 996 SD / unknown**
+**English: 2518 channels · 4477 stream entries · 3481 HD · 996 SD / unknown**
 
-**Farsi: 166 channels · 201 stream entries · 118 HD · 83 SD / unknown**
+**Farsi: 166 channels · 201 stream entries · 121 HD · 80 SD / unknown**
 
 Counts describe playlist entries, not verified live streams.
 <!-- playlist-stats:end -->

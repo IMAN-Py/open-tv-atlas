@@ -59,7 +59,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Diya TV | DiyaTV.us | 1080p | 1 |
 | Dukh Nivaran | DukhNivaran.ca | 720p | 1 |
 | Dukhnivaran Patiala Live | DukhnivaranPatialaLive.in | 720p | 1 |
-| Falak TV | FalakTV.pk | 576i | 1 |
+| Falak TV | FalakTV.pk | 480p | 1 |
 | Fast1 | Fast1.in | 576p | 3 |
 | Gaunda Punjab TV | GaundaPunjabTV.ca | 720p | 1 |
 | Global Punjab | GlobalPunjab.in | 1080p | 1 |

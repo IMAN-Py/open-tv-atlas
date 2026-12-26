@@ -146,6 +146,9 @@ https://redebrasil.nuvemplay.live/hls/stream.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64;rv:60.0)Gecko/20100101 Firefox/67.0
 http://168.205.87.198:8555/live/1368/123456/150.m3u8
 
+#EXTINF:-1 tvg-id="REDESBC.br" tvg-name="REDE SBC" group-title="General;Movies;Series" tvg-language="por" tvg-quality="1080p",REDE SBC
+https://video01.brascast.com/rede1250/rede1250/playlist.m3u8
+
 #EXTINF:-1 tvg-id="RedeSPTV.br" tvg-name="Rede SPTV" group-title="General" tvg-language="por" tvg-quality="360p",Rede SPTV
 https://video01.logicahost.com.br/websptv/websptv/playlist.m3u8
 

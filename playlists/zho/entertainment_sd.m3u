@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="CTiEntertainment.tw" tvg-name="CTi Entertainment" group-title="Entertainment" tvg-language="zho" tvg-quality="480i",CTi Entertainment
-http://70.39.201.210/gatt/?id=gat%3A%3Acti-yule
+http://70.39.201.210/gatt?id=gat%3A%3Acti-yule
 
 #EXTINF:-1 tvg-id="HunanEntertainmentChannel.cn" tvg-name="Hunan Entertainment Channel" group-title="Entertainment" tvg-language="zho" tvg-quality="576i",Hunan Entertainment Channel
 http://192.151.150.154/live/hnyl.m3u8
@@ -27,5 +27,5 @@ http://223.110.245.151/ott.js.chinamobile.com/PLTV/3/224/3221225842/index.m3u8
 http://39.134.115.163:8080/PLTV/88888910/224/3221225726/index.m3u8
 
 #EXTINF:-1 tvg-id="nowChineseDramaChannel.hk" tvg-name="now Chinese Drama Channel" group-title="Entertainment" tvg-language="zho" tvg-quality="576i",now Chinese Drama Channel
-http://70.39.201.210/gatt/?id=gat%3A%3Anow-chinese-drama
+http://70.39.201.210/gatt?id=gat%3A%3Anow-chinese-drama
 

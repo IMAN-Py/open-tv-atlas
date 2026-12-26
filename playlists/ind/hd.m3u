@@ -3,6 +3,9 @@
 #EXTVLCOPT:http-referrer=https://afbtvkupang.com/
 https://afbtv.siar.us/live/afbtv.m3u8
 
+#EXTINF:-1 tvg-id="AhsanTV.id" tvg-name="Ahsan TV" group-title="Religious" tvg-language="ind" tvg-quality="720p",Ahsan TV
+https://5bf7b725107e5.streamlock.net/ahsantv/ahsantv/playlist.m3u8
+
 #EXTINF:-1 tvg-id="AKTV.id" tvg-name="AKTV" group-title="General" tvg-language="ind" tvg-quality="1080p",AKTV
 #EXTVLCOPT:http-referrer=https://aktvuhfdigital.tv/Livestream/aktv
 https://akativi.siar.us/live/akativi.m3u8

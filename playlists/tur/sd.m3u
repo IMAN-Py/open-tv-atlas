@@ -53,6 +53,9 @@ https://api-tv33.yayin.com.tr/ordubeltv/video.m3u8
 #EXTINF:-1 tvg-id="PersianaTurkiye.fr" tvg-name="Persiana Turkiye" group-title="Entertainment" tvg-language="fas;tur" tvg-quality="576i",Persiana Turkiye
 https://turkhls.persiana.live/hls/stream.m3u8
 
+#EXTINF:-1 tvg-id="RadyoGunes.tr" tvg-name="Radyo Gunes" group-title="Music" tvg-language="tur" tvg-quality="360p",Radyo Gunes
+https://hls.radyogunes.com/live-video/visual.m3u8
+
 #EXTINF:-1 tvg-id="RTGTV.ru" tvg-name="RTG TV" group-title="Travel" tvg-language="eng;rus;tur" tvg-quality="576p",RTG TV
 http://31.148.48.15/RTG/index.m3u8
 

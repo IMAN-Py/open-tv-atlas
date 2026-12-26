@@ -4,7 +4,7 @@
 
 Browse live education channels from the iptv-org collection. Use the worldwide M3U playlist or choose a language below. English appears first, followed by Farsi, then the other available languages.
 
-**192 channels · 243 stream entries**
+**192 channels · 244 stream entries**
 
 ## All languages
 
@@ -25,7 +25,7 @@ https://iman-py.github.io/open-tv-atlas/categories/education.m3u
 | [Czech](../playlists/ces/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/education.m3u` |
 | [Dari (Parsi)](../playlists/prd/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/prd/education.m3u` |
 | [French](../playlists/fra/README.md) | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/education.m3u` |
-| [German](../playlists/deu/README.md) | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/education.m3u` |
+| [German](../playlists/deu/README.md) | 4 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/education.m3u` |
 | [Hebrew](../playlists/heb/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/education.m3u` |
 | [Hindi](../playlists/hin/README.md) | 3 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/education.m3u` |
 | [Hungarian](../playlists/hun/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/education.m3u` |

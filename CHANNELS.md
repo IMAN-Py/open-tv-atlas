@@ -4,9 +4,9 @@
 
 **218 languages · 29 categories**
 
-**English: 2518 channels · 4472 stream entries · 3476 HD · 996 SD / unknown**
+**English: 2518 channels · 4477 stream entries · 3481 HD · 996 SD / unknown**
 
-**Farsi: 166 channels · 201 stream entries · 118 HD · 83 SD / unknown**
+**Farsi: 166 channels · 201 stream entries · 121 HD · 80 SD / unknown**
 
 Counts describe playlist entries, not verified live streams.
 
@@ -31,7 +31,7 @@ Generated from the published Farsi playlist. Alternative stream URLs can belong 
 | Arko TV | ArkoTV.ir | 720p | 1 |
 | Arvan TV | ArvanTV.ir | 720p | 2 |
 | Atrina TV | AtrinaTV.ir | 720p | 1 |
-| AVA Family | AVAFamily.ir | 576i | 1 |
+| AVA Family | AVAFamily.ir | 1080p | 1 |
 | AVA Series | AVASeries.ir | 576i | 1 |
 | Avang TV | AvangTV.us | 1080p | 1 |
 | Baran TV | BaranTV.ir | 1080p | 1 |
@@ -136,7 +136,7 @@ Generated from the published Farsi playlist. Alternative stream URLs can belong 
 | Persiana Teen | PersianaTeen.fr | 720p | 1 |
 | Persiana Travel | PersianaTravel.fr | 720p | 2 |
 | Persiana Vibe | PersianaVibe.fr | 720p | 1 |
-| PMC | PMC.ae | 576i | 1 |
+| PMC | PMC.ae | 1080p | 1 |
 | PMC Royale | PMCRoyale.ae | 1080p | 1 |
 | Pooya TV | PooyaTV.ir | 1080p, 576i | 2 |
 | Pooya TV Plus | PooyaTVPlus.ir | 576p | 1 |
@@ -177,6 +177,6 @@ Generated from the published Farsi playlist. Alternative stream URLs can belong 
 | Velayat TV Network | VelayatTVNetwork.us | 480p | 1 |
 | VoA TV Persian | VoATVPersian.us | 1080p, 480i | 2 |
 | Yazd TV | YazdTV.ir | 576p | 1 |
-| YourTime TV | YourTimeTV.ir | 576i | 2 |
+| YourTime TV | YourTimeTV.ir | 1080p, 576i | 2 |
 | Zagros TV | ZagrosTV.ir | 576p | 1 |
 | Zed TV | ZedTV.ir | 720p | 1 |

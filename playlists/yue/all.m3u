@@ -9,13 +9,13 @@ http://202.69.67.66:443/webcast/bshdlive-pc/playlist.m3u8
 http://103.172.187.30:12000/stream/mytv/null-12/master.m3u8
 
 #EXTINF:-1 tvg-id="HOY76.hk" tvg-name="HOY 76" group-title="Business" tvg-language="yue" tvg-quality="576i",HOY 76
-http://70.39.201.210/gatt/?id=gat%3A%3Ahoy76
+http://70.39.201.210/gatt?id=gat%3A%3Ahoy76
 
 #EXTINF:-1 tvg-id="HOY77.hk" tvg-name="HOY 77" group-title="General" tvg-language="yue" tvg-quality="576i",HOY 77
-http://70.39.201.210/gatt/?id=gat%3A%3Ahoy77
+http://70.39.201.210/gatt?id=gat%3A%3Ahoy77
 
 #EXTINF:-1 tvg-id="HOY78.hk" tvg-name="HOY 78" group-title="News" tvg-language="yue" tvg-quality="576i",HOY 78
-http://70.39.201.210/gatt/?id=gat%3A%3Ahoy78
+http://70.39.201.210/gatt?id=gat%3A%3Ahoy78
 
 #EXTINF:-1 tvg-id="HOYInfotainment.hk" tvg-name="HOY Infotainment" group-title="Uncategorized" tvg-language="yue" tvg-quality="1080p",HOY Infotainment
 https://hoytv-live-stream.hoy.tv/ch78/index.m3u8
@@ -34,7 +34,7 @@ https://cdn4.skygo.mn/live/disk1/Lotus/HLSv3-FTA/Lotus.m3u8
 https://play-sh.quklive.com/live/1780907795235397.m3u8
 
 #EXTINF:-1 tvg-id="nowBaoguSuperstars.hk" tvg-name="now Baogu Superstars" group-title="Movies" tvg-language="yue" tvg-quality="576i",now Baogu Superstars
-http://70.39.201.210/gatt/?id=gat%3A%3Anow-superstars-y
+http://70.39.201.210/gatt?id=gat%3A%3Anow-superstars-y
 
 #EXTINF:-1 tvg-id="PetClubTV.hk" tvg-name="Pet Club TV" group-title="Entertainment" tvg-language="yue" tvg-quality="1080p",Pet Club TV
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-petclub-samsungnz/playlist.m3u8
@@ -46,7 +46,7 @@ https://petclub-samsungaus.amagi.tv/playlist.m3u8
 https://live3.tdm.com.mo/ch6/hd_ch6.live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ViuTV.hk" tvg-name="ViuTV" group-title="Uncategorized" tvg-language="yue;zho" tvg-quality="576i",ViuTV
-http://70.39.201.210/gatt/?id=gat%3A%3Aviutv
+http://70.39.201.210/gatt?id=gat%3A%3Aviutv
 
 #EXTINF:-1 tvg-id="ViuTV.hk" tvg-name="ViuTV" group-title="Uncategorized" tvg-language="yue;zho" tvg-quality="1080i",ViuTV
 http://php.jdshipin.com/TVOD/iptv.php?id=viutv

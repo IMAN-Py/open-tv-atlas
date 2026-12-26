@@ -8,12 +8,21 @@ https://stream.4fun.tv:8889/hls/4fk.m3u8
 #EXTINF:-1 tvg-id="DisneyJunior.pl" tvg-name="Disney Junior" group-title="Kids" tvg-language="pol" tvg-quality="576p",Disney Junior
 http://111.88.7.92:8000/play/a00o/index.m3u8
 
+#EXTINF:-1 tvg-id="DisneyJunior.pl" tvg-name="Disney Junior" group-title="Kids" tvg-language="pol" tvg-quality="540p",Disney Junior
+http://edge02.cdn.omxx.net/live/pl/pl/disney/disney_junior/index.m3u8
+
 #EXTINF:-1 tvg-id="DisneyXD.pl" tvg-name="Disney XD" group-title="Kids" tvg-language="pol" tvg-quality="576p",Disney XD
 http://185.227.34.179:8080/disney-xd/index.m3u8
+
+#EXTINF:-1 tvg-id="DisneyXD.pl" tvg-name="Disney XD" group-title="Kids" tvg-language="pol" tvg-quality="540p",Disney XD
+http://edge02.cdn.omxx.net/live/pl/pl/disney/disney_xd/index.m3u8
 
 #EXTINF:-1 tvg-id="Nickelodeon.pl" tvg-name="Nickelodeon" group-title="Kids" tvg-language="pol;ukr" tvg-quality="404p",Nickelodeon
 http://edge02.cdn.omxx.net/live/pl/pl/nickelodeon/nickelodeon/index.m3u8
 
 #EXTINF:-1 tvg-id="PolsatJimJam.pl" tvg-name="Polsat JimJam" group-title="Kids" tvg-language="eng;pol" tvg-quality="576p",Polsat JimJam
 http://185.227.34.179:8080/jimjam/index.m3u8
+
+#EXTINF:-1 tvg-id="PolsatJimJam.pl" tvg-name="Polsat JimJam" group-title="Kids" tvg-language="eng;pol" tvg-quality="576p",Polsat JimJam
+http://edge02.cdn.omxx.net/live/pl/pl/unit/polsat_jim_jam/index.m3u8
 

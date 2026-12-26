@@ -78,7 +78,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Dunya News UK | DunyaNewsUK.uk | 720p | 1 |
 | Eawaz TV | EawazTV.ca | 720p | 1 |
 | Express Entertainment | ExpressEntertainment.pk | 1080p | 1 |
-| Falak TV | FalakTV.pk | 576i | 1 |
+| Falak TV | FalakTV.pk | 480p | 1 |
 | Filmax | Filmax.pk | 576p | 1 |
 | God Stands Kids Club TV | GodStandsKidsClubTV.pk | 480i | 1 |
 | God Stands TV | GodStandsTV.pk | 480i | 2 |

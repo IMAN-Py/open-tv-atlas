@@ -11,7 +11,10 @@ https://jmp2.uk/plu-619d5e6a093e7c0007489211.m3u8
 #EXTINF:-1 tvg-id="BabySharkTV.us" tvg-name="Baby Shark TV" group-title="Kids" tvg-language="eng" tvg-quality="480i",Baby Shark TV
 https://jmp2.uk/plu-63da6bcd60bc8f0008a5d364.m3u8
 
-#EXTINF:-1 tvg-id="BabyTV.uk" tvg-name="BabyTV" group-title="Kids" tvg-language="eng" tvg-quality="576i",BabyTV
+#EXTINF:-1 tvg-id="BabyTV.uk" tvg-name="BabyTV" group-title="Kids" tvg-language="eng" tvg-quality="576p",BabyTV
+http://85.237.89.70:9590/uk-s/Baby-TV/index.m3u8
+
+#EXTINF:-1 tvg-id="BabyTV.uk" tvg-name="BabyTV" group-title="Kids" tvg-language="eng" tvg-quality="480p",BabyTV
 http://edge02.cdn.omxx.net/live/nl/nl/unit/baby_tv/index.m3u8
 
 #EXTINF:-1 tvg-id="CampSpoopy.us" tvg-name="Camp Spoopy" group-title="Kids" tvg-language="eng" tvg-quality="576p",Camp Spoopy
@@ -153,11 +156,11 @@ http://62.210.114.45:4321/stream/nickelodeonruslithuania/master.m3u8
 #EXTINF:-1 tvg-id="Nicktoons.ro" tvg-name="Nicktoons" group-title="Kids" tvg-language="eng" tvg-quality="576p",Nicktoons
 http://91.235.165.117:8001/play/a061/index.m3u8
 
-#EXTINF:-1 tvg-id="NicktoonsScandinavia.nl" tvg-name="Nicktoons Scandinavia" group-title="Kids" tvg-language="eng" tvg-quality="576p",Nicktoons Scandinavia
-http://edge02.cdn.omxx.net/live/se/se/nickelodeon/nicktoons/index.m3u8
-
 #EXTINF:-1 tvg-id="PolsatJimJam.pl" tvg-name="Polsat JimJam" group-title="Kids" tvg-language="eng;pol" tvg-quality="576p",Polsat JimJam
 http://185.227.34.179:8080/jimjam/index.m3u8
+
+#EXTINF:-1 tvg-id="PolsatJimJam.pl" tvg-name="Polsat JimJam" group-title="Kids" tvg-language="eng;pol" tvg-quality="576p",Polsat JimJam
+http://edge02.cdn.omxx.net/live/pl/pl/unit/polsat_jim_jam/index.m3u8
 
 #EXTINF:-1 tvg-id="RyanandFriends.us" tvg-name="Ryan and Friends" group-title="Kids" tvg-language="eng" tvg-quality="480i",Ryan and Friends
 https://jmp2.uk/plu-5fb584b7613a31000789de5a.m3u8

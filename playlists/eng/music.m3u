@@ -327,6 +327,9 @@ http://live.stream.cdn.pamirtv.com/ptv/d0dbe915091d400bd8ee7f27f0791303.sdp/inde
 #EXTINF:-1 tvg-id="PartyMix.ro" tvg-name="Party Mix" group-title="Music" tvg-language="eng" tvg-quality="1080p",Party Mix
 https://hls02ns.antenaplay.ro/hls/party-mix-hd/index.m3u8
 
+#EXTINF:-1 tvg-id="PleasantProgrammingTheRobotMeditationChannel.us" tvg-name="Pleasant Programming – The Robot Meditation Channel" group-title="Music;Relax" tvg-language="eng" tvg-quality="1080p",Pleasant Programming – The Robot Meditation Channel
+https://hls.botflix.tv/pleasant-programming/index.m3u8
+
 #EXTINF:-1 tvg-id="POPWorldTV.es" tvg-name="POP World TV" group-title="Music" tvg-language="eng" tvg-quality="720p",POP World TV
 https://janus.xpbroadcasting.com:8443/hls/popworld.m3u8
 
@@ -627,7 +630,7 @@ https://hls.vantagetv.ee/vclassic_stream/index.m3u8
 #EXTINF:-1 tvg-id="VantageDance.ee" tvg-name="Vantage Dance" group-title="Music" tvg-language="eng" tvg-quality="720p",Vantage Dance
 https://cdn-backup.lulzy.eu/vdance_stream/index.m3u8
 
-#EXTINF:-1 tvg-id="VantageDance.ee" tvg-name="Vantage Dance" group-title="Music" tvg-language="eng" tvg-quality="720p",Vantage Dance
+#EXTINF:-1 tvg-id="VantageDance.ee" tvg-name="Vantage Dance" group-title="Music" tvg-language="eng" tvg-quality="1080p",Vantage Dance
 https://hls.lulzy.eu/vdance_1080/index.m3u8
 
 #EXTINF:-1 tvg-id="VantageDance.ee" tvg-name="Vantage Dance" group-title="Music" tvg-language="eng" tvg-quality="720p",Vantage Dance
@@ -639,7 +642,7 @@ https://cdn-backup.lulzy.eu/vmusic_stream/index.m3u8
 #EXTINF:-1 tvg-id="VantageMusic.ee" tvg-name="Vantage Music" group-title="Music" tvg-language="eng" tvg-quality="720p",Vantage Music
 https://cdn-backup.lulzy.eu/vrock_stream/index.m3u8
 
-#EXTINF:-1 tvg-id="VantageMusic.ee" tvg-name="Vantage Music" group-title="Music" tvg-language="eng" tvg-quality="720p",Vantage Music
+#EXTINF:-1 tvg-id="VantageMusic.ee" tvg-name="Vantage Music" group-title="Music" tvg-language="eng" tvg-quality="1080p",Vantage Music
 https://hls.lulzy.eu/vmusic_1080/index.m3u8
 
 #EXTINF:-1 tvg-id="VantageMusic.ee" tvg-name="Vantage Music" group-title="Music" tvg-language="eng" tvg-quality="1080p",Vantage Music

@@ -18,6 +18,11 @@ https://jmp2.uk/plu-65a67c494a10d800085cab06.m3u8
 #EXTINF:-1 tvg-id="KiKA.de" tvg-name="KiKA" group-title="Kids" tvg-language="deu" tvg-quality="1080i",KiKA
 https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8
 
+#EXTINF:-1 tvg-id="KiKA.de" tvg-name="KiKA" group-title="Kids" tvg-language="deu" tvg-quality="576p",KiKA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 17; SM-S936B Build/CP2A.260605.016; ww) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=kika-live.ard-mcdn.de
+https://kika-live.ard-mcdn.de/kika/live/hls/de/master540p1600.m3u8
+
 #EXTINF:-1 tvg-id="KiKA.de" tvg-name="KiKA" group-title="Kids" tvg-language="deu" tvg-quality="1080p",KiKA
 https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8
 

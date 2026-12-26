@@ -123,6 +123,9 @@ http://88.212.7.14/live/amc_hun/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://88.212.7.14/live/test_amc_25p/playlist.m3u8
 
+#EXTINF:-1 tvg-id="AMCEurope.uk" tvg-name="AMC Europe" group-title="Movies" tvg-language="eng" tvg-quality="576i",AMC Europe
+https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/amece/usergenrx3oq1ervvkr.m3u8
+
 #EXTINF:-1 tvg-id="AmericanHorrors.us" tvg-name="American Horrors" group-title="Movies" tvg-language="eng" tvg-quality="480p",American Horrors
 http://107.167.7.162:8081/playlist/amhor/playlist.m3u8
 
@@ -265,7 +268,10 @@ https://jmp2.uk/plu-619d5e6a093e7c0007489211.m3u8
 #EXTINF:-1 tvg-id="BabySharkTV.us" tvg-name="Baby Shark TV" group-title="Kids" tvg-language="eng" tvg-quality="480i",Baby Shark TV
 https://jmp2.uk/plu-63da6bcd60bc8f0008a5d364.m3u8
 
-#EXTINF:-1 tvg-id="BabyTV.uk" tvg-name="BabyTV" group-title="Kids" tvg-language="eng" tvg-quality="576i",BabyTV
+#EXTINF:-1 tvg-id="BabyTV.uk" tvg-name="BabyTV" group-title="Kids" tvg-language="eng" tvg-quality="576p",BabyTV
+http://85.237.89.70:9590/uk-s/Baby-TV/index.m3u8
+
+#EXTINF:-1 tvg-id="BabyTV.uk" tvg-name="BabyTV" group-title="Kids" tvg-language="eng" tvg-quality="480p",BabyTV
 http://edge02.cdn.omxx.net/live/nl/nl/unit/baby_tv/index.m3u8
 
 #EXTINF:-1 tvg-id="BarRescue.us" tvg-name="Bar Rescue" group-title="Series" tvg-language="eng" tvg-quality="480i",Bar Rescue
@@ -279,6 +285,9 @@ https://reflect-batv.cablecast.tv/live-3/live/live.m3u8
 
 #EXTINF:-1 tvg-id="Baywatch.us" tvg-name="Baywatch" group-title="Series" tvg-language="eng" tvg-quality="480i",Baywatch
 https://jmp2.uk/plu-62bdae69a47b6c00076af298.m3u8
+
+#EXTINF:-1 tvg-id="BBCEarth.uk" tvg-name="BBC Earth" group-title="Documentary" tvg-language="eng" tvg-quality="576i",BBC Earth
+https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/ert/usergenrx8ofzq1kr-got.htm
 
 #EXTINF:-1 tvg-id="BBCFirst.uk" tvg-name="BBC First" group-title="Entertainment" tvg-language="eng" tvg-quality="576i",BBC First
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
@@ -805,9 +814,6 @@ https://livestream-us-east-edge-2.granicusops.com/live/cypressca/live-1-a/playli
 
 #EXTINF:-1 tvg-id="DanceHits80.ru" tvg-name="DanceHits80" group-title="Music" tvg-language="eng;rus" tvg-quality="480i",DanceHits80
 http://dancehits80.denvs.ru:8080/index.m3u8
-
-#EXTINF:-1 tvg-id="DAZN1.uk" tvg-name="DAZN 1" group-title="Sports" tvg-language="eng" tvg-quality="576i",DAZN 1
-http://edge02.cdn.omxx.net/live/es/es/unit/dazn_1_fhd/index.m3u8
 
 #EXTINF:-1 tvg-id="DAZNCombat.uk" tvg-name="DAZN Combat" group-title="Sports" tvg-language="eng" tvg-quality="684p",DAZN Combat
 https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8
@@ -1434,9 +1440,6 @@ https://jmp2.uk/plu-6177fd9812fe0c000726f9eb.m3u8
 #EXTINF:-1 tvg-id="KBSWorld.kr" tvg-name="KBS World" group-title="General" tvg-language="eng;kor" tvg-quality="576p",KBS World
 http://31.148.48.15/KBS_World/index.m3u8
 
-#EXTINF:-1 tvg-id="KCM.sg" tvg-name="KCM" group-title="Entertainment;Movies" tvg-language="eng" tvg-quality="576i",KCM
-https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8
-
 #EXTINF:-1 tvg-id="KentuckyEducationalTelevision.us" tvg-name="Kentucky Educational Television" group-title="Uncategorized" tvg-language="eng" tvg-quality="480p",Kentucky Educational Television
 https://2-fss-1.streamhoster.com/pl_122/amlst:200914-2942150/playlist.m3u8
 
@@ -1847,9 +1850,6 @@ https://fta.ektv.in/live/417/master.m3u8
 https://mumt07.tangotv.in/zHjX9OFlNHKWORLD/index.m3u8
 
 #EXTINF:-1 tvg-id="NHLAntenaPlay.ro" tvg-name="NHL AntenaPlay" group-title="Sports" tvg-language="eng" tvg-quality="576p",NHL AntenaPlay
-https://stream1.antenaplay.ro/promo/nhl-19-2012/chunklist.m3u8
-
-#EXTINF:-1 tvg-id="NHLAntenaPlay.ro" tvg-name="NHL AntenaPlay" group-title="Sports" tvg-language="eng" tvg-quality="576p",NHL AntenaPlay
 https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8
 
 #EXTINF:-1 tvg-id="NickJr.cz" tvg-name="Nick Jr." group-title="Kids" tvg-language="eng" tvg-quality="576i",Nick Jr.
@@ -1890,9 +1890,6 @@ http://62.210.114.45:4321/stream/nickelodeonruslithuania/master.m3u8
 
 #EXTINF:-1 tvg-id="Nicktoons.ro" tvg-name="Nicktoons" group-title="Kids" tvg-language="eng" tvg-quality="576p",Nicktoons
 http://91.235.165.117:8001/play/a061/index.m3u8
-
-#EXTINF:-1 tvg-id="NicktoonsScandinavia.nl" tvg-name="Nicktoons Scandinavia" group-title="Kids" tvg-language="eng" tvg-quality="576p",Nicktoons Scandinavia
-http://edge02.cdn.omxx.net/live/se/se/nickelodeon/nicktoons/index.m3u8
 
 #EXTINF:-1 tvg-id="NjataTV.ke" tvg-name="Njata TV" group-title="General" tvg-language="eng" tvg-quality="576p",Njata TV
 https://goliveafrica.media:9998/live/625816e585a2b/index.m3u8
@@ -2123,6 +2120,9 @@ https://jmp2.uk/plu-5fc54366b04b2300072e31af.m3u8
 #EXTINF:-1 tvg-id="PolsatJimJam.pl" tvg-name="Polsat JimJam" group-title="Kids" tvg-language="eng;pol" tvg-quality="576p",Polsat JimJam
 http://185.227.34.179:8080/jimjam/index.m3u8
 
+#EXTINF:-1 tvg-id="PolsatJimJam.pl" tvg-name="Polsat JimJam" group-title="Kids" tvg-language="eng;pol" tvg-quality="576p",Polsat JimJam
+http://edge02.cdn.omxx.net/live/pl/pl/unit/polsat_jim_jam/index.m3u8
+
 #EXTINF:-1 tvg-id="PositivTV.us" tvg-name="Positiv TV" group-title="Family" tvg-language="eng" tvg-quality="636p",Positiv TV
 http://trn03.bozztv.com/gin-positiv/index.m3u8
 
@@ -2197,7 +2197,7 @@ https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/bitrate_3.m3u8
 #EXTINF:-1 tvg-id="RedApple21.us" tvg-name="Red Apple 21" group-title="Education" tvg-language="eng" tvg-quality="480p",Red Apple 21
 https://cs.ebmcdn.net/eastbay-live-hs-1/fcps/mp4:fcps/playlist.m3u8
 
-#EXTINF:-1 tvg-id="RedCCTV.bo" tvg-name="Red CCTV" group-title="Uncategorized" tvg-language="eng" tvg-quality="480i",Red CCTV
+#EXTINF:-1 tvg-id="RedCCTV.bo" tvg-name="Red CCTV" group-title="Uncategorized" tvg-language="eng" tvg-quality="480p",Red CCTV
 https://ares.disfrutaenlared.com:1936/redcctv/redcctv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RedCCTV.bo" tvg-name="Red CCTV" group-title="Uncategorized" tvg-language="eng" tvg-quality="480p",Red CCTV
@@ -2392,6 +2392,11 @@ https://st2.mediabay.tv/KG_KTRK-Sport/index.m3u8
 
 #EXTINF:-1 tvg-id="SPTV.us" tvg-name="SPTV" group-title="Legislative" tvg-language="eng" tvg-quality="360p",SPTV
 https://cdn3.wowza.com/5/RXJNMFI3VlVkOEFP/stpete/G0187_003/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SRFinfo.ch" tvg-name="SRF info" group-title="Uncategorized" tvg-language="deu;eng" tvg-quality="576p",SRF info
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=lsvs-srfinfo-d.akamaized.net
+https://lsvs-srfinfo-d.akamaized.net/out/v1/lsvs/srf-info/cmaf-dash-widevine-l3/dash-master.mpd
 
 #EXTINF:-1 tvg-id="StLuciePublicSchools.us" tvg-name="St Lucie Public Schools" group-title="Education" tvg-language="eng" tvg-quality="480i",St Lucie Public Schools
 https://reflect-stlucie-ps-fl.cablecast.tv/live-1/live/stream-1/WIFI-1896k-720p.m3u8
@@ -2939,7 +2944,7 @@ http://138.201.201.47/playlist.php?id=viasat_comedy
 http://88.212.7.14/live/viasat2/index.m3u8
 
 #EXTINF:-1 tvg-id="VideolandSports.tw" tvg-name="Videoland Sports" group-title="Sports" tvg-language="eng;zho" tvg-quality="480i",Videoland Sports
-http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-sport
+http://70.39.201.210/gatt?id=gat%3A%3Avideoland-sport
 
 #EXTINF:-1 tvg-id="VIPTV.aw" tvg-name="VIP TV" group-title="Music" tvg-language="eng;nld;pap" tvg-quality="480i",VIP TV
 https://vs20.live.opencaster.com/viptvaruba_01e417ae/index.m3u8
@@ -2958,9 +2963,6 @@ https://oqgdro3xd4rm-hls-live.5centscdn.com/waffiitvstreaminglivetfmediacast/e08
 
 #EXTINF:-1 tvg-id="WairarapaTV.nz" tvg-name="Wairarapa TV" group-title="Uncategorized" tvg-language="eng" tvg-quality="360p",Wairarapa TV
 https://stream.wairarapatv.co.nz/Cellular_High/playlist.m3u8
-
-#EXTINF:-1 tvg-id="WarnerTV.es" tvg-name="Warner TV" group-title="Uncategorized" tvg-language="eng;spa" tvg-quality="576i",Warner TV
-http://edge02.cdn.omxx.net/live/es/es/unit/warner_tv/index.m3u8
 
 #EXTINF:-1 tvg-id="WarnerTV.ro" tvg-name="Warner TV" group-title="Movies" tvg-language="eng;ron" tvg-quality="576i",Warner TV
 http://91.235.165.117:8001/play/a08h/index.m3u8

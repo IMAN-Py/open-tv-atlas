@@ -50,10 +50,13 @@ https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="BabyFirst.us" tvg-name="BabyFirst" group-title="Kids" tvg-language="ara;deu;eng;fra;heb;hun;jpn;kor;pol;por;ron;rus;spa;tur;zho" tvg-quality="720p",BabyFirst
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
 
+#EXTINF:-1 tvg-id="BabyTV.uk" tvg-name="BabyTV" group-title="Kids" tvg-language="eng" tvg-quality="576p",BabyTV
+http://85.237.89.70:9590/uk-s/Baby-TV/index.m3u8
+
 #EXTINF:-1 tvg-id="BabyTV.uk" tvg-name="BabyTV" group-title="Kids" tvg-language="ara;eng" tvg-quality="720p",BabyTV
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8
 
-#EXTINF:-1 tvg-id="BabyTV.uk" tvg-name="BabyTV" group-title="Kids" tvg-language="eng" tvg-quality="576i",BabyTV
+#EXTINF:-1 tvg-id="BabyTV.uk" tvg-name="BabyTV" group-title="Kids" tvg-language="eng" tvg-quality="480p",BabyTV
 http://edge02.cdn.omxx.net/live/nl/nl/unit/baby_tv/index.m3u8
 
 #EXTINF:-1 tvg-id="BlippiFriends.uk" tvg-name="Blippi & Friends" group-title="Kids" tvg-language="eng" tvg-quality="720p",Blippi & Friends
@@ -440,6 +443,9 @@ https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php
 http://185.77.12.179:9981/stream/channelid/788918401?profile=pass
 
 #EXTINF:-1 tvg-id="Nickelodeon.nl" tvg-name="Nickelodeon" group-title="Kids" tvg-language="eng;nld" tvg-quality="1080i",Nickelodeon
+http://edge02.cdn.omxx.net/live/hu/hu/nickelodeon/nickelodeon/index.m3u8
+
+#EXTINF:-1 tvg-id="Nickelodeon.nl" tvg-name="Nickelodeon" group-title="Kids" tvg-language="eng;nld" tvg-quality="1080i",Nickelodeon
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3652339071
 
 #EXTINF:-1 tvg-id="Nickelodeon.no" tvg-name="Nickelodeon" group-title="Kids" tvg-language="eng" tvg-quality="720p",Nickelodeon
@@ -494,9 +500,6 @@ https://i.mjh.nz/.r/10-nicktoons-90s.m3u8
 
 #EXTINF:-1 tvg-id="NicktoonsArabia.ae" tvg-name="Nicktoons Arabia" group-title="Kids" tvg-language="ara;eng" tvg-quality="1080i",Nicktoons Arabia
 http://85.237.89.159:3342/ar-s/OSN-Nick-Toons-HD/index.m3u8
-
-#EXTINF:-1 tvg-id="NicktoonsScandinavia.nl" tvg-name="Nicktoons Scandinavia" group-title="Kids" tvg-language="eng" tvg-quality="576p",Nicktoons Scandinavia
-http://edge02.cdn.omxx.net/live/se/se/nickelodeon/nicktoons/index.m3u8
 
 #EXTINF:-1 tvg-id="NinjaKidzTV.us" tvg-name="Ninja Kidz TV" group-title="Kids" tvg-language="eng" tvg-quality="720p",Ninja Kidz TV
 https://d3868b4ny0rgdf.cloudfront.net/playlist.m3u8
@@ -569,6 +572,9 @@ https://dl74gpgmnb7i8.cloudfront.net/pocketwatch_GameOn.m3u8
 
 #EXTINF:-1 tvg-id="PolsatJimJam.pl" tvg-name="Polsat JimJam" group-title="Kids" tvg-language="eng;pol" tvg-quality="576p",Polsat JimJam
 http://185.227.34.179:8080/jimjam/index.m3u8
+
+#EXTINF:-1 tvg-id="PolsatJimJam.pl" tvg-name="Polsat JimJam" group-title="Kids" tvg-language="eng;pol" tvg-quality="576p",Polsat JimJam
+http://edge02.cdn.omxx.net/live/pl/pl/unit/polsat_jim_jam/index.m3u8
 
 #EXTINF:-1 tvg-id="PopUp.uk" tvg-name="Pop Up" group-title="Kids" tvg-language="eng" tvg-quality="1080p",Pop Up
 https://amg01753-amg01753c9-samsung-gb-8005.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeuk-popup-samsunggb/playlist.m3u8

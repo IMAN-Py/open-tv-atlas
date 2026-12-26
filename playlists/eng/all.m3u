@@ -768,6 +768,9 @@ http://88.212.7.14/live/amc_hun/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://88.212.7.14/live/test_amc_25p/playlist.m3u8
 
+#EXTINF:-1 tvg-id="AMCEurope.uk" tvg-name="AMC Europe" group-title="Movies" tvg-language="eng" tvg-quality="576i",AMC Europe
+https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/amece/usergenrx3oq1ervvkr.m3u8
+
 #EXTINF:-1 tvg-id="AMCThrillers.us" tvg-name="AMC Thrillers" group-title="Movies" tvg-language="eng" tvg-quality="1080p",AMC Thrillers
 https://amc-rushbyamc-1-us.vizio.wurl.tv/playlist.m3u8
 
@@ -1258,10 +1261,13 @@ https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="BabyFirst.us" tvg-name="BabyFirst" group-title="Kids" tvg-language="ara;deu;eng;fra;heb;hun;jpn;kor;pol;por;ron;rus;spa;tur;zho" tvg-quality="720p",BabyFirst
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
 
+#EXTINF:-1 tvg-id="BabyTV.uk" tvg-name="BabyTV" group-title="Kids" tvg-language="eng" tvg-quality="576p",BabyTV
+http://85.237.89.70:9590/uk-s/Baby-TV/index.m3u8
+
 #EXTINF:-1 tvg-id="BabyTV.uk" tvg-name="BabyTV" group-title="Kids" tvg-language="ara;eng" tvg-quality="720p",BabyTV
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8
 
-#EXTINF:-1 tvg-id="BabyTV.uk" tvg-name="BabyTV" group-title="Kids" tvg-language="eng" tvg-quality="576i",BabyTV
+#EXTINF:-1 tvg-id="BabyTV.uk" tvg-name="BabyTV" group-title="Kids" tvg-language="eng" tvg-quality="480p",BabyTV
 http://edge02.cdn.omxx.net/live/nl/nl/unit/baby_tv/index.m3u8
 
 #EXTINF:-1 tvg-id="Backstage.us" tvg-name="Backstage" group-title="Documentary" tvg-language="eng" tvg-quality="1080p",Backstage
@@ -1344,6 +1350,9 @@ https://jmp2.uk/plu-656535fc2c46f30008870fae.m3u8
 
 #EXTINF:-1 tvg-id="BBCEarth.uk" tvg-name="BBC Earth" group-title="Documentary" tvg-language="eng" tvg-quality="1080p",BBC Earth
 https://pb-zjy36qhp8e8cz.akamaized.net/BBC_Earth_US.m3u8
+
+#EXTINF:-1 tvg-id="BBCEarth.uk" tvg-name="BBC Earth" group-title="Documentary" tvg-language="eng" tvg-quality="576i",BBC Earth
+https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/ert/usergenrx8ofzq1kr-got.htm
 
 #EXTINF:-1 tvg-id="BBCFirst.uk" tvg-name="BBC First" group-title="Entertainment" tvg-language="eng" tvg-quality="576i",BBC First
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
@@ -3669,7 +3678,7 @@ https://content.uplynk.com/channel/1992858a34c3423dbdad491d07ae6f75.m3u8
 #EXTINF:-1 tvg-id="DaystarTV.us" tvg-name="Daystar TV" group-title="Religious" tvg-language="eng" tvg-quality="1080p",Daystar TV
 https://live-mcl.cdn01.net/smarttv/48vy43564/playlist.m3u8
 
-#EXTINF:-1 tvg-id="DAZN1.uk" tvg-name="DAZN 1" group-title="Sports" tvg-language="eng" tvg-quality="576i",DAZN 1
+#EXTINF:-1 tvg-id="DAZN1.uk" tvg-name="DAZN 1" group-title="Sports" tvg-language="eng" tvg-quality="1080p",DAZN 1
 http://edge02.cdn.omxx.net/live/es/es/unit/dazn_1_fhd/index.m3u8
 
 #EXTINF:-1 tvg-id="DAZN3.uk" tvg-name="DAZN 3" group-title="Sports" tvg-language="eng" tvg-quality="1080p",DAZN 3
@@ -6535,7 +6544,7 @@ https://reflect-kcat-live.cablecast.tv/live-2/live/live.m3u8
 #EXTINF:-1 tvg-id="KCM.sg" tvg-name="KCM" group-title="Entertainment;Movies" tvg-language="eng" tvg-quality="1080p",KCM
 https://amg02159-amg02159c7-samsung-in-4001.playouts.now.amagi.tv/playlist/amg02159-kcglobal-kcm-samsungin/playlist.m3u8
 
-#EXTINF:-1 tvg-id="KCM.sg" tvg-name="KCM" group-title="Entertainment;Movies" tvg-language="eng" tvg-quality="576i",KCM
+#EXTINF:-1 tvg-id="KCM.sg" tvg-name="KCM" group-title="Entertainment;Movies" tvg-language="eng" tvg-quality="1080p",KCM
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8
 
 #EXTINF:-1 tvg-id="KentuckyEducationalTelevision.us" tvg-name="Kentucky Educational Television" group-title="Uncategorized" tvg-language="eng" tvg-quality="480p",Kentucky Educational Television
@@ -8283,9 +8292,6 @@ https://mumt07.tangotv.in/zHjX9OFlNHKWORLD/index.m3u8
 https://nhk.lls.pbs.org/index.m3u8
 
 #EXTINF:-1 tvg-id="NHLAntenaPlay.ro" tvg-name="NHL AntenaPlay" group-title="Sports" tvg-language="eng" tvg-quality="576p",NHL AntenaPlay
-https://stream1.antenaplay.ro/promo/nhl-19-2012/chunklist.m3u8
-
-#EXTINF:-1 tvg-id="NHLAntenaPlay.ro" tvg-name="NHL AntenaPlay" group-title="Sports" tvg-language="eng" tvg-quality="576p",NHL AntenaPlay
 https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8
 
 #EXTINF:-1 tvg-id="NHLNetwork.us" tvg-name="NHL Network" group-title="Sports" tvg-language="eng" tvg-quality="1080p",NHL Network
@@ -8359,6 +8365,9 @@ https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php
 http://185.77.12.179:9981/stream/channelid/788918401?profile=pass
 
 #EXTINF:-1 tvg-id="Nickelodeon.nl" tvg-name="Nickelodeon" group-title="Kids" tvg-language="eng;nld" tvg-quality="1080i",Nickelodeon
+http://edge02.cdn.omxx.net/live/hu/hu/nickelodeon/nickelodeon/index.m3u8
+
+#EXTINF:-1 tvg-id="Nickelodeon.nl" tvg-name="Nickelodeon" group-title="Kids" tvg-language="eng;nld" tvg-quality="1080i",Nickelodeon
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3652339071
 
 #EXTINF:-1 tvg-id="Nickelodeon.no" tvg-name="Nickelodeon" group-title="Kids" tvg-language="eng" tvg-quality="720p",Nickelodeon
@@ -8413,9 +8422,6 @@ https://i.mjh.nz/.r/10-nicktoons-90s.m3u8
 
 #EXTINF:-1 tvg-id="NicktoonsArabia.ae" tvg-name="Nicktoons Arabia" group-title="Kids" tvg-language="ara;eng" tvg-quality="1080i",Nicktoons Arabia
 http://85.237.89.159:3342/ar-s/OSN-Nick-Toons-HD/index.m3u8
-
-#EXTINF:-1 tvg-id="NicktoonsScandinavia.nl" tvg-name="Nicktoons Scandinavia" group-title="Kids" tvg-language="eng" tvg-quality="576p",Nicktoons Scandinavia
-http://edge02.cdn.omxx.net/live/se/se/nickelodeon/nicktoons/index.m3u8
 
 #EXTINF:-1 tvg-id="Nigbati.ng" tvg-name="Nigbati" group-title="Culture" tvg-language="eng" tvg-quality="720p",Nigbati
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_023/Stream/playlist.m3u8
@@ -8800,7 +8806,7 @@ http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_action/index.m3u8
 http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8
 
 #EXTINF:-1 tvg-id="OSNMoviesPremiere.ae" tvg-name="OSN Movies Premiere" group-title="Movies" tvg-language="eng" tvg-quality="720p",OSN Movies Premiere
-http://edge02.cdn.omxx.net:80/live/ar/ae/osn/movies_premiere/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_premiere/index.m3u8
 
 #EXTINF:-1 tvg-id="OSNSeriesPrime.ae" tvg-name="OSN Series Prime" group-title="Series" tvg-language="eng" tvg-quality="1080p",OSN Series Prime
 http://edge02.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8
@@ -9182,6 +9188,9 @@ https://frndlymsl.akamaized.net/hls/live/2006426/pixlmsl/pixlmsl/playlist.m3u8?h
 
 #EXTINF:-1 tvg-id="Placid.us" tvg-name="Placid" group-title="Animation" tvg-language="eng" tvg-quality="1080p",Placid
 https://toy.vcdn.fyi/placid/index.m3u8
+
+#EXTINF:-1 tvg-id="PleasantProgrammingTheRobotMeditationChannel.us" tvg-name="Pleasant Programming – The Robot Meditation Channel" group-title="Music;Relax" tvg-language="eng" tvg-quality="1080p",Pleasant Programming – The Robot Meditation Channel
+https://hls.botflix.tv/pleasant-programming/index.m3u8
 
 #EXTINF:-1 tvg-id="PlousTV.ve" tvg-name="Plous TV" group-title="Lifestyle" tvg-language="eng;spa" tvg-quality="1080p",Plous TV
 https://vcp.myplaytv.com/glowtv/glowtv/playlist.m3u8
@@ -9588,6 +9597,9 @@ https://jmp2.uk/plu-5fc54366b04b2300072e31af.m3u8
 #EXTINF:-1 tvg-id="PolsatJimJam.pl" tvg-name="Polsat JimJam" group-title="Kids" tvg-language="eng;pol" tvg-quality="576p",Polsat JimJam
 http://185.227.34.179:8080/jimjam/index.m3u8
 
+#EXTINF:-1 tvg-id="PolsatJimJam.pl" tvg-name="Polsat JimJam" group-title="Kids" tvg-language="eng;pol" tvg-quality="576p",Polsat JimJam
+http://edge02.cdn.omxx.net/live/pl/pl/unit/polsat_jim_jam/index.m3u8
+
 #EXTINF:-1 tvg-id="PomonaInternetStreamingChannel.us" tvg-name="Pomona Internet Streaming Channel" group-title="Uncategorized" tvg-language="eng" tvg-quality="720p",Pomona Internet Streaming Channel
 https://reflect-pomona.cablecast.tv/live-1/live/live.m3u8
 
@@ -9982,7 +9994,7 @@ https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8
 #EXTINF:-1 tvg-id="RedBullTV.at" tvg-name="Red Bull TV" group-title="Outdoor;Sports" tvg-language="deu;eng" tvg-quality="1080p",Red Bull TV
 https://shls-live-enc.edgenextcdn.net/out/v1/ad35123d4ad041068bce26ae67ee3180/index.m3u8
 
-#EXTINF:-1 tvg-id="RedCCTV.bo" tvg-name="Red CCTV" group-title="Uncategorized" tvg-language="eng" tvg-quality="480i",Red CCTV
+#EXTINF:-1 tvg-id="RedCCTV.bo" tvg-name="Red CCTV" group-title="Uncategorized" tvg-language="eng" tvg-quality="480p",Red CCTV
 https://ares.disfrutaenlared.com:1936/redcctv/redcctv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RedCCTV.bo" tvg-name="Red CCTV" group-title="Uncategorized" tvg-language="eng" tvg-quality="480p",Red CCTV
@@ -10564,7 +10576,7 @@ https://f-tx-edge-87.christianworldmedia.com/shinetvpak2/mp4:shinetvpak2/playlis
 https://cdn-shop-lc-01.akamaized.net/Content/DASH_DASH/Live/channel(ott)/master.mpd
 
 #EXTINF:-1 tvg-id="ShopLC.us" tvg-name="Shop LC" group-title="Shop" tvg-language="eng" tvg-quality="1080p",Shop LC
-https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel%28ott%29/index.m3u8
+https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(ott)/index.m3u8
 
 #EXTINF:-1 tvg-id="ShopLC.us" tvg-name="Shop LC" group-title="Shop" tvg-language="eng" tvg-quality="1080p",Shop LC
 https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(ott)/master.m3u8
@@ -10866,6 +10878,11 @@ https://vizioaaaa-sportsgrid-vizio-ugub0.amagi.tv/playlist/vizioAAAA-sportsgrid-
 
 #EXTINF:-1 tvg-id="SPTV.us" tvg-name="SPTV" group-title="Legislative" tvg-language="eng" tvg-quality="360p",SPTV
 https://cdn3.wowza.com/5/RXJNMFI3VlVkOEFP/stpete/G0187_003/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SRFinfo.ch" tvg-name="SRF info" group-title="Uncategorized" tvg-language="deu;eng" tvg-quality="576p",SRF info
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=lsvs-srfinfo-d.akamaized.net
+https://lsvs-srfinfo-d.akamaized.net/out/v1/lsvs/srf-info/cmaf-dash-widevine-l3/dash-master.mpd
 
 #EXTINF:-1 tvg-id="SRFinfo.ch" tvg-name="SRF info" group-title="Uncategorized" tvg-language="deu;eng" tvg-quality="720p",SRF info
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/srf_info/live.livx/playlist.m3u8
@@ -12774,7 +12791,7 @@ https://hls.vantagetv.ee/vclassic_stream/index.m3u8
 #EXTINF:-1 tvg-id="VantageDance.ee" tvg-name="Vantage Dance" group-title="Music" tvg-language="eng" tvg-quality="720p",Vantage Dance
 https://cdn-backup.lulzy.eu/vdance_stream/index.m3u8
 
-#EXTINF:-1 tvg-id="VantageDance.ee" tvg-name="Vantage Dance" group-title="Music" tvg-language="eng" tvg-quality="720p",Vantage Dance
+#EXTINF:-1 tvg-id="VantageDance.ee" tvg-name="Vantage Dance" group-title="Music" tvg-language="eng" tvg-quality="1080p",Vantage Dance
 https://hls.lulzy.eu/vdance_1080/index.m3u8
 
 #EXTINF:-1 tvg-id="VantageDance.ee" tvg-name="Vantage Dance" group-title="Music" tvg-language="eng" tvg-quality="720p",Vantage Dance
@@ -12786,7 +12803,7 @@ https://cdn-backup.lulzy.eu/vmusic_stream/index.m3u8
 #EXTINF:-1 tvg-id="VantageMusic.ee" tvg-name="Vantage Music" group-title="Music" tvg-language="eng" tvg-quality="720p",Vantage Music
 https://cdn-backup.lulzy.eu/vrock_stream/index.m3u8
 
-#EXTINF:-1 tvg-id="VantageMusic.ee" tvg-name="Vantage Music" group-title="Music" tvg-language="eng" tvg-quality="720p",Vantage Music
+#EXTINF:-1 tvg-id="VantageMusic.ee" tvg-name="Vantage Music" group-title="Music" tvg-language="eng" tvg-quality="1080p",Vantage Music
 https://hls.lulzy.eu/vmusic_1080/index.m3u8
 
 #EXTINF:-1 tvg-id="VantageMusic.ee" tvg-name="Vantage Music" group-title="Music" tvg-language="eng" tvg-quality="1080p",Vantage Music
@@ -12958,7 +12975,7 @@ https://vicetv-vicefast1-firetv.amagi.tv/playlist.m3u8
 https://2-fss-2.streamhoster.com/pl_118/206436-3189488-1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="VideolandSports.tw" tvg-name="Videoland Sports" group-title="Sports" tvg-language="eng;zho" tvg-quality="480i",Videoland Sports
-http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-sport
+http://70.39.201.210/gatt?id=gat%3A%3Avideoland-sport
 
 #EXTINF:-1 tvg-id="VietnamToday.vn" tvg-name="Vietnam Today" group-title="Uncategorized" tvg-language="eng;vie" tvg-quality="1080p",Vietnam Today
 https://amagi-live.ondemandkorea.com/amgplt0456.m3u8
@@ -13026,7 +13043,7 @@ https://stream1.np.co.nz/WAITVABR/WAITVABR/playlist.m3u8
 #EXTINF:-1 tvg-id="WapTV.ng" tvg-name="Wap TV" group-title="Uncategorized" tvg-language="eng" tvg-quality="720p",Wap TV
 https://newproxy3.vidivu.tv/waptv/index.m3u8
 
-#EXTINF:-1 tvg-id="WarnerTV.es" tvg-name="Warner TV" group-title="Uncategorized" tvg-language="eng;spa" tvg-quality="576i",Warner TV
+#EXTINF:-1 tvg-id="WarnerTV.es" tvg-name="Warner TV" group-title="Uncategorized" tvg-language="eng;spa" tvg-quality="720p",Warner TV
 http://edge02.cdn.omxx.net/live/es/es/unit/warner_tv/index.m3u8
 
 #EXTINF:-1 tvg-id="WarnerTV.ro" tvg-name="Warner TV" group-title="Movies" tvg-language="eng;ron" tvg-quality="576i",Warner TV

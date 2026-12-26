@@ -47,6 +47,9 @@ https://me2hls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="AtrinaTV.ir" tvg-name="Atrina TV" group-title="Uncategorized" tvg-language="fas" tvg-quality="720p",Atrina TV
 https://atrihls.wns.live/hls/stream.m3u8
 
+#EXTINF:-1 tvg-id="AVAFamily.ir" tvg-name="AVA Family" group-title="Family" tvg-language="fas" tvg-quality="1080p",AVA Family
+https://familyhls.avatv.live/hls/stream.m3u8
+
 #EXTINF:-1 tvg-id="AvangTV.us" tvg-name="Avang TV" group-title="Music" tvg-language="fas" tvg-quality="1080p",Avang TV
 https://hls.avang.live/hls/stream.m3u8
 
@@ -284,6 +287,9 @@ https://ptravelhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="PersianaVibe.fr" tvg-name="Persiana Vibe" group-title="Music" tvg-language="fas" tvg-quality="720p",Persiana Vibe
 https://raphls.persiana.live/hls/stream.m3u8
 
+#EXTINF:-1 tvg-id="PMC.ae" tvg-name="PMC" group-title="Music" tvg-language="fas" tvg-quality="1080p",PMC
+https://pmchls.wns.live/hls/stream.m3u8
+
 #EXTINF:-1 tvg-id="PMCRoyale.ae" tvg-name="PMC Royale" group-title="Music" tvg-language="fas" tvg-quality="1080p",PMC Royale
 https://pmcrohls.wns.live/hls/stream.m3u8
 
@@ -349,6 +355,9 @@ https://ncdn.telewebion.ir/velayat/live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="VoATVPersian.us" tvg-name="VoA TV Persian" group-title="News" tvg-language="fas" tvg-quality="1080p",VoA TV Persian
 https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist.m3u8
+
+#EXTINF:-1 tvg-id="YourTimeTV.ir" tvg-name="YourTime TV" group-title="Entertainment" tvg-language="fas" tvg-quality="1080p",YourTime TV
+https://live.yourtime.tv/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="ZedTV.ir" tvg-name="Zed TV" group-title="Uncategorized" tvg-language="fas" tvg-quality="720p",Zed TV
 https://zedhls.wns.live/hls/stream.m3u8

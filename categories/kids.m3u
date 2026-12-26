@@ -125,14 +125,20 @@ http://138.121.15.230:9002/BABY-TV/index.m3u8
 #EXTINF:-1 tvg-id="BabyTV.uk" tvg-name="BabyTV" group-title="Kids" tvg-language="spa" tvg-quality="1080p",BabyTV
 http://38.44.109.41:8003/play/a0eh
 
+#EXTINF:-1 tvg-id="BabyTV.uk" tvg-name="BabyTV" group-title="Kids" tvg-language="eng" tvg-quality="576p",BabyTV
+http://85.237.89.70:9590/uk-s/Baby-TV/index.m3u8
+
 #EXTINF:-1 tvg-id="BabyTV.uk" tvg-name="BabyTV" group-title="Kids" tvg-language="ara;eng" tvg-quality="720p",BabyTV
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8
 
 #EXTINF:-1 tvg-id="BabyTV.uk" tvg-name="BabyTV" group-title="Kids" tvg-language="spa" tvg-quality="1080p",BabyTV
 http://edge02.cdn.omxx.net/live/fr/fr/unit/baby_tv/index.m3u8
 
-#EXTINF:-1 tvg-id="BabyTV.uk" tvg-name="BabyTV" group-title="Kids" tvg-language="eng" tvg-quality="576i",BabyTV
+#EXTINF:-1 tvg-id="BabyTV.uk" tvg-name="BabyTV" group-title="Kids" tvg-language="eng" tvg-quality="480p",BabyTV
 http://edge02.cdn.omxx.net/live/nl/nl/unit/baby_tv/index.m3u8
+
+#EXTINF:-1 tvg-id="BabyTV.uk" tvg-name="BabyTV" group-title="Kids" tvg-language="tur" tvg-quality="1080p",BabyTV
+http://edge02.cdn.omxx.net/live/tr/tr/unit/baby_tv/index.m3u8
 
 #EXTINF:-1 tvg-id="BabyTV.uk" tvg-name="BabyTV" group-title="Kids" tvg-language="tur" tvg-quality="576i",BabyTV
 https://saran-live.ercdn.net/babytv/index.m3u8
@@ -327,7 +333,7 @@ http://88.212.7.14/live/test_cartoon_network_tizen/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://94.130.48.67:8042/stream/109/index.m3u8
 
-#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk" tvg-name="Cartoon Network CEE" group-title="Animation;Kids" tvg-language="hun" tvg-quality="576i",Cartoon Network CEE
+#EXTINF:-1 tvg-id="CartoonNetworkCEE.uk" tvg-name="Cartoon Network CEE" group-title="Animation;Kids" tvg-language="hun" tvg-quality="720p",Cartoon Network CEE
 http://edge02.cdn.omxx.net/live/hu/hu/cartoon_network/cartoon_network/index.m3u8
 
 #EXTINF:-1 tvg-id="CartoonNetworkCEE.uk" tvg-name="Cartoon Network CEE" group-title="Animation;Kids" tvg-language="eng" tvg-quality="720p",Cartoon Network CEE
@@ -406,6 +412,9 @@ https://streaming.onnethn.com/CARTOONITO/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CartoonitoMENA.uk" tvg-name="Cartoonito MENA" group-title="Animation;Kids" tvg-language="ara;ell;eng" tvg-quality="720p",Cartoonito MENA
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8
+
+#EXTINF:-1 tvg-id="CartoonitoMENA.uk" tvg-name="Cartoonito MENA" group-title="Animation;Kids" tvg-language="tur" tvg-quality="1080p",Cartoonito MENA
+http://edge02.cdn.omxx.net/live/tr/tr/unit/cartoonito_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="CartoonitoWesternEurope.uk" tvg-name="Cartoonito Western Europe" group-title="Kids" tvg-language="nor" tvg-quality="720p",Cartoonito Western Europe
 http://edge02.cdn.omxx.net/live/no/no/unit/cartoonito_hd/index.m3u8
@@ -561,6 +570,9 @@ http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun
 #EXTINF:-1 tvg-id="DisneyChannel.pl" tvg-name="Disney Channel" group-title="Kids" tvg-language="pol" tvg-quality="1080p",Disney Channel
 http://185.227.34.179:8080/disney-channel-hd/index.m3u8
 
+#EXTINF:-1 tvg-id="DisneyChannel.pl" tvg-name="Disney Channel" group-title="Kids" tvg-language="pol" tvg-quality="1080p",Disney Channel
+http://edge02.cdn.omxx.net/live/pl/pl/disney/disney_channel_hd/index.m3u8
+
 #EXTINF:-1 tvg-id="DisneyChannel.pt" tvg-name="Disney Channel" group-title="Kids" tvg-language="por" tvg-quality="1080p",Disney Channel
 http://151.80.18.177:86/Disney_Channel_HD/index.m3u8
 
@@ -634,7 +646,7 @@ http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/disney_jr.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar" tvg-name="Disney Jr. Latin America" group-title="Animation;Kids" tvg-language="spa" tvg-quality="576i",Disney Jr. Latin America
 http://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
 
-#EXTINF:-1 tvg-id="DisneyJunior.bg" tvg-name="Disney Junior" group-title="Kids" tvg-language="bul" tvg-quality="576i",Disney Junior
+#EXTINF:-1 tvg-id="DisneyJunior.bg" tvg-name="Disney Junior" group-title="Kids" tvg-language="bul" tvg-quality="576p",Disney Junior
 http://edge02.cdn.omxx.net/live/bg/bg/disney/disney_junior/index.m3u8
 
 #EXTINF:-1 tvg-id="DisneyJunior.cz" tvg-name="Disney Junior" group-title="Kids" tvg-language="ces" tvg-quality="576i",Disney Junior
@@ -643,6 +655,9 @@ http://88.212.15.50/live/test_disney_junior/playlist.m3u8
 
 #EXTINF:-1 tvg-id="DisneyJunior.pl" tvg-name="Disney Junior" group-title="Kids" tvg-language="pol" tvg-quality="576p",Disney Junior
 http://111.88.7.92:8000/play/a00o/index.m3u8
+
+#EXTINF:-1 tvg-id="DisneyJunior.pl" tvg-name="Disney Junior" group-title="Kids" tvg-language="pol" tvg-quality="540p",Disney Junior
+http://edge02.cdn.omxx.net/live/pl/pl/disney/disney_junior/index.m3u8
 
 #EXTINF:-1 tvg-id="DisneyJunior.ro" tvg-name="Disney Junior" group-title="Kids" tvg-language="eng" tvg-quality="576i",Disney Junior
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
@@ -663,6 +678,9 @@ https://wer.hopslan.com/disneyX/index.m3u8
 
 #EXTINF:-1 tvg-id="DisneyXD.pl" tvg-name="Disney XD" group-title="Kids" tvg-language="pol" tvg-quality="576p",Disney XD
 http://185.227.34.179:8080/disney-xd/index.m3u8
+
+#EXTINF:-1 tvg-id="DisneyXD.pl" tvg-name="Disney XD" group-title="Kids" tvg-language="pol" tvg-quality="540p",Disney XD
+http://edge02.cdn.omxx.net/live/pl/pl/disney/disney_xd/index.m3u8
 
 #EXTINF:-1 tvg-id="DisneyXD.us" tvg-name="Disney XD" group-title="Kids" tvg-language="eng;spa" tvg-quality="720p",Disney XD
 http://edge02.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8
@@ -901,6 +919,11 @@ https://v4-pan-n79-cdn-01.live.cdn.cgates.lt/live/dash/560706/index.mpd
 
 #EXTINF:-1 tvg-id="KiKA.de" tvg-name="KiKA" group-title="Kids" tvg-language="deu" tvg-quality="1080i",KiKA
 https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-id="KiKA.de" tvg-name="KiKA" group-title="Kids" tvg-language="deu" tvg-quality="576p",KiKA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 17; SM-S936B Build/CP2A.260605.016; ww) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=kika-live.ard-mcdn.de
+https://kika-live.ard-mcdn.de/kika/live/hls/de/master540p1600.m3u8
 
 #EXTINF:-1 tvg-id="KiKA.de" tvg-name="KiKA" group-title="Kids" tvg-language="deu" tvg-quality="1080p",KiKA
 https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8
@@ -1150,6 +1173,9 @@ http://213.91.179.28:8000/play/a056
 #EXTINF:-1 tvg-id="Nickelodeon.bg" tvg-name="Nickelodeon" group-title="Kids" tvg-language="bul" tvg-quality="576i",Nickelodeon
 http://87.120.179.187:8000/play/a00x
 
+#EXTINF:-1 tvg-id="Nickelodeon.bg" tvg-name="Nickelodeon" group-title="Kids" tvg-language="bul" tvg-quality="576i",Nickelodeon
+http://edge02.cdn.omxx.net/live/bg/bg/nickelodeon/nickelodeon/index.m3u8
+
 #EXTINF:-1 tvg-id="Nickelodeon.br" tvg-name="Nickelodeon" group-title="Kids" tvg-language="por" tvg-quality="480p",Nickelodeon
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
@@ -1189,6 +1215,9 @@ http://edge02.cdn.omxx.net/live/it/it/unit/nickelodeon/index.m3u8
 
 #EXTINF:-1 tvg-id="Nickelodeon.nl" tvg-name="Nickelodeon" group-title="Kids" tvg-language="eng;nld" tvg-quality="576i",Nickelodeon
 http://185.77.12.179:9981/stream/channelid/788918401?profile=pass
+
+#EXTINF:-1 tvg-id="Nickelodeon.nl" tvg-name="Nickelodeon" group-title="Kids" tvg-language="eng;nld" tvg-quality="1080i",Nickelodeon
+http://edge02.cdn.omxx.net/live/hu/hu/nickelodeon/nickelodeon/index.m3u8
 
 #EXTINF:-1 tvg-id="Nickelodeon.nl" tvg-name="Nickelodeon" group-title="Kids" tvg-language="eng;nld" tvg-quality="1080i",Nickelodeon
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3652339071
@@ -1319,9 +1348,6 @@ http://5.175.174.49:1234/stream/maxtvhr/nicktoonshr-1/master.m3u8
 
 #EXTINF:-1 tvg-id="NicktoonsArabia.ae" tvg-name="Nicktoons Arabia" group-title="Kids" tvg-language="ara;eng" tvg-quality="1080i",Nicktoons Arabia
 http://85.237.89.159:3342/ar-s/OSN-Nick-Toons-HD/index.m3u8
-
-#EXTINF:-1 tvg-id="NicktoonsScandinavia.nl" tvg-name="Nicktoons Scandinavia" group-title="Kids" tvg-language="eng" tvg-quality="576p",Nicktoons Scandinavia
-http://edge02.cdn.omxx.net/live/se/se/nickelodeon/nicktoons/index.m3u8
 
 #EXTINF:-1 tvg-id="NinjaKidzTV.us" tvg-name="Ninja Kidz TV" group-title="Kids" tvg-language="eng" tvg-quality="720p",Ninja Kidz TV
 https://d3868b4ny0rgdf.cloudfront.net/playlist.m3u8
@@ -1501,6 +1527,9 @@ https://dl74gpgmnb7i8.cloudfront.net/pocketwatch_GameOn.m3u8
 #EXTINF:-1 tvg-id="PolsatJimJam.pl" tvg-name="Polsat JimJam" group-title="Kids" tvg-language="eng;pol" tvg-quality="576p",Polsat JimJam
 http://185.227.34.179:8080/jimjam/index.m3u8
 
+#EXTINF:-1 tvg-id="PolsatJimJam.pl" tvg-name="Polsat JimJam" group-title="Kids" tvg-language="eng;pol" tvg-quality="576p",Polsat JimJam
+http://edge02.cdn.omxx.net/live/pl/pl/unit/polsat_jim_jam/index.m3u8
+
 #EXTINF:-1 tvg-id="PooyaTV.ir" tvg-name="Pooya TV" group-title="Kids" tvg-language="fas" tvg-quality="1080p",Pooya TV
 https://ncdn.telewebion.ir/pooya/live/playlist.m3u8
 
@@ -1538,7 +1567,7 @@ http://edge02.cdn.omxx.net/live/it/it/unit/rai-yoyo/index.m3u8
 #EXTINF:-1 tvg-id="RaiYoyo.it" tvg-name="Rai Yoyo" group-title="Kids" tvg-language="ita" tvg-quality="720p",Rai Yoyo
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_yoyo/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ReinoInfantil.mz" tvg-name="Reino Infantil" group-title="Kids" tvg-language="por" tvg-quality="576i",Reino Infantil
+#EXTINF:-1 tvg-id="ReinoInfantil.mz" tvg-name="Reino Infantil" group-title="Kids" tvg-language="por" tvg-quality="1080p",Reino Infantil
 https://www.khuwemultimedia.com/hls/reinoinfantiltv/reinoinfantiltv.m3u8
 
 #EXTINF:-1 tvg-id="RiC.de" tvg-name="RiC" group-title="Family;Kids" tvg-language="deu" tvg-quality="576i",RiC

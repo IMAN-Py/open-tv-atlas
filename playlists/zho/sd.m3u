@@ -58,7 +58,7 @@ https://xykt-fix.github.io/Y77.m3u8
 http://223.110.245.169/PLTV/4/224/3221227026/index.m3u8
 
 #EXTINF:-1 tvg-id="CelestialClassicMovies.hk" tvg-name="Celestial Classic Movies" group-title="Movies" tvg-language="ind;zho" tvg-quality="576i",Celestial Classic Movies
-http://70.39.201.210/gatt/?id=gat%3A%3Acccm
+http://70.39.201.210/gatt?id=gat%3A%3Acccm
 
 #EXTINF:-1 tvg-id="CelestialMovies.hk" tvg-name="Celestial Movies" group-title="Movies" tvg-language="zho" tvg-quality="576i",Celestial Movies
 http://103.58.160.157:8278/720-CELESTIALMOVIES/playlist.m3u8
@@ -109,7 +109,7 @@ http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8
 http://live2.rxip.sc96655.com/live/zxs_4000.m3u8?A=&E=&K=&P=&S=&U=
 
 #EXTINF:-1 tvg-id="CTiEntertainment.tw" tvg-name="CTi Entertainment" group-title="Entertainment" tvg-language="zho" tvg-quality="480i",CTi Entertainment
-http://70.39.201.210/gatt/?id=gat%3A%3Acti-yule
+http://70.39.201.210/gatt?id=gat%3A%3Acti-yule
 
 #EXTINF:-1 tvg-id="CTSNews.tw" tvg-name="CTS News" group-title="News" tvg-language="zho" tvg-quality="480i",CTS News
 http://seb.sason.top/sc/hsxw_fhd.m3u8
@@ -140,10 +140,10 @@ https://restream.pdtvhd.com/memfs/0b1b95c9-3543-4af9-9fdb-cf45f1602f17.m3u8
 http://111.59.139.85:11888/tsfile/live/1217_1.m3u8?key=txiptv
 
 #EXTINF:-1 tvg-id="EBCMovie.tw" tvg-name="EBC Movie" group-title="Movies" tvg-language="zho" tvg-quality="480i",EBC Movie
-http://70.39.201.210/gatt/?id=gat%3A%3Aebc-movie
+http://70.39.201.210/gatt?id=gat%3A%3Aebc-movie
 
 #EXTINF:-1 tvg-id="EBCVariety.tw" tvg-name="EBC Variety" group-title="Uncategorized" tvg-language="zho" tvg-quality="480i",EBC Variety
-http://70.39.201.210/gatt/?id=gat%3A%3Aebc-metro
+http://70.39.201.210/gatt?id=gat%3A%3Aebc-metro
 
 #EXTINF:-1 tvg-id="FujianChildrensChannel.cn" tvg-name="Fujian Children's Channel" group-title="Kids" tvg-language="zho" tvg-quality="576i",Fujian Children's Channel
 http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
@@ -380,10 +380,10 @@ http://223.110.245.151/ott.js.chinamobile.com/PLTV/3/224/3221225842/index.m3u8
 http://39.134.115.163:8080/PLTV/88888910/224/3221225726/index.m3u8
 
 #EXTINF:-1 tvg-id="nowBaoguMovies.hk" tvg-name="now Baogu Movies" group-title="Movies" tvg-language="zho" tvg-quality="576i",now Baogu Movies
-http://70.39.201.210/gatt/?id=gat%3A%3Anow-baogu-y
+http://70.39.201.210/gatt?id=gat%3A%3Anow-baogu-y
 
 #EXTINF:-1 tvg-id="nowChineseDramaChannel.hk" tvg-name="now Chinese Drama Channel" group-title="Entertainment" tvg-language="zho" tvg-quality="576i",now Chinese Drama Channel
-http://70.39.201.210/gatt/?id=gat%3A%3Anow-chinese-drama
+http://70.39.201.210/gatt?id=gat%3A%3Anow-chinese-drama
 
 #EXTINF:-1 tvg-id="NTDTV.us" tvg-name="NTD TV" group-title="General" tvg-language="eng;zho" tvg-quality="480i",NTD TV
 https://live.ntdtv.com/uwlive990/playlist.m3u8
@@ -517,22 +517,22 @@ https://live.wcetv.com/hls/master-ttvnews.m3u8
 http://seb.sason.top/sc/tvbsxw_fhd.m3u8
 
 #EXTINF:-1 tvg-id="VideolandDrama.tw" tvg-name="Videoland Drama" group-title="Series" tvg-language="zho" tvg-quality="480i",Videoland Drama
-http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-drama
+http://70.39.201.210/gatt?id=gat%3A%3Avideoland-drama
 
 #EXTINF:-1 tvg-id="VideolandMaxTV.tw" tvg-name="Videoland Max TV" group-title="Uncategorized" tvg-language="zho" tvg-quality="480i",Videoland Max TV
-http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-yule
+http://70.39.201.210/gatt?id=gat%3A%3Avideoland-yule
 
 #EXTINF:-1 tvg-id="VideolandMovie.tw" tvg-name="Videoland Movie" group-title="Movies" tvg-language="zho" tvg-quality="480i",Videoland Movie
-http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-movie
+http://70.39.201.210/gatt?id=gat%3A%3Avideoland-movie
 
 #EXTINF:-1 tvg-id="VideolandSports.tw" tvg-name="Videoland Sports" group-title="Sports" tvg-language="eng;zho" tvg-quality="480i",Videoland Sports
-http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-sport
+http://70.39.201.210/gatt?id=gat%3A%3Avideoland-sport
 
 #EXTINF:-1 tvg-id="ViuTV.hk" tvg-name="ViuTV" group-title="Uncategorized" tvg-language="yue;zho" tvg-quality="576i",ViuTV
-http://70.39.201.210/gatt/?id=gat%3A%3Aviutv
+http://70.39.201.210/gatt?id=gat%3A%3Aviutv
 
 #EXTINF:-1 tvg-id="ViuTVsix.hk" tvg-name="ViuTVsix" group-title="Uncategorized" tvg-language="zho" tvg-quality="576i",ViuTVsix
-http://70.39.201.210/gatt/?id=gat%3A%3Aviutv6
+http://70.39.201.210/gatt?id=gat%3A%3Aviutv6
 
 #EXTINF:-1 tvg-id="WCETVDigitalChannel318.us" tvg-name="WCETV Digital Channel 31.8" group-title="General" tvg-language="zho" tvg-quality="576i",WCETV Digital Channel 31.8
 https://h5cul1yar48um3t.wcetv.com/hls/wcetv318.m3u8

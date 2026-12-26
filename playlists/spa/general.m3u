@@ -1850,7 +1850,7 @@ https://rtvelivestream.rtve.es/rtvesec/la1/la1_main.m3u8
 https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8
 
 #EXTINF:-1 tvg-id="La1.es" tvg-name="La 1" group-title="General;Public" tvg-language="spa" tvg-quality="1080p",La 1
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619&avod=1&coppa=0&td=6&is_lat=%5BLMT%5D&dnt=%5BDNS%5D&us_privacy=%5BUS_PRIVACY%5D&did=%5BDEVICE_ID%5D&ip=%5BIP%5D&ua=%5BUA%5D&ifa_type=%5BIFA_TYPE%5D&app_bundle=%5BAPP_BUNDLE%5D
+https://stream.ads.ottera.tv/playlist.m3u8?app_bundle=[APP_BUNDLE]&avod=1&coppa=0&did=[DEVICE_ID]&dnt=[DNS]&ifa_type=[IFA_TYPE]&ip=[IP]&is_lat=[LMT]&network_id=15619&td=6&ua=[UA]&us_privacy=[US_PRIVACY]
 
 #EXTINF:-1 tvg-id="La1Canarias.es" tvg-name="La 1 Canarias" group-title="General;Public" tvg-language="spa" tvg-quality="720p",La 1 Canarias
 https://rtvelivestream.rtve.es/rtvesec/can/la1_can_main.m3u8
@@ -2133,10 +2133,6 @@ https://51-170-59-73.sslip.io/tv/mixiatv.m3u8
 
 #EXTINF:-1 tvg-id="MontecristiDigital8.do" tvg-name="Montecristi Digital 8" group-title="General" tvg-language="spa" tvg-quality="720p",Montecristi Digital 8
 https://soportedvb.click:3400/live/montecristitvlive.m3u8
-
-#EXTINF:-1 tvg-id="MonumentalTV.py" tvg-name="Monumental TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Monumental TV
-#EXTVLCOPT:http-referrer=https://www.monumental.com.py/
-https://copacogen.desdeparaguay.net/monumentaltv/monumentaltv_alta/playlist.m3u8?admin=tvaccion
 
 #EXTINF:-1 tvg-id="MorazanTV.sv" tvg-name="Morazan TV" group-title="General" tvg-language="spa" tvg-quality="720p",Morazan TV
 http://45.167.2.138:8000/play/a0o4/index.m3u8
@@ -3376,7 +3372,7 @@ https://cloud.fastchannel.es/manifiest/hls/prog9/tvo.m3u8
 #EXTINF:-1 tvg-id="TenarensesTV.do" tvg-name="Tenarenses TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Tenarenses TV
 https://edge.essastream.com/tenarensestvrd/playlist.m3u8
 
-#EXTINF:-1 tvg-id="TenerifePlusTV.es" tvg-name="Tenerife Plus TV" group-title="General" tvg-language="spa" tvg-quality="1080i",Tenerife Plus TV
+#EXTINF:-1 tvg-id="TenerifePlusTV.es" tvg-name="Tenerife Plus TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Tenerife Plus TV
 https://k20.usastreams.com:8081/tenerifeplus/index.m3u8
 
 #EXTINF:-1 tvg-id="TeveEmpresa.pe" tvg-name="Teve Empresa" group-title="General" tvg-language="spa" tvg-quality="720p",Teve Empresa

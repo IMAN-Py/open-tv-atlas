@@ -4,7 +4,7 @@
 
 Find free Russian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**512 channels · 1052 stream entries**
+**512 channels · 1050 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 1052 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u` |
-| HD | 520 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/hd.m3u` |
+| All channels | 1050 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u` |
+| HD | 518 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/hd.m3u` |
 | SD / unknown | 532 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/sd.m3u` |
 
 <a id="categories"></a>
@@ -42,7 +42,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 8 | 20 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/culture.m3u` |
 | Education | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/education.m3u` |
 | Family | 9 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/family.m3u` |
-| General | 104 | 339 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/general.m3u` |
+| General | 104 | 337 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/general.m3u` |
 | Legislative | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/legislative.m3u` |
 | Lifestyle | 8 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/lifestyle.m3u` |
 | Outdoor | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/outdoor.m3u` |
@@ -175,7 +175,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Channel 8 International | Channel8International.ru | 576p | 1 |
 | Channel 8 Novosibirsk | Channel8Novosibirsk.ru | 480i | 1 |
 | Channel 9 | Channel9.il | 1080p | 1 |
-| Channel One | ChannelOne.ru | 1080p, 450p, 480p, 576p, 720p | 9 |
+| Channel One | ChannelOne.ru | 1080p, 450p, 480p, 576p | 7 |
 | Channel-16 | Channel16.ru | 406p | 1 |
 | Chasse &amp; Peche | ChassePeche.fr | 540p | 1 |
 | Che! | Che.ru | 540p, 576p | 2 |

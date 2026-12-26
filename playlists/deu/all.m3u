@@ -53,6 +53,11 @@ https://brlive-lh.akamaihd.net/i/bralpha_germany@119899/master.m3u8
 #EXTINF:-1 tvg-id="ARDalpha.de" tvg-name="ARD-alpha" group-title="Education" tvg-language="deu" tvg-quality="720p",ARD-alpha
 https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
 
+#EXTINF:-1 tvg-id="ARDalpha.de" tvg-name="ARD-alpha" group-title="Education" tvg-language="deu" tvg-quality="576p",ARD-alpha
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 17:; SM-S936B Build/CP2A.260605.016; wv) AppleWebKit/537.36 (KHTML,like Gecko) Verslon/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=mcdr.br.de
+https://mcdn.br.de/br/fs/ard_alpha/hls/de/master540p1600.m3u8
+
 #EXTINF:-1 tvg-id="AristoTV.de" tvg-name="Aristo TV" group-title="Uncategorized" tvg-language="deu" tvg-quality="360p",Aristo TV
 https://ma.anixa.tv/clips/stream/aristo/index.m3u8
 
@@ -316,6 +321,11 @@ https://customer-x8zydurm357k8j9p.cloudflarestream.com/5b46490d20cdd87fcac238b00
 #EXTINF:-1 tvg-id="hrfernsehen.de" tvg-name="hr-fernsehen" group-title="General" tvg-language="deu" tvg-quality="1080i",hr-fernsehen
 https://dash4.antik.sk/live/test_hr_tizen/playlist.m3u8
 
+#EXTINF:-1 tvg-id="hrfernsehen.de" tvg-name="hr-fernsehen" group-title="General" tvg-language="deu" tvg-quality="576p",hr-fernsehen
+#EXTVLCOPT:http-user-agent=Mozlla/5.0 (Linux, Android 17; SM-S9368 Build/CP2A.260605.016; wv) AppleWebKit/537.36 (KHTML, lke Gecko) Version/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=hr-live.ard-mcdn.de
+https://hr-live.ard-mcdn.de/hr/live/hls/de/master540p1600.m3u8
+
 #EXTINF:-1 tvg-id="hrfernsehen.de" tvg-name="hr-fernsehen" group-title="General" tvg-language="deu" tvg-quality="1080p",hr-fernsehen
 https://hrhls.akamaized.net/hls/live/2024525/hrhls/index.m3u8
 
@@ -379,6 +389,11 @@ https://elephant.t62a.com/hls/8103/index.m3u8
 #EXTINF:-1 tvg-id="KiKA.de" tvg-name="KiKA" group-title="Kids" tvg-language="deu" tvg-quality="1080i",KiKA
 https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8
 
+#EXTINF:-1 tvg-id="KiKA.de" tvg-name="KiKA" group-title="Kids" tvg-language="deu" tvg-quality="576p",KiKA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 17; SM-S936B Build/CP2A.260605.016; ww) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=kika-live.ard-mcdn.de
+https://kika-live.ard-mcdn.de/kika/live/hls/de/master540p1600.m3u8
+
 #EXTINF:-1 tvg-id="KiKA.de" tvg-name="KiKA" group-title="Kids" tvg-language="deu" tvg-quality="1080p",KiKA
 https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8
 
@@ -429,6 +444,16 @@ https://dash4.antik.sk/live/test_mdr_tizen/playlist.m3u8
 #EXTVLCOPT:http-referrer=mdr-live.ard-mcdn.de
 https://mdr-live.ard-mcdn.de/mdr/live/hls/de/master360p1200.m3u8
 
+#EXTINF:-1 tvg-id="MDRFernsehen.de" tvg-name="MDR Fernsehen" group-title="General" tvg-language="deu" tvg-quality="360p",MDR Fernsehen
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=mdr-live.ard-mcdn.de
+https://mdr-live.ard-mcdn.de/mdr/sa/hls/de/master360p1200.m3u8
+
+#EXTINF:-1 tvg-id="MDRFernsehen.de" tvg-name="MDR Fernsehen" group-title="General" tvg-language="deu" tvg-quality="360p",MDR Fernsehen
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=mdr-live.ard-mcdn.de
+https://mdr-live.ard-mcdn.de/mdr/th/hls/de/master360p1200.m3u8
+
 #EXTINF:-1 tvg-id="MDRFernsehen.de" tvg-name="MDR Fernsehen" group-title="General" tvg-language="deu" tvg-quality="1080p",MDR Fernsehen
 https://mdrtvsahls.akamaized.net/hls/live/2016879/mdrtvsa/index.m3u8
 
@@ -473,6 +498,11 @@ https://hls2.nbcplus.na/hls/high_nbc1.m3u8
 
 #EXTINF:-1 tvg-id="NDRFernsehen.de" tvg-name="NDR Fernsehen" group-title="General" tvg-language="deu" tvg-quality="720p",NDR Fernsehen
 https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_hh/master.m3u8
+
+#EXTINF:-1 tvg-id="NDRFernsehen.de" tvg-name="NDR Fernsehen" group-title="General" tvg-language="deu" tvg-quality="576p",NDR Fernsehen
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Androld 17; SM- S936B Bulld/CP2A .260605.016: wy) AppleWebKit/537.36 (KHTML, lke Gecko) Version/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=mcdn.ndr.de
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_hh/master_540m3u8
 
 #EXTINF:-1 tvg-id="NDRFernsehen.de" tvg-name="NDR Fernsehen" group-title="General" tvg-language="deu" tvg-quality="720p",NDR Fernsehen
 https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_mv/master.m3u8
@@ -621,6 +651,11 @@ https://s.ok54.de/ott/webstream/tv/webstream_720p/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Okto.at" tvg-name="Okto" group-title="General" tvg-language="deu" tvg-quality="1080p",Okto
 https://cdn3.wowza.com/1/MHFtazJReW5rOFhP/N2NWNDZ2/hls/live/playlist.m3u8
+
+#EXTINF:-1 tvg-id="One.de" tvg-name="One" group-title="Entertainment" tvg-language="deu" tvg-quality="360p",One
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=mcdn-one.ard.de
+https://mcdn-one.ard.de/ardone/hls/master-360p-1200.m3u8
 
 #EXTINF:-1 tvg-id="OneAdria.de" tvg-name="One Adria" group-title="Music" tvg-language="deu" tvg-quality="576i",One Adria
 https://oneadriaapp.b-cdn.net/1080p/index.m3u8
@@ -795,6 +830,11 @@ https://rbb-hls-berlin.akamaized.net/hls/live/2017824/rbb_berlin/index.m3u8
 
 #EXTINF:-1 tvg-id="rbbFernsehen.de" tvg-name="rbb Fernsehen" group-title="Uncategorized" tvg-language="deu" tvg-quality="1080p",rbb Fernsehen
 https://rbb-hls-brandenburg.akamaized.net/hls/live/2017825/rbb_brandenburg/master.m3u8
+
+#EXTINF:-1 tvg-id="rbbFernsehen.de" tvg-name="rbb Fernsehen" group-title="Uncategorized" tvg-language="deu" tvg-quality="576p",rbb Fernsehen
+#EXTVLCOPT:http-user-agent=Mozlla/5.0 (Linux; Android 17; SM-S936B Build/CP2A .260605.016; wy) AppleWebkit/537.36 (KHTML,like Gecko) D master540p1600.m3ug Version/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=rbb-live.ard-mcdn.de
+https://rbb-live.ard-mcdn.de/rbb/berlin/hls/de/master540p1600.m3u8
 
 #EXTINF:-1 tvg-id="RBW.de" tvg-name="RBW" group-title="Uncategorized" tvg-language="deu" tvg-quality="1080p",RBW
 http://58bd5b7a98e04.streamlock.net/medienasa-live/rbw_high/playlist.m3u8
@@ -975,14 +1015,34 @@ https://jmp2.uk/plu-5d00e8adaab96b5635b2a005.m3u8
 #EXTINF:-1 tvg-id="Sport1.de" tvg-name="Sport1" group-title="Sports" tvg-language="deu" tvg-quality="540p",Sport1
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/sport1/live.livx/playlist.m3u8
 
+#EXTINF:-1 tvg-id="SRFernsehen.de" tvg-name="SR Fernsehen" group-title="Uncategorized" tvg-language="deu" tvg-quality="576p",SR Fernsehen
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 17; SM-S936B Build/CP2A .260605.016; wy) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=sr-live.ard-mcdn.de
+https://sr-live.ard-mcdn.de/sr/live/hls/de/master540p1600.m3u8
+
 #EXTINF:-1 tvg-id="SRFernsehen.de" tvg-name="SR Fernsehen" group-title="Uncategorized" tvg-language="deu" tvg-quality="720p",SR Fernsehen
 https://srfs.akamaized.net/hls/live/689649/srfsgeo/index.m3u8
 
 #EXTINF:-1 tvg-id="SRF.de" tvg-name="SRF" group-title="General" tvg-language="deu" tvg-quality="1080p",SRF
 https://58de7a369a9c4.streamlock.net/srf/stream_720p/playlist.m3u8
 
+#EXTINF:-1 tvg-id="SRF1.ch" tvg-name="SRF 1" group-title="Uncategorized" tvg-language="deu" tvg-quality="576p",SRF 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://lsvs-srf1-d.akamaized.net/
+https://lsvs-srf1-d.akamaized.net/out/v1/lsvs/srf-1/cmaf-dash-widevine-l3/dash-master.mpd
+
+#EXTINF:-1 tvg-id="SRFinfo.ch" tvg-name="SRF info" group-title="Uncategorized" tvg-language="deu;eng" tvg-quality="576p",SRF info
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=lsvs-srfinfo-d.akamaized.net
+https://lsvs-srfinfo-d.akamaized.net/out/v1/lsvs/srf-info/cmaf-dash-widevine-l3/dash-master.mpd
+
 #EXTINF:-1 tvg-id="SRFinfo.ch" tvg-name="SRF info" group-title="Uncategorized" tvg-language="deu;eng" tvg-quality="720p",SRF info
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/srf_info/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SRFzwei.ch" tvg-name="SRF zwei" group-title="Uncategorized" tvg-language="deu" tvg-quality="576p",SRF zwei
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://lsvs-srfzwei-d.akamaized.net
+https://lsvs-srfzwei-d.akamaized.net/out/v1/lsvs/srf-2/cmaf-dash-widevine-l3/dash-master.mpd
 
 #EXTINF:-1 tvg-id="StarTrekTheOriginalSeries.de" tvg-name="Star Trek: The Original Series" group-title="Movies;Series" tvg-language="deu" tvg-quality="720p",Star Trek: The Original Series
 https://jmp2.uk/plu-69776b58036e883f39e5ab8a.m3u8
@@ -1009,6 +1069,11 @@ https://swrbwd-hls.akamaized.net/hls/live/2018672/swrbwd/master.m3u8
 
 #EXTINF:-1 tvg-id="SWRFernsehenHD.de" tvg-name="SWR Fernsehen HD" group-title="Uncategorized" tvg-language="deu" tvg-quality="576i",SWR Fernsehen HD
 https://dash4.antik.sk/live/test_swr_tizen/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SWRFernsehenRheinlandPfalz.de" tvg-name="SWR Fernsehen Rheinland-Pfalz" group-title="Uncategorized" tvg-language="deu" tvg-quality="576p",SWR Fernsehen Rheinland-Pfalz
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux, Android 17; SM-S936B Build/CP2A.260605.016; wy) AppleWebkit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=mcdn.swr.de
+https://mcdn.swr.de/swr/swrrpd/master540p-1600.m3u8
 
 #EXTINF:-1 tvg-id="SWRFernsehenRheinlandPfalz.de" tvg-name="SWR Fernsehen Rheinland-Pfalz" group-title="Uncategorized" tvg-language="deu" tvg-quality="720p",SWR Fernsehen Rheinland-Pfalz
 https://swrrpd-hls.akamaized.net/hls/live/2018676/swrrpd/master.m3u8

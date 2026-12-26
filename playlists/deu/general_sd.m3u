@@ -5,6 +5,11 @@ https://dash4.antik.sk/live/test_drei_sat_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="ErzTVStollberg.de" tvg-name="Erz-TV Stollberg" group-title="General" tvg-language="deu" tvg-quality="576p",Erz-TV Stollberg
 https://5acade5fc0c29.streamlock.net/kabeljournal/live2020.stream/playlist.m3u8
 
+#EXTINF:-1 tvg-id="hrfernsehen.de" tvg-name="hr-fernsehen" group-title="General" tvg-language="deu" tvg-quality="576p",hr-fernsehen
+#EXTVLCOPT:http-user-agent=Mozlla/5.0 (Linux, Android 17; SM-S9368 Build/CP2A.260605.016; wv) AppleWebKit/537.36 (KHTML, lke Gecko) Version/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=hr-live.ard-mcdn.de
+https://hr-live.ard-mcdn.de/hr/live/hls/de/master540p1600.m3u8
+
 #EXTINF:-1 tvg-id="MDRFernsehen.de" tvg-name="MDR Fernsehen" group-title="General" tvg-language="deu" tvg-quality="576i",MDR Fernsehen
 https://dash4.antik.sk/live/test_mdr_tizen/playlist.m3u8
 
@@ -13,11 +18,26 @@ https://dash4.antik.sk/live/test_mdr_tizen/playlist.m3u8
 #EXTVLCOPT:http-referrer=mdr-live.ard-mcdn.de
 https://mdr-live.ard-mcdn.de/mdr/live/hls/de/master360p1200.m3u8
 
+#EXTINF:-1 tvg-id="MDRFernsehen.de" tvg-name="MDR Fernsehen" group-title="General" tvg-language="deu" tvg-quality="360p",MDR Fernsehen
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=mdr-live.ard-mcdn.de
+https://mdr-live.ard-mcdn.de/mdr/sa/hls/de/master360p1200.m3u8
+
+#EXTINF:-1 tvg-id="MDRFernsehen.de" tvg-name="MDR Fernsehen" group-title="General" tvg-language="deu" tvg-quality="360p",MDR Fernsehen
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=mdr-live.ard-mcdn.de
+https://mdr-live.ard-mcdn.de/mdr/th/hls/de/master360p1200.m3u8
+
 #EXTINF:-1 tvg-id="ntv.de" tvg-name="n-tv" group-title="General" tvg-language="deu" tvg-quality="576i",n-tv
 https://dash4.antik.sk/live/test_ntv_tizen/playlist.m3u8
 
 #EXTINF:-1 tvg-id="NBC1.na" tvg-name="NBC 1" group-title="General" tvg-language="afr;deu;eng" tvg-quality="576i",NBC 1
 https://hls2.nbcplus.na/hls/high_nbc1.m3u8
+
+#EXTINF:-1 tvg-id="NDRFernsehen.de" tvg-name="NDR Fernsehen" group-title="General" tvg-language="deu" tvg-quality="576p",NDR Fernsehen
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Androld 17; SM- S936B Bulld/CP2A .260605.016: wy) AppleWebKit/537.36 (KHTML, lke Gecko) Version/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=mcdn.ndr.de
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_hh/master_540m3u8
 
 #EXTINF:-1 tvg-id="NDRFernsehenInternational.de" tvg-name="NDR Fernsehen International" group-title="General" tvg-language="deu" tvg-quality="576i",NDR Fernsehen International
 https://dash3.antik.sk/live/test_ndr_tizen/playlist.m3u8

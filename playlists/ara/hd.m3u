@@ -2,9 +2,6 @@
 #EXTINF:-1 tvg-id="2MMonde.ma" tvg-name="2M Monde" group-title="General" tvg-language="ara;fra" tvg-quality="1080p",2M Monde
 https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8
 
-#EXTINF:-1 tvg-id="2MMonde.ma" tvg-name="2M Monde" group-title="General" tvg-language="ara;fra" tvg-quality="1080i",2M Monde
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/2m_monde/live.livx/playlist.m3u8
-
 #EXTINF:-1 tvg-id="316Channel.sa" tvg-name="3.16 Channel" group-title="General" tvg-language="ara;eng" tvg-quality="1080p",3.16 Channel
 https://316hls.wns.live/hls/stream.m3u8
 
@@ -745,7 +742,7 @@ https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8
 #EXTINF:-1 tvg-id="ElWatania1.tn" tvg-name="El Watania 1" group-title="General" tvg-language="ara" tvg-quality="1080p",El Watania 1
 https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/playlist.m3u8?DVR
 
-#EXTINF:-1 tvg-id="ElWatania1.tn" tvg-name="El Watania 1" group-title="General" tvg-language="ara" tvg-quality="1080i",El Watania 1
+#EXTINF:-1 tvg-id="ElWatania2.tn" tvg-name="El Watania 2" group-title="General" tvg-language="ara" tvg-quality="1080i",El Watania 2
 https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/chunklist.m3u8
 
 #EXTINF:-1 tvg-id="ElWatania2.tn" tvg-name="El Watania 2" group-title="General" tvg-language="ara" tvg-quality="1080p",El Watania 2

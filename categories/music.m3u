@@ -287,6 +287,9 @@ http://178.134.1.158:8081/babytime/index.m3u8
 #EXTINF:-1 tvg-id="BabyTime.ru" tvg-name="Baby Time" group-title="Kids;Music" tvg-language="rus" tvg-quality="576p",Baby Time
 https://fs.uplink.kz/baby_time/mono.m3u8?token=onlinetv
 
+#EXTINF:-1 tvg-id="BalcanMusicTV.ro" tvg-name="Balcan Music TV" group-title="Music" tvg-language="ron" tvg-quality="576i",Balcan Music TV
+https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/balkmus/usergenko4x0g.m3u8
+
 #EXTINF:-1 tvg-id="BalleBalle.in" tvg-name="Balle Balle" group-title="Music" tvg-language="hin" tvg-quality="576p",Balle Balle
 https://cdn.pishow.tv/ott/live/987/master.m3u8
 
@@ -1294,7 +1297,7 @@ https://vs20.live.opencaster.com/metaleitortv_423d3342/index.m3u8
 #EXTINF:-1 tvg-id="MetropoliMediosTV.ec" tvg-name="Metropoli Medios TV" group-title="Music" tvg-language="spa" tvg-quality="720p",Metropoli Medios TV
 https://eu1.servers10.com:8081/8214/index.m3u8
 
-#EXTINF:-1 tvg-id="MetropolitanadelCuzco.pe" tvg-name="Metropolitana del Cuzco" group-title="Music" tvg-language="spa" tvg-quality="480i",Metropolitana del Cuzco
+#EXTINF:-1 tvg-id="MetropolitanadelCuzco.pe" tvg-name="Metropolitana del Cuzco" group-title="Music" tvg-language="spa" tvg-quality="768p",Metropolitana del Cuzco
 https://video1.earthcam.com/myearthcam/075ff02f78c35af55564cf3af3b3f750.flv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Mezzo.fr" tvg-name="Mezzo" group-title="Music" tvg-language="eng;fra" tvg-quality="1080p",Mezzo
@@ -1759,10 +1762,13 @@ http://connectiktv.ddns.net:5000/playtv/@playtv/playlist.m3u8
 #EXTINF:-1 tvg-id="PlayTV.gr" tvg-name="Play TV" group-title="Music" tvg-language="ell" tvg-quality="480p",Play TV
 http://web.onair-radio.eu:1935/Alpha-Host/Alpha-Host/playlist.m3u8
 
+#EXTINF:-1 tvg-id="PleasantProgrammingTheRobotMeditationChannel.us" tvg-name="Pleasant Programming – The Robot Meditation Channel" group-title="Music;Relax" tvg-language="eng" tvg-quality="1080p",Pleasant Programming – The Robot Meditation Channel
+https://hls.botflix.tv/pleasant-programming/index.m3u8
+
 #EXTINF:-1 tvg-id="PlutoTVShowsporStingray.us" tvg-name="Pluto TV Shows por Stingray" group-title="Music" tvg-language="por" tvg-quality="720p",Pluto TV Shows por Stingray
 https://jmp2.uk/plu-604b91e0692f770007d9f33f.m3u8
 
-#EXTINF:-1 tvg-id="PMC.ae" tvg-name="PMC" group-title="Music" tvg-language="fas" tvg-quality="576i",PMC
+#EXTINF:-1 tvg-id="PMC.ae" tvg-name="PMC" group-title="Music" tvg-language="fas" tvg-quality="1080p",PMC
 https://pmchls.wns.live/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="PMCRoyale.ae" tvg-name="PMC Royale" group-title="Music" tvg-language="fas" tvg-quality="1080p",PMC Royale
@@ -2087,6 +2093,9 @@ https://streaming.rtvc.gov.co/TV_Radionica_live/live-750/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioNLTV.nl" tvg-name="RadioNL TV" group-title="Music" tvg-language="nld" tvg-quality="1080p",RadioNL TV
 https://stream.radionl.tv/radionltv/radionltv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="RadyoGunes.tr" tvg-name="Radyo Gunes" group-title="Music" tvg-language="tur" tvg-quality="360p",Radyo Gunes
+https://hls.radyogunes.com/live-video/visual.m3u8
+
 #EXTINF:-1 tvg-id="RajMusixKannada.in" tvg-name="Raj Musix Kannada" group-title="Music" tvg-language="kan" tvg-quality="576p",Raj Musix Kannada
 https://mumt01.tangotv.in/O5aw8Zn3RAJMUSIXKANDA/index.m3u8
 
@@ -2169,7 +2178,7 @@ https://stream1.antenaplay.ro/zurtv/rfmprem/chunklist.m3u8
 #EXTVLCOPT:http-referrer=https://rotana.net/
 https://rotana.hibridcdn.net/rotananet/khaleejiya_net-7Y83PP5adWixDF93/playlist.m3u8
 
-#EXTINF:-1 tvg-id="RotanaMusic.sa" tvg-name="Rotana Music" group-title="Music" tvg-language="ara" tvg-quality="576i",Rotana Music
+#EXTINF:-1 tvg-id="RotanaMusic.sa" tvg-name="Rotana Music" group-title="Music" tvg-language="ara" tvg-quality="540p",Rotana Music
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RotanaMusic.sa" tvg-name="Rotana Music" group-title="Music" tvg-language="ara" tvg-quality="1080p",Rotana Music
@@ -2962,7 +2971,7 @@ https://hls.vantagetv.ee/vclassic_stream/index.m3u8
 #EXTINF:-1 tvg-id="VantageDance.ee" tvg-name="Vantage Dance" group-title="Music" tvg-language="eng" tvg-quality="720p",Vantage Dance
 https://cdn-backup.lulzy.eu/vdance_stream/index.m3u8
 
-#EXTINF:-1 tvg-id="VantageDance.ee" tvg-name="Vantage Dance" group-title="Music" tvg-language="eng" tvg-quality="720p",Vantage Dance
+#EXTINF:-1 tvg-id="VantageDance.ee" tvg-name="Vantage Dance" group-title="Music" tvg-language="eng" tvg-quality="1080p",Vantage Dance
 https://hls.lulzy.eu/vdance_1080/index.m3u8
 
 #EXTINF:-1 tvg-id="VantageDance.ee" tvg-name="Vantage Dance" group-title="Music" tvg-language="eng" tvg-quality="720p",Vantage Dance
@@ -2974,7 +2983,7 @@ https://cdn-backup.lulzy.eu/vmusic_stream/index.m3u8
 #EXTINF:-1 tvg-id="VantageMusic.ee" tvg-name="Vantage Music" group-title="Music" tvg-language="eng" tvg-quality="720p",Vantage Music
 https://cdn-backup.lulzy.eu/vrock_stream/index.m3u8
 
-#EXTINF:-1 tvg-id="VantageMusic.ee" tvg-name="Vantage Music" group-title="Music" tvg-language="eng" tvg-quality="720p",Vantage Music
+#EXTINF:-1 tvg-id="VantageMusic.ee" tvg-name="Vantage Music" group-title="Music" tvg-language="eng" tvg-quality="1080p",Vantage Music
 https://hls.lulzy.eu/vmusic_1080/index.m3u8
 
 #EXTINF:-1 tvg-id="VantageMusic.ee" tvg-name="Vantage Music" group-title="Music" tvg-language="eng" tvg-quality="1080p",Vantage Music
@@ -3091,7 +3100,7 @@ https://d3b2epqdk0p7vd.cloudfront.net/out/v1/8a448b5e16384af4a3c8146a7b049c32/in
 #EXTINF:-1 tvg-id="VideoTourChannel.cr" tvg-name="Video Tour Channel" group-title="Music" tvg-language="spa" tvg-quality="480p",Video Tour Channel
 http://k4.usastreams.com/videotour/videotour/playlist.m3u8
 
-#EXTINF:-1 tvg-id="VideoTourChannel.cr" tvg-name="Video Tour Channel" group-title="Music" tvg-language="spa" tvg-quality="480i",Video Tour Channel
+#EXTINF:-1 tvg-id="VideoTourChannel.cr" tvg-name="Video Tour Channel" group-title="Music" tvg-language="spa" tvg-quality="1080p",Video Tour Channel
 https://59ef525c24caa.streamlock.net/videotour/videotour/playlist.m3u8
 
 #EXTINF:-1 tvg-id="VijayTakkar.in" tvg-name="Vijay Takkar" group-title="Music" tvg-language="tam" tvg-quality="1080p",Vijay Takkar

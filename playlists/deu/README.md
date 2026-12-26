@@ -4,7 +4,7 @@
 
 Find free German live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**291 channels · 390 stream entries**
+**294 channels · 403 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/deu/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 390 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/all.m3u` |
+| All channels | 403 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/all.m3u` |
 | HD | 291 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/hd.m3u` |
-| SD / unknown | 99 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/sd.m3u` |
+| SD / unknown | 112 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -29,17 +29,17 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 12 | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/movies.m3u` |
 | News | 5 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/news.m3u` |
 | Music | 25 | 30 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/music.m3u` |
-| Kids | 15 | 18 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/kids.m3u` |
+| Kids | 15 | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/kids.m3u` |
 | Documentary | 12 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/documentary.m3u` |
 | Series | 17 | 22 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/series.m3u` |
-| Entertainment | 11 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/entertainment.m3u` |
+| Entertainment | 12 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/entertainment.m3u` |
 | Animation | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/animation.m3u` |
 | Comedy | 13 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/comedy.m3u` |
 | Cooking | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/cooking.m3u` |
 | Culture | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/culture.m3u` |
-| Education | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/education.m3u` |
+| Education | 4 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/education.m3u` |
 | Family | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/family.m3u` |
-| General | 56 | 96 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/general.m3u` |
+| General | 56 | 100 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/general.m3u` |
 | Legislative | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/legislative.m3u` |
 | Lifestyle | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/lifestyle.m3u` |
 | Outdoor | 3 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/outdoor.m3u` |
@@ -67,7 +67,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Antenne Kaernten | AntenneKaernten.at | 720p | 1 |
 | Antenne Steiermark | AntenneSteiermark.at | 720p | 1 |
 | Antenne Vorarlberg | AntenneVorarlberg.at | 720p | 2 |
-| ARD-alpha | ARDalpha.de | 720p | 2 |
+| ARD-alpha | ARDalpha.de | 576p, 720p | 3 |
 | Aristo TV | AristoTV.de | 360p | 1 |
 | arte | arte.de | 1080i, 720p | 2 |
 | ATV | ATV.at | 1080p | 1 |
@@ -130,7 +130,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | HGTV | HGTV.de | 576i | 1 |
 | Hitradio O3 | HitradioO3.at | 720p | 3 |
 | Hope Channel German | HopeChannelGerman.de | 1080p | 1 |
-| hr-fernsehen | hrfernsehen.de | 1080i, 1080p | 2 |
+| hr-fernsehen | hrfernsehen.de | 1080i, 1080p, 576p | 3 |
 | HSE | HSE.de | 1080p | 1 |
 | HSE Extra | HSEExtra.de | 1080p | 1 |
 | HSE Trend | HSETrend.de | 576p | 1 |
@@ -144,7 +144,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | kabel eins | kabeleins.de | 576i | 1 |
 | kabel eins Doku | kabeleinsDoku.de | 720p | 1 |
 | KaufBei TV | KaufBeiTV.de | 576p, 720p | 2 |
-| KiKA | KiKA.de | 1080i, 1080p | 3 |
+| KiKA | KiKA.de | 1080i, 1080p, 576p | 4 |
 | KIT-TV | KITTV.at | 720p | 1 |
 | Kronehit | Kronehit.at | 1080p | 1 |
 | KulturMD | KulturMD.de | 1080p | 1 |
@@ -157,7 +157,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | MC TV | MCTV.de | 720p | 1 |
 | McLeods Tochter | McLeodsTochter.de | 720p | 1 |
 | MDF.1 | MDF1.de | 1080p | 1 |
-| MDR Fernsehen | MDRFernsehen.de | 1080p, 360p, 576i | 5 |
+| MDR Fernsehen | MDRFernsehen.de | 1080p, 360p, 576i | 7 |
 | Meteonews | Meteonews.ch | 1080p | 1 |
 | More Than Sports TV | MoreThanSportsTV.de | 1080p | 1 |
 | Moviedome | Moviedome.us | 720p | 1 |
@@ -169,7 +169,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Nachrichten 360 | Nachrichten360.de | 1080p | 1 |
 | Naruto | Naruto.us | 720p | 1 |
 | NBC 1 | NBC1.na | 576i | 1 |
-| NDR Fernsehen | NDRFernsehen.de | 720p | 4 |
+| NDR Fernsehen | NDRFernsehen.de | 576p, 720p | 5 |
 | NDR Fernsehen International | NDRFernsehenInternational.de | 576i, 720p | 2 |
 | Nick Jr. Club | NickJrClub.de | 720p | 1 |
 | Nick Schweiz | NickSchweiz.ch | 576i | 1 |
@@ -205,6 +205,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | OK4 | OK4.de | 720p | 1 |
 | OK54 | OK54.de | 720p | 1 |
 | Okto | Okto.at | 1080p | 1 |
+| One | One.de | 360p | 1 |
 | One Adria | OneAdria.de | 576i | 1 |
 | One Music Television | OneMusicTelevision.de | 576i | 1 |
 | ORF 1 | ORF1.at | 576i | 1 |
@@ -254,7 +255,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Radio Weser TV Bremen | RadioWeserTVBremen.de | 576p | 2 |
 | Rai Sudtirol | RaiSudtirol.it | 1080p | 1 |
 | RAN1 | RAN1.de | 1080p | 2 |
-| rbb Fernsehen | rbbFernsehen.de | 1080p, 576i | 3 |
+| rbb Fernsehen | rbbFernsehen.de | 1080p, 576i, 576p | 4 |
 | RBW | RBW.de | 1080p | 3 |
 | Red Bull TV | RedBullTV.at | 1080p, 720p | 6 |
 | Regio TV Bodensee | RegioTVBodensee.de | 1080p | 1 |
@@ -298,9 +299,11 @@ Availability is not verified. Use your browser’s Find command to search this t
 | South Park: Original Version | SouthParkOriginalVersion.de | 720p | 1 |
 | SpongeBob Schwammkopf | SpongeBobSchwammkopf.de | 720p | 1 |
 | Sport1 | Sport1.de | 540p | 1 |
-| SR Fernsehen | SRFernsehen.de | 720p | 1 |
+| SR Fernsehen | SRFernsehen.de | 576p, 720p | 2 |
 | SRF | SRF.de | 1080p | 1 |
-| SRF info | SRFinfo.ch | 720p | 1 |
+| SRF 1 | SRF1.ch | 576p | 1 |
+| SRF info | SRFinfo.ch | 576p, 720p | 2 |
+| SRF zwei | SRFzwei.ch | 576p | 1 |
 | Star Trek: The Original Series | StarTrekTheOriginalSeries.de | 720p | 1 |
 | Steiermark TV | SteiermarkTV.at | 1080p | 1 |
 | Stingray Classica | StingrayClassica.ca | 1080p, 480i | 2 |
@@ -308,7 +311,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | SWR 3 Visual Radio | SWR3VisualRadio.de | 720p | 1 |
 | SWR Fernsehen Baden-Wurttemberg | SWRFernsehenBadenWurttemberg.de | 720p | 1 |
 | SWR Fernsehen HD | SWRFernsehenHD.de | 576i | 1 |
-| SWR Fernsehen Rheinland-Pfalz | SWRFernsehenRheinlandPfalz.de | 720p | 1 |
+| SWR Fernsehen Rheinland-Pfalz | SWRFernsehenRheinlandPfalz.de | 576p, 720p | 2 |
 | tagesschau24 | tagesschau24.de | 720p | 1 |
 | Takeshi&#x27;s Castle | TakeshisCastle.de | 720p | 1 |
 | TELE 5 | TELE5.de | 576p | 2 |

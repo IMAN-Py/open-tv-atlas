@@ -15,8 +15,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/heb/all.m3u
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
 | All channels | 77 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/all.m3u` |
-| HD | 45 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/hd.m3u` |
-| SD / unknown | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/sd.m3u` |
+| HD | 51 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/hd.m3u` |
+| SD / unknown | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -70,23 +70,23 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Eretz Nehederet | EretzNehederet.il | 576i | 1 |
 | FOMO | FOMO.il | 1080p | 1 |
 | Foody | Foody.il | 1080p | 1 |
-| FreeTV Comedy | FreeTVComedy.il | 576i | 1 |
+| FreeTV Comedy | FreeTVComedy.il | 1080p | 1 |
 | FreeTV Comedy 2 | FreeTVComedy2.il | 576i | 1 |
 | FreeTV Doco | FreeTVDoco.il | 576i | 1 |
 | FreeTV Drama | FreeTVDrama.il | 576i | 1 |
 | FreeTV Food | FreeTVFood.il | 576i | 1 |
-| FreeTV Lifestyle | FreeTVLifestyle.il | 576i | 1 |
+| FreeTV Lifestyle | FreeTVLifestyle.il | 1080p | 1 |
 | FreeTV Movies 10 Stars | FreeTVMovies10Stars.il | 576i | 1 |
 | FreeTV Movies Action | FreeTVMoviesAction.il | 576i | 1 |
 | FreeTV Movies Comedy | FreeTVMoviesComedy.il | 576i | 1 |
-| FreeTV Movies Drama | FreeTVMoviesDrama.il | 576i | 1 |
+| FreeTV Movies Drama | FreeTVMoviesDrama.il | 1080p | 1 |
 | FreeTV Movies Family | FreeTVMoviesFamily.il | 576i | 1 |
 | FreeTV Movies Feel Good | FreeTVMoviesFeelGood.il | 1080p | 1 |
-| FreeTV Movies Horror | FreeTVMoviesHorror.il | 576i | 1 |
-| FreeTV Movies Israeli | FreeTVMoviesIsraeli.il | 576i | 1 |
+| FreeTV Movies Horror | FreeTVMoviesHorror.il | 1080p | 1 |
+| FreeTV Movies Israeli | FreeTVMoviesIsraeli.il | 1080p | 1 |
 | FreeTV Movies Romantic | FreeTVMoviesRomantic.il | 576i | 1 |
 | FreeTV Movies Thriller | FreeTVMoviesThriller.il | 576i | 1 |
-| FreeTV Music | FreeTVMusic.il | 576i | 1 |
+| FreeTV Music | FreeTVMusic.il | 1080p | 1 |
 | FreeTV Series Global | FreeTVSeriesGlobal.il | 576i | 1 |
 | Hidabroot | Hidabroot.il | 1080p | 1 |
 | i24NEWS Hebrew | i24NEWSHebrew.il | 1080p | 1 |

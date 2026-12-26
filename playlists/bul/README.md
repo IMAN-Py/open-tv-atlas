@@ -4,7 +4,7 @@
 
 Find free Bulgarian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**97 channels · 116 stream entries**
+**97 channels · 117 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/bul/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 116 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/all.m3u` |
-| HD | 39 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/hd.m3u` |
+| All channels | 117 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/all.m3u` |
+| HD | 40 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/hd.m3u` |
 | SD / unknown | 77 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/sd.m3u` |
 
 <a id="categories"></a>
@@ -29,7 +29,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 17 | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/movies.m3u` |
 | News | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/news.m3u` |
 | Music | 9 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/music.m3u` |
-| Kids | 8 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/kids.m3u` |
+| Kids | 8 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/kids.m3u` |
 | Documentary | 10 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/documentary.m3u` |
 | Series | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/series.m3u` |
 | Entertainment | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/entertainment.m3u` |
@@ -89,7 +89,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Diema Sport | DiemaSport.bg | 1080p | 1 |
 | Discovery Channel | DiscoveryChannel.bg | 576i | 1 |
 | Disney Channel | DisneyChannel.bg | 576i | 2 |
-| Disney Junior | DisneyJunior.bg | 576i | 1 |
+| Disney Junior | DisneyJunior.bg | 576p | 1 |
 | DSTV | DSTV.bg | 614p | 1 |
 | EbS | EbS.be | 1080p | 1 |
 | EbS+ | EbSPlus.be | 1080p | 1 |
@@ -105,7 +105,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | H2 | H2.bg | 576i | 1 |
 | History | History.bg | 576i | 1 |
 | Hit Mix Music | HitMixMusic.bg | 576i | 1 |
-| Hope Channel Bulgaria | HopeChannelBulgaria.bg | 576i | 1 |
+| Hope Channel Bulgaria | HopeChannelBulgaria.bg | 1080p | 1 |
 | ID | ID.bg | 576i | 2 |
 | Investigation Discovery Europe | InvestigationDiscoveryEurope.us | 1080p | 1 |
 | Kanal 0 | Kanal0.bg | 576i | 1 |
@@ -123,7 +123,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | MyZen TV | MyZenTV.fr | 720p | 1 |
 | National Geographic | NationalGeographic.bg | 576i | 1 |
 | National Geographic Wild | NationalGeographicWild.bg | 576i | 1 |
-| Nickelodeon | Nickelodeon.bg | 576i | 2 |
+| Nickelodeon | Nickelodeon.bg | 576i | 3 |
 | Nostalgia | Nostalgia.bg | 576i | 1 |
 | Nova | Nova.bg | 576i | 1 |
 | Nova News | NovaNews.bg | 576i | 1 |

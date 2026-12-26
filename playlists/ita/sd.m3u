@@ -58,6 +58,9 @@ http://185.227.34.104/stream/122/index.m3u8
 #EXTINF:-1 tvg-id="Cine34.it" tvg-name="Cine34" group-title="Movies" tvg-language="ita" tvg-quality="576i",Cine34
 https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(b6)/index.m3u8
 
+#EXTINF:-1 tvg-id="ClubTV.it" tvg-name="Club TV" group-title="News;Sports" tvg-language="ita" tvg-quality="576p",Club TV
+https://5a1178b42cc03.streamlock.net/travel/travel/playlist.m3u8
+
 #EXTINF:-1 tvg-id="DeAKids.it" tvg-name="DeA Kids" group-title="Kids" tvg-language="ita" tvg-quality="576i",DeA Kids
 http://185.227.34.104/stream/113/index.m3u8
 

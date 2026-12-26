@@ -785,6 +785,9 @@ https://isaocorp.cloudecast.com/ngt/index.m3u8
 #EXTINF:-1 tvg-id="RedeRC.br" tvg-name="Rede RC" group-title="Uncategorized" tvg-language="por" tvg-quality="720p",Rede RC
 http://tv02.logicahost.com.br:1935/rederc/rederc/live.m3u8
 
+#EXTINF:-1 tvg-id="REDESBC.br" tvg-name="REDE SBC" group-title="General;Movies;Series" tvg-language="por" tvg-quality="1080p",REDE SBC
+https://video01.brascast.com/rede1250/rede1250/playlist.m3u8
+
 #EXTINF:-1 tvg-id="RedeSeculo21.br" tvg-name="Rede Seculo 21" group-title="Religious" tvg-language="por" tvg-quality="720p",Rede Seculo 21
 http://186.219.52.187/seculo21/index.m3u8
 
@@ -811,6 +814,9 @@ http://46.151.196.223:14244
 
 #EXTINF:-1 tvg-id="RedeTVParana.br" tvg-name="RedeTV! Parana" group-title="General" tvg-language="por" tvg-quality="1080p",RedeTV! Parana
 https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ReinoInfantil.mz" tvg-name="Reino Infantil" group-title="Kids" tvg-language="por" tvg-quality="1080p",Reino Infantil
+https://www.khuwemultimedia.com/hls/reinoinfantiltv/reinoinfantiltv.m3u8
 
 #EXTINF:-1 tvg-id="RITTV.br" tvg-name="RIT TV" group-title="Religious" tvg-language="por" tvg-quality="720p",RIT TV
 http://170.84.165.204/RIT_TV/index.m3u8

@@ -4,7 +4,7 @@
 
 Browse live news channels from the iptv-org collection. Use the worldwide M3U playlist or choose a language below. English appears first, followed by Farsi, then the other available languages.
 
-**1037 channels · 2187 stream entries**
+**1038 channels · 2188 stream entries**
 
 ## All languages
 
@@ -56,7 +56,7 @@ https://iman-py.github.io/open-tv-atlas/categories/news.m3u
 | [Hungarian](../playlists/hun/README.md) | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/news.m3u` |
 | [Icelandic](../playlists/isl/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/isl/news.m3u` |
 | [Indonesian](../playlists/ind/README.md) | 11 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/news.m3u` |
-| [Italian](../playlists/ita/README.md) | 17 | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/news.m3u` |
+| [Italian](../playlists/ita/README.md) | 18 | 28 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/news.m3u` |
 | [Japanese](../playlists/jpn/README.md) | 1 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/jpn/news.m3u` |
 | [Javanese](../playlists/jav/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/jav/news.m3u` |
 | [Kannada](../playlists/kan/README.md) | 13 | 37 | `https://iman-py.github.io/open-tv-atlas/playlists/kan/news.m3u` |

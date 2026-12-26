@@ -15,8 +15,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/hun/all.m3u
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
 | All channels | 191 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/all.m3u` |
-| HD | 64 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/hd.m3u` |
-| SD / unknown | 127 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/sd.m3u` |
+| HD | 65 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/hd.m3u` |
+| SD / unknown | 126 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -68,7 +68,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Berente TV | BerenteTV.hu | 1080p | 1 |
 | BTV | BTV.hu | 360p | 1 |
 | Budapest Europa Televizio | BudapestEuropaTelevizio.hu | 576p | 1 |
-| Cartoon Network CEE | CartoonNetworkCEE.uk | 576i | 1 |
+| Cartoon Network CEE | CartoonNetworkCEE.uk | 720p | 1 |
 | City TV | CityTV.hu | 576i | 1 |
 | Cool TV | CoolTV.hu | 1080p | 1 |
 | Csurgo TV | CsurgoTV.hu | 720p | 3 |

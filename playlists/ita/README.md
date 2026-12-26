@@ -4,7 +4,7 @@
 
 Find free Italian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**364 channels · 471 stream entries**
+**365 channels · 472 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/ita/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 471 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/all.m3u` |
+| All channels | 472 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/all.m3u` |
 | HD | 335 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/hd.m3u` |
-| SD / unknown | 136 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/sd.m3u` |
+| SD / unknown | 137 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,9 +25,9 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 26 | 38 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/sports.m3u` |
+| Sports | 27 | 39 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/sports.m3u` |
 | Movies | 33 | 35 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/movies.m3u` |
-| News | 17 | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/news.m3u` |
+| News | 18 | 28 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/news.m3u` |
 | Music | 26 | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/music.m3u` |
 | Kids | 18 | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/kids.m3u` |
 | Documentary | 8 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/documentary.m3u` |
@@ -101,6 +101,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Cine34 | Cine34.it | 1080p, 576i | 2 |
 | Class CNBC | ClassCNBC.it | 1080p | 2 |
 | Class TV Moda | ClassTVModa.it | 1080p | 1 |
+| Club TV | ClubTV.it | 576p | 1 |
 | Comedy Central | ComedyCentral.it | 720p | 1 |
 | Company TV | CompanyTV.it | 720p | 1 |
 | Cusano Italia TV | CusanoItaliaTV.it | 720p | 1 |

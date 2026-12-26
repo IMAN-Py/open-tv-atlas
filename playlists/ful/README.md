@@ -15,8 +15,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/ful/all.m3u
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
 | All channels | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ful/all.m3u` |
-| HD | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ful/hd.m3u` |
-| SD / unknown | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ful/sd.m3u` |
+| HD | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ful/hd.m3u` |
+| SD / unknown | 0 | No matching streams |
 
 <a id="categories"></a>
 ## Categories
@@ -36,4 +36,4 @@ Availability is not verified. Use your browser’s Find command to search this t
 | --- | --- | --- | ---: |
 | Kalac TV | KalacTV.gn | 1080p | 1 |
 | ORTB TV | ORTBTV.bj | 1080i | 1 |
-| RTB 3 | RTB3.bf | 576i | 1 |
+| RTB 3 | RTB3.bf | 720p | 1 |

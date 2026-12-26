@@ -2,6 +2,9 @@
 #EXTINF:-1 tvg-id="ACISportTV.it" tvg-name="ACI Sport TV" group-title="Sports" tvg-language="ita" tvg-quality="1080p",ACI Sport TV
 https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8
 
+#EXTINF:-1 tvg-id="ClubTV.it" tvg-name="Club TV" group-title="News;Sports" tvg-language="ita" tvg-quality="576p",Club TV
+https://5a1178b42cc03.streamlock.net/travel/travel/playlist.m3u8
+
 #EXTINF:-1 tvg-id="EQUtv.it" tvg-name="EQUtv" group-title="Sports" tvg-language="ita" tvg-quality="576p",EQUtv
 https://livestream-epiqa.akamaized.net/hls/live/2039453/EQUTV/master.m3u8
 

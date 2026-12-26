@@ -15,8 +15,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
 | All channels | 658 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u` |
-| HD | 460 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/hd.m3u` |
-| SD / unknown | 198 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sd.m3u` |
+| HD | 461 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/hd.m3u` |
+| SD / unknown | 197 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -58,7 +58,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Channel | Channel ID | Reported quality | Streams |
 | --- | --- | --- | ---: |
 | 13eme Rue | 13emeRue.fr | 1080p | 1 |
-| 2M Monde | 2MMonde.ma | 1080i, 1080p, 360p | 3 |
+| 2M Monde | 2MMonde.ma | 1080p, 360p, 540p | 3 |
 | 3ABN French | 3ABNFrench.us | 720p | 1 |
 | 4Kids TV | 4KidsTV.dz | 1080p | 1 |
 | 6ter | 6ter.fr | 720p | 1 |
@@ -318,7 +318,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Medi1TV Maghreb | Medi1TVMaghreb.ma | 1080p | 2 |
 | Melody | Melody.fr | 720p | 1 |
 | Mezzo | Mezzo.fr | 1080p | 1 |
-| MGG TV | MGGTV.fr | 576i | 1 |
+| MGG TV | MGGTV.fr | 720p | 1 |
 | Mikuba TV | MikubaTV.cd | 480p | 1 |
 | Miracle TV+ | MiracleTVPlus.ci | 720p | 1 |
 | Monaco Info | MonacoInfo.mc | 1080p | 1 |
@@ -432,7 +432,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Savane TV | SavaneTV.bf | 576i | 1 |
 | Savoir media | Savoirmedia.ca | 360p | 1 |
 | Science &amp; Vie TV | ScienceVieTV.fr | 720p | 1 |
-| SciFi | SciFi.fr | 1080p | 1 |
+| SciFi | SciFi.fr | 720p | 1 |
 | ScreamIN | ScreamIN.fr | 1080p | 1 |
 | Seneweb TV | SenewebTV.sn | 576i | 1 |
 | SenJeunes TV | SenJeunesTV.sn | 480p | 1 |
@@ -549,7 +549,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Voyages &amp; Saveurs | VoyagesSaveurs.es | 720p | 1 |
 | W9 | W9.fr | 1080p, 720p | 3 |
 | Walker Texas Ranger | WalkerTexasRanger.us | 576i | 5 |
-| Warner TV | WarnerTV.fr | 576i | 1 |
+| Warner TV | WarnerTV.fr | 1080p | 1 |
 | Y&#x27;a que la verite qui compte | Yaquelaveritequicompte.us | 576i | 1 |
 | Zee One | ZeeOne.uk | 720p | 1 |
 | zenith | zenith.fr | 1080p | 2 |

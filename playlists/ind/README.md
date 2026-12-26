@@ -15,8 +15,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/ind/all.m3u
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
 | All channels | 211 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/all.m3u` |
-| HD | 139 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/hd.m3u` |
-| SD / unknown | 72 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/sd.m3u` |
+| HD | 140 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/hd.m3u` |
+| SD / unknown | 71 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -49,7 +49,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Channel | Channel ID | Reported quality | Streams |
 | --- | --- | --- | ---: |
 | AFBTV Kupang | AFBTVKupang.id | 1080p | 1 |
-| Ahsan TV | AhsanTV.id | 576i | 1 |
+| Ahsan TV | AhsanTV.id | 720p | 1 |
 | AKTV | AKTV.id | 1080p | 1 |
 | Al Wafa Tarim | AlWafaTarim.id | 720p | 1 |
 | Al-Bahjah TV | AlBahjahTV.id | 1080p | 1 |
@@ -112,7 +112,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | JTV | JTV.id | 1080p, 480p, 720p | 5 |
 | Kawanua TV | KawanuaTV.id | 720p | 1 |
 | Kids TV | KidsTV.id | 576i | 1 |
-| Kilisuci TV | KilisuciTV.id | 576i | 1 |
+| Kilisuci TV | KilisuciTV.id | 360p | 1 |
 | KIX | KIX.hk | 1080p | 1 |
 | Kompas TV | KompasTV.id | 576i | 2 |
 | KTV | KTV.id | 720p | 1 |

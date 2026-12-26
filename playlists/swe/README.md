@@ -15,8 +15,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/swe/all.m3u
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
 | All channels | 127 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/all.m3u` |
-| HD | 119 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/hd.m3u` |
-| SD / unknown | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/sd.m3u` |
+| HD | 120 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/hd.m3u` |
+| SD / unknown | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -161,7 +161,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TV4 Sport Live 2 | TV4SportLive2.se | 1080p | 1 |
 | TV4 Sport Live 3 | TV4SportLive3.se | 720p | 1 |
 | TV4 Sport Live 4 | TV4SportLive4.se | 720p | 1 |
-| TV4 Sportkanalen | TV4Sportkanalen.se | 576i | 1 |
+| TV4 Sportkanalen | TV4Sportkanalen.se | 720p | 1 |
 | TV4 Tennis | TV4Tennis.se | 1080p | 1 |
 | Unga Mammor | UngaMammor.se | 720p | 1 |
 | V Film Hits | VFilmHits.se | 1080p | 1 |

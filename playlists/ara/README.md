@@ -4,7 +4,7 @@
 
 Find free Arabic live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**472 channels · 630 stream entries**
+**472 channels · 631 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 630 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u` |
-| HD | 514 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/hd.m3u` |
-| SD / unknown | 116 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/sd.m3u` |
+| All channels | 631 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u` |
+| HD | 513 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/hd.m3u` |
+| SD / unknown | 118 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -26,7 +26,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 47 | 48 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/sports.m3u` |
-| Movies | 21 | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/movies.m3u` |
+| Movies | 21 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/movies.m3u` |
 | News | 89 | 158 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/news.m3u` |
 | Music | 27 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/music.m3u` |
 | Kids | 20 | 22 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/kids.m3u` |
@@ -53,7 +53,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | --- | --- | --- | ---: |
 | 2M | 2M.ma | 576p | 1 |
 | 2M MENA | 2MMENA.ma | 576p | 1 |
-| 2M Monde | 2MMonde.ma | 1080i, 1080p, 360p | 3 |
+| 2M Monde | 2MMonde.ma | 1080p, 360p, 540p | 3 |
 | 3.16 Channel | 316Channel.sa | 1080p | 1 |
 | 4Kids TV | 4KidsTV.dz | 1080p | 1 |
 | Abdulmajeed Abdullah | AbdulmajeedAbdullah.sa | 1080p | 1 |
@@ -267,8 +267,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | El Bilad TV | ElBiladTV.dz | 1080p | 1 |
 | El Hayat TV | ElHayatTV.dz | 1080p | 1 |
 | El Radio 9090 FM | ElRadio9090FM.eg | 480p | 1 |
-| El Watania 1 | ElWatania1.tn | 1080i, 1080p | 3 |
-| El Watania 2 | ElWatania2.tn | 1080p | 1 |
+| El Watania 1 | ElWatania1.tn | 1080i, 1080p | 2 |
+| El Watania 2 | ElWatania2.tn | 1080i, 1080p | 2 |
 | El-Heddaf TV | ElHeddafTV.dz | 1080p | 2 |
 | Elbeshara GTV | ElbesharaGTV.us | 1080p | 1 |
 | Elhiwar Ettounsi TV | ElhiwarEttounsiTV.tn | 720p | 1 |
@@ -369,7 +369,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | MBC Drama | MBCDrama.ae | 1080p | 1 |
 | MBC Drama USA | MBCDramaUSA.us | 1080p | 1 |
 | MBC Iraq | MBCIraq.iq | 1080p | 1 |
-| MBC Masr | MBCMasr.eg | 1080p, 576i | 2 |
+| MBC Masr | MBCMasr.eg | 1080p, 540p | 2 |
 | MBC Masr 2 | MBCMasr2.eg | 1080p | 1 |
 | MBC Masr Drama | MBCMasrDrama.sa | 1080p | 1 |
 | MBC Masr USA | MBCMasrUSA.us | 1080p | 1 |
@@ -458,7 +458,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Rotana Comedy | RotanaComedy.sa | 1080p | 1 |
 | Rotana Drama | RotanaDrama.sa | 1080p | 1 |
 | Rotana Khalijia | RotanaKhalijia.sa | 1080p | 1 |
-| Rotana Music | RotanaMusic.sa | 1080p, 576i | 2 |
+| Rotana Music | RotanaMusic.sa | 1080p, 540p | 2 |
 | Rotana Radio Jordan Studio | RotanaRadioJordanStudio.jo | 1080p | 1 |
 | Rotana Tarab Jordan City View | RotanaTarabJordanCityView.jo | 720p | 1 |
 | RT Arabic | RTArabic.ru | 1080p | 2 |
@@ -521,5 +521,5 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Yemen Today TV | YemenTodayTV.ye | 480p | 1 |
 | Zagros TV | ZagrosTV.iq | 1080p, 720p | 2 |
 | Zarin TV | ZarinTV.us | 1080p | 1 |
-| Zee Aflam | ZeeAflam.ae | 1080p | 1 |
+| Zee Aflam | ZeeAflam.ae | 1080p, 576p | 2 |
 | Zee Alwan | ZeeAlwan.ae | 1080p | 1 |

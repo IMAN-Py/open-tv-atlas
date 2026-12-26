@@ -11,3 +11,8 @@ https://dash4.antik.sk/live/test_kabel_eins_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="Nitro.de" tvg-name="Nitro" group-title="Entertainment" tvg-language="deu" tvg-quality="576i",Nitro
 https://dash4.antik.sk/live/test_rtl_nitro_tizen/playlist.m3u8
 
+#EXTINF:-1 tvg-id="One.de" tvg-name="One" group-title="Entertainment" tvg-language="deu" tvg-quality="360p",One
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=mcdn-one.ard.de
+https://mcdn-one.ard.de/ardone/hls/master-360p-1200.m3u8
+

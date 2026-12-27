@@ -339,6 +339,9 @@ https://d1msejlow1t3l4.cloudfront.net/211125/godtv/chunks.m3u8
 #EXTINF:-1 tvg-id="GODTV.uk" tvg-name="GOD TV" group-title="Religious" tvg-language="eng" tvg-quality="576p",GOD TV
 https://d1msejlow1t3l4.cloudfront.net/211125/godtv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="GODTV.uk" tvg-name="GOD TV" group-title="Religious" tvg-language="eng" tvg-quality="1080p",GOD TV
+https://hlspackager.akamaized.net/live/DB/0413_GOD_TV/HLS/0413_GOD_TV.m3u8
+
 #EXTINF:-1 tvg-id="GODTV.uk" tvg-name="GOD TV" group-title="Religious" tvg-language="eng" tvg-quality="720p",GOD TV
 https://ott.god.tv/live/us/master.m3u8
 
@@ -513,6 +516,12 @@ https://jtbsclassic.dpdns.org/live.m3u8
 
 #EXTINF:-1 tvg-id="KBSV231.us" tvg-name="KBSV 23.1" group-title="General;Religious" tvg-language="aii;eng" tvg-quality="720p",KBSV 23.1
 http://66.242.170.53/hls/live/temp/index.m3u8
+
+#EXTINF:-1 tvg-id="KICCTV.uk" tvg-name="KICC TV" group-title="Religious" tvg-language="eng" tvg-quality="1080p",KICC TV
+https://hlspackager.akamaized.net/live/DB/KICC_TV/HLS/KICC_TV.m3u8
+
+#EXTINF:-1 tvg-id="KICCTV.uk" tvg-name="KICC TV" group-title="Religious" tvg-language="eng" tvg-quality="720p",KICC TV
+https://stream.mdc.akamaized.net/live/ngrp:kicctv_web/playlist.m3u8
 
 #EXTINF:-1 tvg-id="KingTV.pk" tvg-name="King TV" group-title="Religious" tvg-language="eng" tvg-quality="720p",King TV
 https://streamer12.vdn.dstreamone.net/kingtv/kingtv/playlist.m3u8
@@ -699,9 +708,6 @@ https://storage.sardius.media/archives/-KyMV-J0vDqnClcSXs8p/events/site_1a4721d3
 
 #EXTINF:-1 tvg-id="QuoVadisTV.ca" tvg-name="Quo Vadis TV" group-title="Religious" tvg-language="eng" tvg-quality="720p",Quo Vadis TV
 https://tgn.bozztv.com/qvtv/qvtv-web/playlist.m3u8
-
-#EXTINF:-1 tvg-id="QuranTV.pk" tvg-name="Quran TV" group-title="Religious" tvg-language="eng" tvg-quality="576p",Quran TV
-http://103.250.28.74:8000/play/a03e/index.m3u8
 
 #EXTINF:-1 tvg-id="RadiantTV.us" tvg-name="RadiantTV" group-title="Religious" tvg-language="eng" tvg-quality="1080p",RadiantTV
 https://rpn.bozztv.com/radiant/radiant/radiant/index.m3u8

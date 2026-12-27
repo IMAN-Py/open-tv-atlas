@@ -86,12 +86,6 @@ http://edge02.cdn.omxx.net/live/pl/pl/unit/eska_tv_extra/index.m3u8
 #EXTINF:-1 tvg-id="Euronews.pl" tvg-name="Euronews" group-title="News" tvg-language="pol" tvg-quality="720p",Euronews
 https://cdn-euronews.akamaized.net/live/eds/euronews-pl/26382/index.m3u8
 
-#EXTINF:-1 tvg-id="Eurosport1Polska.pl" tvg-name="Eurosport 1 Polska" group-title="Sports" tvg-language="pol" tvg-quality="1080p",Eurosport 1 Polska
-http://57.128.210.196:8080/264/index.m3u8
-
-#EXTINF:-1 tvg-id="Eurosport2Polska.pl" tvg-name="Eurosport 2 Polska" group-title="Sports" tvg-language="pol" tvg-quality="1080p",Eurosport 2 Polska
-http://57.128.210.196:8080/263/index.m3u8
-
 #EXTINF:-1 tvg-id="EWTNPoland.pl" tvg-name="EWTN Poland" group-title="Religious" tvg-language="pol" tvg-quality="1080p",EWTN Poland
 https://cdn3.wowza.com/1/ZHdrMWt1NjlDSzFu/bzdDVG10/hls/live/playlist.m3u8
 
@@ -119,6 +113,9 @@ https://lb2.pluscdn.pl/ch/1580235/3496/hls/a149fc4b/masterlist.m3u8
 #EXTINF:-1 tvg-id="Moconomy.pl" tvg-name="Moconomy" group-title="Uncategorized" tvg-language="pol" tvg-quality="720p",Moconomy
 https://3ee905090d464be5a51478fd9c642e93.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-pl_Moconomy/playlist.m3u8
 
+#EXTINF:-1 tvg-id="MTV.pl" tvg-name="MTV" group-title="Entertainment" tvg-language="pol" tvg-quality="1080p",MTV
+http://edge02.cdn.omxx.net/live/pl/pl/mtv/mtv_polska_hd/index.m3u8
+
 #EXTINF:-1 tvg-id="NewTV.pl" tvg-name="NewTV" group-title="General" tvg-language="pol" tvg-quality="1080p",NewTV
 https://1409502578.rsc.cdn77.org/live/stream-1/chunklist.m3u8
 
@@ -133,12 +130,6 @@ http://edge02.cdn.omxx.net/live/pl/pl/unit/paramount_channel_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="Polsat.pl" tvg-name="Polsat" group-title="General" tvg-language="pol" tvg-quality="1080p",Polsat
 https://cdn-s-playnow-live.pluscdn.pl/ch/1502600/308/dash/20a18c30/live.mpd
-
-#EXTINF:-1 tvg-id="PolsatFilm.pl" tvg-name="Polsat Film" group-title="Movies" tvg-language="pol" tvg-quality="1080i",Polsat Film
-http://92.63.196.180:8080/live/74173747597177/7vfxky4rjx3j/10208.m3u8?token=Q0FaWEpZFFsXAwNWUFMEBwJXAwMDVlpTBgVTVwEHAQNeWgoACVVXVQAVGEZGFUdTUl9qWwIVAlBSAQBdGENHQ10RbVBdEwxDAgANUAJVFxoRRlxfAxUCUU4RQA1QQwheTQ9eFRtUThVQRVoFWT5RU0VbVldEDVYUDl8cRlsPbVRdDlNXXRMMQwQVGEZcEkUUCVxAXgobGgMLR0IFQAQQClYWXlUVE1UOQFlAFkxDDxRjfhceRFJAFQddQw1bDxAKGg4BTAETGkNcRGsWUBJBRFZTWFcUFQJDUhEcRlkASm9bDFxXXFJCCFpZR0YPQwQUHxBYXQheTA4QbEANUEMIXk0PXkQ=
-
-#EXTINF:-1 tvg-id="PolsatGames.pl" tvg-name="Polsat Games" group-title="Uncategorized" tvg-language="pol" tvg-quality="1080p",Polsat Games
-http://92.63.196.180:8080/live/74173747597177/7vfxky4rjx3j/10209.m3u8?token=Q0FaWEpZFFsXAwNWUFMEBwJXAwMDVlpTBgVTVwEHAQNeWgoACVVXVQAVGEZGFUdTUl9qWwIVAlBSAQBdGENHQ10RbVBdEwxDAgANUAJVFxoRRlxfAxUCUU4RQA1QQwheTQ9eFRtUThVQRVoFWT5RU0VbVldEDVYUDl8cRlsPbVRdDlNXXRMMQwQVGEZcEkUUCVxAXgobGgMLR0IFQAQQClYWXlUVE1UOQFlAFkxDDxRjfhceRFJAFQddQw1bDxAKGg4BTAETGkNcRGsWUBJBRFZTWFcUFQJDUhEcRlkASm9bDFxXXFJCCFpZR0YPQwQUHxBYXQheTA4QbEANUEMIXk0PXkQ=
 
 #EXTINF:-1 tvg-id="PolsatGames.pl" tvg-name="Polsat Games" group-title="Uncategorized" tvg-language="pol" tvg-quality="1080p",Polsat Games
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F426276697

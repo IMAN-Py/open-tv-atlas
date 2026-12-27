@@ -570,9 +570,6 @@ http://38.250.127.17:9800/play/a067/index.m3u8
 https://pantera1-100gb-cl-movistar.dps.live/t13radio/t13radio.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Canal13.gt" tvg-name="Canal 13" group-title="General" tvg-language="spa" tvg-quality="720p",Canal 13
-http://168.196.127.137:6001/play/a064/index.m3u8
-
-#EXTINF:-1 tvg-id="Canal13.gt" tvg-name="Canal 13" group-title="General" tvg-language="spa" tvg-quality="720p",Canal 13
 http://190.61.101.11:7050/play/a07f/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal13Bajio.mx" tvg-name="Canal 13 Bajio" group-title="General" tvg-language="spa" tvg-quality="720p",Canal 13 Bajio
@@ -771,6 +768,9 @@ http://45.5.118.188:8000/play/a02x/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal6.cr" tvg-name="Canal 6" group-title="General" tvg-language="spa" tvg-quality="720p",Canal 6
 https://alba-cr-repretel-c6.stream.mediatiquestream.com/index.m3u8
+
+#EXTINF:-1 tvg-id="Canal6.cr" tvg-name="Canal 6" group-title="General" tvg-language="spa" tvg-quality="480i",Canal 6
+https://d2h2wh04y3aqtb.cloudfront.net/hls/w0wu3g4t42xb/0_3/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal6.ni" tvg-name="Canal 6" group-title="General" tvg-language="spa" tvg-quality="480p",Canal 6
 http://138.117.4.70:8075/Canal06_CooTel/playlist.m3u8
@@ -1019,9 +1019,6 @@ http://190.109.2.92:8000/play/a05u/index.m3u8
 
 #EXTINF:-1 tvg-id="CaracolInternacional.co" tvg-name="Caracol Internacional" group-title="General" tvg-language="spa" tvg-quality="576p",Caracol Internacional
 http://138.59.177.78:9999/play/a0a8/index.m3u8
-
-#EXTINF:-1 tvg-id="CaracolInternacional.co" tvg-name="Caracol Internacional" group-title="General" tvg-language="spa" tvg-quality="1080p",Caracol Internacional
-http://168.196.127.137:6001/play/a09m/index.m3u8
 
 #EXTINF:-1 tvg-id="CaracolInternacional.co" tvg-name="Caracol Internacional" group-title="General" tvg-language="spa" tvg-quality="1080p",Caracol Internacional
 http://168.228.44.241:9999/play/a03z/index.m3u8
@@ -1582,10 +1579,6 @@ https://cdn1.etbon.eus/etb2/index.m3u8
 #EXTINF:-1 tvg-id="ETBEvents1.es" tvg-name="ETB Events 1" group-title="General;Public" tvg-language="eus;spa" tvg-quality="1080p",ETB Events 1
 https://cdn1.etbon.eus/oc1/index.m3u8
 
-#EXTINF:-1 tvg-id="Eurochannel.uk" tvg-name="Eurochannel" group-title="General" tvg-language="eng;por;spa" tvg-quality="576i",Eurochannel
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://45.186.240.164:9000/stream/54/index.m3u8
-
 #EXTINF:-1 tvg-id="EvolucionTV.pe" tvg-name="Evolucion TV" group-title="General" tvg-language="spa" tvg-quality="576p",Evolucion TV
 https://edgectc.com/CTC_SAN_RAFAEL/index.m3u8
 
@@ -2052,9 +2045,6 @@ https://live.obslivestream.com/mastertv/index.m3u8
 
 #EXTINF:-1 tvg-id="MaxivisionCanal8.ec" tvg-name="Maxivision Canal 8" group-title="General" tvg-language="spa" tvg-quality="1080p",Maxivision Canal 8
 http://181.119.97.124:8080/play/a00w/index.m3u8
-
-#EXTINF:-1 tvg-id="MC.mx" tvg-name="MC" group-title="General" tvg-language="spa" tvg-quality="1080p",MC
-http://168.196.127.137:6001/play/a070/index.m3u8
 
 #EXTINF:-1 tvg-id="MC.mx" tvg-name="MC" group-title="General" tvg-language="spa" tvg-quality="720p",MC
 http://45.5.118.152:8000/play/a03r/index.m3u8
@@ -3223,9 +3213,6 @@ https://laregionlive.flumotion.cloud/laregionlive/smil:channel1.smil/playlist.m3
 http://138.121.15.230:9002/TELEMUNDO/index.m3u8
 
 #EXTINF:-1 tvg-id="TelemundoInternacional.us" tvg-name="Telemundo Internacional" group-title="General" tvg-language="spa" tvg-quality="1080p",Telemundo Internacional
-http://168.196.127.137:6001/play/a05t/index.m3u8
-
-#EXTINF:-1 tvg-id="TelemundoInternacional.us" tvg-name="Telemundo Internacional" group-title="General" tvg-language="spa" tvg-quality="1080p",Telemundo Internacional
 http://190.60.46.156:8089/TELEMUNDO/index.m3u8
 
 #EXTINF:-1 tvg-id="TelemundoInternacional.us" tvg-name="Telemundo Internacional" group-title="General" tvg-language="spa" tvg-quality="1080p",Telemundo Internacional
@@ -3720,9 +3707,6 @@ https://videostreaming2.vsgtech.co:3470/live/canaltvnlive.m3u8
 #EXTINF:-1 tvg-id="TVO.do" tvg-name="TVO" group-title="General" tvg-language="spa" tvg-quality="720p",TVO
 https://videoserver.tmcreativos.com:19360/gkemzxrrmr/gkemzxrrmr.m3u8
 
-#EXTINF:-1 tvg-id="TVOCanal23.sv" tvg-name="TVO Canal 23" group-title="General" tvg-language="spa" tvg-quality="480p",TVO Canal 23
-http://168.196.127.137:6001/play/a080/index.m3u8
-
 #EXTINF:-1 tvg-id="TVOCanal23.sv" tvg-name="TVO Canal 23" group-title="General" tvg-language="spa" tvg-quality="720p",TVO Canal 23
 https://tvo.flynetwifi.com/5crjmr1645tqt71ovagufgc1x3d/playlist.m3u8
 
@@ -3782,6 +3766,9 @@ https://streaming-live-fcdn.api.prd.univisionnow.com/wfut/wfut.isml/hls/wfut.m3u
 
 #EXTINF:-1 tvg-id="UniMas.us" tvg-name="UniMas" group-title="General" tvg-language="spa" tvg-quality="1080p",UniMas
 https://streaming-live-fcdn.api.prd.univisionnow.com/wxtv/wxtv.isml/hls/wxtv.m3u8
+
+#EXTINF:-1 tvg-id="UniMas.us" tvg-name="UniMas" group-title="General" tvg-language="spa" tvg-quality="720p",UniMas
+https://streaming.onnethn.com/UNIMAS/index.m3u8
 
 #EXTINF:-1 tvg-id="UniMas.us" tvg-name="UniMas" group-title="General" tvg-language="spa" tvg-quality="1080p",UniMas
 #EXTVLCOPT:http-referrer=https://tv.univision.com

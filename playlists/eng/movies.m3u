@@ -140,9 +140,6 @@ http://antm.dynu.net:14285/rtp/232.84.1.44:8244
 #EXTINF:-1 tvg-id="Cinemax.us" tvg-name="Cinemax" group-title="Movies" tvg-language="eng;spa" tvg-quality="720p",Cinemax
 http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8
 
-#EXTINF:-1 tvg-id="CinemaxAsia.sg" tvg-name="Cinemax Asia" group-title="Movies" tvg-language="cmn;eng" tvg-quality="1080p",Cinemax Asia
-http://125.227.210.55:1001/VideoInput/play.ts
-
 #EXTINF:-1 tvg-id="CinemaxAsia.sg" tvg-name="Cinemax Asia" group-title="Movies" tvg-language="eng;vie" tvg-quality="720p",Cinemax Asia
 http://antm.dynu.net:14285/rtp/232.84.1.20:8094
 
@@ -184,9 +181,6 @@ https://amg00353-lionsgatestudios-amg00353c12-vizio-us-1086.playouts.now.amagi.t
 
 #EXTINF:-1 tvg-id="EbonyTVbyLionsgate.us" tvg-name="Ebony TV by Lionsgate" group-title="Movies;Series" tvg-language="eng" tvg-quality="1080p",Ebony TV by Lionsgate
 https://pb-6csswagmy4nat.akamaized.net/Ebony_TV_by_Lionsgate.m3u8
-
-#EXTINF:-1 tvg-id="Filmazia.pk" tvg-name="Filmazia" group-title="Movies" tvg-language="eng" tvg-quality="576p",Filmazia
-http://103.250.28.74:8000/play/a02k/index.m3u8
 
 #EXTINF:-1 tvg-id="FILMBOXPlusAction.pl" tvg-name="FILMBOX+ Action" group-title="Movies" tvg-language="eng" tvg-quality="720p",FILMBOX+ Action
 http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_action/index.m3u8
@@ -294,12 +288,6 @@ http://41.205.93.154/HALLMARK/index.m3u8
 
 #EXTINF:-1 tvg-id="HBO2CentralEurope.hu" tvg-name="HBO 2 Central Europe" group-title="Movies;Series" tvg-language="eng" tvg-quality="1080p",HBO 2 Central Europe
 http://141.94.193.53/HBO2_HD/index.m3u8
-
-#EXTINF:-1 tvg-id="HBOAsia.sg" tvg-name="HBO Asia" group-title="Movies" tvg-language="eng" tvg-quality="576p",HBO Asia
-http://103.148.210.190:8000/play/a0s8/index.m3u8
-
-#EXTINF:-1 tvg-id="HBOAsia.sg" tvg-name="HBO Asia" group-title="Movies" tvg-language="cmn;eng" tvg-quality="1080p",HBO Asia
-http://125.227.210.55:1003/VideoInput/play.ts
 
 #EXTINF:-1 tvg-id="HBOAsia.sg" tvg-name="HBO Asia" group-title="Movies" tvg-language="eng;vie" tvg-quality="720p",HBO Asia
 http://antm.dynu.net:14285/rtp/232.84.1.19:8088
@@ -824,9 +812,6 @@ https://rpn.bozztv.com/gusa/gusa-tvsdriveinmovie/index.m3u8
 
 #EXTINF:-1 tvg-id="TVSFilmNoirNetwork.us" tvg-name="TVS Film Noir Network" group-title="Movies" tvg-language="eng" tvg-quality="720p",TVS Film Noir Network
 https://rpn.bozztv.com/trn01/gusa-TVSFilmNoir/index.m3u8
-
-#EXTINF:-1 tvg-id="UniversalCinema.us" tvg-name="Universal Cinema" group-title="Movies" tvg-language="eng" tvg-quality="1080p",Universal Cinema
-http://168.196.127.137:6001/play/a09b/index.m3u8
 
 #EXTINF:-1 tvg-id="UniversalCinema.us" tvg-name="Universal Cinema" group-title="Movies" tvg-language="eng" tvg-quality="1080p",Universal Cinema
 http://45.167.1.138:8000/play/a06m

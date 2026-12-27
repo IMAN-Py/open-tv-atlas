@@ -243,6 +243,9 @@ https://gttv-cdn.cybercdn.live/GTTV/Live/playlist.m3u8
 #EXTINF:-1 tvg-id="GNNTV.jm" tvg-name="GNN TV" group-title="Religious" tvg-language="eng" tvg-quality="1080p",GNN TV
 https://na.linear.zype.com/bf94f9f4-383c-40e0-9d49-279a4f33ab8d/f29b8836-d990-4c8d-b421-192a8f43edc4-zype/live.m3u8
 
+#EXTINF:-1 tvg-id="GODTV.uk" tvg-name="GOD TV" group-title="Religious" tvg-language="eng" tvg-quality="1080p",GOD TV
+https://hlspackager.akamaized.net/live/DB/0413_GOD_TV/HLS/0413_GOD_TV.m3u8
+
 #EXTINF:-1 tvg-id="GODTV.uk" tvg-name="GOD TV" group-title="Religious" tvg-language="eng" tvg-quality="720p",GOD TV
 https://ott.god.tv/live/us/master.m3u8
 
@@ -362,6 +365,12 @@ https://livecdn.live247stream.com/joshua/tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="KBSV231.us" tvg-name="KBSV 23.1" group-title="General;Religious" tvg-language="aii;eng" tvg-quality="720p",KBSV 23.1
 http://66.242.170.53/hls/live/temp/index.m3u8
+
+#EXTINF:-1 tvg-id="KICCTV.uk" tvg-name="KICC TV" group-title="Religious" tvg-language="eng" tvg-quality="1080p",KICC TV
+https://hlspackager.akamaized.net/live/DB/KICC_TV/HLS/KICC_TV.m3u8
+
+#EXTINF:-1 tvg-id="KICCTV.uk" tvg-name="KICC TV" group-title="Religious" tvg-language="eng" tvg-quality="720p",KICC TV
+https://stream.mdc.akamaized.net/live/ngrp:kicctv_web/playlist.m3u8
 
 #EXTINF:-1 tvg-id="KingTV.pk" tvg-name="King TV" group-title="Religious" tvg-language="eng" tvg-quality="720p",King TV
 https://streamer12.vdn.dstreamone.net/kingtv/kingtv/playlist.m3u8

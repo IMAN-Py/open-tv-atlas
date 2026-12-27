@@ -152,6 +152,9 @@ https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13.m3u8
 #EXTINF:-1 tvg-id="Chefiro.ro" tvg-name="Chefi.ro" group-title="Cooking" tvg-language="eng;ron" tvg-quality="1080i",Chefi.ro
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13_5000k.m3u8
 
+#EXTINF:-1 tvg-id="ChristmasMagic.ro" tvg-name="Christmas Magic" group-title="Movies" tvg-language="ron" tvg-quality="720p",Christmas Magic
+https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03.m3u8
+
 #EXTINF:-1 tvg-id="CinemaratonPlus.ro" tvg-name="Cinemaraton Plus" group-title="Movies" tvg-language="ron" tvg-quality="1080i",Cinemaraton Plus
 https://hls02ns.antenaplay.ro/hls/cinemaraton-plus-hd/index.m3u8
 
@@ -199,6 +202,9 @@ http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_3/index.m3u8
 
 #EXTINF:-1 tvg-id="DigiSport4.ro" tvg-name="Digi Sport 4" group-title="Sports" tvg-language="ron" tvg-quality="1080i",Digi Sport 4
 http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_4/index.m3u8
+
+#EXTINF:-1 tvg-id="DiscoMix.ro" tvg-name="Disco Mix" group-title="Music" tvg-language="eng;ron" tvg-quality="576i",Disco Mix
+http://91.235.165.117:8002/play/a07w/index.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryChannel.ro" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="ron" tvg-quality="576i",Discovery Channel
 https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/disco/usergenrxljmx9sgd09u.m3u8

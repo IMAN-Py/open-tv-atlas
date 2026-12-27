@@ -4,7 +4,7 @@
 
 Find free Swedish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**123 channels · 127 stream entries**
+**125 channels · 129 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/swe/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 127 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/all.m3u` |
-| HD | 120 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/hd.m3u` |
+| All channels | 129 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/all.m3u` |
+| HD | 122 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/hd.m3u` |
 | SD / unknown | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/sd.m3u` |
 
 <a id="categories"></a>
@@ -25,7 +25,7 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 16 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/sports.m3u` |
+| Sports | 18 | 18 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/sports.m3u` |
 | Movies | 17 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/movies.m3u` |
 | News | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/news.m3u` |
 | Kids | 7 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/kids.m3u` |
@@ -167,6 +167,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | V Film Hits | VFilmHits.se | 1080p | 1 |
 | V Film Premiere | VFilmPremiere.se | 540p | 1 |
 | V Series | VSeries.se | 1080p | 1 |
+| V Sport Extra | VSportExtra.se | 1080p | 1 |
+| V Sport Football | VSportFootball.se | 720p | 1 |
 | V Sport Golf | VSportGolf.se | 540p | 1 |
 | V Sport Motor | VSportMotor.se | 1080p | 1 |
 | V Sport Vinter | VSportVinter.se | 1080p | 1 |

@@ -4,7 +4,7 @@
 
 Find free German live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**294 channels · 403 stream entries**
+**291 channels · 402 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/deu/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 403 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/all.m3u` |
+| All channels | 402 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/all.m3u` |
 | HD | 291 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/hd.m3u` |
-| SD / unknown | 112 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/sd.m3u` |
+| SD / unknown | 111 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,22 +25,22 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 19 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/sports.m3u` |
+| Sports | 18 | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/sports.m3u` |
 | Movies | 12 | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/movies.m3u` |
 | News | 5 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/news.m3u` |
 | Music | 25 | 30 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/music.m3u` |
-| Kids | 15 | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/kids.m3u` |
+| Kids | 14 | 18 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/kids.m3u` |
 | Documentary | 12 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/documentary.m3u` |
 | Series | 17 | 22 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/series.m3u` |
 | Entertainment | 12 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/entertainment.m3u` |
-| Animation | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/animation.m3u` |
+| Animation | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/animation.m3u` |
 | Comedy | 13 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/comedy.m3u` |
 | Cooking | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/cooking.m3u` |
 | Culture | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/culture.m3u` |
 | Education | 4 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/education.m3u` |
 | Family | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/family.m3u` |
-| General | 56 | 100 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/general.m3u` |
-| Legislative | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/legislative.m3u` |
+| General | 55 | 100 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/general.m3u` |
+| Legislative | 5 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/legislative.m3u` |
 | Lifestyle | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/lifestyle.m3u` |
 | Outdoor | 3 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/outdoor.m3u` |
 | Religious | 11 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/religious.m3u` |
@@ -70,7 +70,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | ARD-alpha | ARDalpha.de | 576p, 720p | 3 |
 | Aristo TV | AristoTV.de | 360p | 1 |
 | arte | arte.de | 1080i, 720p | 2 |
-| ATV | ATV.at | 1080p | 1 |
 | Auction Hunters | AuctionHunters.de | 720p | 1 |
 | Augsburg TV | AugsburgTV.de | 1080p | 2 |
 | Awkward | Awkward.de | 720p | 1 |
@@ -88,13 +87,12 @@ Availability is not verified. Use your browser’s Find command to search this t
 | BR Fernsehen | BRFernsehen.de | 1080p, 360p, 720p | 4 |
 | Canal Alpha Jura | CanalAlphaJura.ch | 1080p | 1 |
 | Canal Alpha Neuchatel | CanalAlphaNeuchatel.ch | 1080p | 1 |
-| Cartoon Network CEE | CartoonNetworkCEE.uk | 576i | 1 |
 | Cartoonito CEE | CartoonitoCEE.uk | 576p | 1 |
 | CC Pluto TV | CCPlutoTV.de | 720p | 1 |
 | Chaos City | ChaosCity.us | 576i | 1 |
 | Comedy Central | ComedyCentral.de | 576i | 1 |
 | Curiosity Channel | CuriosityChannel.de | 720p | 1 |
-| Das Erste | DasErste.de | 1080p | 2 |
+| Das Erste | DasErste.de | 1080p, 576p | 3 |
 | DASDING 90.8 | DASDING908.de | 720p | 1 |
 | DAZN Darts x Pluto TV | DAZNDartsxPlutoTV.de | 720p | 1 |
 | DAZN Heldinnen x Pluto TV | DAZNHeldinnenxPlutoTV.de | 720p | 1 |
@@ -114,7 +112,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Erz-TV Stollberg | ErzTVStollberg.de | 576p | 1 |
 | Euronews German | EuronewsGerman.fr | 720p | 3 |
 | Eurosport 1 | Eurosport1.fr | 576i | 1 |
-| Eurosport 2 | Eurosport2.fr | 576i | 1 |
 | EWTN | EWTN.de | 576i, 720p | 2 |
 | FIFA+ | FIFAPlus.uk | 720p | 1 |
 | Filstalwelle | Filstalwelle.de | 1080p | 1 |
@@ -214,7 +211,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | ORF Kids | ORFKids.at | 720p | 1 |
 | ORF Sport+ | ORFSportPlus.at | 576i | 1 |
 | P3tv | P3tv.at | 720p | 1 |
-| Parlamentsfernsehen 1 | Parlamentsfernsehen1.de | 1080p | 2 |
+| Parlamentsfernsehen 1 | Parlamentsfernsehen1.de | 1080p | 3 |
 | Parlamentsfernsehen 2 | Parlamentsfernsehen2.de | 1080p | 1 |
 | Parlamentsfernsehen 3 | Parlamentsfernsehen3.de | 1080p | 1 |
 | Peer TV Sudtirol | PeerTVSudtirol.it | 1080p | 1 |

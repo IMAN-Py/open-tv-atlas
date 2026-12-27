@@ -68,23 +68,11 @@ https://eu-nl-012.worldcast.tv/dancetelevisiontwo/dancetelevisiontwo.m3u8
 #EXTINF:-1 tvg-id="DenHaagTV.nl" tvg-name="Den Haag TV" group-title="General" tvg-language="nld" tvg-quality="1080p",Den Haag TV
 http://wowza5.video-streams.nl:1935/denhaag/denhaag/playlist.m3u8
 
-#EXTINF:-1 tvg-id="DisneyChannel.be" tvg-name="Disney Channel" group-title="Kids" tvg-language="fra;nld" tvg-quality="576i",Disney Channel
-http://93.92.17.139:9981/stream/channelid/2102298310?profile=pass
-
 #EXTINF:-1 tvg-id="DitisHelmond.nl" tvg-name="Dit is Helmond" group-title="General" tvg-language="nld" tvg-quality="480p",Dit is Helmond
 http://ms2.mx-cd.net/tv/Omroep_Helmond.smil/chunklist.m3u8
 
 #EXTINF:-1 tvg-id="DitisHelmond.nl" tvg-name="Dit is Helmond" group-title="General" tvg-language="nld" tvg-quality="480p",Dit is Helmond
 https://ms2.mx-cd.net/tv/228-1864150/Omroep_Helmond.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="DTVDenBosch.nl" tvg-name="DTV Den Bosch" group-title="General" tvg-language="nld" tvg-quality="1080p",DTV Den Bosch
-https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv2&output=playlist.m3u8&protocol=https&service=wowza&type=live
-
-#EXTINF:-1 tvg-id="DTVMaashorst.nl" tvg-name="DTV Maashorst" group-title="General" tvg-language="nld" tvg-quality="1080p",DTV Maashorst
-https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv3&output=playlist.m3u8&protocol=https&service=wowza&type=live
-
-#EXTINF:-1 tvg-id="DTVOssBernheze.nl" tvg-name="DTV Oss & Bernheze" group-title="General" tvg-language="nld" tvg-quality="1080p",DTV Oss & Bernheze
-https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv1&output=playlist.m3u8&protocol=https&service=wowza&type=live
 
 #EXTINF:-1 tvg-id="EbS.be" tvg-name="EbS" group-title="Legislative" tvg-language="bul;ces;dan;deu;ell;eng;est;fin;fra;gle;hrv;hun;ita;lav;lit;mlt;nld;pol;por;ron;slk;slv;spa;swe;ukr" tvg-quality="1080p",EbS
 https://streams.prd.commavservices.eu/live/ebs/index.m3u8
@@ -214,17 +202,11 @@ http://46.32.176.50/NationalGeographicHD/index.m3u8
 #EXTINF:-1 tvg-id="NH.nl" tvg-name="NH" group-title="General;News" tvg-language="nld" tvg-quality="1080p",NH
 https://takeoff.jetstre.am/?account=nhnieuws&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live
 
-#EXTINF:-1 tvg-id="Nickelodeon.nl" tvg-name="Nickelodeon" group-title="Kids" tvg-language="eng;nld" tvg-quality="576i",Nickelodeon
-http://185.77.12.179:9981/stream/channelid/788918401?profile=pass
-
 #EXTINF:-1 tvg-id="Nickelodeon.nl" tvg-name="Nickelodeon" group-title="Kids" tvg-language="eng;nld" tvg-quality="1080i",Nickelodeon
 http://edge02.cdn.omxx.net/live/hu/hu/nickelodeon/nickelodeon/index.m3u8
 
 #EXTINF:-1 tvg-id="Nickelodeon.nl" tvg-name="Nickelodeon" group-title="Kids" tvg-language="eng;nld" tvg-quality="1080i",Nickelodeon
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3652339071
-
-#EXTINF:-1 tvg-id="NickelodeonFlanders.be" tvg-name="Nickelodeon Flanders" group-title="Kids" tvg-language="nld" tvg-quality="576i",Nickelodeon Flanders
-http://93.92.17.139:9981/stream/channelid/788918401?profile=pass
 
 #EXTINF:-1 tvg-id="NOOSTV.nl" tvg-name="NOOS TV" group-title="General" tvg-language="nld" tvg-quality="720p",NOOS TV
 https://ms2.mx-cd.net/tv/276-2860564/Omroep_NOOS.smil/playlist.m3u8

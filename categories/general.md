@@ -4,7 +4,7 @@
 
 Browse live general channels from the iptv-org collection. Use the worldwide M3U playlist or choose a language below. English appears first, followed by Farsi, then the other available languages.
 
-**2607 channels · 3964 stream entries**
+**2603 channels · 3958 stream entries**
 
 ## All languages
 
@@ -28,7 +28,7 @@ https://iman-py.github.io/open-tv-atlas/categories/general.m3u
 | [Albanian](../playlists/sqi/README.md) | 12 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/sqi/general.m3u` |
 | [Alur](../playlists/alz/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/alz/general.m3u` |
 | [Amharic](../playlists/amh/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/amh/general.m3u` |
-| [Arabic](../playlists/ara/README.md) | 107 | 165 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/general.m3u` |
+| [Arabic](../playlists/ara/README.md) | 108 | 166 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/general.m3u` |
 | [arm](../playlists/arm/README.md) | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/arm/general.m3u` |
 | [Armenian](../playlists/hye/README.md) | 5 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/hye/general.m3u` |
 | [Assamese](../playlists/asm/README.md) | 2 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/asm/general.m3u` |
@@ -56,19 +56,19 @@ https://iman-py.github.io/open-tv-atlas/categories/general.m3u
 | [Dhivehi](../playlists/div/README.md) | 5 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/div/general.m3u` |
 | [Dholuo](../playlists/luo/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/luo/general.m3u` |
 | [Dimili](../playlists/zza/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/zza/general.m3u` |
-| [Dutch](../playlists/nld/README.md) | 73 | 86 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/general.m3u` |
+| [Dutch](../playlists/nld/README.md) | 70 | 83 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/general.m3u` |
 | [Estonian](../playlists/est/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/est/general.m3u` |
 | [Ewe](../playlists/ewe/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ewe/general.m3u` |
 | [Finnish](../playlists/fin/README.md) | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/fin/general.m3u` |
 | [Fon](../playlists/fon/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/fon/general.m3u` |
-| [French](../playlists/fra/README.md) | 116 | 154 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/general.m3u` |
+| [French](../playlists/fra/README.md) | 117 | 155 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/general.m3u` |
 | [Fulah](../playlists/ful/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ful/general.m3u` |
 | [Gaelic](../playlists/gla/README.md) | 2 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/gla/general.m3u` |
 | [Galician](../playlists/glg/README.md) | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/glg/general.m3u` |
 | [Ganda](../playlists/lug/README.md) | 7 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/lug/general.m3u` |
 | [Gen](../playlists/gej/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/gej/general.m3u` |
 | [Georgian](../playlists/kat/README.md) | 4 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/kat/general.m3u` |
-| [German](../playlists/deu/README.md) | 56 | 100 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/general.m3u` |
+| [German](../playlists/deu/README.md) | 55 | 100 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/general.m3u` |
 | [Gikuyu](../playlists/kik/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/kik/general.m3u` |
 | [Greek](../playlists/ell/README.md) | 34 | 37 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/general.m3u` |
 | [Guadeloupean Creole French](../playlists/gcf/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/gcf/general.m3u` |
@@ -131,7 +131,7 @@ https://iman-py.github.io/open-tv-atlas/categories/general.m3u
 | [Paraguayan Guaraní](../playlists/gug/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/gug/general.m3u` |
 | [Pashto](../playlists/pus/README.md) | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/pus/general.m3u` |
 | [Polish](../playlists/pol/README.md) | 18 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/general.m3u` |
-| [Portuguese](../playlists/por/README.md) | 91 | 117 | `https://iman-py.github.io/open-tv-atlas/playlists/por/general.m3u` |
+| [Portuguese](../playlists/por/README.md) | 89 | 115 | `https://iman-py.github.io/open-tv-atlas/playlists/por/general.m3u` |
 | [Pulaar](../playlists/fuc/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/fuc/general.m3u` |
 | [Quechua](../playlists/que/README.md) | 1 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/que/general.m3u` |
 | [Romanian](../playlists/ron/README.md) | 65 | 77 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/general.m3u` |
@@ -146,7 +146,7 @@ https://iman-py.github.io/open-tv-atlas/categories/general.m3u
 | [Slovak](../playlists/slk/README.md) | 16 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/slk/general.m3u` |
 | [Slovenian](../playlists/slv/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/slv/general.m3u` |
 | [Somali](../playlists/som/README.md) | 7 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/som/general.m3u` |
-| [Spanish](../playlists/spa/README.md) | 940 | 1317 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/general.m3u` |
+| [Spanish](../playlists/spa/README.md) | 939 | 1313 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/general.m3u` |
 | [Standard Arabic](../playlists/arb/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/arb/general.m3u` |
 | [Sudanese Creole Arabic](../playlists/pga/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pga/general.m3u` |
 | [Susu](../playlists/sus/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/sus/general.m3u` |
@@ -164,10 +164,10 @@ https://iman-py.github.io/open-tv-atlas/categories/general.m3u
 | [Tigrinya](../playlists/tir/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tir/general.m3u` |
 | [Tok Pisin](../playlists/tpi/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tpi/general.m3u` |
 | [Tooro](../playlists/ttj/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ttj/general.m3u` |
-| [Turkish](../playlists/tur/README.md) | 47 | 49 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/general.m3u` |
+| [Turkish](../playlists/tur/README.md) | 48 | 50 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/general.m3u` |
 | [Turkmen](../playlists/tuk/README.md) | 4 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/tuk/general.m3u` |
 | [Ukrainian](../playlists/ukr/README.md) | 54 | 60 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/general.m3u` |
-| [Urdu](../playlists/urd/README.md) | 7 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/general.m3u` |
+| [Urdu](../playlists/urd/README.md) | 5 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/general.m3u` |
 | [Uzbek](../playlists/uzb/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/uzb/general.m3u` |
 | [Vietnamese](../playlists/vie/README.md) | 28 | 41 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/general.m3u` |
 | [Vincentian Creole English](../playlists/svc/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/svc/general.m3u` |

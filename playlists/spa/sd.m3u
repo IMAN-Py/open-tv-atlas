@@ -339,6 +339,9 @@ https://live.cn51hn.com/live/cn51.m3u8
 #EXTINF:-1 tvg-id="Canal56Castellon.es" tvg-name="Canal 56 Castellon" group-title="General" tvg-language="spa" tvg-quality="576p",Canal 56 Castellon
 https://videos.canal56.com/directe/stream/index.m3u8
 
+#EXTINF:-1 tvg-id="Canal6.cr" tvg-name="Canal 6" group-title="General" tvg-language="spa" tvg-quality="480i",Canal 6
+https://d2h2wh04y3aqtb.cloudfront.net/hls/w0wu3g4t42xb/0_3/index.m3u8
+
 #EXTINF:-1 tvg-id="Canal6.ni" tvg-name="Canal 6" group-title="General" tvg-language="spa" tvg-quality="480p",Canal 6
 http://138.117.4.70:8075/Canal06_CooTel/playlist.m3u8
 
@@ -715,6 +718,9 @@ https://jmp2.uk/plu-60c343007bcabe0007242aa6.m3u8
 #EXTINF:-1 tvg-id="Elencantadordeperros.us" tvg-name="El encantador de perros" group-title="Series" tvg-language="spa" tvg-quality="576i",El encantador de perros
 https://jmp2.uk/plu-60e45687313c5f0007bc8e94.m3u8
 
+#EXTINF:-1 tvg-id="ElGourmet.ar" tvg-name="El Gourmet" group-title="Cooking" tvg-language="spa" tvg-quality="480p",El Gourmet
+https://streaming.onnethn.com/EL_GOURMET/playlist.m3u8
+
 #EXTINF:-1 tvg-id="ElNuevoDiarioTV.do" tvg-name="El Nuevo Diario TV" group-title="News" tvg-language="spa" tvg-quality="480p",El Nuevo Diario TV
 #EXTVLCOPT:http-referrer=https://nuevodiario01.streamprolive.com/i/cp/hls/player.html
 https://nuevodiario01.streamprolive.com/hls/live.m3u8
@@ -767,10 +773,6 @@ https://lilac19.pontiscloud.com/live/gt/ESPN/index.m3u8
 
 #EXTINF:-1 tvg-id="EsteCanalTV.es" tvg-name="Este Canal TV" group-title="General" tvg-language="spa" tvg-quality="576p",Este Canal TV
 http://synclosdragos1.syncsolutions.es:8008/live3/emision/index.m3u8
-
-#EXTINF:-1 tvg-id="Eurochannel.uk" tvg-name="Eurochannel" group-title="General" tvg-language="eng;por;spa" tvg-quality="576i",Eurochannel
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://45.186.240.164:9000/stream/54/index.m3u8
 
 #EXTINF:-1 tvg-id="EuronewsSpanish.fr" tvg-name="Euronews Spanish" group-title="News" tvg-language="spa" tvg-quality="684p",Euronews Spanish
 https://jmp2.uk/plu-619d59b7cbef25000728221c.m3u8
@@ -1910,9 +1912,6 @@ http://201.247.102.189/tmp_hls/stream/index.m3u8
 
 #EXTINF:-1 tvg-id="TVNGlobal.co" tvg-name="TVN Global" group-title="General" tvg-language="spa" tvg-quality="480i",TVN Global
 https://videostreaming2.vsgtech.co:3470/live/canaltvnlive.m3u8
-
-#EXTINF:-1 tvg-id="TVOCanal23.sv" tvg-name="TVO Canal 23" group-title="General" tvg-language="spa" tvg-quality="480p",TVO Canal 23
-http://168.196.127.137:6001/play/a080/index.m3u8
 
 #EXTINF:-1 tvg-id="TVRLaRioja.es" tvg-name="TVR La Rioja" group-title="General" tvg-language="spa" tvg-quality="360p",TVR La Rioja
 https://5924d3ad0efcf.streamlock.net/riojatv/riojatvlive/playlist.m3u8

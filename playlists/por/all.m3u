@@ -78,10 +78,6 @@ http://170.83.16.50/AXN/index.m3u8
 #EXTINF:-1 tvg-id="AXN.pt" tvg-name="AXN" group-title="Movies" tvg-language="por" tvg-quality="1080p",AXN
 http://188.115.15.121:8000/play/a02z
 
-#EXTINF:-1 tvg-id="AXN.pt" tvg-name="AXN" group-title="Movies" tvg-language="por" tvg-quality="576i",AXN
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://znty.dyndns.org:5010/hls/axn.m3u8
-
 #EXTINF:-1 tvg-id="AXNMovies.pt" tvg-name="AXN Movies" group-title="Movies" tvg-language="por" tvg-quality="720p",AXN Movies
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://50.7.120.34:8080/AXN_BLACK/index.m3u8
@@ -380,10 +376,6 @@ http://190.83.2.182:8090/ESPN3/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPN4.br" tvg-name="ESPN 4" group-title="Sports" tvg-language="por" tvg-quality="1080p",ESPN 4
 http://181.78.197.59:8000/play/a07n/index.m3u8
-
-#EXTINF:-1 tvg-id="Eurochannel.uk" tvg-name="Eurochannel" group-title="General" tvg-language="eng;por;spa" tvg-quality="576i",Eurochannel
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://45.186.240.164:9000/stream/54/index.m3u8
 
 #EXTINF:-1 tvg-id="EuronewsPortuguese.fr" tvg-name="Euronews Portuguese" group-title="News" tvg-language="por" tvg-quality="720p",Euronews Portuguese
 https://6e52fb8b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c1BvcnR1Z3Vlc19ITFM/playlist.m3u8
@@ -1106,11 +1098,6 @@ https://slbps-ml-sambatech.akamaized.net/samba-live/2472/7424/8a00fe7cc36ac263b2
 #EXTINF:-1 tvg-id="ShowdoMilhao.br" tvg-name="Show do Milhao" group-title="Entertainment" tvg-language="por" tvg-quality="1080p",Show do Milhao
 https://d38s7rrdbnh4oy.cloudfront.net/v1/master/215c0da80606fed29372070168106400a6ca7e1a/SSAI-Saudades/index.m3u8
 
-#EXTINF:-1 tvg-id="SIC.pt" tvg-name="SIC" group-title="General" tvg-language="por" tvg-quality="1080p",SIC
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:149.0) Gecko/20100101 Firefox/149.0
-#EXTVLCOPT:http-referrer=https://sic.pt/
-https://sic.live.impresa.pt/sic.m3u8
-
 #EXTINF:-1 tvg-id="SICMulher.pt" tvg-name="SIC Mulher" group-title="Uncategorized" tvg-language="por" tvg-quality="576i",SIC Mulher
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://zntx.dyndns.org:8085/hls/sicm.m3u8
@@ -1119,10 +1106,6 @@ http://zntx.dyndns.org:8085/hls/sicm.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:149.0) Gecko/20100101 Firefox/149.0
 #EXTVLCOPT:http-referrer=https://sicnoticias.pt/
 https://sicnot.live.impresa.pt/sicnot.m3u8
-
-#EXTINF:-1 tvg-id="SICRadical.pt" tvg-name="SIC Radical" group-title="Uncategorized" tvg-language="por" tvg-quality="576i",SIC Radical
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://znty.dyndns.org:5010/hls/sicr.m3u8
 
 #EXTINF:-1 tvg-id="SICTV.br" tvg-name="SIC TV" group-title="Uncategorized" tvg-language="por" tvg-quality="720p",SIC TV
 https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8
@@ -1160,22 +1143,6 @@ https://jmp2.uk/plu-65df713dec9fda0008b7a81d.m3u8
 #EXTINF:-1 tvg-id="SouthParkColecaoStan.us" tvg-name="South Park: Colecao Stan" group-title="Animation;Comedy" tvg-language="por" tvg-quality="720p",South Park: Colecao Stan
 https://jmp2.uk/plu-65df70b0f7f0af0008c3b316.m3u8
 
-#EXTINF:-1 tvg-id="SportTVPlus.pt" tvg-name="Sport TV+" group-title="Sports" tvg-language="por" tvg-quality="576i",Sport TV+
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://znty.dyndns.org:5010/hls/sportv+.m3u8
-
-#EXTINF:-1 tvg-id="SportTV1.pt" tvg-name="Sport TV1" group-title="Sports" tvg-language="por" tvg-quality="576i",Sport TV1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://znty.dyndns.org:5010/hls/stv1.m3u8
-
-#EXTINF:-1 tvg-id="SportTV2.pt" tvg-name="Sport TV2" group-title="Sports" tvg-language="por" tvg-quality="576i",Sport TV2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://znty.dyndns.org:5010/hls/stv2.m3u8
-
-#EXTINF:-1 tvg-id="SportTV5.pt" tvg-name="Sport TV5" group-title="Sports" tvg-language="por" tvg-quality="576i",Sport TV5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://znty.dyndns.org:5010/hls/stv5.m3u8
-
 #EXTINF:-1 tvg-id="SportTV6.pt" tvg-name="Sport TV6" group-title="Sports" tvg-language="por" tvg-quality="576i",Sport TV6
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://zntx.dyndns.org:8085/hls/stv6.m3u8
@@ -1189,26 +1156,6 @@ http://195.178.110.110/sportv2/index.m3u8
 
 #EXTINF:-1 tvg-id="SporTV3.br" tvg-name="SporTV 3" group-title="Sports" tvg-language="por" tvg-quality="1080p",SporTV 3
 http://195.178.110.110/sportv3/index.m3u8
-
-#EXTINF:-1 tvg-id="StarChannel.pt" tvg-name="Star Channel" group-title="Entertainment" tvg-language="por" tvg-quality="576i",Star Channel
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://znty.dyndns.org:5010/hls/fox.m3u8
-
-#EXTINF:-1 tvg-id="StarComedy.pt" tvg-name="Star Comedy" group-title="Comedy" tvg-language="por" tvg-quality="576i",Star Comedy
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://znty.dyndns.org:5010/hls/foxcomedy.m3u8
-
-#EXTINF:-1 tvg-id="StarCrime.pt" tvg-name="Star Crime" group-title="Lifestyle" tvg-language="por" tvg-quality="576i",Star Crime
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://znty.dyndns.org:5010/hls/foxcrime.m3u8
-
-#EXTINF:-1 tvg-id="StarLife.pt" tvg-name="Star Life" group-title="Lifestyle" tvg-language="por" tvg-quality="576i",Star Life
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://znty.dyndns.org:5010/hls/foxlife.m3u8
-
-#EXTINF:-1 tvg-id="StarMovies.pt" tvg-name="Star Movies" group-title="Movies" tvg-language="por" tvg-quality="576i",Star Movies
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://znty.dyndns.org:5010/hls/foxm.m3u8
 
 #EXTINF:-1 tvg-id="StarTrek.us" tvg-name="Star Trek" group-title="Series" tvg-language="por" tvg-quality="720p",Star Trek
 https://jmp2.uk/plu-5f99ac4fded33000078f29ab.m3u8

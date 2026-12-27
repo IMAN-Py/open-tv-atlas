@@ -79,6 +79,9 @@ http://38.250.174.39:8199/play/a01e/index.m3u8
 #EXTINF:-1 tvg-id="ElGourmet.ar" tvg-name="El Gourmet" group-title="Cooking" tvg-language="spa" tvg-quality="1080p",El Gourmet
 https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
 
+#EXTINF:-1 tvg-id="ElGourmet.ar" tvg-name="El Gourmet" group-title="Cooking" tvg-language="spa" tvg-quality="480p",El Gourmet
+https://streaming.onnethn.com/EL_GOURMET/playlist.m3u8
+
 #EXTINF:-1 tvg-id="Fatafeat.ae" tvg-name="Fatafeat" group-title="Cooking" tvg-language="ara" tvg-quality="720p",Fatafeat
 http://edge02.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8
 
@@ -121,9 +124,6 @@ http://edge02.cdn.omxx.net/live/en/us/unit/food_network/index.m3u8
 
 #EXTINF:-1 tvg-id="FoodNetworkEMEA.us" tvg-name="Food Network EMEA" group-title="Cooking" tvg-language="bul;ces;eng;hun;por;rus" tvg-quality="1080p",Food Network EMEA
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_food_network_hd/index.m3u8
-
-#EXTINF:-1 tvg-id="FoodNetworkLatinAmerica.us" tvg-name="Food Network Latin America" group-title="Cooking" tvg-language="spa" tvg-quality="1080p",Food Network Latin America
-http://168.196.127.137:6001/play/a09v/index.m3u8
 
 #EXTINF:-1 tvg-id="FoodNetworkLatinAmerica.us" tvg-name="Food Network Latin America" group-title="Cooking" tvg-language="por" tvg-quality="720p",Food Network Latin America
 https://cdn-6.nxplay.com.br/FOOD_NETWORK/index.m3u8
@@ -184,9 +184,6 @@ https://api.alpaca.t62a.com/hls/9110/stream0.m3u8
 
 #EXTINF:-1 tvg-id="MadDogandMerrill.us" tvg-name="Mad Dog and Merrill" group-title="Cooking" tvg-language="eng" tvg-quality="540p",Mad Dog and Merrill
 https://rpn.bozztv.com/gusa/gusa-mwg/index.m3u8
-
-#EXTINF:-1 tvg-id="MasalaTV.pk" tvg-name="Masala TV" group-title="Cooking" tvg-language="urd" tvg-quality="576p",Masala TV
-http://103.250.28.74:8000/play/a02x/index.m3u8
 
 #EXTINF:-1 tvg-id="MasalaTV.pk" tvg-name="Masala TV" group-title="Cooking" tvg-language="urd" tvg-quality="576i",Masala TV
 https://cdn4.mjunoon.tv:8087/streamtest/81M/chunks.m3u8

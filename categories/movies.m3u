@@ -236,15 +236,8 @@ http://edge02.cdn.omxx.net/live/es/es/unit/axn_hd/index.m3u8
 #EXTINF:-1 tvg-id="AXN.pt" tvg-name="AXN" group-title="Movies" tvg-language="por" tvg-quality="1080p",AXN
 http://188.115.15.121:8000/play/a02z
 
-#EXTINF:-1 tvg-id="AXN.pt" tvg-name="AXN" group-title="Movies" tvg-language="por" tvg-quality="576i",AXN
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://znty.dyndns.org:5010/hls/axn.m3u8
-
 #EXTINF:-1 tvg-id="AXNAsia.sg" tvg-name="AXN Asia" group-title="Movies;Series" tvg-language="ind" tvg-quality="720p",AXN Asia
 http://103.165.207.108:8000/play/a00n/index.m3u8
-
-#EXTINF:-1 tvg-id="AXNAsia.sg" tvg-name="AXN Asia" group-title="Movies;Series" tvg-language="cmn" tvg-quality="1080p",AXN Asia
-http://125.227.210.55:4050/VideoInput/play.ts
 
 #EXTINF:-1 tvg-id="AXNAsia.sg" tvg-name="AXN Asia" group-title="Movies;Series" tvg-language="vie" tvg-quality="720p",AXN Asia
 http://antm.dynu.net:14285/rtp/232.84.1.14:8058
@@ -513,6 +506,9 @@ https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8
 #EXTINF:-1 tvg-id="CHCAction.cn" tvg-name="CHC Action" group-title="Movies" tvg-language="zho" tvg-quality="1080p",CHC Action
 http://39.134.19.68/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226465/index.m3u8
 
+#EXTINF:-1 tvg-id="ChristmasMagic.ro" tvg-name="Christmas Magic" group-title="Movies" tvg-language="ron" tvg-quality="720p",Christmas Magic
+https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03.m3u8
+
 #EXTINF:-1 tvg-id="CINDIETV.br" tvg-name="CINDIE TV" group-title="Movies" tvg-language="eng;por;spa" tvg-quality="1080p",CINDIE TV
 https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
 
@@ -645,9 +641,6 @@ http://38.250.174.39:8199/play/a03c/index.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/17.m3u8
 
 #EXTINF:-1 tvg-id="CineLatino.mx" tvg-name="CineLatino" group-title="Movies" tvg-language="spa" tvg-quality="720p",CineLatino
-http://168.196.127.137:6001/play/a08o/index.m3u8
-
-#EXTINF:-1 tvg-id="CineLatino.mx" tvg-name="CineLatino" group-title="Movies" tvg-language="spa" tvg-quality="720p",CineLatino
 http://200.115.120.1:8000/play/ca129/index.m3u8
 
 #EXTINF:-1 tvg-id="CineLatino.mx" tvg-name="CineLatino" group-title="Movies" tvg-language="spa" tvg-quality="576p",CineLatino
@@ -703,9 +696,6 @@ http://88.212.15.50/live/test_cinemax2_hd_hevc/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Cinemax2.cz" tvg-name="Cinemax 2" group-title="Movies" tvg-language="ron" tvg-quality="576i",Cinemax 2
 https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/xmas2/usergendxt1v8klq6rnd.m3u8
-
-#EXTINF:-1 tvg-id="CinemaxAsia.sg" tvg-name="Cinemax Asia" group-title="Movies" tvg-language="cmn;eng" tvg-quality="1080p",Cinemax Asia
-http://125.227.210.55:1001/VideoInput/play.ts
 
 #EXTINF:-1 tvg-id="CinemaxAsia.sg" tvg-name="Cinemax Asia" group-title="Movies" tvg-language="eng;vie" tvg-quality="720p",Cinemax Asia
 http://antm.dynu.net:14285/rtp/232.84.1.20:8094
@@ -904,6 +894,9 @@ http://31.148.48.15/Feniks_plus_kino/index.m3u8
 #EXTINF:-1 tvg-id="FilmArts.ar" tvg-name="Film & Arts" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Film & Arts
 http://200.115.120.1:8000/play/ca131/index.m3u8
 
+#EXTINF:-1 tvg-id="FilmArts.ar" tvg-name="Film & Arts" group-title="Movies" tvg-language="spa" tvg-quality="720p",Film & Arts
+https://streaming.onnethn.com/FILM_ARTS/playlist.m3u8
+
 #EXTINF:-1 tvg-id="FilmCafe.hu" tvg-name="Film Cafe" group-title="Movies" tvg-language="hun" tvg-quality="576i",Film Cafe
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/film_cafe/index.m3u8
@@ -936,9 +929,6 @@ http://88.212.7.14/live/film4_hun/index.m3u8
 
 #EXTINF:-1 tvg-id="Filmax.pk" tvg-name="Filmax" group-title="Movies" tvg-language="urd" tvg-quality="576p",Filmax
 https://s3.ideationtec.live/Filmax/Filmax.m3u8
-
-#EXTINF:-1 tvg-id="Filmazia.pk" tvg-name="Filmazia" group-title="Movies" tvg-language="eng" tvg-quality="576p",Filmazia
-http://103.250.28.74:8000/play/a02k/index.m3u8
 
 #EXTINF:-1 tvg-id="FILMBOXPlusAction.pl" tvg-name="FILMBOX+ Action" group-title="Movies" tvg-language="eng" tvg-quality="720p",FILMBOX+ Action
 http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_action/index.m3u8
@@ -1267,6 +1257,9 @@ http://45.171.64.30:6060/play/a00i/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
 https://bantel-cdn1.iptvperu.tv:1936/Bantel_new/hbo2/chunks.m3u8
 
+#EXTINF:-1 tvg-id="HBO2LatinAmerica.us" tvg-name="HBO 2 Latin America" group-title="Movies;Series" tvg-language="spa" tvg-quality="720p",HBO 2 Latin America
+https://streaming.onnethn.com/HBO2/playlist.m3u8
+
 #EXTINF:-1 tvg-id="HBO3.cz" tvg-name="HBO 3" group-title="Movies" tvg-language="ces" tvg-quality="576i",HBO 3
 http://88.212.15.50/live/test_hbo3_hd_hevc/playlist.m3u8
 
@@ -1278,12 +1271,6 @@ https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/h3/usergendx
 
 #EXTINF:-1 tvg-id="HBO3CentralEurope.hu" tvg-name="HBO 3 Central Europe" group-title="Movies;Series" tvg-language="hun" tvg-quality="1080p",HBO 3 Central Europe
 http://141.94.193.53/HBO3_HD/index.m3u8
-
-#EXTINF:-1 tvg-id="HBOAsia.sg" tvg-name="HBO Asia" group-title="Movies" tvg-language="eng" tvg-quality="576p",HBO Asia
-http://103.148.210.190:8000/play/a0s8/index.m3u8
-
-#EXTINF:-1 tvg-id="HBOAsia.sg" tvg-name="HBO Asia" group-title="Movies" tvg-language="cmn;eng" tvg-quality="1080p",HBO Asia
-http://125.227.210.55:1003/VideoInput/play.ts
 
 #EXTINF:-1 tvg-id="HBOAsia.sg" tvg-name="HBO Asia" group-title="Movies" tvg-language="eng;vie" tvg-quality="720p",HBO Asia
 http://antm.dynu.net:14285/rtp/232.84.1.19:8088
@@ -1743,9 +1730,6 @@ http://88.212.7.14/live/mozi_plusz/index.m3u8
 #EXTINF:-1 tvg-id="Moziverzum.hu" tvg-name="Moziverzum" group-title="Movies" tvg-language="hun" tvg-quality="576i",Moziverzum
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/moziverzum/index.m3u8
-
-#EXTINF:-1 tvg-id="MultiPremier.mx" tvg-name="MultiPremier" group-title="Movies" tvg-language="spa" tvg-quality="1080p",MultiPremier
-http://168.196.127.137:6001/play/a08n/index.m3u8
 
 #EXTINF:-1 tvg-id="Muzhskoekino.ru" tvg-name="Muzhskoe kino" group-title="Movies" tvg-language="rus" tvg-quality="576p",Muzhskoe kino
 http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
@@ -2304,9 +2288,6 @@ https://jmp2.uk/plu-65786888b228b7000843ad9a.m3u8
 #EXTINF:-1 tvg-id="PocketFilms.in" tvg-name="Pocket Films" group-title="Movies" tvg-language="hin" tvg-quality="720p",Pocket Films
 https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/b8ada260-bb81-472b-b7c1-3a79213a84b8/e02a0ce5-6c42-4cca-bb53-e5cfecff74a9/0.m3u8
 
-#EXTINF:-1 tvg-id="PolsatFilm.pl" tvg-name="Polsat Film" group-title="Movies" tvg-language="pol" tvg-quality="1080i",Polsat Film
-http://92.63.196.180:8080/live/74173747597177/7vfxky4rjx3j/10208.m3u8?token=Q0FaWEpZFFsXAwNWUFMEBwJXAwMDVlpTBgVTVwEHAQNeWgoACVVXVQAVGEZGFUdTUl9qWwIVAlBSAQBdGENHQ10RbVBdEwxDAgANUAJVFxoRRlxfAxUCUU4RQA1QQwheTQ9eFRtUThVQRVoFWT5RU0VbVldEDVYUDl8cRlsPbVRdDlNXXRMMQwQVGEZcEkUUCVxAXgobGgMLR0IFQAQQClYWXlUVE1UOQFlAFkxDDxRjfhceRFJAFQddQw1bDxAKGg4BTAETGkNcRGsWUBJBRFZTWFcUFQJDUhEcRlkASm9bDFxXXFJCCFpZR0YPQwQUHxBYXQheTA4QbEANUEMIXk0PXkQ=
-
 #EXTINF:-1 tvg-id="PopcornCentral.mx" tvg-name="Popcorn Central" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Popcorn Central
 https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8
 
@@ -2645,10 +2626,6 @@ https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="StarMaaMovies.in" tvg-name="Star Maa Movies" group-title="Movies" tvg-language="tel" tvg-quality="720p",Star Maa Movies
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8
 
-#EXTINF:-1 tvg-id="StarMovies.pt" tvg-name="Star Movies" group-title="Movies" tvg-language="por" tvg-quality="576i",Star Movies
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://znty.dyndns.org:5010/hls/foxm.m3u8
-
 #EXTINF:-1 tvg-id="StarMoviesMiddleEast.ae" tvg-name="Star Movies Middle East" group-title="Movies" tvg-language="ara" tvg-quality="720p",Star Movies Middle East
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8
 
@@ -2869,9 +2846,6 @@ https://rpn.bozztv.com/trn01/gusa-TVSFilmNoir/index.m3u8
 https://live03-col.msf.cdn.mediaset.net/live/ch-ts/ts-clr.isml/manifest.mpd
 
 #EXTINF:-1 tvg-id="UniversalCinema.us" tvg-name="Universal Cinema" group-title="Movies" tvg-language="eng" tvg-quality="1080p",Universal Cinema
-http://168.196.127.137:6001/play/a09b/index.m3u8
-
-#EXTINF:-1 tvg-id="UniversalCinema.us" tvg-name="Universal Cinema" group-title="Movies" tvg-language="eng" tvg-quality="1080p",Universal Cinema
 http://45.167.1.138:8000/play/a06m
 
 #EXTINF:-1 tvg-id="UniversalComedy.us" tvg-name="Universal Comedy" group-title="Comedy;Movies;Series" tvg-language="eng" tvg-quality="1080p",Universal Comedy
@@ -3029,9 +3003,15 @@ http://edge02.cdn.omxx.net/live/in/in/zee/zee_aflam/index.m3u8
 #EXTINF:-1 tvg-id="ZeeAflam.ae" tvg-name="Zee Aflam" group-title="Movies" tvg-language="ara" tvg-quality="1080p",Zee Aflam
 https://amg01117-amg01117c7-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c7-amgplt0643/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.dmake=[DEVICE_MAKE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.hoteltype=[HOTEL_TYPE]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]&coppa=0&network_name=REPLACE_ME
 
+#EXTINF:-1 tvg-id="ZeeBollywood.in" tvg-name="Zee Bollywood" group-title="Movies" tvg-language="hin" tvg-quality="576p",Zee Bollywood
+http://edge02.cdn.omxx.net/live/in/in/zee/zee_bollywood/index.m3u8
+
 #EXTINF:-1 tvg-id="ZeeCinema.in" tvg-name="Zee Cinema" group-title="Movies" tvg-language="hin" tvg-quality="1080p",Zee Cinema
 https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8
 
 #EXTINF:-1 tvg-id="ZeeSouthFlix.in" tvg-name="Zee South Flix" group-title="Movies" tvg-language="hin" tvg-quality="1080p",Zee South Flix
 https://amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c9-amgplt0173/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ZeeTalkies.in" tvg-name="Zee Talkies" group-title="Movies" tvg-language="mar" tvg-quality="1080p",Zee Talkies
+http://edge02.cdn.omxx.net/live/in/in/zee/zee_talkies/index.m3u8
 

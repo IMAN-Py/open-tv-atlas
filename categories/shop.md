@@ -4,7 +4,7 @@
 
 Browse live shop channels from the iptv-org collection. Use the worldwide M3U playlist or choose a language below. English appears first, followed by Farsi, then the other available languages.
 
-**77 channels · 98 stream entries**
+**76 channels · 97 stream entries**
 
 ## All languages
 
@@ -18,7 +18,7 @@ https://iman-py.github.io/open-tv-atlas/categories/shop.m3u
 
 | Language | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| [English](../playlists/eng/README.md) | 27 | 45 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/shop.m3u` |
+| [English](../playlists/eng/README.md) | 26 | 44 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/shop.m3u` |
 | [Chinese](../playlists/zho/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/shop.m3u` |
 | [German](../playlists/deu/README.md) | 10 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/shop.m3u` |
 | [Greek](../playlists/ell/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/shop.m3u` |

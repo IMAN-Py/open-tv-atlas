@@ -47,9 +47,6 @@ https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/index.m3u8
 #EXTINF:-1 tvg-id="arte.de" tvg-name="arte" group-title="Entertainment" tvg-language="deu" tvg-quality="1080i",arte
 https://dash4.antik.sk/live/test_arte_avc_25p/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ATV.at" tvg-name="ATV" group-title="General" tvg-language="deu" tvg-quality="1080p",ATV
-http://212.186.45.34:9981/stream/channelid/692531719?profile=pass
-
 #EXTINF:-1 tvg-id="AuctionHunters.de" tvg-name="Auction Hunters" group-title="Entertainment" tvg-language="deu" tvg-quality="720p",Auction Hunters
 https://jmp2.uk/plu-5ede45d077746000072be0fe.m3u8
 
@@ -470,6 +467,11 @@ https://web12.mdn.ors.at/orf/web12/qxa/manifest.mpd
 
 #EXTINF:-1 tvg-id="P3tv.at" tvg-name="P3tv" group-title="General" tvg-language="deu" tvg-quality="720p",P3tv
 http://p3-6.mov.at:1935/live/weekstream/master.m3u8
+
+#EXTINF:-1 tvg-id="Parlamentsfernsehen1.de" tvg-name="Parlamentsfernsehen 1" group-title="Legislative" tvg-language="deu" tvg-quality="1080p",Parlamentsfernsehen 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=bttv-live-z.r53.cdn.tv1.eu
+https://bttv-live-z.r53.cdn.tv1.eu/13014bundestag-hk1-abr/live_or/13014bundestag-hk1/live_or_8000/chunks_dvr.m3u8
 
 #EXTINF:-1 tvg-id="Parlamentsfernsehen1.de" tvg-name="Parlamentsfernsehen 1" group-title="Legislative" tvg-language="deu" tvg-quality="1080p",Parlamentsfernsehen 1
 https://bttv-live-z.r53.cdn.tv1.eu/13014bundestag-hk1/_definst_/live/video/hk1_de.smil/playlist.m3u8

@@ -4,7 +4,7 @@
 
 Find free Hindi live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**325 channels · 796 stream entries**
+**328 channels · 799 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/hin/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 796 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/all.m3u` |
+| All channels | 799 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/all.m3u` |
 | HD | 301 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/hd.m3u` |
-| SD / unknown | 495 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/sd.m3u` |
+| SD / unknown | 498 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -26,15 +26,15 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 3 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/sports.m3u` |
-| Movies | 30 | 66 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/movies.m3u` |
+| Movies | 31 | 67 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/movies.m3u` |
 | News | 118 | 304 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/news.m3u` |
 | Music | 21 | 57 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/music.m3u` |
 | Kids | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/kids.m3u` |
 | Documentary | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/documentary.m3u` |
-| Entertainment | 30 | 72 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/entertainment.m3u` |
+| Entertainment | 31 | 73 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/entertainment.m3u` |
 | Animation | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/animation.m3u` |
 | Business | 3 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/business.m3u` |
-| Classic | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/classic.m3u` |
+| Classic | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/classic.m3u` |
 | Comedy | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/comedy.m3u` |
 | Cooking | 2 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/cooking.m3u` |
 | Culture | 7 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/culture.m3u` |
@@ -365,9 +365,11 @@ Availability is not verified. Use your browser’s Find command to search this t
 | YRF Music | YRFMusic.in | 1080p, 576i | 2 |
 | Zee Action | ZeeAction.in | 576p | 1 |
 | Zee Bharat | ZeeBharat.in | 576p, 720p | 3 |
+| Zee Bollywood | ZeeBollywood.in | 576p | 1 |
 | Zee Business | ZeeBusiness.in | 1080p, 576p, 720p | 3 |
 | Zee Cine Classic | ZeeCineClassic.in | 1080p | 1 |
 | Zee Cinema | ZeeCinema.in | 1080p | 1 |
+| Zee Classic | ZeeClassic.in | 576p | 1 |
 | Zee Comedy Nation | ZeeComedyNation.in | 1080p | 1 |
 | Zee Delhi NCR Haryana | ZeeDelhiNCRHaryana.in | 720p | 1 |
 | Zee Dil Se | ZeeDilSe.in | 1080p | 1 |
@@ -376,6 +378,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Zee News | ZeeNews.in | 1080p, 576p, 720p | 5 |
 | Zee Rajasthan | ZeeRajasthan.in | 720p | 1 |
 | Zee South Flix | ZeeSouthFlix.in | 1080p | 1 |
+| Zee TV | ZeeTV.in | 576p | 1 |
 | Zee Uttar Pradesh/Uttarakhand | ZeeUttarPradeshUttarakhand.in | 576p, 720p | 2 |
 | Zingabad | Zingabad.in | 1080p | 1 |
 | Zoom | Zoom.in | 576p, 720p | 3 |

@@ -35,15 +35,6 @@ http://ms2.mx-cd.net/tv/Omroep_Helmond.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="DitisHelmond.nl" tvg-name="Dit is Helmond" group-title="General" tvg-language="nld" tvg-quality="480p",Dit is Helmond
 https://ms2.mx-cd.net/tv/228-1864150/Omroep_Helmond.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="DTVDenBosch.nl" tvg-name="DTV Den Bosch" group-title="General" tvg-language="nld" tvg-quality="1080p",DTV Den Bosch
-https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv2&output=playlist.m3u8&protocol=https&service=wowza&type=live
-
-#EXTINF:-1 tvg-id="DTVMaashorst.nl" tvg-name="DTV Maashorst" group-title="General" tvg-language="nld" tvg-quality="1080p",DTV Maashorst
-https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv3&output=playlist.m3u8&protocol=https&service=wowza&type=live
-
-#EXTINF:-1 tvg-id="DTVOssBernheze.nl" tvg-name="DTV Oss & Bernheze" group-title="General" tvg-language="nld" tvg-quality="1080p",DTV Oss & Bernheze
-https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv1&output=playlist.m3u8&protocol=https&service=wowza&type=live
-
 #EXTINF:-1 tvg-id="EnergiaTV.bq" tvg-name="Energia TV" group-title="General" tvg-language="eng;nld;pap" tvg-quality="720p",Energia TV
 https://sincerecloud.stream/loadbalancer/public/actMdyoE.m3u8
 

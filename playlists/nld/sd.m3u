@@ -14,9 +14,6 @@ http://c9851ec-rbm-hilv-fsly.cdn.redbee.live/L2/c0620faf/27ea2088.isml/.mpd
 #EXTINF:-1 tvg-id="BVN.nl" tvg-name="BVN" group-title="General" tvg-language="nld" tvg-quality="540p",BVN
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bvn/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-id="DisneyChannel.be" tvg-name="Disney Channel" group-title="Kids" tvg-language="fra;nld" tvg-quality="576i",Disney Channel
-http://93.92.17.139:9981/stream/channelid/2102298310?profile=pass
-
 #EXTINF:-1 tvg-id="DitisHelmond.nl" tvg-name="Dit is Helmond" group-title="General" tvg-language="nld" tvg-quality="480p",Dit is Helmond
 http://ms2.mx-cd.net/tv/Omroep_Helmond.smil/chunklist.m3u8
 
@@ -52,12 +49,6 @@ https://ms2.mx-cd.net/dtv-02/204-1147034/3ML_TV.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ML5TV.nl" tvg-name="ML5 TV" group-title="General" tvg-language="nld" tvg-quality="480p",ML5 TV
 https://ms7.mx-cd.net/dtv-02/204-1147034/3ML_TV.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Nickelodeon.nl" tvg-name="Nickelodeon" group-title="Kids" tvg-language="eng;nld" tvg-quality="576i",Nickelodeon
-http://185.77.12.179:9981/stream/channelid/788918401?profile=pass
-
-#EXTINF:-1 tvg-id="NickelodeonFlanders.be" tvg-name="Nickelodeon Flanders" group-title="Kids" tvg-language="nld" tvg-quality="576i",Nickelodeon Flanders
-http://93.92.17.139:9981/stream/channelid/788918401?profile=pass
 
 #EXTINF:-1 tvg-id="NosTVBonaire2.bq" tvg-name="NosTV Bonaire 2" group-title="General" tvg-language="nld;pap" tvg-quality="576i",NosTV Bonaire 2
 https://stream2.nostvbonaire.com/hls/0/stream.m3u8

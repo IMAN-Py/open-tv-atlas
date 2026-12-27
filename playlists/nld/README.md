@@ -4,7 +4,7 @@
 
 Find free Dutch live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**188 channels · 228 stream entries**
+**183 channels · 222 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/nld/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 228 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/all.m3u` |
-| HD | 183 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/hd.m3u` |
-| SD / unknown | 45 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/sd.m3u` |
+| All channels | 222 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/all.m3u` |
+| HD | 180 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/hd.m3u` |
+| SD / unknown | 42 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -29,14 +29,14 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/movies.m3u` |
 | News | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/news.m3u` |
 | Music | 26 | 37 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/music.m3u` |
-| Kids | 4 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/kids.m3u` |
+| Kids | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/kids.m3u` |
 | Documentary | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/documentary.m3u` |
 | Series | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/series.m3u` |
 | Entertainment | 10 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/entertainment.m3u` |
 | Business | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/business.m3u` |
 | Classic | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/classic.m3u` |
 | Culture | 4 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/culture.m3u` |
-| General | 73 | 86 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/general.m3u` |
+| General | 70 | 83 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/general.m3u` |
 | Legislative | 13 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/legislative.m3u` |
 | Public | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/public.m3u` |
 | Religious | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/religious.m3u` |
@@ -66,11 +66,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Dance Television | DanceTelevision.nl | 1080p | 1 |
 | Deep House District | DeepHouseDistrict.nl | 1080p | 1 |
 | Den Haag TV | DenHaagTV.nl | 1080p | 1 |
-| Disney Channel | DisneyChannel.be | 576i | 1 |
 | Dit is Helmond | DitisHelmond.nl | 480p | 2 |
-| DTV Den Bosch | DTVDenBosch.nl | 1080p | 1 |
-| DTV Maashorst | DTVMaashorst.nl | 1080p | 1 |
-| DTV Oss &amp; Bernheze | DTVOssBernheze.nl | 1080p | 1 |
 | EbS | EbS.be | 1080p | 1 |
 | EbS+ | EbSPlus.be | 1080p | 1 |
 | Energia TV | EnergiaTV.bq | 720p | 1 |
@@ -105,8 +101,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | MNM | MNM.be | 720p | 4 |
 | National Geographic | NationalGeographic.nl | 1080p | 1 |
 | NH | NH.nl | 1080p | 1 |
-| Nickelodeon | Nickelodeon.nl | 1080i, 576i | 3 |
-| Nickelodeon Flanders | NickelodeonFlanders.be | 576i | 1 |
+| Nickelodeon | Nickelodeon.nl | 1080i | 2 |
 | NOOS TV | NOOSTV.nl | 720p | 1 |
 | Nos Isla TV | NosIslaTV.aw | 1080p | 2 |
 | Nos Pais | NosPais.cw | 720p | 1 |

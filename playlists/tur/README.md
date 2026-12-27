@@ -4,7 +4,7 @@
 
 Find free Turkish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**180 channels · 205 stream entries**
+**182 channels · 207 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 205 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u` |
-| HD | 182 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/hd.m3u` |
-| SD / unknown | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/sd.m3u` |
+| All channels | 207 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u` |
+| HD | 183 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/hd.m3u` |
+| SD / unknown | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -38,7 +38,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Business | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/business.m3u` |
 | Culture | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/culture.m3u` |
 | Education | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/education.m3u` |
-| General | 47 | 49 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/general.m3u` |
+| General | 48 | 50 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/general.m3u` |
 | Lifestyle | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/lifestyle.m3u` |
 | Outdoor | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/outdoor.m3u` |
 | Relax | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/relax.m3u` |
@@ -89,6 +89,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Chasse &amp; Peche | ChassePeche.fr | 540p | 1 |
 | Ciftci TV | CiftciTV.tr | 720p | 1 |
 | Cine 1 | Cine1.tr | 1080p | 1 |
+| Cine 5 TV | Cine5TV.tr | 1080p | 1 |
 | CNBC-e | CNBCe.tr | 1080p | 1 |
 | CNN Turk | CNNTurk.tr | 1080p | 1 |
 | Deniz Postasi TV | DenizPostasiTV.tr | 720p | 1 |
@@ -143,6 +144,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Kent Turk | KentTurk.tr | 1080p | 1 |
 | Kocaeli TV | KocaeliTV.tr | 1080p | 1 |
 | Konya Olay TV | KonyaOlayTV.tr | 720p | 1 |
+| Koza TV | KozaTV.tr | 576i | 1 |
 | Kral Pop TV | KralPopTV.tr | 720p | 1 |
 | KRT | KRT.tr | 1080p | 1 |
 | Kurdistan TV | KurdistanTV.iq | 720p | 1 |

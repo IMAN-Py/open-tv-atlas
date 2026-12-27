@@ -8,9 +8,6 @@ https://streamtv.as3sport.online:3394/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="AwapaSportsTV.sv" tvg-name="Awapa Sports TV" group-title="Sports" tvg-language="spa" tvg-quality="1080p",Awapa Sports TV
 https://mgv-awapa.akamaized.net/hls/live/2104282/MGV_CHANNEL15/master.m3u8
 
-#EXTINF:-1 tvg-id="AyMSports.mx" tvg-name="AyM Sports" group-title="Sports" tvg-language="spa" tvg-quality="1080p",AyM Sports
-http://168.196.127.137:6001/play/a06v/index.m3u8
-
 #EXTINF:-1 tvg-id="AztecaDeportesNetwork.mx" tvg-name="Azteca Deportes Network" group-title="Sports" tvg-language="spa" tvg-quality="720p",Azteca Deportes Network
 http://38.194.226.190:8000/play/a02r/index.m3u8
 
@@ -40,9 +37,6 @@ https://livestream.lumpentv.com.ar/hls/lumpen.m3u8
 
 #EXTINF:-1 tvg-id="CDNDeportes.do" tvg-name="CDN Deportes" group-title="Sports" tvg-language="spa" tvg-quality="720p",CDN Deportes
 https://canalesdominicanos.live/s.php?c=036&f=stream.m3u8
-
-#EXTINF:-1 tvg-id="ClaroSports.mx" tvg-name="Claro Sports" group-title="Sports" tvg-language="spa" tvg-quality="1080p",Claro Sports
-http://168.196.127.137:6001/play/a08r/index.m3u8
 
 #EXTINF:-1 tvg-id="ClaroSports.mx" tvg-name="Claro Sports" group-title="Sports" tvg-language="spa" tvg-quality="1080p",Claro Sports
 http://45.171.64.30:6060/play/a00w/index.m3u8
@@ -253,6 +247,9 @@ http://181.78.79.131:8000/play/a0q9
 
 #EXTINF:-1 tvg-id="TNTSportsPremium.cl" tvg-name="TNT Sports Premium" group-title="Sports" tvg-language="spa" tvg-quality="1080i",TNT Sports Premium
 https://play-fulltv.com.ar/playtvpre/tntsportschile.m3u8
+
+#EXTINF:-1 tvg-id="TNTSportsPremium.cl" tvg-name="TNT Sports Premium" group-title="Sports" tvg-language="spa" tvg-quality="1080p",TNT Sports Premium
+https://streaming.onnethn.com/TNT_SPORTS/index.m3u8
 
 #EXTINF:-1 tvg-id="TourSpotTV.do" tvg-name="Tour Spot TV" group-title="Sports" tvg-language="spa" tvg-quality="1280p",Tour Spot TV
 https://fox.hostlagarto.com:8081/toursporttv/playlist.m3u8

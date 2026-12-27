@@ -144,9 +144,6 @@ https://stream.digitalchannel.bj/live/ds_64de185c18c9d786a760f01e0e592348.m3u8
 #EXTINF:-1 tvg-id="DigitalCongoTV.cd" tvg-name="Digital Congo TV" group-title="General" tvg-language="fra;kon;lin;lua;swa" tvg-quality="576i",Digital Congo TV
 http://51.254.199.122:8080/DigitalCongoTV/index.m3u8
 
-#EXTINF:-1 tvg-id="DisneyChannel.be" tvg-name="Disney Channel" group-title="Kids" tvg-language="fra;nld" tvg-quality="576i",Disney Channel
-http://93.92.17.139:9981/stream/channelid/2102298310?profile=pass
-
 #EXTINF:-1 tvg-id="DisneyJr.fr" tvg-name="Disney Jr." group-title="Kids" tvg-language="fra" tvg-quality="576p",Disney Jr.
 http://41.205.64.66/DISNEY-JUNIOR/index.m3u8
 
@@ -282,10 +279,6 @@ https://jmp2.uk/plu-632c6df43d2bc5000751f621.m3u8
 
 #EXTINF:-1 tvg-id="InstantSaga.us" tvg-name="Instant Saga" group-title="Series" tvg-language="fra" tvg-quality="480i",Instant Saga
 https://jmp2.uk/plu-60549e98061b5f000776866a.m3u8
-
-#EXTINF:-1 tvg-id="InvestigationDiscovery.fr" tvg-name="Investigation Discovery" group-title="Documentary" tvg-language="fra" tvg-quality="576i",Investigation Discovery
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://192.99.186.30/stream/81/index.m3u8
 
 #EXTINF:-1 tvg-id="KemetTV.cm" tvg-name="Kemet TV" group-title="Culture" tvg-language="fra" tvg-quality="576i",Kemet TV
 https://kemettv.cm/memfs/4e7fb105-9f92-4e8d-a7cd-09923f17a577.m3u8

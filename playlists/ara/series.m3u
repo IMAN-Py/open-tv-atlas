@@ -30,6 +30,12 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6
 #EXTVLCOPT:http-referrer=https://rotana.net/
 https://rotana.hibridcdn.net/rotananet/drama_net-7Y83PP5adWixDF93/playlist.m3u8
 
+#EXTINF:-1 tvg-id="ZeeAlwan.ae" tvg-name="Zee Alwan" group-title="Entertainment;Series" tvg-language="ara" tvg-quality="720p",Zee Alwan
+http://edge02.cdn.omxx.net/live/ar/ae/xx/zee_alwan/index.m3u8
+
+#EXTINF:-1 tvg-id="ZeeAlwan.ae" tvg-name="Zee Alwan" group-title="Entertainment;Series" tvg-language="ara" tvg-quality="576p",Zee Alwan
+http://edge02.cdn.omxx.net/live/ar/eg/xx/zee_alwan_egypt/index.m3u8
+
 #EXTINF:-1 tvg-id="ZeeAlwan.ae" tvg-name="Zee Alwan" group-title="Entertainment;Series" tvg-language="ara" tvg-quality="1080p",Zee Alwan
 https://amg01117-amg01117c8-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c8-amgplt0643/playlist.m3u8
 

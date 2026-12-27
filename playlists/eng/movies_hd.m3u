@@ -88,9 +88,6 @@ http://antm.dynu.net:14285/rtp/232.84.1.44:8244
 #EXTINF:-1 tvg-id="Cinemax.us" tvg-name="Cinemax" group-title="Movies" tvg-language="eng;spa" tvg-quality="720p",Cinemax
 http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8
 
-#EXTINF:-1 tvg-id="CinemaxAsia.sg" tvg-name="Cinemax Asia" group-title="Movies" tvg-language="cmn;eng" tvg-quality="1080p",Cinemax Asia
-http://125.227.210.55:1001/VideoInput/play.ts
-
 #EXTINF:-1 tvg-id="CinemaxAsia.sg" tvg-name="Cinemax Asia" group-title="Movies" tvg-language="eng;vie" tvg-quality="720p",Cinemax Asia
 http://antm.dynu.net:14285/rtp/232.84.1.20:8094
 
@@ -209,9 +206,6 @@ http://41.205.93.154/HALLMARK/index.m3u8
 
 #EXTINF:-1 tvg-id="HBO2CentralEurope.hu" tvg-name="HBO 2 Central Europe" group-title="Movies;Series" tvg-language="eng" tvg-quality="1080p",HBO 2 Central Europe
 http://141.94.193.53/HBO2_HD/index.m3u8
-
-#EXTINF:-1 tvg-id="HBOAsia.sg" tvg-name="HBO Asia" group-title="Movies" tvg-language="cmn;eng" tvg-quality="1080p",HBO Asia
-http://125.227.210.55:1003/VideoInput/play.ts
 
 #EXTINF:-1 tvg-id="HBOAsia.sg" tvg-name="HBO Asia" group-title="Movies" tvg-language="eng;vie" tvg-quality="720p",HBO Asia
 http://antm.dynu.net:14285/rtp/232.84.1.19:8088
@@ -628,9 +622,6 @@ https://cdn.mycloudstream.io/hls/live/broadcast/l3vslw4i/index.m3u8
 
 #EXTINF:-1 tvg-id="TVSFilmNoirNetwork.us" tvg-name="TVS Film Noir Network" group-title="Movies" tvg-language="eng" tvg-quality="720p",TVS Film Noir Network
 https://rpn.bozztv.com/trn01/gusa-TVSFilmNoir/index.m3u8
-
-#EXTINF:-1 tvg-id="UniversalCinema.us" tvg-name="Universal Cinema" group-title="Movies" tvg-language="eng" tvg-quality="1080p",Universal Cinema
-http://168.196.127.137:6001/play/a09b/index.m3u8
 
 #EXTINF:-1 tvg-id="UniversalCinema.us" tvg-name="Universal Cinema" group-title="Movies" tvg-language="eng" tvg-quality="1080p",Universal Cinema
 http://45.167.1.138:8000/play/a06m

@@ -14,9 +14,6 @@ https://58de7a369a9c4.streamlock.net/abgtv/abgtv_1080p/playlist.m3u8
 #EXTINF:-1 tvg-id="AltenburgTV.de" tvg-name="Altenburg TV" group-title="General" tvg-language="deu" tvg-quality="1080p",Altenburg TV
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/132661/132661_264_live.m3u8
 
-#EXTINF:-1 tvg-id="ATV.at" tvg-name="ATV" group-title="General" tvg-language="deu" tvg-quality="1080p",ATV
-http://212.186.45.34:9981/stream/channelid/692531719?profile=pass
-
 #EXTINF:-1 tvg-id="AugsburgTV.de" tvg-name="Augsburg TV" group-title="General" tvg-language="deu" tvg-quality="1080p",Augsburg TV
 https://augsburgtv.iptv-playoutcenter.de/augsburgtv/augsburgtv.stream_1/playlist.m3u8
 
@@ -37,6 +34,9 @@ https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8
 
 #EXTINF:-1 tvg-id="DasErste.de" tvg-name="Das Erste" group-title="General" tvg-language="deu" tvg-quality="1080p",Das Erste
 https://daserste-live.ard-mcdn.de/daserste/live/hls/int/master.m3u8
+
+#EXTINF:-1 tvg-id="DasErste.de" tvg-name="Das Erste" group-title="General" tvg-language="deu" tvg-quality="576p",Das Erste
+https://s5.hopslan.com/ARD0/index.m3u8
 
 #EXTINF:-1 tvg-id="ErzTVStollberg.de" tvg-name="Erz-TV Stollberg" group-title="General" tvg-language="deu" tvg-quality="576p",Erz-TV Stollberg
 https://5acade5fc0c29.streamlock.net/kabeljournal/live2020.stream/playlist.m3u8

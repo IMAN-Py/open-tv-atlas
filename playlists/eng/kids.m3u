@@ -104,9 +104,6 @@ https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_
 #EXTINF:-1 tvg-id="CartoonNetwork.us" tvg-name="Cartoon Network" group-title="Animation;Kids" tvg-language="eng;spa" tvg-quality="432p",Cartoon Network
 https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8
 
-#EXTINF:-1 tvg-id="CartoonNetworkAsia.sg" tvg-name="Cartoon Network Asia" group-title="Animation;Kids" tvg-language="eng;tha" tvg-quality="1080i",Cartoon Network Asia
-http://103.148.210.190:8000/play/a14r
-
 #EXTINF:-1 tvg-id="CartoonNetworkAsia.sg" tvg-name="Cartoon Network Asia" group-title="Animation;Kids" tvg-language="eng;vie" tvg-quality="720p",Cartoon Network Asia
 http://antm.dynu.net:14285/rtp/232.84.1.16:8070
 
@@ -299,9 +296,6 @@ https://amg07653-apmc-amg07653c9-samsung-us-8740.playouts.now.amagi.tv/playlist.
 #EXTINF:-1 tvg-id="KidsMovieClub.us" tvg-name="Kids Movie Club" group-title="Kids;Movies" tvg-language="eng" tvg-quality="480i",Kids Movie Club
 https://jmp2.uk/plu-5db0ad56edc89300090d2ebb.m3u8
 
-#EXTINF:-1 tvg-id="KidsZone.pk" tvg-name="Kids Zone" group-title="Kids" tvg-language="eng;urd" tvg-quality="720p",Kids Zone
-http://103.250.28.74:8000/play/a04m/index.m3u8
-
 #EXTINF:-1 tvg-id="KidsFlix.us" tvg-name="KidsFlix" group-title="Kids;Movies" tvg-language="eng" tvg-quality="1080p",KidsFlix
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=50
 
@@ -439,9 +433,6 @@ https://i.mjh.nz/.r/10shake-nsw.m3u8
 #EXTINF:-1 tvg-id="Nickelodeon.de" tvg-name="Nickelodeon" group-title="Kids" tvg-language="deu;eng" tvg-quality="576i",Nickelodeon
 https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php
 
-#EXTINF:-1 tvg-id="Nickelodeon.nl" tvg-name="Nickelodeon" group-title="Kids" tvg-language="eng;nld" tvg-quality="576i",Nickelodeon
-http://185.77.12.179:9981/stream/channelid/788918401?profile=pass
-
 #EXTINF:-1 tvg-id="Nickelodeon.nl" tvg-name="Nickelodeon" group-title="Kids" tvg-language="eng;nld" tvg-quality="1080i",Nickelodeon
 http://edge02.cdn.omxx.net/live/hu/hu/nickelodeon/nickelodeon/index.m3u8
 
@@ -465,12 +456,6 @@ http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8
 
 #EXTINF:-1 tvg-id="NickelodeonAsia.sg" tvg-name="Nickelodeon Asia" group-title="Kids" tvg-language="eng;ind" tvg-quality="720p",Nickelodeon Asia
 http://103.165.207.108:8000/play/a00v/index.m3u8
-
-#EXTINF:-1 tvg-id="NickelodeonAsia.sg" tvg-name="Nickelodeon Asia" group-title="Kids" tvg-language="eng" tvg-quality="1080i",Nickelodeon Asia
-http://217.131.2.164:9999/stream/test/nickth/master.m3u8
-
-#EXTINF:-1 tvg-id="NickelodeonAsia.sg" tvg-name="Nickelodeon Asia" group-title="Kids" tvg-language="eng" tvg-quality="1080i",Nickelodeon Asia
-http://62.210.114.45:4321/stream/nickth/master.m3u8
 
 #EXTINF:-1 tvg-id="NickelodeonGlobal.uk" tvg-name="Nickelodeon Global" group-title="Kids" tvg-language="eng" tvg-quality="576p",Nickelodeon Global
 http://62.210.114.45:4321/stream/nickelodeonruslithuania/master.m3u8
@@ -600,9 +585,6 @@ https://live20.bozztv.com/giatvplayout7/giatv-210780/index.m3u8
 #EXTINF:-1 tvg-id="SkwadPlay.us" tvg-name="Skwad Play" group-title="Kids" tvg-language="eng" tvg-quality="1080p",Skwad Play
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=71
 
-#EXTINF:-1 tvg-id="SkyKids.uk" tvg-name="Sky Kids" group-title="Kids" tvg-language="eng" tvg-quality="720p",Sky Kids
-http://85.237.89.70:9590/uk-s/Sky-Kids-HD/index.m3u8
-
 #EXTINF:-1 tvg-id="SmurfTV.us" tvg-name="Smurf TV" group-title="Kids" tvg-language="eng" tvg-quality="480p",Smurf TV
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4065
 
@@ -704,9 +686,6 @@ https://rpn.bozztv.com/gusa/gusa-TVSCartoonNetwork/index.m3u8
 
 #EXTINF:-1 tvg-id="WatchitKID.us" tvg-name="Watch it KID!" group-title="Kids" tvg-language="eng" tvg-quality="720p",Watch it KID!
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2245
-
-#EXTINF:-1 tvg-id="ZooMoo.sg" tvg-name="ZooMoo" group-title="Kids" tvg-language="eng" tvg-quality="1080p",ZooMoo
-http://168.196.127.137:6001/play/a03k/index.m3u8
 
 #EXTINF:-1 tvg-id="ZooMoo.sg" tvg-name="ZooMoo" group-title="Kids" tvg-language="eng" tvg-quality="1080p",ZooMoo
 https://amg01553-blueantmediaasi-zoomoonz-samsungnz-rdufn.amagi.tv/playlist/amg01553-blueantmediaasi-zoomoonz-samsungnz/playlist.m3u8

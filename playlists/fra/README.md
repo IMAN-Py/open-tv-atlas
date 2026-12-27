@@ -4,7 +4,7 @@
 
 Find free French live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**497 channels · 658 stream entries**
+**496 channels · 657 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 658 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u` |
-| HD | 461 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/hd.m3u` |
-| SD / unknown | 197 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sd.m3u` |
+| All channels | 657 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u` |
+| HD | 462 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/hd.m3u` |
+| SD / unknown | 195 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -29,8 +29,8 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 33 | 37 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/movies.m3u` |
 | News | 57 | 89 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/news.m3u` |
 | Music | 44 | 66 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/music.m3u` |
-| Kids | 27 | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/kids.m3u` |
-| Documentary | 13 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/documentary.m3u` |
+| Kids | 26 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/kids.m3u` |
+| Documentary | 12 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/documentary.m3u` |
 | Series | 26 | 33 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/series.m3u` |
 | Entertainment | 44 | 58 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/entertainment.m3u` |
 | Animation | 10 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/animation.m3u` |
@@ -41,7 +41,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 18 | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/culture.m3u` |
 | Education | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/education.m3u` |
 | Family | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/family.m3u` |
-| General | 116 | 154 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/general.m3u` |
+| General | 117 | 155 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/general.m3u` |
 | Interactive | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/interactive.m3u` |
 | Legislative | 4 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/legislative.m3u` |
 | Lifestyle | 11 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/lifestyle.m3u` |
@@ -193,7 +193,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Digital Channel | DigitalChannel.bj | 480p | 1 |
 | Digital Congo TV | DigitalCongoTV.cd | 576i | 1 |
 | Discovery Channel | DiscoveryChannel.fr | 1080p | 1 |
-| Disney Channel | DisneyChannel.be | 576i | 1 |
 | Disney Channel | DisneyChannel.fr | 720p | 1 |
 | Disney Jr. | DisneyJr.fr | 1080p, 576p | 2 |
 | Dossiers FBI | DossiersFBI.us | 576i | 1 |
@@ -265,7 +264,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Instant Saga | InstantSaga.us | 480i | 1 |
 | Into Crime | IntoCrime.fr | 1080p | 1 |
 | Investigation by Pluto TV | InvestigationbyPlutoTV.de | 720p | 1 |
-| Investigation Discovery | InvestigationDiscovery.fr | 576i | 1 |
 | Iqraa Africa &amp; Europe | IqraaAfricaEurope.sa | 1080p | 1 |
 | Iqraa Quran | IqraaQuran.sa | 1080p | 1 |
 | Ivoire Channel | IvoireChannel.ci | 720p | 1 |
@@ -335,6 +333,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | MyZen TV | MyZenTV.fr | 720p | 1 |
 | NatureTime | NatureTime.ca | 1080p, 720p | 2 |
 | Nautical Channel | NauticalChannel.it | 576p, 720p | 4 |
+| Nessma El Jadida | NessmaElJadida.tn | 720p | 1 |
 | Netalkole TV | NetalkoleTV.ht | 720p | 1 |
 | Nickelodeon | Nickelodeon.fr | 720p | 1 |
 | Nickelodeon Junior | NickelodeonJunior.fr | 720p | 1 |

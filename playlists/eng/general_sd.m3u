@@ -26,9 +26,6 @@ https://live.acwugtv.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="AfaqTV.iq" tvg-name="Afaq TV" group-title="General" tvg-language="ara;eng" tvg-quality="576i",Afaq TV
 https://stream.afaq.iq/live/channel/afaqtv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ApnaChannel.pk" tvg-name="Apna Channel" group-title="General" tvg-language="eng;urd" tvg-quality="576p",Apna Channel
-http://115.42.65.142:9981/stream/channelid/1273966657
-
 #EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="ara;eng;ind;kor;rus;spa;zho" tvg-quality="576p",Arirang TV
 https://cdn-01.bonus-tv.ru/arirang_edge/playlist.m3u8
 
@@ -198,12 +195,13 @@ https://mumbai-edge.smartplaytv.in/DDUrdu/index.m3u8
 #EXTINF:-1 tvg-id="DTV8.gy" tvg-name="DTV-8" group-title="General" tvg-language="eng" tvg-quality="480i",DTV-8
 https://watch.davestv8.com/hls/stream.m3u8
 
+#EXTINF:-1 tvg-id="eden.nz" tvg-name="eden" group-title="General" tvg-language="eng" tvg-quality="576p",eden
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://sky-eden-lsai-prod.fullscreen.nz
+https://sky-eden-lsai-prod.fullscreen.nz/v1/manifest/db5eac5fd0a381d9ac535832f897ecd44a6f32c9/sky-eden-prod-v1/42b13924-8352-492e-8c72-de300a27efa9/1.m3u8
+
 #EXTINF:-1 tvg-id="ERiTV1.er" tvg-name="ERi-TV 1" group-title="General" tvg-language="ara;eng;tig;tir" tvg-quality="576p",ERi-TV 1
 https://jmc-live.ercdn.net/eritreatv/eritreatv.m3u8
-
-#EXTINF:-1 tvg-id="Eurochannel.uk" tvg-name="Eurochannel" group-title="General" tvg-language="eng;por;spa" tvg-quality="576i",Eurochannel
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://45.186.240.164:9000/stream/54/index.m3u8
 
 #EXTINF:-1 tvg-id="FortisTV.ng" tvg-name="Fortis TV" group-title="General" tvg-language="eng" tvg-quality="576i",Fortis TV
 https://stream.fortistv.com/hls/fortis-news/index.m3u8
@@ -361,6 +359,11 @@ https://turnerlive.warnermediacdn.com/hls/live/2023174/tbswest/slate/VIDEO_4_106
 
 #EXTINF:-1 tvg-id="TeleRegencyTV.ng" tvg-name="Tele Regency TV" group-title="General" tvg-language="eng" tvg-quality="576p",Tele Regency TV
 https://streams.playtv.com.ng/Tele-Regency_TRTV/index.m3u8
+
+#EXTINF:-1 tvg-id="Three.nz" tvg-name="Three" group-title="General" tvg-language="eng" tvg-quality="576p",Three
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://sky-three-lsai-prod.fullscreen.nz
+https://sky-three-lsai-prod.fullscreen.nz/v1/manifest/db5eac5fd0a381d9ac535832f897ecd44a6f32c9/sky-three-prod-v1/03b4d8aa-0335-4565-b68f-acff084906c3/2.m3u8
 
 #EXTINF:-1 tvg-id="TNLTV.lk" tvg-name="TNL TV" group-title="General" tvg-language="eng;sin" tvg-quality="576p",TNL TV
 https://str001.peotv.lk/ndrm/live/tv-supreme/master.m3u8

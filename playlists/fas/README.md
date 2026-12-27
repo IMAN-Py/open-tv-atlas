@@ -4,7 +4,7 @@
 
 Find free Persian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**166 channels · 201 stream entries**
+**167 channels · 203 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/fas/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 201 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/all.m3u` |
-| HD | 121 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/hd.m3u` |
+| All channels | 203 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/all.m3u` |
+| HD | 123 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/hd.m3u` |
 | SD / unknown | 80 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/sd.m3u` |
 
 لینک‌های اصلی فارسی بدون تغییر باقی مانده‌اند: [همه](../../playlist.m3u)، [HD](../../playlist_hd.m3u)، [SD](../../playlist_sd.m3u). برای استفاده در پلیر، لینک کامل جدول بالا را کپی کنید. فقط فیدهای تک‌زبانه فارسی در این صفحه قرار دارند.
@@ -42,7 +42,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Education · آموزش | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/education.m3u` |
 | Family · خانواده | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/family.m3u` |
 | General · عمومی | 34 | 36 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/general.m3u` |
-| Religious · مذهبی | 20 | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/religious.m3u` |
+| Religious · مذهبی | 21 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/religious.m3u` |
 
 ## Included channels
 
@@ -106,6 +106,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | iFilm Persian | iFilmPersian.ir | 1080p, 576i | 2 |
 | Ilam TV | IlamTV.ir | 576p | 1 |
 | Imam Hussein TV 6 | ImamHusseinTV6.iq | 1080p | 1 |
+| IMAMHUSSEINTV1 | IMAMHUSSEINTV1.ir | 1080p | 2 |
 | Iran International | IranInternational.uk | 1080p, 720p | 5 |
 | Iran Jewish TV | IranJewishTV.ir | 720p | 1 |
 | Iran Nama | IranNama.fr | 576i | 1 |

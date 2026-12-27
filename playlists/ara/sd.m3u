@@ -28,6 +28,9 @@ http://82.212.74.98:8000/live/7815.m3u8
 #EXTINF:-1 tvg-id="AlEkhbariya.sa" tvg-name="Al Ekhbariya" group-title="News" tvg-language="ara" tvg-quality="360p",Al Ekhbariya
 https://cdn-globecast.akamaized.net/live/eds/al_ekhbariya/hls_roku/index.m3u8
 
+#EXTINF:-1 tvg-id="AlInsenTV.tn" tvg-name="Al Insen TV" group-title="Religious" tvg-language="ara" tvg-quality="576p",Al Insen TV
+http://edge02.cdn.omxx.net/live/ar/tn/xx/alinsen/index.m3u8
+
 #EXTINF:-1 tvg-id="AlIttihadTV.lb" tvg-name="Al Ittihad TV" group-title="General" tvg-language="ara" tvg-quality="552p",Al Ittihad TV
 http://185.105.4.151:8080/_defapp_/ittihad/index.m3u8
 
@@ -361,4 +364,7 @@ https://video.yementdy.tv/hls/yementoday.m3u8
 
 #EXTINF:-1 tvg-id="ZeeAflam.ae" tvg-name="Zee Aflam" group-title="Movies" tvg-language="ara" tvg-quality="576p",Zee Aflam
 http://edge02.cdn.omxx.net/live/in/in/zee/zee_aflam/index.m3u8
+
+#EXTINF:-1 tvg-id="ZeeAlwan.ae" tvg-name="Zee Alwan" group-title="Entertainment;Series" tvg-language="ara" tvg-quality="576p",Zee Alwan
+http://edge02.cdn.omxx.net/live/ar/eg/xx/zee_alwan_egypt/index.m3u8
 

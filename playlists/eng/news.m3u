@@ -1,7 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="2GB.au" tvg-name="2GB" group-title="News" tvg-language="eng" tvg-quality="1080p",2GB
-https://2gblive.akamaized.net/hls/live/2033805/2GB/index.m3u8
-
 #EXTINF:-1 tvg-id="30AGeorgiaHollywoodReview.us" tvg-name="30A Georgia Hollywood Review" group-title="Entertainment;News" tvg-language="eng" tvg-quality="720p",30A Georgia Hollywood Review
 https://30a-tv.com/gh.m3u8
 
@@ -10,12 +7,6 @@ https://30a-tv.com/ln.m3u8
 
 #EXTINF:-1 tvg-id="30ALoomeredTV.us" tvg-name="30A Loomered TV" group-title="Documentary;News" tvg-language="eng" tvg-quality="480i",30A Loomered TV
 https://30a-tv.com/loomer.m3u8
-
-#EXTINF:-1 tvg-id="3AW.au" tvg-name="3AW" group-title="News" tvg-language="eng" tvg-quality="1080p",3AW
-https://3awlive.akamaized.net/hls/live/2032295/3AW/index.m3u8
-
-#EXTINF:-1 tvg-id="6PR.au" tvg-name="6PR" group-title="News" tvg-language="eng" tvg-quality="1080p",6PR
-https://6prlive.akamaized.net/hls/live/2033806/6PR/index.m3u8
 
 #EXTINF:-1 tvg-id="ANews.tr" tvg-name="A News" group-title="News" tvg-language="eng" tvg-quality="1080p",A News
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8
@@ -1031,6 +1022,15 @@ https://n18syndication.akamaized.net/bpk-tv/News18_Assam_North_East_NW18_MOB/out
 #EXTINF:-1 tvg-id="News24.au" tvg-name="News24" group-title="News" tvg-language="eng" tvg-quality="1080p",News24
 https://skynewsau-live-premium.akamaized.net/hls/live/2105299/skynews/live.m3u8
 
+#EXTINF:-1 tvg-id="News24OnlineLivestream1.au" tvg-name="News24 Online Livestream 1" group-title="News" tvg-language="eng" tvg-quality="540p",News24 Online Livestream 1
+https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3u8
+
+#EXTINF:-1 tvg-id="News24OnlineLivestream2.au" tvg-name="News24 Online Livestream 2" group-title="News" tvg-language="eng" tvg-quality="540p",News24 Online Livestream 2
+https://skynewsau-live.akamaized.net/hls/live/2002690/skynewsau-extra2/master.m3u8
+
+#EXTINF:-1 tvg-id="News24OnlineLivestream3.au" tvg-name="News24 Online Livestream 3" group-title="News" tvg-language="eng" tvg-quality="540p",News24 Online Livestream 3
+https://skynewsau-live.akamaized.net/hls/live/2002691/skynewsau-extra3/master.m3u8
+
 #EXTINF:-1 tvg-id="News24World.au" tvg-name="News24 World" group-title="News" tvg-language="eng" tvg-quality="576i",News24 World
 https://skynewsau-live-premium.akamaized.net/hls/live/2105306/skynewsextra/live_540p.m3u8
 
@@ -1202,9 +1202,6 @@ https://oan-plus-tcl.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="OANPlus.us" tvg-name="OAN Plus" group-title="News" tvg-language="eng" tvg-quality="1080p",OAN Plus
 https://oneamericanews-roku-us.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ONNewsHD.pk" tvg-name="ON News HD" group-title="News" tvg-language="eng" tvg-quality="576p",ON News HD
-http://103.250.28.74:8000/play/a046/index.m3u8
-
 #EXTINF:-1 tvg-id="OneAmericaNewsNetwork.us" tvg-name="One America News Network" group-title="News" tvg-language="eng" tvg-quality="720p",One America News Network
 http://23.237.104.106:8080/USA_OAN/index.m3u8
 
@@ -1234,9 +1231,6 @@ https://prudentmcdn.rixcast.com/prudentm.m3u8
 
 #EXTINF:-1 tvg-id="PSMNews.mv" tvg-name="PSM News" group-title="News" tvg-language="div;eng" tvg-quality="576i",PSM News
 https://customer-ujex1meek7koqd9x.cloudflarestream.com/21262545317dadfa20dab4f9bd37c7c2/manifest/video.m3u8
-
-#EXTINF:-1 tvg-id="PublicNews.pk" tvg-name="Public News" group-title="News" tvg-language="eng" tvg-quality="1080p",Public News
-http://103.250.28.74:8000/play/a04g/index.m3u8
 
 #EXTINF:-1 tvg-id="RealAmericasVoice.us" tvg-name="Real America's Voice" group-title="News" tvg-language="eng" tvg-quality="1080p",Real America's Voice
 https://2-fss-2.streamhoster.com/pl_118/206858-4404454-1/playlist.m3u8
@@ -1286,9 +1280,6 @@ https://amg00453-reuters-amg00453c1-xumo-us-2073.playouts.now.amagi.tv/reuters-r
 
 #EXTINF:-1 tvg-id="ReutersTV.us" tvg-name="Reuters TV" group-title="News" tvg-language="eng" tvg-quality="1080p",Reuters TV
 https://d5bxknkoxytmb.cloudfront.net/playlist/amg00453-reuters-reuters-samsunggb/playlist.m3u8
-
-#EXTINF:-1 tvg-id="RozeNews.pk" tvg-name="Roze News" group-title="News" tvg-language="eng" tvg-quality="576p",Roze News
-http://103.250.28.74:8000/play/a01k/index.m3u8
 
 #EXTINF:-1 tvg-id="RT.ru" tvg-name="RT" group-title="News" tvg-language="eng" tvg-quality="1080p",RT
 http://186.33.57.100:8000/play/a2sl/index.m3u8
@@ -1377,20 +1368,8 @@ https://tc1-atunwadigital.streamguys1.com/silverbird/silverbirdtv/playlist.m3u8
 #EXTINF:-1 tvg-id="SilverbirdNews24.ng" tvg-name="Silverbird News 24" group-title="News" tvg-language="eng" tvg-quality="576p",Silverbird News 24
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_029/Stream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="SindhTVNews.pk" tvg-name="Sindh TV News" group-title="News" tvg-language="eng" tvg-quality="1080p",Sindh TV News
-http://103.250.28.74:8000/play/a00v/index.m3u8
-
 #EXTINF:-1 tvg-id="SkyNews.ie" tvg-name="Sky News" group-title="News" tvg-language="eng" tvg-quality="576i",Sky News
 https://dash4.antik.sk/live/test_skynews/playlist.m3u8
-
-#EXTINF:-1 tvg-id="SkyNewsExtra1.au" tvg-name="Sky News Extra 1" group-title="News" tvg-language="eng" tvg-quality="540p",Sky News Extra 1
-https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3u8
-
-#EXTINF:-1 tvg-id="SkyNewsExtra2.au" tvg-name="Sky News Extra 2" group-title="News" tvg-language="eng" tvg-quality="540p",Sky News Extra 2
-https://skynewsau-live.akamaized.net/hls/live/2002690/skynewsau-extra2/master.m3u8
-
-#EXTINF:-1 tvg-id="SkyNewsExtra3.au" tvg-name="Sky News Extra 3" group-title="News" tvg-language="eng" tvg-quality="540p",Sky News Extra 3
-https://skynewsau-live.akamaized.net/hls/live/2002691/skynewsau-extra3/master.m3u8
 
 #EXTINF:-1 tvg-id="Telesur.ve" tvg-name="Telesur" group-title="News" tvg-language="eng" tvg-quality="480p",Telesur
 https://mblenmain01.telesur.ultrabase.net/mblivev3/480p/playlist.m3u8
@@ -1483,9 +1462,6 @@ https://usatodaynews-xumo.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="VoATV.us" tvg-name="VoA TV" group-title="News" tvg-language="eng" tvg-quality="1080p",VoA TV
 https://voa-ingest.akamaized.net/hls/live/2033874/tvmc06/playlist.m3u8
-
-#EXTINF:-1 tvg-id="VSHNews.pk" tvg-name="VSH News" group-title="News" tvg-language="eng" tvg-quality="576p",VSH News
-http://103.250.28.74:8000/play/a00w/index.m3u8
 
 #EXTINF:-1 tvg-id="W14DKD142.us" tvg-name="W14DK-D 14.2" group-title="News" tvg-language="eng" tvg-quality="720p",W14DK-D 14.2
 https://2-fss-2.streamhoster.com/pl_118/204972-1954106-1/playlist.m3u8

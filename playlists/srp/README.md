@@ -4,7 +4,7 @@
 
 Find free Serbian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**39 channels · 41 stream entries**
+**38 channels · 40 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/srp/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 41 | `https://iman-py.github.io/open-tv-atlas/playlists/srp/all.m3u` |
+| All channels | 40 | `https://iman-py.github.io/open-tv-atlas/playlists/srp/all.m3u` |
 | HD | 22 | `https://iman-py.github.io/open-tv-atlas/playlists/srp/hd.m3u` |
-| SD / unknown | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/srp/sd.m3u` |
+| SD / unknown | 18 | `https://iman-py.github.io/open-tv-atlas/playlists/srp/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,7 +25,7 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/srp/sports.m3u` |
+| Sports | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/srp/sports.m3u` |
 | News | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/srp/news.m3u` |
 | Music | 7 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/srp/music.m3u` |
 | Series | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/srp/series.m3u` |
@@ -46,7 +46,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Belle Amie | BelleAmie.rs | 1080p | 1 |
 | DM Sat | DMSat.rs | 576p | 1 |
 | EbS+ | EbSPlus.be | 1080p | 1 |
-| Eurosport 1 | Eurosport1.fr | 576i | 1 |
 | IDJTV | IDJTV.rs | 576p | 1 |
 | Informer TV | InformerTV.rs | 720p | 1 |
 | Kitchen TV | KitchenTV.rs | 576p | 1 |

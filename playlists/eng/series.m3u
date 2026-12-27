@@ -467,6 +467,9 @@ http://38.252.238.18:8000/play/a01d/index.m3u8
 #EXTINF:-1 tvg-id="EuropaEuropa.ar" tvg-name="Europa Europa" group-title="Series" tvg-language="eng;spa" tvg-quality="1080p",Europa Europa
 https://iptv.bitred.cl/EUROPAEUROPA_HD/index.m3u8
 
+#EXTINF:-1 tvg-id="EuropaEuropa.ar" tvg-name="Europa Europa" group-title="Series" tvg-language="eng;spa" tvg-quality="1080p",Europa Europa
+https://streaming.onnethn.com/EUROPA/playlist.m3u8
+
 #EXTINF:-1 tvg-id="FamilyTies.us" tvg-name="Family Ties" group-title="Series" tvg-language="eng" tvg-quality="480i",Family Ties
 https://jmp2.uk/plu-5f77939a630f530007dde654.m3u8
 
@@ -1238,6 +1241,9 @@ https://jmp2.uk/plu-6540ff4f7312a40008297b59.m3u8
 
 #EXTINF:-1 tvg-id="TinyHouseNation.us" tvg-name="Tiny House Nation" group-title="Series" tvg-language="eng" tvg-quality="720p",Tiny House Nation
 https://pb-yxy31pwnm3mp2.akamaized.net/v1/aenetworks_tinyhousenation_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TNTSeriesLatinAmerica.us" tvg-name="TNT Series Latin America" group-title="Series" tvg-language="eng;spa" tvg-quality="720p",TNT Series Latin America
+https://streaming.onnethn.com/TNT_SERIES/index.m3u8
 
 #EXTINF:-1 tvg-id="Tosh0.us" tvg-name="Tosh.0" group-title="Series" tvg-language="eng" tvg-quality="480i",Tosh.0
 https://jmp2.uk/plu-5dae084727c8af0009fe40a4.m3u8

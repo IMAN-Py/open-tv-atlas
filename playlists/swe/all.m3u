@@ -366,6 +366,12 @@ http://edge02.cdn.omxx.net/live/se/se/unit/v_film_premiere/index.m3u8
 #EXTINF:-1 tvg-id="VSeries.se" tvg-name="V Series" group-title="Series" tvg-language="swe" tvg-quality="1080p",V Series
 http://edge02.cdn.omxx.net/live/se/se/unit/v_series/index.m3u8
 
+#EXTINF:-1 tvg-id="VSportExtra.se" tvg-name="V Sport Extra" group-title="Sports" tvg-language="swe" tvg-quality="1080p",V Sport Extra
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_extra/index.m3u8
+
+#EXTINF:-1 tvg-id="VSportFootball.se" tvg-name="V Sport Football" group-title="Sports" tvg-language="swe" tvg-quality="720p",V Sport Football
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_football/index.m3u8
+
 #EXTINF:-1 tvg-id="VSportGolf.se" tvg-name="V Sport Golf" group-title="Sports" tvg-language="swe" tvg-quality="540p",V Sport Golf
 http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_golf/index.m3u8
 

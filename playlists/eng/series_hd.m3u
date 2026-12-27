@@ -374,6 +374,9 @@ http://38.252.238.18:8000/play/a01d/index.m3u8
 #EXTINF:-1 tvg-id="EuropaEuropa.ar" tvg-name="Europa Europa" group-title="Series" tvg-language="eng;spa" tvg-quality="1080p",Europa Europa
 https://iptv.bitred.cl/EUROPAEUROPA_HD/index.m3u8
 
+#EXTINF:-1 tvg-id="EuropaEuropa.ar" tvg-name="Europa Europa" group-title="Series" tvg-language="eng;spa" tvg-quality="1080p",Europa Europa
+https://streaming.onnethn.com/EUROPA/playlist.m3u8
+
 #EXTINF:-1 tvg-id="FBoyIsland.se" tvg-name="FBoy Island" group-title="Series" tvg-language="dan;eng" tvg-quality="720p",FBoy Island
 https://jmp2.uk/plu-6790d6c7bc03978b9bfbfd44.m3u8
 
@@ -944,6 +947,9 @@ https://jmp2.uk/plu-6540ff4f7312a40008297b59.m3u8
 
 #EXTINF:-1 tvg-id="TinyHouseNation.us" tvg-name="Tiny House Nation" group-title="Series" tvg-language="eng" tvg-quality="720p",Tiny House Nation
 https://pb-yxy31pwnm3mp2.akamaized.net/v1/aenetworks_tinyhousenation_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TNTSeriesLatinAmerica.us" tvg-name="TNT Series Latin America" group-title="Series" tvg-language="eng;spa" tvg-quality="720p",TNT Series Latin America
+https://streaming.onnethn.com/TNT_SERIES/index.m3u8
 
 #EXTINF:-1 tvg-id="TrueCrime.uk" tvg-name="True Crime" group-title="Series" tvg-language="eng" tvg-quality="1080p",True Crime
 https://b6cca454.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9UcnVlQ3JpbWVVS2Zyb21DQlNSZWFsaXR5X0hMUw/playlist.m3u8

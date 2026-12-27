@@ -4,7 +4,7 @@
 
 Find free Portuguese live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**435 channels · 577 stream entries**
+**423 channels · 564 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 577 | `https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u` |
-| HD | 451 | `https://iman-py.github.io/open-tv-atlas/playlists/por/hd.m3u` |
-| SD / unknown | 126 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sd.m3u` |
+| All channels | 564 | `https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u` |
+| HD | 450 | `https://iman-py.github.io/open-tv-atlas/playlists/por/hd.m3u` |
+| SD / unknown | 114 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,26 +25,26 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 20 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sports.m3u` |
-| Movies | 37 | 39 | `https://iman-py.github.io/open-tv-atlas/playlists/por/movies.m3u` |
+| Sports | 16 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sports.m3u` |
+| Movies | 36 | 37 | `https://iman-py.github.io/open-tv-atlas/playlists/por/movies.m3u` |
 | News | 27 | 41 | `https://iman-py.github.io/open-tv-atlas/playlists/por/news.m3u` |
 | Music | 17 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/por/music.m3u` |
 | Kids | 29 | 42 | `https://iman-py.github.io/open-tv-atlas/playlists/por/kids.m3u` |
 | Documentary | 12 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/por/documentary.m3u` |
 | Series | 26 | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/por/series.m3u` |
-| Entertainment | 42 | 49 | `https://iman-py.github.io/open-tv-atlas/playlists/por/entertainment.m3u` |
+| Entertainment | 41 | 48 | `https://iman-py.github.io/open-tv-atlas/playlists/por/entertainment.m3u` |
 | Animation | 19 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/por/animation.m3u` |
 | Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/por/auto.m3u` |
 | Business | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/por/business.m3u` |
 | Classic | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/por/classic.m3u` |
-| Comedy | 12 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/por/comedy.m3u` |
+| Comedy | 11 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/por/comedy.m3u` |
 | Cooking | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/por/cooking.m3u` |
 | Culture | 8 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/por/culture.m3u` |
 | Education | 21 | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/por/education.m3u` |
 | Family | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/por/family.m3u` |
-| General | 91 | 117 | `https://iman-py.github.io/open-tv-atlas/playlists/por/general.m3u` |
+| General | 89 | 115 | `https://iman-py.github.io/open-tv-atlas/playlists/por/general.m3u` |
 | Legislative | 8 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/por/legislative.m3u` |
-| Lifestyle | 7 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/por/lifestyle.m3u` |
+| Lifestyle | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/por/lifestyle.m3u` |
 | Outdoor | 7 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/por/outdoor.m3u` |
 | Public | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/por/public.m3u` |
 | Religious | 32 | 46 | `https://iman-py.github.io/open-tv-atlas/playlists/por/religious.m3u` |
@@ -76,7 +76,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Avatar: A lenda de Aang | AvatarAlendadeAang.us | 720p | 1 |
 | AWTV | AWTV.br | 1080p | 1 |
 | AXN | AXN.br | 720p | 1 |
-| AXN | AXN.pt | 1080p, 576i | 2 |
+| AXN | AXN.pt | 1080p | 1 |
 | AXN Movies | AXNMovies.pt | 720p | 1 |
 | AXN White | AXNWhite.us | 480p, 576i, 576p | 3 |
 | BabyFirst | BabyFirst.us | 720p | 1 |
@@ -147,7 +147,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | ESPN | ESPN.br | 1080p, 720p | 2 |
 | ESPN 3 | ESPN3.br | 1080p, 720p | 2 |
 | ESPN 4 | ESPN4.br | 1080p | 1 |
-| Eurochannel | Eurochannel.uk | 576i | 1 |
 | Euronews Portuguese | EuronewsPortuguese.fr | 720p | 3 |
 | Eurosport 1 | Eurosport1.fr | 576i | 1 |
 | Eurosport 2 | Eurosport2.fr | 576i | 1 |
@@ -338,10 +337,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Sertao TV | SertaoTV.br | 720p | 1 |
 | SESC TV | SESCTV.br | 1080p, 720p | 2 |
 | Show do Milhao | ShowdoMilhao.br | 1080p | 1 |
-| SIC | SIC.pt | 1080p | 1 |
 | SIC Mulher | SICMulher.pt | 576i | 1 |
 | SIC Noticias | SICNoticias.pt | 1080p | 1 |
-| SIC Radical | SICRadical.pt | 576i | 1 |
 | SIC TV | SICTV.br | 720p | 1 |
 | Smithsonian Channel Pluto TV | SmithsonianChannelPlutoTV.us | 720p | 1 |
 | Sony Channel | SonyChannel.br | 720p | 3 |
@@ -351,19 +348,10 @@ Availability is not verified. Use your browser’s Find command to search this t
 | South Park: Colecao Kenny | SouthParkColecaoKenny.us | 720p | 1 |
 | South Park: Colecao Kyle | SouthParkColecaoKyle.us | 720p | 1 |
 | South Park: Colecao Stan | SouthParkColecaoStan.us | 720p | 1 |
-| Sport TV+ | SportTVPlus.pt | 576i | 1 |
-| Sport TV1 | SportTV1.pt | 576i | 1 |
-| Sport TV2 | SportTV2.pt | 576i | 1 |
-| Sport TV5 | SportTV5.pt | 576i | 1 |
 | Sport TV6 | SportTV6.pt | 576i | 1 |
 | Sport TV7 | SportTV7.pt | 576i | 1 |
 | SporTV 2 | SporTV2.br | 1080p | 1 |
 | SporTV 3 | SporTV3.br | 1080p | 1 |
-| Star Channel | StarChannel.pt | 576i | 1 |
-| Star Comedy | StarComedy.pt | 576i | 1 |
-| Star Crime | StarCrime.pt | 576i | 1 |
-| Star Life | StarLife.pt | 576i | 1 |
-| Star Movies | StarMovies.pt | 576i | 1 |
 | Star Trek | StarTrek.us | 720p | 1 |
 | Studio Universal Latin America | StudioUniversalLatinAmerica.us | 720p | 1 |
 | STZ TV | STZTV.br | 1080p | 1 |

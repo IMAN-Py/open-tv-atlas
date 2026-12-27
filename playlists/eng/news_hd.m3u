@@ -1,15 +1,6 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="2GB.au" tvg-name="2GB" group-title="News" tvg-language="eng" tvg-quality="1080p",2GB
-https://2gblive.akamaized.net/hls/live/2033805/2GB/index.m3u8
-
 #EXTINF:-1 tvg-id="30AGeorgiaHollywoodReview.us" tvg-name="30A Georgia Hollywood Review" group-title="Entertainment;News" tvg-language="eng" tvg-quality="720p",30A Georgia Hollywood Review
 https://30a-tv.com/gh.m3u8
-
-#EXTINF:-1 tvg-id="3AW.au" tvg-name="3AW" group-title="News" tvg-language="eng" tvg-quality="1080p",3AW
-https://3awlive.akamaized.net/hls/live/2032295/3AW/index.m3u8
-
-#EXTINF:-1 tvg-id="6PR.au" tvg-name="6PR" group-title="News" tvg-language="eng" tvg-quality="1080p",6PR
-https://6prlive.akamaized.net/hls/live/2033806/6PR/index.m3u8
 
 #EXTINF:-1 tvg-id="ANews.tr" tvg-name="A News" group-title="News" tvg-language="eng" tvg-quality="1080p",A News
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8
@@ -924,9 +915,6 @@ https://cloud.odysee.live/content/26bcbcc342a5b143578f27dbfaf000201f06e417/maste
 #EXTINF:-1 tvg-id="PrudentMedia.in" tvg-name="Prudent Media" group-title="News" tvg-language="eng;gom" tvg-quality="1080p",Prudent Media
 https://prudentmcdn.rixcast.com/prudentm.m3u8
 
-#EXTINF:-1 tvg-id="PublicNews.pk" tvg-name="Public News" group-title="News" tvg-language="eng" tvg-quality="1080p",Public News
-http://103.250.28.74:8000/play/a04g/index.m3u8
-
 #EXTINF:-1 tvg-id="RealAmericasVoice.us" tvg-name="Real America's Voice" group-title="News" tvg-language="eng" tvg-quality="1080p",Real America's Voice
 https://2-fss-2.streamhoster.com/pl_118/206858-4404454-1/playlist.m3u8
 
@@ -1038,9 +1026,6 @@ https://pb-syzbb4sicfx4g.akamaized.net/ScrippsNews_US.m3u8
 
 #EXTINF:-1 tvg-id="SilverbirdNews24.ng" tvg-name="Silverbird News 24" group-title="News" tvg-language="eng" tvg-quality="1080p",Silverbird News 24
 https://tc1-atunwadigital.streamguys1.com/silverbird/silverbirdtv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="SindhTVNews.pk" tvg-name="Sindh TV News" group-title="News" tvg-language="eng" tvg-quality="1080p",Sindh TV News
-http://103.250.28.74:8000/play/a00v/index.m3u8
 
 #EXTINF:-1 tvg-id="Telesur.ve" tvg-name="Telesur" group-title="News" tvg-language="eng" tvg-quality="1080p",Telesur
 https://mblenmain01.telesur.ultrabase.net/mblivev3/hd/playlist.m3u8

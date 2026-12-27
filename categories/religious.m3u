@@ -243,6 +243,9 @@ http://media.smc-host.com:1935/alhorreya.tv/alhorreya.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlHorreyaTV.us" tvg-name="Al Horreya TV" group-title="Religious" tvg-language="ara" tvg-quality="1080p",Al Horreya TV
 http://media.smc-host.com:1935/alhorreya.tv/mp4:alhorreya3/playlist.m3u8
 
+#EXTINF:-1 tvg-id="AlInsenTV.tn" tvg-name="Al Insen TV" group-title="Religious" tvg-language="ara" tvg-quality="576p",Al Insen TV
+http://edge02.cdn.omxx.net/live/ar/tn/xx/alinsen/index.m3u8
+
 #EXTINF:-1 tvg-id="AlMaarefTV.qa" tvg-name="Al Maaref TV" group-title="Religious" tvg-language="ara" tvg-quality="1080p",Al Maaref TV
 https://bucharest.zeuscdn724.com/lb0/CH-AL-MA/index.m3u8
 
@@ -1116,9 +1119,6 @@ https://stmv1.transmissaodigital.com/pedro9800/pedro9800/playlist.m3u8
 #EXTINF:-1 tvg-id="EslahTV.af" tvg-name="Eslah TV" group-title="Religious" tvg-language="pus" tvg-quality="720p",Eslah TV
 https://eslahtvhls.wns.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="ESNETV.us" tvg-name="ESNE TV" group-title="Religious" tvg-language="spa" tvg-quality="720p",ESNE TV
-http://168.196.127.137:6001/play/a071/index.m3u8
-
 #EXTINF:-1 tvg-id="EspirituSantoYFuegoTV.gt" tvg-name="Espiritu Santo Y Fuego TV" group-title="Religious" tvg-language="spa" tvg-quality="480p",Espiritu Santo Y Fuego TV
 https://inliveserver.com:1936/8392/8392/playlist.m3u8
 
@@ -1347,6 +1347,9 @@ https://d1msejlow1t3l4.cloudfront.net/211125/godtv/chunks.m3u8
 
 #EXTINF:-1 tvg-id="GODTV.uk" tvg-name="GOD TV" group-title="Religious" tvg-language="eng" tvg-quality="576p",GOD TV
 https://d1msejlow1t3l4.cloudfront.net/211125/godtv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="GODTV.uk" tvg-name="GOD TV" group-title="Religious" tvg-language="eng" tvg-quality="1080p",GOD TV
+https://hlspackager.akamaized.net/live/DB/0413_GOD_TV/HLS/0413_GOD_TV.m3u8
 
 #EXTINF:-1 tvg-id="GODTV.uk" tvg-name="GOD TV" group-title="Religious" tvg-language="eng" tvg-quality="720p",GOD TV
 https://ott.god.tv/live/us/master.m3u8
@@ -1648,6 +1651,12 @@ http://live.al-zahratv.com/live/playlist.m3u8
 #EXTINF:-1 tvg-id="ImamHusseinTV6.iq" tvg-name="Imam Hussein TV 6" group-title="Religious" tvg-language="fas" tvg-quality="1080p",Imam Hussein TV 6
 http://live.imamhossaintv.com/live/ih6.m3u8
 
+#EXTINF:-1 tvg-id="IMAMHUSSEINTV1.ir" tvg-name="IMAMHUSSEINTV1" group-title="Religious" tvg-language="fas" tvg-quality="1080p",IMAMHUSSEINTV1
+http://fa.imamhossaintv.com/live/ih1.m3u8
+
+#EXTINF:-1 tvg-id="IMAMHUSSEINTV1.ir" tvg-name="IMAMHUSSEINTV1" group-title="Religious" tvg-language="fas" tvg-quality="1080p",IMAMHUSSEINTV1
+https://live.imamhossaintv.com/live/ih1.m3u8
+
 #EXTINF:-1 tvg-id="ImanTV.us" tvg-name="Iman TV" group-title="Religious" tvg-language="pus" tvg-quality="480p",Iman TV
 https://live.relentlessinnovations.net:1936/imantv/imantv/playlist.m3u8
 
@@ -1832,6 +1841,12 @@ http://66.242.170.53/hls/live/temp/index.m3u8
 
 #EXTINF:-1 tvg-id="KerussoTV.hn" tvg-name="Kerusso TV" group-title="Religious" tvg-language="spa" tvg-quality="720p",Kerusso TV
 https://s.emisoras.tv:8081/kerussotv/index.m3u8
+
+#EXTINF:-1 tvg-id="KICCTV.uk" tvg-name="KICC TV" group-title="Religious" tvg-language="eng" tvg-quality="1080p",KICC TV
+https://hlspackager.akamaized.net/live/DB/KICC_TV/HLS/KICC_TV.m3u8
+
+#EXTINF:-1 tvg-id="KICCTV.uk" tvg-name="KICC TV" group-title="Religious" tvg-language="eng" tvg-quality="720p",KICC TV
+https://stream.mdc.akamaized.net/live/ngrp:kicctv_web/playlist.m3u8
 
 #EXTINF:-1 tvg-id="KingTV.pk" tvg-name="King TV" group-title="Religious" tvg-language="eng" tvg-quality="720p",King TV
 https://streamer12.vdn.dstreamone.net/kingtv/kingtv/playlist.m3u8
@@ -2535,9 +2550,6 @@ https://tgn.bozztv.com/qvtv/qvtv-web/playlist.m3u8
 
 #EXTINF:-1 tvg-id="QuranTV.ir" tvg-name="Quran TV" group-title="Religious" tvg-language="fas" tvg-quality="1080p",Quran TV
 https://ncdn.telewebion.ir/quran/live/playlist.m3u8
-
-#EXTINF:-1 tvg-id="QuranTV.pk" tvg-name="Quran TV" group-title="Religious" tvg-language="eng" tvg-quality="576p",Quran TV
-http://103.250.28.74:8000/play/a03e/index.m3u8
 
 #EXTINF:-1 tvg-id="RadiantTV.us" tvg-name="RadiantTV" group-title="Religious" tvg-language="eng" tvg-quality="1080p",RadiantTV
 https://rpn.bozztv.com/radiant/radiant/radiant/index.m3u8

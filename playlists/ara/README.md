@@ -4,7 +4,7 @@
 
 Find free Arabic live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**472 channels · 631 stream entries**
+**474 channels · 635 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 631 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u` |
-| HD | 513 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/hd.m3u` |
-| SD / unknown | 118 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/sd.m3u` |
+| All channels | 635 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u` |
+| HD | 515 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/hd.m3u` |
+| SD / unknown | 120 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -31,8 +31,8 @@ Each list combines this language with a source category. Counts are stream entri
 | Music | 27 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/music.m3u` |
 | Kids | 20 | 22 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/kids.m3u` |
 | Documentary | 8 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/documentary.m3u` |
-| Series | 11 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/series.m3u` |
-| Entertainment | 16 | 18 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/entertainment.m3u` |
+| Series | 11 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/series.m3u` |
+| Entertainment | 16 | 20 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/entertainment.m3u` |
 | Animation | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/animation.m3u` |
 | Business | 5 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/business.m3u` |
 | Classic | 2 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/classic.m3u` |
@@ -41,9 +41,9 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 10 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/culture.m3u` |
 | Education | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/education.m3u` |
 | Family | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/family.m3u` |
-| General | 107 | 165 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/general.m3u` |
+| General | 108 | 166 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/general.m3u` |
 | Lifestyle | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/lifestyle.m3u` |
-| Religious | 78 | 93 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/religious.m3u` |
+| Religious | 79 | 94 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/religious.m3u` |
 
 ## Included channels
 
@@ -80,6 +80,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Al Hayat TV | AlHayatTV.us | 720p | 1 |
 | Al Hiwar TV | AlHiwarTV.uk | 1080p | 1 |
 | Al Horreya TV | AlHorreyaTV.us | 1080p, 720p | 2 |
+| Al Insen TV | AlInsenTV.tn | 576p | 1 |
 | Al Iraqia | AlIraqia.iq | 1080p | 1 |
 | Al Iraqia News | AlIraqiaNews.iq | 720p | 1 |
 | Al Iraqia Sport | AlIraqiaSport.iq | 720p | 1 |
@@ -404,6 +405,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Nabaa TV | NabaaTV.lb | 720p | 3 |
 | Nablus TV | NablusTV.ps | 720p | 1 |
 | National Geographic Middle East | NationalGeographicMiddleEast.uk | 540p | 1 |
+| Nessma El Jadida | NessmaElJadida.tn | 720p | 1 |
 | News of the World | NewsoftheWorld.us | 720p | 1 |
 | Nick Jr. Arabia | NickJrArabia.ae | 1080p | 1 |
 | Nickelodeon Arabia | NickelodeonArabia.ae | 1080i | 1 |
@@ -522,4 +524,4 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Zagros TV | ZagrosTV.iq | 1080p, 720p | 2 |
 | Zarin TV | ZarinTV.us | 1080p | 1 |
 | Zee Aflam | ZeeAflam.ae | 1080p, 576p | 2 |
-| Zee Alwan | ZeeAlwan.ae | 1080p | 1 |
+| Zee Alwan | ZeeAlwan.ae | 1080p, 576p, 720p | 3 |

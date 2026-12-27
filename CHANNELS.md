@@ -2,11 +2,11 @@
 
 [← Farsi playlists and categories](playlists/fas/README.md) · [Other languages](DIRECTORY.md)
 
-**218 languages · 29 categories**
+**217 languages · 29 categories**
 
-**English: 2518 channels · 4477 stream entries · 3481 HD · 996 SD / unknown**
+**English: 2504 channels · 4456 stream entries · 3469 HD · 987 SD / unknown**
 
-**Farsi: 166 channels · 201 stream entries · 121 HD · 80 SD / unknown**
+**Farsi: 167 channels · 203 stream entries · 123 HD · 80 SD / unknown**
 
 Counts describe playlist entries, not verified live streams.
 
@@ -70,6 +70,7 @@ Generated from the published Farsi playlist. Alternative stream URLs can belong 
 | iFilm Persian | iFilmPersian.ir | 1080p, 576i | 2 |
 | Ilam TV | IlamTV.ir | 576p | 1 |
 | Imam Hussein TV 6 | ImamHusseinTV6.iq | 1080p | 1 |
+| IMAMHUSSEINTV1 | IMAMHUSSEINTV1.ir | 1080p | 2 |
 | Iran International | IranInternational.uk | 1080p, 720p | 5 |
 | Iran Jewish TV | IranJewishTV.ir | 720p | 1 |
 | Iran Nama | IranNama.fr | 576i | 1 |

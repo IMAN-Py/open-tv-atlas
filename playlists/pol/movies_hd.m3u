@@ -1,22 +1,7 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="AMCEurope.uk" tvg-name="AMC Europe" group-title="Movies" tvg-language="pol" tvg-quality="720p",AMC Europe
-http://edge02.cdn.omxx.net/live/pl/pl/unit/amc_hd/index.m3u8
-
-#EXTINF:-1 tvg-id="FILMBOXPlusEmotion.pl" tvg-name="FILMBOX+ Emotion" group-title="Movies" tvg-language="pol" tvg-quality="720p",FILMBOX+ Emotion
-http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_extra/index.m3u8
-
-#EXTINF:-1 tvg-id="FILMBOXPlusHits.pl" tvg-name="FILMBOX+ Hits" group-title="Movies" tvg-language="pol" tvg-quality="1080p",FILMBOX+ Hits
-http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_premium_hd/index.m3u8
-
-#EXTINF:-1 tvg-id="FILMBOXPlusOne.pl" tvg-name="FILMBOX+ One" group-title="Movies" tvg-language="pol" tvg-quality="1080p",FILMBOX+ One
-http://edge02.cdn.omxx.net/live/pl/pl/unit/kino_tv_fhd/index.m3u8
-
 #EXTINF:-1 tvg-id="HBO2.pl" tvg-name="HBO 2" group-title="Movies;Series" tvg-language="pol" tvg-quality="1080p",HBO 2
 http://185.227.34.179:8080/hbo-2-hd/index.m3u8
 
 #EXTINF:-1 tvg-id="HBO3.pl" tvg-name="HBO 3" group-title="Movies" tvg-language="pol" tvg-quality="1080p",HBO 3
 http://185.227.34.179:8080/hbo-3-hd/index.m3u8
-
-#EXTINF:-1 tvg-id="ParamountNetwork.pl" tvg-name="Paramount Network" group-title="Movies;Series" tvg-language="pol" tvg-quality="1080p",Paramount Network
-http://edge02.cdn.omxx.net/live/pl/pl/unit/paramount_channel_hd/index.m3u8
 

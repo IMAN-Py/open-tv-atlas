@@ -1,1 +1,7 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="AnimalPlanet.in" tvg-name="Animal Planet" group-title="Documentary" tvg-language="eng;hin;tam" tvg-quality="576p",Animal Planet
+http://45.251.32.131:8096/ANIMAL_PLANET/index.m3u8
+
+#EXTINF:-1 tvg-id="InvestigationDiscovery.in" tvg-name="Investigation Discovery" group-title="Documentary" tvg-language="eng;hin" tvg-quality="576p",Investigation Discovery
+http://45.251.32.131:8096/INVESTIGATION_DISCOVERY/index.m3u8
+

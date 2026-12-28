@@ -2,9 +2,6 @@
 #EXTINF:-1 tvg-id="CCTN47.ph" tvg-name="CCTN 47" group-title="Religious" tvg-language="tgl" tvg-quality="1080p",CCTN 47
 http://122.55.252.134:8443/live/bba5b536faeacb9b56a3239f1ee8e3b3/1.m3u8
 
-#EXTINF:-1 tvg-id="CinemaOneGlobal.ph" tvg-name="Cinema One Global" group-title="Movies" tvg-language="eng;tgl" tvg-quality="720p",Cinema One Global
-http://edge02.cdn.omxx.net/live/ar/ae/osn/c1/index.m3u8
-
 #EXTINF:-1 tvg-id="CLTV36.ph" tvg-name="CLTV 36" group-title="General" tvg-language="eng;pam;tgl" tvg-quality="720p",CLTV 36
 https://live.cltv36.tv:5443/LiveApp/streams/cltvlive.m3u8
 
@@ -28,9 +25,6 @@ https://cdn.vegasplus.us/vegas/mmn01/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SMNI.ph" tvg-name="SMNI" group-title="Uncategorized" tvg-language="tgl" tvg-quality="720p",SMNI
 https://stream.kdlc.click/hls/0/stream.m3u8
-
-#EXTINF:-1 tvg-id="TheFilipinoChannel.ph" tvg-name="The Filipino Channel" group-title="General" tvg-language="eng;tgl" tvg-quality="1080p",The Filipino Channel
-http://edge02.cdn.omxx.net/live/ar/ae/osn/tfc/index.m3u8
 
 #EXTINF:-1 tvg-id="VegasLifeTV.us" tvg-name="Vegas Life TV" group-title="General" tvg-language="eng;tgl" tvg-quality="1080p",Vegas Life TV
 https://cdn.vegasplus.us/vegas/vltv/playlist.m3u8

@@ -206,6 +206,9 @@ https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_Brasil.m
 #EXTINF:-1 tvg-id="Combate.br" tvg-name="Combate" group-title="Sports" tvg-language="por" tvg-quality="720p",Combate
 http://143.14.134.107/167/index.m3u8
 
+#EXTINF:-1 tvg-id="Combate.br" tvg-name="Combate" group-title="Sports" tvg-language="por" tvg-quality="1080p",Combate
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=960
+
 #EXTINF:-1 tvg-id="ComedyCentralPlutoTV.us" tvg-name="Comedy Central Pluto TV" group-title="Comedy" tvg-language="por" tvg-quality="720p",Comedy Central Pluto TV
 https://jmp2.uk/plu-5f357e91b18f0b00073583d2.m3u8
 
@@ -330,9 +333,6 @@ http://170.83.16.50/FISH_TV/index.m3u8
 #EXTINF:-1 tvg-id="FonteTV.br" tvg-name="Fonte TV" group-title="Religious" tvg-language="por" tvg-quality="1080p",Fonte TV
 http://flash.softhost.com.br:1935/fonte/fontetv/live.m3u8
 
-#EXTINF:-1 tvg-id="FoodNetworkEMEA.us" tvg-name="Food Network EMEA" group-title="Cooking" tvg-language="bul;ces;eng;hun;por;rus" tvg-quality="1080p",Food Network EMEA
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_food_network_hd/index.m3u8
-
 #EXTINF:-1 tvg-id="FoodNetworkLatinAmerica.us" tvg-name="Food Network Latin America" group-title="Cooking" tvg-language="por" tvg-quality="720p",Food Network Latin America
 https://cdn-6.nxplay.com.br/FOOD_NETWORK/index.m3u8
 
@@ -379,9 +379,6 @@ https://jmp2.uk/plu-620ff46e0a576e0007dc2f89.m3u8
 #EXTINF:-1 tvg-id="IMPDTVWorldwide.br" tvg-name="IMPD TV Worldwide" group-title="Religious" tvg-language="por" tvg-quality="1080p",IMPD TV Worldwide
 #EXTVLCOPT:http-referrer=https://igrejamundial.nuvemplay.live
 https://igrejamundial.nuvemplay.live/hls/stream.m3u8
-
-#EXTINF:-1 tvg-id="InvestigationDiscoveryEurope.us" tvg-name="Investigation Discovery Europe" group-title="Documentary" tvg-language="ara;bul;ces;eng;hun;por;rus;tur" tvg-quality="1080p",Investigation Discovery Europe
-http://edge02.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8
 
 #EXTINF:-1 tvg-id="ISTV.br" tvg-name="ISTV" group-title="Education" tvg-language="por" tvg-quality="720p",ISTV
 https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8

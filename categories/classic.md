@@ -4,7 +4,7 @@
 
 Browse live classic channels from the iptv-org collection. Use the worldwide M3U playlist or choose a language below. English appears first, followed by Farsi, then the other available languages.
 
-**81 channels · 105 stream entries**
+**79 channels · 102 stream entries**
 
 ## All languages
 
@@ -18,7 +18,7 @@ https://iman-py.github.io/open-tv-atlas/categories/classic.m3u
 
 | Language | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| [English](../playlists/eng/README.md) | 44 | 57 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/classic.m3u` |
+| [English](../playlists/eng/README.md) | 44 | 56 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/classic.m3u` |
 | [فارسی · Farsi / Persian](../playlists/fas/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/classic.m3u` |
 | [Arabic](../playlists/ara/README.md) | 2 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/classic.m3u` |
 | [Bengali](../playlists/ben/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/classic.m3u` |
@@ -27,7 +27,7 @@ https://iman-py.github.io/open-tv-atlas/categories/classic.m3u
 | [Chinese](../playlists/zho/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/classic.m3u` |
 | [Danish](../playlists/dan/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/classic.m3u` |
 | [Dutch](../playlists/nld/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/classic.m3u` |
-| [Hindi](../playlists/hin/README.md) | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/classic.m3u` |
+| [Hindi](../playlists/hin/README.md) | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/classic.m3u` |
 | [Italian](../playlists/ita/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/classic.m3u` |
 | [Latvian](../playlists/lav/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/lav/classic.m3u` |
 | [Norwegian](../playlists/nor/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/classic.m3u` |
@@ -35,7 +35,7 @@ https://iman-py.github.io/open-tv-atlas/categories/classic.m3u
 | [Romanian](../playlists/ron/README.md) | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/classic.m3u` |
 | [Russian](../playlists/rus/README.md) | 12 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/classic.m3u` |
 | [Spanish](../playlists/spa/README.md) | 8 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/classic.m3u` |
-| [Swedish](../playlists/swe/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/classic.m3u` |
+| [Swedish](../playlists/swe/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/classic.m3u` |
 
 ## How to use this playlist
 

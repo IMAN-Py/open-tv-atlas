@@ -230,3 +230,6 @@ https://wgtvdt3.lls.pbs.org/wgtvdt3-cmaf-hls.m3u8
 #EXTINF:-1 tvg-id="WorldChannel.us" tvg-name="World Channel" group-title="Education" tvg-language="eng" tvg-quality="1080p",World Channel
 https://world.lls.pbs.org/index.m3u8
 
+#EXTINF:-1 tvg-id="WorldChannel.us" tvg-name="World Channel" group-title="Education" tvg-language="eng" tvg-quality="720p",World Channel
+https://world.lls.pbs.org/index_720p.m3u8
+

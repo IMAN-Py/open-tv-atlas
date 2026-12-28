@@ -148,9 +148,6 @@ https://canalalphaju.vedge.infomaniak.com/livecast/ik:canalalphaju/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalAlphaNeuchatel.ch" tvg-name="Canal Alpha Neuchatel" group-title="Uncategorized" tvg-language="deu" tvg-quality="1080p",Canal Alpha Neuchatel
 https://canalalpha.vedge.infomaniak.com/livecast/ik:canalalpha/playlist.m3u8
 
-#EXTINF:-1 tvg-id="CartoonitoCEE.uk" tvg-name="Cartoonito CEE" group-title="Kids" tvg-language="deu" tvg-quality="576p",Cartoonito CEE
-http://edge02.cdn.omxx.net/live/de/de/unit/cartoonito/index.m3u8
-
 #EXTINF:-1 tvg-id="CCPlutoTV.de" tvg-name="CC Pluto TV" group-title="Comedy" tvg-language="deu" tvg-quality="720p",CC Pluto TV
 https://jmp2.uk/plu-5d4947590ba40f75dc29c26b.m3u8
 
@@ -195,9 +192,6 @@ https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8
 
 #EXTINF:-1 tvg-id="DieNeueZeitTV.ch" tvg-name="Die Neue Zeit TV" group-title="Religious" tvg-language="deu" tvg-quality="576p",Die Neue Zeit TV
 https://bild-und-ton.stream/die-neue-zeit-tv-live/smil:dnz-de.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="DisneyTV.de" tvg-name="Disney TV" group-title="Kids" tvg-language="deu" tvg-quality="576p",Disney TV
-https://wer.hopslan.com/disneyX/index.m3u8
 
 #EXTINF:-1 tvg-id="DMAX.de" tvg-name="DMAX" group-title="Lifestyle" tvg-language="deu" tvg-quality="576p",DMAX
 http://5.180.164.197:8080/DMAX/index.m3u8
@@ -368,9 +362,6 @@ https://1853185335.rsc.cdn77.org/K192/tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="kabeleins.de" tvg-name="kabel eins" group-title="Entertainment" tvg-language="deu" tvg-quality="576i",kabel eins
 https://dash4.antik.sk/live/test_kabel_eins_tizen/playlist.m3u8
-
-#EXTINF:-1 tvg-id="kabeleinsDoku.de" tvg-name="kabel eins Doku" group-title="Documentary" tvg-language="deu" tvg-quality="720p",kabel eins Doku
-https://wer.hopslan.com/dokuX/index.m3u8
 
 #EXTINF:-1 tvg-id="KaufBeiTV.de" tvg-name="KaufBei TV" group-title="Shop" tvg-language="deu" tvg-quality="576p",KaufBei TV
 https://api.alpaca.t62a.com/hls/9103/index.m3u8
@@ -771,9 +762,6 @@ https://jmp2.uk/plu-682453215c646751955e1204.m3u8
 #EXTINF:-1 tvg-id="ProSieben.de" tvg-name="ProSieben" group-title="Uncategorized" tvg-language="deu" tvg-quality="1080p",ProSieben
 https://dash4.antik.sk/live/test_pro_sieben_tizen/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ProSiebenMaxx.de" tvg-name="ProSieben Maxx" group-title="Uncategorized" tvg-language="deu" tvg-quality="576p",ProSieben Maxx
-https://wer.hopslan.com/pro7maxxX/index.m3u8
-
 #EXTINF:-1 tvg-id="PUNKTumFernsehen.de" tvg-name="PUNKTum Fernsehen" group-title="Uncategorized" tvg-language="deu" tvg-quality="1080p",PUNKTum Fernsehen
 http://58bd5b7a98e04.streamlock.net/medienasa-live/punktum_high/playlist.m3u8
 
@@ -908,9 +896,6 @@ https://dash4.antik.sk/live/test_rtl_zwei_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="RTLZwei.de" tvg-name="RTL Zwei" group-title="Uncategorized" tvg-language="deu" tvg-quality="540p",RTL Zwei
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtlzwei_ch/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-id="RTLZwei.de" tvg-name="RTL Zwei" group-title="Uncategorized" tvg-language="deu" tvg-quality="576p",RTL Zwei
-https://wer.hopslan.com/3/index.m3u8
-
 #EXTINF:-1 tvg-id="RTLup.de" tvg-name="RTLup" group-title="Uncategorized" tvg-language="deu" tvg-quality="576p",RTLup
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://w1.hopslan.com
@@ -960,9 +945,6 @@ https://bild-und-ton.stream/snj-de/snj-de.smil/.m3u8
 
 #EXTINF:-1 tvg-id="ServusTV.at" tvg-name="ServusTV" group-title="Movies" tvg-language="deu" tvg-quality="1080p",ServusTV
 https://stv-live.akamaized.net/hls/live/20001604/lingeoSTVATwebPri-MSL5/master.m3u8
-
-#EXTINF:-1 tvg-id="ServusTV.at" tvg-name="ServusTV" group-title="Movies" tvg-language="deu" tvg-quality="576p",ServusTV
-https://wer.hopslan.com/servuz1/index.m3u8
 
 #EXTINF:-1 tvg-id="sixx.de" tvg-name="sixx" group-title="Uncategorized" tvg-language="deu" tvg-quality="576i",sixx
 https://dash4.antik.sk/live/test_sixx_tizen/playlist.m3u8
@@ -1086,9 +1068,6 @@ https://jmp2.uk/plu-6054a9f4bc8a5f000771504c.m3u8
 #EXTVLCOPT:http-referrer=https://w1.hopslan.com/
 https://w1.hopslan.com/TELE50/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-id="TELE5.de" tvg-name="TELE 5" group-title="Uncategorized" tvg-language="deu;eng" tvg-quality="576p",TELE 5
-https://wer.hopslan.com/tele5X/index.m3u8
-
 #EXTINF:-1 tvg-id="TeleM1.ch" tvg-name="Tele M1" group-title="Uncategorized" tvg-language="deu" tvg-quality="720p",Tele M1
 https://cdnapisec.kaltura.com/p/1719221/sp/171922100/playManifest/entryId/1_ljzy3evp/format/applehttp/protocol/https/a.m3u8
 
@@ -1115,9 +1094,6 @@ https://5889e7d0d6e28.streamlock.net/tide-live/smil:livestream.smil/playlist.m3u
 
 #EXTINF:-1 tvg-id="TirolTV.at" tvg-name="Tirol TV" group-title="Uncategorized" tvg-language="deu" tvg-quality="720p",Tirol TV
 https://streaming14.huberwebmedia.at/LiveApp/streams/livestream.m3u8
-
-#EXTINF:-1 tvg-id="TLC.de" tvg-name="TLC" group-title="Lifestyle" tvg-language="deu" tvg-quality="576p",TLC
-https://wer.hopslan.com/tlcX/index.m3u8
 
 #EXTINF:-1 tvg-id="TV1Oberosterreich.at" tvg-name="TV 1 Oberosterreich" group-title="Uncategorized" tvg-language="deu" tvg-quality="1080p",TV 1 Oberosterreich
 https://streaming10.huberwebmedia.at/LiveApp/streams/238985177034727564068269_adaptive.m3u8
@@ -1156,9 +1132,6 @@ https://dash4.antik.sk/live/test_vox_tizen/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://w1.hopslan.com/
 https://w1.hopslan.com/VOXup0/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-id="Voxup.de" tvg-name="Voxup" group-title="Uncategorized" tvg-language="deu" tvg-quality="576p",Voxup
-https://wer.hopslan.com/5/index.m3u8
 
 #EXTINF:-1 tvg-id="W24.at" tvg-name="W24" group-title="Uncategorized" tvg-language="deu" tvg-quality="720p",W24
 https://ms01.w24.at/W24/smil:liveevent.smil/playlist.m3u8

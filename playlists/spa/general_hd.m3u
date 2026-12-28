@@ -1146,9 +1146,6 @@ https://ss2.tvrdomi.com:1936/digitalvision/digitalvision/playlist.m3u8
 #EXTINF:-1 tvg-id="DistritoTV.es" tvg-name="Distrito TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Distrito TV
 https://nlb2-live.emitstream.com/hls/3mn7wpcv7hbmxmdzaxap/master.m3u8
 
-#EXTINF:-1 tvg-id="DKISS.es" tvg-name="DKISS" group-title="General" tvg-language="spa" tvg-quality="1080p",DKISS
-http://edge02.cdn.omxx.net/live/es/es/unit/dkiss/index.m3u8
-
 #EXTINF:-1 tvg-id="DmodaChannel.bo" tvg-name="Dmoda Channel" group-title="General" tvg-language="spa" tvg-quality="1080p",Dmoda Channel
 https://master.tucableip.com/dmoda/index.m3u8
 
@@ -2520,9 +2517,6 @@ https://live4.telemicro.com.do/live/telecentrocast_1080p/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleCibaoHD.do" tvg-name="TeleCibaoHD" group-title="General" tvg-language="spa" tvg-quality="720p",TeleCibaoHD
 https://edge.essastream.com/telecibaotv/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-id="Telecinco.es" tvg-name="Telecinco" group-title="General" tvg-language="spa" tvg-quality="1080p",Telecinco
-http://edge02.cdn.omxx.net/live/es/es/unit/telecinco_fhd/index.m3u8
-
 #EXTINF:-1 tvg-id="TelecolorYurimaguas.pe" tvg-name="Telecolor Yurimaguas" group-title="General" tvg-language="spa" tvg-quality="720p",Telecolor Yurimaguas
 https://live.obslivestream.com/telecolormux/index.m3u8
 
@@ -2531,6 +2525,9 @@ https://streaming.grupomediosdelnorte.com:19360/telecomerciotv/telecomerciotv.m3
 
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-name="Telefe" group-title="General" tvg-language="spa" tvg-quality="720p",Telefe
 http://181.224.255.210:8001/play/a0q5
+
+#EXTINF:-1 tvg-id="TelefeInternacional.ar" tvg-name="Telefe Internacional" group-title="General" tvg-language="spa" tvg-quality="1080p",Telefe Internacional
+http://200.115.120.1:8000/play/ca016/index.m3u8
 
 #EXTINF:-1 tvg-id="Telefuturo.py" tvg-name="Telefuturo" group-title="General" tvg-language="spa" tvg-quality="1080p",Telefuturo
 http://158.172.217.18:8000/play/a0ns/index.m3u8

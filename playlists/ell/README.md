@@ -4,7 +4,7 @@
 
 Find free Greek live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**94 channels · 105 stream entries**
+**91 channels · 102 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/ell/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 105 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/all.m3u` |
-| HD | 79 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/hd.m3u` |
-| SD / unknown | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/sd.m3u` |
+| All channels | 102 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/all.m3u` |
+| HD | 77 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/hd.m3u` |
+| SD / unknown | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -28,16 +28,15 @@ Each list combines this language with a source category. Counts are stream entri
 | Sports | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/sports.m3u` |
 | Movies | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/movies.m3u` |
 | News | 15 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/news.m3u` |
-| Music | 10 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/music.m3u` |
-| Kids | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/kids.m3u` |
+| Music | 9 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/music.m3u` |
+| Kids | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/kids.m3u` |
 | Entertainment | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/entertainment.m3u` |
-| Animation | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/animation.m3u` |
+| Animation | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/animation.m3u` |
 | Culture | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/culture.m3u` |
 | General | 34 | 37 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/general.m3u` |
 | Legislative | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/legislative.m3u` |
 | Religious | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/religious.m3u` |
 | Shop | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/shop.m3u` |
-| Travel | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/travel.m3u` |
 
 ## Included channels
 
@@ -62,7 +61,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Baraza TV Relaxing | BarazaTVRelaxing.gr | 720p | 1 |
 | Best TV | BestTV.gr | 720p | 1 |
 | Blue Sky TV | BlueSkyTV.gr | 720p | 1 |
-| Cartoonito MENA | CartoonitoMENA.uk | 720p | 1 |
 | Center TV | CenterTV.gr | 1080p | 1 |
 | Channel 8 | Channel8.gr | 1080p | 1 |
 | Choice | Choice.gr | 1080p | 1 |
@@ -98,7 +96,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Kos TV | KosTV.gr | 720p | 1 |
 | Kriti TV | KritiTV.gr | 1080p | 1 |
 | Lepanto TV | LepantoTV.gr | 1080p | 1 |
-| Mad TV | MadTV.gr | 406p | 1 |
 | Mega News | MegaNews.gr | 720p | 1 |
 | Mesogeios TV | MesogeiosTV.gr | 720p | 1 |
 | Messatida TV | MessatidaTV.gr | 720p | 1 |
@@ -130,7 +127,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Telekriti | Telekriti.gr | 720p | 1 |
 | Thraki Net TV | ThrakiNetTV.gr | 1080p | 1 |
 | Top Channel | TopChannel.gr | 720p | 1 |
-| Travel Channel EMEA | TravelChannelEMEA.uk | 720p | 1 |
 | TRT | TRT.gr | 720p | 1 |
 | TV 100 | TV100.gr | 720p | 1 |
 | TV Creta | TVCreta.gr | 540p | 2 |

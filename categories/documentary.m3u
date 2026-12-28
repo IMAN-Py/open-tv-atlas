@@ -35,17 +35,17 @@ https://tv.alterna.ar/web/live.m3u8
 #EXTINF:-1 tvg-id="AmericanHeroesChannel.us" tvg-name="American Heroes Channel" group-title="Documentary" tvg-language="eng" tvg-quality="720p",American Heroes Channel
 http://23.237.104.106:8080/USA_AMERICAN_HEROES/index.m3u8
 
-#EXTINF:-1 tvg-id="AmericanHeroesChannel.us" tvg-name="American Heroes Channel" group-title="Documentary" tvg-language="eng" tvg-quality="1080p",American Heroes Channel
-http://edge02.cdn.omxx.net/live/en/us/unit/american_heroes_channel_hd/index.m3u8
+#EXTINF:-1 tvg-id="AnimalPlanet.in" tvg-name="Animal Planet" group-title="Documentary" tvg-language="eng;hin;tam" tvg-quality="576p",Animal Planet
+http://45.251.32.131:8096/ANIMAL_PLANET/index.m3u8
+
+#EXTINF:-1 tvg-id="AnimalPlanet.in" tvg-name="Animal Planet" group-title="Documentary" tvg-language="eng;hin;tam" tvg-quality="1080p",Animal Planet
+http://45.251.32.131:8096/ANIMAL_PLANET_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="AnimalPlanet.uk" tvg-name="Animal Planet" group-title="Documentary" tvg-language="eng" tvg-quality="720p",Animal Planet
 http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
 
 #EXTINF:-1 tvg-id="AnimalPlanet.us" tvg-name="Animal Planet" group-title="Documentary" tvg-language="eng" tvg-quality="720p",Animal Planet
 http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
-
-#EXTINF:-1 tvg-id="AnimalPlanetEurope.uk" tvg-name="Animal Planet Europe" group-title="Documentary" tvg-language="eng" tvg-quality="540p",Animal Planet Europe
-http://edge02.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="AnimalPlanetLatinAmerica.us" tvg-name="Animal Planet Latin America" group-title="Documentary" tvg-language="spa" tvg-quality="720p",Animal Planet Latin America
 http://15.204.246.24:8080/AnimalPlanetHD/index.m3u8
@@ -90,9 +90,6 @@ http://88.212.7.14/live/bbce_hun/index.m3u8
 #EXTINF:-1 tvg-id="BBCEarth.uk" tvg-name="BBC Earth" group-title="Documentary" tvg-language="cze" tvg-quality="576i",BBC Earth
 http://88.212.7.14/live/test_bbc_eartch_hevc/playlist.m3u8
 
-#EXTINF:-1 tvg-id="BBCEarth.uk" tvg-name="BBC Earth" group-title="Documentary" tvg-language="eng" tvg-quality="720p",BBC Earth
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8
-
 #EXTINF:-1 tvg-id="BBCEarth.uk" tvg-name="BBC Earth" group-title="Documentary" tvg-language="eng" tvg-quality="1080p",BBC Earth
 https://amg00793-amg00793c6-firetv-us-4067.playouts.now.amagi.tv/playlist.m3u8
 
@@ -110,6 +107,9 @@ https://pb-zjy36qhp8e8cz.akamaized.net/BBC_Earth_US.m3u8
 
 #EXTINF:-1 tvg-id="BBCEarth.uk" tvg-name="BBC Earth" group-title="Documentary" tvg-language="eng" tvg-quality="576i",BBC Earth
 https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/ert/usergenrx8ofzq1kr-got.htm
+
+#EXTINF:-1 tvg-id="BBCFour.uk" tvg-name="BBC Four" group-title="Culture;Documentary" tvg-language="eng" tvg-quality="1080p",BBC Four
+http://85.237.89.70:9590/uk-s/BBC-Four-HD/index.m3u8
 
 #EXTINF:-1 tvg-id="BBCFour.uk" tvg-name="BBC Four" group-title="Culture;Documentary" tvg-language="eng" tvg-quality="720p",BBC Four
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_four/live.livx/playlist.m3u8
@@ -163,9 +163,6 @@ https://emisja2.btb.j00r.us/iptv/session/4/live.m3u8
 
 #EXTINF:-1 tvg-id="BTBInfo.pl" tvg-name="BTB Info" group-title="Documentary;News" tvg-language="eng;pol" tvg-quality="1080p",BTB Info
 https://panel.btb.j00r.us/memfs/928cfb64-fed7-4c27-9937-f5ad72d9d73c.m3u8
-
-#EXTINF:-1 tvg-id="CanalPlusDocs.fr" tvg-name="Canal+ Docs" group-title="Documentary" tvg-language="fra" tvg-quality="1080p",Canal+ Docs
-http://edge02.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="CCTV9.cn" tvg-name="CCTV-9" group-title="Documentary" tvg-language="zho" tvg-quality="576i",CCTV-9
 https://xykt-fix.github.io/Y77.m3u8
@@ -415,9 +412,6 @@ https://streamer12.xploretv.si/__cl/cg:prod/__c/A1_SI_HISTORYHD_ott/__op/dash-de
 #EXTINF:-1 tvg-id="History.us" tvg-name="History" group-title="Documentary" tvg-language="eng" tvg-quality="720p",History
 http://212.5.144.156:8080/history/index.m3u8
 
-#EXTINF:-1 tvg-id="History.us" tvg-name="History" group-title="Documentary" tvg-language="eng" tvg-quality="360p",History
-http://edge02.cdn.omxx.net/live/en/us/unit/history/index.m3u8
-
 #EXTINF:-1 tvg-id="History2LatinAmerica.us" tvg-name="History 2 Latin America" group-title="Documentary" tvg-language="spa" tvg-quality="1080p",History 2 Latin America
 http://138.121.15.230:9002/HISTORY-2/index.m3u8
 
@@ -509,11 +503,14 @@ https://amg00711-zylo-amg00711c10-rakuten-fr-6731.playouts.now.amagi.tv/playlist
 #EXTINF:-1 tvg-id="InvestigationDiscovery.hu" tvg-name="Investigation Discovery" group-title="Documentary" tvg-language="ces;eng;hun" tvg-quality="576i",Investigation Discovery
 http://88.212.7.14/live/id_hun/index.m3u8
 
+#EXTINF:-1 tvg-id="InvestigationDiscovery.in" tvg-name="Investigation Discovery" group-title="Documentary" tvg-language="eng;hin" tvg-quality="576p",Investigation Discovery
+http://45.251.32.131:8096/INVESTIGATION_DISCOVERY/index.m3u8
+
+#EXTINF:-1 tvg-id="InvestigationDiscovery.in" tvg-name="Investigation Discovery" group-title="Documentary" tvg-language="eng;hin" tvg-quality="1080p",Investigation Discovery
+http://45.251.32.131:8096/INVESTIGATION_DISCOVERY_HD/index.m3u8
+
 #EXTINF:-1 tvg-id="InvestigationDiscovery.us" tvg-name="Investigation Discovery" group-title="Documentary" tvg-language="eng" tvg-quality="1080p",Investigation Discovery
 http://212.5.144.156:8080/id/index.m3u8
-
-#EXTINF:-1 tvg-id="InvestigationDiscoveryEurope.us" tvg-name="Investigation Discovery Europe" group-title="Documentary" tvg-language="ara;bul;ces;eng;hun;por;rus;tur" tvg-quality="1080p",Investigation Discovery Europe
-http://edge02.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8
 
 #EXTINF:-1 tvg-id="InvestigationDiscoveryLatinAmerica.us" tvg-name="Investigation Discovery Latin America" group-title="Documentary" tvg-language="spa" tvg-quality="1080p",Investigation Discovery Latin America
 http://38.250.174.39:8199/play/a03f/index.m3u8
@@ -539,9 +536,6 @@ http://31.148.48.15/Istoriya/index.m3u8
 #EXTINF:-1 tvg-id="Italiana.it" tvg-name="Italiana" group-title="Documentary" tvg-language="ita" tvg-quality="1080p",Italiana
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://d3k8wzt41aflvx.cloudfront.net/RAIScuola/Live.m3u8
-
-#EXTINF:-1 tvg-id="kabeleinsDoku.de" tvg-name="kabel eins Doku" group-title="Documentary" tvg-language="deu" tvg-quality="720p",kabel eins Doku
-https://wer.hopslan.com/dokuX/index.m3u8
 
 #EXTINF:-1 tvg-id="KarbalaDocumentary.iq" tvg-name="Karbala Documentary" group-title="Documentary;Religious" tvg-language="ara" tvg-quality="1080p",Karbala Documentary
 https://ktvlive.online/stream/hls/ch3.m3u8
@@ -675,9 +669,6 @@ https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oei
 #EXTINF:-1 tvg-id="NationalGeographic.ru" tvg-name="National Geographic" group-title="Documentary" tvg-language="rus" tvg-quality="1080p",National Geographic
 http://dtv.vol.net.ua/National_Geographic-HD/index.m3u8
 
-#EXTINF:-1 tvg-id="NationalGeographic.se" tvg-name="National Geographic" group-title="Documentary" tvg-language="swe" tvg-quality="1080p",National Geographic
-http://edge02.cdn.omxx.net/live/se/se/nat_geo/nat_geo/index.m3u8
-
 #EXTINF:-1 tvg-id="NationalGeographic.us" tvg-name="National Geographic" group-title="Documentary" tvg-language="eng" tvg-quality="720p",National Geographic
 http://212.5.144.156:8080/natgeo/index.m3u8
 
@@ -692,9 +683,6 @@ http://190.93.224.42/NAT-GEO/index.m3u8
 
 #EXTINF:-1 tvg-id="NationalGeographicLatinAmerica.us" tvg-name="National Geographic Latin America" group-title="Documentary" tvg-language="spa" tvg-quality="1080p",National Geographic Latin America
 http://38.250.174.39:8199/play/a03a/index.m3u8
-
-#EXTINF:-1 tvg-id="NationalGeographicMiddleEast.uk" tvg-name="National Geographic Middle East" group-title="Documentary" tvg-language="ara;eng" tvg-quality="540p",National Geographic Middle East
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="NationalGeographicWild.bg" tvg-name="National Geographic Wild" group-title="Documentary" tvg-language="bul" tvg-quality="576i",National Geographic Wild
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
@@ -728,9 +716,6 @@ http://dtv.vol.net.ua/Nat-Geo-Wild_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="NationalGeographicWild.us" tvg-name="National Geographic Wild" group-title="Documentary" tvg-language="eng" tvg-quality="1080p",National Geographic Wild
 http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8
-
-#EXTINF:-1 tvg-id="NationalGeographicWildMiddleEast.uk" tvg-name="National Geographic Wild Middle East" group-title="Documentary" tvg-language="eng" tvg-quality="720p",National Geographic Wild Middle East
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="NatureTime.ca" tvg-name="NatureTime" group-title="Documentary" tvg-language="spa" tvg-quality="1080p",NatureTime
 https://amg00090-amgnaturetimeemea-rakuten.amagi.tv/playlist.m3u8
@@ -779,12 +764,6 @@ https://jmp2.uk/plu-62cd9f1cda044a00077b8f41.m3u8
 
 #EXTINF:-1 tvg-id="OnTheCase.us" tvg-name="On The Case" group-title="Documentary" tvg-language="eng" tvg-quality="576i",On The Case
 https://jmp2.uk/plu-62cdad7b5c38c00007f566c2.m3u8
-
-#EXTINF:-1 tvg-id="OSNMezze.ae" tvg-name="OSN Mezze" group-title="Documentary" tvg-language="eng" tvg-quality="1080p",OSN Mezze
-http://edge02.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8
-
-#EXTINF:-1 tvg-id="OxygenTrueCrime.us" tvg-name="Oxygen True Crime" group-title="Documentary" tvg-language="eng" tvg-quality="720p",Oxygen True Crime
-http://edge02.cdn.omxx.net/live/en/us/unit/oxygen/index.m3u8
 
 #EXTINF:-1 tvg-id="PersianaDocs.fr" tvg-name="Persiana Docs" group-title="Documentary" tvg-language="fas" tvg-quality="720p",Persiana Docs
 https://scihls.persiana.live/hls/stream.m3u8
@@ -931,9 +910,6 @@ https://jmp2.uk/plu-677d3a424bd63600082f7baf.m3u8
 http://185.227.34.179:8080/polsat-viasat-history-hd/index.m3u8
 
 #EXTINF:-1 tvg-id="Reelz.us" tvg-name="Reelz" group-title="Documentary" tvg-language="eng" tvg-quality="720p",Reelz
-http://edge02.cdn.omxx.net/live/en/us/unit/reelz/index.m3u8
-
-#EXTINF:-1 tvg-id="Reelz.us" tvg-name="Reelz" group-title="Documentary" tvg-language="eng" tvg-quality="720p",Reelz
 https://a-cdn.klowdtv.com/live2/reelz_720p/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ReelzFamousInfamous.us" tvg-name="Reelz Famous & Infamous" group-title="Documentary" tvg-language="eng" tvg-quality="720p",Reelz Famous & Infamous
@@ -972,9 +948,6 @@ https://mumt04.tangotv.in/m18aqlK4SAFARITV/index.m3u8
 
 #EXTINF:-1 tvg-id="SensingMurder.us" tvg-name="Sensing Murder" group-title="Documentary" tvg-language="eng" tvg-quality="576i",Sensing Murder
 https://jmp2.uk/plu-5e9ed47c26ebb000074af566.m3u8
-
-#EXTINF:-1 tvg-id="SkyDocumentaries.it" tvg-name="Sky Documentaries" group-title="Documentary" tvg-language="ita" tvg-quality="1080p",Sky Documentaries
-http://edge02.cdn.omxx.net/live/it/it/unit/sky-documentaries/index.m3u8
 
 #EXTINF:-1 tvg-id="SmithsonianChannelPlutoTV.us" tvg-name="Smithsonian Channel Pluto TV" group-title="Documentary" tvg-language="por" tvg-quality="720p",Smithsonian Channel Pluto TV
 https://jmp2.uk/plu-6298bd10d88ef000073f16b7.m3u8
@@ -1027,9 +1000,6 @@ https://fast-channels.sinclairstoryline.com/THENEST/index.m3u8
 
 #EXTINF:-1 tvg-id="TRTBelgesel.tr" tvg-name="TRT Belgesel" group-title="Documentary" tvg-language="eng;tur" tvg-quality="720p",TRT Belgesel
 https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
-
-#EXTINF:-1 tvg-id="TV4Fakta.se" tvg-name="TV4 Fakta" group-title="Documentary" tvg-language="swe" tvg-quality="1080p",TV4 Fakta
-http://edge02.cdn.omxx.net/live/se/se/unit/tv4_fakta/index.m3u8
 
 #EXTINF:-1 tvg-id="UMSATVUInternacional.bo" tvg-name="UMSA TVU Internacional" group-title="Documentary;Education;Science" tvg-language="spa" tvg-quality="720p",UMSA TVU Internacional
 https://edge.enhdtv.com/8026/index.m3u8

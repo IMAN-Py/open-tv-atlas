@@ -20,9 +20,6 @@ https://9now-livestreams.akamaized.net/hls/live/2008311/gem-syd/master.m3u8
 #EXTINF:-1 tvg-id="9Go.au" tvg-name="9Go!" group-title="Entertainment;Kids" tvg-language="eng" tvg-quality="720p",9Go!
 https://9now-livestreams.akamaized.net/hls/live/2008312/go-syd/master.m3u8
 
-#EXTINF:-1 tvg-id="AE.us" tvg-name="A&E" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",A&E
-http://edge02.cdn.omxx.net/live/en/us/unit/a_and_e/index.m3u8
-
 #EXTINF:-1 tvg-id="ABCTVPlus.au" tvg-name="ABC TV Plus" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",ABC TV Plus
 https://c.mjh.nz/abc-tv-plus.m3u8
 
@@ -165,9 +162,6 @@ https://jmp2.uk/plu-65e97cd118036500082ed0ce.m3u8
 #EXTINF:-1 tvg-id="BestofTheDrewBarrymoreShow.us" tvg-name="Best of The Drew Barrymore Show" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",Best of The Drew Barrymore Show
 https://jmp2.uk/plu-6310cbee5a8ad300070fdb7c.m3u8
 
-#EXTINF:-1 tvg-id="BET.us" tvg-name="BET" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",BET
-http://edge02.cdn.omxx.net/live/en/us/unit/bet_hd/index.m3u8
-
 #EXTINF:-1 tvg-id="BETClassicsPlutoTV.us" tvg-name="BET Classics Pluto TV" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",BET Classics Pluto TV
 https://jmp2.uk/plu-60f85644a9493e0007a1f035.m3u8
 
@@ -206,9 +200,6 @@ https://jmp2.uk/plu-6176fd25e83a5f0007a464c9.m3u8
 
 #EXTINF:-1 tvg-id="BounceXL.us" tvg-name="Bounce XL" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Bounce XL
 https://pb-xp0ozx9lyqeiv.akamaized.net/BounceXL_US.m3u8
-
-#EXTINF:-1 tvg-id="Bravo.ca" tvg-name="Bravo" group-title="Entertainment;Lifestyle" tvg-language="eng" tvg-quality="1080p",Bravo
-http://edge02.cdn.omxx.net/live/en/us/unit/bravo/index.m3u8
 
 #EXTINF:-1 tvg-id="Bravo.us" tvg-name="Bravo" group-title="Entertainment;Lifestyle" tvg-language="eng" tvg-quality="720p",Bravo
 http://41.205.93.154/BRAVO/index.m3u8
@@ -321,9 +312,6 @@ http://212.5.144.156:8080/discovery/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.us" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Discovery Channel
 http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8
 
-#EXTINF:-1 tvg-id="DiscoveryChannel.us" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Discovery Channel
-http://edge02.cdn.omxx.net/live/en/us/unit/discovery_channel/index.m3u8
-
 #EXTINF:-1 tvg-id="DiscoveryChannelLatinAmerica.us" tvg-name="Discovery Channel Latin America" group-title="Entertainment" tvg-language="eng;spa" tvg-quality="1080p",Discovery Channel Latin America
 http://45.171.64.30:6060/play/a032/index.m3u8
 
@@ -333,14 +321,8 @@ http://85.237.89.159:3342/ar-s/Discovery-HD/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannelSoutheastAsia.sg" tvg-name="Discovery Channel Southeast Asia" group-title="Entertainment" tvg-language="eng;kor;vie;zho" tvg-quality="720p",Discovery Channel Southeast Asia
 http://antm.dynu.net:14285/rtp/232.84.1.47:8262
 
-#EXTINF:-1 tvg-id="DiscoveryFamilyMiddleEast.us" tvg-name="Discovery Family Middle East" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Discovery Family Middle East
-http://edge02.cdn.omxx.net/live/ar/ae/osn/osn_discovery_family/index.m3u8
-
 #EXTINF:-1 tvg-id="E.us" tvg-name="E!" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",E!
 http://23.237.104.106:8080/USA_E/index.m3u8
-
-#EXTINF:-1 tvg-id="E.us" tvg-name="E!" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",E!
-http://edge02.cdn.omxx.net/live/en/us/unit/e/index.m3u8
 
 #EXTINF:-1 tvg-id="ElRey.us" tvg-name="El Rey" group-title="Entertainment" tvg-language="eng" tvg-quality="480i",El Rey
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=1544
@@ -378,17 +360,11 @@ https://jmp2.uk/plu-61c19dcefbb4b50007d242e1.m3u8
 #EXTINF:-1 tvg-id="FORTTV.ug" tvg-name="FORT TV" group-title="Entertainment" tvg-language="eng" tvg-quality="480p",FORT TV
 https://fort.co-works.org/memfs/87017643-274a-4bc0-a786-7767a0d159c2.m3u8
 
-#EXTINF:-1 tvg-id="Fox.pl" tvg-name="Fox" group-title="Entertainment" tvg-language="eng" tvg-quality="576i",Fox
-http://edge02.cdn.omxx.net/live/pl/pl/fox/fox_hd/index.m3u8
-
 #EXTINF:-1 tvg-id="FrusnaVagar.se" tvg-name="Frusna Vagar" group-title="Entertainment" tvg-language="eng;swe" tvg-quality="720p",Frusna Vagar
 https://jmp2.uk/plu-61c19099bf8c520007a93cff.m3u8
 
 #EXTINF:-1 tvg-id="Fuse.us" tvg-name="Fuse" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Fuse
 http://23.237.104.106:8080/USA_FUSE/index.m3u8
-
-#EXTINF:-1 tvg-id="FX.ca" tvg-name="FX" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",FX
-http://edge02.cdn.omxx.net/live/en/us/unit/fxx_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="FX.us" tvg-name="FX" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",FX
 http://23.237.104.27:8080/USA_FX/index.m3u8
@@ -410,9 +386,6 @@ https://jmp2.uk/plu-62e90e8cb05d2b0007f10a61.m3u8
 
 #EXTINF:-1 tvg-id="GameShowCentral.us" tvg-name="Game Show Central" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",Game Show Central
 https://pb-bunear28tuvaw.akamaized.net/v1/gsn_gameshowchannnel_1/samsungheadend_us/latest/main/hls/playlist.m3u8
-
-#EXTINF:-1 tvg-id="GameShowNetwork.us" tvg-name="Game Show Network" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Game Show Network
-http://edge02.cdn.omxx.net/live/en/us/unit/game_show_network/index.m3u8
 
 #EXTINF:-1 tvg-id="GameShowNetwork.us" tvg-name="Game Show Network" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",Game Show Network
 https://a-cdn.klowdtv.com/live2/gsn_720p/playlist.m3u8
@@ -522,9 +495,6 @@ https://pb-tcsruiaw9dc0i.akamaized.net/Ion_Plus_US.m3u8
 http://23.237.104.106:8080/USA_ION/index.m3u8
 
 #EXTINF:-1 tvg-id="IONTV.us" tvg-name="ION TV" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",ION TV
-http://edge02.cdn.omxx.net/live/en/us/unit/ion_tv/index.m3u8
-
-#EXTINF:-1 tvg-id="IONTV.us" tvg-name="ION TV" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",ION TV
 https://pb-xhb3ic8b61whm.akamaized.net/Ion_US.m3u8
 
 #EXTINF:-1 tvg-id="IONTV.us" tvg-name="ION TV" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",ION TV
@@ -590,9 +560,6 @@ https://amg00779-latv-amg00779c1-cineverse-us-1746.playouts.now.amagi.tv/playlis
 #EXTINF:-1 tvg-id="LATV.us" tvg-name="LATV" group-title="Entertainment" tvg-language="eng;spa" tvg-quality="720p",LATV
 https://amg00779-latv-amg00779c1-klowdtv-us-2135.playouts.now.amagi.tv/playlist/amg00779-latvnetworkllc-latv-klowdtvus/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Lifetime.us" tvg-name="Lifetime" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Lifetime
-http://edge02.cdn.omxx.net/live/en/us/unit/lifetime/index.m3u8
-
 #EXTINF:-1 tvg-id="LiveMusic.us" tvg-name="Live Music" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",Live Music
 https://jmp2.uk/plu-5873fc21cad696fb37aa9054.m3u8
 
@@ -629,14 +596,8 @@ https://jmp2.uk/plu-687fea9a4fa995eff284a1c8.m3u8
 #EXTINF:-1 tvg-id="MBCAction.ae" tvg-name="MBC Action" group-title="Entertainment" tvg-language="ara;eng" tvg-quality="1080p",MBC Action
 http://185.9.2.18/chid_378/index.m3u8
 
-#EXTINF:-1 tvg-id="MBCAction.ae" tvg-name="MBC Action" group-title="Entertainment" tvg-language="ara;eng" tvg-quality="1080p",MBC Action
-http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_action/index.m3u8
-
 #EXTINF:-1 tvg-id="MBCAmerica.us" tvg-name="MBC America" group-title="Culture;Entertainment;Music" tvg-language="eng;kor" tvg-quality="1080p",MBC America
 https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/624ff8f9-db18-da92-4d42-896fa2ff3eb3/source/index.m3u8
-
-#EXTINF:-1 tvg-id="MBCPlusVariety.ae" tvg-name="MBC+ Variety" group-title="Entertainment" tvg-language="ara;eng" tvg-quality="1080p",MBC+ Variety
-http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8
 
 #EXTINF:-1 tvg-id="MCN6MainChannel.us" tvg-name="MCN6 Main Channel" group-title="Entertainment;General" tvg-language="eng" tvg-quality="1080p",MCN6 Main Channel
 https://d18fcxaqfnwjhj.cloudfront.net/CDN_Ingest/MCN6_MAIN.smil/Playlist.m3u8
@@ -681,9 +642,6 @@ http://85.237.89.70:9590/uk-s/MTV-Music/index.m3u8
 
 #EXTINF:-1 tvg-id="MTV.us" tvg-name="MTV" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",MTV
 http://23.237.104.106:8080/USA_MTV/index.m3u8
-
-#EXTINF:-1 tvg-id="MTV.us" tvg-name="MTV" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",MTV
-http://edge02.cdn.omxx.net/live/en/us/unit/mtv/index.m3u8
 
 #EXTINF:-1 tvg-id="MTVCatfish.us" tvg-name="MTV Catfish" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",MTV Catfish
 https://jmp2.uk/plu-64f8a2a23a0d700008a6ed7b.m3u8
@@ -733,17 +691,17 @@ https://blaze-fast-mystery-tv-ssai.simplestreamcdn.com/v1/master/774d979dd66704a
 #EXTINF:-1 tvg-id="MysteryTV.us" tvg-name="Mystery TV" group-title="Entertainment" tvg-language="eng" tvg-quality="576i",Mystery TV
 https://jmp2.uk/plu-61c4a09d6c959f0007189c93.m3u8
 
+#EXTINF:-1 tvg-id="NBCLXHome.us" tvg-name="NBC LX Home" group-title="Entertainment;Lifestyle" tvg-language="eng" tvg-quality="1080p",NBC LX Home
+https://dn7vkzd5khpp3.cloudfront.net/master.m3u8
+
 #EXTINF:-1 tvg-id="NBCLXHome.us" tvg-name="NBC LX Home" group-title="Entertainment;Lifestyle" tvg-language="eng" tvg-quality="720p",NBC LX Home
 https://dn7vkzd5khpp3.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-jnz0hbnuaajo2/b3d9d2ee-94c1-4de2-bb46-b1ed009f4f30/4.m3u8
 
 #EXTINF:-1 tvg-id="NBCLXHome.us" tvg-name="NBC LX Home" group-title="Entertainment;Lifestyle" tvg-language="eng" tvg-quality="1080p",NBC LX Home
-https://plex-xumoent-ch485-e7l5l.fast.nbcuni.com/live/master_5.m3u8
-
-#EXTINF:-1 tvg-id="NBCLX.us" tvg-name="NBCLX" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",NBCLX
-https://dn7vkzd5khpp3.cloudfront.net/master.m3u8
-
-#EXTINF:-1 tvg-id="NBCLX.us" tvg-name="NBCLX" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",NBCLX
 https://nbculocallive.akamaized.net/hls/live/2037096/lx/use1.m3u8
+
+#EXTINF:-1 tvg-id="NBCLXHome.us" tvg-name="NBC LX Home" group-title="Entertainment;Lifestyle" tvg-language="eng" tvg-quality="1080p",NBC LX Home
+https://plex-xumoent-ch485-e7l5l.fast.nbcuni.com/live/master_5.m3u8
 
 #EXTINF:-1 tvg-id="NHKWorldPremium.jp" tvg-name="NHK World Premium" group-title="Entertainment" tvg-language="eng;jpn;spa" tvg-quality="720p",NHK World Premium
 https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8

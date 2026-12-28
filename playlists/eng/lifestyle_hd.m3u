@@ -44,9 +44,6 @@ https://jmp2.uk/plu-63c6a1c46d126a000760b91c.m3u8
 #EXTINF:-1 tvg-id="Boligkobiblinde.se" tvg-name="Boligkob i blinde" group-title="Cooking;Lifestyle" tvg-language="dan;eng" tvg-quality="720p",Boligkob i blinde
 https://jmp2.uk/plu-63c6a27a4faf1c0007b48f7b.m3u8
 
-#EXTINF:-1 tvg-id="Bravo.ca" tvg-name="Bravo" group-title="Entertainment;Lifestyle" tvg-language="eng" tvg-quality="1080p",Bravo
-http://edge02.cdn.omxx.net/live/en/us/unit/bravo/index.m3u8
-
 #EXTINF:-1 tvg-id="Bravo.us" tvg-name="Bravo" group-title="Entertainment;Lifestyle" tvg-language="eng" tvg-quality="720p",Bravo
 http://41.205.93.154/BRAVO/index.m3u8
 
@@ -79,9 +76,6 @@ https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out
 
 #EXTINF:-1 tvg-id="HGTV.nz" tvg-name="HGTV" group-title="Lifestyle" tvg-language="eng" tvg-quality="1080p",HGTV
 https://mediapackage-sky-hgtv-source.fullscreen.nz/index.m3u8
-
-#EXTINF:-1 tvg-id="HGTVArabia.us" tvg-name="HGTV Arabia" group-title="Lifestyle" tvg-language="eng" tvg-quality="1080p",HGTV Arabia
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_hg_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="HGTVAsia.us" tvg-name="HGTV Asia" group-title="Lifestyle" tvg-language="eng" tvg-quality="1080p",HGTV Asia
 https://freem3u.xyz/api/live/play.m3u8?vid=99
@@ -137,8 +131,14 @@ https://jmp2.uk/plu-63e3b33e8795f300087e6a46.m3u8
 #EXTINF:-1 tvg-id="MonteCarloDigitalTelevision.fr" tvg-name="Monte Carlo Digital Television" group-title="Lifestyle" tvg-language="eng" tvg-quality="1080p",Monte Carlo Digital Television
 https://fl718492-exthls-p1.flovp.com/fl718492/live/live.m3u8
 
+#EXTINF:-1 tvg-id="NBCLXHome.us" tvg-name="NBC LX Home" group-title="Entertainment;Lifestyle" tvg-language="eng" tvg-quality="1080p",NBC LX Home
+https://dn7vkzd5khpp3.cloudfront.net/master.m3u8
+
 #EXTINF:-1 tvg-id="NBCLXHome.us" tvg-name="NBC LX Home" group-title="Entertainment;Lifestyle" tvg-language="eng" tvg-quality="720p",NBC LX Home
 https://dn7vkzd5khpp3.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-jnz0hbnuaajo2/b3d9d2ee-94c1-4de2-bb46-b1ed009f4f30/4.m3u8
+
+#EXTINF:-1 tvg-id="NBCLXHome.us" tvg-name="NBC LX Home" group-title="Entertainment;Lifestyle" tvg-language="eng" tvg-quality="1080p",NBC LX Home
+https://nbculocallive.akamaized.net/hls/live/2037096/lx/use1.m3u8
 
 #EXTINF:-1 tvg-id="NBCLXHome.us" tvg-name="NBC LX Home" group-title="Entertainment;Lifestyle" tvg-language="eng" tvg-quality="1080p",NBC LX Home
 https://plex-xumoent-ch485-e7l5l.fast.nbcuni.com/live/master_5.m3u8
@@ -221,11 +221,8 @@ https://jmp2.uk/plu-61c1a05ef30f5d0007e562f3.m3u8
 #EXTINF:-1 tvg-id="TLC.in" tvg-name="TLC" group-title="Lifestyle" tvg-language="eng;hin" tvg-quality="1080p",TLC
 http://45.251.32.131:8096/TLC_HD/index.m3u8
 
-#EXTINF:-1 tvg-id="TLC.us" tvg-name="TLC" group-title="Lifestyle" tvg-language="eng" tvg-quality="1080p",TLC
-http://edge02.cdn.omxx.net/live/en/us/unit/tlc/index.m3u8
-
-#EXTINF:-1 tvg-id="TLCArabia.us" tvg-name="TLC Arabia" group-title="Lifestyle" tvg-language="eng" tvg-quality="1080p",TLC Arabia
-http://edge02.cdn.omxx.net/live/ar/ae/osn/tlc/index.m3u8
+#EXTINF:-1 tvg-id="TLC.uk" tvg-name="TLC" group-title="Lifestyle" tvg-language="eng" tvg-quality="720p",TLC
+http://94.130.33.171:8089/37/index.m3u8
 
 #EXTINF:-1 tvg-id="YachtingTV.cz" tvg-name="Yachting TV" group-title="Lifestyle" tvg-language="eng" tvg-quality="1080p",Yachting TV
 https://streams2.sofast.tv/vglive-sk-461164/index.m3u8

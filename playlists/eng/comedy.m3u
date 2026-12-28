@@ -89,9 +89,6 @@ https://jmp2.uk/plu-66ba495ffe11e5000881f049.m3u8
 #EXTINF:-1 tvg-id="ClassicTVComedy.us" tvg-name="Classic TV Comedy" group-title="Comedy" tvg-language="eng" tvg-quality="480i",Classic TV Comedy
 https://jmp2.uk/plu-5f15e32b297f96000768f928.m3u8
 
-#EXTINF:-1 tvg-id="ComedyCentral.pl" tvg-name="Comedy Central" group-title="Comedy" tvg-language="eng" tvg-quality="720p",Comedy Central
-http://edge02.cdn.omxx.net/live/pl/pl/unit/comedy_central_fhd/index.m3u8
-
 #EXTINF:-1 tvg-id="ComedyCentral.se" tvg-name="Comedy Central" group-title="Comedy" tvg-language="dan;eng" tvg-quality="720p",Comedy Central
 https://jmp2.uk/plu-61c0989431084d0007eab12d.m3u8
 
@@ -103,9 +100,6 @@ http://85.237.89.70:9590/uk-s/Comedy-Central-HD/index.m3u8
 
 #EXTINF:-1 tvg-id="ComedyCentral.us" tvg-name="Comedy Central" group-title="Comedy" tvg-language="eng" tvg-quality="1080p",Comedy Central
 http://23.237.104.27:8080/USA_COMEDY_CENTRAL/index.m3u8
-
-#EXTINF:-1 tvg-id="ComedyCentral.us" tvg-name="Comedy Central" group-title="Comedy" tvg-language="eng" tvg-quality="1080p",Comedy Central
-http://edge02.cdn.omxx.net/live/en/us/unit/comedy_central/index.m3u8
 
 #EXTINF:-1 tvg-id="ComedyCentral.us" tvg-name="Comedy Central" group-title="Comedy" tvg-language="eng" tvg-quality="720p",Comedy Central
 https://jmp2.uk/plu-64f8a408bd341e000818fcda.m3u8
@@ -229,9 +223,6 @@ https://pb-w5ixcojas1swl.akamaized.net/playlist.m3u8
 
 #EXTINF:-1 tvg-id="FunnyAF.us" tvg-name="Funny AF" group-title="Comedy" tvg-language="eng" tvg-quality="480i",Funny AF
 https://jmp2.uk/plu-580e87ff497c73ba2f321dd3.m3u8
-
-#EXTINF:-1 tvg-id="HBOComedy.us" tvg-name="HBO Comedy" group-title="Comedy" tvg-language="eng" tvg-quality="1080p",HBO Comedy
-http://edge02.cdn.omxx.net/live/en/us/unit/hbo_comedy/index.m3u8
 
 #EXTINF:-1 tvg-id="HumorMill.us" tvg-name="Humor Mill" group-title="Comedy" tvg-language="eng" tvg-quality="1080p",Humor Mill
 https://damkf751d85s1.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/HumorMill-PLEX/152.m3u8
@@ -473,9 +464,6 @@ https://jmp2.uk/plu-663115d923e24f000843b49c.m3u8
 #EXTINF:-1 tvg-id="StarzComedy.us" tvg-name="Starz Comedy" group-title="Comedy" tvg-language="eng;spa" tvg-quality="1080p",Starz Comedy
 http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8
 
-#EXTINF:-1 tvg-id="StarzComedy.us" tvg-name="Starz Comedy" group-title="Comedy" tvg-language="eng;spa" tvg-quality="480p",Starz Comedy
-http://edge02.cdn.omxx.net/live/en/us/unit/starz_comedy/index.m3u8
-
 #EXTINF:-1 tvg-id="Telecyan.us" tvg-name="Telecyan" group-title="Comedy;Series" tvg-language="eng" tvg-quality="720p",Telecyan
 https://183.giatvcdn.com/giatvplayout7/giatv-211227/playlist.m3u8
 
@@ -497,15 +485,15 @@ https://jmp2.uk/plu-5c2d64ffbdf11b71587184b8.m3u8
 #EXTINF:-1 tvg-id="TVSComedyNetwork.us" tvg-name="TVS Comedy Network" group-title="Comedy" tvg-language="eng" tvg-quality="720p",TVS Comedy Network
 https://rpn.bozztv.com/gusa/gusa-tvscomedy/index.m3u8
 
+#EXTINF:-1 tvg-id="UDave.uk" tvg-name="U&Dave" group-title="Comedy" tvg-language="eng" tvg-quality="1080p",U&Dave
+http://85.237.89.70:9590/uk-s/Dave-HD/index.m3u8
+
 #EXTINF:-1 tvg-id="UniversalComedy.us" tvg-name="Universal Comedy" group-title="Comedy;Movies;Series" tvg-language="eng" tvg-quality="1080p",Universal Comedy
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcomedy/playlist.m3u8
 
 #EXTINF:-1 tvg-id="USANetwork.us" tvg-name="USA Network" group-title="Comedy;Movies;Series;Sports" tvg-language="eng" tvg-quality="720p",USA Network
 http://200.32.231.178/USA_NETWORK/index.m3u8
-
-#EXTINF:-1 tvg-id="USANetwork.us" tvg-name="USA Network" group-title="Comedy;Movies;Series;Sports" tvg-language="eng" tvg-quality="1080p",USA Network
-http://edge02.cdn.omxx.net/live/en/us/unit/usa_network/index.m3u8
 
 #EXTINF:-1 tvg-id="ViasatKinoComedy.ua" tvg-name="Viasat Kino Comedy" group-title="Comedy;Movies" tvg-language="eng;lat;rus" tvg-quality="576i",Viasat Kino Comedy
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36

@@ -451,12 +451,6 @@ https://rpn.bozztv.com/dvrfl03/iipctv/index.m3u8
 #EXTINF:-1 tvg-id="IIPCTV.ca" tvg-name="IIPC TV" group-title="Religious" tvg-language="eng" tvg-quality="480p",IIPC TV
 https://uni10rtmp.tulix.tv/iipctv/iipctv.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ImamHusseinTV3.iq" tvg-name="Imam Hussein TV 3" group-title="Religious" tvg-language="eng" tvg-quality="1080p",Imam Hussein TV 3
-http://en.imamhossaintv.com/live/ih3.m3u8
-
-#EXTINF:-1 tvg-id="ImamHusseinTV3.iq" tvg-name="Imam Hussein TV 3" group-title="Religious" tvg-language="eng" tvg-quality="1080p",Imam Hussein TV 3
-https://live.imamhossaintv.com/live/ih3.m3u8
-
 #EXTINF:-1 tvg-id="INCRadio.ph" tvg-name="INC Radio" group-title="Religious" tvg-language="eng;tgl" tvg-quality="1080p",INC Radio
 https://stream-243529.castr.net/6842a712b68c56f675d988f1/live_b60a96e056fc11f084c05f5d0649296b/rewind-1800.m3u8
 
@@ -513,6 +507,9 @@ https://livecdn.live247stream.com/joshua/tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="JTBSClassic.in" tvg-name="JTBS Classic" group-title="Culture;Religious" tvg-language="ben;eng" tvg-quality="480p",JTBS Classic
 https://jtbsclassic.dpdns.org/live.m3u8
+
+#EXTINF:-1 tvg-id="JustGospelTV.za" tvg-name="JustGospel TV" group-title="Religious" tvg-language="eng" tvg-quality="720p",JustGospel TV
+https://tv.justgospelrtv.co.za/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="KBSV231.us" tvg-name="KBSV 23.1" group-title="General;Religious" tvg-language="aii;eng" tvg-quality="720p",KBSV 23.1
 http://66.242.170.53/hls/live/temp/index.m3u8

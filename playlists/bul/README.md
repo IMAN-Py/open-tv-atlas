@@ -4,7 +4,7 @@
 
 Find free Bulgarian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**97 channels · 117 stream entries**
+**93 channels · 109 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/bul/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 117 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/all.m3u` |
-| HD | 40 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/hd.m3u` |
-| SD / unknown | 77 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/sd.m3u` |
+| All channels | 109 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/all.m3u` |
+| HD | 34 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/hd.m3u` |
+| SD / unknown | 75 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -29,8 +29,8 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 17 | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/movies.m3u` |
 | News | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/news.m3u` |
 | Music | 9 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/music.m3u` |
-| Kids | 8 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/kids.m3u` |
-| Documentary | 10 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/documentary.m3u` |
+| Kids | 7 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/kids.m3u` |
+| Documentary | 9 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/documentary.m3u` |
 | Series | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/series.m3u` |
 | Entertainment | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/entertainment.m3u` |
 | Animation | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/animation.m3u` |
@@ -38,16 +38,15 @@ Each list combines this language with a source category. Counts are stream entri
 | Business | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/business.m3u` |
 | Classic | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/classic.m3u` |
 | Comedy | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/comedy.m3u` |
-| Cooking | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/cooking.m3u` |
 | Culture | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/culture.m3u` |
 | Family | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/family.m3u` |
-| General | 12 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/general.m3u` |
+| General | 12 | 18 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/general.m3u` |
 | Legislative | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/legislative.m3u` |
 | Lifestyle | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/lifestyle.m3u` |
 | Outdoor | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/outdoor.m3u` |
 | Relax | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/relax.m3u` |
 | Religious | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/religious.m3u` |
-| Travel | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/travel.m3u` |
+| Travel | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/travel.m3u` |
 
 ## Included channels
 
@@ -64,10 +63,10 @@ Availability is not verified. Use your browser’s Find command to search this t
 | AXN CEE | AXNCEE.es | 576i | 1 |
 | AXN White | AXNWhite.us | 576i | 1 |
 | Bloomberg TV Bulgaria | BloombergTVBulgaria.bg | 576i | 1 |
-| BNT 1 | BNT1.bg | 1080p, 576i | 3 |
-| BNT 2 | BNT2.bg | 1080p, 576i | 3 |
-| BNT 3 | BNT3.bg | 1080p, 576i | 3 |
-| BNT 4 | BNT4.bg | 1080p, 576i | 3 |
+| BNT 1 | BNT1.bg | 1080p, 576i | 2 |
+| BNT 2 | BNT2.bg | 1080p, 576i | 2 |
+| BNT 3 | BNT3.bg | 1080p, 576i | 2 |
+| BNT 4 | BNT4.bg | 1080p, 576i | 2 |
 | BOX TV | BOXTV.bg | 576i | 1 |
 | bTV | bTV.bg | 576i, 576p | 2 |
 | bTV Action | bTVAction.bg | 576i | 1 |
@@ -89,7 +88,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Diema Sport | DiemaSport.bg | 1080p | 1 |
 | Discovery Channel | DiscoveryChannel.bg | 576i | 1 |
 | Disney Channel | DisneyChannel.bg | 576i | 2 |
-| Disney Junior | DisneyJunior.bg | 576p | 1 |
 | DSTV | DSTV.bg | 614p | 1 |
 | EbS | EbS.be | 1080p | 1 |
 | EbS+ | EbSPlus.be | 1080p | 1 |
@@ -101,13 +99,11 @@ Availability is not verified. Use your browser’s Find command to search this t
 | FILMBOX+ Emotion | FILMBOXPlusEmotion.pl | 576i | 1 |
 | FILMBOX+ Love &amp; Crime | FILMBOXPlusLoveCrime.pl | 576i | 1 |
 | FILMBOX+ One | FILMBOXPlusOne.pl | 576i | 1 |
-| Food Network EMEA | FoodNetworkEMEA.us | 1080p | 1 |
 | H2 | H2.bg | 576i | 1 |
 | History | History.bg | 576i | 1 |
 | Hit Mix Music | HitMixMusic.bg | 576i | 1 |
 | Hope Channel Bulgaria | HopeChannelBulgaria.bg | 1080p | 1 |
 | ID | ID.bg | 576i | 2 |
-| Investigation Discovery Europe | InvestigationDiscoveryEurope.us | 1080p | 1 |
 | Kanal 0 | Kanal0.bg | 576i | 1 |
 | Kino Nova | KinoNova.bg | 576i | 1 |
 | Light Channel | LightChannel.bg | 480p | 1 |
@@ -123,7 +119,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | MyZen TV | MyZenTV.fr | 720p | 1 |
 | National Geographic | NationalGeographic.bg | 576i | 1 |
 | National Geographic Wild | NationalGeographicWild.bg | 576i | 1 |
-| Nickelodeon | Nickelodeon.bg | 576i | 3 |
+| Nickelodeon | Nickelodeon.bg | 576i | 2 |
 | Nostalgia | Nostalgia.bg | 576i | 1 |
 | Nova | Nova.bg | 576i | 1 |
 | Nova News | NovaNews.bg | 576i | 1 |
@@ -140,13 +136,12 @@ Availability is not verified. Use your browser’s Find command to search this t
 | This is Bulgaria HD | ThisisBulgariaHD.bg | 1080p | 1 |
 | Tiankov Folk | TiankovFolk.bg | 576p | 1 |
 | Tiankov Orient Folk | TiankovOrientFolk.bg | 576p | 1 |
-| Travel Channel EMEA | TravelChannelEMEA.uk | 720p | 1 |
 | Travel TV | TravelTV.bg | 576p | 1 |
 | TV 1 | TV1.bg | 720p | 1 |
 | TV Rodina | TVRodina.bg | 1080p | 1 |
 | TV Shumen | TVShumen.bg | 576i | 1 |
 | TV Spravedliva Bulgariya | TVSpravedlivaBulgariya.bg | 576i | 1 |
-| TV Zagora | TVZagora.bg | 576p | 1 |
+| TV Zagora | TVZagora.bg | 1080p, 576p | 2 |
 | Viasat Explore | ViasatExplore.bg | 1080p | 1 |
 | Viasat History | ViasatHistory.bg | 1080p | 1 |
 | Viasat Kino | ViasatKino.ua | 576i | 1 |

@@ -4,7 +4,7 @@
 
 Find free Kurdish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**35 channels · 42 stream entries**
+**35 channels · 43 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/kur/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 42 | `https://iman-py.github.io/open-tv-atlas/playlists/kur/all.m3u` |
-| HD | 33 | `https://iman-py.github.io/open-tv-atlas/playlists/kur/hd.m3u` |
+| All channels | 43 | `https://iman-py.github.io/open-tv-atlas/playlists/kur/all.m3u` |
+| HD | 34 | `https://iman-py.github.io/open-tv-atlas/playlists/kur/hd.m3u` |
 | SD / unknown | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/kur/sd.m3u` |
 
 <a id="categories"></a>
@@ -25,7 +25,7 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| News | 8 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/kur/news.m3u` |
+| News | 8 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/kur/news.m3u` |
 | Music | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/kur/music.m3u` |
 | Kids | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/kur/kids.m3u` |
 | Entertainment | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/kur/entertainment.m3u` |
@@ -69,7 +69,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Ronahi TV | RonahiTV.sy | 1080p | 1 |
 | Rudaw TV | RudawTV.iq | 1080p | 2 |
 | Sercem TV | SercemTV.tr | 1080p | 1 |
-| Sterk TV | SterkTV.be | 1080p | 2 |
+| Sterk TV | SterkTV.be | 1080p | 3 |
 | TRT Kurdi | TRTKurdi.tr | 720p | 1 |
 | Waar TV | WaarTV.iq | 1080p | 2 |
 | West Azerbaijan TV | WestAzerbaijanTV.ir | 576p | 1 |

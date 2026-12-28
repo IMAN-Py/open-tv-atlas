@@ -14,9 +14,6 @@ http://151.0.207.99:1935/AlmaTv/AlmaTv/playlist.m3u8
 #EXTINF:-1 tvg-id="AlmaTV.it" tvg-name="Alma TV" group-title="Lifestyle" tvg-language="ita" tvg-quality="576i",Alma TV
 http://80.79.6.221:25461/smash/public/27
 
-#EXTINF:-1 tvg-id="AMCLiving.es" tvg-name="AMC Living" group-title="Lifestyle;Travel" tvg-language="spa" tvg-quality="1080p",AMC Living
-http://edge02.cdn.omxx.net/live/es/es/unit/decasa/index.m3u8
-
 #EXTINF:-1 tvg-id="AntenaMonden.ro" tvg-name="Antena Monden" group-title="Lifestyle" tvg-language="ron" tvg-quality="720p",Antena Monden
 https://stream1.antenaplay.ro/live/AntenaMonden/playlist.m3u8
 
@@ -101,9 +98,6 @@ https://jmp2.uk/plu-63c6a1c46d126a000760b91c.m3u8
 #EXTINF:-1 tvg-id="Boligkobiblinde.se" tvg-name="Boligkob i blinde" group-title="Cooking;Lifestyle" tvg-language="dan;eng" tvg-quality="720p",Boligkob i blinde
 https://jmp2.uk/plu-63c6a27a4faf1c0007b48f7b.m3u8
 
-#EXTINF:-1 tvg-id="Bravo.ca" tvg-name="Bravo" group-title="Entertainment;Lifestyle" tvg-language="eng" tvg-quality="1080p",Bravo
-http://edge02.cdn.omxx.net/live/en/us/unit/bravo/index.m3u8
-
 #EXTINF:-1 tvg-id="Bravo.us" tvg-name="Bravo" group-title="Entertainment;Lifestyle" tvg-language="eng" tvg-quality="720p",Bravo
 http://41.205.93.154/BRAVO/index.m3u8
 
@@ -118,9 +112,6 @@ https://arkyvbre1g.zoeweb.tv/fiocruz/fiocruz.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CanalSaude.br" tvg-name="Canal Saude" group-title="Education;Lifestyle" tvg-language="por" tvg-quality="480i",Canal Saude
 https://eitv7.cdn.broadpeak.io/account351-i1495/event/canalsaude/format720p.m3u8
-
-#EXTINF:-1 tvg-id="CBCSofra.eg" tvg-name="CBC Sofra" group-title="Lifestyle" tvg-language="ara" tvg-quality="1080p",CBC Sofra
-http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc_sofra/index.m3u8
 
 #EXTINF:-1 tvg-id="CCTV12.cn" tvg-name="CCTV-12" group-title="Lifestyle" tvg-language="zho" tvg-quality="720p",CCTV-12
 http://74.91.26.218:82/live/cctv12hd.m3u8
@@ -181,9 +172,6 @@ https://op-group1-swiftservehd-1.dens.tv/h/h246/index.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryHomeHealthLatinAmerica.mx" tvg-name="Discovery Home & Health Latin America" group-title="Lifestyle" tvg-language="spa" tvg-quality="480i",Discovery Home & Health Latin America
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
-
-#EXTINF:-1 tvg-id="Divinity.es" tvg-name="Divinity" group-title="Lifestyle" tvg-language="spa" tvg-quality="720p",Divinity
-http://edge02.cdn.omxx.net/live/es/es/unit/divinity/index.m3u8
 
 #EXTINF:-1 tvg-id="DMAX.de" tvg-name="DMAX" group-title="Lifestyle" tvg-language="deu" tvg-quality="576p",DMAX
 http://5.180.164.197:8080/DMAX/index.m3u8
@@ -263,9 +251,6 @@ https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HL
 #EXTINF:-1 tvg-id="FashionTVSecrets.fr" tvg-name="FashionTV Secrets" group-title="Lifestyle" tvg-language="eng" tvg-quality="1080p",FashionTV Secrets
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=67c0c39764ad6f7dab07aa0b&AV_APPNAME=[ADS.APP_NAME]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_CCPA=[ADS.US_PRIVACY]&AV_CLIENT_SECTION=ftv_secrets&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_CAT=IAB7&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_EPISODE=&AV_CONTENT_GENRE=fashion+and+lifestyle&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_KEYWORDS=&AV_CONTENT_LANGUAGE=en&AV_CONTENT_LENGTH=&AV_CONTENT_NETWORK=&AV_CONTENT_PROVIDER=FTV&AV_CONTENT_RATING=R&AV_CONTENT_SEASON=&AV_CONTENT_SERIES=&AV_CONTENT_TITLE=&AV_CONTENT_URL=&AV_DNT=[ADS.DNT]&AV_GDPR=[ADS.GDPR]&AV_HEIGHT=[ADS.H]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_OSVERS=[ADS.DEVICE_OSV]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_VAUTH=[ADS.VAUTH]&AV_WIDTH=[ADS.W]&Content_Id=[ADS.ADS_CONTENTID]&ads.vidaa_ads_param=1191723366&cb=[CACHEBUSTER]&content_channel_name=ftv+-fashiontv+Secrets&content_livestream=1
 
-#EXTINF:-1 tvg-id="FEM.no" tvg-name="FEM" group-title="Lifestyle" tvg-language="nor" tvg-quality="1080p",FEM
-http://edge02.cdn.omxx.net/live/no/no/unit/fem/index.m3u8
-
 #EXTINF:-1 tvg-id="FoodFood.in" tvg-name="Food Food" group-title="Cooking;Lifestyle" tvg-language="hin" tvg-quality="576p",Food Food
 https://cdn.pishow.tv/ott/live/267/master.m3u8
 
@@ -312,6 +297,9 @@ https://srv.webtvmanager.fr:3697/stream/play.m3u8
 #EXTINF:-1 tvg-id="HangulatTV.hu" tvg-name="Hangulat TV" group-title="Lifestyle" tvg-language="hun" tvg-quality="720p",Hangulat TV
 https://iptv01.eurocable.co.hu/EC-HANGULATTV/index.m3u8
 
+#EXTINF:-1 tvg-id="HarbinLifestyleChannel.cn" tvg-name="Harbin Lifestyle Channel" group-title="Lifestyle" tvg-language="zho" tvg-quality="576i",Harbin Lifestyle Channel
+http://livenew.bingchengxinwen.cn/shpd_sd/sd/live.m3u8
+
 #EXTINF:-1 tvg-id="HGTV.de" tvg-name="HGTV" group-title="Lifestyle" tvg-language="deu" tvg-quality="576i",HGTV
 http://46.244.99.71:8181/stream/18/index.m3u8
 
@@ -326,9 +314,6 @@ https://mediapackage-sky-hgtv-source.fullscreen.nz/index.m3u8
 
 #EXTINF:-1 tvg-id="HGTV.ro" tvg-name="HGTV" group-title="Lifestyle" tvg-language="eng" tvg-quality="576i",HGTV
 https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/hgtivi/usergenx3kly4rnd.m3u8
-
-#EXTINF:-1 tvg-id="HGTVArabia.us" tvg-name="HGTV Arabia" group-title="Lifestyle" tvg-language="eng" tvg-quality="1080p",HGTV Arabia
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_hg_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="HGTVAsia.us" tvg-name="HGTV Asia" group-title="Lifestyle" tvg-language="eng" tvg-quality="1080p",HGTV Asia
 https://freem3u.xyz/api/live/play.m3u8?vid=99
@@ -439,8 +424,14 @@ https://fl718492-exthls-p1.flovp.com/fl718492/live/live.m3u8
 #EXTINF:-1 tvg-id="MRTVFarmer.mm" tvg-name="MRTV Farmer" group-title="Documentary;Lifestyle" tvg-language="mya" tvg-quality="480i",MRTV Farmer
 https://mrtvott.com/cache/MRTV-FARMER/master.m3u8
 
+#EXTINF:-1 tvg-id="NBCLXHome.us" tvg-name="NBC LX Home" group-title="Entertainment;Lifestyle" tvg-language="eng" tvg-quality="1080p",NBC LX Home
+https://dn7vkzd5khpp3.cloudfront.net/master.m3u8
+
 #EXTINF:-1 tvg-id="NBCLXHome.us" tvg-name="NBC LX Home" group-title="Entertainment;Lifestyle" tvg-language="eng" tvg-quality="720p",NBC LX Home
 https://dn7vkzd5khpp3.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-jnz0hbnuaajo2/b3d9d2ee-94c1-4de2-bb46-b1ed009f4f30/4.m3u8
+
+#EXTINF:-1 tvg-id="NBCLXHome.us" tvg-name="NBC LX Home" group-title="Entertainment;Lifestyle" tvg-language="eng" tvg-quality="1080p",NBC LX Home
+https://nbculocallive.akamaized.net/hls/live/2037096/lx/use1.m3u8
 
 #EXTINF:-1 tvg-id="NBCLXHome.us" tvg-name="NBC LX Home" group-title="Entertainment;Lifestyle" tvg-language="eng" tvg-quality="1080p",NBC LX Home
 https://plex-xumoent-ch485-e7l5l.fast.nbcuni.com/live/master_5.m3u8
@@ -453,9 +444,6 @@ https://cdn.pishow.tv/ott/live/1285/master.m3u8
 
 #EXTINF:-1 tvg-id="NDTVGoodTimes.in" tvg-name="NDTV Good Times" group-title="Lifestyle" tvg-language="eng;hin;tam" tvg-quality="396p",NDTV Good Times
 https://d2gvyg6lvauoko.cloudfront.net/230226/ndtvgoodtimes/chunks.m3u8
-
-#EXTINF:-1 tvg-id="Nova.es" tvg-name="Nova" group-title="Lifestyle" tvg-language="spa" tvg-quality="1080p",Nova
-http://edge02.cdn.omxx.net/live/es/es/unit/nova_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="NowMediaTelevision.us" tvg-name="NowMedia Television" group-title="Lifestyle;News" tvg-language="spa" tvg-quality="1080p",NowMedia Television
 https://stream-204968.castr.net/64e0c91d08bff3041638aee3/live_a16fa020f4c411f09ddaa1978319689a/index.m3u8
@@ -604,9 +592,6 @@ https://pb-gxzycliwq14lw.akamaized.net/Jamie_Oliver.m3u8
 #EXTINF:-1 tvg-id="TilMiddagHos.se" tvg-name="Til Middag Hos" group-title="Cooking;Lifestyle" tvg-language="dan;eng" tvg-quality="720p",Til Middag Hos
 https://jmp2.uk/plu-61c1a05ef30f5d0007e562f3.m3u8
 
-#EXTINF:-1 tvg-id="TLC.de" tvg-name="TLC" group-title="Lifestyle" tvg-language="deu" tvg-quality="576p",TLC
-https://wer.hopslan.com/tlcX/index.m3u8
-
 #EXTINF:-1 tvg-id="TLC.hu" tvg-name="TLC" group-title="Lifestyle" tvg-language="eng;hun" tvg-quality="576i",TLC
 http://88.212.7.14/live/tlc_hungary/index.m3u8
 
@@ -619,11 +604,8 @@ http://45.251.32.131:8096/TLC_HD/index.m3u8
 #EXTINF:-1 tvg-id="TLC.ro" tvg-name="TLC" group-title="Lifestyle" tvg-language="ron" tvg-quality="576i",TLC
 http://91.235.165.117:8001/play/a08f/index.m3u8
 
-#EXTINF:-1 tvg-id="TLC.us" tvg-name="TLC" group-title="Lifestyle" tvg-language="eng" tvg-quality="1080p",TLC
-http://edge02.cdn.omxx.net/live/en/us/unit/tlc/index.m3u8
-
-#EXTINF:-1 tvg-id="TLCArabia.us" tvg-name="TLC Arabia" group-title="Lifestyle" tvg-language="eng" tvg-quality="1080p",TLC Arabia
-http://edge02.cdn.omxx.net/live/ar/ae/osn/tlc/index.m3u8
+#EXTINF:-1 tvg-id="TLC.uk" tvg-name="TLC" group-title="Lifestyle" tvg-language="eng" tvg-quality="720p",TLC
+http://94.130.33.171:8089/37/index.m3u8
 
 #EXTINF:-1 tvg-id="TLCLatinAmerica.us" tvg-name="TLC Latin America" group-title="Lifestyle" tvg-language="spa" tvg-quality="1080p",TLC Latin America
 http://38.134.250.110:8000/play/a00n/index.m3u8

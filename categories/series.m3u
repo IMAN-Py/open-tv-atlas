@@ -223,9 +223,6 @@ https://jmp2.uk/plu-62bc1784120ba80007935aaa.m3u8
 #EXTVLCOPT:http-referrer=https://awtv.com.br
 https://awtv.nuvemplay.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="AXNAsia.sg" tvg-name="AXN Asia" group-title="Movies;Series" tvg-language="ind" tvg-quality="720p",AXN Asia
-http://103.165.207.108:8000/play/a00n/index.m3u8
-
 #EXTINF:-1 tvg-id="AXNAsia.sg" tvg-name="AXN Asia" group-title="Movies;Series" tvg-language="vie" tvg-quality="720p",AXN Asia
 http://antm.dynu.net:14285/rtp/232.84.1.14:8058
 
@@ -281,15 +278,6 @@ https://jmp2.uk/plu-672e1634e482950008c759a5.m3u8
 #EXTINF:-1 tvg-id="Becker.se" tvg-name="Becker" group-title="Classic;Series" tvg-language="eng;swe" tvg-quality="720p",Becker
 https://jmp2.uk/plu-672e16f5daad7f0008929a0d.m3u8
 
-#EXTINF:-1 tvg-id="beINDrama1.qa" tvg-name="beIN Drama 1" group-title="Series" tvg-language="ara" tvg-quality="720p",beIN Drama 1
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_drama_hd/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSeries1.qa" tvg-name="beIN Series 1" group-title="Series" tvg-language="ara" tvg-quality="720p",beIN Series 1
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSeries2.qa" tvg-name="beIN Series 2" group-title="Series" tvg-language="ara" tvg-quality="720p",beIN Series 2
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8
-
 #EXTINF:-1 tvg-id="BET.se" tvg-name="BET" group-title="Series" tvg-language="eng;swe" tvg-quality="720p",BET
 https://jmp2.uk/plu-61c187ef1efe1b0007571711.m3u8
 
@@ -337,9 +325,6 @@ https://jmp2.uk/plu-6964b9e19bf57be1537fc7d7.m3u8
 
 #EXTINF:-1 tvg-id="CagneyLacey.de" tvg-name="Cagney & Lacey" group-title="Series" tvg-language="eng" tvg-quality="720p",Cagney & Lacey
 https://jmp2.uk/plu-6960c5a906d76f50db2816dc.m3u8
-
-#EXTINF:-1 tvg-id="CBCDrama.eg" tvg-name="CBC Drama" group-title="Series" tvg-language="ara" tvg-quality="1080p",CBC Drama
-http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8
 
 #EXTINF:-1 tvg-id="CelebrityNameGame.us" tvg-name="Celebrity Name Game" group-title="Series" tvg-language="eng" tvg-quality="1080p",Celebrity Name Game
 https://amg00353-amg00353c19-xumo-us-2608.playouts.now.amagi.tv/lionsgate-clbng/playlist.m3u8
@@ -493,9 +478,6 @@ https://amg00353-amg00353c40-xumo-us-4839.playouts.now.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="DiffrentStrokesArnold.us" tvg-name="Diff'rent Strokes Arnold" group-title="Series" tvg-language="por" tvg-quality="480i",Diff'rent Strokes Arnold
 https://jmp2.uk/plu-61f1d27a189ed10007b7393e.m3u8
-
-#EXTINF:-1 tvg-id="DMCDrama.eg" tvg-name="DMC Drama" group-title="Series" tvg-language="ara" tvg-quality="1080p",DMC Drama
-http://edge02.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8
 
 #EXTINF:-1 tvg-id="DocMartin.us" tvg-name="Doc Martin" group-title="Series" tvg-language="eng" tvg-quality="720p",Doc Martin
 https://jmp2.uk/plu-62e922f6675f71000736db3b.m3u8
@@ -764,6 +746,9 @@ https://streaming.onnethn.com/HBO2/playlist.m3u8
 
 #EXTINF:-1 tvg-id="HBO3CentralEurope.hu" tvg-name="HBO 3 Central Europe" group-title="Movies;Series" tvg-language="hun" tvg-quality="1080p",HBO 3 Central Europe
 http://141.94.193.53/HBO3_HD/index.m3u8
+
+#EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us" tvg-name="HBO Xtreme Latin America" group-title="Movies;Series" tvg-language="spa" tvg-quality="720p",HBO Xtreme Latin America
+http://15.204.246.24:8080/HBOXTREMEHD/index.m3u8
 
 #EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us" tvg-name="HBO Xtreme Latin America" group-title="Movies;Series" tvg-language="spa" tvg-quality="480i",HBO Xtreme Latin America
 http://181.78.61.202:8000/play/a02a
@@ -1257,9 +1242,6 @@ https://samsungau-nosey-intl-1-samsungau-50d5x.amagi.tv/playlist/samsungau-nosey
 #EXTINF:-1 tvg-id="NovelaChannel.ci" tvg-name="Novela Channel" group-title="Series" tvg-language="fra" tvg-quality="720p",Novela Channel
 https://video1.getstreamhosting.com:1936/8284/8284/playlist.m3u8
 
-#EXTINF:-1 tvg-id="NovelasTV.fr" tvg-name="Novelas TV" group-title="Series" tvg-language="fra" tvg-quality="1080p",Novelas TV
-http://edge02.cdn.omxx.net/live/fr/fr/unit/novelas_tv_hd/index.m3u8
-
 #EXTINF:-1 tvg-id="Novelisima.us" tvg-name="Novelisima" group-title="Series" tvg-language="spa" tvg-quality="1080p",Novelisima
 http://138.59.177.78:9999/play/a0gg/index.m3u8
 
@@ -1293,9 +1275,6 @@ https://linear-1287.frequency.stream/mt/vizio/1287/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="ONPhimViet.vn" tvg-name="ON Phim Viet" group-title="Series" tvg-language="vie" tvg-quality="1080p",ON Phim Viet
 https://vmttv.dpdns.org/tv360?id=175
 
-#EXTINF:-1 tvg-id="OSNSeriesPrime.ae" tvg-name="OSN Series Prime" group-title="Series" tvg-language="eng" tvg-quality="1080p",OSN Series Prime
-http://edge02.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8
-
 #EXTINF:-1 tvg-id="OuterSphere.us" tvg-name="OuterSphere" group-title="Movies;Series" tvg-language="eng" tvg-quality="1080p",OuterSphere
 https://amg00353-amg00353c17-vizio-us-2569.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-outersphere-vizious/playlist.m3u8
 
@@ -1310,9 +1289,6 @@ https://jmp2.uk/plu-66c638726838ee00085ac20d.m3u8
 
 #EXTINF:-1 tvg-id="ParamountNetwork.nl" tvg-name="Paramount Network" group-title="Movies;Series" tvg-language="nld" tvg-quality="576i",Paramount Network
 http://195.184.91.188:8080/play/14/index.m3u8
-
-#EXTINF:-1 tvg-id="ParamountNetwork.pl" tvg-name="Paramount Network" group-title="Movies;Series" tvg-language="pol" tvg-quality="1080p",Paramount Network
-http://edge02.cdn.omxx.net/live/pl/pl/unit/paramount_channel_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="ParamountNetwork.us" tvg-name="Paramount Network" group-title="Movies;Series" tvg-language="eng" tvg-quality="1080p",Paramount Network
 http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
@@ -1358,9 +1334,6 @@ https://cdn-dvr.ntv.ru/Perviy_otdel/index.m3u8
 
 #EXTINF:-1 tvg-id="Pes.ru" tvg-name="Pes" group-title="Series" tvg-language="rus" tvg-quality="1080p",Pes
 https://cdn-dvr.ntv.ru/Pes/index.m3u8
-
-#EXTINF:-1 tvg-id="PlanetePlusCrime.fr" tvg-name="Planete+ Crime" group-title="Series" tvg-language="fra" tvg-quality="1080p",Planete+ Crime
-http://edge02.cdn.omxx.net/live/fr/fr/unit/plan_te_crime/index.m3u8
 
 #EXTINF:-1 tvg-id="PlutoClassicMovieWesterns.us" tvg-name="Pluto Classic Movie Westerns" group-title="Movies;Series" tvg-language="eng" tvg-quality="720p",Pluto Classic Movie Westerns
 https://jmp2.uk/plu-66dad50215d2c60008d7afbd.m3u8
@@ -1667,20 +1640,11 @@ https://jmp2.uk/plu-5f8ed2d1c34c2300073bf02c.m3u8
 #EXTINF:-1 tvg-id="Shef.ru" tvg-name="Shef" group-title="Series" tvg-language="rus" tvg-quality="1080p",Shef
 https://cdn-dvr.ntv.ru/Shef/index.m3u8
 
-#EXTINF:-1 tvg-id="Showtime2.us" tvg-name="Showtime 2" group-title="Movies;Series" tvg-language="eng" tvg-quality="480p",Showtime 2
-http://edge02.cdn.omxx.net/live/en/us/unit/showtime_2/index.m3u8
-
 #EXTINF:-1 tvg-id="SkjonnhetsfellenDanmark.se" tvg-name="Skjonnhetsfellen Danmark" group-title="Series" tvg-language="eng;nor" tvg-quality="720p",Skjonnhetsfellen Danmark
 https://jmp2.uk/plu-643810f2e8a4aa0008ccf575.m3u8
 
 #EXTINF:-1 tvg-id="Skorayapomoshch.ru" tvg-name="Skoraya pomoshch" group-title="Series" tvg-language="rus" tvg-quality="1080p",Skoraya pomoshch
 https://cdn-dvr.ntv.ru/Skoraja_pomosh/index.m3u8
-
-#EXTINF:-1 tvg-id="SkyCrime.it" tvg-name="Sky Crime" group-title="Series" tvg-language="ita" tvg-quality="1080p",Sky Crime
-http://edge02.cdn.omxx.net/live/it/it/unit/sky-crime/index.m3u8
-
-#EXTINF:-1 tvg-id="SkySerie.it" tvg-name="Sky Serie" group-title="Series" tvg-language="ita" tvg-quality="1080p",Sky Serie
-http://edge02.cdn.omxx.net/live/it/it/unit/sky-serie/index.m3u8
 
 #EXTINF:-1 tvg-id="Smotrim100Lyubov.ru" tvg-name="Smotrim 100% Lyubov" group-title="Series" tvg-language="rus" tvg-quality="576i",Smotrim 100% Lyubov
 https://player.smotrim.ru/iframe/stream/live_id/0d85159d-e782-4260-ac99-ac8c55df4248
@@ -1792,9 +1756,6 @@ https://jmp2.uk/plu-6874ac742704ca31d815b8ed.m3u8
 
 #EXTINF:-1 tvg-id="SYFY.us" tvg-name="SYFY" group-title="Movies;Series" tvg-language="eng" tvg-quality="720p",SYFY
 http://23.237.104.106:8080/USA_SYFY/index.m3u8
-
-#EXTINF:-1 tvg-id="SYFY.us" tvg-name="SYFY" group-title="Movies;Series" tvg-language="eng" tvg-quality="1080p",SYFY
-http://edge02.cdn.omxx.net/live/en/us/unit/syfy/index.m3u8
 
 #EXTINF:-1 tvg-id="Telecyan.us" tvg-name="Telecyan" group-title="Comedy;Series" tvg-language="eng" tvg-quality="720p",Telecyan
 https://183.giatvcdn.com/giatvplayout7/giatv-211227/playlist.m3u8
@@ -2075,12 +2036,6 @@ https://jmp2.uk/plu-62e924f2be69bc0007b7d53d.m3u8
 #EXTINF:-1 tvg-id="USANetwork.us" tvg-name="USA Network" group-title="Comedy;Movies;Series;Sports" tvg-language="eng" tvg-quality="720p",USA Network
 http://200.32.231.178/USA_NETWORK/index.m3u8
 
-#EXTINF:-1 tvg-id="USANetwork.us" tvg-name="USA Network" group-title="Comedy;Movies;Series;Sports" tvg-language="eng" tvg-quality="1080p",USA Network
-http://edge02.cdn.omxx.net/live/en/us/unit/usa_network/index.m3u8
-
-#EXTINF:-1 tvg-id="VSeries.se" tvg-name="V Series" group-title="Series" tvg-language="swe" tvg-quality="1080p",V Series
-http://edge02.cdn.omxx.net/live/se/se/unit/v_series/index.m3u8
-
 #EXTINF:-1 tvg-id="VelvetMentovskiyeSerialy.ru" tvg-name="Velvet. Mentovskiye Serialy" group-title="Series" tvg-language="rus" tvg-quality="1080p",Velvet. Mentovskiye Serialy
 https://cdn.rostelekom-tv.xyz/live/tWQ0ge9rspBQhRst.m3u8
 
@@ -2100,17 +2055,11 @@ http://195.189.60.253/118/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/test_epic_drama_atk_tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ViasatEpicDrama.uk" tvg-name="Viasat Epic Drama" group-title="Series" tvg-language="pol" tvg-quality="1080p",Viasat Epic Drama
-http://edge02.cdn.omxx.net/live/pl/pl/unit/epic_drama_hd/index.m3u8
-
 #EXTINF:-1 tvg-id="ViasatEpicDrama.uk" tvg-name="Viasat Epic Drama" group-title="Series" tvg-language="ron" tvg-quality="576i",Viasat Epic Drama
 https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/epi/usergendxt1v8klq6rnd.m3u8
 
 #EXTINF:-1 tvg-id="VideolandDrama.tw" tvg-name="Videoland Drama" group-title="Series" tvg-language="zho" tvg-quality="480i",Videoland Drama
 http://70.39.201.210/gatt?id=gat%3A%3Avideoland-drama
-
-#EXTINF:-1 tvg-id="VinTV.es" tvg-name="VinTV" group-title="Series" tvg-language="spa" tvg-quality="720p",VinTV
-http://edge02.cdn.omxx.net/live/es/es/unit/enfamilia/index.m3u8
 
 #EXTINF:-1 tvg-id="VivaTelenovelas.il" tvg-name="Viva Telenovelas" group-title="Series" tvg-language="heb" tvg-quality="1080p",Viva Telenovelas
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva/live.livx/playlist.m3u8
@@ -2156,12 +2105,6 @@ https://jmp2.uk/plu-62beb7d7fbf54600076abc7b.m3u8
 
 #EXTINF:-1 tvg-id="XPTVUS.es" tvg-name="XPTV US" group-title="Series" tvg-language="eng" tvg-quality="720p",XPTV US
 https://janus.xpbroadcasting.com:8443/hls/xptvUS.m3u8
-
-#EXTINF:-1 tvg-id="ZeeAlwan.ae" tvg-name="Zee Alwan" group-title="Entertainment;Series" tvg-language="ara" tvg-quality="720p",Zee Alwan
-http://edge02.cdn.omxx.net/live/ar/ae/xx/zee_alwan/index.m3u8
-
-#EXTINF:-1 tvg-id="ZeeAlwan.ae" tvg-name="Zee Alwan" group-title="Entertainment;Series" tvg-language="ara" tvg-quality="576p",Zee Alwan
-http://edge02.cdn.omxx.net/live/ar/eg/xx/zee_alwan_egypt/index.m3u8
 
 #EXTINF:-1 tvg-id="ZeeAlwan.ae" tvg-name="Zee Alwan" group-title="Entertainment;Series" tvg-language="ara" tvg-quality="1080p",Zee Alwan
 https://amg01117-amg01117c8-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c8-amgplt0643/playlist.m3u8

@@ -42,9 +42,6 @@ https://video1.getstreamhosting.com:1936/8244/8244/playlist.m3u8
 https://live.creacast.com/littoralfm-ch1/stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="M6Music.fr" tvg-name="M6 Music" group-title="Music" tvg-language="fra" tvg-quality="1080p",M6 Music
-http://edge02.cdn.omxx.net/live/fr/fr/unit/m6/index.m3u8
-
-#EXTINF:-1 tvg-id="M6Music.fr" tvg-name="M6 Music" group-title="Music" tvg-language="fra" tvg-quality="1080p",M6 Music
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="M6Music.fr" tvg-name="M6 Music" group-title="Music" tvg-language="fra" tvg-quality="576i",M6 Music
@@ -59,17 +56,11 @@ http://176.65.153.78:8201/play/a070/index.m3u8
 #EXTINF:-1 tvg-id="MCMTop.fr" tvg-name="MCM Top" group-title="Music" tvg-language="fra" tvg-quality="576i",MCM Top
 http://185.228.163.146:8000/play/a00g/index.m3u8
 
-#EXTINF:-1 tvg-id="MCMTop.fr" tvg-name="MCM Top" group-title="Music" tvg-language="fra" tvg-quality="1080p",MCM Top
-http://edge02.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
-
 #EXTINF:-1 tvg-id="MCMTop.ru" tvg-name="MCM Top" group-title="Music" tvg-language="fra" tvg-quality="576p",MCM Top
 http://46.32.176.50/mcmtop/index.m3u8
 
 #EXTINF:-1 tvg-id="Melody.fr" tvg-name="Melody" group-title="Music" tvg-language="fra" tvg-quality="720p",Melody
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/melody/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Mezzo.fr" tvg-name="Mezzo" group-title="Music" tvg-language="eng;fra" tvg-quality="1080p",Mezzo
-http://edge02.cdn.omxx.net/live/fr/fr/unit/mezzo/index.m3u8
 
 #EXTINF:-1 tvg-id="NRJHits.fr" tvg-name="NRJ Hits" group-title="Music" tvg-language="fra" tvg-quality="576i",NRJ Hits
 https://test.946985.filegear-sg.me/proxy/a23981548880f405

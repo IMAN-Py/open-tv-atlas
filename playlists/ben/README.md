@@ -4,7 +4,7 @@
 
 Find free Bengali live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**92 channels · 159 stream entries**
+**91 channels · 158 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/ben/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 159 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/all.m3u` |
+| All channels | 158 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/all.m3u` |
 | HD | 88 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/hd.m3u` |
-| SD / unknown | 71 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/sd.m3u` |
+| SD / unknown | 70 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -31,7 +31,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Music | 5 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/music.m3u` |
 | Kids | 2 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/kids.m3u` |
 | Documentary | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/documentary.m3u` |
-| Entertainment | 15 | 33 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/entertainment.m3u` |
+| Entertainment | 14 | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/entertainment.m3u` |
 | Business | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/business.m3u` |
 | Classic | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/classic.m3u` |
 | Culture | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/culture.m3u` |
@@ -136,6 +136,5 @@ Availability is not verified. Use your browser’s Find command to search this t
 | ZB Music | ZBMusic.in | 720p | 1 |
 | Zee 24 Ghanta | Zee24Ghanta.in | 576i | 1 |
 | Zee Bangla | ZeeBangla.in | 720p | 2 |
-| Zee Bangla Sonar | ZeeBanglaSonar.in | 576p | 1 |
 | ZillarBarta News | ZillarBartaNews.in | 720p | 1 |
 | Zodiak TV | ZodiakTV.in | 1080p | 1 |

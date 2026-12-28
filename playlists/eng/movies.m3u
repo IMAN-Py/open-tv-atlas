@@ -60,9 +60,6 @@ https://amogonetworx-artflix-1-nl.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ARTFLIXMovieClassics.us" tvg-name="ARTFLIX Movie Classics" group-title="Classic;Movies" tvg-language="eng" tvg-quality="720p",ARTFLIX Movie Classics
 https://amogonetworx-artflix-1-se.samsung.wurl.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="AXN.es" tvg-name="AXN" group-title="Movies" tvg-language="eng;spa" tvg-quality="720p",AXN
-http://edge02.cdn.omxx.net/live/es/es/unit/axn_hd/index.m3u8
-
 #EXTINF:-1 tvg-id="AXNBlack.us" tvg-name="AXN Black" group-title="Movies" tvg-language="eng" tvg-quality="576p",AXN Black
 http://141.94.193.53/axn_black/index.m3u8
 
@@ -131,9 +128,6 @@ http://186.148.196.82:8001/play/a0a4
 #EXTINF:-1 tvg-id="CineSony.us" tvg-name="Cine Sony" group-title="Movies" tvg-language="eng;spa" tvg-quality="720p",Cine Sony
 https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8
 
-#EXTINF:-1 tvg-id="CinemaOneGlobal.ph" tvg-name="Cinema One Global" group-title="Movies" tvg-language="eng;tgl" tvg-quality="720p",Cinema One Global
-http://edge02.cdn.omxx.net/live/ar/ae/osn/c1/index.m3u8
-
 #EXTINF:-1 tvg-id="CinemaWorld.my" tvg-name="CinemaWorld" group-title="Movies" tvg-language="eng;vie" tvg-quality="720p",CinemaWorld
 http://antm.dynu.net:14285/rtp/232.84.1.44:8244
 
@@ -181,9 +175,6 @@ https://amg00353-lionsgatestudios-amg00353c12-vizio-us-1086.playouts.now.amagi.t
 
 #EXTINF:-1 tvg-id="EbonyTVbyLionsgate.us" tvg-name="Ebony TV by Lionsgate" group-title="Movies;Series" tvg-language="eng" tvg-quality="1080p",Ebony TV by Lionsgate
 https://pb-6csswagmy4nat.akamaized.net/Ebony_TV_by_Lionsgate.m3u8
-
-#EXTINF:-1 tvg-id="FILMBOXPlusAction.pl" tvg-name="FILMBOX+ Action" group-title="Movies" tvg-language="eng" tvg-quality="720p",FILMBOX+ Action
-http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_action/index.m3u8
 
 #EXTINF:-1 tvg-id="FILMBOXPlusComedy.pl" tvg-name="FILMBOX+ Comedy" group-title="Movies" tvg-language="eng" tvg-quality="576i",FILMBOX+ Comedy
 https://nosignal1.antenaplay.ro/hls/fb-comedy-hd/index.m3u8
@@ -353,9 +344,6 @@ http://185.9.2.18/chid_375/index.m3u8
 #EXTINF:-1 tvg-id="MBCBollywood.ae" tvg-name="MBC Bollywood" group-title="Movies" tvg-language="ara;eng;hin" tvg-quality="1080p",MBC Bollywood
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
 
-#EXTINF:-1 tvg-id="MBCMax.sa" tvg-name="MBC Max" group-title="Movies" tvg-language="ara;eng" tvg-quality="1080p",MBC Max
-http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8
-
 #EXTINF:-1 tvg-id="MCITelevision.co" tvg-name="MCI Television" group-title="Family;General;Movies" tvg-language="eng;spa" tvg-quality="720p",MCI Television
 https://co.ejeserver.com/live/mcitelevision.m3u8
 
@@ -466,15 +454,6 @@ https://jmp2.uk/plu-6728d33f030a2c0008edf4be.m3u8
 
 #EXTINF:-1 tvg-id="NOST.us" tvg-name="NOST" group-title="Movies" tvg-language="eng" tvg-quality="720p",NOST
 https://a-cdn.klowdtv.com/live2/nost_720p/playlist.m3u8
-
-#EXTINF:-1 tvg-id="OSNMoviesAction.ae" tvg-name="OSN Movies Action" group-title="Movies" tvg-language="eng" tvg-quality="1080p",OSN Movies Action
-http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_action/index.m3u8
-
-#EXTINF:-1 tvg-id="OSNMoviesHollywood.ae" tvg-name="OSN Movies Hollywood" group-title="Movies" tvg-language="eng" tvg-quality="1080p",OSN Movies Hollywood
-http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8
-
-#EXTINF:-1 tvg-id="OSNMoviesPremiere.ae" tvg-name="OSN Movies Premiere" group-title="Movies" tvg-language="eng" tvg-quality="720p",OSN Movies Premiere
-http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_premiere/index.m3u8
 
 #EXTINF:-1 tvg-id="OuterSphere.us" tvg-name="OuterSphere" group-title="Movies;Series" tvg-language="eng" tvg-quality="1080p",OuterSphere
 https://amg00353-amg00353c17-vizio-us-2569.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-outersphere-vizious/playlist.m3u8
@@ -677,12 +656,6 @@ https://d3pxo1qcgzxtxs.cloudfront.net/10005/99951349/hls/playlist.m3u8?ads.xumo_
 #EXTINF:-1 tvg-id="ScaresbyShudder.us" tvg-name="Scares by Shudder" group-title="Movies" tvg-language="eng" tvg-quality="1080p",Scares by Shudder
 https://wurlrainbowmedia.global.transmit.live/hls/68c49e4709574e8405506cb3/v1/amc_scaresbyshudder_1/lg_us/latest/main/hls/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Showtime2.us" tvg-name="Showtime 2" group-title="Movies;Series" tvg-language="eng" tvg-quality="480p",Showtime 2
-http://edge02.cdn.omxx.net/live/en/us/unit/showtime_2/index.m3u8
-
-#EXTINF:-1 tvg-id="ShowtimeShowcase.us" tvg-name="Showtime Showcase" group-title="Movies" tvg-language="eng" tvg-quality="480p",Showtime Showcase
-http://edge02.cdn.omxx.net/live/en/us/unit/showtime_showcase/index.m3u8
-
 #EXTINF:-1 tvg-id="SkyShowtime1.ro" tvg-name="SkyShowtime 1" group-title="Movies" tvg-language="eng;ron" tvg-quality="1080i",SkyShowtime 1
 https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi1%2Fusergendxn430rnd-got.htm
 
@@ -694,9 +667,6 @@ https://a-cdn.klowdtv.com/live1/smc_720p/playlist.m3u8
 
 #EXTINF:-1 tvg-id="StarAction.us" tvg-name="Star Action" group-title="Movies" tvg-language="eng" tvg-quality="720p",Star Action
 http://85.237.89.159:3342/ar-s/STAR-Action-HD/index.m3u8
-
-#EXTINF:-1 tvg-id="StarAction.us" tvg-name="Star Action" group-title="Movies" tvg-language="eng" tvg-quality="720p",Star Action
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_star_action_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="StarChannel.bg" tvg-name="Star Channel" group-title="Movies" tvg-language="bul;eng" tvg-quality="576i",Star Channel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
@@ -735,26 +705,8 @@ http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
 #EXTINF:-1 tvg-id="Starz.us" tvg-name="Starz" group-title="Movies" tvg-language="eng;spa" tvg-quality="720p",Starz
 http://23.237.104.27:8080/USA_STARZ/index.m3u8
 
-#EXTINF:-1 tvg-id="StarzEdge.us" tvg-name="Starz Edge" group-title="Movies" tvg-language="eng;spa" tvg-quality="480p",Starz Edge
-http://edge02.cdn.omxx.net/live/en/us/unit/starz_edge/index.m3u8
-
-#EXTINF:-1 tvg-id="StarzEncore.us" tvg-name="Starz Encore" group-title="Movies" tvg-language="eng;spa" tvg-quality="1080p",Starz Encore
-http://edge02.cdn.omxx.net/live/en/us/unit/starz_encore/index.m3u8
-
-#EXTINF:-1 tvg-id="SundanceTV.us" tvg-name="Sundance TV" group-title="Movies" tvg-language="eng" tvg-quality="1080p",Sundance TV
-http://edge02.cdn.omxx.net/live/en/us/unit/sundance_hd/index.m3u8
-
 #EXTINF:-1 tvg-id="SYFY.us" tvg-name="SYFY" group-title="Movies;Series" tvg-language="eng" tvg-quality="720p",SYFY
 http://23.237.104.106:8080/USA_SYFY/index.m3u8
-
-#EXTINF:-1 tvg-id="SYFY.us" tvg-name="SYFY" group-title="Movies;Series" tvg-language="eng" tvg-quality="1080p",SYFY
-http://edge02.cdn.omxx.net/live/en/us/unit/syfy/index.m3u8
-
-#EXTINF:-1 tvg-id="TCM.es" tvg-name="TCM" group-title="Movies" tvg-language="eng" tvg-quality="1080p",TCM
-http://edge02.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8
-
-#EXTINF:-1 tvg-id="TCM.us" tvg-name="TCM" group-title="Classic;Movies" tvg-language="eng" tvg-quality="720p",TCM
-http://edge02.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8
 
 #EXTINF:-1 tvg-id="TCM.us" tvg-name="TCM" group-title="Classic;Movies" tvg-language="eng" tvg-quality="720p",TCM
 https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
@@ -767,18 +719,6 @@ https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5
 
 #EXTINF:-1 tvg-id="TCM.us" tvg-name="TCM" group-title="Classic;Movies" tvg-language="eng" tvg-quality="432p",TCM
 https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_3_1928000.m3u8
-
-#EXTINF:-1 tvg-id="TCMCinema.fr" tvg-name="TCM Cinema" group-title="Movies" tvg-language="eng;fra" tvg-quality="1080p",TCM Cinema
-http://edge02.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
-
-#EXTINF:-1 tvg-id="TCMMiddleEast.us" tvg-name="TCM Middle East" group-title="Movies" tvg-language="eng" tvg-quality="1080p",TCM Middle East
-http://edge02.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8
-
-#EXTINF:-1 tvg-id="TCMMiddleEast.us" tvg-name="TCM Middle East" group-title="Movies" tvg-language="eng" tvg-quality="1080p",TCM Middle East
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_tcm_hd/index.m3u8
-
-#EXTINF:-1 tvg-id="TheMovieChannel.us" tvg-name="The Movie Channel" group-title="Movies" tvg-language="eng" tvg-quality="720p",The Movie Channel
-http://edge02.cdn.omxx.net/live/en/us/unit/the_movie_channel/index.m3u8
 
 #EXTINF:-1 tvg-id="TheTwilightZone.se" tvg-name="The Twilight Zone" group-title="Movies;Series" tvg-language="eng;nor" tvg-quality="720p",The Twilight Zone
 https://jmp2.uk/plu-6512d3a0bdcb19000799cc82.m3u8
@@ -822,9 +762,6 @@ http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcomedy/playlist.m3u8
 
 #EXTINF:-1 tvg-id="USANetwork.us" tvg-name="USA Network" group-title="Comedy;Movies;Series;Sports" tvg-language="eng" tvg-quality="720p",USA Network
 http://200.32.231.178/USA_NETWORK/index.m3u8
-
-#EXTINF:-1 tvg-id="USANetwork.us" tvg-name="USA Network" group-title="Comedy;Movies;Series;Sports" tvg-language="eng" tvg-quality="1080p",USA Network
-http://edge02.cdn.omxx.net/live/en/us/unit/usa_network/index.m3u8
 
 #EXTINF:-1 tvg-id="ViafreeMovies.se" tvg-name="Viafree Movies" group-title="Movies" tvg-language="eng;nor" tvg-quality="720p",Viafree Movies
 https://jmp2.uk/plu-62beb44e3afd120007915d1b.m3u8

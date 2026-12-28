@@ -4,7 +4,7 @@
 
 Find free Telugu live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**66 channels · 194 stream entries**
+**67 channels · 195 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/tel/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 194 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/all.m3u` |
+| All channels | 195 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/all.m3u` |
 | HD | 80 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/hd.m3u` |
-| SD / unknown | 114 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/sd.m3u` |
+| SD / unknown | 115 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -29,6 +29,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 4 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/movies.m3u` |
 | News | 25 | 84 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/news.m3u` |
 | Music | 3 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/music.m3u` |
+| Kids | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/kids.m3u` |
 | Documentary | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/documentary.m3u` |
 | Entertainment | 12 | 28 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/entertainment.m3u` |
 | Comedy | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/comedy.m3u` |
@@ -61,6 +62,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | DD Sports | DDSports.in | 1080p, 720p | 3 |
 | DD Yadagiri | DDYadagiri.in | 504p, 576p | 3 |
 | Discovery Channel | DiscoveryChannel.in | 1080p, 576p | 2 |
+| Discovery Kids | DiscoveryKids.in | 576p | 1 |
 | Divyavani TV | DivyavaniTV.in | 576p | 3 |
 | ETV Andhra Pradesh | ETVAndhraPradesh.in | 1080p, 720p | 3 |
 | ETV Beats | ETVBeats.in | 1080p | 3 |

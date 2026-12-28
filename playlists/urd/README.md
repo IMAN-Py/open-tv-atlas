@@ -4,7 +4,7 @@
 
 Find free Urdu live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**69 channels · 94 stream entries**
+**68 channels · 92 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/urd/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 94 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/all.m3u` |
-| HD | 48 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/hd.m3u` |
+| All channels | 92 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/all.m3u` |
+| HD | 46 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/hd.m3u` |
 | SD / unknown | 46 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/sd.m3u` |
 
 <a id="categories"></a>
@@ -36,7 +36,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/culture.m3u` |
 | Education | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/education.m3u` |
 | General | 5 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/general.m3u` |
-| Religious | 18 | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/religious.m3u` |
+| Religious | 17 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/religious.m3u` |
 | Travel | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/travel.m3u` |
 
 ## Included channels
@@ -81,7 +81,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Grace Network | GraceNetwork.pk | 720p | 1 |
 | HarPal Geo | HarPalGeo.pk | 360p | 1 |
 | Hum TV | HumTV.pk | 576i, 720p | 2 |
-| Imam Hussein TV 4 | ImamHusseinTV4.iq | 1080p | 2 |
 | Jeremiah TV | JeremiahTV.pk | 576i, 720p | 2 |
 | JooMusic | JooMusic.pk | 720p | 1 |
 | Lahore News | LahoreNews.pk | 720p | 1 |

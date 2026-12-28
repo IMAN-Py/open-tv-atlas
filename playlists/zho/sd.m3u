@@ -151,7 +151,7 @@ http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
 #EXTINF:-1 tvg-id="FujianComprehensiveChannel.cn" tvg-name="Fujian Comprehensive Channel" group-title="General" tvg-language="zho" tvg-quality="576i",Fujian Comprehensive Channel
 http://120.39.52.202:5140/福建综合
 
-#EXTINF:-1 tvg-id="FujianStraitsTV.cn" tvg-name="Fujian Straits TV" group-title="Uncategorized" tvg-language="zho" tvg-quality="576i",Fujian Straits TV
+#EXTINF:-1 tvg-id="FujianStraitsTV.cn" tvg-name="Fujian Straits TV" group-title="General" tvg-language="zho" tvg-quality="576i",Fujian Straits TV
 http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
 
 #EXTINF:-1 tvg-id="GodStandsKidsClubTV.pk" tvg-name="God Stands Kids Club TV" group-title="Kids;Religious" tvg-language="zho" tvg-quality="480i",God Stands Kids Club TV
@@ -201,6 +201,9 @@ http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8
 
 #EXTINF:-1 tvg-id="HarbinComprehensiveNewsChannel.cn" tvg-name="Harbin Comprehensive News Channel" group-title="News" tvg-language="zho" tvg-quality="576i",Harbin Comprehensive News Channel
 https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
+
+#EXTINF:-1 tvg-id="HarbinLifestyleChannel.cn" tvg-name="Harbin Lifestyle Channel" group-title="Lifestyle" tvg-language="zho" tvg-quality="576i",Harbin Lifestyle Channel
+http://livenew.bingchengxinwen.cn/shpd_sd/sd/live.m3u8
 
 #EXTINF:-1 tvg-id="HarbinMovieChannel.cn" tvg-name="Harbin Movie Channel" group-title="Movies" tvg-language="zho" tvg-quality="576i",Harbin Movie Channel
 http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8
@@ -384,9 +387,6 @@ http://70.39.201.210/gatt?id=gat%3A%3Anow-baogu-y
 
 #EXTINF:-1 tvg-id="nowChineseDramaChannel.hk" tvg-name="now Chinese Drama Channel" group-title="Entertainment" tvg-language="zho" tvg-quality="576i",now Chinese Drama Channel
 http://70.39.201.210/gatt?id=gat%3A%3Anow-chinese-drama
-
-#EXTINF:-1 tvg-id="NTDTV.us" tvg-name="NTD TV" group-title="General" tvg-language="eng;zho" tvg-quality="480i",NTD TV
-https://live.ntdtv.com/uwlive990/playlist.m3u8
 
 #EXTINF:-1 tvg-id="NTDTVAsiaPacific.us" tvg-name="NTD TV Asia-Pacific" group-title="General" tvg-language="zho" tvg-quality="480i",NTD TV Asia-Pacific
 https://live.ntdtv.com/aplive200/playlist.m3u8

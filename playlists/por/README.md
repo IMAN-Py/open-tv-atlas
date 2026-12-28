@@ -4,7 +4,7 @@
 
 Find free Portuguese live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**423 channels · 564 stream entries**
+**421 channels · 560 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 564 | `https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u` |
-| HD | 450 | `https://iman-py.github.io/open-tv-atlas/playlists/por/hd.m3u` |
-| SD / unknown | 114 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sd.m3u` |
+| All channels | 560 | `https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u` |
+| HD | 449 | `https://iman-py.github.io/open-tv-atlas/playlists/por/hd.m3u` |
+| SD / unknown | 111 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -30,15 +30,15 @@ Each list combines this language with a source category. Counts are stream entri
 | News | 27 | 41 | `https://iman-py.github.io/open-tv-atlas/playlists/por/news.m3u` |
 | Music | 17 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/por/music.m3u` |
 | Kids | 29 | 42 | `https://iman-py.github.io/open-tv-atlas/playlists/por/kids.m3u` |
-| Documentary | 12 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/por/documentary.m3u` |
+| Documentary | 11 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/por/documentary.m3u` |
 | Series | 26 | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/por/series.m3u` |
-| Entertainment | 41 | 48 | `https://iman-py.github.io/open-tv-atlas/playlists/por/entertainment.m3u` |
+| Entertainment | 41 | 46 | `https://iman-py.github.io/open-tv-atlas/playlists/por/entertainment.m3u` |
 | Animation | 19 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/por/animation.m3u` |
 | Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/por/auto.m3u` |
 | Business | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/por/business.m3u` |
 | Classic | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/por/classic.m3u` |
 | Comedy | 11 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/por/comedy.m3u` |
-| Cooking | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/por/cooking.m3u` |
+| Cooking | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/por/cooking.m3u` |
 | Culture | 8 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/por/culture.m3u` |
 | Education | 21 | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/por/education.m3u` |
 | Family | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/por/family.m3u` |
@@ -78,7 +78,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | AXN | AXN.br | 720p | 1 |
 | AXN | AXN.pt | 1080p | 1 |
 | AXN Movies | AXNMovies.pt | 720p | 1 |
-| AXN White | AXNWhite.us | 480p, 576i, 576p | 3 |
+| AXN White | AXNWhite.us | 576i | 1 |
 | BabyFirst | BabyFirst.us | 720p | 1 |
 | Band | Band.br | 576p, 720p | 2 |
 | Band Sports | BandSports.br | 1080p, 720p | 2 |
@@ -120,7 +120,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | CNN Brasil | CNNBrasil.br | 1080p, 720p | 2 |
 | CNN Portugal | CNNPortugal.pt | 720p | 1 |
 | COM Brasil | COMBrasil.br | 1080p, 720p | 2 |
-| Combate | Combate.br | 480i, 720p | 2 |
+| Combate | Combate.br | 1080p, 720p | 2 |
 | Comedy Central Brasil | ComedyCentralBrasil.br | 480p | 1 |
 | Comedy Central Pluto TV | ComedyCentralPlutoTV.us | 720p | 1 |
 | Comedy Central South Park | ComedyCentralSouthPark.us | 720p | 1 |
@@ -158,7 +158,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Filmes Suspense | FilmesSuspense.us | 720p | 1 |
 | Fish TV | FishTV.br | 720p | 1 |
 | Fonte TV | FonteTV.br | 1080p, 480i | 2 |
-| Food Network EMEA | FoodNetworkEMEA.us | 1080p | 1 |
 | Food Network Latin America | FoodNetworkLatinAmerica.us | 720p | 1 |
 | Fora Tedio TV | ForaTedioTV.br | 720p | 1 |
 | Geekdot | Geekdot.br | 720p | 1 |
@@ -173,7 +172,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | History 2 Latin America | History2LatinAmerica.us | 720p | 2 |
 | iCarly | iCarly.us | 720p | 1 |
 | IMPD TV Worldwide | IMPDTVWorldwide.br | 1080p | 1 |
-| Investigation Discovery Europe | InvestigationDiscoveryEurope.us | 1080p | 1 |
 | ISTV | ISTV.br | 720p | 1 |
 | J3NEWS TV | J3NEWSTV.br | 480i | 1 |
 | JimJam Europe | JimJamEurope.uk | 720p | 1 |

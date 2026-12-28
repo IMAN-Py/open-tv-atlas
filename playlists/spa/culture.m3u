@@ -14,6 +14,9 @@ https://video2.lhdserver.es/asiritv/live.m3u8
 #EXTINF:-1 tvg-id="CanalDiplomatico.ve" tvg-name="Canal Diplomatico" group-title="Culture" tvg-language="spa" tvg-quality="480i",Canal Diplomatico
 https://master.myplaytv.com:2020/hls/canaldiplomatico/canaldiplomatico.m3u8
 
+#EXTINF:-1 tvg-id="CanalOnce.mx" tvg-name="Canal Once" group-title="Culture;Education" tvg-language="spa" tvg-quality="1080p",Canal Once
+https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
+
 #EXTINF:-1 tvg-id="Capital21.mx" tvg-name="Capital 21" group-title="Culture;Entertainment" tvg-language="spa" tvg-quality="1080p",Capital 21
 https://video.cdmx.gob.mx/redes/stream.m3u8
 

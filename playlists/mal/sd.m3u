@@ -84,6 +84,9 @@ https://fta.ektv.in/live/680/master.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.in" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="ben;eng;hin;kan;mal;mar;tam;tel" tvg-quality="576p",Discovery Channel
 http://45.251.32.131:8096/DISCOVERY_CHANNEL/index.m3u8
 
+#EXTINF:-1 tvg-id="DiscoveryKids.in" tvg-name="Discovery Kids" group-title="Kids" tvg-language="eng;hin;mal;tam;tel" tvg-quality="576p",Discovery Kids
+http://45.251.32.131:8096/DISCOVERY_KIDS/index.m3u8
+
 #EXTINF:-1 tvg-id="DrishyaTV.in" tvg-name="Drishya TV" group-title="Entertainment" tvg-language="mal" tvg-quality="576p",Drishya TV
 https://live.skystream.in/live/drishya5060/index.m3u8
 

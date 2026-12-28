@@ -2,9 +2,6 @@
 #EXTINF:-1 tvg-id="2M.ma" tvg-name="2M" group-title="General" tvg-language="ara" tvg-quality="576p",2M
 http://185.9.2.18/chid_218/index.m3u8
 
-#EXTINF:-1 tvg-id="2MMENA.ma" tvg-name="2M MENA" group-title="General" tvg-language="ara" tvg-quality="576p",2M MENA
-http://edge02.cdn.omxx.net/live/ar/ma/xx/2m/index.m3u8
-
 #EXTINF:-1 tvg-id="2MMonde.ma" tvg-name="2M Monde" group-title="General" tvg-language="ara;fra" tvg-quality="360p",2M Monde
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:134.0) Gecko/20100101 Firefox/134.0
 #EXTVLCOPT:http-referrer=http://www.radio2m.ma/
@@ -16,9 +13,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/2m_monde/live.livx/playlist.m3u
 #EXTINF:-1 tvg-id="AfaqTV.iq" tvg-name="Afaq TV" group-title="General" tvg-language="ara;eng" tvg-quality="576i",Afaq TV
 https://stream.afaq.iq/live/channel/afaqtv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="AICTV.ye" tvg-name="AIC TV" group-title="General" tvg-language="ara" tvg-quality="576p",AIC TV
-http://edge02.cdn.omxx.net/live/ar/ye/xx/aden_almustakilla/index.m3u8
-
 #EXTINF:-1 tvg-id="AlIttihadTV.lb" tvg-name="Al Ittihad TV" group-title="General" tvg-language="ara" tvg-quality="552p",Al Ittihad TV
 http://185.105.4.151:8080/_defapp_/ittihad/index.m3u8
 
@@ -27,12 +21,6 @@ https://live.alittihad.tv:444/ittihad/index.m3u8
 
 #EXTINF:-1 tvg-id="AlJadeed.lb" tvg-name="Al Jadeed" group-title="General" tvg-language="ara" tvg-quality="540p",Al Jadeed
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/al_jadeed/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-id="AlKaheraWalNas.eg" tvg-name="Al Kahera Wal Nas" group-title="General" tvg-language="ara" tvg-quality="576p",Al Kahera Wal Nas
-http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas/index.m3u8
-
-#EXTINF:-1 tvg-id="AlKaheraWalNas2.eg" tvg-name="Al Kahera Wal Nas 2" group-title="General" tvg-language="ara" tvg-quality="576p",Al Kahera Wal Nas 2
-http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas_2/index.m3u8
 
 #EXTINF:-1 tvg-id="AlSaudiya.sa" tvg-name="Al Saudiya" group-title="General" tvg-language="ara" tvg-quality="360p",Al Saudiya
 https://cdn-globecast.akamaized.net/live/eds/saudi_tv/hls_roku/index.m3u8
@@ -48,12 +36,6 @@ https://cdn-01.bonus-tv.ru/arirang_edge/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ArirangTV.kr" tvg-name="Arirang TV" group-title="General;News" tvg-language="ara;eng;ind;kor;rus;spa;zho" tvg-quality="480i",Arirang TV
 https://dash3.antik.sk/live/test_arirang/playlist.m3u8
-
-#EXTINF:-1 tvg-id="AttessiaTV.tn" tvg-name="Attessia TV" group-title="General" tvg-language="ara" tvg-quality="576p",Attessia TV
-http://edge02.cdn.omxx.net/live/ar/tn/xx/attessia/index.m3u8
-
-#EXTINF:-1 tvg-id="ChadaTV.ma" tvg-name="Chada TV" group-title="General" tvg-language="ara" tvg-quality="576p",Chada TV
-http://edge02.cdn.omxx.net/live/ar/ma/xx/chada/index.m3u8
 
 #EXTINF:-1 tvg-id="ERiTV1.er" tvg-name="ERi-TV 1" group-title="General" tvg-language="ara;eng;tig;tir" tvg-quality="576p",ERi-TV 1
 https://jmc-live.ercdn.net/eritreatv/eritreatv.m3u8
@@ -100,20 +82,8 @@ https://streaming.zaytonatube.com:8081/radioalbalad/radioalbalad/index.m3u8
 #EXTINF:-1 tvg-id="RASDTV.eh" tvg-name="RASD TV" group-title="General" tvg-language="ara;spa" tvg-quality="404p",RASD TV
 https://cloud.streamingconnect.tv/hls/rasdtv/rasdtv.m3u8
 
-#EXTINF:-1 tvg-id="TamazightTV.ma" tvg-name="Tamazight TV" group-title="General" tvg-language="ara;rif;shi;tzm" tvg-quality="576p",Tamazight TV
-http://edge02.cdn.omxx.net/live/ar/ma/xx/tamazight/index.m3u8
-
-#EXTINF:-1 tvg-id="TaybaTV.sd" tvg-name="Tayba TV" group-title="General" tvg-language="ara" tvg-quality="576p",Tayba TV
-http://edge02.cdn.omxx.net/live/ar/sd/xx/tayba_tv/index.m3u8
-
 #EXTINF:-1 tvg-id="TeleTchad.td" tvg-name="Tele Tchad" group-title="General" tvg-language="ara;fra" tvg-quality="576i",Tele Tchad
 http://176.65.153.84:7013/play/a069/index.m3u8
-
-#EXTINF:-1 tvg-id="TeN.eg" tvg-name="TeN" group-title="General" tvg-language="ara" tvg-quality="576p",TeN
-http://edge02.cdn.omxx.net/live/ar/eg/xx/ten/index.m3u8
-
-#EXTINF:-1 tvg-id="TunisnaTV.tn" tvg-name="Tunisna TV" group-title="General" tvg-language="ara;fra" tvg-quality="576p",Tunisna TV
-http://edge02.cdn.omxx.net/live/ar/tn/xx/tunisna/index.m3u8
 
 #EXTINF:-1 tvg-id="Turkmenistan.tm" tvg-name="Turkmenistan" group-title="General" tvg-language="ara;cmn;eng;fra;rus;tuk" tvg-quality="406p",Turkmenistan
 https://alpha.tv.online.tm/hls/ch007.m3u8

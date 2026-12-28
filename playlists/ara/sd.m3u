@@ -2,9 +2,6 @@
 #EXTINF:-1 tvg-id="2M.ma" tvg-name="2M" group-title="General" tvg-language="ara" tvg-quality="576p",2M
 http://185.9.2.18/chid_218/index.m3u8
 
-#EXTINF:-1 tvg-id="2MMENA.ma" tvg-name="2M MENA" group-title="General" tvg-language="ara" tvg-quality="576p",2M MENA
-http://edge02.cdn.omxx.net/live/ar/ma/xx/2m/index.m3u8
-
 #EXTINF:-1 tvg-id="2MMonde.ma" tvg-name="2M Monde" group-title="General" tvg-language="ara;fra" tvg-quality="360p",2M Monde
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:134.0) Gecko/20100101 Firefox/134.0
 #EXTVLCOPT:http-referrer=http://www.radio2m.ma/
@@ -16,9 +13,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/2m_monde/live.livx/playlist.m3u
 #EXTINF:-1 tvg-id="AfaqTV.iq" tvg-name="Afaq TV" group-title="General" tvg-language="ara;eng" tvg-quality="576i",Afaq TV
 https://stream.afaq.iq/live/channel/afaqtv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="AICTV.ye" tvg-name="AIC TV" group-title="General" tvg-language="ara" tvg-quality="576p",AIC TV
-http://edge02.cdn.omxx.net/live/ar/ye/xx/aden_almustakilla/index.m3u8
-
 #EXTINF:-1 tvg-id="AlAlamAlYawm.sa" tvg-name="Al Alam Al Yawm" group-title="News" tvg-language="ara" tvg-quality="576i",Al Alam Al Yawm
 https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/chunklist_b928000.m3u8
 
@@ -27,9 +21,6 @@ http://82.212.74.98:8000/live/7815.m3u8
 
 #EXTINF:-1 tvg-id="AlEkhbariya.sa" tvg-name="Al Ekhbariya" group-title="News" tvg-language="ara" tvg-quality="360p",Al Ekhbariya
 https://cdn-globecast.akamaized.net/live/eds/al_ekhbariya/hls_roku/index.m3u8
-
-#EXTINF:-1 tvg-id="AlInsenTV.tn" tvg-name="Al Insen TV" group-title="Religious" tvg-language="ara" tvg-quality="576p",Al Insen TV
-http://edge02.cdn.omxx.net/live/ar/tn/xx/alinsen/index.m3u8
 
 #EXTINF:-1 tvg-id="AlIttihadTV.lb" tvg-name="Al Ittihad TV" group-title="General" tvg-language="ara" tvg-quality="552p",Al Ittihad TV
 http://185.105.4.151:8080/_defapp_/ittihad/index.m3u8
@@ -54,12 +45,6 @@ https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/al_jazeera_arabic/live.livx
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 https://op-group1-swiftservehd-1.dens.tv/s/s16/index.m3u8
 
-#EXTINF:-1 tvg-id="AlKaheraWalNas.eg" tvg-name="Al Kahera Wal Nas" group-title="General" tvg-language="ara" tvg-quality="576p",Al Kahera Wal Nas
-http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas/index.m3u8
-
-#EXTINF:-1 tvg-id="AlKaheraWalNas2.eg" tvg-name="Al Kahera Wal Nas 2" group-title="General" tvg-language="ara" tvg-quality="576p",Al Kahera Wal Nas 2
-http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas_2/index.m3u8
-
 #EXTINF:-1 tvg-id="AlMasarTV.ly" tvg-name="Al Masar TV" group-title="News" tvg-language="ara" tvg-quality="576p",Al Masar TV
 https://starmenajo.com/hls/almasar/index.m3u8
 
@@ -72,9 +57,6 @@ https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlQuranAlKareemTV.sa" tvg-name="Al Quran Al Kareem TV" group-title="Religious" tvg-language="ara" tvg-quality="360p",Al Quran Al Kareem TV
 https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8
 
-#EXTINF:-1 tvg-id="AlSafwa.ae" tvg-name="Al Safwa" group-title="Culture;News" tvg-language="ara" tvg-quality="540p",Al Safwa
-http://edge02.cdn.omxx.net/live/ar/ae/osn/safwah/index.m3u8
-
 #EXTINF:-1 tvg-id="AlSaudiya.sa" tvg-name="Al Saudiya" group-title="General" tvg-language="ara" tvg-quality="360p",Al Saudiya
 https://cdn-globecast.akamaized.net/live/eds/saudi_tv/hls_roku/index.m3u8
 
@@ -83,9 +65,6 @@ https://list.iptvcat.com/my_list/s/c40a8dcdb403912a5a3d6a2a7b6be679.m3u8
 
 #EXTINF:-1 tvg-id="AlSunnahAlNabawiyahTV.sa" tvg-name="Al Sunnah Al Nabawiyah TV" group-title="Religious" tvg-language="ara" tvg-quality="360p",Al Sunnah Al Nabawiyah TV
 https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8
-
-#EXTINF:-1 tvg-id="AlHawyah.ye" tvg-name="Al-Hawyah" group-title="Uncategorized" tvg-language="ara" tvg-quality="576p",Al-Hawyah
-http://edge02.cdn.omxx.net/live/ar/ye/xx/alhawyah/index.m3u8
 
 #EXTINF:-1 tvg-id="AlImanTV.lb" tvg-name="Al-Iman TV" group-title="Religious" tvg-language="ara" tvg-quality="240p",Al-Iman TV
 https://svs.itworkscdn.net/alimanlive/imantv.smil/playlist.m3u8
@@ -129,9 +108,6 @@ https://live.asil.tv/asiltv/index.m3u8
 #EXTINF:-1 tvg-id="AssiratTV.ir" tvg-name="Assirat TV" group-title="Religious" tvg-language="ara" tvg-quality="576p",Assirat TV
 https://softverse.b-cdn.net/Assirat/assiratobs/playlist.m3u8
 
-#EXTINF:-1 tvg-id="AttessiaTV.tn" tvg-name="Attessia TV" group-title="General" tvg-language="ara" tvg-quality="576p",Attessia TV
-http://edge02.cdn.omxx.net/live/ar/tn/xx/attessia/index.m3u8
-
 #EXTINF:-1 tvg-id="BBCArabic.uk" tvg-name="BBC Arabic" group-title="News" tvg-language="ara" tvg-quality="540p",BBC Arabic
 https://vs-hls-pushb-ww.live.cf.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/pc_hd_abr_v2.m3u8
 
@@ -140,15 +116,6 @@ http://149.100.11.252:8000/play/a056/index.m3u8
 
 #EXTINF:-1 tvg-id="CGTNArabic.cn" tvg-name="CGTN Arabic" group-title="News" tvg-language="ara" tvg-quality="576i",CGTN Arabic
 https://dash3.antik.sk/live/test_cgtn_arb_tizen/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ChadaTV.ma" tvg-name="Chada TV" group-title="General" tvg-language="ara" tvg-quality="576p",Chada TV
-http://edge02.cdn.omxx.net/live/ar/ma/xx/chada/index.m3u8
-
-#EXTINF:-1 tvg-id="Cinema1.ae" tvg-name="Cinema 1" group-title="Movies" tvg-language="ara" tvg-quality="540p",Cinema 1
-http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8
-
-#EXTINF:-1 tvg-id="Cinema2.ae" tvg-name="Cinema 2" group-title="Movies" tvg-language="ara" tvg-quality="540p",Cinema 2
-http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8
 
 #EXTINF:-1 tvg-id="CNA.dz" tvg-name="CNA" group-title="Religious" tvg-language="ara;fra" tvg-quality="360p",CNA
 https://live.creacast.com/cna/smil:cna.smil/playlist.m3u8
@@ -245,9 +212,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv_lebanon/live.livx/playlist.
 #EXTINF:-1 tvg-id="MuslimNetworkTV.us" tvg-name="Muslim Network TV" group-title="Religious" tvg-language="ara;eng" tvg-quality="480i",Muslim Network TV
 https://afghantv.app/hls2/muslimnetwork/index.m3u8
 
-#EXTINF:-1 tvg-id="NationalGeographicMiddleEast.uk" tvg-name="National Geographic Middle East" group-title="Documentary" tvg-language="ara;eng" tvg-quality="540p",National Geographic Middle East
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8
-
 #EXTINF:-1 tvg-id="NileDrama.eg" tvg-name="Nile Drama" group-title="Movies" tvg-language="ara" tvg-quality="576p",Nile Drama
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/109.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://entv.dz/
@@ -317,32 +281,17 @@ https://cdn-globecast.akamaized.net/live/eds/sharjah_tv/hls_roku/index.m3u8
 #EXTVLCOPT:http-referrer=https://spacetoon.com
 https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
 
-#EXTINF:-1 tvg-id="SudanTV.sd" tvg-name="Sudan TV" group-title="Uncategorized" tvg-language="ara" tvg-quality="576p",Sudan TV
-http://edge02.cdn.omxx.net/live/ar/sd/xx/sudan/index.m3u8
-
 #EXTINF:-1 tvg-id="SudanTV.sd" tvg-name="Sudan TV" group-title="Uncategorized" tvg-language="ara" tvg-quality="360p",Sudan TV
 https://cdn-globecast.akamaized.net/live/eds/sudan_tv/hls_roku/index.m3u8
 
 #EXTINF:-1 tvg-id="TahaTV.lb" tvg-name="Taha TV" group-title="Kids" tvg-language="ara" tvg-quality="576p",Taha TV
 https://stream.starmenajo.com/hls/app/live/ts:fhd.m3u8
 
-#EXTINF:-1 tvg-id="TamazightTV.ma" tvg-name="Tamazight TV" group-title="General" tvg-language="ara;rif;shi;tzm" tvg-quality="576p",Tamazight TV
-http://edge02.cdn.omxx.net/live/ar/ma/xx/tamazight/index.m3u8
-
-#EXTINF:-1 tvg-id="TaybaTV.sd" tvg-name="Tayba TV" group-title="General" tvg-language="ara" tvg-quality="576p",Tayba TV
-http://edge02.cdn.omxx.net/live/ar/sd/xx/tayba_tv/index.m3u8
-
 #EXTINF:-1 tvg-id="TeleTchad.td" tvg-name="Tele Tchad" group-title="General" tvg-language="ara;fra" tvg-quality="576i",Tele Tchad
 http://176.65.153.84:7013/play/a069/index.m3u8
 
-#EXTINF:-1 tvg-id="TeN.eg" tvg-name="TeN" group-title="General" tvg-language="ara" tvg-quality="576p",TeN
-http://edge02.cdn.omxx.net/live/ar/eg/xx/ten/index.m3u8
-
 #EXTINF:-1 tvg-id="ThaqalaynTV.tr" tvg-name="Thaqalayn TV" group-title="Religious" tvg-language="ara" tvg-quality="480p",Thaqalayn TV
 http://62.60.207.173:8080/hls/thaqalayn/index.m3u8
-
-#EXTINF:-1 tvg-id="TunisnaTV.tn" tvg-name="Tunisna TV" group-title="General" tvg-language="ara;fra" tvg-quality="576p",Tunisna TV
-http://edge02.cdn.omxx.net/live/ar/tn/xx/tunisna/index.m3u8
 
 #EXTINF:-1 tvg-id="Turkmenistan.tm" tvg-name="Turkmenistan" group-title="General" tvg-language="ara;cmn;eng;fra;rus;tuk" tvg-quality="406p",Turkmenistan
 https://alpha.tv.online.tm/hls/ch007.m3u8
@@ -356,15 +305,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/canal_algerie/live.livx/playlis
 #EXTINF:-1 tvg-id="VilayetTV.az" tvg-name="Vilayet TV" group-title="General" tvg-language="ara;aze" tvg-quality="576i",Vilayet TV
 https://nl.livekadeh.com/hls2/vilayet.m3u8
 
-#EXTINF:-1 tvg-id="YemenShababChannel.ye" tvg-name="Yemen Shabab Channel" group-title="Culture" tvg-language="ara" tvg-quality="576p",Yemen Shabab Channel
-http://edge02.cdn.omxx.net/live/ar/ye/xx/sheba/index.m3u8
-
 #EXTINF:-1 tvg-id="YemenTodayTV.ye" tvg-name="Yemen Today TV" group-title="Uncategorized" tvg-language="ara" tvg-quality="480p",Yemen Today TV
 https://video.yementdy.tv/hls/yementoday.m3u8
-
-#EXTINF:-1 tvg-id="ZeeAflam.ae" tvg-name="Zee Aflam" group-title="Movies" tvg-language="ara" tvg-quality="576p",Zee Aflam
-http://edge02.cdn.omxx.net/live/in/in/zee/zee_aflam/index.m3u8
-
-#EXTINF:-1 tvg-id="ZeeAlwan.ae" tvg-name="Zee Alwan" group-title="Entertainment;Series" tvg-language="ara" tvg-quality="576p",Zee Alwan
-http://edge02.cdn.omxx.net/live/ar/eg/xx/zee_alwan_egypt/index.m3u8
 

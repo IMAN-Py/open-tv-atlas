@@ -103,6 +103,9 @@ http://seb.sason.top/ptv/ftv.php?id=dy
 #EXTINF:-1 tvg-id="FujianComprehensiveChannel.cn" tvg-name="Fujian Comprehensive Channel" group-title="General" tvg-language="zho" tvg-quality="576i",Fujian Comprehensive Channel
 http://120.39.52.202:5140/福建综合
 
+#EXTINF:-1 tvg-id="FujianStraitsTV.cn" tvg-name="Fujian Straits TV" group-title="General" tvg-language="zho" tvg-quality="576i",Fujian Straits TV
+http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
+
 #EXTINF:-1 tvg-id="GuangdongTVAmerica.us" tvg-name="Guangdong TV America" group-title="General" tvg-language="zho" tvg-quality="576i",Guangdong TV America
 https://h5cul1yar48um3t.wcetv.com/hls/gdtv.m3u8
 
@@ -199,9 +202,6 @@ https://play-sh.quklive.com/live/1780907795235397.m3u8
 
 #EXTINF:-1 tvg-id="NanchangNewsGeneralistChannel.cn" tvg-name="Nanchang News & Generalist Channel" group-title="General" tvg-language="zho" tvg-quality="576i",Nanchang News & Generalist Channel
 https://play-live-hls.jxtvcn.com.cn/live-city/tv_nanchang.m3u8
-
-#EXTINF:-1 tvg-id="NTDTV.us" tvg-name="NTD TV" group-title="General" tvg-language="eng;zho" tvg-quality="480i",NTD TV
-https://live.ntdtv.com/uwlive990/playlist.m3u8
 
 #EXTINF:-1 tvg-id="NTDTV.us" tvg-name="NTD TV" group-title="General" tvg-language="eng;zho" tvg-quality="720p",NTD TV
 https://ntd02.akamaized.net/HD-LA/index.m3u8

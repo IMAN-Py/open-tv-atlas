@@ -293,9 +293,6 @@ https://a-cdn.klowdtv.com/live1/awee/playlist.m3u8
 #EXTINF:-1 tvg-id="AWEPlus.us" tvg-name="AWE Plus" group-title="General" tvg-language="eng" tvg-quality="720p",AWE Plus
 https://aweencore-vizio.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="BahrainInternational.bh" tvg-name="Bahrain International" group-title="General" tvg-language="ara;eng" tvg-quality="1080p",Bahrain International
-http://edge02.cdn.omxx.net/live/ar/bh/xx/bahrain_international/index.m3u8
-
 #EXTINF:-1 tvg-id="BahrainInternational.bh" tvg-name="Bahrain International" group-title="General" tvg-language="ara;eng" tvg-quality="720p",Bahrain International
 https://5c7b683162943.streamlock.net/live/ngrp:bahraininternational_all/playlist.m3u8
 
@@ -461,6 +458,9 @@ https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_scotl
 #EXTINF:-1 tvg-id="BBCScotland.uk" tvg-name="BBC Scotland" group-title="General" tvg-language="eng;gla" tvg-quality="540p",BBC Scotland
 https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_scotland_hd/pc_hd_abr_v2.m3u8
 
+#EXTINF:-1 tvg-id="BBCThree.uk" tvg-name="BBC Three" group-title="General" tvg-language="eng" tvg-quality="1080p",BBC Three
+http://85.237.89.70:9590/uk-s/BBC-Three-HD/index.m3u8
+
 #EXTINF:-1 tvg-id="BBCThree.uk" tvg-name="BBC Three" group-title="General" tvg-language="eng" tvg-quality="576i",BBC Three
 https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_three_hd/hevc_iptv_mse_v0.mpd
 
@@ -472,6 +472,9 @@ https://vs-cmaf-pushb-uk.live.fastly.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bb
 
 #EXTINF:-1 tvg-id="BBCThree.uk" tvg-name="BBC Three" group-title="General" tvg-language="eng" tvg-quality="720p",BBC Three
 https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_three_hd/mobile_wifi_main_hd_abr_v2.m3u8
+
+#EXTINF:-1 tvg-id="BBCTwo.uk" tvg-name="BBC Two" group-title="General" tvg-language="eng" tvg-quality="1080p",BBC Two
+http://85.237.89.70:9590/uk-s/BBC-Two-HD/index.m3u8
 
 #EXTINF:-1 tvg-id="BBCTwo.uk" tvg-name="BBC Two" group-title="General" tvg-language="eng" tvg-quality="720p",BBC Two
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8
@@ -574,6 +577,9 @@ https://vids1.intacs.com/caribbeanhot7tv/ch7-1.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CAtv.pr" tvg-name="CAtv" group-title="General" tvg-language="eng;spa" tvg-quality="1080p",CAtv
 https://video2.getstreamhosting.com:19360/8216/8216.m3u8
+
+#EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="480i",CBC Television
+http://204.15.194.229:5004/auto/v5.1
 
 #EXTINF:-1 tvg-id="CBCTelevision.ca" tvg-name="CBC Television" group-title="General" tvg-language="eng" tvg-quality="720p",CBC Television
 https://cbcrclinear-tor.akamaized.net/hls/live/2042755/CBCRCLINEAR_TOR_1/master5.m3u8
@@ -745,6 +751,9 @@ https://reflect-cityofloveland-co.cablecast.tv/live-3/live/live.m3u8
 
 #EXTINF:-1 tvg-id="CityTVCarlsbad.us" tvg-name="City TV Carlsbad" group-title="General" tvg-language="eng" tvg-quality="720p",City TV Carlsbad
 https://edge-f.swagit.com/live/carlsbadca/live-3-a-1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Citytv.ca" tvg-name="Citytv" group-title="General" tvg-language="eng" tvg-quality="1080i",Citytv
+http://204.15.194.229:5004/auto/v57.1
 
 #EXTINF:-1 tvg-id="CityTVLakewood.us" tvg-name="CityTV Lakewood" group-title="General" tvg-language="eng" tvg-quality="720p",CityTV Lakewood
 https://dlttx48mxf9m3.cloudfront.net/vod_clients/lakewood/live/ch1/video.m3u8
@@ -1359,9 +1368,6 @@ https://goliveafrica.media:9998/live/625816e585a2b/index.m3u8
 #EXTINF:-1 tvg-id="Nove.it" tvg-name="Nove" group-title="General" tvg-language="eng;ita" tvg-quality="1080p",Nove
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/NOVE/CMAF/index.m3u8
 
-#EXTINF:-1 tvg-id="NTDTV.us" tvg-name="NTD TV" group-title="General" tvg-language="eng;zho" tvg-quality="480i",NTD TV
-https://live.ntdtv.com/uwlive990/playlist.m3u8
-
 #EXTINF:-1 tvg-id="NTDTV.us" tvg-name="NTD TV" group-title="General" tvg-language="eng;zho" tvg-quality="720p",NTD TV
 https://ntd02.akamaized.net/HD-LA/index.m3u8
 
@@ -1415,12 +1421,6 @@ https://cdn3.wowza.com/5/dk84U1p2UUdoMGxT/ontarioca/G2446_002/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://odysee.com/
 https://cloud.odysee.live/content/0edfb4b7fb52d2d5ae30e052ce6b61d376fcd662/master.m3u8
 
-#EXTINF:-1 tvg-id="OSNShowcase.ae" tvg-name="OSN Showcase" group-title="General" tvg-language="eng" tvg-quality="720p",OSN Showcase
-http://edge02.cdn.omxx.net/live/ar/ae/osn/showcase/index.m3u8
-
-#EXTINF:-1 tvg-id="OSNShowcaseClassics.ae" tvg-name="OSN Showcase Classics" group-title="General" tvg-language="eng" tvg-quality="1080p",OSN Showcase Classics
-http://edge02.cdn.omxx.net/live/ar/ae/osn/showcase_classics/index.m3u8
-
 #EXTINF:-1 tvg-id="OTV.lb" tvg-name="OTV" group-title="General" tvg-language="ara;eng;fra;hye" tvg-quality="1080p",OTV
 https://otv.hibridcdn.net/otv/tv_abr/playlist.m3u8
 
@@ -1453,6 +1453,10 @@ https://player.qtv.gm/hls/live.stream.m3u8
 
 #EXTINF:-1 tvg-id="RaajjeTV.mv" tvg-name="Raajje TV" group-title="General" tvg-language="div;eng" tvg-quality="576i",Raajje TV
 https://raajjetv.yarr-myn.workers.dev/RaajjeTv.m3u8
+
+#EXTINF:-1 tvg-id="RaiItalia.it" tvg-name="Rai Italia" group-title="General" tvg-language="eng" tvg-quality="1080p",Rai Italia
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://d3k8wzt41aflvx.cloudfront.net/RAIEU/Live.m3u8
 
 #EXTINF:-1 tvg-id="RapidTV.ng" tvg-name="Rapid TV" group-title="General" tvg-language="eng" tvg-quality="480p",Rapid TV
 https://stream-hls.castr-cdn.com/6a05a899db0ebd344a759542/live_9655bc604f8211f19e748901a3f596d0/index.m3u8
@@ -1532,9 +1536,6 @@ https://livestream.telvue.com/soundviewcmt1/f7b44cfafd5c52223d5498196c8a2e7b.sdp
 #EXTINF:-1 tvg-id="SoundViewCommunityMedia.us" tvg-name="Sound View Community Media" group-title="General" tvg-language="eng" tvg-quality="480p",Sound View Community Media
 https://livestream.telvue.com/soundviewcmt2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 
-#EXTINF:-1 tvg-id="SSBCTV.ss" tvg-name="SSBC TV" group-title="General" tvg-language="ara;eng;pga" tvg-quality="1080p",SSBC TV
-http://edge02.cdn.omxx.net/live/ar/sd/xx/ssbc/index.m3u8
-
 #EXTINF:-1 tvg-id="SVGTV.vc" tvg-name="SVG TV" group-title="General" tvg-language="eng;svc" tvg-quality="576p",SVG TV
 https://customer-1drvoydzrkhpnbh4.cloudflarestream.com/64f76b07446d5d8801c4b9f6192ac79b/manifest/video.m3u8
 
@@ -1596,9 +1597,6 @@ https://cdn3.wowza.com/5/djRwZmQvTEJidmZD/burbank/G0240_009/playlist.m3u8
 #EXTINF:-1 tvg-id="TheCW.us" tvg-name="The CW" group-title="General" tvg-language="eng" tvg-quality="1080p",The CW
 https://amg00312-amg00312c35-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c35-amgplt0022/playlist.m3u8
 
-#EXTINF:-1 tvg-id="TheFilipinoChannel.ph" tvg-name="The Filipino Channel" group-title="General" tvg-language="eng;tgl" tvg-quality="1080p",The Filipino Channel
-http://edge02.cdn.omxx.net/live/ar/ae/osn/tfc/index.m3u8
-
 #EXTINF:-1 tvg-id="TheMillers.se" tvg-name="The Millers" group-title="General" tvg-language="dan;eng" tvg-quality="720p",The Millers
 https://jmp2.uk/plu-69afeefa0a7f2095e768401c.m3u8
 
@@ -1651,9 +1649,6 @@ https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_4_106
 
 #EXTINF:-1 tvg-id="TooroTV.ug" tvg-name="Tooro TV" group-title="General" tvg-language="eng;lug;ttj" tvg-quality="1080p",Tooro TV
 https://media.hydeinnovations.com/Tooro_TV-srt/index.m3u8
-
-#EXTINF:-1 tvg-id="truTV.us" tvg-name="truTV" group-title="General" tvg-language="eng" tvg-quality="1080p",truTV
-http://edge02.cdn.omxx.net/live/en/us/unit/tru_tv_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="truTV.us" tvg-name="truTV" group-title="General" tvg-language="eng" tvg-quality="720p",truTV
 https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_0_3564000.m3u8
@@ -1727,9 +1722,6 @@ https://5c46fa289c89f.streamlock.net/pub1live/mystream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TV2.dz" tvg-name="TV2" group-title="General" tvg-language="ara;eng;fra" tvg-quality="1080p",TV2
 http://185.9.2.18/chid_347/index.m3u8
-
-#EXTINF:-1 tvg-id="TV2.dz" tvg-name="TV2" group-title="General" tvg-language="ara;eng;fra" tvg-quality="1080p",TV2
-http://edge02.cdn.omxx.net/live/ar/dz/xx/canal_algerie/index.m3u8
 
 #EXTINF:-1 tvg-id="TV2.dz" tvg-name="TV2" group-title="General" tvg-language="ara;eng;fra" tvg-quality="576i",TV2
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/canal_algerie/live.livx/playlist.m3u8

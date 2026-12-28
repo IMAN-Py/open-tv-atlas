@@ -30,27 +30,15 @@ http://185.227.34.179:8080/axn-white/index.m3u8
 #EXTINF:-1 tvg-id="CTVDlaCiebieTV.ee" tvg-name="CTV Dla Ciebie TV" group-title="Series" tvg-language="pol;ukr" tvg-quality="576i",CTV Dla Ciebie TV
 http://90.183.52.46:4000/play/a065/index.m3u8
 
-#EXTINF:-1 tvg-id="DaVinci.pl" tvg-name="Da Vinci" group-title="Education" tvg-language="pol" tvg-quality="404p",Da Vinci
-http://edge02.cdn.omxx.net/live/pl/pl/unit/da_vinci_learning/index.m3u8
-
 #EXTINF:-1 tvg-id="DisneyJunior.pl" tvg-name="Disney Junior" group-title="Kids" tvg-language="pol" tvg-quality="576p",Disney Junior
 http://111.88.7.92:8000/play/a00o/index.m3u8
-
-#EXTINF:-1 tvg-id="DisneyJunior.pl" tvg-name="Disney Junior" group-title="Kids" tvg-language="pol" tvg-quality="540p",Disney Junior
-http://edge02.cdn.omxx.net/live/pl/pl/disney/disney_junior/index.m3u8
 
 #EXTINF:-1 tvg-id="DisneyXD.pl" tvg-name="Disney XD" group-title="Kids" tvg-language="pol" tvg-quality="576p",Disney XD
 http://185.227.34.179:8080/disney-xd/index.m3u8
 
-#EXTINF:-1 tvg-id="DisneyXD.pl" tvg-name="Disney XD" group-title="Kids" tvg-language="pol" tvg-quality="540p",Disney XD
-http://edge02.cdn.omxx.net/live/pl/pl/disney/disney_xd/index.m3u8
-
 #EXTINF:-1 tvg-id="FightBox.nl" tvg-name="FightBox" group-title="Sports" tvg-language="pol" tvg-quality="576p",FightBox
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://205.237.104.26:8080/stream/356/index.m3u8
-
-#EXTINF:-1 tvg-id="FILMBOXPlusComedy.pl" tvg-name="FILMBOX+ Comedy" group-title="Movies" tvg-language="pol" tvg-quality="576p",FILMBOX+ Comedy
-http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_family/index.m3u8
 
 #EXTINF:-1 tvg-id="ITVNEurope.pl" tvg-name="ITVN Europe" group-title="General" tvg-language="pol" tvg-quality="576i",ITVN Europe
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1724362
@@ -58,20 +46,8 @@ https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1724362
 #EXTINF:-1 tvg-id="ITVNExtra.pl" tvg-name="ITVN Extra" group-title="General" tvg-language="pol" tvg-quality="576i",ITVN Extra
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1724363
 
-#EXTINF:-1 tvg-id="MusicTVPL.pl" tvg-name="Music TV PL" group-title="Uncategorized" tvg-language="pol" tvg-quality="576p",Music TV PL
-http://edge02.cdn.omxx.net/live/pl/pl/unit/nuta_tv/index.m3u8
-
-#EXTINF:-1 tvg-id="Nickelodeon.pl" tvg-name="Nickelodeon" group-title="Kids" tvg-language="pol;ukr" tvg-quality="404p",Nickelodeon
-http://edge02.cdn.omxx.net/live/pl/pl/nickelodeon/nickelodeon/index.m3u8
-
-#EXTINF:-1 tvg-id="Polonia1.pl" tvg-name="Polonia 1" group-title="Uncategorized" tvg-language="pol" tvg-quality="576p",Polonia 1
-http://edge02.cdn.omxx.net/live/pl/pl/unit/polonia_1/index.m3u8
-
 #EXTINF:-1 tvg-id="PolsatJimJam.pl" tvg-name="Polsat JimJam" group-title="Kids" tvg-language="eng;pol" tvg-quality="576p",Polsat JimJam
 http://185.227.34.179:8080/jimjam/index.m3u8
-
-#EXTINF:-1 tvg-id="PolsatJimJam.pl" tvg-name="Polsat JimJam" group-title="Kids" tvg-language="eng;pol" tvg-quality="576p",Polsat JimJam
-http://edge02.cdn.omxx.net/live/pl/pl/unit/polsat_jim_jam/index.m3u8
 
 #EXTINF:-1 tvg-id="PolsatX.pl" tvg-name="Polsat X" group-title="Uncategorized" tvg-language="pol" tvg-quality="576i",Polsat X
 https://bingbang.kotmiuaczek.workers.dev/?id=1594464

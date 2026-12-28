@@ -1,10 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="Cinema1.ae" tvg-name="Cinema 1" group-title="Movies" tvg-language="ara" tvg-quality="540p",Cinema 1
-http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8
-
-#EXTINF:-1 tvg-id="Cinema2.ae" tvg-name="Cinema 2" group-title="Movies" tvg-language="ara" tvg-quality="540p",Cinema 2
-http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8
-
 #EXTINF:-1 tvg-id="iFilmArabic.ir" tvg-name="iFilm Arabic" group-title="Movies" tvg-language="ara" tvg-quality="576i",iFilm Arabic
 https://live.presstv.co.uk/hls/ifilmar.m3u8
 
@@ -15,7 +9,4 @@ http://185.9.2.18/chid_352/index.m3u8
 
 #EXTINF:-1 tvg-id="RotanaCinemaKSA.sa" tvg-name="Rotana Cinema KSA" group-title="Movies" tvg-language="ara" tvg-quality="540p",Rotana Cinema KSA
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ZeeAflam.ae" tvg-name="Zee Aflam" group-title="Movies" tvg-language="ara" tvg-quality="576p",Zee Aflam
-http://edge02.cdn.omxx.net/live/in/in/zee/zee_aflam/index.m3u8
 

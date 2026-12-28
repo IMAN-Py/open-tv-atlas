@@ -30,6 +30,9 @@ https://stream2.mandarine.media/brionnaistv/brionnaistv/playlist.m3u8
 #EXTINF:-1 tvg-id="CAM10TV.cm" tvg-name="CAM 10 TV" group-title="General" tvg-language="fra" tvg-quality="720p",CAM 10 TV
 https://stream.it-innov.com/cam10tv/index.m3u8
 
+#EXTINF:-1 tvg-id="Canal32.fr" tvg-name="Canal 32" group-title="General" tvg-language="fra" tvg-quality="1080p",Canal 32
+https://canal32-lineaire.b-cdn.net/master.m3u8
+
 #EXTINF:-1 tvg-id="CannesLerinsTV.fr" tvg-name="Cannes Lerins TV" group-title="General" tvg-language="fra" tvg-quality="1080p",Cannes Lerins TV
 https://vdo2.pro-fhi.net:3628/live/uppodsfqlive.m3u8
 
@@ -47,9 +50,6 @@ https://10gb1.acangroup.org:1929/crtv/crtv_all/playlist.m3u8
 
 #EXTINF:-1 tvg-id="DaabaaruTV.bj" tvg-name="Daabaaru TV" group-title="General" tvg-language="fra" tvg-quality="1080p",Daabaaru TV
 https://tv.daabaaru.bj/hls/live.m3u8
-
-#EXTINF:-1 tvg-id="EchoroukTV.dz" tvg-name="Echorouk TV" group-title="General" tvg-language="ara;fra" tvg-quality="1080p",Echorouk TV
-http://edge02.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8
 
 #EXTINF:-1 tvg-id="EspoirTV.cd" tvg-name="Espoir TV" group-title="General" tvg-language="fra" tvg-quality="720p",Espoir TV
 https://stream.berosat.live/hls/espoir-tv-stream/espoir-tv-stream.m3u8
@@ -90,9 +90,6 @@ https://edge13.vedge.infomaniak.com/livecast/ik:kalactv/chunklist_w280736538.m3u
 #EXTINF:-1 tvg-id="KassouaTV.bj" tvg-name="KassouaTV" group-title="General" tvg-language="fra" tvg-quality="720p",KassouaTV
 https://playtv4k.live/live/kassouatv/index.m3u8
 
-#EXTINF:-1 tvg-id="LaayouneTV.ma" tvg-name="Laayoune TV" group-title="General" tvg-language="ara;fra" tvg-quality="720p",Laayoune TV
-http://edge02.cdn.omxx.net/live/ar/ma/xx/laayoune/index.m3u8
-
 #EXTINF:-1 tvg-id="LauraDaveMediaTV.cm" tvg-name="Laura Dave Media TV" group-title="General" tvg-language="fra" tvg-quality="720p",Laura Dave Media TV
 https://streaming.lauradavemedia.com/ldm/index.m3u8
 
@@ -110,9 +107,6 @@ https://cdn.katapy.io/cache/stream/katapytv/dieu/playlist.m3u8
 
 #EXTINF:-1 tvg-id="MoselleTV.fr" tvg-name="Moselle TV" group-title="General" tvg-language="fra" tvg-quality="720p",Moselle TV
 https://live.creacast.com/mirabelletv/smil:mirabelletv.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="NessmaElJadida.tn" tvg-name="Nessma El Jadida" group-title="General" tvg-language="ara;fra" tvg-quality="720p",Nessma El Jadida
-http://edge02.cdn.omxx.net/live/ar/tn/xx/nessma_ejdida/index.m3u8
 
 #EXTINF:-1 tvg-id="NetalkoleTV.ht" tvg-name="Netalkole TV" group-title="General" tvg-language="fra" tvg-quality="720p",Netalkole TV
 https://watch.haitilive.net/naktvhd/index.m3u8
@@ -204,9 +198,6 @@ https://strhlslb01.streamakaci.tv/str_tchad_tchad/str_tchad_multi/playlist.m3u8
 https://cdn140m.panaccess.com/HLS/Espoir47/index.m3u8
 
 #EXTINF:-1 tvg-id="TMC.fr" tvg-name="TMC" group-title="General" tvg-language="fra" tvg-quality="1080p",TMC
-http://edge02.cdn.omxx.net/live/fr/fr/unit/tmc/index.m3u8
-
-#EXTINF:-1 tvg-id="TMC.fr" tvg-name="TMC" group-title="General" tvg-language="fra" tvg-quality="1080p",TMC
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tmc_fr/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TNH.ht" tvg-name="TNH" group-title="General" tvg-language="fra;hat" tvg-quality="720p",TNH
@@ -221,14 +212,8 @@ https://production-fast-mcrtv.content.okast.tv/channels/2116dc08-1959-465d-857f-
 #EXTINF:-1 tvg-id="TVMulhouse.fr" tvg-name="TV Mulhouse" group-title="General" tvg-language="fra" tvg-quality="1080p",TV Mulhouse
 https://tvs.kasumay.international/hls/radiomulhouse.m3u8
 
-#EXTINF:-1 tvg-id="TV1.dz" tvg-name="TV1" group-title="General" tvg-language="ara;fra" tvg-quality="720p",TV1
-http://edge02.cdn.omxx.net/live/ar/dz/xx/program_national/index.m3u8
-
 #EXTINF:-1 tvg-id="TV2.dz" tvg-name="TV2" group-title="General" tvg-language="ara;eng;fra" tvg-quality="1080p",TV2
 http://185.9.2.18/chid_347/index.m3u8
-
-#EXTINF:-1 tvg-id="TV2.dz" tvg-name="TV2" group-title="General" tvg-language="ara;eng;fra" tvg-quality="1080p",TV2
-http://edge02.cdn.omxx.net/live/ar/dz/xx/canal_algerie/index.m3u8
 
 #EXTINF:-1 tvg-id="TV3V.fr" tvg-name="TV3V" group-title="General" tvg-language="fra" tvg-quality="720p",TV3V
 https://tv3v.live-kd.com/live/tv3v/livestream/index.m3u8

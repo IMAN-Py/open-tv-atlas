@@ -29,3 +29,7 @@ https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=177622
 #EXTINF:-1 tvg-id="PassioneLotto.it" tvg-name="Passione Lotto" group-title="Entertainment" tvg-language="ita" tvg-quality="300p",Passione Lotto
 http://185.63.52.103:8080/hls/passionelotto/1_2/index.m3u8
 
+#EXTINF:-1 tvg-id="RaiPremium.it" tvg-name="Rai Premium" group-title="Entertainment" tvg-language="ita" tvg-quality="576i",Rai Premium
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://95.141.36.9:8080/stream/170/index.m3u8
+

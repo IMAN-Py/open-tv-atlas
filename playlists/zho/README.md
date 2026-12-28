@@ -4,7 +4,7 @@
 
 Find free Chinese live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**236 channels · 404 stream entries**
+**237 channels · 404 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -39,9 +39,9 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 10 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/culture.m3u` |
 | Education | 10 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/education.m3u` |
 | Family | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/family.m3u` |
-| General | 55 | 101 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/general.m3u` |
+| General | 56 | 101 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/general.m3u` |
 | Legislative | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/legislative.m3u` |
-| Lifestyle | 10 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/lifestyle.m3u` |
+| Lifestyle | 11 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/lifestyle.m3u` |
 | Outdoor | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/outdoor.m3u` |
 | Religious | 13 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/religious.m3u` |
 | Science | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/science.m3u` |
@@ -167,6 +167,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Guizhou TV | GuizhouTV.cn | 2160p, 360p, 576p | 4 |
 | Hakka TV | HakkaTV.tw | 480i | 1 |
 | Harbin Comprehensive News Channel | HarbinComprehensiveNewsChannel.cn | 576i | 2 |
+| Harbin Lifestyle Channel | HarbinLifestyleChannel.cn | 576i | 1 |
 | Harbin Movie Channel | HarbinMovieChannel.cn | 576i | 1 |
 | Hebei TV | HebeiTV.cn | 540p | 1 |
 | Hebi News Channel | HebiNewsChannel.cn | 480p | 1 |
@@ -219,7 +220,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Ningxia Satellite Channel | NingxiaSatelliteChannel.cn | 540p, 576p | 6 |
 | now Baogu Movies | nowBaoguMovies.hk | 576i | 1 |
 | now Chinese Drama Channel | nowChineseDramaChannel.hk | 576i | 1 |
-| NTD TV | NTDTV.us | 1080p, 480i, 720p | 3 |
+| NTD TV | NTDTV.us | 1080p, 720p | 2 |
 | NTD TV Asia-Pacific | NTDTVAsiaPacific.us | 480i | 1 |
 | NTD TV Canada | NTDTVCanada.us | 480i | 2 |
 | NTD TV China | NTDTVChina.us | 480i | 1 |

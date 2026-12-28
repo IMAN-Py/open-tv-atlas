@@ -1,7 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="4KidsTV.dz" tvg-name="4Kids TV" group-title="Kids" tvg-language="ara;eng;fra" tvg-quality="1080p",4Kids TV
-http://edge02.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8
-
 #EXTINF:-1 tvg-id="BabyFirst.us" tvg-name="BabyFirst" group-title="Kids" tvg-language="ara;deu;eng;fra;heb;hun;jpn;kor;pol;por;ron;rus;spa;tur;zho" tvg-quality="720p",BabyFirst
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
 
@@ -22,9 +19,6 @@ https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavo
 
 #EXTINF:-1 tvg-id="DetectiveConan.us" tvg-name="Detective Conan" group-title="Animation;Kids" tvg-language="fra" tvg-quality="720p",Detective Conan
 https://jmp2.uk/plu-62f3e8ad2a8e8000077b013d.m3u8
-
-#EXTINF:-1 tvg-id="DisneyChannel.fr" tvg-name="Disney Channel" group-title="Kids" tvg-language="eng;fra" tvg-quality="720p",Disney Channel
-http://edge02.cdn.omxx.net/live/no/no/disney/disney_channel_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="DisneyJr.fr" tvg-name="Disney Jr." group-title="Kids" tvg-language="fra" tvg-quality="1080p",Disney Jr.
 http://151.80.18.177:86/Disney_Junior_HD/index.m3u8
@@ -68,10 +62,4 @@ https://jmp2.uk/plu-5f8eb99ff17815000784a3b0.m3u8
 
 #EXTINF:-1 tvg-id="PlutoTVToons.de" tvg-name="Pluto TV Toons" group-title="Kids" tvg-language="fra" tvg-quality="720p",Pluto TV Toons
 https://jmp2.uk/plu-5f8eba14a4ffb8000764e950.m3u8
-
-#EXTINF:-1 tvg-id="TeletoonPlus.fr" tvg-name="Teletoon+" group-title="Animation;Kids" tvg-language="fra" tvg-quality="1080p",Teletoon+
-http://edge02.cdn.omxx.net/live/fr/fr/unit/teletoon/index.m3u8
-
-#EXTINF:-1 tvg-id="TiJi.fr" tvg-name="TiJi" group-title="Kids" tvg-language="fra" tvg-quality="1080p",TiJi
-http://edge02.cdn.omxx.net/live/fr/fr/unit/tiji/index.m3u8
 

@@ -26,7 +26,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Movies | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/yue/movies.m3u` |
-| News | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/yue/news.m3u` |
+| News | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/yue/news.m3u` |
 | Entertainment | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/yue/entertainment.m3u` |
 | Business | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/yue/business.m3u` |
 | General | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/yue/general.m3u` |

@@ -11,6 +11,12 @@ https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/lcp/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="LCP.fr" tvg-name="LCP" group-title="Legislative" tvg-language="fra" tvg-quality="477p",LCP
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/publicsenat/publicsenat-dm.m3u8
 
+#EXTINF:-1 tvg-id="LegislativeAssemblyofOntario.ca" tvg-name="Legislative Assembly of Ontario" group-title="Legislative" tvg-language="eng;fra" tvg-quality="720p",Legislative Assembly of Ontario
+https://origin-http-delivery.isilive.ca/live/_definst_/ontla/house-en/playlist.m3u8
+
+#EXTINF:-1 tvg-id="LegislativeAssemblyofOntario.ca" tvg-name="Legislative Assembly of Ontario" group-title="Legislative" tvg-language="eng;fra" tvg-quality="720p",Legislative Assembly of Ontario
+https://origin-http-delivery.isilive.ca/live/_definst_/ontla/house-fr/playlist.m3u8
+
 #EXTINF:-1 tvg-id="LegislativeAssemblyofOntario.ca" tvg-name="Legislative Assembly of Ontario" group-title="Legislative" tvg-language="eng;fra" tvg-quality="480i",Legislative Assembly of Ontario
 https://temp2.isilive.ca/live/_definst_/ontla/house-en-cc/playlist.m3u8
 

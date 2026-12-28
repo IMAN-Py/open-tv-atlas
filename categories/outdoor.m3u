@@ -332,6 +332,9 @@ http://181.78.211.244:8005/play/a06z/index.m3u8
 #EXTINF:-1 tvg-id="TVAgro.co" tvg-name="TVAgro" group-title="Outdoor" tvg-language="spa" tvg-quality="1080p",TVAgro
 http://186.33.57.100:8000/play/a1t8/index.m3u8
 
+#EXTINF:-1 tvg-id="UEden.uk" tvg-name="U&Eden" group-title="Outdoor" tvg-language="eng" tvg-quality="1080p",U&Eden
+http://85.237.89.70:9590/uk-s/Eden-HD/index.m3u8
+
 #EXTINF:-1 tvg-id="UMCTV.co" tvg-name="UMC TV" group-title="Outdoor" tvg-language="spa" tvg-quality="720p",UMC TV
 https://streaming5.globalhostla.com/rtplive/unamirad/playlist.m3u8
 

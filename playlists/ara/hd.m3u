@@ -5,26 +5,17 @@ https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 #EXTINF:-1 tvg-id="316Channel.sa" tvg-name="3.16 Channel" group-title="General" tvg-language="ara;eng" tvg-quality="1080p",3.16 Channel
 https://316hls.wns.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="4KidsTV.dz" tvg-name="4Kids TV" group-title="Kids" tvg-language="ara;eng;fra" tvg-quality="1080p",4Kids TV
-http://edge02.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8
-
 #EXTINF:-1 tvg-id="AbdulmajeedAbdullah.sa" tvg-name="Abdulmajeed Abdullah" group-title="Music" tvg-language="ara" tvg-quality="1080p",Abdulmajeed Abdullah
 https://d2hng5r56zpsbw.cloudfront.net/out/v1/9c4c990f44bb4767bb46271f326dd574/index.m3u8
 
 #EXTINF:-1 tvg-id="ABNsat.iq" tvg-name="ABNsat" group-title="Religious" tvg-language="ara" tvg-quality="720p",ABNsat
 https://mediaserver.abnvideos.com/streams/abnsat.m3u8
 
-#EXTINF:-1 tvg-id="AdenTV.ye" tvg-name="Aden TV" group-title="General" tvg-language="ara" tvg-quality="1080p",Aden TV
-http://edge02.cdn.omxx.net/live/ar/ye/xx/aden/index.m3u8
-
 #EXTINF:-1 tvg-id="AfghanistanInternational.uk" tvg-name="Afghanistan International" group-title="News" tvg-language="ara;eng;pus" tvg-quality="720p",Afghanistan International
 https://hls.afintl.com/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="Aflam.sa" tvg-name="Aflam" group-title="Movies" tvg-language="ara;arz" tvg-quality="1080p",Aflam
 https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
-
-#EXTINF:-1 tvg-id="AflamTV.ma" tvg-name="Aflam TV" group-title="Movies" tvg-language="ara;fra" tvg-quality="720p",Aflam TV
-http://edge02.cdn.omxx.net/live/ar/ma/xx/aflam/index.m3u8
 
 #EXTINF:-1 tvg-id="AghaniAghaniTV.lb" tvg-name="Aghani Aghani TV" group-title="Music" tvg-language="ara" tvg-quality="1080p",Aghani Aghani TV
 https://cdn.streamlane.tv/hls/aghanitv/index.m3u8
@@ -176,9 +167,6 @@ https://streaming.zaytonatube.com:8081/AlMadinatv/almadina21/index.m3u8
 #EXTINF:-1 tvg-id="AlMaghribia.ma" tvg-name="Al Maghribia" group-title="General" tvg-language="ara" tvg-quality="1080p",Al Maghribia
 http://185.9.2.18/chid_205/index.m3u8
 
-#EXTINF:-1 tvg-id="AlMamlakaTV.jo" tvg-name="Al Mamlaka TV" group-title="News" tvg-language="ara" tvg-quality="1080p",Al Mamlaka TV
-http://edge02.cdn.omxx.net/live/ar/jo/xx/almamlaka/index.m3u8
-
 #EXTINF:-1 tvg-id="AlMashhad.ae" tvg-name="Al Mashhad" group-title="News" tvg-language="ara" tvg-quality="1080p",Al Mashhad
 https://amg30483-amg30483c23-amgplt0794.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30483-amg30483c23-amgplt0794/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.coppa=0&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.ic=[IC]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.network_name=[networkname]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]
 
@@ -190,9 +178,6 @@ http://185.9.2.18/chid_247/index.m3u8
 
 #EXTINF:-1 tvg-id="AlNajahNews.ps" tvg-name="Al Najah News" group-title="News" tvg-language="ara" tvg-quality="720p",Al Najah News
 https://streaming.najah.edu:8443/hls/AlNajah.m3u8
-
-#EXTINF:-1 tvg-id="AlQaheraNews.eg" tvg-name="Al Qahera News" group-title="News" tvg-language="ara" tvg-quality="1080p",Al Qahera News
-http://edge02.cdn.omxx.net/live/ar/eg/xx/alqahera_news/index.m3u8
 
 #EXTINF:-1 tvg-id="AlQamarTV.ae" tvg-name="Al Qamar TV" group-title="Uncategorized" tvg-language="ara" tvg-quality="1080p",Al Qamar TV
 https://streamer3.premio.link/alqamar/playlist.m3u8
@@ -273,14 +258,8 @@ https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlYaumTV.ae" tvg-name="Al Yaum TV" group-title="News" tvg-language="ara" tvg-quality="1080p",Al Yaum TV
 https://hlspackager.akamaized.net/live/DB/ALYAUM_TV/HLS/ALYAUM_TV.m3u8
 
-#EXTINF:-1 tvg-id="AlYawm.ae" tvg-name="Al Yawm" group-title="Uncategorized" tvg-language="ara" tvg-quality="720p",Al Yawm
-http://edge02.cdn.omxx.net/live/ar/ae/osn/alyawm/index.m3u8
-
 #EXTINF:-1 tvg-id="AlAimmaTV.iq" tvg-name="Al-Aimma TV" group-title="Religious" tvg-language="ara" tvg-quality="1080p",Al-Aimma TV
 https://alaimma.tv/live/index.m3u8
-
-#EXTINF:-1 tvg-id="AlBawadiTV.kw" tvg-name="Al-Bawadi TV" group-title="General" tvg-language="ara" tvg-quality="720p",Al-Bawadi TV
-http://edge02.cdn.omxx.net/live/ar/kw/xx/albawadi/index.m3u8
 
 #EXTINF:-1 tvg-id="AlFadyTV.us" tvg-name="Al-Fady TV" group-title="Religious" tvg-language="ara" tvg-quality="1080p",Al-Fady TV
 https://5d658d7e9f562.streamlock.net/alfadytv.tv/alfadytv.smil/playlist.m3u8
@@ -293,9 +272,6 @@ https://arrafidain.tvplayer.online/arrafidaintv/source/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AlSahatTV.ye" tvg-name="Al-Sahat TV" group-title="Religious" tvg-language="ara" tvg-quality="720p",Al-Sahat TV
 https://assahat.b-cdn.net/Assahat/assahatobs/index.m3u8
-
-#EXTINF:-1 tvg-id="AlSouriyaTV.sy" tvg-name="Al-Souriya TV" group-title="Family" tvg-language="ara" tvg-quality="1080p",Al-Souriya TV
-http://edge02.cdn.omxx.net/live/ar/sy/xx/syria/index.m3u8
 
 #EXTINF:-1 tvg-id="AlSouriyaTV.sy" tvg-name="Al-Souriya TV" group-title="Family" tvg-language="ara" tvg-quality="1080p",Al-Souriya TV
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8
@@ -360,45 +336,6 @@ https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmame2.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlkarmaTVYouthEnglish.us" tvg-name="Alkarma TV Youth & English" group-title="Religious" tvg-language="ara" tvg-quality="1080p",Alkarma TV Youth & English
 https://5aafcc5de91f1.streamlock.net/alkarmatv.com/alkarmaus.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="AlkassEight.qa" tvg-name="Alkass Eight" group-title="Sports" tvg-language="ara" tvg-quality="1080p",Alkass Eight
-http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8
-
-#EXTINF:-1 tvg-id="AlkassFive.qa" tvg-name="Alkass Five" group-title="Sports" tvg-language="ara" tvg-quality="1080p",Alkass Five
-http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_5/index.m3u8
-
-#EXTINF:-1 tvg-id="AlkassFour.qa" tvg-name="Alkass Four" group-title="Sports" tvg-language="ara" tvg-quality="1080p",Alkass Four
-http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8
-
-#EXTINF:-1 tvg-id="AlkassNine.qa" tvg-name="Alkass Nine" group-title="Sports" tvg-language="ara" tvg-quality="1080p",Alkass Nine
-http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.m3u8
-
-#EXTINF:-1 tvg-id="AlkassOne.qa" tvg-name="Alkass One" group-title="Sports" tvg-language="ara" tvg-quality="1080p",Alkass One
-http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8
-
-#EXTINF:-1 tvg-id="AlkassSeven.qa" tvg-name="Alkass Seven" group-title="Sports" tvg-language="ara" tvg-quality="1080p",Alkass Seven
-http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8
-
-#EXTINF:-1 tvg-id="AlkassSHOOF.qa" tvg-name="Alkass SHOOF" group-title="Sports" tvg-language="ara" tvg-quality="1080p",Alkass SHOOF
-http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8
-
-#EXTINF:-1 tvg-id="AlkassSHOOF2.qa" tvg-name="Alkass SHOOF 2" group-title="Sports" tvg-language="ara" tvg-quality="720p",Alkass SHOOF 2
-http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8
-
-#EXTINF:-1 tvg-id="AlkassSHOOF3.qa" tvg-name="Alkass SHOOF 3" group-title="Sports" tvg-language="ara" tvg-quality="1080p",Alkass SHOOF 3
-http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/index.m3u8
-
-#EXTINF:-1 tvg-id="AlkassSix.qa" tvg-name="Alkass Six" group-title="Sports" tvg-language="ara" tvg-quality="1080p",Alkass Six
-http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m3u8
-
-#EXTINF:-1 tvg-id="AlkassTen.qa" tvg-name="Alkass Ten" group-title="Sports" tvg-language="ara" tvg-quality="1080p",Alkass Ten
-http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8
-
-#EXTINF:-1 tvg-id="AlkassThree.qa" tvg-name="Alkass Three" group-title="Sports" tvg-language="ara" tvg-quality="1080p",Alkass Three
-http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8
-
-#EXTINF:-1 tvg-id="AlkassTwo.qa" tvg-name="Alkass Two" group-title="Sports" tvg-language="ara" tvg-quality="1080p",Alkass Two
-http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8
-
 #EXTINF:-1 tvg-id="AlkhuzamaRadio.sa" tvg-name="Alkhuzama Radio" group-title="Uncategorized" tvg-language="ara" tvg-quality="1080p",Alkhuzama Radio
 https://live.kwikmotion.com/sbrksakhuzamaradiolive/srpkhuzama/playlist.m3u8
 
@@ -414,17 +351,8 @@ https://5aafcc5de91f1.streamlock.net/almagd.tv/almagd.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Alquran.iq" tvg-name="Alquran" group-title="Religious" tvg-language="ara" tvg-quality="1080p",Alquran
 https://ktvlive.online/stream/hls/ch1.m3u8
 
-#EXTINF:-1 tvg-id="AlraiTV.kw" tvg-name="Alrai TV" group-title="Entertainment" tvg-language="ara" tvg-quality="1080p",Alrai TV
-http://edge02.cdn.omxx.net/live/ar/kw/xx/alrai/index.m3u8
-
-#EXTINF:-1 tvg-id="AlshahedTV.kw" tvg-name="Alshahed TV" group-title="Uncategorized" tvg-language="ara" tvg-quality="1080p",Alshahed TV
-http://edge02.cdn.omxx.net/live/ar/kw/xx/alshahed/index.m3u8
-
 #EXTINF:-1 tvg-id="AltaghierTV.jo" tvg-name="Altaghier TV" group-title="News" tvg-language="ara" tvg-quality="1080p",Altaghier TV
 https://jmc-live.ercdn.net/altaghier/altaghier.m3u8
-
-#EXTINF:-1 tvg-id="Althania.sy" tvg-name="Althania" group-title="General" tvg-language="ara" tvg-quality="1080p",Althania
-http://edge02.cdn.omxx.net/live/ar/sy/xx/syria_2/index.m3u8
 
 #EXTINF:-1 tvg-id="Althania.sy" tvg-name="Althania" group-title="General" tvg-language="ara" tvg-quality="1080p",Althania
 https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8
@@ -437,9 +365,6 @@ http://alwifaklive.info:1935/live/myStream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AlzargaTV.sd" tvg-name="Alzarga TV" group-title="News" tvg-language="ara" tvg-quality="1080p",Alzarga TV
 https://dark-shape-0af9.maburahma21.workers.dev/live/8181.m3u8
-
-#EXTINF:-1 tvg-id="AmmanTV.jo" tvg-name="Amman TV" group-title="General" tvg-language="ara" tvg-quality="1080p",Amman TV
-http://edge02.cdn.omxx.net/live/ar/jo/xx/amman/index.m3u8
 
 #EXTINF:-1 tvg-id="AmmanTV.jo" tvg-name="Amman TV" group-title="General" tvg-language="ara" tvg-quality="720p",Amman TV
 https://ammantv-live.ercdn.net/ammantvhd/ammantvhd.m3u8
@@ -514,15 +439,6 @@ https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8
 #EXTINF:-1 tvg-id="BabyFirst.us" tvg-name="BabyFirst" group-title="Kids" tvg-language="ara;deu;eng;fra;heb;hun;jpn;kor;pol;por;ron;rus;spa;tur;zho" tvg-quality="720p",BabyFirst
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
 
-#EXTINF:-1 tvg-id="BabyTV.uk" tvg-name="BabyTV" group-title="Kids" tvg-language="ara;eng" tvg-quality="720p",BabyTV
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8
-
-#EXTINF:-1 tvg-id="BahiaTV.dz" tvg-name="Bahia TV" group-title="General" tvg-language="ara" tvg-quality="1080p",Bahia TV
-http://edge02.cdn.omxx.net/live/ar/dz/xx/bahia/index.m3u8
-
-#EXTINF:-1 tvg-id="BahrainInternational.bh" tvg-name="Bahrain International" group-title="General" tvg-language="ara;eng" tvg-quality="1080p",Bahrain International
-http://edge02.cdn.omxx.net/live/ar/bh/xx/bahrain_international/index.m3u8
-
 #EXTINF:-1 tvg-id="BahrainInternational.bh" tvg-name="Bahrain International" group-title="General" tvg-language="ara;eng" tvg-quality="720p",Bahrain International
 https://5c7b683162943.streamlock.net/live/ngrp:bahraininternational_all/playlist.m3u8
 
@@ -535,14 +451,8 @@ https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
 #EXTINF:-1 tvg-id="BahrainSports2.bh" tvg-name="Bahrain Sports 2" group-title="Sports" tvg-language="ara" tvg-quality="720p",Bahrain Sports 2
 https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8
 
-#EXTINF:-1 tvg-id="BahrainTV.bh" tvg-name="Bahrain TV" group-title="General" tvg-language="ara" tvg-quality="1080p",Bahrain TV
-http://edge02.cdn.omxx.net/live/ar/bh/xx/bahrain/index.m3u8
-
 #EXTINF:-1 tvg-id="BahrainTV.bh" tvg-name="Bahrain TV" group-title="General" tvg-language="ara" tvg-quality="720p",Bahrain TV
 https://5c7b683162943.streamlock.net/live/ngrp:bahraintvmain_all/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Baraem.qa" tvg-name="Baraem" group-title="Kids" tvg-language="ara" tvg-quality="1080p",Baraem
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baraem/index.m3u8
 
 #EXTINF:-1 tvg-id="BBCArabic.uk" tvg-name="BBC Arabic" group-title="News" tvg-language="ara" tvg-quality="720p",BBC Arabic
 https://vs-cmaf-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/pc_hd_abr_v2.mpd
@@ -562,113 +472,11 @@ https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic
 #EXTINF:-1 tvg-id="BBCArabic.uk" tvg-name="BBC Arabic" group-title="News" tvg-language="ara" tvg-quality="720p",BBC Arabic
 https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/pc_hd_abr_v2.m3u8
 
-#EXTINF:-1 tvg-id="beIN4K.qa" tvg-name="beIN 4K" group-title="General" tvg-language="ara" tvg-quality="2160p",beIN 4K
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_4k_hdr/index.m3u8
-
-#EXTINF:-1 tvg-id="beINDrama1.qa" tvg-name="beIN Drama 1" group-title="Series" tvg-language="ara" tvg-quality="720p",beIN Drama 1
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_drama_hd/index.m3u8
-
-#EXTINF:-1 tvg-id="beINGourmet.qa" tvg-name="beIN Gourmet" group-title="Cooking" tvg-language="ara" tvg-quality="720p",beIN Gourmet
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_gourmet_hd/index.m3u8
-
-#EXTINF:-1 tvg-id="beINMovies1Premiere.qa" tvg-name="beIN Movies 1 Premiere" group-title="Movies" tvg-language="ara" tvg-quality="720p",beIN Movies 1 Premiere
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8
-
-#EXTINF:-1 tvg-id="beINMovies2Action.qa" tvg-name="beIN Movies 2 Action" group-title="Movies" tvg-language="ara" tvg-quality="720p",beIN Movies 2 Action
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8
-
-#EXTINF:-1 tvg-id="beINMovies3Drama.qa" tvg-name="beIN Movies 3 Drama" group-title="Movies" tvg-language="ara" tvg-quality="720p",beIN Movies 3 Drama
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8
-
-#EXTINF:-1 tvg-id="beINMovies4Family.qa" tvg-name="beIN Movies 4 Family" group-title="Movies" tvg-language="ara" tvg-quality="720p",beIN Movies 4 Family
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSeries1.qa" tvg-name="beIN Series 1" group-title="Series" tvg-language="ara" tvg-quality="720p",beIN Series 1
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSeries2.qa" tvg-name="beIN Series 2" group-title="Series" tvg-language="ara" tvg-quality="720p",beIN Series 2
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSports.qa" tvg-name="beIN Sports" group-title="Sports" tvg-language="ara" tvg-quality="720p",beIN Sports
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSports1.qa" tvg-name="beIN Sports 1" group-title="Sports" tvg-language="ara" tvg-quality="720p",beIN Sports 1
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSports2.qa" tvg-name="beIN Sports 2" group-title="Sports" tvg-language="ara" tvg-quality="720p",beIN Sports 2
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSports3.qa" tvg-name="beIN Sports 3" group-title="Sports" tvg-language="ara" tvg-quality="720p",beIN Sports 3
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSports4.qa" tvg-name="beIN Sports 4" group-title="Sports" tvg-language="ara" tvg-quality="1080p",beIN Sports 4
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSports5.qa" tvg-name="beIN Sports 5" group-title="Sports" tvg-language="ara" tvg-quality="1080p",beIN Sports 5
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSports6.qa" tvg-name="beIN Sports 6" group-title="Sports" tvg-language="ara" tvg-quality="1080p",beIN Sports 6
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSports7.qa" tvg-name="beIN Sports 7" group-title="Sports" tvg-language="ara" tvg-quality="1080p",beIN Sports 7
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSports8.qa" tvg-name="beIN Sports 8" group-title="Sports" tvg-language="ara" tvg-quality="1080p",beIN Sports 8
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSports9.qa" tvg-name="beIN Sports 9" group-title="Uncategorized" tvg-language="ara" tvg-quality="1080p",beIN Sports 9
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSportsNews.qa" tvg-name="beIN Sports News" group-title="Sports" tvg-language="ara" tvg-quality="1080p",beIN Sports News
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSportsXtra1.qa" tvg-name="beIN Sports Xtra 1" group-title="Sports" tvg-language="ara" tvg-quality="1080p",beIN Sports Xtra 1
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSportsXtra2.qa" tvg-name="beIN Sports Xtra 2" group-title="Sports" tvg-language="ara" tvg-quality="1080p",beIN Sports Xtra 2
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSportsXtra3.qa" tvg-name="beIN Sports Xtra 3" group-title="Sports" tvg-language="ara" tvg-quality="1080p",beIN Sports Xtra 3
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSportsXtra4.qa" tvg-name="beIN Sports Xtra 4" group-title="Sports" tvg-language="ara" tvg-quality="720p",beIN Sports Xtra 4
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSportsXtra5.qa" tvg-name="beIN Sports Xtra 5" group-title="Sports" tvg-language="ara" tvg-quality="720p",beIN Sports Xtra 5
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSportsXtra6.qa" tvg-name="beIN Sports Xtra 6" group-title="Sports" tvg-language="ara" tvg-quality="720p",beIN Sports Xtra 6
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_6_hd/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSportsXtra7.qa" tvg-name="beIN Sports Xtra 7" group-title="Sports" tvg-language="ara" tvg-quality="720p",beIN Sports Xtra 7
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_7_hd/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSportsXtra8.qa" tvg-name="beIN Sports Xtra 8" group-title="Sports" tvg-language="ara" tvg-quality="720p",beIN Sports Xtra 8
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_8_hd/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSportsXtra9.qa" tvg-name="beIN Sports Xtra 9" group-title="Sports" tvg-language="ara" tvg-quality="720p",beIN Sports Xtra 9
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8
-
 #EXTINF:-1 tvg-id="BeitolAbbasTVChannel.iq" tvg-name="BeitolAbbas TV Channel" group-title="Religious" tvg-language="ara" tvg-quality="720p",BeitolAbbas TV Channel
 https://live.beitolabbas.tv/live/beitolabbastv.m3u8
 
-#EXTINF:-1 tvg-id="BerbereTV.fr" tvg-name="Berbere TV" group-title="Culture" tvg-language="ara;fra;kab" tvg-quality="1080p",Berbere TV
-http://edge02.cdn.omxx.net/live/fr/fr/unit/berbere_tv/index.m3u8
-
 #EXTINF:-1 tvg-id="BigTimePlus.sa" tvg-name="Big Time Plus" group-title="Uncategorized" tvg-language="ara" tvg-quality="1080p",Big Time Plus
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-big-time-plus/924283f994779a311c1389698ff7e736/index.m3u8
-
-#EXTINF:-1 tvg-id="CartoonitoMENA.uk" tvg-name="Cartoonito MENA" group-title="Animation;Kids" tvg-language="ara;ell;eng" tvg-quality="720p",Cartoonito MENA
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8
-
-#EXTINF:-1 tvg-id="CBC.eg" tvg-name="CBC" group-title="General" tvg-language="ara" tvg-quality="1080p",CBC
-http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8
-
-#EXTINF:-1 tvg-id="CBCDrama.eg" tvg-name="CBC Drama" group-title="Series" tvg-language="ara" tvg-quality="1080p",CBC Drama
-http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8
-
-#EXTINF:-1 tvg-id="CBCSofra.eg" tvg-name="CBC Sofra" group-title="Lifestyle" tvg-language="ara" tvg-quality="1080p",CBC Sofra
-http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc_sofra/index.m3u8
 
 #EXTINF:-1 tvg-id="CGTNArabic.cn" tvg-name="CGTN Arabic" group-title="News" tvg-language="ara" tvg-quality="1080p",CGTN Arabic
 https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8
@@ -701,19 +509,10 @@ https://cnbc-live.akamaized.net/cnbc/master.m3u8
 https://ctv.icopts.app/CTV/index.fmp4.m3u8
 
 #EXTINF:-1 tvg-id="DabangaTV.sd" tvg-name="Dabanga TV" group-title="Education;News" tvg-language="ara" tvg-quality="1080p",Dabanga TV
-http://edge02.cdn.omxx.net/live/ar/sd/xx/dabanga/index.m3u8
-
-#EXTINF:-1 tvg-id="DabangaTV.sd" tvg-name="Dabanga TV" group-title="Education;News" tvg-language="ara" tvg-quality="1080p",Dabanga TV
 https://hls.dabangasudan.org/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="DijlahTV.iq" tvg-name="Dijlah TV" group-title="News" tvg-language="ara;eng" tvg-quality="1080p",Dijlah TV
 https://ghaasiflu.online/Dijlah/index.m3u8
-
-#EXTINF:-1 tvg-id="DMC.eg" tvg-name="DMC" group-title="General" tvg-language="ara" tvg-quality="1080p",DMC
-http://edge02.cdn.omxx.net/live/ar/eg/dmc/dmc/index.m3u8
-
-#EXTINF:-1 tvg-id="DMCDrama.eg" tvg-name="DMC Drama" group-title="Series" tvg-language="ara" tvg-quality="1080p",DMC Drama
-http://edge02.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8
 
 #EXTINF:-1 tvg-id="DrPalTV.sa" tvg-name="Dr Pal TV" group-title="General" tvg-language="ara;eng" tvg-quality="720p",Dr Pal TV
 https://stream.cisk.tech/drpal/index.m3u8
@@ -723,18 +522,6 @@ http://185.9.2.18/chid_139/index.m3u8
 
 #EXTINF:-1 tvg-id="DW.de" tvg-name="DW" group-title="News" tvg-language="ara" tvg-quality="1080p",DW
 https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8
-
-#EXTINF:-1 tvg-id="EchoroukNews.dz" tvg-name="Echorouk News" group-title="News" tvg-language="ara" tvg-quality="1080p",Echorouk News
-http://edge02.cdn.omxx.net/live/ar/dz/xx/echoruk_news/index.m3u8
-
-#EXTINF:-1 tvg-id="EchoroukTV.dz" tvg-name="Echorouk TV" group-title="General" tvg-language="ara;fra" tvg-quality="1080p",Echorouk TV
-http://edge02.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8
-
-#EXTINF:-1 tvg-id="ElBiladTV.dz" tvg-name="El Bilad TV" group-title="General" tvg-language="ara" tvg-quality="1080p",El Bilad TV
-http://edge02.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8
-
-#EXTINF:-1 tvg-id="ElHayatTV.dz" tvg-name="El Hayat TV" group-title="General" tvg-language="ara" tvg-quality="1080p",El Hayat TV
-http://edge02.cdn.omxx.net/live/ar/dz/xx/el_hayat_algerie/index.m3u8
 
 #EXTINF:-1 tvg-id="ElWatania1.tn" tvg-name="El Watania 1" group-title="General" tvg-language="ara" tvg-quality="1080i",El Watania 1
 https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8
@@ -749,16 +536,10 @@ https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/chunklist.m3u8
 https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/playlist.m3u8?DVR
 
 #EXTINF:-1 tvg-id="ElHeddafTV.dz" tvg-name="El-Heddaf TV" group-title="Sports" tvg-language="ara" tvg-quality="1080p",El-Heddaf TV
-http://edge02.cdn.omxx.net/live/ar/dz/xx/el_heddaf/index.m3u8
-
-#EXTINF:-1 tvg-id="ElHeddafTV.dz" tvg-name="El-Heddaf TV" group-title="Sports" tvg-language="ara" tvg-quality="1080p",El-Heddaf TV
 https://live.elheddaftv.com:8081/elheddaftv/index.m3u8
 
 #EXTINF:-1 tvg-id="ElbesharaGTV.us" tvg-name="Elbeshara GTV" group-title="Religious" tvg-language="ara" tvg-quality="1080p",Elbeshara GTV
 http://media3.smc-host.com:1935/elbesharagtv.com/gtv.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ElhiwarEttounsiTV.tn" tvg-name="Elhiwar Ettounsi TV" group-title="General" tvg-language="ara" tvg-quality="720p",Elhiwar Ettounsi TV
-http://edge02.cdn.omxx.net/live/ar/tn/xx/elhiwar_ettounsi/index.m3u8
 
 #EXTINF:-1 tvg-id="ElsharqTV.tr" tvg-name="Elsharq TV" group-title="General" tvg-language="ara" tvg-quality="1080p",Elsharq TV
 https://mn-nl.mncdn.com/elsharq_live/live/playlist.m3u8
@@ -769,15 +550,6 @@ https://livesstream.work.gd:5443/WebRTCApp/streams/stream.m3u8
 #EXTINF:-1 tvg-id="ElyssaTV.tn" tvg-name="Elyssa TV" group-title="News" tvg-language="ara" tvg-quality="1080p",Elyssa TV
 https://tv.elyssatv.com/live/master.m3u8
 
-#EXTINF:-1 tvg-id="EnnaharTV.dz" tvg-name="Ennahar TV" group-title="News" tvg-language="ara;fra" tvg-quality="1080p",Ennahar TV
-http://edge02.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8
-
-#EXTINF:-1 tvg-id="ExtraLive.eg" tvg-name="Extra Live" group-title="News" tvg-language="ara" tvg-quality="1080p",Extra Live
-http://edge02.cdn.omxx.net/live/ar/eg/xx/extra_live/index.m3u8
-
-#EXTINF:-1 tvg-id="ExtraNews.eg" tvg-name="Extra News" group-title="News" tvg-language="ara" tvg-quality="1080p",Extra News
-http://edge02.cdn.omxx.net/live/ar/eg/xx/extra_news/index.m3u8
-
 #EXTINF:-1 tvg-id="Fairuz.sa" tvg-name="Fairuz" group-title="Music" tvg-language="ara" tvg-quality="1080p",Fairuz
 https://shd-amg-fast.edgenextcdn.net/tx029/playlist.m3u8
 
@@ -786,12 +558,6 @@ https://balance.footballii.ir/hls2/ozfest.m3u8
 
 #EXTINF:-1 tvg-id="FalastiniTV.ps" tvg-name="Falastini TV" group-title="Music" tvg-language="ara" tvg-quality="1080p",Falastini TV
 https://rp.tactivemedia.com/palestiniantv_source/live/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Fann.ae" tvg-name="Fann" group-title="Entertainment" tvg-language="ara" tvg-quality="1080p",Fann
-http://edge02.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8
-
-#EXTINF:-1 tvg-id="Fatafeat.ae" tvg-name="Fatafeat" group-title="Cooking" tvg-language="ara" tvg-quality="720p",Fatafeat
-http://edge02.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8
 
 #EXTINF:-1 tvg-id="France24.fr" tvg-name="France 24" group-title="News" tvg-language="ara" tvg-quality="720p",France 24
 https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_2300.m3u8
@@ -826,9 +592,6 @@ https://halabtoday-live.lg.mncdn.com/halabtoday/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="HalabTodayTV.sy" tvg-name="Halab Today TV" group-title="News" tvg-language="ara" tvg-quality="1080p",Halab Today TV
 https://mn-nl.mncdn.com/halabtoday/livestream/index.m3u8
 
-#EXTINF:-1 tvg-id="HannibalTV.tn" tvg-name="Hannibal TV" group-title="General" tvg-language="ara" tvg-quality="720p",Hannibal TV
-http://edge02.cdn.omxx.net/live/ar/tn/xx/hannibal/index.m3u8
-
 #EXTINF:-1 tvg-id="HolyQuranRadio.sa" tvg-name="Holy Quran Radio" group-title="General;Religious" tvg-language="ara" tvg-quality="1080p",Holy Quran Radio
 https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8
 
@@ -838,9 +601,6 @@ https://m3u8-byte.alwaysdata.net/live/13.m3u8
 #EXTINF:-1 tvg-id="HolyQuranRadioNablus.ps" tvg-name="Holy Quran Radio Nablus" group-title="Religious" tvg-language="ara" tvg-quality="720p",Holy Quran Radio Nablus
 http://streaming.zaytonatube.com:8080/holyquran/holyquran/video.m3u8
 
-#EXTINF:-1 tvg-id="HyaTV.eg" tvg-name="Hya TV" group-title="Entertainment" tvg-language="ara" tvg-quality="1080p",Hya TV
-http://edge02.cdn.omxx.net/live/ar/eg/xx/hya/index.m3u8
-
 #EXTINF:-1 tvg-id="INews.iq" tvg-name="I News" group-title="News" tvg-language="ara" tvg-quality="1080p",I News
 https://live.i-news.tv/hls/stream.m3u8
 
@@ -849,15 +609,6 @@ https://hlspackager.akamaized.net/live/DB/i24_ARABIC/HLS/i24_ARABIC.m3u8
 
 #EXTINF:-1 tvg-id="i24NEWSArabic.il" tvg-name="i24NEWS Arabic" group-title="News" tvg-language="ara" tvg-quality="1080p",i24NEWS Arabic
 https://i24newsarabic-cdn.encoders.immergo.tv/master.m3u8
-
-#EXTINF:-1 tvg-id="ImamHusseinTV2.iq" tvg-name="Imam Hussein TV 2" group-title="Religious" tvg-language="ara" tvg-quality="1080p",Imam Hussein TV 2
-http://ar.imamhossaintv.com/live/ih2.m3u8
-
-#EXTINF:-1 tvg-id="ImamHusseinTV2.iq" tvg-name="Imam Hussein TV 2" group-title="Religious" tvg-language="ara" tvg-quality="1080p",Imam Hussein TV 2
-https://live.imamhossaintv.com/live/ih2.m3u8
-
-#EXTINF:-1 tvg-id="InvestigationDiscoveryEurope.us" tvg-name="Investigation Discovery Europe" group-title="Documentary" tvg-language="ara;bul;ces;eng;hun;por;rus;tur" tvg-quality="1080p",Investigation Discovery Europe
-http://edge02.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8
 
 #EXTINF:-1 tvg-id="IqraaAfricaEurope.sa" tvg-name="Iqraa Africa & Europe" group-title="Religious" tvg-language="ara;eng;fra" tvg-quality="1080p",Iqraa Africa & Europe
 https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv1/playlist.m3u8
@@ -876,9 +627,6 @@ https://live.kwikmotion.com/sbrksajeddahradiolive/srpksajeddahradio/chunks.m3u8
 
 #EXTINF:-1 tvg-id="JeddahRadio.sa" tvg-name="Jeddah Radio" group-title="Music" tvg-language="ara" tvg-quality="1080p",Jeddah Radio
 https://m3u8-byte.alwaysdata.net/live/15.m3u8
-
-#EXTINF:-1 tvg-id="JeemTV.qa" tvg-name="JeemTV" group-title="Animation;Kids" tvg-language="ara" tvg-quality="1080p",JeemTV
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_jeem_hd/index.m3u8
 
 #EXTINF:-1 tvg-id="JordanArchive.jo" tvg-name="Jordan Archive" group-title="Uncategorized" tvg-language="ara" tvg-quality="1080p",Jordan Archive
 https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Archive/playlist.m3u8
@@ -923,9 +671,6 @@ https://m3u8-byte.alwaysdata.net/live/16.m3u8
 https://m3u8-byte.alwaysdata.net/live/17.m3u8
 
 #EXTINF:-1 tvg-id="KTV1.kw" tvg-name="KTV 1" group-title="General" tvg-language="ara" tvg-quality="1080p",KTV 1
-http://edge02.cdn.omxx.net/live/ar/kw/xx/kuwait_1/index.m3u8
-
-#EXTINF:-1 tvg-id="KTV1.kw" tvg-name="KTV 1" group-title="General" tvg-language="ara" tvg-quality="1080p",KTV 1
 https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist.m3u8
 
 #EXTINF:-1 tvg-id="KTVAlQurain.kw" tvg-name="KTV Al Qurain" group-title="Religious" tvg-language="ara" tvg-quality="1080p",KTV Al Qurain
@@ -958,9 +703,6 @@ https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8
 #EXTINF:-1 tvg-id="KurdsatNews.iq" tvg-name="Kurdsat News" group-title="News" tvg-language="ara;kur" tvg-quality="1080p",Kurdsat News
 https://hlspackager.akamaized.net/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS.m3u8
 
-#EXTINF:-1 tvg-id="LaayouneTV.ma" tvg-name="Laayoune TV" group-title="General" tvg-language="ara;fra" tvg-quality="720p",Laayoune TV
-http://edge02.cdn.omxx.net/live/ar/ma/xx/laayoune/index.m3u8
-
 #EXTINF:-1 tvg-id="LBC.sa" tvg-name="LBC" group-title="General" tvg-language="ara" tvg-quality="1080p",LBC
 #EXTVLCOPT:http-referrer=https://rotana.net/
 https://rotana.hibridcdn.net/rotananet/lbc_net-7Y83PP5adWixDF93/playlist.m3u8
@@ -977,9 +719,6 @@ https://597f64b67707a.streamlock.net/logoschannel.com/logostv.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="LogosTV.us" tvg-name="Logos TV" group-title="Religious" tvg-language="ara" tvg-quality="1080p",Logos TV
 https://5a8308add0b31.streamlock.net/logoschannel.com/logostv.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="LuaLuaTV.uk" tvg-name="LuaLua TV" group-title="News" tvg-language="ara" tvg-quality="1080p",LuaLua TV
-http://edge02.cdn.omxx.net/live/ar/bh/xx/lualua/index.m3u8
 
 #EXTINF:-1 tvg-id="MaanTV.ps" tvg-name="Ma'an TV" group-title="News" tvg-language="ara;eng;heb" tvg-quality="720p",Ma'an TV
 https://htvmada.mada.ps:4443/maannews/index.m3u8
@@ -1020,9 +759,6 @@ http://185.9.2.18/chid_375/index.m3u8
 #EXTINF:-1 tvg-id="MBC3.ae" tvg-name="MBC 3" group-title="Kids" tvg-language="ara" tvg-quality="1080p",MBC 3
 http://185.9.2.18/chid_376/index.m3u8
 
-#EXTINF:-1 tvg-id="MBC3.ae" tvg-name="MBC 3" group-title="Kids" tvg-language="ara" tvg-quality="1080p",MBC 3
-http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8
-
 #EXTINF:-1 tvg-id="MBC3USA.us" tvg-name="MBC 3 USA" group-title="Kids" tvg-language="ara;eng" tvg-quality="1080p",MBC 3 USA
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8
 
@@ -1034,9 +770,6 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab
 
 #EXTINF:-1 tvg-id="MBCAction.ae" tvg-name="MBC Action" group-title="Entertainment" tvg-language="ara;eng" tvg-quality="1080p",MBC Action
 http://185.9.2.18/chid_378/index.m3u8
-
-#EXTINF:-1 tvg-id="MBCAction.ae" tvg-name="MBC Action" group-title="Entertainment" tvg-language="ara;eng" tvg-quality="1080p",MBC Action
-http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_action/index.m3u8
 
 #EXTINF:-1 tvg-id="MBCBollywood.ae" tvg-name="MBC Bollywood" group-title="Movies" tvg-language="ara;eng;hin" tvg-quality="1080p",MBC Bollywood
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
@@ -1062,23 +795,11 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6
 #EXTINF:-1 tvg-id="MBCMasrUSA.us" tvg-name="MBC Masr USA" group-title="General" tvg-language="ara" tvg-quality="1080p",MBC Masr USA
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-usa/cd8d40acdab28aac0582faa3bd3983f1/index.m3u8
 
-#EXTINF:-1 tvg-id="MBCMax.sa" tvg-name="MBC Max" group-title="Movies" tvg-language="ara;eng" tvg-quality="1080p",MBC Max
-http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8
-
 #EXTINF:-1 tvg-id="MBCMood.sa" tvg-name="MBC Mood" group-title="Music" tvg-language="ara" tvg-quality="1080p",MBC Mood
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8
 
 #EXTINF:-1 tvg-id="MBCPlusDrama.sa" tvg-name="MBC+ Drama" group-title="Movies" tvg-language="ara" tvg-quality="1080p",MBC+ Drama
-http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_drama_plus/index.m3u8
-
-#EXTINF:-1 tvg-id="MBCPlusDrama.sa" tvg-name="MBC+ Drama" group-title="Movies" tvg-language="ara" tvg-quality="1080p",MBC+ Drama
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8
-
-#EXTINF:-1 tvg-id="MBCPlusEtisalat.ae" tvg-name="MBC+ Etisalat" group-title="General" tvg-language="ara" tvg-quality="720p",MBC+ Etisalat
-http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_elife/index.m3u8
-
-#EXTINF:-1 tvg-id="MBCPlusVariety.ae" tvg-name="MBC+ Variety" group-title="Entertainment" tvg-language="ara;eng" tvg-quality="1080p",MBC+ Variety
-http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8
 
 #EXTINF:-1 tvg-id="Medi1TVArabic.ma" tvg-name="Medi1TV Arabic" group-title="News" tvg-language="ara" tvg-quality="1080p",Medi1TV Arabic
 https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist.m3u8
@@ -1107,14 +828,8 @@ https://live.miracleonline.org/hls/miracle1.m3u8
 #EXTINF:-1 tvg-id="MissionAsia.au" tvg-name="Mission Asia" group-title="Religious" tvg-language="ara;eng" tvg-quality="1080p",Mission Asia
 https://livecdn.live247stream.com/missionasia/tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="MixBelAraby.eg" tvg-name="Mix Bel Araby" group-title="Entertainment" tvg-language="ara" tvg-quality="1080p",Mix Bel Araby
-http://edge02.cdn.omxx.net/live/ar/eg/xx/mix_bel_araby/index.m3u8
-
 #EXTINF:-1 tvg-id="MixHollywood.eg" tvg-name="Mix Hollywood" group-title="Movies" tvg-language="ara" tvg-quality="1080p",Mix Hollywood
 https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8
-
-#EXTINF:-1 tvg-id="MixOne.eg" tvg-name="Mix One" group-title="Entertainment" tvg-language="ara" tvg-quality="1080p",Mix One
-http://edge02.cdn.omxx.net/live/ar/eg/xx/mix_one/index.m3u8
 
 #EXTINF:-1 tvg-id="MohammedAbdo.sa" tvg-name="Mohammed Abdo" group-title="Music" tvg-language="ara" tvg-quality="1080p",Mohammed Abdo
 https://d2ow8h651gs7dx.cloudfront.net/out/v1/371fb663da604e659a2fb99bf89d92d4/index.m3u8
@@ -1165,9 +880,6 @@ https://655ca86f46b1f.streamlock.net/live/Nabaa/playlist.m3u8
 #EXTINF:-1 tvg-id="NablusTV.ps" tvg-name="Nablus TV" group-title="News" tvg-language="ara" tvg-quality="720p",Nablus TV
 http://htvmada.mada.ps:8888/nabluslive/index.m3u8
 
-#EXTINF:-1 tvg-id="NessmaElJadida.tn" tvg-name="Nessma El Jadida" group-title="General" tvg-language="ara;fra" tvg-quality="720p",Nessma El Jadida
-http://edge02.cdn.omxx.net/live/ar/tn/xx/nessma_ejdida/index.m3u8
-
 #EXTINF:-1 tvg-id="NewsoftheWorld.us" tvg-name="News of the World" group-title="News" tvg-language="ara" tvg-quality="720p",News of the World
 https://live.nowtelly.com/now_arabic/live/playlist.m3u8
 
@@ -1196,34 +908,16 @@ https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
 https://partneta.cdn.mgmlcdn.com/omantv/smil:omantv.stream.smil/chunklist.m3u8
 
 #EXTINF:-1 tvg-id="OmanTVCultural.om" tvg-name="Oman TV Cultural" group-title="Culture" tvg-language="ara" tvg-quality="1080p",Oman TV Cultural
-http://edge02.cdn.omxx.net/live/ar/om/xx/oman_culture/index.m3u8
-
-#EXTINF:-1 tvg-id="OmanTVCultural.om" tvg-name="Oman TV Cultural" group-title="Culture" tvg-language="ara" tvg-quality="1080p",Oman TV Cultural
 https://partwota.cdn.mgmlcdn.com/omcultural/smil:omcultural.stream.smil/chunklist.m3u8
 
 #EXTINF:-1 tvg-id="OmanTVMubashir.om" tvg-name="Oman TV Mubashir" group-title="News" tvg-language="ara" tvg-quality="1080p",Oman TV Mubashir
-http://edge02.cdn.omxx.net/live/ar/om/xx/oman_live/index.m3u8
-
-#EXTINF:-1 tvg-id="OmanTVMubashir.om" tvg-name="Oman TV Mubashir" group-title="News" tvg-language="ara" tvg-quality="1080p",Oman TV Mubashir
 https://partwota.cdn.mgmlcdn.com/omlive/smil:omlive.stream.smil/chunklist.m3u8
-
-#EXTINF:-1 tvg-id="OneTV.dz" tvg-name="One TV" group-title="Entertainment" tvg-language="ara" tvg-quality="1080p",One TV
-http://edge02.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8
 
 #EXTINF:-1 tvg-id="OneTV.lb" tvg-name="One TV" group-title="Music" tvg-language="ara" tvg-quality="720p",One TV
 https://hms.pfs.gdn/v1/broadcast/one/playlist.m3u8
 
 #EXTINF:-1 tvg-id="OneFM.lb" tvg-name="OneFM" group-title="Music" tvg-language="ara" tvg-quality="720p",OneFM
 https://hms.pfs.gdn/v1/broadcast/onefm/playlist.m3u8
-
-#EXTINF:-1 tvg-id="OSNFamily.ae" tvg-name="OSN Family" group-title="Family" tvg-language="ara;eng" tvg-quality="1080p",OSN Family
-http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8
-
-#EXTINF:-1 tvg-id="OSNYahala.ae" tvg-name="OSN Yahala" group-title="Entertainment" tvg-language="ara;tur" tvg-quality="1080p",OSN Yahala
-http://edge02.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8
-
-#EXTINF:-1 tvg-id="OSNYahalaBilArabi.ae" tvg-name="OSN Yahala Bil Arabi" group-title="Uncategorized" tvg-language="ara;tur" tvg-quality="1080p",OSN Yahala Bil Arabi
-http://edge02.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8
 
 #EXTINF:-1 tvg-id="OTV.lb" tvg-name="OTV" group-title="General" tvg-language="ara;eng;fra;hye" tvg-quality="1080p",OTV
 https://otv.hibridcdn.net/otv/tv_abr/playlist.m3u8
@@ -1258,9 +952,6 @@ https://cdn.bestream.io/prime/prime.m3u8
 https://svs.itworkscdn.net/pulse95live/pulse96/playlist.m3u8
 
 #EXTINF:-1 tvg-id="QatarTelevision.qa" tvg-name="Qatar Television" group-title="General" tvg-language="ara" tvg-quality="1080p",Qatar Television
-http://edge02.cdn.omxx.net/live/ar/qa/xx/qatar_1/index.m3u8
-
-#EXTINF:-1 tvg-id="QatarTelevision.qa" tvg-name="Qatar Television" group-title="General" tvg-language="ara" tvg-quality="1080p",Qatar Television
 https://live.kwikmotion.com/qtv1live/qtv1.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="QatarTelevision.qa" tvg-name="Qatar Television" group-title="General" tvg-language="ara" tvg-quality="1080p",Qatar Television
@@ -1268,9 +959,6 @@ https://qatartv.akamaized.net/hls/live/20000609/qtv1/master.m3u8
 
 #EXTINF:-1 tvg-id="QatarTelevision.qa" tvg-name="Qatar Television" group-title="General" tvg-language="ara" tvg-quality="720p",Qatar Television
 https://streamer1.qna.org.qa/148133273_live/148133273_63.sdp/playlist.m3u8
-
-#EXTINF:-1 tvg-id="QatarTelevision2.qa" tvg-name="Qatar Television 2" group-title="General" tvg-language="ara" tvg-quality="1080p",Qatar Television 2
-http://edge02.cdn.omxx.net/live/ar/qa/xx/qatar_2/index.m3u8
 
 #EXTINF:-1 tvg-id="QatarTelevision2.qa" tvg-name="Qatar Television 2" group-title="General" tvg-language="ara" tvg-quality="1080p",Qatar Television 2
 https://live.kwikmotion.com/qtv2live/qtv2.smil/playlist.m3u8
@@ -1440,12 +1128,6 @@ https://live-stream.skynewsarabia.com/c-vertical-channel/vertical-stream/index.m
 #EXTINF:-1 tvg-id="SkyNewsArabiaVertical.ae" tvg-name="Sky News Arabia Vertical" group-title="News" tvg-language="ara" tvg-quality="1280p",Sky News Arabia Vertical
 https://stream.skynewsarabia.com/vertical/vertical.m3u8
 
-#EXTINF:-1 tvg-id="SSBCTV.ss" tvg-name="SSBC TV" group-title="General" tvg-language="ara;eng;pga" tvg-quality="1080p",SSBC TV
-http://edge02.cdn.omxx.net/live/ar/sd/xx/ssbc/index.m3u8
-
-#EXTINF:-1 tvg-id="StarMoviesMiddleEast.ae" tvg-name="Star Movies Middle East" group-title="Movies" tvg-language="ara" tvg-quality="720p",Star Movies Middle East
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8
-
 #EXTINF:-1 tvg-id="StoryChannelTV.ma" tvg-name="StoryChannel TV" group-title="Culture" tvg-language="ara;asp;eng;fra;kab;rif;shi;shy;taq;tzm;xms" tvg-quality="720p",StoryChannel TV
 https://136044159.r.cdnsun.net/storychannel.m3u8
 
@@ -1460,9 +1142,6 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=6017
 
 #EXTINF:-1 tvg-id="SyriaTV.sy" tvg-name="Syria TV" group-title="News" tvg-language="ara" tvg-quality="1080p",Syria TV
 https://svs.itworkscdn.net/syriatvlive/syriatv.smil/playlist_dvr.m3u8
-
-#EXTINF:-1 tvg-id="SyrianNewsChannel.sy" tvg-name="Syrian News Channel" group-title="News" tvg-language="ara" tvg-quality="1080p",Syrian News Channel
-http://edge02.cdn.omxx.net/live/ar/sy/xx/syria_news/index.m3u8
 
 #EXTINF:-1 tvg-id="TakbeerTV.uk" tvg-name="Takbeer TV" group-title="Uncategorized" tvg-language="ara" tvg-quality="720p",Takbeer TV
 https://cd198.anystream.uk:9092/iqapp/t5kb86tv/playlist.m3u8
@@ -1482,14 +1161,8 @@ https://shd-amg-fast.edgenextcdn.net/tx002/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleLiban.lb" tvg-name="Tele Liban" group-title="General" tvg-language="ara" tvg-quality="720p",Tele Liban
 https://cdn.catiacast.video/abr/ed8f807e2548db4507d2a6f4ba0c4a06/playlist.m3u8
 
-#EXTINF:-1 tvg-id="TeleMaroc.ma" tvg-name="Tele Maroc" group-title="Culture;Entertainment;News" tvg-language="ara;fra" tvg-quality="1080p",Tele Maroc
-http://edge02.cdn.omxx.net/live/ar/ma/xx/tele_maroc/index.m3u8
-
 #EXTINF:-1 tvg-id="TeleTchad.td" tvg-name="Tele Tchad" group-title="General" tvg-language="ara;fra" tvg-quality="1080p",Tele Tchad
 https://strhlslb01.streamakaci.tv/str_tchad_tchad/str_tchad_multi/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TelvzaTV.tn" tvg-name="Telvza TV" group-title="General" tvg-language="ara" tvg-quality="720p",Telvza TV
-http://edge02.cdn.omxx.net/live/ar/tn/xx/telvza/index.m3u8
 
 #EXTINF:-1 tvg-id="ThikrayatTV.sa" tvg-name="Thikrayat TV" group-title="Classic" tvg-language="ara" tvg-quality="1080p",Thikrayat TV
 https://m3u8-byte.alwaysdata.net/live/3.m3u8
@@ -1500,17 +1173,8 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thikrayat/8cfa8fe0c9627573574
 #EXTINF:-1 tvg-id="TRTArabi.tr" tvg-name="TRT Arabi" group-title="News" tvg-language="ara;tur" tvg-quality="1080p",TRT Arabi
 https://tv-trtarabi.medya.trt.com.tr/master.m3u8
 
-#EXTINF:-1 tvg-id="TV1.dz" tvg-name="TV1" group-title="General" tvg-language="ara;fra" tvg-quality="720p",TV1
-http://edge02.cdn.omxx.net/live/ar/dz/xx/program_national/index.m3u8
-
 #EXTINF:-1 tvg-id="TV2.dz" tvg-name="TV2" group-title="General" tvg-language="ara;eng;fra" tvg-quality="1080p",TV2
 http://185.9.2.18/chid_347/index.m3u8
-
-#EXTINF:-1 tvg-id="TV2.dz" tvg-name="TV2" group-title="General" tvg-language="ara;eng;fra" tvg-quality="1080p",TV2
-http://edge02.cdn.omxx.net/live/ar/dz/xx/canal_algerie/index.m3u8
-
-#EXTINF:-1 tvg-id="TV3.dz" tvg-name="TV3" group-title="News" tvg-language="ara" tvg-quality="1080p",TV3
-http://edge02.cdn.omxx.net/live/ar/dz/xx/a3/index.m3u8
 
 #EXTINF:-1 tvg-id="UNews.lb" tvg-name="UNews" group-title="News" tvg-language="ara" tvg-quality="1080p",UNews
 https://cdn.catiacast.video/abr/9436b5ab3c1171ab04a59af11951292f/playlist.m3u8
@@ -1554,9 +1218,6 @@ https://fl1002.bozztv.com/gf-zarintv/index.m3u8
 
 #EXTINF:-1 tvg-id="ZeeAflam.ae" tvg-name="Zee Aflam" group-title="Movies" tvg-language="ara" tvg-quality="1080p",Zee Aflam
 https://amg01117-amg01117c7-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c7-amgplt0643/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.dmake=[DEVICE_MAKE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.hoteltype=[HOTEL_TYPE]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]&coppa=0&network_name=REPLACE_ME
-
-#EXTINF:-1 tvg-id="ZeeAlwan.ae" tvg-name="Zee Alwan" group-title="Entertainment;Series" tvg-language="ara" tvg-quality="720p",Zee Alwan
-http://edge02.cdn.omxx.net/live/ar/ae/xx/zee_alwan/index.m3u8
 
 #EXTINF:-1 tvg-id="ZeeAlwan.ae" tvg-name="Zee Alwan" group-title="Entertainment;Series" tvg-language="ara" tvg-quality="1080p",Zee Alwan
 https://amg01117-amg01117c8-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c8-amgplt0643/playlist.m3u8

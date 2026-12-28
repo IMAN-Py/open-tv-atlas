@@ -14,9 +14,6 @@ http://media.smc-host.com:1935/alhorreya.tv/alhorreya.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlHorreyaTV.us" tvg-name="Al Horreya TV" group-title="Religious" tvg-language="ara" tvg-quality="1080p",Al Horreya TV
 http://media.smc-host.com:1935/alhorreya.tv/mp4:alhorreya3/playlist.m3u8
 
-#EXTINF:-1 tvg-id="AlInsenTV.tn" tvg-name="Al Insen TV" group-title="Religious" tvg-language="ara" tvg-quality="576p",Al Insen TV
-http://edge02.cdn.omxx.net/live/ar/tn/xx/alinsen/index.m3u8
-
 #EXTINF:-1 tvg-id="AlMaarefTV.qa" tvg-name="Al Maaref TV" group-title="Religious" tvg-language="ara" tvg-quality="1080p",Al Maaref TV
 https://bucharest.zeuscdn724.com/lb0/CH-AL-MA/index.m3u8
 
@@ -167,12 +164,6 @@ https://m3u8-byte.alwaysdata.net/live/13.m3u8
 
 #EXTINF:-1 tvg-id="HolyQuranRadioNablus.ps" tvg-name="Holy Quran Radio Nablus" group-title="Religious" tvg-language="ara" tvg-quality="720p",Holy Quran Radio Nablus
 http://streaming.zaytonatube.com:8080/holyquran/holyquran/video.m3u8
-
-#EXTINF:-1 tvg-id="ImamHusseinTV2.iq" tvg-name="Imam Hussein TV 2" group-title="Religious" tvg-language="ara" tvg-quality="1080p",Imam Hussein TV 2
-http://ar.imamhossaintv.com/live/ih2.m3u8
-
-#EXTINF:-1 tvg-id="ImamHusseinTV2.iq" tvg-name="Imam Hussein TV 2" group-title="Religious" tvg-language="ara" tvg-quality="1080p",Imam Hussein TV 2
-https://live.imamhossaintv.com/live/ih2.m3u8
 
 #EXTINF:-1 tvg-id="IqraaAfricaEurope.sa" tvg-name="Iqraa Africa & Europe" group-title="Religious" tvg-language="ara;eng;fra" tvg-quality="1080p",Iqraa Africa & Europe
 https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv1/playlist.m3u8

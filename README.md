@@ -55,11 +55,11 @@ https://iman-py.github.io/open-tv-atlas/playlist.m3u
 کانال‌های فارسی فقط از فیدهایی انتخاب می‌شوند که زبان آن‌ها در منبع داده صرفاً فارسی است. لینک‌های قدیمی فارسی تغییر نکرده‌اند. پلی‌لیست‌ها هر روز برای به‌روزرسانی زمان‌بندی شده‌اند؛ پخش زنده همه لینک‌ها تضمین نمی‌شود.
 
 <!-- playlist-stats:start -->
-**217 languages · 29 categories**
+**216 languages · 29 categories**
 
-**English: 2504 channels · 4456 stream entries · 3469 HD · 987 SD / unknown**
+**English: 2433 channels · 4345 stream entries · 3370 HD · 975 SD / unknown**
 
-**Farsi: 167 channels · 203 stream entries · 123 HD · 80 SD / unknown**
+**Farsi: 166 channels · 193 stream entries · 117 HD · 76 SD / unknown**
 
 Counts describe playlist entries, not verified live streams.
 <!-- playlist-stats:end -->

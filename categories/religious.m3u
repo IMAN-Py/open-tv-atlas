@@ -243,9 +243,6 @@ http://media.smc-host.com:1935/alhorreya.tv/alhorreya.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlHorreyaTV.us" tvg-name="Al Horreya TV" group-title="Religious" tvg-language="ara" tvg-quality="1080p",Al Horreya TV
 http://media.smc-host.com:1935/alhorreya.tv/mp4:alhorreya3/playlist.m3u8
 
-#EXTINF:-1 tvg-id="AlInsenTV.tn" tvg-name="Al Insen TV" group-title="Religious" tvg-language="ara" tvg-quality="576p",Al Insen TV
-http://edge02.cdn.omxx.net/live/ar/tn/xx/alinsen/index.m3u8
-
 #EXTINF:-1 tvg-id="AlMaarefTV.qa" tvg-name="Al Maaref TV" group-title="Religious" tvg-language="ara" tvg-quality="1080p",Al Maaref TV
 https://bucharest.zeuscdn724.com/lb0/CH-AL-MA/index.m3u8
 
@@ -309,9 +306,6 @@ https://arrafidain.tvplayer.online/arrafidaintv/source/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AlSahatTV.ye" tvg-name="Al-Sahat TV" group-title="Religious" tvg-language="ara" tvg-quality="720p",Al-Sahat TV
 https://assahat.b-cdn.net/Assahat/assahatobs/index.m3u8
-
-#EXTINF:-1 tvg-id="AlZahraTVTurkic.tr" tvg-name="Al-Zahra TV Turkic" group-title="Religious" tvg-language="tur" tvg-quality="720p",Al-Zahra TV Turkic
-https://live.al-zahratv.com/live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AlabbassiaTV.iq" tvg-name="Alabbassia TV" group-title="Religious" tvg-language="ara" tvg-quality="1080p",Alabbassia TV
 https://stream.alabbassia.com/live/alabbassia/index.m3u8
@@ -1627,35 +1621,11 @@ https://rpn.bozztv.com/dvrfl03/iipctv/index.m3u8
 #EXTINF:-1 tvg-id="IIPCTV.ca" tvg-name="IIPC TV" group-title="Religious" tvg-language="eng" tvg-quality="480p",IIPC TV
 https://uni10rtmp.tulix.tv/iipctv/iipctv.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ImamHusseinTV2.iq" tvg-name="Imam Hussein TV 2" group-title="Religious" tvg-language="ara" tvg-quality="1080p",Imam Hussein TV 2
-http://ar.imamhossaintv.com/live/ih2.m3u8
-
-#EXTINF:-1 tvg-id="ImamHusseinTV2.iq" tvg-name="Imam Hussein TV 2" group-title="Religious" tvg-language="ara" tvg-quality="1080p",Imam Hussein TV 2
-https://live.imamhossaintv.com/live/ih2.m3u8
-
-#EXTINF:-1 tvg-id="ImamHusseinTV3.iq" tvg-name="Imam Hussein TV 3" group-title="Religious" tvg-language="eng" tvg-quality="1080p",Imam Hussein TV 3
-http://en.imamhossaintv.com/live/ih3.m3u8
-
-#EXTINF:-1 tvg-id="ImamHusseinTV3.iq" tvg-name="Imam Hussein TV 3" group-title="Religious" tvg-language="eng" tvg-quality="1080p",Imam Hussein TV 3
-https://live.imamhossaintv.com/live/ih3.m3u8
-
-#EXTINF:-1 tvg-id="ImamHusseinTV4.iq" tvg-name="Imam Hussein TV 4" group-title="Religious" tvg-language="urd" tvg-quality="1080p",Imam Hussein TV 4
-http://ur.imamhossaintv.com/live/ih4.m3u8
-
-#EXTINF:-1 tvg-id="ImamHusseinTV4.iq" tvg-name="Imam Hussein TV 4" group-title="Religious" tvg-language="urd" tvg-quality="1080p",Imam Hussein TV 4
-https://live.imamhossaintv.com/live/ih4.m3u8
-
 #EXTINF:-1 tvg-id="ImamHusseinTV5.iq" tvg-name="Imam Hussein TV 5" group-title="Religious" tvg-language="tur" tvg-quality="720p",Imam Hussein TV 5
 http://live.al-zahratv.com/live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ImamHusseinTV6.iq" tvg-name="Imam Hussein TV 6" group-title="Religious" tvg-language="fas" tvg-quality="1080p",Imam Hussein TV 6
 http://live.imamhossaintv.com/live/ih6.m3u8
-
-#EXTINF:-1 tvg-id="IMAMHUSSEINTV1.ir" tvg-name="IMAMHUSSEINTV1" group-title="Religious" tvg-language="fas" tvg-quality="1080p",IMAMHUSSEINTV1
-http://fa.imamhossaintv.com/live/ih1.m3u8
-
-#EXTINF:-1 tvg-id="IMAMHUSSEINTV1.ir" tvg-name="IMAMHUSSEINTV1" group-title="Religious" tvg-language="fas" tvg-quality="1080p",IMAMHUSSEINTV1
-https://live.imamhossaintv.com/live/ih1.m3u8
 
 #EXTINF:-1 tvg-id="ImanTV.us" tvg-name="Iman TV" group-title="Religious" tvg-language="pus" tvg-quality="480p",Iman TV
 https://live.relentlessinnovations.net:1936/imantv/imantv/playlist.m3u8
@@ -1811,6 +1781,9 @@ https://jtbsclassic.dpdns.org/live.m3u8
 
 #EXTINF:-1 tvg-id="JubiloTV.gt" tvg-name="Jubilo TV" group-title="Religious" tvg-language="spa" tvg-quality="720p",Jubilo TV
 http://173.249.60.54/hls/jubilotv.m3u8
+
+#EXTINF:-1 tvg-id="JustGospelTV.za" tvg-name="JustGospel TV" group-title="Religious" tvg-language="eng" tvg-quality="720p",JustGospel TV
+https://tv.justgospelrtv.co.za/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="KTV.at" tvg-name="K-TV" group-title="Religious" tvg-language="deu" tvg-quality="720p",K-TV
 https://d1pz8zear993v8.cloudfront.net/hlsme/kathtv.m3u8

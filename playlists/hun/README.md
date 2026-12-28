@@ -4,7 +4,7 @@
 
 Find free Hungarian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**169 channels · 192 stream entries**
+**165 channels · 187 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/hun/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 192 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/all.m3u` |
-| HD | 65 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/hd.m3u` |
+| All channels | 187 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/all.m3u` |
+| HD | 60 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/hd.m3u` |
 | SD / unknown | 127 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/sd.m3u` |
 
 <a id="categories"></a>
@@ -29,22 +29,22 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 13 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/movies.m3u` |
 | News | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/news.m3u` |
 | Music | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/music.m3u` |
-| Kids | 12 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/kids.m3u` |
-| Documentary | 10 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/documentary.m3u` |
+| Kids | 11 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/kids.m3u` |
+| Documentary | 9 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/documentary.m3u` |
 | Series | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/series.m3u` |
 | Entertainment | 13 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/entertainment.m3u` |
-| Animation | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/animation.m3u` |
+| Animation | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/animation.m3u` |
 | Comedy | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/comedy.m3u` |
-| Cooking | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/cooking.m3u` |
+| Cooking | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/cooking.m3u` |
 | Culture | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/culture.m3u` |
 | Education | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/education.m3u` |
-| General | 54 | 64 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/general.m3u` |
+| General | 54 | 63 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/general.m3u` |
 | Legislative | 4 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/legislative.m3u` |
 | Lifestyle | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/lifestyle.m3u` |
 | Outdoor | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/outdoor.m3u` |
 | Religious | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/religious.m3u` |
 | Science | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/science.m3u` |
-| Travel | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/travel.m3u` |
+| Travel | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/travel.m3u` |
 
 ## Included channels
 
@@ -68,7 +68,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Berente TV | BerenteTV.hu | 1080p | 1 |
 | BTV | BTV.hu | 360p | 1 |
 | Budapest Europa Televizio | BudapestEuropaTelevizio.hu | 576p | 1 |
-| Cartoon Network CEE | CartoonNetworkCEE.uk | 720p | 1 |
 | City TV | CityTV.hu | 576i | 1 |
 | Cool TV | CoolTV.hu | 1080p | 1 |
 | Csurgo TV | CsurgoTV.hu | 720p | 3 |
@@ -79,7 +78,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | DSTV | DSTV.hu | 720p | 1 |
 | DTV | DTV.hu | 720p | 1 |
 | Duna | Duna.hu | 576i | 1 |
-| Duna World | DunaWorld.hu | 1080p, 576i | 2 |
+| Duna World | DunaWorld.hu | 576i | 1 |
 | EbS | EbS.be | 1080p | 1 |
 | EbS+ | EbSPlus.be | 1080p | 1 |
 | Egyker TV | EgykerTV.hu | 1080p | 1 |
@@ -99,7 +98,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | FILMBOX+ One | FILMBOXPlusOne.pl | 576i | 1 |
 | FIX TV | FIXTV.hu | 720p | 1 |
 | Food Network | FoodNetwork.hu | 576i | 1 |
-| Food Network EMEA | FoodNetworkEMEA.us | 1080p | 1 |
 | Galaxy4 | Galaxy4.hu | 576i | 1 |
 | Globo TV | GloboTV.hu | 720p | 1 |
 | Golya TV | GolyaTV.hu | 480p | 1 |
@@ -114,7 +112,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Hir TV | HirTV.hu | 576i | 1 |
 | History | History.hu | 576i | 1 |
 | Investigation Discovery | InvestigationDiscovery.hu | 576i | 1 |
-| Investigation Discovery Europe | InvestigationDiscoveryEurope.us | 1080p | 1 |
 | Izaura TV | IzauraTV.hu | 1080p | 1 |
 | Jaszsagi Tersegi TV | JaszsagiTersegiTV.hu | 440p | 1 |
 | JimJam | JimJam.hu | 576i | 1 |
@@ -194,7 +191,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Tisza TV | TiszaTV.hu | 576p | 1 |
 | TLC | TLC.hu | 576i | 1 |
 | Travel Channel | TravelChannel.hu | 576i | 1 |
-| Travel Channel EMEA | TravelChannelEMEA.uk | 720p | 1 |
 | Trimedio TV | TrimedioTV.hu | 1080p | 1 |
 | TV Bozsike Hamburg HD | TVBozsikeHamburgHD.de | 1080p | 1 |
 | TV Budakalasz | TVBudakalasz.hu | 1080p | 1 |

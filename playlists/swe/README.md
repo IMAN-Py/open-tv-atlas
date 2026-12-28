@@ -4,7 +4,7 @@
 
 Find free Swedish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**125 channels · 129 stream entries**
+**97 channels · 99 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/swe/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 129 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/all.m3u` |
-| HD | 122 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/hd.m3u` |
-| SD / unknown | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/sd.m3u` |
+| All channels | 99 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/all.m3u` |
+| HD | 95 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/hd.m3u` |
+| SD / unknown | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,16 +25,16 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 18 | 18 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/sports.m3u` |
-| Movies | 17 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/movies.m3u` |
+| Sports | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/sports.m3u` |
+| Movies | 14 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/movies.m3u` |
 | News | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/news.m3u` |
-| Kids | 7 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/kids.m3u` |
-| Documentary | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/documentary.m3u` |
-| Series | 20 | 20 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/series.m3u` |
-| Entertainment | 26 | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/entertainment.m3u` |
-| Animation | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/animation.m3u` |
+| Kids | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/kids.m3u` |
+| Documentary | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/documentary.m3u` |
+| Series | 19 | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/series.m3u` |
+| Entertainment | 24 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/entertainment.m3u` |
+| Animation | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/animation.m3u` |
 | Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/auto.m3u` |
-| Classic | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/classic.m3u` |
+| Classic | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/classic.m3u` |
 | Comedy | 16 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/comedy.m3u` |
 | Cooking | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/cooking.m3u` |
 | Education | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/swe/education.m3u` |
@@ -67,7 +67,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Buying Blind Denmark | BuyingBlindDenmark.se | 720p | 1 |
 | Camp Kulinaris | CampKulinaris.se | 720p | 1 |
 | Caroline in the City | CarolineintheCity.se | 720p | 1 |
-| Cartoon Network Western Europe | CartoonNetworkWesternEurope.uk | 720p | 1 |
 | Chappelle&#x27;s Show | ChappellesShow.se | 720p | 1 |
 | Comedy Central | ComedyCentral.se | 720p | 1 |
 | Dallas Cowboys Cheerleaders | DallasCowboysCheerleaders.se | 720p | 1 |
@@ -85,8 +84,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Jersey Shore Family Vacation | JerseyShoreFamilyVacation.se | 720p | 1 |
 | Judge Judy | JudgeJudy.se | 720p | 1 |
 | Kanal 10 Asia | Kanal10Asia.se | 540p | 2 |
-| Kanal 5 | Kanal5.se | 720p | 1 |
-| Kanal 9 | Kanal9.se | 1080p | 1 |
 | Key &amp; Peele | KeyPeele.se | 720p | 1 |
 | Klovn | Klovn.se | 720p | 1 |
 | Kunskapskanalen | Kunskapskanalen.se | 1080p | 1 |
@@ -100,8 +97,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | MTV The Hills | MTVTheHills.se | 720p | 1 |
 | MTV3 | MTV3.fi | 576p, 720p | 2 |
 | Nar-TV | NarTV.fi | 360p | 1 |
-| National Geographic | NationalGeographic.se | 1080p | 1 |
-| Nickelodeon | Nickelodeon.se | 540p | 1 |
 | NonStop Kung Fu | NonStopKungFu.se | 720p | 1 |
 | Paradise | Paradise.se | 720p | 1 |
 | Paradise Hotel | ParadiseHotel.se | 720p | 1 |
@@ -129,8 +124,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Ridiculousness: Nya avsnitt | RidiculousnessNyaavsnitt.se | 720p | 1 |
 | Sabrina the Teenage Witch | SabrinatheTeenageWitch.se | 720p | 1 |
 | Scorpion | Scorpion.se | 720p | 1 |
-| SF-kanalen | SFkanalen.se | 1080p | 1 |
-| Sjuan | Sjuan.se | 720p | 1 |
 | Skonhetsfallan Danmark | SkonhetsfallanDanmark.se | 720p | 1 |
 | South Park Armageddon | SouthParkArmageddon.se | 720p | 1 |
 | South Park Rockin&#x27; Out | SouthParkRockinOut.se | 720p | 1 |
@@ -143,34 +136,13 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Svenska Hollywoodfruar | SvenskaHollywoodfruar.se | 720p | 1 |
 | Svenska Truckers | SvenskaTruckers.se | 720p | 1 |
 | SVT Barn/SVT24 | SVTBarnSVT24.se | 1080p | 1 |
-| SVT1 | SVT1.se | 1080p, 720p | 2 |
-| SVT2 | SVT2.se | 1080p, 720p | 2 |
+| SVT1 | SVT1.se | 1080p | 1 |
+| SVT2 | SVT2.se | 1080p | 1 |
 | The Daily Show | TheDailyShow.se | 720p | 1 |
 | The L Word | TheLWord.se | 720p | 1 |
 | The Millers | TheMillers.se | 720p | 1 |
 | The Twilight Zone | TheTwilightZone.se | 720p | 1 |
 | True crime fran Viaplay | TruecrimefranViaplay.se | 720p | 1 |
-| TV4 | TV4.se | 720p | 1 |
-| TV4 Fakta | TV4Fakta.se | 1080p | 1 |
-| TV4 Film | TV4Film.se | 720p | 1 |
-| TV4 Guld | TV4Guld.se | 720p | 1 |
-| TV4 Hits | TV4Hits.se | 1080p | 1 |
-| TV4 Hockey | TV4Hockey.se | 720p | 1 |
-| TV4 Motor | TV4Motor.se | 720p | 1 |
-| TV4 Sport Live 1 | TV4SportLive1.se | 1080p | 1 |
-| TV4 Sport Live 2 | TV4SportLive2.se | 1080p | 1 |
-| TV4 Sport Live 3 | TV4SportLive3.se | 720p | 1 |
-| TV4 Sport Live 4 | TV4SportLive4.se | 720p | 1 |
-| TV4 Sportkanalen | TV4Sportkanalen.se | 720p | 1 |
-| TV4 Tennis | TV4Tennis.se | 1080p | 1 |
 | Unga Mammor | UngaMammor.se | 720p | 1 |
-| V Film Hits | VFilmHits.se | 1080p | 1 |
-| V Film Premiere | VFilmPremiere.se | 540p | 1 |
-| V Series | VSeries.se | 1080p | 1 |
-| V Sport Extra | VSportExtra.se | 1080p | 1 |
-| V Sport Football | VSportFootball.se | 720p | 1 |
-| V Sport Golf | VSportGolf.se | 540p | 1 |
-| V Sport Motor | VSportMotor.se | 1080p | 1 |
-| V Sport Vinter | VSportVinter.se | 1080p | 1 |
 | Viafree Movies | ViafreeMovies.se | 720p | 1 |
 | Wildfire | Wildfire.se | 720p | 1 |

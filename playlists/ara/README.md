@@ -4,7 +4,7 @@
 
 Find free Arabic live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**363 channels · 502 stream entries**
+**365 channels · 510 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 502 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u` |
-| HD | 402 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/hd.m3u` |
+| All channels | 510 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u` |
+| HD | 410 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/hd.m3u` |
 | SD / unknown | 100 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/sd.m3u` |
 
 <a id="categories"></a>
@@ -28,7 +28,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Sports | 15 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/sports.m3u` |
 | Movies | 12 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/movies.m3u` |
 | News | 78 | 145 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/news.m3u` |
-| Music | 27 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/music.m3u` |
+| Music | 28 | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/music.m3u` |
 | Kids | 15 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/kids.m3u` |
 | Documentary | 6 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/documentary.m3u` |
 | Series | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/series.m3u` |
@@ -41,8 +41,8 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/culture.m3u` |
 | Education | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/education.m3u` |
 | Family | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/family.m3u` |
-| General | 82 | 131 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/general.m3u` |
-| Religious | 77 | 91 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/religious.m3u` |
+| General | 82 | 132 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/general.m3u` |
+| Religious | 78 | 97 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/religious.m3u` |
 
 ## Included channels
 
@@ -103,7 +103,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Al Rayyan TV | AlRayyanTV.qa | 1080p, 720p | 2 |
 | Al Resalah | AlResalah.sa | 1080p | 1 |
 | Al Riyadh Radio | AlRiyadhRadio.sa | 1080p | 2 |
-| Al Saudiya | AlSaudiya.sa | 1080p, 360p, 576i | 4 |
+| Al Saudiya | AlSaudiya.sa | 1080p, 360p, 576i, 720p | 5 |
 | Al Saudiya Alaan | AlSaudiyaAlaan.sa | 1080p | 1 |
 | Al Shallal TV | AlShallalTV.ae | 1080p | 1 |
 | Al Sharqiya | AlSharqiya.iq | 1080p | 2 |
@@ -217,6 +217,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | I News | INews.iq | 1080p | 1 |
 | i24NEWS Arabic | i24NEWSArabic.il | 1080p | 2 |
 | iFilm Arabic | iFilmArabic.ir | 576i | 1 |
+| Imam Hussein TV2 Arabic | ImamHusseinTV2Arabic.iq | 1080p | 2 |
 | Iqraa Africa &amp; Europe | IqraaAfricaEurope.sa | 1080p | 1 |
 | Iqraa Arabic | IqraaArabic.sa | 1080p | 1 |
 | Iqraa Quran | IqraaQuran.sa | 1080p | 1 |
@@ -257,6 +258,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | LLBN TV Arabic | LLBNTVArabic.us | 480p | 1 |
 | Logos TV | LogosTV.us | 1080p, 720p | 2 |
 | LoveWorld Arabic | LoveWorldArabic.ng | 360p | 1 |
+| M+ | MPlus.sa | 1080p | 1 |
 | Ma&#x27;an TV | MaanTV.ps | 720p | 1 |
 | MahdawiounTV | MahdawiounTV.iq | 1080p | 1 |
 | Majid Al Mohandis | MajidAlMohandis.sa | 1080p | 1 |
@@ -300,8 +302,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Mosaique FM | MosaiqueFM.tn | 1080p | 1 |
 | Movies Action | MoviesAction.sa | 1080p | 1 |
 | Movies Thriller | MoviesThriller.sa | 1080p | 1 |
-| MTA1 World | MTA1World.uk | 720p | 1 |
-| MTA2 Europe | MTA2Europe.uk | 720p | 1 |
+| MTA1 World | MTA1World.uk | 1080p | 5 |
+| MTA2 Europe | MTA2Europe.uk | 1080p | 1 |
 | MTA3 Al-Arabia | MTA3AlArabia.uk | 1080p | 1 |
 | MTA6 Asia | MTA6Asia.uk | 1080p | 1 |
 | MTA7 Asia | MTA7Asia.uk | 1080p | 1 |

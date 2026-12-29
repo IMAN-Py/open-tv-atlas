@@ -4,7 +4,7 @@
 
 Find free French live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**466 channels · 621 stream entries**
+**466 channels · 622 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 621 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u` |
-| HD | 427 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/hd.m3u` |
-| SD / unknown | 194 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sd.m3u` |
+| All channels | 622 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u` |
+| HD | 431 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/hd.m3u` |
+| SD / unknown | 191 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -44,10 +44,10 @@ Each list combines this language with a source category. Counts are stream entri
 | General | 113 | 149 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/general.m3u` |
 | Interactive | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/interactive.m3u` |
 | Legislative | 4 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/legislative.m3u` |
-| Lifestyle | 11 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/lifestyle.m3u` |
+| Lifestyle | 11 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/lifestyle.m3u` |
 | Outdoor | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/outdoor.m3u` |
 | Relax | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/relax.m3u` |
-| Religious | 43 | 45 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/religious.m3u` |
+| Religious | 43 | 49 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/religious.m3u` |
 | Science | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/science.m3u` |
 | Travel | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/travel.m3u` |
 
@@ -209,7 +209,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | EVI TV | EVITV.cd | 720p | 1 |
 | EWTN | EWTN.us | 720p | 1 |
 | Exploits TV | ExploitsTV.ci | 576i | 1 |
-| FashionTV | FashionTV.in | 576p | 4 |
+| FashionTV | FashionTV.in | 576p | 1 |
 | FashionTV | FashionTV.ru | 1080p | 1 |
 | FashionTV Paris L&#x27;Original | FashionTVParisLOriginal.fr | 1080p | 1 |
 | FIFA+ | FIFAPlus.uk | 720p | 1 |
@@ -309,8 +309,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Montreal Greek TV | MontrealGreekTV.ca | 480p | 1 |
 | Moselle TV | MoselleTV.fr | 720p | 1 |
 | Mr Bean Animated | MrBeanAnimated.uk | 1080p | 1 |
-| MTA1 World | MTA1World.uk | 720p | 1 |
-| MTA2 Europe | MTA2Europe.uk | 720p | 1 |
+| MTA1 World | MTA1World.uk | 1080p | 5 |
+| MTA2 Europe | MTA2Europe.uk | 1080p | 1 |
 | MTA4 Africa | MTA4Africa.uk | 1080p | 1 |
 | MTA5 Africa | MTA5Africa.uk | 1080p | 1 |
 | MTV | MTV.fr | 720p | 1 |

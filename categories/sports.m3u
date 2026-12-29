@@ -26,6 +26,9 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/pla
 #EXTINF:-1 tvg-id="ASpor.tr" tvg-name="A Spor" group-title="Sports" tvg-language="tur" tvg-quality="1080p",A Spor
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
 
+#EXTINF:-1 tvg-id="ASports.pk" tvg-name="A Sports" group-title="Sports" tvg-language="eng;hin;urd" tvg-quality="720p",A Sports
+https://live.msnetworks.net/a-sports/master.m3u8
+
 #EXTINF:-1 tvg-id="ACCDigitalNetwork.us" tvg-name="ACC Digital Network" group-title="Sports" tvg-language="eng" tvg-quality="1080p",ACC Digital Network
 https://amg01258-raycom-amg01258c6-vizio-us-2847.playouts.now.amagi.tv/playlist/amg01258-raycomsportsfast-accdigitalnetworkroku-vizious/playlist.m3u8
 
@@ -353,6 +356,18 @@ https://mumt07.tangotv.in/zHjX9OFlDDSPORTS/index.m3u8
 #EXTINF:-1 tvg-id="DiemaSport.bg" tvg-name="Diema Sport" group-title="Sports" tvg-language="bul" tvg-quality="1080p",Diema Sport
 https://cdn.bulgariatv.workers.dev/diemasport.m3u8
 
+#EXTINF:-1 tvg-id="DigiSport1.ro" tvg-name="Digi Sport 1" group-title="Sports" tvg-language="ron" tvg-quality="576i",Digi Sport 1
+https://rundle.tv/proxy5.php?src=https://cdn.akamaisla.shop/duk1/o49t74sjf.asp
+
+#EXTINF:-1 tvg-id="DigiSport2.ro" tvg-name="Digi Sport 2" group-title="Sports" tvg-language="ron" tvg-quality="576i",Digi Sport 2
+https://rundle.tv/proxy5.php?src=https://cdn.kandariki.shop/duk2/2x0ujysjf.asp
+
+#EXTINF:-1 tvg-id="DigiSport3.ro" tvg-name="Digi Sport 3" group-title="Sports" tvg-language="ron" tvg-quality="576i",Digi Sport 3
+https://rundle.tv/proxy5.php?src=https://cdn.scottystreen.shop/duk3/ufs0c7l08c5leog.asp
+
+#EXTINF:-1 tvg-id="DigiSport4.ro" tvg-name="Digi Sport 4" group-title="Sports" tvg-language="ron" tvg-quality="1080i",Digi Sport 4
+https://rundle.tv/proxy5.php?src=https://cdn.scottystreen.shop/duk4/v0zs285gok8g40g85.asp
+
 #EXTINF:-1 tvg-id="DongNaiTV2.vn" tvg-name="Dong Nai TV 2" group-title="Entertainment;Sports" tvg-language="vie" tvg-quality="1080p",Dong Nai TV 2
 https://freem3u.xyz/api/live/play.m3u8?vid=255
 
@@ -658,10 +673,10 @@ https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 https://webtvstream.bhtelecom.ba/fightbox.m3u8
 
-#EXTINF:-1 tvg-id="FITE247.us" tvg-name="FITE 24/7" group-title="Sports" tvg-language="eng" tvg-quality="720p",FITE 24/7
+#EXTINF:-1 tvg-id="Fite.us" tvg-name="Fite" group-title="Sports" tvg-language="eng" tvg-quality="720p",Fite
 https://a-cdn.klowdtv.com/live2/fite247_720p/playlist.m3u8
 
-#EXTINF:-1 tvg-id="FITE247.us" tvg-name="FITE 24/7" group-title="Sports" tvg-language="eng" tvg-quality="1080p",FITE 24/7
+#EXTINF:-1 tvg-id="Fite.us" tvg-name="Fite" group-title="Sports" tvg-language="eng" tvg-quality="1080p",Fite
 https://d3d85c7qkywguj.cloudfront.net/scheduler/scheduleMaster/263.m3u8
 
 #EXTINF:-1 tvg-id="FloHockey.us" tvg-name="FloHockey" group-title="Sports" tvg-language="eng" tvg-quality="1080p",FloHockey
@@ -796,9 +811,6 @@ https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
 #EXTINF:-1 tvg-id="HTVSports.vn" tvg-name="HTV Sports" group-title="Sports" tvg-language="vie" tvg-quality="1080p",HTV Sports
 https://dethich.pw/htvthethao/index.m3u8
 
-#EXTINF:-1 tvg-id="HTVSports.vn" tvg-name="HTV Sports" group-title="Sports" tvg-language="vie" tvg-quality="1080i",HTV Sports
-https://vmttv.dpdns.org/tv360?id=htv-the-thao
-
 #EXTINF:-1 tvg-id="InterTV.it" tvg-name="Inter TV" group-title="Sports" tvg-language="ita" tvg-quality="1080p",Inter TV
 https://d3k8wzt41aflvx.cloudfront.net/INTERTV/Live.m3u8
 
@@ -863,10 +875,10 @@ https://m3u8-byte.alwaysdata.net/live/16.m3u8
 https://m3u8-byte.alwaysdata.net/live/17.m3u8
 
 #EXTINF:-1 tvg-id="KTVSport.kw" tvg-name="KTV Sport" group-title="Sports" tvg-language="ara;eng" tvg-quality="1080p",KTV Sport
-https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8
+https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8
 
 #EXTINF:-1 tvg-id="KTVSportPlus.kw" tvg-name="KTV Sport Plus" group-title="Sports" tvg-language="ara" tvg-quality="1080p",KTV Sport Plus
-https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8
+https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist_b3500000_t64NzIwcA==.m3u8
 
 #EXTINF:-1 tvg-id="LEquipe.fr" tvg-name="L'Equipe" group-title="Sports" tvg-language="fra" tvg-quality="1080p",L'Equipe
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
@@ -1111,7 +1123,7 @@ https://pb-we3ltka9xobj6.akamaized.net/master.m3u8
 http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
 
 #EXTINF:-1 tvg-id="NHLAntenaPlay.ro" tvg-name="NHL AntenaPlay" group-title="Sports" tvg-language="eng" tvg-quality="576p",NHL AntenaPlay
-https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8
+https://stream1.antenaplay.ro/promo/nhl-02-0301/chunklist.m3u8
 
 #EXTINF:-1 tvg-id="NHLNetwork.us" tvg-name="NHL Network" group-title="Sports" tvg-language="eng" tvg-quality="1080p",NHL Network
 https://nhl-firetv.amagi.tv/playlist.m3u8
@@ -1130,9 +1142,6 @@ https://ocshls-2-olympicchannel.akamaized.net/ocshls/OCTV_32.m3u8
 
 #EXTINF:-1 tvg-id="OmanSportsTV.om" tvg-name="Oman Sports TV" group-title="Sports" tvg-language="ara;eng" tvg-quality="1080p",Oman Sports TV
 https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
-
-#EXTINF:-1 tvg-id="ONGolf.vn" tvg-name="ON Golf" group-title="Sports" tvg-language="vie" tvg-quality="1080p",ON Golf
-https://vmttv.dpdns.org/tv360?id=vtvcab-23-golf-channel
 
 #EXTINF:-1 tvg-id="ONSports.vn" tvg-name="ON Sports" group-title="Sports" tvg-language="vie" tvg-quality="720p",ON Sports
 http://antm.dynu.net:14285/rtp/232.84.1.208:9222
@@ -1295,6 +1304,9 @@ http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/prima_sport/live_mq?offsetSeconds=0
 
 #EXTINF:-1 tvg-id="Prime.sy" tvg-name="Prime" group-title="General;Sports" tvg-language="ara" tvg-quality="1080p",Prime
 https://cdn.bestream.io/prime/prime.m3u8
+
+#EXTINF:-1 tvg-id="PTVSports.pk" tvg-name="PTV Sports" group-title="Sports" tvg-language="urd" tvg-quality="720p",PTV Sports
+https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 tvg-id="QazSport.kz" tvg-name="QazSport" group-title="Sports" tvg-language="kaz" tvg-quality="480p",QazSport
 https://qazsporttv-stream.qazcdn.com/qazsporttv/qazsporttv/playlist.m3u8
@@ -1729,6 +1741,9 @@ https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8
 #EXTINF:-1 tvg-id="TenSportsPakistan.pk" tvg-name="Ten Sports Pakistan" group-title="Sports" tvg-language="eng" tvg-quality="576i",Ten Sports Pakistan
 http://121.91.61.106:8000/play/a04h/index.m3u8
 
+#EXTINF:-1 tvg-id="TenSportsPakistan.pk" tvg-name="Ten Sports Pakistan" group-title="Sports" tvg-language="eng" tvg-quality="720p",Ten Sports Pakistan
+https://live.msnetworks.net/ten-sports/master.m3u8
+
 #EXTINF:-1 tvg-id="TennisChannel.us" tvg-name="Tennis Channel" group-title="Sports" tvg-language="eng" tvg-quality="1080p",Tennis Channel
 http://138.59.177.78:9999/play/a0gl/index.m3u8
 
@@ -1869,6 +1884,9 @@ https://d3pnbvng3bx2nj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 
 #EXTINF:-1 tvg-id="TUDN.mx" tvg-name="TUDN" group-title="Sports" tvg-language="spa" tvg-quality="1080p",TUDN
 https://streaming.alwaysdata.net/tudn.php
+
+#EXTINF:-1 tvg-id="TUDN.mx" tvg-name="TUDN" group-title="Sports" tvg-language="spa" tvg-quality="720p",TUDN
+https://streaming.onnethn.com/TUDN_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TUDN.us" tvg-name="TUDN" group-title="Sports" tvg-language="spa" tvg-quality="1080p",TUDN
 https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8

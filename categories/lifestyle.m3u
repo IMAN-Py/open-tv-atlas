@@ -192,6 +192,9 @@ https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/d
 #EXTINF:-1 tvg-id="DMAX.uk" tvg-name="DMAX" group-title="Lifestyle" tvg-language="eng" tvg-quality="576p",DMAX
 http://85.237.89.70:9590/uk-s/Dmax/index.m3u8
 
+#EXTINF:-1 tvg-id="DMAX.uk" tvg-name="DMAX" group-title="Lifestyle" tvg-language="eng" tvg-quality="1080p",DMAX
+http://94.130.33.171:8089/72/index.m3u8
+
 #EXTINF:-1 tvg-id="Doctor.ru" tvg-name="Doctor" group-title="Education;Lifestyle" tvg-language="rus" tvg-quality="576p",Doctor
 http://178.134.1.158:8081/doktor/index.m3u8
 
@@ -227,17 +230,6 @@ http://31.148.48.15/Fashion_One_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="FashionBox.nl" tvg-name="FashionBox" group-title="Lifestyle" tvg-language="eng" tvg-quality="576i",FashionBox
 https://dash2.antik.sk/live/test_fashionbox_medium_atk/playlist.m3u8
-
-#EXTINF:-1 tvg-id="FashionTV.in" tvg-name="FashionTV" group-title="Lifestyle" tvg-language="fra" tvg-quality="576p",FashionTV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://fta.ektv.in/live/144/144_0.m3u8
-
-#EXTINF:-1 tvg-id="FashionTV.in" tvg-name="FashionTV" group-title="Lifestyle" tvg-language="fra" tvg-quality="576p",FashionTV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://fta.ektv.in/live/332/master.m3u8
-
-#EXTINF:-1 tvg-id="FashionTV.in" tvg-name="FashionTV" group-title="Lifestyle" tvg-language="fra" tvg-quality="576p",FashionTV
-https://mumt01.tangotv.in/O5aw8Zn3FASHIONTV/index.m3u8
 
 #EXTINF:-1 tvg-id="FashionTV.in" tvg-name="FashionTV" group-title="Lifestyle" tvg-language="fra" tvg-quality="576p",FashionTV
 https://samitaorigin.tangotv.in/FASHIONTV/SAMITAORIGIN/index.m3u8
@@ -332,9 +324,6 @@ https://lo3.gemporia.com/abrhobbymakerukgfx/smil:livestreamFullHD.smil/playlist.
 
 #EXTINF:-1 tvg-id="HogarTV.co" tvg-name="Hogar TV" group-title="Lifestyle" tvg-language="spa" tvg-quality="1080p",Hogar TV
 http://181.78.211.244:8005/play/a06w/index.m3u8
-
-#EXTINF:-1 tvg-id="HTVCTravelandLife.vn" tvg-name="HTVC Travel and Life" group-title="Lifestyle;Travel" tvg-language="vie" tvg-quality="1080p",HTVC Travel and Life
-https://freem3u.xyz/api/live/play.m3u8?vid=133
 
 #EXTINF:-1 tvg-id="HTVCWomen.vn" tvg-name="HTVC Women" group-title="Lifestyle" tvg-language="vie" tvg-quality="720p",HTVC Women
 https://dethich.pw/htvcphunu/index.m3u8
@@ -453,15 +442,6 @@ https://stream-204968.castr.net/64e0c91d08bff3041638aee3/live_a4243540d4b911f0b6
 
 #EXTINF:-1 tvg-id="NTVStyle.ru" tvg-name="NTV Style" group-title="Lifestyle" tvg-language="rus" tvg-quality="576p",NTV Style
 https://cdn.ntv.ru/th_style/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ONLife.vn" tvg-name="ON Life" group-title="Lifestyle" tvg-language="vie" tvg-quality="720p",ON Life
-https://freem3u.xyz/api/live/play.m3u8?vid=188
-
-#EXTINF:-1 tvg-id="ONO2TV.vn" tvg-name="ON O2TV" group-title="Lifestyle" tvg-language="vie" tvg-quality="1080p",ON O2TV
-https://freem3u.xyz/api/live/play.m3u8?vid=136
-
-#EXTINF:-1 tvg-id="ONStyleTV.vn" tvg-name="ON Style TV" group-title="Lifestyle" tvg-language="vie" tvg-quality="1080p",ON Style TV
-https://freem3u.xyz/api/live/play.m3u8?vid=184
 
 #EXTINF:-1 tvg-id="OtkritiymirZdorove.ru" tvg-name="Otkritiy mir. Zdorove" group-title="Lifestyle" tvg-language="rus" tvg-quality="576p",Otkritiy mir. Zdorove
 https://v4.proofix.ru/0mir/index.m3u8
@@ -603,6 +583,9 @@ http://45.251.32.131:8096/TLC_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="TLC.ro" tvg-name="TLC" group-title="Lifestyle" tvg-language="ron" tvg-quality="576i",TLC
 http://91.235.165.117:8001/play/a08f/index.m3u8
+
+#EXTINF:-1 tvg-id="TLC.ru" tvg-name="TLC" group-title="Lifestyle" tvg-language="rus" tvg-quality="1080p",TLC
+http://217.113.17.129/Tlc/index.m3u8
 
 #EXTINF:-1 tvg-id="TLC.uk" tvg-name="TLC" group-title="Lifestyle" tvg-language="eng" tvg-quality="720p",TLC
 http://94.130.33.171:8089/37/index.m3u8

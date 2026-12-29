@@ -5,6 +5,9 @@ https://hls.afintl.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="AMC.af" tvg-name="AMC" group-title="Music" tvg-language="pus" tvg-quality="1080p",AMC
 https://amchls.wns.live/hls/stream.m3u8
 
+#EXTINF:-1 tvg-id="AVTKhyber.pk" tvg-name="AVT Khyber" group-title="Entertainment" tvg-language="pus" tvg-quality="720p",AVT Khyber
+https://live.msnetworks.net/avy-khyber/master.m3u8
+
 #EXTINF:-1 tvg-id="BBCNewsPashto.uk" tvg-name="BBC News Pashto" group-title="Uncategorized" tvg-language="prd;pus;tuk" tvg-quality="720p",BBC News Pashto
 https://vs-cmaf-pushb-ww.live.cf.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_afghan_tv/pc_hd_abr_v2.mpd
 

@@ -70,6 +70,9 @@ https://cdn-globecast.akamaized.net/live/eds/saudi_tv/hls_roku/index.m3u8
 #EXTINF:-1 tvg-id="AlSaudiya.sa" tvg-name="Al Saudiya" group-title="General" tvg-language="ara" tvg-quality="576i",Al Saudiya
 https://list.iptvcat.com/my_list/s/c40a8dcdb403912a5a3d6a2a7b6be679.m3u8
 
+#EXTINF:-1 tvg-id="AlSaudiya.sa" tvg-name="Al Saudiya" group-title="General" tvg-language="ara" tvg-quality="720p",Al Saudiya
+https://live.msnetworks.net/saudi-tv/master.m3u8
+
 #EXTINF:-1 tvg-id="AlSaudiya.sa" tvg-name="Al Saudiya" group-title="General" tvg-language="ara" tvg-quality="1080p",Al Saudiya
 https://m3u8-byte.alwaysdata.net/live/2.m3u8
 
@@ -203,7 +206,7 @@ http://82.212.74.2:8000/live/7311.m3u8
 https://cdn-globecast.akamaized.net/live/eds/kuwait_tv1/hls_roku/index.m3u8
 
 #EXTINF:-1 tvg-id="KTV1.kw" tvg-name="KTV 1" group-title="General" tvg-language="ara" tvg-quality="1080p",KTV 1
-https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist.m3u8
+https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist_b8000000_t64MTA4MHA=.m3u8
 
 #EXTINF:-1 tvg-id="KurdistanTV.iq" tvg-name="Kurdistan TV" group-title="General" tvg-language="ara;kur;tur" tvg-quality="720p",Kurdistan TV
 https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8

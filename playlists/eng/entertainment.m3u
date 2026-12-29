@@ -11,6 +11,18 @@ https://30a-tv.com/sidewalks.m3u8
 #EXTINF:-1 tvg-id="30ATelevisionChannel.us" tvg-name="30A Television Channel" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",30A Television Channel
 https://30a-tv.com/feeds/masters/30atv.m3u8
 
+#EXTINF:-1 tvg-id="4seven.uk" tvg-name="4seven" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",4seven
+http://94.130.33.171:8089/29/index.m3u8
+
+#EXTINF:-1 tvg-id="5Action.uk" tvg-name="5Action" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",5Action
+http://94.130.33.171:8089/54/index.m3u8
+
+#EXTINF:-1 tvg-id="5STAR.uk" tvg-name="5STAR" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",5STAR
+http://94.130.33.171:8089/31/index.m3u8
+
+#EXTINF:-1 tvg-id="5USA.uk" tvg-name="5USA" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",5USA
+http://94.130.33.171:8089/32/index.m3u8
+
 #EXTINF:-1 tvg-id="60DaysInbyAE.us" tvg-name="60 Days In by A&E" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",60 Days In by A&E
 https://jmp2.uk/stvp-USBD42000073E
 
@@ -237,6 +249,9 @@ https://jmp2.uk/plu-65244c403fd33c0008ffff31.m3u8
 #EXTINF:-1 tvg-id="CelebTVUK.uk" tvg-name="Celeb TV UK" group-title="Entertainment;Music" tvg-language="eng" tvg-quality="1080p",Celeb TV UK
 https://tv.phil.rocks/live/stream.m3u8
 
+#EXTINF:-1 tvg-id="Challenge.uk" tvg-name="Challenge" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Challenge
+http://94.130.33.171:8089/56/index.m3u8
+
 #EXTINF:-1 tvg-id="Channel200.nz" tvg-name="Channel 200" group-title="Entertainment" tvg-language="eng" tvg-quality="540p",Channel 200
 https://d1jlnqid3sfc6m.cloudfront.net/out/v1/3fc2254c865a457c8d7fbbce227a2aae/index.m3u8
 
@@ -323,6 +338,12 @@ http://antm.dynu.net:14285/rtp/232.84.1.47:8262
 
 #EXTINF:-1 tvg-id="E.us" tvg-name="E!" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",E!
 http://23.237.104.106:8080/USA_E/index.m3u8
+
+#EXTINF:-1 tvg-id="E4.uk" tvg-name="E4" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",E4
+http://85.237.89.70:9590/uk-s/E4/index.m3u8
+
+#EXTINF:-1 tvg-id="E4.uk" tvg-name="E4" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",E4
+http://94.130.33.171:8089/27/index.m3u8
 
 #EXTINF:-1 tvg-id="ElRey.us" tvg-name="El Rey" group-title="Entertainment" tvg-language="eng" tvg-quality="480i",El Rey
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=1544
@@ -512,6 +533,9 @@ https://cdn3.wowza.com/5/dFA0TmRpeFdNVXhT/NetUp/ILTV.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="ITV3.uk" tvg-name="ITV3" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",ITV3
 http://85.237.89.70:9590/uk-s/ITV-3/index.m3u8
 
+#EXTINF:-1 tvg-id="ITV3.uk" tvg-name="ITV3" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",ITV3
+http://94.130.33.171:8089/24/index.m3u8
+
 #EXTINF:-1 tvg-id="JerseyShoreFamilyVacation.se" tvg-name="Jersey Shore Family Vacation" group-title="Entertainment" tvg-language="dan;eng" tvg-quality="720p",Jersey Shore Family Vacation
 https://jmp2.uk/plu-6728c831c7626f0008b28127.m3u8
 
@@ -625,6 +649,9 @@ https://jmp2.uk/plu-643814ef479f6400086ff043.m3u8
 
 #EXTINF:-1 tvg-id="MoreTVDrama.us" tvg-name="More TV Drama" group-title="Entertainment" tvg-language="eng" tvg-quality="480i",More TV Drama
 https://jmp2.uk/plu-613260e4bdb71c00070d63fa.m3u8
+
+#EXTINF:-1 tvg-id="More4.uk" tvg-name="More4" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",More4
+http://94.130.33.171:8089/28/index.m3u8
 
 #EXTINF:-1 tvg-id="MTV.de" tvg-name="MTV" group-title="Entertainment" tvg-language="eng" tvg-quality="576i",MTV
 https://ma.anixa.tv/clips/stream/mtv/playlist.php
@@ -1011,6 +1038,9 @@ https://rpn.bozztv.com/gusa/gusa-TVSFlashback/index.m3u8
 
 #EXTINF:-1 tvg-id="TVSVintageNetwork.us" tvg-name="TVS Vintage Network" group-title="Entertainment" tvg-language="eng" tvg-quality="360p",TVS Vintage Network
 https://rpn.bozztv.com/gusa/gusa-tvsvintage/index.m3u8
+
+#EXTINF:-1 tvg-id="UDrama.uk" tvg-name="U&Drama" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",U&Drama
+http://94.130.33.171:8089/61/index.m3u8
 
 #EXTINF:-1 tvg-id="UndercoverBossGlobal.us" tvg-name="Undercover Boss Global" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",Undercover Boss Global
 https://all3media-international-undercoverboss-1-au.samsung.wurl.tv/playlist.m3u8

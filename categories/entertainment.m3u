@@ -54,6 +54,9 @@ https://30a-tv.com/feeds/masters/30atv.m3u8
 #EXTINF:-1 tvg-id="312TV.kg" tvg-name="312 TV" group-title="Entertainment" tvg-language="kir;rus" tvg-quality="406p",312 TV
 http://176.126.166.43:1935/live/312musik/playlist.m3u8
 
+#EXTINF:-1 tvg-id="4seven.uk" tvg-name="4seven" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",4seven
+http://94.130.33.171:8089/29/index.m3u8
+
 #EXTINF:-1 tvg-id="4UTV.tr" tvg-name="4U TV" group-title="Entertainment" tvg-language="fas" tvg-quality="720p",4U TV
 https://hls.4utv.live/hls/stream.m3u8
 
@@ -62,6 +65,15 @@ https://mmtvs.exliatycl.online/5plus/stream.m3u8
 
 #EXTINF:-1 tvg-id="5AABTV.ca" tvg-name="5AAB TV" group-title="Entertainment" tvg-language="pan" tvg-quality="720p",5AAB TV
 http://158.69.124.9:1935/5aabtv/5aabtv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="5Action.uk" tvg-name="5Action" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",5Action
+http://94.130.33.171:8089/54/index.m3u8
+
+#EXTINF:-1 tvg-id="5STAR.uk" tvg-name="5STAR" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",5STAR
+http://94.130.33.171:8089/31/index.m3u8
+
+#EXTINF:-1 tvg-id="5USA.uk" tvg-name="5USA" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",5USA
+http://94.130.33.171:8089/32/index.m3u8
 
 #EXTINF:-1 tvg-id="60DaysInbyAE.us" tvg-name="60 Days In by A&E" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",60 Days In by A&E
 https://jmp2.uk/stvp-USBD42000073E
@@ -368,25 +380,14 @@ https://jmp2.uk/plu-5ede45d077746000072be0fe.m3u8
 #EXTINF:-1 tvg-id="AuctionHunters.de" tvg-name="Auction Hunters" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",Auction Hunters
 https://jmp2.uk/plu-62ac50e92c48f900071444c9.m3u8
 
-#EXTINF:-1 tvg-id="AXNSpin.hu" tvg-name="AXN Spin" group-title="Entertainment" tvg-language="hrv;pol;ron;srp" tvg-quality="576i",AXN Spin
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
-#EXTVLCOPT:http-referrer=https://cool-tv.net/
-https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8
-
-#EXTINF:-1 tvg-id="AXNSpin.hu" tvg-name="AXN Spin" group-title="Entertainment" tvg-language="pol" tvg-quality="576i",AXN Spin
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://ritsatv.ru/
-https://polska.hach.workers.dev/14847.m3u8
+#EXTINF:-1 tvg-id="AVTKhyber.pk" tvg-name="AVT Khyber" group-title="Entertainment" tvg-language="pus" tvg-quality="720p",AVT Khyber
+https://live.msnetworks.net/avy-khyber/master.m3u8
 
 #EXTINF:-1 tvg-id="AXNSpin.hu" tvg-name="AXN Spin" group-title="Entertainment" tvg-language="hrv;pol;ron;srp" tvg-quality="576i",AXN Spin
 https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8
 
 #EXTINF:-1 tvg-id="AXNWhite.us" tvg-name="AXN White" group-title="Entertainment" tvg-language="pol" tvg-quality="576p",AXN White
 http://185.227.34.179:8080/axn-white/index.m3u8
-
-#EXTINF:-1 tvg-id="AXNWhite.us" tvg-name="AXN White" group-title="Entertainment" tvg-language="bul" tvg-quality="576i",AXN White
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
-http://85.14.32.26:8800/udp/239.100.10.18:5000
 
 #EXTINF:-1 tvg-id="AXNWhite.us" tvg-name="AXN White" group-title="Entertainment" tvg-language="czh" tvg-quality="576i",AXN White
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
@@ -690,6 +691,9 @@ https://tv.phil.rocks/live/stream.m3u8
 #EXTINF:-1 tvg-id="CGEntertainment.it" tvg-name="CG Entertainment" group-title="Entertainment" tvg-language="ita" tvg-quality="720p",CG Entertainment
 https://cgentertainment-cgtv-1-it.samsung.wurl.tv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Challenge.uk" tvg-name="Challenge" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Challenge
+http://94.130.33.171:8089/56/index.m3u8
+
 #EXTINF:-1 tvg-id="ChandelTV.tg" tvg-name="Chandel TV" group-title="Entertainment" tvg-language="fra" tvg-quality="720p",Chandel TV
 https://kali.vdopanel.com:3660/live/vj6jlam1rlive.m3u8
 
@@ -969,6 +973,9 @@ https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out
 #EXTINF:-1 tvg-id="DiscoveryChannel.ro" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="ron" tvg-quality="576i",Discovery Channel
 https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/disco/usergenrxljmx9sgd09u.m3u8
 
+#EXTINF:-1 tvg-id="DiscoveryChannel.ru" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="rus" tvg-quality="1080p",Discovery Channel
+http://217.113.17.129/Discovery/index.m3u8
+
 #EXTINF:-1 tvg-id="DiscoveryChannel.uk" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",Discovery Channel
 http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8
 
@@ -1049,6 +1056,12 @@ http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/entertainment.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ELatinAmerica.us" tvg-name="E! Latin America" group-title="Entertainment;News" tvg-language="spa" tvg-quality="720p",E! Latin America
 https://streaming.onnethn.com/E_ENTERTAINMENT/playlist.m3u8
+
+#EXTINF:-1 tvg-id="E4.uk" tvg-name="E4" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",E4
+http://85.237.89.70:9590/uk-s/E4/index.m3u8
+
+#EXTINF:-1 tvg-id="E4.uk" tvg-name="E4" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",E4
+http://94.130.33.171:8089/27/index.m3u8
 
 #EXTINF:-1 tvg-id="EdessaTV.tr" tvg-name="Edessa TV" group-title="Entertainment" tvg-language="tur" tvg-quality="1080p",Edessa TV
 https://canli.edessatv.com/hls/stream.m3u8
@@ -1233,6 +1246,9 @@ https://jmp2.uk/plu-61c1de93244e500007581d69.m3u8
 
 #EXTINF:-1 tvg-id="EVITV.cd" tvg-name="EVI TV" group-title="Entertainment" tvg-language="fra" tvg-quality="720p",EVI TV
 https://mistserver.evi-tv.com/hls/evi_tv_live/index.m3u8
+
+#EXTINF:-1 tvg-id="ExpressEntertainment.pk" tvg-name="Express Entertainment" group-title="Entertainment" tvg-language="urd" tvg-quality="720p",Express Entertainment
+https://live.msnetworks.net/express-ent/master.m3u8
 
 #EXTINF:-1 tvg-id="ExpressEntertainment.pk" tvg-name="Express Entertainment" group-title="Entertainment" tvg-language="urd" tvg-quality="1080p",Express Entertainment
 https://ml-pull-dvc-myco.io:2096/EXPRESS_ENTERTAINMENT/index.m3u8
@@ -1562,20 +1578,11 @@ https://stream1.28tv.online/HTVLiveCanal52/index.m3u8
 #EXTINF:-1 tvg-id="HTV2.vn" tvg-name="HTV2" group-title="Entertainment;General" tvg-language="vie" tvg-quality="720p",HTV2
 https://dethich.pw/htv2/index.m3u8
 
-#EXTINF:-1 tvg-id="HTV2.vn" tvg-name="HTV2" group-title="Entertainment;General" tvg-language="vie" tvg-quality="1080p",HTV2
-https://freem3u.xyz/api/live/play.m3u8?vid=191
-
 #EXTINF:-1 tvg-id="HTV3.vn" tvg-name="HTV3" group-title="Entertainment;General;Series" tvg-language="vie" tvg-quality="720p",HTV3
 https://dethich.pw/htv3/index.m3u8
 
-#EXTINF:-1 tvg-id="HTV3.vn" tvg-name="HTV3" group-title="Entertainment;General;Series" tvg-language="vie" tvg-quality="1080p",HTV3
-https://freem3u.xyz/api/live/play.m3u8?vid=192
-
-#EXTINF:-1 tvg-id="HTVCPlus.vn" tvg-name="HTVC Plus" group-title="Entertainment" tvg-language="vie" tvg-quality="1080p",HTVC Plus
-https://freem3u.xyz/api/live/play.m3u8?vid=132
-
-#EXTINF:-1 tvg-id="HTVCPureVietnamese.vn" tvg-name="HTVC Pure Vietnamese" group-title="Culture;Entertainment" tvg-language="vie" tvg-quality="1080p",HTVC Pure Vietnamese
-https://freem3u.xyz/api/live/play.m3u8?vid=13
+#EXTINF:-1 tvg-id="HumSitaray.pk" tvg-name="Hum Sitaray" group-title="Entertainment" tvg-language="urd" tvg-quality="480p",Hum Sitaray
+https://live.msnetworks.net/hum-sitaray/master.m3u8
 
 #EXTINF:-1 tvg-id="HumTV.pk" tvg-name="Hum TV" group-title="Entertainment" tvg-language="urd" tvg-quality="576i",Hum TV
 https://cdn4.mjunoon.tv:8087/streamtest/82M/chunks.m3u8
@@ -1673,6 +1680,9 @@ https://live.eac-news.com/Khmer/streams/ITVHD.m3u8
 
 #EXTINF:-1 tvg-id="ITV3.uk" tvg-name="ITV3" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",ITV3
 http://85.237.89.70:9590/uk-s/ITV-3/index.m3u8
+
+#EXTINF:-1 tvg-id="ITV3.uk" tvg-name="ITV3" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",ITV3
+http://94.130.33.171:8089/24/index.m3u8
 
 #EXTINF:-1 tvg-id="IzauraTV.hu" tvg-name="Izaura TV" group-title="Entertainment" tvg-language="hun" tvg-quality="1080p",Izaura TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
@@ -1957,12 +1967,6 @@ https://tvsen5.aynaott.com/maasrangatv/index.m3u8
 #EXTINF:-1 tvg-id="MagicPowerRadio.nl" tvg-name="Magic PowerRadio" group-title="Entertainment" tvg-language="nld" tvg-quality="288p",Magic PowerRadio
 https://server-23.stream-server.nl:1936/Magic-PowerRadio/Magic-PowerRadio/playlist.m3u8
 
-#EXTINF:-1 tvg-id="MagicaTv.ec" tvg-name="Magica Tv" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Magica Tv
-https://magicatv.4pu.com/hls/stream.m3u8
-
-#EXTINF:-1 tvg-id="MagnavisionTV.uk" tvg-name="Magnavision TV" group-title="Entertainment" tvg-language="mal" tvg-quality="720p",Magnavision TV
-https://manatv.akamaized.net/120723/smil:magnavision.smil/playlist.m3u8
-
 #EXTINF:-1 tvg-id="MahaPunjabi.in" tvg-name="Maha Punjabi" group-title="Entertainment" tvg-language="pan" tvg-quality="576p",Maha Punjabi
 https://cdn.pishow.tv/ott/live/1521/master.m3u8
 
@@ -2217,6 +2221,9 @@ https://udn-streamer1.cdn.3bbtv.com:8443/3bb/live/29/29.mpd
 
 #EXTINF:-1 tvg-id="MoreTVDrama.us" tvg-name="More TV Drama" group-title="Entertainment" tvg-language="eng" tvg-quality="480i",More TV Drama
 https://jmp2.uk/plu-613260e4bdb71c00070d63fa.m3u8
+
+#EXTINF:-1 tvg-id="More4.uk" tvg-name="More4" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",More4
+http://94.130.33.171:8089/28/index.m3u8
 
 #EXTINF:-1 tvg-id="MovistarPlus.pe" tvg-name="Movistar Plus" group-title="Entertainment" tvg-language="spa" tvg-quality="576p",Movistar Plus
 http://190.108.91.206:9050/play/a0bb/index.m3u8
@@ -2542,26 +2549,11 @@ https://live.olidigital.in/olitv/olitv/index.m3u8
 #EXTINF:-1 tvg-id="OmideIranTV.us" tvg-name="Omid e Iran TV" group-title="Entertainment" tvg-language="eng;fas" tvg-quality="480i",Omid e Iran TV
 https://oitnhls.wns.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="ONEChannel.vn" tvg-name="ON E Channel" group-title="Entertainment" tvg-language="vie" tvg-quality="1080p",ON E Channel
-https://freem3u.xyz/api/live/play.m3u8?vid=182
-
-#EXTINF:-1 tvg-id="ONInfoTV.vn" tvg-name="ON Info TV" group-title="Business;Entertainment" tvg-language="vie" tvg-quality="1080p",ON Info TV
-https://freem3u.xyz/api/live/play.m3u8?vid=189
-
 #EXTINF:-1 tvg-id="ONSportsPlus.vn" tvg-name="ON Sports+" group-title="Entertainment;Sports" tvg-language="vie" tvg-quality="720p",ON Sports+
 http://antm.dynu.net:14285/rtp/232.84.1.220:9294
 
-#EXTINF:-1 tvg-id="ONVFamily.vn" tvg-name="ON VFamily" group-title="Entertainment;Family" tvg-language="vie" tvg-quality="480p",ON VFamily
-https://vmttv.dpdns.org/tv360?id=187
-
-#EXTINF:-1 tvg-id="ONVieDramas.vn" tvg-name="ON Vie Dramas" group-title="Entertainment" tvg-language="vie" tvg-quality="1080i",ON Vie Dramas
-https://freem3u.xyz/api/live/play.m3u8?vid=177
-
 #EXTINF:-1 tvg-id="ONVieDramas.vn" tvg-name="ON Vie Dramas" group-title="Entertainment" tvg-language="vie" tvg-quality="1080p",ON Vie Dramas
 https://tv.vietanhtv.top/vieon/vieon.php?id=vie-dramas-hd
-
-#EXTINF:-1 tvg-id="ONVieGiaiTri.vn" tvg-name="ON Vie Giai Tri" group-title="Entertainment" tvg-language="vie" tvg-quality="1080p",ON Vie Giai Tri
-https://freem3u.xyz/api/live/play.m3u8?vid=180
 
 #EXTINF:-1 tvg-id="ONVieGiaiTri.vn" tvg-name="ON Vie Giai Tri" group-title="Entertainment" tvg-language="vie" tvg-quality="1080i",ON Vie Giai Tri
 https://tv.vietanhtv.top/vieon/vieon.php?id=vie-giai-tri-hd
@@ -3540,9 +3532,6 @@ http://190.121.140.222:8081/TNT/index.m3u8
 #EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",TNT Latin America
 http://38.250.174.39:8199/play/a03b/index.m3u8
 
-#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",TNT Latin America
-http://45.171.64.30:6060/play/a03i/index.m3u8
-
 #EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="480i",TNT Latin America
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/tnt/chunks.m3u8
@@ -3720,6 +3709,9 @@ https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?e=20
 #EXTINF:-1 tvg-id="U.ru" tvg-name="U" group-title="Entertainment" tvg-language="rus" tvg-quality="720p",U
 https://cdn-01.bonus-tv.ru/u/playlist.m3u8
 
+#EXTINF:-1 tvg-id="UDrama.uk" tvg-name="U&Drama" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",U&Drama
+http://94.130.33.171:8089/61/index.m3u8
+
 #EXTINF:-1 tvg-id="UMATV.br" tvg-name="UMA TV" group-title="Entertainment" tvg-language="por" tvg-quality="1080p",UMA TV
 https://umatv.nuvemplay.live/hls/stream.m3u8
 
@@ -3815,9 +3807,6 @@ https://dethich.pw/thvl4/index.m3u8
 
 #EXTINF:-1 tvg-id="VinhLongTV5.vn" tvg-name="Vinh Long TV 5" group-title="Culture;Entertainment;Music;News" tvg-language="vie" tvg-quality="720p",Vinh Long TV 5
 https://dethich.pw/thvl5/index.m3u8
-
-#EXTINF:-1 tvg-id="VinhLongTV5.vn" tvg-name="Vinh Long TV 5" group-title="Culture;Entertainment;Music;News" tvg-language="vie" tvg-quality="1080p",Vinh Long TV 5
-https://freem3u.xyz/api/live/play.m3u8?vid=91
 
 #EXTINF:-1 tvg-id="VisionNDV.do" tvg-name="Vision NDV" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",Vision NDV
 https://soportedvb.click:3891/live/visionndvlive.m3u8

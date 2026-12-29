@@ -1146,6 +1146,9 @@ https://stream-live.lrt.lt/klasika/master.m3u8
 #EXTINF:-1 tvg-id="LRTOpus.lt" tvg-name="LRT Opus" group-title="Music" tvg-language="lit" tvg-quality="1080p",LRT Opus
 https://stream-live.lrt.lt/opus/master.m3u8
 
+#EXTINF:-1 tvg-id="MPlus.sa" tvg-name="M+" group-title="Music" tvg-language="ara" tvg-quality="1080p",M+
+https://orkatv.iptvcdn.tv/mcnc_5s_cdn/ROTANA_MPLUS_30FPS_ABR/playlist.m3u8
+
 #EXTINF:-1 tvg-id="M1.lt" tvg-name="M-1" group-title="Music" tvg-language="lit" tvg-quality="480p",M-1
 https://m-1.data.lt/m-1/smil:m-1.smil/playlist.m3u8
 
@@ -1190,6 +1193,9 @@ https://live.obslivestream.com/makaomux/tracks-v2a1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="MarinaTV.kw" tvg-name="Marina TV" group-title="Music" tvg-language="ara" tvg-quality="1080p",Marina TV
 https://ffs.gulfsat.com/Marina-TV-HD/index.m3u8
+
+#EXTINF:-1 tvg-id="MarosvasarhelyiRadioRomania.ro" tvg-name="Marosvasarhelyi Radio Romania" group-title="Music" tvg-language="eng;hun" tvg-quality="576p",Marosvasarhelyi Radio Romania
+https://stream3.srr.ro/live/radio-muresm/playlist.m3u8
 
 #EXTINF:-1 tvg-id="MasFM.ar" tvg-name="Mas FM" group-title="Music" tvg-language="spa" tvg-quality="720p",Mas FM
 https://vivo.solumedia.com:19360/masfm/masfm.m3u8
@@ -1629,9 +1635,6 @@ https://dash4.antik.sk/live/test_ocko_star/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ONFM.pt" tvg-name="ON FM" group-title="Music" tvg-language="por" tvg-quality="720p",ON FM
 https://5ce9406b73c33.streamlock.net/ONFM/livestream/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ONMusic.vn" tvg-name="ON Music" group-title="Music" tvg-language="vie" tvg-quality="1080p",ON Music
-https://freem3u.xyz/api/live/play.m3u8?vid=185
 
 #EXTINF:-1 tvg-id="OndaValenciaTV.es" tvg-name="Onda Valencia TV" group-title="Music;News" tvg-language="spa" tvg-quality="720p",Onda Valencia TV
 https://cloudvideo.servers10.com:8081/8116/index.m3u8
@@ -3087,9 +3090,6 @@ https://tglmp01.akamaized.net/out/v1/c1071012b73f4f189b202e1529e8f802/manifest.m
 
 #EXTINF:-1 tvg-id="VinhLongTV5.vn" tvg-name="Vinh Long TV 5" group-title="Culture;Entertainment;Music;News" tvg-language="vie" tvg-quality="720p",Vinh Long TV 5
 https://dethich.pw/thvl5/index.m3u8
-
-#EXTINF:-1 tvg-id="VinhLongTV5.vn" tvg-name="Vinh Long TV 5" group-title="Culture;Entertainment;Music;News" tvg-language="vie" tvg-quality="1080p",Vinh Long TV 5
-https://freem3u.xyz/api/live/play.m3u8?vid=91
 
 #EXTINF:-1 tvg-id="VintageMusic.cr" tvg-name="Vintage Music" group-title="Music" tvg-language="spa" tvg-quality="720p",Vintage Music
 https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8

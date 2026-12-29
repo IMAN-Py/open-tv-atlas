@@ -2,6 +2,9 @@
 #EXTINF:-1 tvg-id="30AGolfKingdom.us" tvg-name="30A Golf Kingdom" group-title="Sports" tvg-language="eng" tvg-quality="720p",30A Golf Kingdom
 https://30a-tv.com/feeds/vidaa/golf.m3u8
 
+#EXTINF:-1 tvg-id="ASports.pk" tvg-name="A Sports" group-title="Sports" tvg-language="eng;hin;urd" tvg-quality="720p",A Sports
+https://live.msnetworks.net/a-sports/master.m3u8
+
 #EXTINF:-1 tvg-id="ACCDigitalNetwork.us" tvg-name="ACC Digital Network" group-title="Sports" tvg-language="eng" tvg-quality="1080p",ACC Digital Network
 https://amg01258-raycom-amg01258c6-vizio-us-2847.playouts.now.amagi.tv/playlist/amg01258-raycomsportsfast-accdigitalnetworkroku-vizious/playlist.m3u8
 
@@ -190,10 +193,10 @@ https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 https://webtvstream.bhtelecom.ba/fightbox.m3u8
 
-#EXTINF:-1 tvg-id="FITE247.us" tvg-name="FITE 24/7" group-title="Sports" tvg-language="eng" tvg-quality="720p",FITE 24/7
+#EXTINF:-1 tvg-id="Fite.us" tvg-name="Fite" group-title="Sports" tvg-language="eng" tvg-quality="720p",Fite
 https://a-cdn.klowdtv.com/live2/fite247_720p/playlist.m3u8
 
-#EXTINF:-1 tvg-id="FITE247.us" tvg-name="FITE 24/7" group-title="Sports" tvg-language="eng" tvg-quality="1080p",FITE 24/7
+#EXTINF:-1 tvg-id="Fite.us" tvg-name="Fite" group-title="Sports" tvg-language="eng" tvg-quality="1080p",Fite
 https://d3d85c7qkywguj.cloudfront.net/scheduler/scheduleMaster/263.m3u8
 
 #EXTINF:-1 tvg-id="FloHockey.us" tvg-name="FloHockey" group-title="Sports" tvg-language="eng" tvg-quality="1080p",FloHockey
@@ -272,7 +275,7 @@ https://amg00861-terncloud-amg00861c6-cineverse-us-964.playouts.now.amagi.tv/pla
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fdd6f243-f971-4a1a-9510-97ac01d6b37f/manifest.m3u8
 
 #EXTINF:-1 tvg-id="KTVSport.kw" tvg-name="KTV Sport" group-title="Sports" tvg-language="ara;eng" tvg-quality="1080p",KTV Sport
-https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8
+https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8
 
 #EXTINF:-1 tvg-id="LacrosseTV.us" tvg-name="Lacrosse TV" group-title="Sports" tvg-language="eng" tvg-quality="720p",Lacrosse TV
 https://a-cdn.klowdtv.com/live2/lsn_720p/playlist.m3u8
@@ -642,6 +645,9 @@ https://af7a8b4e.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2
 
 #EXTINF:-1 tvg-id="TAPSports.ph" tvg-name="TAP Sports" group-title="Sports" tvg-language="eng" tvg-quality="1080p",TAP Sports
 https://amg19223-amg19223c2-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c2-amgplt0351/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TenSportsPakistan.pk" tvg-name="Ten Sports Pakistan" group-title="Sports" tvg-language="eng" tvg-quality="720p",Ten Sports Pakistan
+https://live.msnetworks.net/ten-sports/master.m3u8
 
 #EXTINF:-1 tvg-id="TennisChannel.us" tvg-name="Tennis Channel" group-title="Sports" tvg-language="eng" tvg-quality="1080p",Tennis Channel
 http://138.59.177.78:9999/play/a0gl/index.m3u8

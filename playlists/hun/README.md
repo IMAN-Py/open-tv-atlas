@@ -4,7 +4,7 @@
 
 Find free Hungarian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**165 channels · 187 stream entries**
+**164 channels · 183 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/hun/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 187 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/all.m3u` |
+| All channels | 183 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/all.m3u` |
 | HD | 60 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/hd.m3u` |
-| SD / unknown | 127 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/sd.m3u` |
+| SD / unknown | 123 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -28,9 +28,9 @@ Each list combines this language with a source category. Counts are stream entri
 | Sports | 10 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/sports.m3u` |
 | Movies | 13 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/movies.m3u` |
 | News | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/news.m3u` |
-| Music | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/music.m3u` |
-| Kids | 11 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/kids.m3u` |
-| Documentary | 9 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/documentary.m3u` |
+| Music | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/music.m3u` |
+| Kids | 11 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/kids.m3u` |
+| Documentary | 7 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/documentary.m3u` |
 | Series | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/series.m3u` |
 | Entertainment | 13 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/entertainment.m3u` |
 | Animation | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/animation.m3u` |
@@ -74,7 +74,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Daru TV | DaruTV.hu | 720p | 1 |
 | Dikh TV | DikhTV.hu | 576i | 1 |
 | Discovery Channel | DiscoveryChannel.hu | 576i | 1 |
-| Disney Channel | DisneyChannel.hu | 576i | 3 |
+| Disney Channel | DisneyChannel.hu | 576i | 1 |
 | DSTV | DSTV.hu | 720p | 1 |
 | DTV | DTV.hu | 720p | 1 |
 | Duna | Duna.hu | 576i | 1 |
@@ -134,6 +134,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | M5 | M5.hu | 1080p | 1 |
 | Magyar Mozi TV | MagyarMoziTV.hu | 576i | 1 |
 | Makoi Varosi Televizio | MakoiVarosiTelevizio.hu | 576p | 1 |
+| Marosvasarhelyi Radio Romania | MarosvasarhelyiRadioRomania.ro | 576p | 1 |
 | Match4 | Match4.hu | 1080p | 1 |
 | MAX4 | MAX4.hu | 1080p | 1 |
 | Mezokovesdi Televizio | MezokovesdiTelevizio.hu | 360p | 1 |
@@ -149,7 +150,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | National Geographic | NationalGeographic.hu | 576i | 1 |
 | National Geographic Wild | NationalGeographicWild.hu | 576i | 1 |
 | Nick Jr. | NickJr.hu | 576i | 1 |
-| Nickelodeon | Nickelodeon.hu | 576i | 2 |
+| Nickelodeon | Nickelodeon.hu | 576i | 1 |
 | Nicktoons | Nicktoons.cz | 576i | 1 |
 | Nicktoons | Nicktoons.hu | 576i | 1 |
 | Oroszlanyi Varosi Televizio | OroszlanyiVarosiTelevizio.hu | 720p | 1 |
@@ -206,8 +207,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Vasarhelyi Televizio | VasarhelyiTelevizio.hu | 576p | 1 |
 | Viasat 3 | Viasat3.hu | 576i | 1 |
 | Viasat 6 | Viasat6.hu | 576i | 1 |
-| Viasat History | ViasatHistory.hu | 576i | 1 |
-| Viasat Nature | ViasatNature.hu | 576i | 1 |
 | Viasat2 | Viasat2.hu | 576i | 1 |
 | Volgyhid TV | VolgyhidTV.hu | 540p | 1 |
 | VTV Fuzesabony | VTVFuzesabony.hu | 720p | 1 |

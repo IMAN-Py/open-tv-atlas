@@ -4,7 +4,7 @@
 
 Find free Polish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**98 channels · 119 stream entries**
+**97 channels · 115 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/pol/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 119 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/all.m3u` |
-| HD | 91 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/hd.m3u` |
-| SD / unknown | 28 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/sd.m3u` |
+| All channels | 115 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/all.m3u` |
+| HD | 89 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/hd.m3u` |
+| SD / unknown | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -27,15 +27,15 @@ Each list combines this language with a source category. Counts are stream entri
 | --- | ---: | ---: | --- |
 | Sports | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/sports.m3u` |
 | Movies | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/movies.m3u` |
-| News | 7 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/news.m3u` |
+| News | 7 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/news.m3u` |
 | Music | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/music.m3u` |
 | Kids | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/kids.m3u` |
-| Documentary | 2 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/documentary.m3u` |
+| Documentary | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/documentary.m3u` |
 | Series | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/series.m3u` |
-| Entertainment | 8 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/entertainment.m3u` |
+| Entertainment | 8 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/entertainment.m3u` |
 | Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/auto.m3u` |
 | Business | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/business.m3u` |
-| General | 18 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/general.m3u` |
+| General | 17 | 20 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/general.m3u` |
 | Legislative | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/legislative.m3u` |
 | Religious | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/religious.m3u` |
 | Shop | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/shop.m3u` |
@@ -50,15 +50,14 @@ Availability is not verified. Use your browser’s Find command to search this t
 | 4 Fun TV | 4FunTV.pl | 288p | 1 |
 | ATM Rozrywka | ATMRozrywka.pl | 1080p | 1 |
 | AXN Black | AXNBlack.us | 576p | 1 |
-| AXN Spin | AXNSpin.hu | 576i | 3 |
+| AXN Spin | AXNSpin.hu | 576i | 1 |
 | AXN White | AXNWhite.us | 576p | 1 |
 | BabyFirst | BabyFirst.us | 720p | 1 |
 | Bialogardzka Telewizja Kablowa | BialogardzkaTelewizjaKablowa.pl | 1080p | 1 |
 | Bigtime | Bigtime.pl | 720p | 1 |
 | BTB | BTB.pl | 1080p, 720p | 2 |
 | BTB 2 | BTB2.pl | 1080p | 2 |
-| BTB 3 | BTB3.pl | 1080p | 1 |
-| BTB Info | BTBInfo.pl | 1080p | 3 |
+| BTB Info | BTBInfo.pl | 1080p | 2 |
 | Car City Adventures | CarCityAdventures.pl | 720p | 1 |
 | Crime + Investigation Polsat | CrimePlusInvestigationPolsat.pl | 1080p | 1 |
 | CTV Dla Ciebie TV | CTVDlaCiebieTV.ee | 576i | 1 |

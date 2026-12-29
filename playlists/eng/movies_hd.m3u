@@ -20,6 +20,9 @@ https://mediaserver.abnvideos.com/streams/abnbiblemovies.m3u8
 #EXTINF:-1 tvg-id="AlloCine.cm" tvg-name="Allo Cine" group-title="Movies" tvg-language="eng;fre" tvg-quality="1080p",Allo Cine
 https://d1yl6bf4hrzbr0.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-5km3zs4zs9sp0/allo.m3u8
 
+#EXTINF:-1 tvg-id="AMCEurope.uk" tvg-name="AMC Europe" group-title="Movies" tvg-language="eng" tvg-quality="1080p",AMC Europe
+http://85.237.89.70:9590/uk-s/AMC-HD/index.m3u8
+
 #EXTINF:-1 tvg-id="AMCThrillers.us" tvg-name="AMC Thrillers" group-title="Movies" tvg-language="eng" tvg-quality="1080p",AMC Thrillers
 https://amc-rushbyamc-1-us.vizio.wurl.tv/playlist.m3u8
 
@@ -36,6 +39,9 @@ https://amogonetworx-artflix-1-nl.samsung.wurl.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ARTFLIXMovieClassics.us" tvg-name="ARTFLIX Movie Classics" group-title="Classic;Movies" tvg-language="eng" tvg-quality="720p",ARTFLIX Movie Classics
 https://amogonetworx-artflix-1-se.samsung.wurl.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="AXNAsia.sg" tvg-name="AXN Asia" group-title="Movies;Series" tvg-language="eng" tvg-quality="720p",AXN Asia
+https://live.msnetworks.net/axn/master.m3u8
 
 #EXTINF:-1 tvg-id="AXNCEE.es" tvg-name="AXN CEE" group-title="Movies" tvg-language="eng" tvg-quality="1080i",AXN CEE
 http://92.83.151.161:8808/play/a049/index.m3u8
@@ -66,6 +72,9 @@ https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8
 
 #EXTINF:-1 tvg-id="CINDIETV.br" tvg-name="CINDIE TV" group-title="Movies" tvg-language="eng;por;spa" tvg-quality="1080p",CINDIE TV
 https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
+
+#EXTINF:-1 tvg-id="CineMexicano.mx" tvg-name="Cine Mexicano" group-title="Movies" tvg-language="eng;spa" tvg-quality="720p",Cine Mexicano
+https://streaming.onnethn.com/CINE_MEXICANO/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CineRomantico.us" tvg-name="Cine Romantico" group-title="Movies" tvg-language="eng" tvg-quality="720p",Cine Romantico
 https://d1si3n1st4nkgb.cloudfront.net/10502/88886011/hls/master.m3u8?ads.xumo_channelId=88886011

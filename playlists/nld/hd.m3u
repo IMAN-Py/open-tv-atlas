@@ -384,6 +384,10 @@ https://sbs6classic.prd1.talpatvcdn.nl/v1/master/8ada1ed2ae3b9c3db6fc5e604cfa78f
 https://cdn.streammy.events/siris/playout/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SleutelstadTV.nl" tvg-name="Sleutelstad TV" group-title="General" tvg-language="nld" tvg-quality="720p",Sleutelstad TV
+#EXTVLCOPT:http-referrer=https://sleutelstad.nl
+https://tv.sleutelstad.nl/hls/stream.m3u8
+
+#EXTINF:-1 tvg-id="SleutelstadTV.nl" tvg-name="Sleutelstad TV" group-title="General" tvg-language="nld" tvg-quality="720p",Sleutelstad TV
 https://video-eu1.streamerr.co/hls/s7fdeb27a49/live.m3u8
 
 #EXTINF:-1 tvg-id="SOL2.nl" tvg-name="SOL2" group-title="General" tvg-language="nld" tvg-quality="1080p",SOL2

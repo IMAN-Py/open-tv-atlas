@@ -17,6 +17,9 @@ https://cdn4.mjunoon.tv:8087/streamtest/131M/chunks.m3u8
 #EXTINF:-1 tvg-id="92NewsHD.pk" tvg-name="92 News HD" group-title="News" tvg-language="urd" tvg-quality="720p",92 News HD
 http://92news.vdn.dstreamone.net/92newshd/92hd/playlist.m3u8
 
+#EXTINF:-1 tvg-id="ASports.pk" tvg-name="A Sports" group-title="Sports" tvg-language="eng;hin;urd" tvg-quality="720p",A Sports
+https://live.msnetworks.net/a-sports/master.m3u8
+
 #EXTINF:-1 tvg-id="APlusTV.pk" tvg-name="A-Plus TV" group-title="Entertainment" tvg-language="urd" tvg-quality="576i",A-Plus TV
 https://cdn4.mjunoon.tv:8087/streamtest/118M/chunks.m3u8
 
@@ -41,6 +44,9 @@ https://arymusik.aryzap.com/3fd38b2c62d0c3bbd74aedabb533c03a/6459fa78/v1/01847ac
 
 #EXTINF:-1 tvg-id="ARYNews.pk" tvg-name="ARY News" group-title="News" tvg-language="urd" tvg-quality="576i",ARY News
 https://cdn07lhr.tamashaweb.com:8087/jazzauth/vsat-arynews-abr/live/vsat-arynews-H/chunks_dvr_timeshift-0-3600.m3u8
+
+#EXTINF:-1 tvg-id="ARYNews.pk" tvg-name="ARY News" group-title="News" tvg-language="urd" tvg-quality="480p",ARY News
+https://live.msnetworks.net/ary-news/master.m3u8
 
 #EXTINF:-1 tvg-id="aurLifeHD.pk" tvg-name="aurLife HD" group-title="General" tvg-language="eng;urd" tvg-quality="614p",aurLife HD
 http://124.109.47.101/hls/stream1.m3u8
@@ -110,6 +116,9 @@ https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/9b91e9007e754db39a8b32c6bfc5b24a/in
 #EXTINF:-1 tvg-id="DDUrdu.in" tvg-name="DD Urdu" group-title="General" tvg-language="eng;hin;urd" tvg-quality="576p",DD Urdu
 https://mumbai-edge.smartplaytv.in/DDUrdu/index.m3u8
 
+#EXTINF:-1 tvg-id="DiscoverPakistan.pk" tvg-name="Discover Pakistan" group-title="Travel" tvg-language="urd" tvg-quality="720p",Discover Pakistan
+https://live.msnetworks.net/discover-pk/master.m3u8
+
 #EXTINF:-1 tvg-id="DiscoverPakistan.pk" tvg-name="Discover Pakistan" group-title="Travel" tvg-language="urd" tvg-quality="1080p",Discover Pakistan
 https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8
 
@@ -119,11 +128,17 @@ https://imob.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8
 #EXTINF:-1 tvg-id="DunyaNews.pk" tvg-name="Dunya News" group-title="News" tvg-language="urd" tvg-quality="720p",Dunya News
 https://intl.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8
 
+#EXTINF:-1 tvg-id="DunyaNews.pk" tvg-name="Dunya News" group-title="News" tvg-language="urd" tvg-quality="720p",Dunya News
+https://live.msnetworks.net/dunya-news/master.m3u8
+
 #EXTINF:-1 tvg-id="DunyaNewsUK.uk" tvg-name="Dunya News UK" group-title="News" tvg-language="eng;urd" tvg-quality="720p",Dunya News UK
 https://ukintl.dunyanews.tv/liveuk/ngrp:dunyalive_all/playlist.m3u8
 
 #EXTINF:-1 tvg-id="EawazTV.ca" tvg-name="Eawaz TV" group-title="Culture" tvg-language="urd" tvg-quality="720p",Eawaz TV
 https://streamer12.vdn.dstreamone.net/saazoawaz/saazoawaz/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ExpressEntertainment.pk" tvg-name="Express Entertainment" group-title="Entertainment" tvg-language="urd" tvg-quality="720p",Express Entertainment
+https://live.msnetworks.net/express-ent/master.m3u8
 
 #EXTINF:-1 tvg-id="ExpressEntertainment.pk" tvg-name="Express Entertainment" group-title="Entertainment" tvg-language="urd" tvg-quality="1080p",Express Entertainment
 https://ml-pull-dvc-myco.io:2096/EXPRESS_ENTERTAINMENT/index.m3u8
@@ -133,6 +148,9 @@ https://falak.rst.ae/index.m3u8
 
 #EXTINF:-1 tvg-id="Filmax.pk" tvg-name="Filmax" group-title="Movies" tvg-language="urd" tvg-quality="576p",Filmax
 https://s3.ideationtec.live/Filmax/Filmax.m3u8
+
+#EXTINF:-1 tvg-id="GeoNews.pk" tvg-name="Geo News" group-title="News" tvg-language="urd" tvg-quality="720p",Geo News
+https://live.msnetworks.net/geo-news/master.m3u8
 
 #EXTINF:-1 tvg-id="GodStandsKidsClubTV.pk" tvg-name="God Stands Kids Club TV" group-title="Kids;Religious" tvg-language="urd" tvg-quality="480i",God Stands Kids Club TV
 https://online.godstands.tv:5443/WebRTCApp/streams/KidsUrdu.m3u8
@@ -149,11 +167,20 @@ https://livecdn.live247stream.com/grace/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="HarPalGeo.pk" tvg-name="HarPal Geo" group-title="Culture" tvg-language="urd" tvg-quality="360p",HarPal Geo
 https://jk3lz82elw79-hls-live.5centscdn.com/harPalGeo/955ad3298db330b5ee880c2c9e6f23a0.sdp/playlist.m3u8
 
+#EXTINF:-1 tvg-id="HumSitaray.pk" tvg-name="Hum Sitaray" group-title="Entertainment" tvg-language="urd" tvg-quality="480p",Hum Sitaray
+https://live.msnetworks.net/hum-sitaray/master.m3u8
+
 #EXTINF:-1 tvg-id="HumTV.pk" tvg-name="Hum TV" group-title="Entertainment" tvg-language="urd" tvg-quality="576i",Hum TV
 https://cdn4.mjunoon.tv:8087/streamtest/82M/chunks.m3u8
 
 #EXTINF:-1 tvg-id="HumTV.pk" tvg-name="Hum TV" group-title="Entertainment" tvg-language="urd" tvg-quality="720p",Hum TV
 https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/playlist_dvr.m3u8
+
+#EXTINF:-1 tvg-id="ImamHusseinTV4Urdu.iq" tvg-name="Imam Hussein TV4 Urdu" group-title="Religious" tvg-language="urd" tvg-quality="1080p",Imam Hussein TV4 Urdu
+http://ur.imamhossaintv.com/live/ih4.m3u8
+
+#EXTINF:-1 tvg-id="ImamHusseinTV4Urdu.iq" tvg-name="Imam Hussein TV4 Urdu" group-title="Religious" tvg-language="urd" tvg-quality="1080p",Imam Hussein TV4 Urdu
+https://live.imamhossaintv.com/live/ih4.m3u8
 
 #EXTINF:-1 tvg-id="JeremiahTV.pk" tvg-name="Jeremiah TV" group-title="General" tvg-language="urd" tvg-quality="576i",Jeremiah TV
 https://x.streamablecloud.com/stream/hls/jeremiahtv/1_2/index.m3u8
@@ -163,6 +190,9 @@ https://x.streamablecloud.com/stream/hls/jeremiahtv/index.m3u8
 
 #EXTINF:-1 tvg-id="JooMusic.pk" tvg-name="JooMusic" group-title="Music" tvg-language="eng;urd" tvg-quality="720p",JooMusic
 https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Kay2HD.pk" tvg-name="Kay2 HD" group-title="General" tvg-language="urd" tvg-quality="720p",Kay2 HD
+https://live.msnetworks.net/kay-2/master.m3u8
 
 #EXTINF:-1 tvg-id="LahoreNews.pk" tvg-name="Lahore News" group-title="News" tvg-language="urd" tvg-quality="720p",Lahore News
 https://vcdn.dunyanews.tv/lahorelive/ngrp:lnews_1_all/playlist.m3u8
@@ -188,23 +218,35 @@ https://cdn4.mjunoon.tv:8087/streamtest/81M/chunks.m3u8
 #EXTINF:-1 tvg-id="Minimax.pk" tvg-name="Minimax" group-title="Kids" tvg-language="urd" tvg-quality="360p",Minimax
 https://vodzong.mjunoon.tv:8087/streamtest/disckids-157-1/playlist.m3u8
 
-#EXTINF:-1 tvg-id="MTA1World.uk" tvg-name="MTA1 World" group-title="Religious" tvg-language="ara;ben;deu;eng;fra;urd" tvg-quality="720p",MTA1 World
-https://chlivemta1.akamaized.net/hls/live/2008145/mta1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="MTA2Europe.uk" tvg-name="MTA2 Europe" group-title="Religious" tvg-language="ara;ben;deu;eng;fra;hin;urd" tvg-quality="720p",MTA2 Europe
-https://chlivemta1.akamaized.net/hls/live/2008145/mta2/playlist.m3u8
-
-#EXTINF:-1 tvg-id="MTA4Africa.uk" tvg-name="MTA4 Africa" group-title="Religious" tvg-language="eng;fra;swa;urd" tvg-quality="1080p",MTA4 Africa
+#EXTINF:-1 tvg-id="MTA1World.uk" tvg-name="MTA1 World" group-title="Religious" tvg-language="ara;ben;deu;eng;fra;urd" tvg-quality="1080p",MTA1 World
 https://chlivemta.akamaized.net/hls/live/2010555/mtaafrica1/playlist.m3u8
 
-#EXTINF:-1 tvg-id="MTA5Africa.uk" tvg-name="MTA5 Africa" group-title="Religious" tvg-language="eng;fra;swa;urd" tvg-quality="1080p",MTA5 Africa
+#EXTINF:-1 tvg-id="MTA1World.uk" tvg-name="MTA1 World" group-title="Religious" tvg-language="ara;ben;deu;eng;fra;urd" tvg-quality="1080p",MTA1 World
 https://chlivemta.akamaized.net/hls/live/2010555/mtaafrica2/playlist.m3u8
 
+#EXTINF:-1 tvg-id="MTA1World.uk" tvg-name="MTA1 World" group-title="Religious" tvg-language="ara;ben;deu;eng;fra;urd" tvg-quality="1080p",MTA1 World
+https://chlivemta.akamaized.net/hls/live/2016718/mta8/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MTA1World.uk" tvg-name="MTA1 World" group-title="Religious" tvg-language="ara;ben;deu;eng;fra;urd" tvg-quality="1080p",MTA1 World
+https://chlivemta1.akamaized.net/hls/live/2010556/mta3alarabia/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MTA1World.uk" tvg-name="MTA1 World" group-title="Religious" tvg-language="ara;ben;deu;eng;fra;urd" tvg-quality="1080p",MTA1 World
+https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta1_world_main/prod_mta1_world_main-origin-v1/index-hls.m3u8
+
+#EXTINF:-1 tvg-id="MTA2Europe.uk" tvg-name="MTA2 Europe" group-title="Religious" tvg-language="ara;ben;deu;eng;fra;hin;urd" tvg-quality="1080p",MTA2 Europe
+https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta2_europe/prod_mta2_europe-origin-v1/index-hls.m3u8
+
+#EXTINF:-1 tvg-id="MTA4Africa.uk" tvg-name="MTA4 Africa" group-title="Religious" tvg-language="eng;fra;swa;urd" tvg-quality="1080p",MTA4 Africa
+https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta4_africa/prod_mta4_africa-origin-v1/index-hls.m3u8
+
+#EXTINF:-1 tvg-id="MTA5Africa.uk" tvg-name="MTA5 Africa" group-title="Religious" tvg-language="eng;fra;swa;urd" tvg-quality="1080p",MTA5 Africa
+https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta5_africa/prod_mta5_africa-origin-v1/index-hls.m3u8
+
 #EXTINF:-1 tvg-id="MTA6Asia.uk" tvg-name="MTA6 Asia" group-title="Religious" tvg-language="ara;ben;eng;ind;tam;urd" tvg-quality="1080p",MTA6 Asia
-https://livemtaasia.akamaized.net/hls/live/2039224/mta6asia/playlist.m3u8
+https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta6_asia/prod_mta6_asia-origin-v1/index-hls.m3u8
 
 #EXTINF:-1 tvg-id="MTA7Asia.uk" tvg-name="MTA7 Asia" group-title="Religious" tvg-language="ara;ben;eng;hin;mal;tam;urd" tvg-quality="1080p",MTA7 Asia
-https://livemtaasia.akamaized.net/hls/live/2039224/mtaasia2/playlist.m3u8
+https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta7_asia/prod_mta7_asia-origin-v1/index-hls.m3u8
 
 #EXTINF:-1 tvg-id="MunsifTV.in" tvg-name="Munsif TV" group-title="News" tvg-language="urd" tvg-quality="576p",Munsif TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
@@ -249,8 +291,20 @@ https://dzkyvlfyge.erbvr.com/PeaceTvUrdu/index.m3u8
 #EXTINF:-1 tvg-id="PKSports.pk" tvg-name="PK Sports" group-title="Sports" tvg-language="urd" tvg-quality="720p",PK Sports
 https://lbgo.bozztv.com/ssh101/ssh101/pksportshd/playlist.m3u8
 
+#EXTINF:-1 tvg-id="PTVGlobal.pk" tvg-name="PTV Global" group-title="General" tvg-language="urd" tvg-quality="720p",PTV Global
+https://live.msnetworks.net/ptv-global/master.m3u8
+
 #EXTINF:-1 tvg-id="PTVHome.pk" tvg-name="PTV Home" group-title="Uncategorized" tvg-language="urd" tvg-quality="576i",PTV Home
 http://103.86.132.58:9981/stream/service/2c87c87feb544ce8d317aa60f5cafa62
+
+#EXTINF:-1 tvg-id="PTVHome.pk" tvg-name="PTV Home" group-title="Uncategorized" tvg-language="urd" tvg-quality="720p",PTV Home
+https://live.msnetworks.net/ptv-home/master.m3u8
+
+#EXTINF:-1 tvg-id="PTVNews.pk" tvg-name="PTV News" group-title="News" tvg-language="urd" tvg-quality="720p",PTV News
+https://live.msnetworks.net/ptv-news/master.m3u8
+
+#EXTINF:-1 tvg-id="PTVSports.pk" tvg-name="PTV Sports" group-title="Sports" tvg-language="urd" tvg-quality="720p",PTV Sports
+https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 tvg-id="SABTV.pk" tvg-name="SAB TV" group-title="Entertainment" tvg-language="urd" tvg-quality="1080p",SAB TV
 https://ml-pull-dvc-myco.io:2096/SAB_ENTERTAINMENT/tracks-v1a1/mono.ts.m3u8

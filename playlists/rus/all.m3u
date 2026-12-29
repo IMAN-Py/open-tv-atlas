@@ -650,6 +650,9 @@ http://dancehits80.denvs.ru:8080/index.m3u8
 #EXTINF:-1 tvg-id="DetvoraPlus.ru" tvg-name="Detvora+" group-title="Animation;Family;Kids" tvg-language="rus" tvg-quality="1080p",Detvora+
 https://cdn.rostelekom-tv.xyz/live/WAYU4PTJ_VVz4wAQ.m3u8
 
+#EXTINF:-1 tvg-id="DiscoveryChannel.ru" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="rus" tvg-quality="1080p",Discovery Channel
+http://217.113.17.129/Discovery/index.m3u8
+
 #EXTINF:-1 tvg-id="Doctor.ru" tvg-name="Doctor" group-title="Education;Lifestyle" tvg-language="rus" tvg-quality="576p",Doctor
 http://178.134.1.158:8081/doktor/index.m3u8
 
@@ -2848,6 +2851,9 @@ https://live-3.otcnet.ru/Tiji/index.m3u8
 
 #EXTINF:-1 tvg-id="TKR.ru" tvg-name="TKR" group-title="Uncategorized" tvg-language="rus" tvg-quality="1080p",TKR
 http://live.tkr.cdnvideo.ru/tkr/tkr.sdp/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TLC.ru" tvg-name="TLC" group-title="Lifestyle" tvg-language="rus" tvg-quality="1080p",TLC
+http://217.113.17.129/Tlc/index.m3u8
 
 #EXTINF:-1 tvg-id="TNT.ru" tvg-name="TNT" group-title="Entertainment" tvg-language="rus" tvg-quality="576p",TNT
 http://176.118.197.101/THT/index.m3u8

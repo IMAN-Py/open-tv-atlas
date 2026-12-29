@@ -4,7 +4,7 @@
 
 Find free Bulgarian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**93 channels · 109 stream entries**
+**91 channels · 107 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/bul/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 109 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/all.m3u` |
+| All channels | 107 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/all.m3u` |
 | HD | 34 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/hd.m3u` |
-| SD / unknown | 75 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/sd.m3u` |
+| SD / unknown | 73 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -26,13 +26,13 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 7 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/sports.m3u` |
-| Movies | 17 | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/movies.m3u` |
+| Movies | 16 | 18 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/movies.m3u` |
 | News | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/news.m3u` |
 | Music | 9 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/music.m3u` |
 | Kids | 7 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/kids.m3u` |
 | Documentary | 9 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/documentary.m3u` |
 | Series | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/series.m3u` |
-| Entertainment | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/entertainment.m3u` |
+| Entertainment | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/entertainment.m3u` |
 | Animation | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/animation.m3u` |
 | Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/auto.m3u` |
 | Business | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/business.m3u` |
@@ -59,9 +59,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Agro TV | AgroTV.bg | 480p | 1 |
 | AMC Europe | AMCEurope.uk | 576i | 2 |
 | Animal Planet | AnimalPlanet.bg | 576i | 1 |
-| AXN Black | AXNBlack.us | 576i | 1 |
 | AXN CEE | AXNCEE.es | 576i | 1 |
-| AXN White | AXNWhite.us | 576i | 1 |
 | Bloomberg TV Bulgaria | BloombergTVBulgaria.bg | 576i | 1 |
 | BNT 1 | BNT1.bg | 1080p, 576i | 2 |
 | BNT 2 | BNT2.bg | 1080p, 576i | 2 |

@@ -4,7 +4,7 @@
 
 Find free Dutch live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**177 channels · 215 stream entries**
+**177 channels · 216 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/nld/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 215 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/all.m3u` |
-| HD | 173 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/hd.m3u` |
+| All channels | 216 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/all.m3u` |
+| HD | 174 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/hd.m3u` |
 | SD / unknown | 42 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/sd.m3u` |
 
 <a id="categories"></a>
@@ -35,7 +35,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Business | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/business.m3u` |
 | Classic | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/classic.m3u` |
 | Culture | 4 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/culture.m3u` |
-| General | 70 | 83 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/general.m3u` |
+| General | 70 | 84 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/general.m3u` |
 | Legislative | 13 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/legislative.m3u` |
 | Public | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/public.m3u` |
 | Religious | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/religious.m3u` |
@@ -185,7 +185,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Schie TV | SchieTV.nl | 576i | 1 |
 | Shalom TV | ShalomTV.sr | 360p | 1 |
 | Siris TV | SirisTV.nl | 720p | 1 |
-| Sleutelstad TV | SleutelstadTV.nl | 720p | 1 |
+| Sleutelstad TV | SleutelstadTV.nl | 720p | 2 |
 | SOL2 | SOL2.nl | 1080p | 1 |
 | SRC TV | SRCTV.nl | 720p | 1 |
 | Streekstad Central | StreekstadCentral.nl | 1080p | 1 |

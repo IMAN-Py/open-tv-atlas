@@ -23,6 +23,9 @@ https://s2.ideationtec.live/Pnn/Pnn.m3u8?token=KsR3k27_sH3n-2
 #EXTINF:-1 tvg-id="ARYNews.pk" tvg-name="ARY News" group-title="News" tvg-language="urd" tvg-quality="576i",ARY News
 https://cdn07lhr.tamashaweb.com:8087/jazzauth/vsat-arynews-abr/live/vsat-arynews-H/chunks_dvr_timeshift-0-3600.m3u8
 
+#EXTINF:-1 tvg-id="ARYNews.pk" tvg-name="ARY News" group-title="News" tvg-language="urd" tvg-quality="480p",ARY News
+https://live.msnetworks.net/ary-news/master.m3u8
+
 #EXTINF:-1 tvg-id="aurLifeHD.pk" tvg-name="aurLife HD" group-title="General" tvg-language="eng;urd" tvg-quality="614p",aurLife HD
 http://124.109.47.101/hls/stream1.m3u8
 
@@ -87,6 +90,9 @@ https://online.godstands.tv:5443/WebRTCApp/streams/mainlive.m3u8
 
 #EXTINF:-1 tvg-id="HarPalGeo.pk" tvg-name="HarPal Geo" group-title="Culture" tvg-language="urd" tvg-quality="360p",HarPal Geo
 https://jk3lz82elw79-hls-live.5centscdn.com/harPalGeo/955ad3298db330b5ee880c2c9e6f23a0.sdp/playlist.m3u8
+
+#EXTINF:-1 tvg-id="HumSitaray.pk" tvg-name="Hum Sitaray" group-title="Entertainment" tvg-language="urd" tvg-quality="480p",Hum Sitaray
+https://live.msnetworks.net/hum-sitaray/master.m3u8
 
 #EXTINF:-1 tvg-id="HumTV.pk" tvg-name="Hum TV" group-title="Entertainment" tvg-language="urd" tvg-quality="576i",Hum TV
 https://cdn4.mjunoon.tv:8087/streamtest/82M/chunks.m3u8

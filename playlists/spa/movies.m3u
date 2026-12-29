@@ -79,6 +79,9 @@ https://zylo-cinefriki-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CineHispano.us" tvg-name="Cine Hispano" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Cine Hispano
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinehispano.stream/playlist.m3u8
 
+#EXTINF:-1 tvg-id="CineMexicano.mx" tvg-name="Cine Mexicano" group-title="Movies" tvg-language="eng;spa" tvg-quality="720p",Cine Mexicano
+https://streaming.onnethn.com/CINE_MEXICANO/playlist.m3u8
+
 #EXTINF:-1 tvg-id="CinePremiere.us" tvg-name="Cine Premiere" group-title="Movies" tvg-language="spa" tvg-quality="480i",Cine Premiere
 https://jmp2.uk/plu-5cf968040ab7d8f181e6a68b.m3u8
 
@@ -267,6 +270,9 @@ https://stream-cdn-iad3.vaughnsoft.net/play/live_mega_extremo.flv
 
 #EXTINF:-1 tvg-id="MemoriasTVFilm.co" tvg-name="Memorias TV Film" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Memorias TV Film
 http://190.60.41.52:25000/play/a052/index.m3u8
+
+#EXTINF:-1 tvg-id="MultiPremier.mx" tvg-name="MultiPremier" group-title="Movies" tvg-language="spa" tvg-quality="720p",MultiPremier
+https://streaming.onnethn.com/MULTIPREMIER/playlist.m3u8
 
 #EXTINF:-1 tvg-id="MyTimeMovieNetwork.es" tvg-name="MyTime Movie Network" group-title="Movies" tvg-language="spa" tvg-quality="1080p",MyTime Movie Network
 https://appletree-mytimespain-rakuten.amagi.tv/playlist.m3u8

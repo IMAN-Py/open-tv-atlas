@@ -4,7 +4,7 @@
 
 Find free Urdu live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**68 channels · 92 stream entries**
+**76 channels · 110 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/urd/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 92 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/all.m3u` |
-| HD | 46 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/hd.m3u` |
-| SD / unknown | 46 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/sd.m3u` |
+| All channels | 110 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/all.m3u` |
+| HD | 62 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/hd.m3u` |
+| SD / unknown | 48 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,19 +25,19 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 2 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/sports.m3u` |
+| Sports | 4 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/sports.m3u` |
 | Movies | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/movies.m3u` |
-| News | 23 | 36 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/news.m3u` |
+| News | 25 | 40 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/news.m3u` |
 | Music | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/music.m3u` |
 | Kids | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/kids.m3u` |
-| Entertainment | 7 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/entertainment.m3u` |
+| Entertainment | 8 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/entertainment.m3u` |
 | Animation | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/animation.m3u` |
 | Cooking | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/cooking.m3u` |
 | Culture | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/culture.m3u` |
 | Education | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/education.m3u` |
-| General | 5 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/general.m3u` |
-| Religious | 17 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/religious.m3u` |
-| Travel | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/travel.m3u` |
+| General | 7 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/general.m3u` |
+| Religious | 18 | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/religious.m3u` |
+| Travel | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/travel.m3u` |
 
 ## Included channels
 
@@ -51,13 +51,14 @@ Availability is not verified. Use your browser’s Find command to search this t
 | 7 News | 7News.pk | 720p | 1 |
 | 8XM | 8XM.pk | 1080p | 1 |
 | 92 News HD | 92NewsHD.pk | 720p | 1 |
+| A Sports | ASports.pk | 720p | 1 |
 | A-Plus TV | APlusTV.pk | 576i | 1 |
 | Aaj Entertainment | AajEntertainment.pk | 1080p | 1 |
 | ABN News | ABNNews.pk | 360p | 1 |
 | ABN Urdu | ABNUrdu.us | 540p | 1 |
 | Aik News | AikNews.pk | 576i | 2 |
 | ARY Musik | ARYMusik.pk | 1080p | 1 |
-| ARY News | ARYNews.pk | 576i | 1 |
+| ARY News | ARYNews.pk | 480p, 576i | 2 |
 | aurLife HD | aurLifeHD.pk | 614p | 1 |
 | Bharat Express | BharatExpress.in | 1080p, 480p, 576p | 6 |
 | Bol Entertainment | BolEntertainment.pk | 720p | 1 |
@@ -69,28 +70,32 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Channel WIN | ChannelWIN.in | 576p, 720p | 4 |
 | City 41 | City41.pk | 576p | 1 |
 | DD Urdu | DDUrdu.in | 504p, 576p, 720p | 3 |
-| Discover Pakistan | DiscoverPakistan.pk | 1080p | 1 |
-| Dunya News | DunyaNews.pk | 720p | 2 |
+| Discover Pakistan | DiscoverPakistan.pk | 1080p, 720p | 2 |
+| Dunya News | DunyaNews.pk | 720p | 3 |
 | Dunya News UK | DunyaNewsUK.uk | 720p | 1 |
 | Eawaz TV | EawazTV.ca | 720p | 1 |
-| Express Entertainment | ExpressEntertainment.pk | 1080p | 1 |
+| Express Entertainment | ExpressEntertainment.pk | 1080p, 720p | 2 |
 | Falak TV | FalakTV.pk | 480p | 1 |
 | Filmax | Filmax.pk | 576p | 1 |
+| Geo News | GeoNews.pk | 720p | 1 |
 | God Stands Kids Club TV | GodStandsKidsClubTV.pk | 480i | 1 |
 | God Stands TV | GodStandsTV.pk | 480i | 2 |
 | Grace Network | GraceNetwork.pk | 720p | 1 |
 | HarPal Geo | HarPalGeo.pk | 360p | 1 |
+| Hum Sitaray | HumSitaray.pk | 480p | 1 |
 | Hum TV | HumTV.pk | 576i, 720p | 2 |
+| Imam Hussein TV4 Urdu | ImamHusseinTV4Urdu.iq | 1080p | 2 |
 | Jeremiah TV | JeremiahTV.pk | 576i, 720p | 2 |
 | JooMusic | JooMusic.pk | 720p | 1 |
+| Kay2 HD | Kay2HD.pk | 720p | 1 |
 | Lahore News | LahoreNews.pk | 720p | 1 |
 | M News | MNews.pk | 1080p | 1 |
 | M Sports | MSports.pk | 1080p, 576i | 3 |
 | Madani Channel Urdu | MadaniChannelUrdu.pk | 720p | 1 |
 | Masala TV | MasalaTV.pk | 576i | 1 |
 | Minimax | Minimax.pk | 360p | 1 |
-| MTA1 World | MTA1World.uk | 720p | 1 |
-| MTA2 Europe | MTA2Europe.uk | 720p | 1 |
+| MTA1 World | MTA1World.uk | 1080p | 5 |
+| MTA2 Europe | MTA2Europe.uk | 1080p | 1 |
 | MTA4 Africa | MTA4Africa.uk | 1080p | 1 |
 | MTA5 Africa | MTA5Africa.uk | 1080p | 1 |
 | MTA6 Asia | MTA6Asia.uk | 1080p | 1 |
@@ -105,7 +110,10 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Paighan TV | PaighanTV.pk | 576i | 1 |
 | Peace TV Urdu | PeaceTVUrdu.ae | 1080p | 1 |
 | PK Sports | PKSports.pk | 720p | 1 |
-| PTV Home | PTVHome.pk | 576i | 1 |
+| PTV Global | PTVGlobal.pk | 720p | 1 |
+| PTV Home | PTVHome.pk | 576i, 720p | 2 |
+| PTV News | PTVNews.pk | 720p | 1 |
+| PTV Sports | PTVSports.pk | 720p | 1 |
 | SAB TV | SABTV.pk | 1080p | 1 |
 | Salaam TV | SalaamTV.in | 576p, 720p | 3 |
 | Samaa TV | SamaaTV.pk | 576p | 1 |

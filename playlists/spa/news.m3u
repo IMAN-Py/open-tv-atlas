@@ -644,6 +644,9 @@ https://mblesmain01.telesur.ultrabase.net/mbliveMain/480p/playlist.m3u8
 #EXTINF:-1 tvg-id="Telesur.ve" tvg-name="Telesur" group-title="News" tvg-language="spa" tvg-quality="1080p",Telesur
 https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Telesur.ve" tvg-name="Telesur" group-title="News" tvg-language="spa" tvg-quality="720p",Telesur
+https://streaming.onnethn.com/TELESUR/playlist.m3u8
+
 #EXTINF:-1 tvg-id="TelevisiondelEste.do" tvg-name="Television del Este" group-title="News" tvg-language="spa" tvg-quality="1080p",Television del Este
 https://edge.essastream.com/televisiondeleste/tracks-v1a1/mono.m3u8
 

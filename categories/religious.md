@@ -4,7 +4,7 @@
 
 Browse live religious channels from the iptv-org collection. Use the worldwide M3U playlist or choose a language below. English appears first, followed by Farsi, then the other available languages.
 
-**786 channels · 1098 stream entries**
+**791 channels · 1111 stream entries**
 
 ## All languages
 
@@ -18,14 +18,14 @@ https://iman-py.github.io/open-tv-atlas/categories/religious.m3u
 
 | Language | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| [English](../playlists/eng/README.md) | 222 | 290 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/religious.m3u` |
-| [فارسی · Farsi / Persian](../playlists/fas/README.md) | 20 | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/religious.m3u` |
+| [English](../playlists/eng/README.md) | 223 | 296 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/religious.m3u` |
+| [فارسی · Farsi / Persian](../playlists/fas/README.md) | 21 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/religious.m3u` |
 | [Afrikaans](../playlists/afr/README.md) | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/afr/religious.m3u` |
 | [Albanian](../playlists/sqi/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/sqi/religious.m3u` |
 | [Amharic](../playlists/amh/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/amh/religious.m3u` |
-| [Arabic](../playlists/ara/README.md) | 77 | 91 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/religious.m3u` |
+| [Arabic](../playlists/ara/README.md) | 78 | 97 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/religious.m3u` |
 | [Assyrian Neo-Aramaic](../playlists/aii/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/aii/religious.m3u` |
-| [Bengali](../playlists/ben/README.md) | 9 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/religious.m3u` |
+| [Bengali](../playlists/ben/README.md) | 9 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/religious.m3u` |
 | [Bulgarian](../playlists/bul/README.md) | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/religious.m3u` |
 | [Cebuano](../playlists/ceb/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ceb/religious.m3u` |
 | [Chinese](../playlists/zho/README.md) | 13 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/religious.m3u` |
@@ -40,10 +40,10 @@ https://iman-py.github.io/open-tv-atlas/categories/religious.m3u
 | [Filipino](../playlists/fil/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/fil/religious.m3u` |
 | [Finnish](../playlists/fin/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/fin/religious.m3u` |
 | [fre](../playlists/fre/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/fre/religious.m3u` |
-| [French](../playlists/fra/README.md) | 43 | 45 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/religious.m3u` |
+| [French](../playlists/fra/README.md) | 43 | 49 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/religious.m3u` |
 | [Ganda](../playlists/lug/README.md) | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/lug/religious.m3u` |
 | [Georgian](../playlists/kat/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/kat/religious.m3u` |
-| [German](../playlists/deu/README.md) | 11 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/religious.m3u` |
+| [German](../playlists/deu/README.md) | 11 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/religious.m3u` |
 | [Gikuyu](../playlists/kik/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/kik/religious.m3u` |
 | [Greek](../playlists/ell/README.md) | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/religious.m3u` |
 | [Gujarati](../playlists/guj/README.md) | 7 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/guj/religious.m3u` |
@@ -85,9 +85,9 @@ https://iman-py.github.io/open-tv-atlas/categories/religious.m3u
 | [Tatar](../playlists/tat/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tat/religious.m3u` |
 | [Telugu](../playlists/tel/README.md) | 12 | 36 | `https://iman-py.github.io/open-tv-atlas/playlists/tel/religious.m3u` |
 | [Thai](../playlists/tha/README.md) | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/tha/religious.m3u` |
-| [Turkish](../playlists/tur/README.md) | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/religious.m3u` |
+| [Turkish](../playlists/tur/README.md) | 7 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/religious.m3u` |
 | [Ukrainian](../playlists/ukr/README.md) | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/religious.m3u` |
-| [Urdu](../playlists/urd/README.md) | 17 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/religious.m3u` |
+| [Urdu](../playlists/urd/README.md) | 18 | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/religious.m3u` |
 | [Vietnamese](../playlists/vie/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/religious.m3u` |
 | [Wolof](../playlists/wol/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/wol/religious.m3u` |
 

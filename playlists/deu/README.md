@@ -4,7 +4,7 @@
 
 Find free German live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**286 channels · 393 stream entries**
+**286 channels · 397 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/deu/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 393 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/all.m3u` |
-| HD | 290 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/hd.m3u` |
+| All channels | 397 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/all.m3u` |
+| HD | 294 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/hd.m3u` |
 | SD / unknown | 103 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/sd.m3u` |
 
 <a id="categories"></a>
@@ -43,7 +43,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Legislative | 5 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/legislative.m3u` |
 | Lifestyle | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/lifestyle.m3u` |
 | Outdoor | 3 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/outdoor.m3u` |
-| Religious | 11 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/religious.m3u` |
+| Religious | 11 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/religious.m3u` |
 | Shop | 10 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/shop.m3u` |
 | Travel | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/travel.m3u` |
 | Weather | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/weather.m3u` |
@@ -155,8 +155,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Meteonews | Meteonews.ch | 1080p | 1 |
 | More Than Sports TV | MoreThanSportsTV.de | 1080p | 1 |
 | Moviedome | Moviedome.us | 720p | 1 |
-| MTA1 World | MTA1World.uk | 720p | 1 |
-| MTA2 Europe | MTA2Europe.uk | 720p | 1 |
+| MTA1 World | MTA1World.uk | 1080p | 5 |
+| MTA2 Europe | MTA2Europe.uk | 1080p | 1 |
 | Munchen TV | MunchenTV.de | 1080p | 1 |
 | n-tv | ntv.de | 576i | 1 |
 | N24 Doku | N24Doku.de | 576i | 1 |

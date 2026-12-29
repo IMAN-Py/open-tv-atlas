@@ -5,6 +5,9 @@ http://178.134.1.158:8081/red/index.m3u8
 #EXTINF:-1 tvg-id="Belarus2.by" tvg-name="Belarus-2" group-title="Entertainment" tvg-language="bel;rus" tvg-quality="1080p",Belarus-2
 https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus2.smil/playlist.m3u8
 
+#EXTINF:-1 tvg-id="DiscoveryChannel.ru" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="rus" tvg-quality="1080p",Discovery Channel
+http://217.113.17.129/Discovery/index.m3u8
+
 #EXTINF:-1 tvg-id="ETVPlus.ee" tvg-name="ETV+" group-title="Entertainment" tvg-language="est;rus" tvg-quality="720p",ETV+
 https://sb.err.ee/live/etvpluss.m3u8
 

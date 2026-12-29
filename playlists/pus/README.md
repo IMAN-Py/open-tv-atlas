@@ -4,7 +4,7 @@
 
 Find free Pashto live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**22 channels · 24 stream entries**
+**23 channels · 25 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/pus/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/pus/all.m3u` |
-| HD | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/pus/hd.m3u` |
+| All channels | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/pus/all.m3u` |
+| HD | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/pus/hd.m3u` |
 | SD / unknown | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/pus/sd.m3u` |
 
 <a id="categories"></a>
@@ -27,7 +27,7 @@ Each list combines this language with a source category. Counts are stream entri
 | --- | ---: | ---: | --- |
 | News | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/pus/news.m3u` |
 | Music | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/pus/music.m3u` |
-| Entertainment | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/pus/entertainment.m3u` |
+| Entertainment | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/pus/entertainment.m3u` |
 | Culture | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pus/culture.m3u` |
 | Education | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pus/education.m3u` |
 | General | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/pus/general.m3u` |
@@ -45,6 +45,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Afghanistan International | AfghanistanInternational.uk | 720p | 1 |
 | AMC | AMC.af | 1080p | 1 |
 | Amu TV | AmuTV.us | 480i | 1 |
+| AVT Khyber | AVTKhyber.pk | 720p | 1 |
 | BBC News Pashto | BBCNewsPashto.uk | 720p | 2 |
 | Eslah TV | EslahTV.af | 720p | 1 |
 | Hewad TV | HewadTV.af | 720p | 1 |

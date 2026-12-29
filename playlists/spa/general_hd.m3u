@@ -2171,9 +2171,6 @@ https://live-evg7.tv360.bitel.com.pe/bitel/rtp/playlist.m3u8
 #EXTINF:-1 tvg-id="RTRTV.ec" tvg-name="RTRTV" group-title="General" tvg-language="spa" tvg-quality="1080p",RTRTV
 https://tv3ecuador.site/hls/stream/index.m3u8
 
-#EXTINF:-1 tvg-id="RTS.ec" tvg-name="RTS" group-title="General" tvg-language="spa" tvg-quality="720p",RTS
-http://157.100.248.242:8080/RTSHD/index.m3u8
-
 #EXTINF:-1 tvg-id="RTS.ec" tvg-name="RTS" group-title="General" tvg-language="spa" tvg-quality="1080p",RTS
 http://186.33.57.100:8000/play/a19l/index.m3u8
 
@@ -2291,12 +2288,6 @@ https://tv.centaurychile.com/magicatv/streams/22AdscM3Y6Un17Zo4747081346569358.m
 #EXTINF:-1 tvg-id="StreamForce360.co" tvg-name="StreamForce 360" group-title="Entertainment;General" tvg-language="spa" tvg-quality="1080p",StreamForce 360
 https://sistemastr.tropicalmoonmedia.com/live/9E495C5FDA503D7F71037F2D2C5D3FA3/16.m3u8
 
-#EXTINF:-1 tvg-id="StudioPlusTV.ec" tvg-name="Studio + TV" group-title="General" tvg-language="spa" tvg-quality="720p",Studio + TV
-https://cloudvideo.servers10.com:8081/8184/index.m3u8
-
-#EXTINF:-1 tvg-id="StudioPlusTV.ec" tvg-name="Studio + TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Studio + TV
-https://vd01.streaminghd.net.ar:3113/hybrid/play.m3u8
-
 #EXTINF:-1 tvg-id="StudioPascoTV.pe" tvg-name="Studio Pasco TV" group-title="General" tvg-language="spa" tvg-quality="720p",Studio Pasco TV
 https://live-evg7.tv360.bitel.com.pe/bitel/studiopasco/playlist.m3u8
 
@@ -2400,9 +2391,6 @@ https://video.telesafor.com/hls/video.m3u8
 
 #EXTINF:-1 tvg-id="TeleSanJacinto.co" tvg-name="Tele San Jacinto" group-title="General" tvg-language="spa" tvg-quality="720p",Tele San Jacinto
 https://vs20.live.opencaster.com/sjradio_4c916ece/index.m3u8
-
-#EXTINF:-1 tvg-id="Teleamazonas.ec" tvg-name="Teleamazonas" group-title="General" tvg-language="spa" tvg-quality="720p",Teleamazonas
-http://157.100.248.242:8080/TeleamazonasHD/index.m3u8
 
 #EXTINF:-1 tvg-id="Teleamazonas.ec" tvg-name="Teleamazonas" group-title="General" tvg-language="spa" tvg-quality="1080p",Teleamazonas
 http://45.224.97.181:9999/Teleamazonas/index.m3u8
@@ -2561,9 +2549,6 @@ https://live.telemadrid.cross-media.es/6389770581112/eu-central-1/6416060453001/
 
 #EXTINF:-1 tvg-id="TelemadridINT.es" tvg-name="Telemadrid INT" group-title="General" tvg-language="spa" tvg-quality="720p",Telemadrid INT
 https://live.telemadrid.cross-media.es/6389768804112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzY4ODA0MTEyIn0.BFiWvnDeEhA-nK2xb_GTgSA9SW3E72vcdXuGHYkLx2U/playlist-hls.m3u8
-
-#EXTINF:-1 tvg-id="Telemar.ec" tvg-name="Telemar" group-title="General" tvg-language="spa" tvg-quality="720p",Telemar
-https://cloudpro.servidoresdestream.com:8081/8020/index.m3u8
 
 #EXTINF:-1 tvg-id="Telemas.hn" tvg-name="Telemas" group-title="General" tvg-language="spa" tvg-quality="1080p",Telemas
 https://s.emisoras.tv:8081/telemas/index.m3u8
@@ -2913,9 +2898,6 @@ https://valldeuxo.gestec-video.com/hls/lavall.m3u8
 
 #EXTINF:-1 tvg-id="TV5MondeLatinAmerica.fr" tvg-name="TV5Monde Latin America" group-title="General" tvg-language="fra;spa" tvg-quality="720p",TV5Monde Latin America
 http://45.162.231.38:7779/TV5_Monde/index.m3u8
-
-#EXTINF:-1 tvg-id="TVC.ec" tvg-name="TVC" group-title="General" tvg-language="spa" tvg-quality="720p",TVC
-http://157.100.248.242:8080/TVCHD/index.m3u8
 
 #EXTINF:-1 tvg-id="TVC.ec" tvg-name="TVC" group-title="General" tvg-language="spa" tvg-quality="1080p",TVC
 http://186.33.57.100:8000/play/a19k/index.m3u8

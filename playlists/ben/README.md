@@ -4,7 +4,7 @@
 
 Find free Bengali live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**91 channels · 158 stream entries**
+**89 channels · 160 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/ben/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 158 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/all.m3u` |
-| HD | 88 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/hd.m3u` |
-| SD / unknown | 70 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/sd.m3u` |
+| All channels | 160 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/all.m3u` |
+| HD | 92 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/hd.m3u` |
+| SD / unknown | 68 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -34,11 +34,11 @@ Each list combines this language with a source category. Counts are stream entri
 | Entertainment | 14 | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/entertainment.m3u` |
 | Business | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/business.m3u` |
 | Classic | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/classic.m3u` |
-| Culture | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/culture.m3u` |
+| Culture | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/culture.m3u` |
 | Family | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/family.m3u` |
-| General | 18 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/general.m3u` |
+| General | 17 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/general.m3u` |
 | Relax | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/relax.m3u` |
-| Religious | 9 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/religious.m3u` |
+| Religious | 9 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/religious.m3u` |
 | Travel | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/travel.m3u` |
 
 ## Included channels
@@ -54,7 +54,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Ananda Barta | AnandaBarta.in | 720p | 1 |
 | Ananda TV | AnandaTV.bd | 480p, 720p | 2 |
 | ATN Bangla | ATNBangla.bd | 720p | 1 |
-| ATN Bangla UK | ATNBanglaUK.uk | 576p | 1 |
 | ATN Music | ATNMusic.bd | 360p | 1 |
 | Azan TV | AzanTV.ca | 480i | 1 |
 | Bangla Jago | BanglaJago.in | 720p | 1 |
@@ -62,7 +61,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | BHI Channel | BHIChannel.in | 720p | 1 |
 | Boishakhi TV | BoishakhiTV.bd | 576i | 1 |
 | Channel S | ChannelS.bd | 720p | 1 |
-| Channel S | ChannelS.uk | 576p | 1 |
 | Cine Jomjomat | CineJomjomat.in | 1080p | 1 |
 | CTVN AKD Plus | CTVNAKDPlus.in | 1080p, 576p | 3 |
 | DBC News | DBCNews.bd | 480p | 1 |
@@ -95,8 +93,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Madani Channel Bangla | MadaniChannelBangla.bd | 1080p | 1 |
 | Matribhumi TV | MatribhumiTV.bd | 720p | 1 |
 | Movie Bangla | MovieBangla.bd | 576i | 1 |
-| MTA1 World | MTA1World.uk | 720p | 1 |
-| MTA2 Europe | MTA2Europe.uk | 720p | 1 |
+| MTA1 World | MTA1World.uk | 1080p | 5 |
+| MTA2 Europe | MTA2Europe.uk | 1080p | 1 |
 | MTA6 Asia | MTA6Asia.uk | 1080p | 1 |
 | MTA7 Asia | MTA7Asia.uk | 1080p | 1 |
 | My TV | MyTV.bd | 480p | 1 |

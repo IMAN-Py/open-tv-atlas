@@ -4,7 +4,7 @@
 
 Find free Hindi live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**328 channels · 800 stream entries**
+**329 channels · 801 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/hin/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 800 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/all.m3u` |
-| HD | 301 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/hd.m3u` |
+| All channels | 801 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/all.m3u` |
+| HD | 302 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/hd.m3u` |
 | SD / unknown | 499 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/sd.m3u` |
 
 <a id="categories"></a>
@@ -25,7 +25,7 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 3 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/sports.m3u` |
+| Sports | 4 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/sports.m3u` |
 | Movies | 30 | 66 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/movies.m3u` |
 | News | 118 | 303 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/news.m3u` |
 | Music | 21 | 57 | `https://iman-py.github.io/open-tv-atlas/playlists/hin/music.m3u` |
@@ -58,6 +58,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | 7X Music | 7XMusic.in | 1080p, 360p | 2 |
 | 9X Jalwa | 9XJalwa.in | 1080p, 576p | 4 |
 | 9XM | 9XM.in | 1080p, 576p | 4 |
+| A Sports | ASports.pk | 720p | 1 |
 | Aadinath TV | AadinathTV.in | 576p | 4 |
 | Aaj Ki Khabar | AajKiKhabar.in | 1080p, 576p | 4 |
 | Aaj Tak | AajTak.in | 1080p, 404p, 720p | 6 |
@@ -231,7 +232,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | MH One Dil Se | MHOneDilSe.in | 576p | 3 |
 | MH One Movies | MHOneMovies.in | 576p | 3 |
 | MH One Shraddha | MHOneShraddha.in | 576p | 3 |
-| MTA2 Europe | MTA2Europe.uk | 720p | 1 |
+| MTA2 Europe | MTA2Europe.uk | 1080p | 1 |
 | MTA7 Asia | MTA7Asia.uk | 1080p | 1 |
 | MTV | MTV.in | 396p | 1 |
 | Music India | MusicIndia.in | 576p, 720p | 5 |

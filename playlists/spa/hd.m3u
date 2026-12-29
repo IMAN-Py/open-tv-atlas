@@ -1769,6 +1769,9 @@ https://zylo-cinefriki-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CineHispano.us" tvg-name="Cine Hispano" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Cine Hispano
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinehispano.stream/playlist.m3u8
 
+#EXTINF:-1 tvg-id="CineMexicano.mx" tvg-name="Cine Mexicano" group-title="Movies" tvg-language="eng;spa" tvg-quality="720p",Cine Mexicano
+https://streaming.onnethn.com/CINE_MEXICANO/playlist.m3u8
+
 #EXTINF:-1 tvg-id="CinePremium.us" tvg-name="Cine Premium" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Cine Premium
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinepremium.stream/playlist.m3u8
 
@@ -2282,7 +2285,7 @@ http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/disney_jr.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="DisneyJunior.us" tvg-name="Disney Junior" group-title="Kids" tvg-language="eng;spa" tvg-quality="720p",Disney Junior
 http://85.237.89.70:9590/uk-s/Disney-Junior-HD/index.m3u8
 
-#EXTINF:-1 tvg-id="DisneyXD.us" tvg-name="Disney XD" group-title="Kids" tvg-language="eng;spa" tvg-quality="1080p",Disney XD
+#EXTINF:-1 tvg-id="DisneyXD.us" tvg-name="Disney XD" group-title="Kids" tvg-language="eng;spa" tvg-quality="720p",Disney XD
 http://85.237.89.70:9590/uk-s/Disney-XD/index.m3u8
 
 #EXTINF:-1 tvg-id="DistritoComedia.mx" tvg-name="Distrito Comedia" group-title="Comedy" tvg-language="eng;spa" tvg-quality="1080p",Distrito Comedia
@@ -3772,9 +3775,6 @@ https://jmp2.uk/plu-63eb95baa99571000898a078.m3u8
 #EXTINF:-1 tvg-id="MaestratTV.es" tvg-name="Maestrat TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Maestrat TV
 https://stream.maestrat.tv/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="MagicaTv.ec" tvg-name="Magica Tv" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Magica Tv
-https://magicatv.4pu.com/hls/stream.m3u8
-
 #EXTINF:-1 tvg-id="MaimonTVCanal3.do" tvg-name="Maimon TV Canal 3" group-title="Music" tvg-language="spa" tvg-quality="720p",Maimon TV Canal 3
 https://tele-stream.telecasa.net/live/st3/maimontv-hd/index.m3u8
 
@@ -4174,6 +4174,9 @@ https://mdstrm.com/live-stream-playlist/5d56ed29c92dd106ff01543b.m3u8
 
 #EXTINF:-1 tvg-id="MultimediosSaltillo.mx" tvg-name="Multimedios Saltillo" group-title="General" tvg-language="spa" tvg-quality="720p",Multimedios Saltillo
 https://mdstrm.com/live-stream-playlist/5d5d51a4e9a40e25f4a0332c.m3u8
+
+#EXTINF:-1 tvg-id="MultiPremier.mx" tvg-name="MultiPremier" group-title="Movies" tvg-language="spa" tvg-quality="720p",MultiPremier
+https://streaming.onnethn.com/MULTIPREMIER/playlist.m3u8
 
 #EXTINF:-1 tvg-id="MultivisionCanal3.gt" tvg-name="Multivision Canal 3" group-title="General" tvg-language="spa" tvg-quality="720p",Multivision Canal 3
 https://stream.digitalgt.com:3136/live/multivisionlive.m3u8
@@ -5452,9 +5455,6 @@ https://59d39900ebfb8.streamlock.net/rytqrolive/rytqrolive/chunklist.m3u8
 #EXTINF:-1 tvg-id="RTRTV.ec" tvg-name="RTRTV" group-title="General" tvg-language="spa" tvg-quality="1080p",RTRTV
 https://tv3ecuador.site/hls/stream/index.m3u8
 
-#EXTINF:-1 tvg-id="RTS.ec" tvg-name="RTS" group-title="General" tvg-language="spa" tvg-quality="720p",RTS
-http://157.100.248.242:8080/RTSHD/index.m3u8
-
 #EXTINF:-1 tvg-id="RTS.ec" tvg-name="RTS" group-title="General" tvg-language="spa" tvg-quality="1080p",RTS
 http://186.33.57.100:8000/play/a19l/index.m3u8
 
@@ -5814,12 +5814,6 @@ https://dash4.antik.sk/live/test_stingray_iconcerts_hd_hevc50/playlist.m3u8
 #EXTINF:-1 tvg-id="StreamForce360.co" tvg-name="StreamForce 360" group-title="Entertainment;General" tvg-language="spa" tvg-quality="1080p",StreamForce 360
 https://sistemastr.tropicalmoonmedia.com/live/9E495C5FDA503D7F71037F2D2C5D3FA3/16.m3u8
 
-#EXTINF:-1 tvg-id="StudioPlusTV.ec" tvg-name="Studio + TV" group-title="General" tvg-language="spa" tvg-quality="720p",Studio + TV
-https://cloudvideo.servers10.com:8081/8184/index.m3u8
-
-#EXTINF:-1 tvg-id="StudioPlusTV.ec" tvg-name="Studio + TV" group-title="General" tvg-language="spa" tvg-quality="1080p",Studio + TV
-https://vd01.streaminghd.net.ar:3113/hybrid/play.m3u8
-
 #EXTINF:-1 tvg-id="StudioPascoTV.pe" tvg-name="Studio Pasco TV" group-title="General" tvg-language="spa" tvg-quality="720p",Studio Pasco TV
 https://live-evg7.tv360.bitel.com.pe/bitel/studiopasco/playlist.m3u8
 
@@ -5834,6 +5828,9 @@ http://38.250.174.39:8199/play/a010/index.m3u8
 
 #EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us" tvg-name="Studio Universal Latin America" group-title="Uncategorized" tvg-language="spa" tvg-quality="1080p",Studio Universal Latin America
 http://45.171.64.30:2000/play/a04o/index.m3u8
+
+#EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us" tvg-name="Studio Universal Latin America" group-title="Uncategorized" tvg-language="eng;spa" tvg-quality="720p",Studio Universal Latin America
+https://streaming.onnethn.com/STUDIO_UNIVERSAL_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-id="STVETelebasica.hn" tvg-name="STVE Telebasica" group-title="Education" tvg-language="spa" tvg-quality="1080p",STVE Telebasica
 https://streamingcws30.com/suyapa/videosuyapa/playlist.m3u8
@@ -6009,9 +6006,6 @@ https://liveingesta118.cdnmedia.tv/televidtvlive/smil:rtmp01.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleYucatan.mx" tvg-name="Tele Yucatan" group-title="Uncategorized" tvg-language="spa" tvg-quality="1080p",Tele Yucatan
 #EXTVLCOPT:http-referrer=https://www.teleyucatan.gob.mx/
 https://5ca3e84a76d30.streamlock.net/teleyucatan/videoteleyucatan/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Teleamazonas.ec" tvg-name="Teleamazonas" group-title="General" tvg-language="spa" tvg-quality="720p",Teleamazonas
-http://157.100.248.242:8080/TeleamazonasHD/index.m3u8
 
 #EXTINF:-1 tvg-id="Teleamazonas.ec" tvg-name="Teleamazonas" group-title="General" tvg-language="spa" tvg-quality="1080p",Teleamazonas
 http://45.224.97.181:9999/Teleamazonas/index.m3u8
@@ -6213,9 +6207,6 @@ https://live.telemadrid.cross-media.es/6389770581112/eu-central-1/6416060453001/
 #EXTINF:-1 tvg-id="TelemadridINT.es" tvg-name="Telemadrid INT" group-title="General" tvg-language="spa" tvg-quality="720p",Telemadrid INT
 https://live.telemadrid.cross-media.es/6389768804112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzY4ODA0MTEyIn0.BFiWvnDeEhA-nK2xb_GTgSA9SW3E72vcdXuGHYkLx2U/playlist-hls.m3u8
 
-#EXTINF:-1 tvg-id="Telemar.ec" tvg-name="Telemar" group-title="General" tvg-language="spa" tvg-quality="720p",Telemar
-https://cloudpro.servidoresdestream.com:8081/8020/index.m3u8
-
 #EXTINF:-1 tvg-id="TeleMas.cr" tvg-name="TeleMas" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",TeleMas
 https://acceso.mediosdecostarica.com:3192/hybrid/play.m3u8
 
@@ -6378,6 +6369,9 @@ http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/telesur.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Telesur.ve" tvg-name="Telesur" group-title="News" tvg-language="spa" tvg-quality="1080p",Telesur
 https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Telesur.ve" tvg-name="Telesur" group-title="News" tvg-language="spa" tvg-quality="720p",Telesur
+https://streaming.onnethn.com/TELESUR/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TeleSURCostaRica.cr" tvg-name="TeleSUR Costa Rica" group-title="Uncategorized" tvg-language="spa" tvg-quality="720p",TeleSUR Costa Rica
 https://s1.tvdatta.com:3582/live/telesurlive.m3u8
@@ -6613,15 +6607,6 @@ http://190.121.140.222:8081/TNT/index.m3u8
 #EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",TNT Latin America
 http://38.250.174.39:8199/play/a03b/index.m3u8
 
-#EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",TNT Latin America
-http://45.171.64.30:6060/play/a03i/index.m3u8
-
-#EXTINF:-1 tvg-id="TNTNovelas.us" tvg-name="TNT Novelas" group-title="Series" tvg-language="spa" tvg-quality="1080p",TNT Novelas
-http://190.93.224.42/TNT-NOVELAS/index.m3u8
-
-#EXTINF:-1 tvg-id="TNTNovelas.us" tvg-name="TNT Novelas" group-title="Series" tvg-language="spa" tvg-quality="1080p",TNT Novelas
-http://38.250.174.39:8199/play/a01k/index.m3u8
-
 #EXTINF:-1 tvg-id="TNTSeriesLatinAmerica.us" tvg-name="TNT Series Latin America" group-title="Series" tvg-language="eng;spa" tvg-quality="720p",TNT Series Latin America
 https://streaming.onnethn.com/TNT_SERIES/index.m3u8
 
@@ -6720,6 +6705,9 @@ https://5bf8041cb3fed.streamlock.net/TUUNIVERSOTV/TUUNIVERSOTV/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TUDN.mx" tvg-name="TUDN" group-title="Sports" tvg-language="spa" tvg-quality="1080p",TUDN
 https://streaming.alwaysdata.net/tudn.php
+
+#EXTINF:-1 tvg-id="TUDN.mx" tvg-name="TUDN" group-title="Sports" tvg-language="spa" tvg-quality="720p",TUDN
+https://streaming.onnethn.com/TUDN_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TUDN.us" tvg-name="TUDN" group-title="Sports" tvg-language="spa" tvg-quality="1080p",TUDN
 https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8
@@ -6992,9 +6980,6 @@ http://181.78.211.244:8005/play/a06z/index.m3u8
 
 #EXTINF:-1 tvg-id="TVAgro.co" tvg-name="TVAgro" group-title="Outdoor" tvg-language="spa" tvg-quality="1080p",TVAgro
 http://186.33.57.100:8000/play/a1t8/index.m3u8
-
-#EXTINF:-1 tvg-id="TVC.ec" tvg-name="TVC" group-title="General" tvg-language="spa" tvg-quality="720p",TVC
-http://157.100.248.242:8080/TVCHD/index.m3u8
 
 #EXTINF:-1 tvg-id="TVC.ec" tvg-name="TVC" group-title="General" tvg-language="spa" tvg-quality="1080p",TVC
 http://186.33.57.100:8000/play/a19k/index.m3u8

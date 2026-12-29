@@ -26,6 +26,9 @@ https://s2.ideationtec.live/Pnn/Pnn.m3u8?token=KsR3k27_sH3n-2
 #EXTINF:-1 tvg-id="ARYNews.pk" tvg-name="ARY News" group-title="News" tvg-language="urd" tvg-quality="576i",ARY News
 https://cdn07lhr.tamashaweb.com:8087/jazzauth/vsat-arynews-abr/live/vsat-arynews-H/chunks_dvr_timeshift-0-3600.m3u8
 
+#EXTINF:-1 tvg-id="ARYNews.pk" tvg-name="ARY News" group-title="News" tvg-language="urd" tvg-quality="480p",ARY News
+https://live.msnetworks.net/ary-news/master.m3u8
+
 #EXTINF:-1 tvg-id="BharatExpress.in" tvg-name="Bharat Express" group-title="News" tvg-language="eng;urd" tvg-quality="576p",Bharat Express
 https://cdn.pishow.tv/ott/live/1139/master.m3u8
 
@@ -57,8 +60,14 @@ https://imob.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8
 #EXTINF:-1 tvg-id="DunyaNews.pk" tvg-name="Dunya News" group-title="News" tvg-language="urd" tvg-quality="720p",Dunya News
 https://intl.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8
 
+#EXTINF:-1 tvg-id="DunyaNews.pk" tvg-name="Dunya News" group-title="News" tvg-language="urd" tvg-quality="720p",Dunya News
+https://live.msnetworks.net/dunya-news/master.m3u8
+
 #EXTINF:-1 tvg-id="DunyaNewsUK.uk" tvg-name="Dunya News UK" group-title="News" tvg-language="eng;urd" tvg-quality="720p",Dunya News UK
 https://ukintl.dunyanews.tv/liveuk/ngrp:dunyalive_all/playlist.m3u8
+
+#EXTINF:-1 tvg-id="GeoNews.pk" tvg-name="Geo News" group-title="News" tvg-language="urd" tvg-quality="720p",Geo News
+https://live.msnetworks.net/geo-news/master.m3u8
 
 #EXTINF:-1 tvg-id="LahoreNews.pk" tvg-name="Lahore News" group-title="News" tvg-language="urd" tvg-quality="720p",Lahore News
 https://vcdn.dunyanews.tv/lahorelive/ngrp:lnews_1_all/playlist.m3u8
@@ -93,6 +102,9 @@ https://n18syndication.akamaized.net/bpk-tv/News18_JKLH_NW18_MOB/output01/master
 
 #EXTINF:-1 tvg-id="News18Urdu.in" tvg-name="News18 Urdu" group-title="News" tvg-language="urd" tvg-quality="1080p",News18 Urdu
 https://n18syndication.akamaized.net/bpk-tv/News18_Urdu_NW18_MOB/output01/master.m3u8
+
+#EXTINF:-1 tvg-id="PTVNews.pk" tvg-name="PTV News" group-title="News" tvg-language="urd" tvg-quality="720p",PTV News
+https://live.msnetworks.net/ptv-news/master.m3u8
 
 #EXTINF:-1 tvg-id="SalaamTV.in" tvg-name="Salaam TV" group-title="News" tvg-language="urd" tvg-quality="720p",Salaam TV
 https://d2o3r1shda7xvv.cloudfront.net/index_5.m3u8

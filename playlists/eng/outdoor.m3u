@@ -74,9 +74,6 @@ https://linear-600.frequency.stream/dist/xumo/600/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="OutdoorChannel.us" tvg-name="Outdoor Channel" group-title="Outdoor" tvg-language="eng" tvg-quality="720p",Outdoor Channel
 http://23.237.104.106:8080/USA_OUTDOOR/index.m3u8
 
-#EXTINF:-1 tvg-id="OutdoorChannel.us" tvg-name="Outdoor Channel" group-title="Outdoor" tvg-language="eng;vie" tvg-quality="1080p",Outdoor Channel
-https://freem3u.xyz/api/live/play.m3u8?vid=216
-
 #EXTINF:-1 tvg-id="OutsideTV.us" tvg-name="Outside TV" group-title="Outdoor" tvg-language="eng" tvg-quality="1080p",Outside TV
 https://desdobebr2wri.cloudfront.net/Outside.m3u8
 
@@ -163,6 +160,9 @@ https://stream.swamiji.tv/YogaIPTV/smil:YogaStream.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="UEden.uk" tvg-name="U&Eden" group-title="Outdoor" tvg-language="eng" tvg-quality="1080p",U&Eden
 http://85.237.89.70:9590/uk-s/Eden-HD/index.m3u8
+
+#EXTINF:-1 tvg-id="UEden.uk" tvg-name="U&Eden" group-title="Outdoor" tvg-language="eng" tvg-quality="1080p",U&Eden
+http://94.130.33.171:8089/45/index.m3u8
 
 #EXTINF:-1 tvg-id="WaterBear.ch" tvg-name="WaterBear" group-title="Documentary;Outdoor" tvg-language="eng" tvg-quality="1080p",WaterBear
 https://amg01415-waterbearnetwor-waterbear-samsunguk-1h0y8.amagi.tv/playlist/amg01415-waterbearnetwor-waterbear-samsunguk/playlist.m3u8

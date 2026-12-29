@@ -302,6 +302,21 @@ https://reflect-batv.cablecast.tv/live-5/live/live.m3u8
 #EXTINF:-1 tvg-id="BATVPublicChannel.us" tvg-name="BATV Public Channel" group-title="General" tvg-language="eng" tvg-quality="1080p",BATV Public Channel
 https://livestream.telvue.com/billerica1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 
+#EXTINF:-1 tvg-id="BBCOne.uk" tvg-name="BBC One" group-title="General" tvg-language="eng" tvg-quality="1080p",BBC One
+http://94.130.33.171:8089/1/index.m3u8
+
+#EXTINF:-1 tvg-id="BBCOne.uk" tvg-name="BBC One" group-title="General" tvg-language="eng" tvg-quality="1080p",BBC One
+http://94.130.33.171:8089/2/index.m3u8
+
+#EXTINF:-1 tvg-id="BBCOne.uk" tvg-name="BBC One" group-title="General" tvg-language="eng" tvg-quality="1080p",BBC One
+http://94.130.33.171:8089/97/index.m3u8
+
+#EXTINF:-1 tvg-id="BBCOne.uk" tvg-name="BBC One" group-title="General" tvg-language="eng" tvg-quality="1080p",BBC One
+http://94.130.33.171:8089/98/index.m3u8
+
+#EXTINF:-1 tvg-id="BBCOne.uk" tvg-name="BBC One" group-title="General" tvg-language="eng" tvg-quality="1080p",BBC One
+http://94.130.33.171:8089/99/index.m3u8
+
 #EXTINF:-1 tvg-id="BBCOne.uk" tvg-name="BBC One" group-title="General" tvg-language="eng" tvg-quality="720p",BBC One
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
 
@@ -475,6 +490,12 @@ https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_three_
 
 #EXTINF:-1 tvg-id="BBCTwo.uk" tvg-name="BBC Two" group-title="General" tvg-language="eng" tvg-quality="1080p",BBC Two
 http://85.237.89.70:9590/uk-s/BBC-Two-HD/index.m3u8
+
+#EXTINF:-1 tvg-id="BBCTwo.uk" tvg-name="BBC Two" group-title="General" tvg-language="eng" tvg-quality="1080p",BBC Two
+http://94.130.33.171:8089/4/index.m3u8
+
+#EXTINF:-1 tvg-id="BBCTwo.uk" tvg-name="BBC Two" group-title="General" tvg-language="eng" tvg-quality="1080p",BBC Two
+http://94.130.33.171:8089/5/index.m3u8
 
 #EXTINF:-1 tvg-id="BBCTwo.uk" tvg-name="BBC Two" group-title="General" tvg-language="eng" tvg-quality="720p",BBC Two
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8
@@ -722,11 +743,23 @@ http://reflect-ccx.cablecast.tv/live-9/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-id="CerritosTV3.us" tvg-name="Cerritos TV3" group-title="General" tvg-language="eng;spa" tvg-quality="360p",Cerritos TV3
 https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/cerritos/G0010_002/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Channel4.uk" tvg-name="Channel 4" group-title="General" tvg-language="eng" tvg-quality="1080p",Channel 4
+http://85.237.89.70:9590/uk-s/Channel-4/index.m3u8
+
+#EXTINF:-1 tvg-id="Channel4.uk" tvg-name="Channel 4" group-title="General" tvg-language="eng" tvg-quality="1080p",Channel 4
+http://94.130.33.171:8089/9/index.m3u8
+
 #EXTINF:-1 tvg-id="Channel4.uk" tvg-name="Channel 4" group-title="General" tvg-language="eng" tvg-quality="576p",Channel 4
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Channel44.au" tvg-name="Channel 44" group-title="General" tvg-language="eng" tvg-quality="480p",Channel 44
 https://d1k6kax80wecy5.cloudfront.net/WFqZJc/index.m3u8
+
+#EXTINF:-1 tvg-id="Channel5.uk" tvg-name="Channel 5" group-title="General" tvg-language="eng" tvg-quality="1080p",Channel 5
+http://85.237.89.70:9590/uk-s/Channel-5/index.m3u8
+
+#EXTINF:-1 tvg-id="Channel5.uk" tvg-name="Channel 5" group-title="General" tvg-language="eng" tvg-quality="1080p",Channel 5
+http://94.130.33.171:8089/12/index.m3u8
 
 #EXTINF:-1 tvg-id="Channel9.au" tvg-name="Channel 9" group-title="General" tvg-language="eng" tvg-quality="720p",Channel 9
 https://9now-livestreams-fhd-t.akamaized.net/u/prod/simulcast/adl/ch9/hls/r1/index.m3u8
@@ -1081,11 +1114,23 @@ https://live-onesignal.royalmedia.co.ke/live/T-MxRsFebq6zx7k2QFMbLw.m3u8
 #EXTINF:-1 tvg-id="ITV1.uk" tvg-name="ITV1" group-title="General" tvg-language="eng" tvg-quality="1080p",ITV1
 http://85.237.89.70:9590/uk-s/ITV-1/index.m3u8
 
+#EXTINF:-1 tvg-id="ITV1.uk" tvg-name="ITV1" group-title="General" tvg-language="eng" tvg-quality="1080p",ITV1
+http://94.130.33.171:8089/6/index.m3u8
+
+#EXTINF:-1 tvg-id="ITV1.uk" tvg-name="ITV1" group-title="General" tvg-language="eng" tvg-quality="1080p",ITV1
+http://94.130.33.171:8089/7/index.m3u8
+
 #EXTINF:-1 tvg-id="ITV2.uk" tvg-name="ITV2" group-title="General" tvg-language="eng" tvg-quality="1080p",ITV2
 http://85.237.89.70:9590/uk-s/ITV-2/index.m3u8
 
+#EXTINF:-1 tvg-id="ITV2.uk" tvg-name="ITV2" group-title="General" tvg-language="eng" tvg-quality="1080p",ITV2
+http://94.130.33.171:8089/23/index.m3u8
+
 #EXTINF:-1 tvg-id="ITV4.uk" tvg-name="ITV4" group-title="General" tvg-language="eng" tvg-quality="720p",ITV4
 http://85.237.89.70:9590/uk-s/ITV-4/index.m3u8
+
+#EXTINF:-1 tvg-id="ITV4.uk" tvg-name="ITV4" group-title="General" tvg-language="eng" tvg-quality="1080p",ITV4
+http://94.130.33.171:8089/25/index.m3u8
 
 #EXTINF:-1 tvg-id="JamaicaOnlineTV.jm" tvg-name="Jamaica Online TV" group-title="General" tvg-language="eng" tvg-quality="1080p",Jamaica Online TV
 https://tvsw7-hls.secdn.net/tvsw7-chorigin/play/prod-bb11dd0e11ca45229a3f58aeff5213d8/playlist.m3u8
@@ -1113,6 +1158,9 @@ http://66.242.170.53/hls/live/temp/index.m3u8
 
 #EXTINF:-1 tvg-id="KFONTV.us" tvg-name="KFON TV" group-title="General" tvg-language="eng" tvg-quality="720p",KFON TV
 https://reflect-watchkfon-fontana.cablecast.tv/live-3/live/live.m3u8
+
+#EXTINF:-1 tvg-id="KMTV.uk" tvg-name="KMTV" group-title="General" tvg-language="eng" tvg-quality="720p",KMTV
+https://live.ex.co/content/livestream_3d8e9203-08dc-4422-a32c-5d290031c95b_69dd0b62ebe90e64cc0d383b_standard/livea/main_720p30.m3u8
 
 #EXTINF:-1 tvg-id="KNXVTV611.us" tvg-name="KNXV-TV 61.1" group-title="General" tvg-language="eng" tvg-quality="1080p",KNXV-TV 61.1
 https://amg01438-amg01438c7-vizio-us-10930.playouts.now.amagi.tv/playlist.m3u8

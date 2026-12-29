@@ -4,7 +4,7 @@
 
 Find free Turkish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**173 channels · 197 stream entries**
+**174 channels · 198 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 197 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u` |
-| HD | 173 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/hd.m3u` |
+| All channels | 198 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u` |
+| HD | 174 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/hd.m3u` |
 | SD / unknown | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/sd.m3u` |
 
 <a id="categories"></a>
@@ -42,7 +42,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Lifestyle | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/lifestyle.m3u` |
 | Outdoor | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/outdoor.m3u` |
 | Relax | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/relax.m3u` |
-| Religious | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/religious.m3u` |
+| Religious | 7 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/religious.m3u` |
 | Science | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/science.m3u` |
 | Travel | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/travel.m3u` |
 
@@ -61,6 +61,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Ada TV | AdaTV.cy | 576i | 1 |
 | Agro TV | AgroTV.tr | 1080p | 1 |
 | Aksu TV | AksuTV.tr | 720p | 1 |
+| Al Zahra TV Turkish | AlZahraTVTurkish.tr | 720p | 1 |
 | Altas TV | AltasTV.tr | 720p | 1 |
 | Anadolu Net TV | AnadoluNetTV.tr | 1080p | 1 |
 | Aras TV | ArasTV.tr | 576p | 1 |

@@ -78,6 +78,10 @@ https://58c04fb1d143f.streamlock.net/rararadio/rararadio/playlist.m3u8
 #EXTINF:-1 tvg-id="SaltoBrasaMusic.nl" tvg-name="Salto Brasa Music" group-title="Music" tvg-language="nld" tvg-quality="1080p",Salto Brasa Music
 https://salto-streams.nl/hls/sotv1.m3u8
 
+#EXTINF:-1 tvg-id="SleutelstadTV.nl" tvg-name="Sleutelstad TV" group-title="Music;News" tvg-language="nld" tvg-quality="720p",Sleutelstad TV
+#EXTVLCOPT:http-referrer=https://sleutelstad.nl
+https://tv.sleutelstad.nl/hls/stream.m3u8
+
 #EXTINF:-1 tvg-id="StuBru.be" tvg-name="StuBru" group-title="Music" tvg-language="nld" tvg-quality="720p",StuBru
 https://live-radio-cf-vrt.akamaized.net/groupb/live/0f394a26-c87d-475e-8590-e9c6e79b28d9/live.isml/.m3u8
 

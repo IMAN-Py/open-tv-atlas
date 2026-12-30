@@ -57,6 +57,11 @@ http://176.126.166.43:1935/live/312musik/playlist.m3u8
 #EXTINF:-1 tvg-id="4seven.uk" tvg-name="4seven" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",4seven
 http://94.130.33.171:8089/29/index.m3u8
 
+#EXTINF:-1 tvg-id="4seven.uk" tvg-name="4seven" group-title="Entertainment" tvg-language="eng" tvg-quality="576p",4seven
+#EXTVLCOPT:http-user-agent=ozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://olsp.live.dash.c4assets.com
+https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(4s)/manifest_sd.mpd
+
 #EXTINF:-1 tvg-id="4UTV.tr" tvg-name="4U TV" group-title="Entertainment" tvg-language="fas" tvg-quality="720p",4U TV
 https://hls.4utv.live/hls/stream.m3u8
 
@@ -180,6 +185,9 @@ https://adultswim-vodlive.cdn.turner.com/live/infomercials/stream.m3u8
 
 #EXTINF:-1 tvg-id="AdultSwimLastStreamOnTheLeft.us" tvg-name="Adult Swim Last Stream On The Left" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Adult Swim Last Stream On The Left
 https://adultswim-vodlive.cdn.turner.com/live/lsotl/stream.m3u8
+
+#EXTINF:-1 tvg-id="AdultSwimLatinAmerica.us" tvg-name="Adult Swim Latin America" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Adult Swim Latin America
+http://45.130.161.15:8000/play/a01u/index.m3u8
 
 #EXTINF:-1 tvg-id="AdultSwimMetalocalypse.us" tvg-name="Adult Swim Metalocalypse" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Adult Swim Metalocalypse
 https://adultswim-vodlive.cdn.turner.com/live/metalocalypse/stream.m3u8
@@ -399,6 +407,9 @@ https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/axwhite/usergenx23rn
 #EXTINF:-1 tvg-id="AXNWhite.us" tvg-name="AXN White" group-title="Entertainment" tvg-language="por" tvg-quality="576i",AXN White
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F328698532772b83e8ca83a
 
+#EXTINF:-1 tvg-id="AzClic.mx" tvg-name="Az Clic" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Az Clic
+http://45.130.161.15:8000/play/a02s/index.m3u8
+
 #EXTINF:-1 tvg-id="AztecaInternacional.mx" tvg-name="Azteca Internacional" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Azteca Internacional
 https://azt-mun.otteravision.com/azt/mun/mun.m3u8
 
@@ -414,6 +425,9 @@ http://23.237.104.106:8080/USA_BBC_AMERICA/index.m3u8
 #EXTINF:-1 tvg-id="BBCFirst.uk" tvg-name="BBC First" group-title="Entertainment" tvg-language="eng" tvg-quality="576i",BBC First
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/bbc_first/index.m3u8
+
+#EXTINF:-1 tvg-id="BBCFirst.uk" tvg-name="BBC First" group-title="Entertainment" tvg-language="eng" tvg-quality="1080i",BBC First
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444175
 
 #EXTINF:-1 tvg-id="BBCFirst.uk" tvg-name="BBC First" group-title="Entertainment" tvg-language="eng" tvg-quality="576i",BBC First
 https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/bibi1/usergendxn09l2s6cek.m3u8
@@ -755,22 +769,22 @@ https://live.cineramatvbo.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="CineramaTelevision.bo" tvg-name="Cinerama Television" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",Cinerama Television
 https://tv.cineramatvbo.com/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="Circle.us" tvg-name="Circle" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Circle
+#EXTINF:-1 tvg-id="CircleCountry.us" tvg-name="Circle Country" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Circle Country
 https://amg00432-circletvfast-amg00432c1-cineverse-us-1112.playouts.now.amagi.tv/playlist/amg00432-circletv-circletv-cineverseus/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Circle.us" tvg-name="Circle" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Circle
+#EXTINF:-1 tvg-id="CircleCountry.us" tvg-name="Circle Country" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Circle Country
 https://circle-klowdtv.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Circle.us" tvg-name="Circle" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Circle
+#EXTINF:-1 tvg-id="CircleCountry.us" tvg-name="Circle Country" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Circle Country
 https://circle-roku.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Circle.us" tvg-name="Circle" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Circle
+#EXTINF:-1 tvg-id="CircleCountry.us" tvg-name="Circle Country" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Circle Country
 https://circle-samsung.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Circle.us" tvg-name="Circle" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Circle
+#EXTINF:-1 tvg-id="CircleCountry.us" tvg-name="Circle Country" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Circle Country
 https://circle-xumo.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Circle.us" tvg-name="Circle" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Circle
+#EXTINF:-1 tvg-id="CircleCountry.us" tvg-name="Circle Country" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Circle Country
 https://vizioaaaa-circle-vizio-ydmfg.amagi.tv/playlist/vizioAAAA-circle-vizio/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CitiChannelOnline.in" tvg-name="Citi Channel Online" group-title="Entertainment" tvg-language="und" tvg-quality="720p",Citi Channel Online
@@ -970,6 +984,9 @@ http://102.129.186.182:81/discovery/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.it" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="ita" tvg-quality="1080p",Discovery Channel
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
 
+#EXTINF:-1 tvg-id="DiscoveryChannel.ro" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="eng;ron" tvg-quality="1080i",Discovery Channel
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444150
+
 #EXTINF:-1 tvg-id="DiscoveryChannel.ro" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="ron" tvg-quality="576i",Discovery Channel
 https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/disco/usergenrxljmx9sgd09u.m3u8
 
@@ -1006,11 +1023,11 @@ http://209.61.12.77:9000/play/a08v/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryWorld.us" tvg-name="Discovery World" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",Discovery World
 http://38.250.174.39:8199/play/a01i/index.m3u8
 
+#EXTINF:-1 tvg-id="Diva.ro" tvg-name="Diva" group-title="Entertainment" tvg-language="eng;ron" tvg-quality="1080i",Diva
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444037
+
 #EXTINF:-1 tvg-id="Diva.ro" tvg-name="Diva" group-title="Entertainment" tvg-language="ron" tvg-quality="576i",Diva
 https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/diva/usergenm48Qhxrnd.m3u8
-
-#EXTINF:-1 tvg-id="DongNaiTV2.vn" tvg-name="Dong Nai TV 2" group-title="Entertainment;Sports" tvg-language="vie" tvg-quality="1080p",Dong Nai TV 2
-https://freem3u.xyz/api/live/play.m3u8?vid=255
 
 #EXTINF:-1 tvg-id="DongNaiTV2.vn" tvg-name="Dong Nai TV 2" group-title="Entertainment;Sports" tvg-language="vie" tvg-quality="720p",Dong Nai TV 2
 https://vtvgolive-ott3.vtvdigital.vn/live/dongnai2tv/chunklist_2.m3u8
@@ -1042,6 +1059,9 @@ https://fta.ektv.in/live/159/master.m3u8
 #EXTINF:-1 tvg-id="E24.in" tvg-name="E 24" group-title="Entertainment" tvg-language="hin" tvg-quality="576p",E 24
 https://mumt04.tangotv.in/m18aqlK4E24/index.m3u8
 
+#EXTINF:-1 tvg-id="E.ro" tvg-name="E!" group-title="Entertainment" tvg-language="eng" tvg-quality="1080i",E!
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444157
+
 #EXTINF:-1 tvg-id="E.us" tvg-name="E!" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",E!
 http://23.237.104.106:8080/USA_E/index.m3u8
 
@@ -1062,6 +1082,11 @@ http://85.237.89.70:9590/uk-s/E4/index.m3u8
 
 #EXTINF:-1 tvg-id="E4.uk" tvg-name="E4" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",E4
 http://94.130.33.171:8089/27/index.m3u8
+
+#EXTINF:-1 tvg-id="E4.uk" tvg-name="E4" group-title="Entertainment" tvg-language="eng" tvg-quality="576p",E4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=olsp.live.dash.c4assets.com
+https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(e4)/manifest_sd.mpd
 
 #EXTINF:-1 tvg-id="EdessaTV.tr" tvg-name="Edessa TV" group-title="Entertainment" tvg-language="tur" tvg-quality="1080p",Edessa TV
 https://canli.edessatv.com/hls/stream.m3u8
@@ -1691,6 +1716,9 @@ http://88.212.7.14/live/izaura/index.m3u8
 #EXTINF:-1 tvg-id="Jade.hk" tvg-name="Jade" group-title="Entertainment" tvg-language="yue;zho" tvg-quality="1080p",Jade
 http://103.172.187.30:12000/stream/mytv/null-1/master.m3u8
 
+#EXTINF:-1 tvg-id="Jade.hk" tvg-name="Jade" group-title="Entertainment" tvg-language="yue;zho" tvg-quality="576i",Jade
+http://27.41.251.17:1080/hls/541/index.m3u8
+
 #EXTINF:-1 tvg-id="JaihindTV.in" tvg-name="Jaihind TV" group-title="Entertainment" tvg-language="mal" tvg-quality="576p",Jaihind TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/700/master.m3u8
@@ -2224,6 +2252,11 @@ https://jmp2.uk/plu-613260e4bdb71c00070d63fa.m3u8
 
 #EXTINF:-1 tvg-id="More4.uk" tvg-name="More4" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",More4
 http://94.130.33.171:8089/28/index.m3u8
+
+#EXTINF:-1 tvg-id="More4.uk" tvg-name="More4" group-title="Entertainment" tvg-language="eng" tvg-quality="576p",More4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://olsp.live.dash.c4assets.com
+https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(m4)/manifest_sd.mpd
 
 #EXTINF:-1 tvg-id="MovistarPlus.pe" tvg-name="Movistar Plus" group-title="Entertainment" tvg-language="spa" tvg-quality="576p",Movistar Plus
 http://190.108.91.206:9050/play/a0bb/index.m3u8
@@ -3737,6 +3770,9 @@ https://mumt05.tangotv.in/87NeALx2UNIQUETV/index.m3u8
 #EXTINF:-1 tvg-id="UniversTV.es" tvg-name="Univers TV" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",Univers TV
 https://cloud2.streaminglivehd.com:1936/universfaller/universfaller/playlist.m3u8
 
+#EXTINF:-1 tvg-id="UniversalReality.us" tvg-name="Universal Reality" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Universal Reality
+http://45.130.161.15:8000/play/a03h/index.m3u8
+
 #EXTINF:-1 tvg-id="UTVHD24x7.in" tvg-name="UTV HD 24x7" group-title="Entertainment" tvg-language="mal" tvg-quality="1080i",UTV HD 24x7
 https://em4qj6nedyvg-hls-live.wmncdn.net/utv/ab2de115318ae40bdd434e193a2f2e7f.sdp/playlist.m3u8
 
@@ -3942,9 +3978,6 @@ https://amg00862-amg00862c7-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-a
 
 #EXTINF:-1 tvg-id="ZeeKannada.in" tvg-name="Zee Kannada" group-title="Entertainment" tvg-language="kan" tvg-quality="1080p",Zee Kannada
 https://yuppnimresmum.akamaized.net/28072023/smil:zeekannadahd.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-
-#EXTINF:-1 tvg-id="ZeeMarathi.in" tvg-name="Zee Marathi" group-title="Entertainment" tvg-language="mar" tvg-quality="720p",Zee Marathi
-https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeMarathiHD.m3u8
 
 #EXTINF:-1 tvg-id="ZeeOne.uk" tvg-name="Zee One" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Zee One
 https://4bc5d2b3.wurl.com/v1/asia_tv_limited_zeeworld_1/ohlscdn_us/V00000001/7200/HLS/playlist.m3u8

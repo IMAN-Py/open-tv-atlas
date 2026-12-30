@@ -50,6 +50,9 @@ https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
 #EXTINF:-1 tvg-id="BeautifulLifeTV.tw" tvg-name="Beautiful Life TV" group-title="Religious" tvg-language="zho" tvg-quality="720p",Beautiful Life TV
 https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
 
+#EXTINF:-1 tvg-id="BeijingSatelliteTV.cn" tvg-name="Beijing Satellite TV" group-title="General" tvg-language="zho" tvg-quality="2160p",Beijing Satellite TV
+http://114.239.70.69:5180/TVOD/play/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864KHDR
+
 #EXTINF:-1 tvg-id="BeijingSatelliteTV.cn" tvg-name="Beijing Satellite TV" group-title="General" tvg-language="zho" tvg-quality="1080p",Beijing Satellite TV
 http://14.152.88.77/liveplay-kk.rtxapp.com/live/program/live/bjwshd/4000000/mnf.m3u8
 
@@ -262,11 +265,20 @@ https://cdn.qd.je/163189/ch8
 #EXTINF:-1 tvg-id="ChannelU.sg" tvg-name="Channel U" group-title="Entertainment" tvg-language="eng;kor;tha;zho" tvg-quality="720p",Channel U
 https://cdn.qd.je/163189/chu
 
+#EXTINF:-1 tvg-id="ChaozhouComprehensiveChannel.cn" tvg-name="Chaozhou Comprehensive Channel" group-title="Uncategorized" tvg-language="zho" tvg-quality="576i",Chaozhou Comprehensive Channel
+http://27.41.251.17:1080/hls/503/index.m3u8
+
 #EXTINF:-1 tvg-id="ChaozhouPublicChannel.cn" tvg-name="Chaozhou Public Channel" group-title="General" tvg-language="zho" tvg-quality="576i",Chaozhou Public Channel
 http://113.64.146.48:1688/hls/4/index.m3u8
 
+#EXTINF:-1 tvg-id="CHCAction.cn" tvg-name="CHC Action" group-title="Movies" tvg-language="zho" tvg-quality="576i",CHC Action
+http://27.41.251.17:1080/hls/523/index.m3u8
+
 #EXTINF:-1 tvg-id="CHCAction.cn" tvg-name="CHC Action" group-title="Movies" tvg-language="zho" tvg-quality="1080p",CHC Action
 http://39.134.19.68/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226465/index.m3u8
+
+#EXTINF:-1 tvg-id="CHCHomeTheater.cn" tvg-name="CHC Home Theater" group-title="Uncategorized" tvg-language="zho" tvg-quality="576i",CHC Home Theater
+http://27.41.251.17:1080/hls/525/index.m3u8
 
 #EXTINF:-1 tvg-id="CHCHomeTheater.cn" tvg-name="CHC Home Theater" group-title="Uncategorized" tvg-language="zho" tvg-quality="1080p",CHC Home Theater
 http://39.134.19.153/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226462/index.m3u8
@@ -401,6 +413,9 @@ http://120.39.52.202:5140/福建综合
 #EXTINF:-1 tvg-id="FujianStraitsTV.cn" tvg-name="Fujian Straits TV" group-title="General" tvg-language="zho" tvg-quality="576i",Fujian Straits TV
 http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
 
+#EXTINF:-1 tvg-id="GlobalTravelChannel.cn" tvg-name="Global Travel Channel" group-title="Travel" tvg-language="zho" tvg-quality="576i",Global Travel Channel
+http://120.76.248.139/live/bfgd/4200000147.m3u8
+
 #EXTINF:-1 tvg-id="GodStandsKidsClubTV.pk" tvg-name="God Stands Kids Club TV" group-title="Kids;Religious" tvg-language="zho" tvg-quality="480i",God Stands Kids Club TV
 https://online.godstands.tv:5443/WebRTCApp/streams/KidsChinese.m3u8
 
@@ -514,6 +529,9 @@ http://streamipcf.akamaized.net/live/_definst_/smil:liveabr.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Jade.hk" tvg-name="Jade" group-title="Entertainment" tvg-language="yue;zho" tvg-quality="1080p",Jade
 http://103.172.187.30:12000/stream/mytv/null-1/master.m3u8
+
+#EXTINF:-1 tvg-id="Jade.hk" tvg-name="Jade" group-title="Entertainment" tvg-language="yue;zho" tvg-quality="576i",Jade
+http://27.41.251.17:1080/hls/541/index.m3u8
 
 #EXTINF:-1 tvg-id="JiangsuCityChannel.cn" tvg-name="Jiangsu City Channel" group-title="General" tvg-language="zho" tvg-quality="576p",Jiangsu City Channel
 http://183.207.248.71/gitv/live1/G_JSCS/G_JSCS

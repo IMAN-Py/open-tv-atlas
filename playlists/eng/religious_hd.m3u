@@ -26,9 +26,6 @@ https://mediaserver.abnvideos.com/streams/abnbiblemovies.m3u8
 #EXTINF:-1 tvg-id="AhlulbaytTV.uk" tvg-name="Ahlulbayt TV" group-title="Religious" tvg-language="eng" tvg-quality="1080p",Ahlulbayt TV
 https://cd198.anystream.uk:8082/hls/abtv3ng/index.m3u8
 
-#EXTINF:-1 tvg-id="AhlulbaytTV.uk" tvg-name="Ahlulbayt TV" group-title="Religious" tvg-language="eng" tvg-quality="1080p",Ahlulbayt TV
-https://cdn5.iqsat.net/iqb02/35fae546b99b61a038d52353487e8190.sdp/playlist.m3u8
-
 #EXTINF:-1 tvg-id="AlmagdTVMiddleEast.us" tvg-name="Almagd TV Middle East" group-title="Religious" tvg-language="ara;eng" tvg-quality="1080p",Almagd TV Middle East
 https://597f64b67707a.streamlock.net/almagd.tv/almagd.smil/playlist.m3u8
 
@@ -365,6 +362,9 @@ https://livecdn.live247stream.com/joshua/tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="JustGospelTV.za" tvg-name="JustGospel TV" group-title="Religious" tvg-language="eng" tvg-quality="720p",JustGospel TV
 https://tv.justgospelrtv.co.za/hls/stream.m3u8
+
+#EXTINF:-1 tvg-id="KTVEnglish.de" tvg-name="K-TV English" group-title="Religious" tvg-language="eng" tvg-quality="1080p",K-TV English
+https://hlspackager.akamaized.net/live/DB/0512_KTV_HB13_05/HLS/0512_KTV_HB13_05.m3u8
 
 #EXTINF:-1 tvg-id="KBSV231.us" tvg-name="KBSV 23.1" group-title="General;Religious" tvg-language="aii;eng" tvg-quality="720p",KBSV 23.1
 http://66.242.170.53/hls/live/temp/index.m3u8

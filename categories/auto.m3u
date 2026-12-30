@@ -51,6 +51,9 @@ https://amg00136-wbd-amg00136c57-vizio-us-8927.playouts.now.amagi.tv/playlist.m3
 #EXTINF:-1 tvg-id="DiscoveryTurboLatinAmerica.us" tvg-name="Discovery Turbo Latin America" group-title="Auto" tvg-language="spa" tvg-quality="1080p",Discovery Turbo Latin America
 http://38.134.250.110:8000/play/a01y/index.m3u8
 
+#EXTINF:-1 tvg-id="FastTV.us" tvg-name="Fast TV" group-title="Auto" tvg-language="eng" tvg-quality="720p",Fast TV
+https://live-manifest.production-public.tubi.io/live/e7be5ad5-9044-4151-95d4-a9aae10ab0a5/playlist.m3u8
+
 #EXTINF:-1 tvg-id="FierroaFondoTV.us" tvg-name="Fierro a Fondo TV" group-title="Auto" tvg-language="spa" tvg-quality="1080p",Fierro a Fondo TV
 http://45.70.201.81:8000/play/a00x/index.m3u8
 

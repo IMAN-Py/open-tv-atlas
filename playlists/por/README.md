@@ -4,7 +4,7 @@
 
 Find free Portuguese live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**421 channels · 560 stream entries**
+**424 channels · 563 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 560 | `https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u` |
-| HD | 449 | `https://iman-py.github.io/open-tv-atlas/playlists/por/hd.m3u` |
-| SD / unknown | 111 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sd.m3u` |
+| All channels | 563 | `https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u` |
+| HD | 450 | `https://iman-py.github.io/open-tv-atlas/playlists/por/hd.m3u` |
+| SD / unknown | 113 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -27,7 +27,7 @@ Each list combines this language with a source category. Counts are stream entri
 | --- | ---: | ---: | --- |
 | Sports | 16 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sports.m3u` |
 | Movies | 36 | 37 | `https://iman-py.github.io/open-tv-atlas/playlists/por/movies.m3u` |
-| News | 27 | 41 | `https://iman-py.github.io/open-tv-atlas/playlists/por/news.m3u` |
+| News | 28 | 42 | `https://iman-py.github.io/open-tv-atlas/playlists/por/news.m3u` |
 | Music | 17 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/por/music.m3u` |
 | Kids | 29 | 42 | `https://iman-py.github.io/open-tv-atlas/playlists/por/kids.m3u` |
 | Documentary | 11 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/por/documentary.m3u` |
@@ -42,7 +42,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 8 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/por/culture.m3u` |
 | Education | 21 | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/por/education.m3u` |
 | Family | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/por/family.m3u` |
-| General | 89 | 115 | `https://iman-py.github.io/open-tv-atlas/playlists/por/general.m3u` |
+| General | 91 | 117 | `https://iman-py.github.io/open-tv-atlas/playlists/por/general.m3u` |
 | Legislative | 8 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/por/legislative.m3u` |
 | Lifestyle | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/por/lifestyle.m3u` |
 | Outdoor | 7 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/por/outdoor.m3u` |
@@ -147,6 +147,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | ESPN | ESPN.br | 1080p, 720p | 2 |
 | ESPN 3 | ESPN3.br | 1080p, 720p | 2 |
 | ESPN 4 | ESPN4.br | 1080p | 1 |
+| Eurochannel | Eurochannel.uk | 576i | 1 |
 | Euronews Portuguese | EuronewsPortuguese.fr | 720p | 3 |
 | Eurosport 1 | Eurosport1.fr | 576i | 1 |
 | Eurosport 2 | Eurosport2.fr | 576i | 1 |
@@ -213,6 +214,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Naruto | Naruto.us | 480i | 1 |
 | NatureTime | NatureTime.ca | 720p | 1 |
 | NCIS | NCIS.us | 720p | 1 |
+| NERY TV | NERYTV.br | 360p | 1 |
 | Nick Jr. Club | NickJrClub.us | 720p | 1 |
 | Nickelodeon | Nickelodeon.br | 480p | 1 |
 | Nickelodeon Classico | NickelodeonClassico.us | 720p | 1 |
@@ -356,6 +358,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Tastemade Brasil | TastemadeBrasil.us | 720p | 1 |
 | TBS | TBS.us | 360p, 480p, 720p | 4 |
 | TCM 10 HD | TCM10HD.br | 1080p | 1 |
+| TCM Latin America | TCMLatinAmerica.us | 1306p | 1 |
 | Telecine Action | TelecineAction.br | 1080p | 1 |
 | Telecine Cult | TelecineCult.br | 480i | 1 |
 | Telecine Fun | TelecineFun.br | 480i | 1 |

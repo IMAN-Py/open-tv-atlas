@@ -82,6 +82,9 @@ https://9laloma.tv/live.m3u8
 #EXTINF:-1 tvg-id="APunt.es" tvg-name="A Punt" group-title="General;Public" tvg-language="cat;spa" tvg-quality="720p",A Punt
 https://fastly.live.brightcove.com/1846756479408303045/eu-central-1/6057955885001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiZWFxNWh4LmVncmVzcy53YzQ3bTEiLCJhY2NvdW50X2lkIjoiNjA1Nzk1NTg4NTAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU3OTU1ODg1MDAxIl0sImp0aSI6IjE4NDY3NTY0Nzk0MDgzMDMwNDUifQ.o6wb_VA-TVxl3ERgr7FKLlaTjY7smErmsf73QAydySE/playlist-hls-dvr.m3u8
 
+#EXTINF:-1 tvg-id="APlusGuate.gt" tvg-name="A+ Guate" group-title="General" tvg-language="spa" tvg-quality="480i",A+ Guate
+http://45.130.161.15:8000/play/a012/index.m3u8
+
 #EXTINF:-1 tvg-id="A7TV.do" tvg-name="A7 TV" group-title="General" tvg-language="spa" tvg-quality="720p",A7 TV
 https://183.giatvcdn.com/ssh101/ssh101/a7tvjarabacoa/playlist.m3u8
 
@@ -222,6 +225,9 @@ http://200.115.120.1:8000/play/ca018/index.m3u8
 
 #EXTINF:-1 tvg-id="Antena3Internacional.es" tvg-name="Antena 3 Internacional" group-title="General" tvg-language="spa" tvg-quality="480p",Antena 3 Internacional
 http://200.115.96.61:9090/play/a0ie/index.m3u8
+
+#EXTINF:-1 tvg-id="Antena3Internacional.es" tvg-name="Antena 3 Internacional" group-title="General" tvg-language="spa" tvg-quality="1080p",Antena 3 Internacional
+http://45.130.161.15:8000/play/a00c/index.m3u8
 
 #EXTINF:-1 tvg-id="Antena7.do" tvg-name="Antena 7" group-title="General" tvg-language="spa" tvg-quality="576p",Antena 7
 https://d1jagpxpm5efql.cloudfront.net/1_3/index.m3u8
@@ -436,9 +442,6 @@ https://hls.tvabierta.net/hls/boliviatv.m3u8
 
 #EXTINF:-1 tvg-id="Bolivision.bo" tvg-name="Bolivision" group-title="General" tvg-language="spa" tvg-quality="1080p",Bolivision
 http://190.181.61.93:8000/play/a00j/index.m3u8
-
-#EXTINF:-1 tvg-id="Bolivision.bo" tvg-name="Bolivision" group-title="General" tvg-language="spa" tvg-quality="1080p",Bolivision
-http://200.50.155.180:8010/play/BOLIVISIONHD/index.m3u8
 
 #EXTINF:-1 tvg-id="BonaoTV.do" tvg-name="Bonao TV" group-title="General" tvg-language="spa" tvg-quality="720p",Bonao TV
 https://tele-stream.telecasa.net/live/st2/bonaotv-hd/index.m3u8
@@ -702,6 +705,9 @@ https://5caf24a595d94.streamlock.net:1937/8110/8110/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Canal4ManchaCentro.es" tvg-name="Canal 4 Mancha Centro" group-title="General" tvg-language="spa" tvg-quality="720p",Canal 4 Mancha Centro
 https://5924d3ad0efcf.streamlock.net/canal4/canal4live/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Canal4RD.do" tvg-name="Canal 4 RD" group-title="General" tvg-language="spa" tvg-quality="480i",Canal 4 RD
+http://45.130.161.15:8000/play/a03z/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal4RD.do" tvg-name="Canal 4 RD" group-title="General" tvg-language="spa" tvg-quality="1080p",Canal 4 RD
 https://cdn.protvradiostream.com/canal4rd-1/ngrp:canal4rd-1_all/playlist.m3u8
@@ -1573,6 +1579,9 @@ https://cdn1.etbon.eus/etb2/index.m3u8
 #EXTINF:-1 tvg-id="ETBEvents1.es" tvg-name="ETB Events 1" group-title="General;Public" tvg-language="eus;spa" tvg-quality="1080p",ETB Events 1
 https://cdn1.etbon.eus/oc1/index.m3u8
 
+#EXTINF:-1 tvg-id="Eurochannel.uk" tvg-name="Eurochannel" group-title="General" tvg-language="eng;por;spa" tvg-quality="576i",Eurochannel
+http://45.130.161.15:8000/play/a019/index.m3u8
+
 #EXTINF:-1 tvg-id="EvolucionTV.pe" tvg-name="Evolucion TV" group-title="General" tvg-language="spa" tvg-quality="576p",Evolucion TV
 https://edgectc.com/CTC_SAN_RAFAEL/index.m3u8
 
@@ -1581,6 +1590,9 @@ https://5ca9af4645e15.streamlock.net/teleradio/smil:teleradio.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Extra86TV.do" tvg-name="Extra 86 TV" group-title="General" tvg-language="spa" tvg-quality="720p",Extra 86 TV
 https://video-eu1.streamerr.co/hls/sb77f834a54/live.m3u8
+
+#EXTINF:-1 tvg-id="ExtraTV42.cr" tvg-name="Extra TV 42" group-title="General" tvg-language="spa" tvg-quality="1080p",Extra TV 42
+http://45.130.161.15:8000/play/a00r/index.m3u8
 
 #EXTINF:-1 tvg-id="F10HD.bo" tvg-name="F10 HD" group-title="General" tvg-language="spa" tvg-quality="1080p",F10 HD
 https://tv2.bitstreaming.net:3235/multi_live/play.m3u8
@@ -3265,6 +3277,9 @@ https://ticsbalancer.ticsecuador.com.ec:4444/TeleSucesos/streams/UIO-HD_adaptive
 #EXTINF:-1 tvg-id="TelesystemTV.pe" tvg-name="Telesystem TV" group-title="General" tvg-language="spa" tvg-quality="720p",Telesystem TV
 https://live-evg5.tv360.bitel.com.pe/bitel/telesystemSRT/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Teletica7.cr" tvg-name="Teletica 7" group-title="General" tvg-language="spa" tvg-quality="480i",Teletica 7
+http://45.130.161.15:8000/play/a02g/index.m3u8
+
 #EXTINF:-1 tvg-id="Teleunion.do" tvg-name="Teleunion" group-title="General" tvg-language="spa" tvg-quality="1080p",Teleunion
 #EXTVLCOPT:http-referrer=https://teleuniontvrd.com/portal/
 http://server2grupocam.com:1945/teleunion/TU/playlist.m3u8
@@ -3423,6 +3438,9 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/82.m3u8
 #EXTINF:-1 tvg-id="Trece.py" tvg-name="Trece" group-title="General" tvg-language="spa" tvg-quality="576i",Trece
 https://tv.mitvparaguay.com/hls?id=trece&type=hls
 
+#EXTINF:-1 tvg-id="TreceCostaRicaTelevision.cr" tvg-name="Trece Costa Rica Television" group-title="General" tvg-language="spa" tvg-quality="1080p",Trece Costa Rica Television
+http://45.130.161.15:8000/play/a00q/index.m3u8
+
 #EXTINF:-1 tvg-id="Trivision36.cr" tvg-name="Trivision 36" group-title="General" tvg-language="spa" tvg-quality="720p",Trivision 36
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 #EXTVLCOPT:http-referrer=https://player.instantvideocloud.net/
@@ -3472,6 +3490,9 @@ https://video.hostingcaaguazu.com:19360/tvcanindeyu/tvcanindeyu.m3u8
 
 #EXTINF:-1 tvg-id="TVCentroHD.hn" tvg-name="TV Centro HD" group-title="General" tvg-language="spa" tvg-quality="720p",TV Centro HD
 https://cloud2.streaminglivehd.com:1936/8032/8032/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVChile.cl" tvg-name="TV Chile" group-title="General" tvg-language="spa" tvg-quality="480i",TV Chile
+http://45.130.161.15:8000/play/a00d/index.m3u8
 
 #EXTINF:-1 tvg-id="TVChile.cl" tvg-name="TV Chile" group-title="General" tvg-language="spa" tvg-quality="1080p",TV Chile
 https://streaming.onnethn.com/TV_CHILE/index.m3u8
@@ -3734,14 +3755,8 @@ http://168.228.44.241:9997/play/a09e/index.m3u8
 #EXTINF:-1 tvg-id="UniMas.us" tvg-name="UniMas" group-title="General" tvg-language="spa" tvg-quality="1080p",UniMas
 https://streaming-live-fcdn.api.prd.univisionnow.com/kftr/kftr.isml/hls/kftr.m3u8
 
-#EXTINF:-1 tvg-id="UniMas.us" tvg-name="UniMas" group-title="General" tvg-language="spa" tvg-quality="1080p",UniMas
-https://streaming-live-fcdn.api.prd.univisionnow.com/kuvn/kuvn.isml/hls/kuvn.m3u8
-
 #EXTINF:-1 tvg-id="UniMas.us" tvg-name="UniMas" group-title="General" tvg-language="spa" tvg-quality="720p",UniMas
 https://streaming-live-fcdn.api.prd.univisionnow.com/wfut/wfut.isml/hls/wfut.m3u8
-
-#EXTINF:-1 tvg-id="UniMas.us" tvg-name="UniMas" group-title="General" tvg-language="spa" tvg-quality="1080p",UniMas
-https://streaming-live-fcdn.api.prd.univisionnow.com/wxtv/wxtv.isml/hls/wxtv.m3u8
 
 #EXTINF:-1 tvg-id="UniMas.us" tvg-name="UniMas" group-title="General" tvg-language="spa" tvg-quality="720p",UniMas
 https://streaming.onnethn.com/UNIMAS/index.m3u8
@@ -3787,6 +3802,9 @@ http://168.228.44.241:9997/play/a09d/index.m3u8
 https://streaming-live-fcdn.api.prd.univisionnow.com/kmex/kmex.isml/hls/kmex.m3u8
 
 #EXTINF:-1 tvg-id="Univision.us" tvg-name="Univision" group-title="General" tvg-language="spa" tvg-quality="1080p",Univision
+https://streaming-live-fcdn.api.prd.univisionnow.com/kuvn/kuvn.isml/hls/kuvn.m3u8
+
+#EXTINF:-1 tvg-id="Univision.us" tvg-name="Univision" group-title="General" tvg-language="spa" tvg-quality="1080p",Univision
 https://streaming-live-fcdn.api.prd.univisionnow.com/unieast/unieast.isml/hls/unieast.m3u8
 
 #EXTINF:-1 tvg-id="Univision.us" tvg-name="Univision" group-title="General" tvg-language="spa" tvg-quality="1080p",Univision
@@ -3794,6 +3812,9 @@ https://streaming-live-fcdn.api.prd.univisionnow.com/uniwest/uniwest.isml/hls/un
 
 #EXTINF:-1 tvg-id="Univision.us" tvg-name="Univision" group-title="General" tvg-language="spa" tvg-quality="1080p",Univision
 https://streaming-live-fcdn.api.prd.univisionnow.com/wltv/wltv.isml/hls/wltv.m3u8
+
+#EXTINF:-1 tvg-id="Univision.us" tvg-name="Univision" group-title="General" tvg-language="spa" tvg-quality="1080p",Univision
+https://streaming-live-fcdn.api.prd.univisionnow.com/wxtv/wxtv.isml/hls/wxtv.m3u8
 
 #EXTINF:-1 tvg-id="Univision.us" tvg-name="Univision" group-title="General" tvg-language="spa" tvg-quality="2160p",Univision
 #EXTVLCOPT:http-referrer=http://tv.univision.com/player/channel/univision-chicago

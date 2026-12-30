@@ -74,6 +74,9 @@ http://88.212.15.50/live/mb_sexy/index.m3u8
 #EXTVLCOPT:http-referrer=https://muzzone.tv/
 https://streams.adapto.kz/hls/live/muzzone/main_stream.m3u8
 
+#EXTINF:-1 tvg-id="Myx.ph" tvg-name="Myx" group-title="Music" tvg-language="eng" tvg-quality="480i",Myx
+https://tinyurl.com/MYXTVPH
+
 #EXTINF:-1 tvg-id="NOWRock.uk" tvg-name="NOW Rock" group-title="Music" tvg-language="eng" tvg-quality="480p",NOW Rock
 https://lightning-now90s-rakuten.amagi.tv/playlist.m3u8
 

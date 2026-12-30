@@ -370,6 +370,9 @@ http://190.83.2.182:8090/ESPN3/index.m3u8
 #EXTINF:-1 tvg-id="ESPN4.br" tvg-name="ESPN 4" group-title="Sports" tvg-language="por" tvg-quality="1080p",ESPN 4
 http://181.78.197.59:8000/play/a07n/index.m3u8
 
+#EXTINF:-1 tvg-id="Eurochannel.uk" tvg-name="Eurochannel" group-title="General" tvg-language="eng;por;spa" tvg-quality="576i",Eurochannel
+http://45.130.161.15:8000/play/a019/index.m3u8
+
 #EXTINF:-1 tvg-id="EuronewsPortuguese.fr" tvg-name="Euronews Portuguese" group-title="News" tvg-language="por" tvg-quality="720p",Euronews Portuguese
 https://6e52fb8b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c1BvcnR1Z3Vlc19ITFM/playlist.m3u8
 
@@ -608,6 +611,9 @@ https://jmp2.uk/plu-681ba2ad93d3d19bcab47433.m3u8
 
 #EXTINF:-1 tvg-id="NCIS.us" tvg-name="NCIS" group-title="Series" tvg-language="por" tvg-quality="720p",NCIS
 https://jmp2.uk/plu-63eb9fdda995710008991c54.m3u8
+
+#EXTINF:-1 tvg-id="NERYTV.br" tvg-name="NERY TV" group-title="General;News" tvg-language="por" tvg-quality="360p",NERY TV
+https://stmv8.samcast.com.br/neryfm/neryfm/playlist.m3u8
 
 #EXTINF:-1 tvg-id="NickJrClub.us" tvg-name="Nick Jr. Club" group-title="Kids" tvg-language="por" tvg-quality="720p",Nick Jr. Club
 https://jmp2.uk/plu-6824ce95f09106f4b18f4114.m3u8
@@ -1170,6 +1176,9 @@ https://turnerlive.warnermediacdn.com/hls/live/2023174/tbswest/slate/VIDEO_4_106
 
 #EXTINF:-1 tvg-id="TCM10HD.br" tvg-name="TCM 10 HD" group-title="News" tvg-language="por" tvg-quality="1080p",TCM 10 HD
 https://live.tcm10.com.br/tcm10hd/stream.m3u8
+
+#EXTINF:-1 tvg-id="TCMLatinAmerica.us" tvg-name="TCM Latin America" group-title="Uncategorized" tvg-language="por" tvg-quality="1306p",TCM Latin America
+https://cdn-1.netplaygo.com.br/TCM/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TelecineAction.br" tvg-name="Telecine Action" group-title="Movies" tvg-language="por" tvg-quality="1080p",Telecine Action
 http://46.151.196.223:14326

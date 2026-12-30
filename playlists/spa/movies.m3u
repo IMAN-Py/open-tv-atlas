@@ -16,6 +16,9 @@ https://stream-cdn-iad.vaughnsoft.net/play/live_a_neflix01.flv
 #EXTINF:-1 tvg-id="Atrescine.es" tvg-name="Atrescine" group-title="Movies" tvg-language="spa" tvg-quality="1080i",Atrescine
 http://138.59.177.78:9999/play/a0fv/index.m3u8
 
+#EXTINF:-1 tvg-id="Atrescine.es" tvg-name="Atrescine" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Atrescine
+http://45.130.161.15:8000/play/a00u/index.m3u8
+
 #EXTINF:-1 tvg-id="AuroraMediaFilms.gt" tvg-name="Aurora Media Films" group-title="Movies" tvg-language="spa" tvg-quality="720p",Aurora Media Films
 https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8
 
@@ -84,6 +87,9 @@ https://streaming.onnethn.com/CINE_MEXICANO/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CinePremiere.us" tvg-name="Cine Premiere" group-title="Movies" tvg-language="spa" tvg-quality="480i",Cine Premiere
 https://jmp2.uk/plu-5cf968040ab7d8f181e6a68b.m3u8
+
+#EXTINF:-1 tvg-id="CinePremium.us" tvg-name="Cine Premium" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Cine Premium
+http://45.130.161.15:8000/play/a031/index.m3u8
 
 #EXTINF:-1 tvg-id="CinePremium.us" tvg-name="Cine Premium" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Cine Premium
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinepremium.stream/playlist.m3u8
@@ -168,6 +174,12 @@ http://200.115.120.1:8000/play/ca030/index.m3u8
 
 #EXTINF:-1 tvg-id="DePeliculaUS.us" tvg-name="De Pelicula US" group-title="Movies" tvg-language="spa" tvg-quality="720p",De Pelicula US
 http://138.121.15.230:9002/DEPELICULA/index.m3u8
+
+#EXTINF:-1 tvg-id="DHE.co" tvg-name="DHE" group-title="Movies" tvg-language="spa" tvg-quality="480i",DHE
+http://45.130.161.15:8000/play/a00t/index.m3u8
+
+#EXTINF:-1 tvg-id="DHE.co" tvg-name="DHE" group-title="Movies" tvg-language="spa" tvg-quality="1080p",DHE
+http://45.130.161.15:8000/play/a02r/index.m3u8
 
 #EXTINF:-1 tvg-id="FilmArts.ar" tvg-name="Film & Arts" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Film & Arts
 http://200.115.120.1:8000/play/ca131/index.m3u8
@@ -399,6 +411,9 @@ http://15.204.246.24:8080/STARCHANNELHD/index.m3u8
 
 #EXTINF:-1 tvg-id="StarChannelLatinAmerica.us" tvg-name="Star Channel Latin America" group-title="Movies;Series" tvg-language="spa" tvg-quality="1080p",Star Channel Latin America
 http://38.250.174.39:8199/play/a03k/index.m3u8
+
+#EXTINF:-1 tvg-id="StarChannelLatinAmerica.us" tvg-name="Star Channel Latin America" group-title="Movies;Series" tvg-language="spa" tvg-quality="480i",Star Channel Latin America
+http://45.130.161.15:8000/play/a044/index.m3u8
 
 #EXTINF:-1 tvg-id="StarChannelLatinAmerica.us" tvg-name="Star Channel Latin America" group-title="Movies;Series" tvg-language="spa" tvg-quality="480i",Star Channel Latin America
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8

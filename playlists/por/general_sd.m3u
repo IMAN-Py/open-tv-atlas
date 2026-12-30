@@ -14,6 +14,9 @@ https://play.redecinturaoverde.com.br/playlist.m3u8
 #EXTINF:-1 tvg-id="CulturaPara.br" tvg-name="Cultura Para" group-title="General" tvg-language="por" tvg-quality="480p",Cultura Para
 http://www.portalcultura.com.br/playerhtml/funtelpa/tv_funtelpa/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Eurochannel.uk" tvg-name="Eurochannel" group-title="General" tvg-language="eng;por;spa" tvg-quality="576i",Eurochannel
+http://45.130.161.15:8000/play/a019/index.m3u8
+
 #EXTINF:-1 tvg-id="EUTV.br" tvg-name="EUTV" group-title="General" tvg-language="por" tvg-quality="480i",EUTV
 https://video01.logicahost.com.br/ypetv/ypetv/playlist.m3u8
 
@@ -22,6 +25,9 @@ https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="MBCBrasilTV.br" tvg-name="MBC Brasil TV" group-title="General" tvg-language="por" tvg-quality="576i",MBC Brasil TV
 https://play.mbcbrasil.tv.br/playlist.m3u8
+
+#EXTINF:-1 tvg-id="NERYTV.br" tvg-name="NERY TV" group-title="General;News" tvg-language="por" tvg-quality="360p",NERY TV
+https://stmv8.samcast.com.br/neryfm/neryfm/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ODiaTV.br" tvg-name="O Dia TV" group-title="General" tvg-language="por" tvg-quality="450p",O Dia TV
 https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8

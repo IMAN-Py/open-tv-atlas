@@ -72,9 +72,6 @@ https://cdn2.in/7xPunjabihls/live.m3u8
 #EXTINF:-1 tvg-id="88Stereo.cr" tvg-name="88 Stereo" group-title="Music" tvg-language="spa" tvg-quality="720p",88 Stereo
 http://k3.usastreams.com/CableLatino/88stereo/playlist.m3u8
 
-#EXTINF:-1 tvg-id="8XM.pk" tvg-name="8XM" group-title="Music" tvg-language="urd" tvg-quality="1080p",8XM
-https://cdn4.mjunoon.tv:8087/streamtest/131M/chunks.m3u8
-
 #EXTINF:-1 tvg-id="981PearlFM.sx" tvg-name="98.1 Pearl FM" group-title="Music" tvg-language="eng" tvg-quality="720p",98.1 Pearl FM
 https://live2.tensila.com/pearl-v-1.pearlfm/hls/live/mystream.m3u8
 
@@ -356,10 +353,6 @@ https://livestream2.bokradio.co.za/hls/Bok5c.m3u8
 
 #EXTINF:-1 tvg-id="BoogleBollywood.in" tvg-name="Boogle Bollywood" group-title="Music" tvg-language="hin" tvg-quality="720p",Boogle Bollywood
 https://yuppnimrestreammum.akamaized.net/181224/smil:bogglebollywood.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-
-#EXTINF:-1 tvg-id="BoomTV.ro" tvg-name="Boom TV" group-title="Music" tvg-language="ron" tvg-quality="1080p",Boom TV
-#EXTVLCOPT:http-referrer=https://tvboom.ro/
-https://tvboom.ro/live-tv/live.m3u8
 
 #EXTINF:-1 tvg-id="BotflixRadioo.us" tvg-name="Botflix Radioo" group-title="Music" tvg-language="eng" tvg-quality="1080p",Botflix Radioo
 https://hls.botflix.tv/radioo/index.m3u8
@@ -1173,6 +1166,9 @@ https://streaming.magentamusik.de/csm/573870/magentamusik1/index.m3u8
 #EXTINF:-1 tvg-id="MagicTV.bg" tvg-name="Magic TV" group-title="Music" tvg-language="bul" tvg-quality="720p",Magic TV
 https://bss1.neterra.tv/magictv/magictv.m3u8
 
+#EXTINF:-1 tvg-id="MagicTV.ro" tvg-name="Magic TV" group-title="Music" tvg-language="ron" tvg-quality="1080i",Magic TV
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444200
+
 #EXTINF:-1 tvg-id="MagicTV.ro" tvg-name="Magic TV" group-title="Music" tvg-language="ron" tvg-quality="720p",Magic TV
 https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8
 
@@ -1217,6 +1213,9 @@ https://mumbai-edge.smartplaytv.in/MastiMusic/index.m3u8
 
 #EXTINF:-1 tvg-id="Mastiii.in" tvg-name="Mastiii" group-title="Music" tvg-language="hin" tvg-quality="576p",Mastiii
 https://tvsen3.aynaott.com/er7jmpVF/index.m3u8
+
+#EXTINF:-1 tvg-id="MatchMusic.it" tvg-name="Match Music" group-title="Music" tvg-language="ita" tvg-quality="1080p",Match Music
+https://5a1178b42cc03.streamlock.net/MATCHMUSIC/MATCHMUSIC/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Mazzika.eg" tvg-name="Mazzika" group-title="Music" tvg-language="ara" tvg-quality="576p",Mazzika
 http://149.100.11.235:8080/Mazzika/index.m3u8
@@ -1491,6 +1490,9 @@ http://88.212.15.50/live/test_muzyka_pervogo/playlist.m3u8
 #EXTINF:-1 tvg-id="MuzzOne.kz" tvg-name="MuzzOne" group-title="Music" tvg-language="eng;kaz;rus" tvg-quality="576i",MuzzOne
 #EXTVLCOPT:http-referrer=https://muzzone.tv/
 https://streams.adapto.kz/hls/live/muzzone/main_stream.m3u8
+
+#EXTINF:-1 tvg-id="Myx.ph" tvg-name="Myx" group-title="Music" tvg-language="eng" tvg-quality="480i",Myx
+https://tinyurl.com/MYXTVPH
 
 #EXTINF:-1 tvg-id="NandePortetepeTV.py" tvg-name="Nande Portetepe TV" group-title="Music" tvg-language="spa" tvg-quality="576i",Nande Portetepe TV
 https://video.hostingcaaguazu.com:19360/nandeportetepe/nandeportetepe.m3u8
@@ -2323,6 +2325,10 @@ https://stream-13.mazana.tv/slagroriginal.m3u8s
 #EXTINF:-1 tvg-id="SlagerTV.hu" tvg-name="Slager TV" group-title="Music" tvg-language="hun" tvg-quality="576i",Slager TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/test_slager_tv_hungary_1200_atk/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SleutelstadTV.nl" tvg-name="Sleutelstad TV" group-title="Music;News" tvg-language="nld" tvg-quality="720p",Sleutelstad TV
+#EXTVLCOPT:http-referrer=https://sleutelstad.nl
+https://tv.sleutelstad.nl/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="SmartRadio.ro" tvg-name="Smart Radio" group-title="Music" tvg-language="eng;ron" tvg-quality="576p",Smart Radio
 https://streamw.m.ro/Regie/radio.stream/chunklist.m3u8

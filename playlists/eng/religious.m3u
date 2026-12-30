@@ -32,9 +32,6 @@ https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_014/Stream/playlist.m3u
 #EXTINF:-1 tvg-id="AhlulbaytTV.uk" tvg-name="Ahlulbayt TV" group-title="Religious" tvg-language="eng" tvg-quality="1080p",Ahlulbayt TV
 https://cd198.anystream.uk:8082/hls/abtv3ng/index.m3u8
 
-#EXTINF:-1 tvg-id="AhlulbaytTV.uk" tvg-name="Ahlulbayt TV" group-title="Religious" tvg-language="eng" tvg-quality="1080p",Ahlulbayt TV
-https://cdn5.iqsat.net/iqb02/35fae546b99b61a038d52353487e8190.sdp/playlist.m3u8
-
 #EXTINF:-1 tvg-id="AkaalChannel.uk" tvg-name="Akaal Channel" group-title="Religious" tvg-language="eng;pan" tvg-quality="396p",Akaal Channel
 https://cdn-globecast.akamaized.net/live/eds/akaal_tv/hls1_smart_akaal/akaal_tv.m3u8
 
@@ -473,6 +470,9 @@ https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m
 https://livecdn.live247stream.com/isaac/tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="IslamChannel.uk" tvg-name="Islam Channel" group-title="Religious" tvg-language="eng" tvg-quality="576p",Islam Channel
+https://dtfe3weh30eb8.cloudfront.net/out/v1/islamchannel/islamtv-english/hls-ts/index.m3u8
+
+#EXTINF:-1 tvg-id="IslamChannel.uk" tvg-name="Islam Channel" group-title="Religious" tvg-language="eng" tvg-quality="576p",Islam Channel
 https://live.islamchannel.tv/live11/islamtv_english/bitrate1.isml/live.m3u8
 
 #EXTINF:-1 tvg-id="ItIsWrittenTV.us" tvg-name="It Is Written TV" group-title="Religious" tvg-language="eng" tvg-quality="1080p",It Is Written TV
@@ -516,6 +516,9 @@ https://jtbsclassic.dpdns.org/live.m3u8
 
 #EXTINF:-1 tvg-id="JustGospelTV.za" tvg-name="JustGospel TV" group-title="Religious" tvg-language="eng" tvg-quality="720p",JustGospel TV
 https://tv.justgospelrtv.co.za/hls/stream.m3u8
+
+#EXTINF:-1 tvg-id="KTVEnglish.de" tvg-name="K-TV English" group-title="Religious" tvg-language="eng" tvg-quality="1080p",K-TV English
+https://hlspackager.akamaized.net/live/DB/0512_KTV_HB13_05/HLS/0512_KTV_HB13_05.m3u8
 
 #EXTINF:-1 tvg-id="KBSV231.us" tvg-name="KBSV 23.1" group-title="General;Religious" tvg-language="aii;eng" tvg-quality="720p",KBSV 23.1
 http://66.242.170.53/hls/live/temp/index.m3u8

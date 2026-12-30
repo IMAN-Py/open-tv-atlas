@@ -34,6 +34,9 @@ https://streams.tangotv.in/ALJAZEERAHD/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="AL24News.dz" tvg-name="AL24 News" group-title="News" tvg-language="ara;eng;fra" tvg-quality="576i",AL24 News
 https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/chunks.m3u8
 
+#EXTINF:-1 tvg-id="ANC.ph" tvg-name="ANC" group-title="News" tvg-language="eng" tvg-quality="480i",ANC
+https://tinyurl.com/ANCPinoy
+
 #EXTINF:-1 tvg-id="AnewZTV.az" tvg-name="AnewZ TV" group-title="News" tvg-language="eng" tvg-quality="576i",AnewZ TV
 http://svln.li/anewz.m3u8
 
@@ -122,7 +125,7 @@ https://p13.usnlive.com/stream/cnn.m3u8
 #EXTINF:-1 tvg-id="CNN.us" tvg-name="CNN" group-title="News" tvg-language="eng" tvg-quality="432p",CNN
 https://turnerlive.warnermediacdn.com/hls/live/2023181/toonwest/noslate/VIDEO_3_1928000.m3u8
 
-#EXTINF:-1 tvg-id="CNNHeadlines.us" tvg-name="CNN Headlines" group-title="News" tvg-language="eng" tvg-quality="576p",CNN Headlines
+#EXTINF:-1 tvg-id="CNNHeadlinesInternational.us" tvg-name="CNN Headlines International" group-title="News" tvg-language="eng" tvg-quality="576p",CNN Headlines International
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://sky-ptcn-lsai-prod.fullscreen.nz
 https://sky-ptcn-lsai-prod.fullscreen.nz/v1/manifest/af7b78f320a8da8b5b96b00dca6e4e7a96896492/sky-ptcn-prod-v1/937d5bf2-a71a-45f5-9243-b3180b19162b/4.m3u8
@@ -338,6 +341,11 @@ https://streams.tangotv.in/REPUBLICTV/ORIGIN/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 https://op-group1-swiftservehd-1.dens.tv/h/h226/index.m3u8
+
+#EXTINF:-1 tvg-id="RTENews.ie" tvg-name="RTE News" group-title="News" tvg-language="eng" tvg-quality="576p",RTE News
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=live.rte.ie
+https://live.rte.ie/live/a/channel3/channel3.isml/.mpd?dvr_window_length=30&available=1798552500&expiry=1798585200&ip=80.233.72.155&filter=systemBitrate%3C%3D7000000&token1=2e5ffcc7082a02540d291ae6521ee9ef6850ba7630272fc8741c99a74c948e54
 
 #EXTINF:-1 tvg-id="SalemNewsChannel.us" tvg-name="Salem News Channel" group-title="News" tvg-language="eng" tvg-quality="576i",Salem News Channel
 https://jmp2.uk/plu-66a7f0a78561260008c177f2.m3u8

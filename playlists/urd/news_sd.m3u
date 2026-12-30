@@ -5,6 +5,9 @@ https://cdn4.mjunoon.tv:8087/streamtest/146M/chunks.m3u8
 #EXTINF:-1 tvg-id="4TVNews.in" tvg-name="4TV News" group-title="News" tvg-language="urd" tvg-quality="576p",4TV News
 https://cdn.pishow.tv/ott/live/1007/master.m3u8
 
+#EXTINF:-1 tvg-id="AajNews.pk" tvg-name="Aaj News" group-title="News" tvg-language="urd" tvg-quality="480p",Aaj News
+https://live.msnetworks.net/aaj-news/master.m3u8
+
 #EXTINF:-1 tvg-id="ABNNews.pk" tvg-name="ABN News" group-title="News" tvg-language="urd" tvg-quality="360p",ABN News
 https://vodzong.mjunoon.tv:8087/streamtest/ABN-161/playlist.m3u8
 
@@ -38,6 +41,9 @@ https://cdn4.mjunoon.tv:8087/streamtest/111M/chunks.m3u8
 
 #EXTINF:-1 tvg-id="City41.pk" tvg-name="City 41" group-title="News" tvg-language="eng;urd" tvg-quality="576p",City 41
 http://163.61.227.29:8000/play/a02r/index.m3u8
+
+#EXTINF:-1 tvg-id="ExpressNews.pk" tvg-name="Express News" group-title="News" tvg-language="urd" tvg-quality="480p",Express News
+https://live.msnetworks.net/express-news/master.m3u8
 
 #EXTINF:-1 tvg-id="MunsifTV.in" tvg-name="Munsif TV" group-title="News" tvg-language="urd" tvg-quality="576p",Munsif TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36

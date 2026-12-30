@@ -4,7 +4,7 @@
 
 Find free Vietnamese live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**100 channels · 125 stream entries**
+**99 channels · 123 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/vie/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 125 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/all.m3u` |
-| HD | 114 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/hd.m3u` |
+| All channels | 123 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/all.m3u` |
+| HD | 112 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/hd.m3u` |
 | SD / unknown | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/sd.m3u` |
 
 <a id="categories"></a>
@@ -25,18 +25,18 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/sports.m3u` |
+| Sports | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/sports.m3u` |
 | Movies | 7 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/movies.m3u` |
 | News | 5 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/news.m3u` |
 | Music | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/music.m3u` |
 | Kids | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/kids.m3u` |
 | Series | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/series.m3u` |
-| Entertainment | 12 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/entertainment.m3u` |
+| Entertainment | 12 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/entertainment.m3u` |
 | Animation | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/animation.m3u` |
 | Culture | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/culture.m3u` |
 | Education | 3 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/education.m3u` |
 | Family | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/family.m3u` |
-| General | 28 | 36 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/general.m3u` |
+| General | 27 | 35 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/general.m3u` |
 | Lifestyle | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/lifestyle.m3u` |
 | Religious | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/religious.m3u` |
 | Science | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/science.m3u` |
@@ -72,13 +72,12 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Dien Bien TV | DienBienTV.vn | 1080p | 1 |
 | Discovery Channel Southeast Asia | DiscoveryChannelSoutheastAsia.sg | 720p | 1 |
 | Dong Nai TV 1 | DongNaiTV1.vn | 480p, 720p | 3 |
-| Dong Nai TV 2 | DongNaiTV2.vn | 1080p, 720p | 2 |
+| Dong Nai TV 2 | DongNaiTV2.vn | 720p | 1 |
 | Dong Nai TV 3 | DongNaiTV3.vn | 720p | 2 |
 | Dong Thap TV | DongThapTV.vn | 720p | 2 |
 | GEB Network | GEBNetwork.us | 1080p | 1 |
 | Gia Lai TV | GiaLaiTV.vn | 720p | 1 |
 | Ha Giang TV | HaGiangTV.vn | 720p | 1 |
-| Ha Tinh TV | HaTinhTV.vn | 720p | 1 |
 | HanoiTV1 | HanoiTV1.vn | 720p | 1 |
 | HBO Asia | HBOAsia.sg | 720p | 1 |
 | Hmong Star TV | HmongStarTV.us | 720p | 1 |

@@ -59,6 +59,9 @@ https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=978
 #EXTINF:-1 tvg-id="FunRoads.us" tvg-name="Fun Roads" group-title="Auto;Travel" tvg-language="eng" tvg-quality="720p",Fun Roads
 https://www.funroads-hls1.com/funroads.m3u8
 
+#EXTINF:-1 tvg-id="GlobalTravelChannel.cn" tvg-name="Global Travel Channel" group-title="Travel" tvg-language="zho" tvg-quality="576i",Global Travel Channel
+http://120.76.248.139/live/bfgd/4200000147.m3u8
+
 #EXTINF:-1 tvg-id="GoTraveler.us" tvg-name="GoTraveler" group-title="Travel" tvg-language="eng" tvg-quality="720p",GoTraveler
 https://amg09501-amg09501c1-klowdtv-us-2398.playouts.now.amagi.tv/playlist/amg09501-quester-gotraveler-klowdtvus/playlist.m3u8
 
@@ -159,6 +162,9 @@ https://jmp2.uk/plu-69b3db5d61e8e298254c7108.m3u8
 #EXTINF:-1 tvg-id="SpaceLivepoweredbysen.uk" tvg-name="Space Live powered by sen" group-title="Relax;Travel" tvg-language="eng" tvg-quality="1080p",Space Live powered by sen
 https://linear-1224.frequency.stream/dist/lg-uk/1224/hls/master/playlist.m3u8
 
+#EXTINF:-1 tvg-id="SunChannel.ve" tvg-name="Sun Channel" group-title="Travel" tvg-language="spa" tvg-quality="480i",Sun Channel
+http://45.130.161.15:8000/play/a01c/index.m3u8
+
 #EXTINF:-1 tvg-id="TanzaniaSafariChannel.tz" tvg-name="Tanzania Safari Channel" group-title="Travel" tvg-language="eng;swa" tvg-quality="1080p",Tanzania Safari Channel
 https://stream-134630.castr.net/5fe35eae8c53540cab83659a/live_12bb7dc0590211f1951119e8afeb4224/index.m3u8
 
@@ -222,6 +228,9 @@ http://88.212.7.14/live/parpika_hun/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
 #EXTVLCOPT:http-referrer=https://cool-tv.net/
 https://galandriel1.thobias11.cfd/papi/usergendxs3jk0s9nd.m3u8
+
+#EXTINF:-1 tvg-id="TVPaprika.ro" tvg-name="TV Paprika" group-title="Lifestyle;Travel" tvg-language="ron" tvg-quality="576i",TV Paprika
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444172
 
 #EXTINF:-1 tvg-id="TVPaprika.ro" tvg-name="TV Paprika" group-title="Lifestyle;Travel" tvg-language="ron" tvg-quality="576i",TV Paprika
 https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/papi/usergendxs3jk0s9nd.m3u8

@@ -78,6 +78,9 @@ https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://site.ecotv.co.mz/ecotv-mocambique-online
 https://streaming.ecotv.co.mz/hls/index.m3u8
 
+#EXTINF:-1 tvg-id="Eurochannel.uk" tvg-name="Eurochannel" group-title="General" tvg-language="eng;por;spa" tvg-quality="576i",Eurochannel
+http://45.130.161.15:8000/play/a019/index.m3u8
+
 #EXTINF:-1 tvg-id="EUTV.br" tvg-name="EUTV" group-title="General" tvg-language="por" tvg-quality="720p",EUTV
 https://cdn.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8
 
@@ -95,6 +98,9 @@ https://play.mbcbrasil.tv.br/playlist.m3u8
 
 #EXTINF:-1 tvg-id="MKKWebTV.br" tvg-name="MKK Web TV" group-title="General" tvg-language="por" tvg-quality="720p",MKK Web TV
 https://video01.logicahost.com.br/mkkwebtv/mkkwebtv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="NERYTV.br" tvg-name="NERY TV" group-title="General;News" tvg-language="por" tvg-quality="360p",NERY TV
+https://stmv8.samcast.com.br/neryfm/neryfm/playlist.m3u8
 
 #EXTINF:-1 tvg-id="NTV.br" tvg-name="NTV" group-title="Entertainment;General" tvg-language="por" tvg-quality="720p",NTV
 https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8

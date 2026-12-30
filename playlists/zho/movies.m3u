@@ -20,6 +20,9 @@ http://70.39.201.210/gatt?id=gat%3A%3Acccm
 #EXTINF:-1 tvg-id="CelestialMovies.hk" tvg-name="Celestial Movies" group-title="Movies" tvg-language="zho" tvg-quality="576i",Celestial Movies
 http://103.58.160.157:8278/720-CELESTIALMOVIES/playlist.m3u8
 
+#EXTINF:-1 tvg-id="CHCAction.cn" tvg-name="CHC Action" group-title="Movies" tvg-language="zho" tvg-quality="576i",CHC Action
+http://27.41.251.17:1080/hls/523/index.m3u8
+
 #EXTINF:-1 tvg-id="CHCAction.cn" tvg-name="CHC Action" group-title="Movies" tvg-language="zho" tvg-quality="1080p",CHC Action
 http://39.134.19.68/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226465/index.m3u8
 

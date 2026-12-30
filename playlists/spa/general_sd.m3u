@@ -41,6 +41,9 @@ https://streaming004.gestec-video.com/hls/7TVROTA.m3u8
 #EXTINF:-1 tvg-id="8LaMarinaTV.es" tvg-name="8 La Marina TV" group-title="General" tvg-language="spa" tvg-quality="576p",8 La Marina TV
 https://streaming005.gestec-video.com/hls/canal24.m3u8
 
+#EXTINF:-1 tvg-id="APlusGuate.gt" tvg-name="A+ Guate" group-title="General" tvg-language="spa" tvg-quality="480i",A+ Guate
+http://45.130.161.15:8000/play/a012/index.m3u8
+
 #EXTINF:-1 tvg-id="ABTVBariloche.ar" tvg-name="ABTV Bariloche" group-title="General" tvg-language="spa" tvg-quality="576i",ABTV Bariloche
 https://videostream.shockmedia.com.ar/hls/abtvbariloche/abtvbariloche.m3u8
 
@@ -155,6 +158,9 @@ https://cloud2.streaminglivehd.com:2020/hls/8036/8036.m3u8
 
 #EXTINF:-1 tvg-id="Canal3Tacural.ar" tvg-name="Canal 3 Tacural" group-title="General" tvg-language="spa" tvg-quality="576i",Canal 3 Tacural
 http://vivo.canal3tacural.com.ar:8081/hls/stream.m3u8
+
+#EXTINF:-1 tvg-id="Canal4RD.do" tvg-name="Canal 4 RD" group-title="General" tvg-language="spa" tvg-quality="480i",Canal 4 RD
+http://45.130.161.15:8000/play/a03z/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal4Teleaire.ar" tvg-name="Canal 4 Teleaire" group-title="General" tvg-language="spa" tvg-quality="576i",Canal 4 Teleaire
 https://stmvideo6.livecastv.com/canal4/canal4/playlist.m3u8
@@ -300,6 +306,9 @@ https://elche7tv.gestec-video.com/hls/canal2.m3u8
 
 #EXTINF:-1 tvg-id="EsteCanalTV.es" tvg-name="Este Canal TV" group-title="General" tvg-language="spa" tvg-quality="576p",Este Canal TV
 http://synclosdragos1.syncsolutions.es:8008/live3/emision/index.m3u8
+
+#EXTINF:-1 tvg-id="Eurochannel.uk" tvg-name="Eurochannel" group-title="General" tvg-language="eng;por;spa" tvg-quality="576i",Eurochannel
+http://45.130.161.15:8000/play/a019/index.m3u8
 
 #EXTINF:-1 tvg-id="EvolucionTV.pe" tvg-name="Evolucion TV" group-title="General" tvg-language="spa" tvg-quality="576p",Evolucion TV
 https://edgectc.com/CTC_SAN_RAFAEL/index.m3u8
@@ -620,6 +629,9 @@ https://play.once.net.ec/telerama/live.tv/538.m3u8
 #EXTVLCOPT:http-referrer=https://teleredtelevision.com/
 https://k20.usastreams.com:8081/telered/index.m3u8
 
+#EXTINF:-1 tvg-id="Teletica7.cr" tvg-name="Teletica 7" group-title="General" tvg-language="spa" tvg-quality="480i",Teletica 7
+http://45.130.161.15:8000/play/a02g/index.m3u8
+
 #EXTINF:-1 tvg-id="Teleunion.do" tvg-name="Teleunion" group-title="General" tvg-language="spa" tvg-quality="480p",Teleunion
 http://server3.prostudionetwork.com:1945/teleunion/TU/playlist.m3u8
 
@@ -679,6 +691,9 @@ https://video.hostingcaaguazu.com:19360/tvairepy/tvairepy.m3u8
 
 #EXTINF:-1 tvg-id="TVCanal72.ar" tvg-name="TV Canal 72" group-title="General" tvg-language="spa" tvg-quality="576i",TV Canal 72
 https://stmv1.voxtvhd.com.br/canal72tv2/canal72tv2/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVChile.cl" tvg-name="TV Chile" group-title="General" tvg-language="spa" tvg-quality="480i",TV Chile
+http://45.130.161.15:8000/play/a00d/index.m3u8
 
 #EXTINF:-1 tvg-id="TVFANB.ve" tvg-name="TV FANB" group-title="General" tvg-language="spa" tvg-quality="576p",TV FANB
 http://200.59.191.177:8000/play/a0le/index.m3u8

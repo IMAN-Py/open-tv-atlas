@@ -17,6 +17,11 @@ https://30a-tv.com/loomer.m3u8
 #EXTINF:-1 tvg-id="3HD.th" tvg-name="3HD" group-title="General" tvg-language="eng;tha" tvg-quality="576p",3HD
 https://live-us1.thaimomo.com/live-as/ch3hd-3/playlist.m3u8
 
+#EXTINF:-1 tvg-id="4seven.uk" tvg-name="4seven" group-title="Entertainment" tvg-language="eng" tvg-quality="576p",4seven
+#EXTVLCOPT:http-user-agent=ozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://olsp.live.dash.c4assets.com
+https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(4s)/manifest_sd.mpd
+
 #EXTINF:-1 tvg-id="5Cops.us" tvg-name="5 Cops" group-title="Series" tvg-language="eng" tvg-quality="576i",5 Cops
 https://jmp2.uk/plu-5d2c571faeb3e2738ae27933.m3u8
 
@@ -37,6 +42,9 @@ http://58.147.140.106:8000/play/a0ji/index.m3u8
 
 #EXTINF:-1 tvg-id="ABC.us" tvg-name="ABC" group-title="General" tvg-language="eng" tvg-quality="480p",ABC
 https://d2a6g6zgxepbwi.cloudfront.net/wbrz-edge/weather.stream_360p/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ABCAustralia.au" tvg-name="ABC Australia" group-title="General" tvg-language="eng" tvg-quality="576i",ABC Australia
+https://tinyurl.com/ABCAPAC
 
 #EXTINF:-1 tvg-id="ABCKids.au" tvg-name="ABC Kids" group-title="Kids" tvg-language="eng" tvg-quality="576i",ABC Kids
 https://c.mjh.nz/abc-kids.m3u8
@@ -123,7 +131,7 @@ http://88.212.7.14/live/amc_hun/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://88.212.7.14/live/test_amc_25p/playlist.m3u8
 
-#EXTINF:-1 tvg-id="AMCEurope.uk" tvg-name="AMC Europe" group-title="Movies" tvg-language="eng" tvg-quality="576i",AMC Europe
+#EXTINF:-1 tvg-id="AMCEurope.uk" tvg-name="AMC Europe" group-title="Movies" tvg-language="eng;ron" tvg-quality="576i",AMC Europe
 https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/amece/usergenrx3oq1ervvkr.m3u8
 
 #EXTINF:-1 tvg-id="AmericanHorrors.us" tvg-name="American Horrors" group-title="Movies" tvg-language="eng" tvg-quality="480p",American Horrors
@@ -131,6 +139,9 @@ http://107.167.7.162:8081/playlist/amhor/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AMusicChannel.ng" tvg-name="AMusic Channel" group-title="Music" tvg-language="eng" tvg-quality="480p",AMusic Channel
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_021/Stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ANC.ph" tvg-name="ANC" group-title="News" tvg-language="eng" tvg-quality="480i",ANC
+https://tinyurl.com/ANCPinoy
 
 #EXTINF:-1 tvg-id="Andromeda.us" tvg-name="Andromeda" group-title="Series" tvg-language="eng" tvg-quality="576i",Andromeda
 https://jmp2.uk/plu-5e8db96bccae160007c71eec.m3u8
@@ -214,9 +225,6 @@ https://cdn.whiplash.cc/whiplash-atlas/index.m3u8
 
 #EXTINF:-1 tvg-id="AtomicTV.ro" tvg-name="Atomic TV" group-title="Music" tvg-language="eng;ron" tvg-quality="360p",Atomic TV
 https://atomic.streamnet.ro/atomictv.m3u8
-
-#EXTINF:-1 tvg-id="aurLifeHD.pk" tvg-name="aurLife HD" group-title="General" tvg-language="eng;urd" tvg-quality="614p",aurLife HD
-http://124.109.47.101/hls/stream1.m3u8
 
 #EXTINF:-1 tvg-id="AviationTV.ke" tvg-name="Aviation TV" group-title="Religious" tvg-language="eng" tvg-quality="480p",Aviation TV
 http://streamer02.nbo1.angani.co:1935/aviationtv/myStream/playlist.m3u8
@@ -639,6 +647,11 @@ https://reflect-channel18vod-springfield-il-us.cablecast.tv/live-13/live/stream-
 https://d1jlnqid3sfc6m.cloudfront.net/out/v1/3fc2254c865a457c8d7fbbce227a2aae/index.m3u8
 
 #EXTINF:-1 tvg-id="Channel4.uk" tvg-name="Channel 4" group-title="General" tvg-language="eng" tvg-quality="576p",Channel 4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://olsp.live.dash.c4assets.com
+https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(c4)/manifest_sd.mpd
+
+#EXTINF:-1 tvg-id="Channel4.uk" tvg-name="Channel 4" group-title="General" tvg-language="eng" tvg-quality="576p",Channel 4
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Channel44.au" tvg-name="Channel 44" group-title="General" tvg-language="eng" tvg-quality="480p",Channel 44
@@ -711,7 +724,7 @@ https://p13.usnlive.com/stream/cnn.m3u8
 #EXTINF:-1 tvg-id="CNN.us" tvg-name="CNN" group-title="News" tvg-language="eng" tvg-quality="432p",CNN
 https://turnerlive.warnermediacdn.com/hls/live/2023181/toonwest/noslate/VIDEO_3_1928000.m3u8
 
-#EXTINF:-1 tvg-id="CNNHeadlines.us" tvg-name="CNN Headlines" group-title="News" tvg-language="eng" tvg-quality="576p",CNN Headlines
+#EXTINF:-1 tvg-id="CNNHeadlinesInternational.us" tvg-name="CNN Headlines International" group-title="News" tvg-language="eng" tvg-quality="576p",CNN Headlines International
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://sky-ptcn-lsai-prod.fullscreen.nz
 https://sky-ptcn-lsai-prod.fullscreen.nz/v1/manifest/af7b78f320a8da8b5b96b00dca6e4e7a96896492/sky-ptcn-prod-v1/937d5bf2-a71a-45f5-9243-b3180b19162b/4.m3u8
@@ -954,6 +967,11 @@ https://mumt05.tangotv.in/87NeALx2DWTV/index.m3u8
 #EXTINF:-1 tvg-id="DW.de" tvg-name="DW" group-title="News" tvg-language="eng" tvg-quality="576p",DW
 https://tvsen6.aynaott.com/Qq3s5WR2/index.m3u8
 
+#EXTINF:-1 tvg-id="E4.uk" tvg-name="E4" group-title="Entertainment" tvg-language="eng" tvg-quality="576p",E4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=olsp.live.dash.c4assets.com
+https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(e4)/manifest_sd.mpd
+
 #EXTINF:-1 tvg-id="EACNewsTV.kh" tvg-name="EAC News TV" group-title="News" tvg-language="eng" tvg-quality="576i",EAC News TV
 https://live.eac-news.com/LiveApp/streams/eacnews.m3u8
 
@@ -967,6 +985,9 @@ https://ebsonair.ebs.co.kr/plus2familypc/familypc1m/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://sky-eden-lsai-prod.fullscreen.nz
 https://sky-eden-lsai-prod.fullscreen.nz/v1/manifest/db5eac5fd0a381d9ac535832f897ecd44a6f32c9/sky-eden-prod-v1/42b13924-8352-492e-8c72-de300a27efa9/1.m3u8
+
+#EXTINF:-1 tvg-id="EDGEsport.uk" tvg-name="EDGEsport" group-title="Sports" tvg-language="eng" tvg-quality="576i",EDGEsport
+https://tinyurl.com/EDGSASIA
 
 #EXTINF:-1 tvg-id="ElRey.us" tvg-name="El Rey" group-title="Entertainment" tvg-language="eng" tvg-quality="480i",El Rey
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=1544
@@ -982,6 +1003,9 @@ http://186.33.57.100:8000/play/a15t/index.m3u8
 
 #EXTINF:-1 tvg-id="ERiTV1.er" tvg-name="ERi-TV 1" group-title="General" tvg-language="ara;eng;tig;tir" tvg-quality="576p",ERi-TV 1
 https://jmc-live.ercdn.net/eritreatv/eritreatv.m3u8
+
+#EXTINF:-1 tvg-id="Eurochannel.uk" tvg-name="Eurochannel" group-title="General" tvg-language="eng;por;spa" tvg-quality="576i",Eurochannel
+http://45.130.161.15:8000/play/a019/index.m3u8
 
 #EXTINF:-1 tvg-id="Eurosport2.fr" tvg-name="Eurosport 2" group-title="Sports" tvg-language="eng" tvg-quality="540p",Eurosport 2
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8
@@ -1051,6 +1075,11 @@ https://jmp2.uk/plu-62bdaa32a1b2fd00076693e8.m3u8
 
 #EXTINF:-1 tvg-id="FGTV.us" tvg-name="FGTV" group-title="Legislative" tvg-language="eng" tvg-quality="480i",FGTV
 https://securestream11.champds.com/LIVE/FultonCoGALIVE/FultonCoGALIVE.m3u8
+
+#EXTINF:-1 tvg-id="Film4.uk" tvg-name="Film4" group-title="Movies" tvg-language="eng" tvg-quality="576p",Film4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://olsp.live.dash.c4assets.com
+https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(f4)/manifest_sd.mpd
 
 #EXTINF:-1 tvg-id="FILMBOXPlusComedy.pl" tvg-name="FILMBOX+ Comedy" group-title="Movies" tvg-language="eng" tvg-quality="576i",FILMBOX+ Comedy
 https://nosignal1.antenaplay.ro/hls/fb-comedy-hd/index.m3u8
@@ -1183,6 +1212,9 @@ https://jmp2.uk/plu-66ba1e4446762a000855cd87.m3u8
 #EXTINF:-1 tvg-id="Glendale11AZ.us" tvg-name="Glendale 11 AZ" group-title="Legislative" tvg-language="eng" tvg-quality="360p",Glendale 11 AZ
 https://edge-f.swagit.com/live/glendaleaz/live-1-a-1/playlist.m3u8
 
+#EXTINF:-1 tvg-id="GMATV.ph" tvg-name="GMA TV" group-title="General" tvg-language="eng;tgl" tvg-quality="576p",GMA TV
+http://136.158.97.2:6610/001/2/ch00000090990000001093/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BoLvT86fM74ocVChyFS93HUytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001214&contentid=ch00000000000000001214&videoid=ch00000090990000001093&recommendtype=0&userid=1084724632836&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=FGE3OISG4KGXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
+
 #EXTINF:-1 tvg-id="GNFTV.za" tvg-name="GNF TV" group-title="Religious" tvg-language="eng" tvg-quality="576p",GNF TV
 https://oqgdrb8my4rm-hls-live.5centscdn.com/GNF02/bcea197d8b00f79cb716c6288a861000.sdp/playlist.m3u8
 
@@ -1250,6 +1282,9 @@ https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestusa/d57ffba6564caea2fee3f4085f19
 
 #EXTINF:-1 tvg-id="HauntTV.ca" tvg-name="HauntTV" group-title="Series" tvg-language="eng" tvg-quality="480i",HauntTV
 https://jmp2.uk/plu-6319f06067a3ee000708af95.m3u8
+
+#EXTINF:-1 tvg-id="HBOAsia.sg" tvg-name="HBO Asia" group-title="Movies" tvg-language="eng" tvg-quality="576i",HBO Asia
+https://tinyurl.com/HBOAsiaSD
 
 #EXTINF:-1 tvg-id="HBOSignatureLatinAmerica.us" tvg-name="HBO Signature Latin America" group-title="Movies" tvg-language="eng" tvg-quality="480i",HBO Signature Latin America
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
@@ -1406,6 +1441,9 @@ https://jmp2.uk/plu-682b3932faaa60cd7dbf87b4.m3u8
 https://jmp2.uk/plu-682b39defaaa60cd7dbfa5c3.m3u8
 
 #EXTINF:-1 tvg-id="IslamChannel.uk" tvg-name="Islam Channel" group-title="Religious" tvg-language="eng" tvg-quality="576p",Islam Channel
+https://dtfe3weh30eb8.cloudfront.net/out/v1/islamchannel/islamtv-english/hls-ts/index.m3u8
+
+#EXTINF:-1 tvg-id="IslamChannel.uk" tvg-name="Islam Channel" group-title="Religious" tvg-language="eng" tvg-quality="576p",Islam Channel
 https://live.islamchannel.tv/live11/islamtv_english/bitrate1.isml/live.m3u8
 
 #EXTINF:-1 tvg-id="JalwaTV.pk" tvg-name="Jalwa TV" group-title="Music" tvg-language="eng" tvg-quality="576i",Jalwa TV
@@ -1417,6 +1455,12 @@ https://jmp2.uk/plu-609bfa51fbecc1000733152e.m3u8
 #EXTINF:-1 tvg-id="JimJam.hu" tvg-name="JimJam" group-title="Kids" tvg-language="eng;hun" tvg-quality="576i",JimJam
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/jim_jam_hun/index.m3u8
+
+#EXTINF:-1 tvg-id="JimJam.ro" tvg-name="JimJam" group-title="Kids" tvg-language="eng;ron" tvg-quality="576i",JimJam
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444222
+
+#EXTINF:-1 tvg-id="JimJamMEA.uk" tvg-name="JimJam MEA" group-title="Kids" tvg-language="eng" tvg-quality="576i",JimJam MEA
+http://204.152.198.164:520/stream/pruebas/jimjamme/master.m3u8
 
 #EXTINF:-1 tvg-id="JTBSClassic.in" tvg-name="JTBS Classic" group-title="Culture;Religious" tvg-language="ben;eng" tvg-quality="480p",JTBS Classic
 https://jtbsclassic.dpdns.org/live.m3u8
@@ -1624,6 +1668,11 @@ https://jmp2.uk/plu-613260e4bdb71c00070d63fa.m3u8
 #EXTINF:-1 tvg-id="MoreTVSitcoms.us" tvg-name="More TV Sitcoms" group-title="Comedy" tvg-language="eng" tvg-quality="480i",More TV Sitcoms
 https://jmp2.uk/plu-6132619f9ddaa50007e7dd86.m3u8
 
+#EXTINF:-1 tvg-id="More4.uk" tvg-name="More4" group-title="Entertainment" tvg-language="eng" tvg-quality="576p",More4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://olsp.live.dash.c4assets.com
+https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(m4)/manifest_sd.mpd
+
 #EXTINF:-1 tvg-id="MorningCloudTV.ke" tvg-name="Morning Cloud TV" group-title="Religious" tvg-language="eng" tvg-quality="480p",Morning Cloud TV
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_026/Stream/playlist.m3u8
 
@@ -1734,6 +1783,9 @@ https://jmp2.uk/plu-5bd833b41843b56328bac189.m3u8
 
 #EXTINF:-1 tvg-id="Mythbusters.us" tvg-name="Mythbusters" group-title="Series" tvg-language="eng" tvg-quality="576i",Mythbusters
 https://jmp2.uk/plu-66e0b4866ad04d0008fff4d8.m3u8
+
+#EXTINF:-1 tvg-id="Myx.ph" tvg-name="Myx" group-title="Music" tvg-language="eng" tvg-quality="480i",Myx
+https://tinyurl.com/MYXTVPH
 
 #EXTINF:-1 tvg-id="NACTV.ca" tvg-name="NACTV" group-title="General" tvg-language="eng" tvg-quality="480i",NACTV
 https://stream2.pivotalelements.com/memfs/2d2e1038-9eb2-44df-a9b9-109de5752f3b_output_0.m3u8
@@ -1993,6 +2045,9 @@ https://cdn3.wowza.com/5/cXdyRHF0Z3kxN0k2/pinole/G0032_004/playlist.m3u8
 #EXTINF:-1 tvg-id="PCTV28.us" tvg-name="PCTV 28" group-title="General" tvg-language="eng" tvg-quality="480p",PCTV 28
 https://cdn3.wowza.com/5/cXdyRHF0Z3kxN0k2/pinole/G0032_002/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Pearl.hk" tvg-name="Pearl" group-title="General" tvg-language="eng" tvg-quality="576i",Pearl
+http://27.41.251.17:1080/hls/568/index.m3u8
+
 #EXTINF:-1 tvg-id="PerryMason.us" tvg-name="Perry Mason" group-title="Series" tvg-language="eng" tvg-quality="480i",Perry Mason
 https://jmp2.uk/plu-6197086891ddd4000739941a.m3u8
 
@@ -2209,15 +2264,28 @@ https://stream1.antenaplay.ro/zurtv/rfmprem/chunklist.m3u8
 #EXTINF:-1 tvg-id="ROVTV.za" tvg-name="ROV TV" group-title="Uncategorized" tvg-language="eng" tvg-quality="576p",ROV TV
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_012/Stream/playlist.m3u8
 
+#EXTINF:-1 tvg-id="RPTV.ph" tvg-name="RPTV" group-title="General" tvg-language="eng;tgl" tvg-quality="576p",RPTV
+http://136.158.97.2:6610/001/2/ch00000090990000001094/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BplioRPAB6XCf%2FrlkX7xxQZytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001215&contentid=ch00000000000000001215&videoid=ch00000090990000001094&recommendtype=0&userid=1177699247918&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=YBHPP0KWBIFXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
+
 #EXTINF:-1 tvg-id="RT.ru" tvg-name="RT" group-title="News" tvg-language="eng" tvg-quality="576i",RT
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 https://op-group1-swiftservehd-1.dens.tv/h/h226/index.m3u8
 
+#EXTINF:-1 tvg-id="RTENews.ie" tvg-name="RTE News" group-title="News" tvg-language="eng" tvg-quality="576p",RTE News
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=live.rte.ie
+https://live.rte.ie/live/a/channel3/channel3.isml/.mpd?dvr_window_length=30&available=1798552500&expiry=1798585200&ip=80.233.72.155&filter=systemBitrate%3C%3D7000000&token1=2e5ffcc7082a02540d291ae6521ee9ef6850ba7630272fc8741c99a74c948e54
+
 #EXTINF:-1 tvg-id="RTEjr.ie" tvg-name="RTEjr" group-title="Uncategorized" tvg-language="eng" tvg-quality="576i",RTEjr
 #EXTVLCOPT:http-user-agent=Win64
 #EXTVLCOPT:http-referrer=https://www.rte.ie/
 http://41.180.140.146:4200/bysid/2117
+
+#EXTINF:-1 tvg-id="RTEjr.ie" tvg-name="RTEjr" group-title="Uncategorized" tvg-language="eng" tvg-quality="576p",RTEjr
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.3
+#EXTVLCOPT:http-referrer=live.rte.ie
+https://live.rte.ie/live/a/channel4/channel4.isml/.mpd?dvr_window_length=90&available=1798555500&expiry=1798585108&ip=80.233.73.27&filter=systemBitrate%3C%3D7000000&token1=66225f04d5c0bbe1f755ab001664d649c53c593a795b4a25d516e7284d8bbefa
 
 #EXTINF:-1 tvg-id="RTGint.ru" tvg-name="RTG int." group-title="Travel" tvg-language="eng" tvg-quality="576i",RTG int.
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
@@ -2313,9 +2381,6 @@ https://agp-nimble.streamguys1.com/SLOC/SLOC/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SmartRadio.ro" tvg-name="Smart Radio" group-title="Music" tvg-language="eng;ron" tvg-quality="576p",Smart Radio
 https://streamw.m.ro/Regie/radio.stream/chunklist.m3u8
-
-#EXTINF:-1 tvg-id="SmashTV.mt" tvg-name="Smash TV" group-title="General" tvg-language="eng;mlt" tvg-quality="576i",Smash TV
-http://80.79.6.221:25461/smash/public/1
 
 #EXTINF:-1 tvg-id="SmithsonianChannelSelects.us" tvg-name="Smithsonian Channel Selects" group-title="Science" tvg-language="eng" tvg-quality="480i",Smithsonian Channel Selects
 https://jmp2.uk/plu-5f21ea08007a49000762d349.m3u8
@@ -2804,6 +2869,9 @@ https://54627d4fc5996.streamlock.net/tzik/tzik/chunklist.m3u8
 
 #EXTINF:-1 tvg-id="UNWebTV.us" tvg-name="UN Web TV" group-title="News" tvg-language="eng" tvg-quality="540p",UN Web TV
 https://cdnapi.kaltura.com/p/2503451/sp/250345100/playManifest/entryId/1_gb6tjmle/protocol/https/format/applehttp/a.m3u8
+
+#EXTINF:-1 tvg-id="UniversalCinema.us" tvg-name="Universal Cinema" group-title="Movies" tvg-language="eng" tvg-quality="480i",Universal Cinema
+http://45.130.161.15:8000/play/a038/index.m3u8
 
 #EXTINF:-1 tvg-id="UnsolvedMysteries.us" tvg-name="Unsolved Mysteries" group-title="Series" tvg-language="eng" tvg-quality="480i",Unsolved Mysteries
 https://jmp2.uk/plu-5b4e96a0423e067bd6df6901.m3u8

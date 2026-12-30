@@ -38,6 +38,9 @@ https://amg00353-amg00353c49-vizio-us-7989.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="50CentAction.us" tvg-name="50 Cent Action" group-title="Movies;Series" tvg-language="eng" tvg-quality="720p",50 Cent Action
 https://jmp2.uk/plu-68487fb3f212bedacf5a53e3.m3u8
 
+#EXTINF:-1 tvg-id="5Drama.uk" tvg-name="5Drama" group-title="Series" tvg-language="eng" tvg-quality="1080p",5Drama
+http://94.130.33.171:8089/33/index.m3u8
+
 #EXTINF:-1 tvg-id="7thHeaven.se" tvg-name="7th Heaven" group-title="Series" tvg-language="dan;eng" tvg-quality="720p",7th Heaven
 https://jmp2.uk/plu-6728c9c85534bb0008b320a4.m3u8
 
@@ -194,6 +197,9 @@ http://200.115.120.1:8000/play/ca0101/index.m3u8
 
 #EXTINF:-1 tvg-id="AtreseriesInternacional.es" tvg-name="Atreseries Internacional" group-title="Series" tvg-language="spa" tvg-quality="1080i",Atreseries Internacional
 http://200.115.96.61:9090/play/a0jw/index.m3u8
+
+#EXTINF:-1 tvg-id="AtreseriesInternacional.es" tvg-name="Atreseries Internacional" group-title="Series" tvg-language="spa" tvg-quality="1080p",Atreseries Internacional
+http://45.130.161.15:8000/play/a00h/index.m3u8
 
 #EXTINF:-1 tvg-id="AtreseriesInternacional.es" tvg-name="Atreseries Internacional" group-title="Series" tvg-language="spa" tvg-quality="1080i",Atreseries Internacional
 http://45.5.117.57:8999/play/a0gk/index.m3u8
@@ -722,11 +728,17 @@ https://jmp2.uk/plu-6319f06067a3ee000708af95.m3u8
 #EXTINF:-1 tvg-id="HauntTV.ca" tvg-name="HauntTV" group-title="Series" tvg-language="eng" tvg-quality="720p",HauntTV
 https://jmp2.uk/plu-63934c218ef524000757b122.m3u8
 
+#EXTINF:-1 tvg-id="HBO.ro" tvg-name="HBO" group-title="Movies;Series" tvg-language="ron" tvg-quality="1080i",HBO
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444133
+
 #EXTINF:-1 tvg-id="HBO.ro" tvg-name="HBO" group-title="Movies;Series" tvg-language="ron" tvg-quality="576i",HBO
 https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/h1/usergendx172s9rnd.m3u8
 
 #EXTINF:-1 tvg-id="HBO2.pl" tvg-name="HBO 2" group-title="Movies;Series" tvg-language="pol" tvg-quality="1080p",HBO 2
 http://185.227.34.179:8080/hbo-2-hd/index.m3u8
+
+#EXTINF:-1 tvg-id="HBO2.ro" tvg-name="HBO 2" group-title="Movies;Series" tvg-language="ron" tvg-quality="1080i",HBO 2
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444135
 
 #EXTINF:-1 tvg-id="HBO2.ro" tvg-name="HBO 2" group-title="Movies;Series" tvg-language="ron" tvg-quality="576i",HBO 2
 https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/h2/usergendxn430rnd.m3u8
@@ -1683,6 +1695,9 @@ http://15.204.246.24:8080/STARCHANNELHD/index.m3u8
 http://38.250.174.39:8199/play/a03k/index.m3u8
 
 #EXTINF:-1 tvg-id="StarChannelLatinAmerica.us" tvg-name="Star Channel Latin America" group-title="Movies;Series" tvg-language="spa" tvg-quality="480i",Star Channel Latin America
+http://45.130.161.15:8000/play/a044/index.m3u8
+
+#EXTINF:-1 tvg-id="StarChannelLatinAmerica.us" tvg-name="Star Channel Latin America" group-title="Movies;Series" tvg-language="spa" tvg-quality="480i",Star Channel Latin America
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8
 
 #EXTINF:-1 tvg-id="StarChannelLatinAmerica.us" tvg-name="Star Channel Latin America" group-title="Movies;Series" tvg-language="spa" tvg-quality="1080i",Star Channel Latin America
@@ -2041,6 +2056,9 @@ http://195.189.60.253/118/index.m3u8
 #EXTINF:-1 tvg-id="ViasatEpicDrama.uk" tvg-name="Viasat Epic Drama" group-title="Series" tvg-language="cze" tvg-quality="576i",Viasat Epic Drama
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/test_epic_drama_atk_tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ViasatEpicDrama.uk" tvg-name="Viasat Epic Drama" group-title="Series" tvg-language="ron" tvg-quality="1080i",Viasat Epic Drama
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444035
 
 #EXTINF:-1 tvg-id="ViasatEpicDrama.uk" tvg-name="Viasat Epic Drama" group-title="Series" tvg-language="ron" tvg-quality="576i",Viasat Epic Drama
 https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/epi/usergendxt1v8klq6rnd.m3u8

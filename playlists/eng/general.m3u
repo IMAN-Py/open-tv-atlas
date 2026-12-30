@@ -115,6 +115,9 @@ https://townnews.g-mana.live/media/027a05c7-43b6-49eb-ad10-a0c0f10a0754/main.m3u
 #EXTINF:-1 tvg-id="ABC.us" tvg-name="ABC" group-title="General" tvg-language="eng" tvg-quality="720p",ABC
 https://townnews.g-mana.live/media/14d1fd2c-0548-4803-80ad-6657831a7981/main.m3u8
 
+#EXTINF:-1 tvg-id="ABCAustralia.au" tvg-name="ABC Australia" group-title="General" tvg-language="eng" tvg-quality="576i",ABC Australia
+https://tinyurl.com/ABCAPAC
+
 #EXTINF:-1 tvg-id="ABCTV.au" tvg-name="ABC TV" group-title="General" tvg-language="eng" tvg-quality="720p",ABC TV
 https://c.mjh.nz/abc-act.m3u8
 
@@ -269,8 +272,8 @@ https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(f97b5ddc-b7e4-dff8-9f1
 #EXTINF:-1 tvg-id="ATXN3.us" tvg-name="ATXN3" group-title="Culture;General" tvg-language="eng" tvg-quality="1080p",ATXN3
 https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(c55d1594-ad62-7434-aa17-4d71adb80f99)/index.m3u8
 
-#EXTINF:-1 tvg-id="aurLifeHD.pk" tvg-name="aurLife HD" group-title="General" tvg-language="eng;urd" tvg-quality="614p",aurLife HD
-http://124.109.47.101/hls/stream1.m3u8
+#EXTINF:-1 tvg-id="aurLifeHD.pk" tvg-name="aurLife HD" group-title="General" tvg-language="eng;urd" tvg-quality="720p",aurLife HD
+https://live.msnetworks.net/aur-life/master.m3u8
 
 #EXTINF:-1 tvg-id="AuroraTV.us" tvg-name="AuroraTV" group-title="General" tvg-language="eng" tvg-quality="720p",AuroraTV
 https://reflect-aurora.cablecast.tv/live-8/live/live.m3u8
@@ -651,9 +654,6 @@ https://1740288887.rsc.cdn77.org/1740288887/index.m3u8
 https://5790d294af2dc.streamlock.net/CBNVI/CBNVI/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CBS.us" tvg-name="CBS" group-title="General" tvg-language="eng" tvg-quality="1080p",CBS
-https://amg00312-amg00312c28-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c28-amgplt0022/playlist.m3u8
-
-#EXTINF:-1 tvg-id="CBS.us" tvg-name="CBS" group-title="General" tvg-language="eng" tvg-quality="1080p",CBS
 https://amg00312-amg00312c37-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c37-amgplt0022/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CBS.us" tvg-name="CBS" group-title="General" tvg-language="eng" tvg-quality="1080p",CBS
@@ -748,6 +748,11 @@ http://85.237.89.70:9590/uk-s/Channel-4/index.m3u8
 
 #EXTINF:-1 tvg-id="Channel4.uk" tvg-name="Channel 4" group-title="General" tvg-language="eng" tvg-quality="1080p",Channel 4
 http://94.130.33.171:8089/9/index.m3u8
+
+#EXTINF:-1 tvg-id="Channel4.uk" tvg-name="Channel 4" group-title="General" tvg-language="eng" tvg-quality="576p",Channel 4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://olsp.live.dash.c4assets.com
+https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(c4)/manifest_sd.mpd
 
 #EXTINF:-1 tvg-id="Channel4.uk" tvg-name="Channel 4" group-title="General" tvg-language="eng" tvg-quality="576p",Channel 4
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8
@@ -933,6 +938,9 @@ https://sincerecloud.stream/loadbalancer/public/actMdyoE.m3u8
 #EXTINF:-1 tvg-id="ERiTV1.er" tvg-name="ERi-TV 1" group-title="General" tvg-language="ara;eng;tig;tir" tvg-quality="576p",ERi-TV 1
 https://jmc-live.ercdn.net/eritreatv/eritreatv.m3u8
 
+#EXTINF:-1 tvg-id="Eurochannel.uk" tvg-name="Eurochannel" group-title="General" tvg-language="eng;por;spa" tvg-quality="576i",Eurochannel
+http://45.130.161.15:8000/play/a019/index.m3u8
+
 #EXTINF:-1 tvg-id="FairgroundAICreatorTV.us" tvg-name="Fairground AI Creator TV" group-title="General" tvg-language="eng" tvg-quality="1080p",Fairground AI Creator TV
 https://jmp2.uk/rok-b484db42f3d31b6dc2f604d453c694a0.m3u8
 
@@ -1070,6 +1078,9 @@ https://reflect-golden-co.cablecast.tv/live-3/live/live.m3u8
 
 #EXTINF:-1 tvg-id="GillettePublicAccessTelevisionChannel190.us" tvg-name="Gillette Public Access Television Channel 190" group-title="General" tvg-language="eng" tvg-quality="480i",Gillette Public Access Television Channel 190
 https://securestream11.champds.com/LIVE/GilletteWYLIVE/GilletteWYLIVE.m3u8
+
+#EXTINF:-1 tvg-id="GMATV.ph" tvg-name="GMA TV" group-title="General" tvg-language="eng;tgl" tvg-quality="576p",GMA TV
+http://136.158.97.2:6610/001/2/ch00000090990000001093/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BoLvT86fM74ocVChyFS93HUytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001214&contentid=ch00000000000000001214&videoid=ch00000090990000001093&recommendtype=0&userid=1084724632836&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=FGE3OISG4KGXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
 
 #EXTINF:-1 tvg-id="GreatCommissionTV.ke" tvg-name="Great Commission TV" group-title="General" tvg-language="eng;swa" tvg-quality="576i",Great Commission TV
 https://stream-server9-jupiter.muxlive.com/hls/gctvghana/index.m3u8
@@ -1490,6 +1501,9 @@ https://livestream.telvue.com/pacificaca1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/p
 #EXTINF:-1 tvg-id="PCTV28.us" tvg-name="PCTV 28" group-title="General" tvg-language="eng" tvg-quality="480p",PCTV 28
 https://cdn3.wowza.com/5/cXdyRHF0Z3kxN0k2/pinole/G0032_002/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Pearl.hk" tvg-name="Pearl" group-title="General" tvg-language="eng" tvg-quality="576i",Pearl
+http://27.41.251.17:1080/hls/568/index.m3u8
+
 #EXTINF:-1 tvg-id="PhillyCAM.us" tvg-name="PhillyCAM" group-title="General" tvg-language="eng" tvg-quality="720p",PhillyCAM
 https://livestream.telvue.com/phillycam1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 
@@ -1511,6 +1525,9 @@ https://stream-hls.castr-cdn.com/6a05a899db0ebd344a759542/live_9655bc604f8211f19
 
 #EXTINF:-1 tvg-id="RCTV3.us" tvg-name="RCTV3" group-title="General" tvg-language="eng;spa" tvg-quality="480p",RCTV3
 https://vod.cityofrc.us/live-6/live/stream-1/live.m3u8
+
+#EXTINF:-1 tvg-id="RPTV.ph" tvg-name="RPTV" group-title="General" tvg-language="eng;tgl" tvg-quality="576p",RPTV
+http://136.158.97.2:6610/001/2/ch00000090990000001094/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BplioRPAB6XCf%2FrlkX7xxQZytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001215&contentid=ch00000000000000001215&videoid=ch00000090990000001094&recommendtype=0&userid=1177699247918&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=YBHPP0KWBIFXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
 
 #EXTINF:-1 tvg-id="RTBGo.bn" tvg-name="RTB Go" group-title="General" tvg-language="eng;msa" tvg-quality="720p",RTB Go
 https://d1211whpimeups.cloudfront.net/smil:rtbgo/playlist.m3u8
@@ -1569,8 +1586,8 @@ https://dash2.antik.sk/live/test_qazaq_tv_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="SilkWay.kz" tvg-name="Silk Way" group-title="General" tvg-language="eng;kaz;rus" tvg-quality="1080p",Silk Way
 https://hlspackager.akamaized.net/live/DB/SILKWAY/SILKWAY/SILKWAY.m3u8
 
-#EXTINF:-1 tvg-id="SmashTV.mt" tvg-name="Smash TV" group-title="General" tvg-language="eng;mlt" tvg-quality="576i",Smash TV
-http://80.79.6.221:25461/smash/public/1
+#EXTINF:-1 tvg-id="SmashTV.mt" tvg-name="Smash TV" group-title="General" tvg-language="eng;mlt" tvg-quality="1080p",Smash TV
+http://stream.smashmalta.com:25461/smash/public/1
 
 #EXTINF:-1 tvg-id="SmashTV.mt" tvg-name="Smash TV" group-title="General" tvg-language="eng;mlt" tvg-quality="720p",Smash TV
 https://stream.smashmalta.com:25463/live/webplayer/livestream/47.m3u8
@@ -1796,6 +1813,9 @@ https://vod2live.univtec.com/manifest/a99a1804-dc83-411f-8c1c-b62f08cdfa59.m3u8
 #EXTINF:-1 tvg-id="TVM.mt" tvg-name="TVM" group-title="General" tvg-language="eng;mlt" tvg-quality="576i",TVM
 http://80.79.6.221:25461/smash/public/19
 
+#EXTINF:-1 tvg-id="TVM.mt" tvg-name="TVM" group-title="General" tvg-language="eng;mlt" tvg-quality="720p",TVM
+http://stream.smashmalta.com:25461/smash/public/19
+
 #EXTINF:-1 tvg-id="TVNZ1.nz" tvg-name="TVNZ 1" group-title="General" tvg-language="eng" tvg-quality="576i",TVNZ 1
 https://d2ce82tpc3p734.cloudfront.net/v1/master/b1f4432f8f95be9e629d97baabfed15b8cacd1f8/TVNZ_1/master.m3u8
 
@@ -1838,6 +1858,9 @@ https://oqgdro3xd4rm-hls-live.5centscdn.com/WaffiTVlive/bee606369574f5d5b051ed53
 
 #EXTINF:-1 tvg-id="WaffiTV.ng" tvg-name="Waffi TV" group-title="General" tvg-language="eng" tvg-quality="240p",Waffi TV
 https://oqgdro3xd4rm-hls-live.5centscdn.com/waffiitvstreaminglivetfmediacast/e0885d428bea69e372309657f3bd895f.sdp/playlist.m3u8
+
+#EXTINF:-1 tvg-id="WANF461.us" tvg-name="WANF 46.1" group-title="General;News" tvg-language="eng" tvg-quality="1080p",WANF 46.1
+https://amg00312-amg00312c28-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c28-amgplt0022/playlist.m3u8
 
 #EXTINF:-1 tvg-id="WCOT.us" tvg-name="WCOT" group-title="General" tvg-language="eng" tvg-quality="720p",WCOT
 https://stream.talgov.net/WCOT/smil:WCOT.smil/playlist.m3u8

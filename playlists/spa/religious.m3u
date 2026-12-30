@@ -253,8 +253,14 @@ https://streaming.onnethn.com/ENLACE/playlist.m3u8
 #EXTINF:-1 tvg-id="EnlaceJuvenil.cr" tvg-name="Enlace Juvenil" group-title="Religious" tvg-language="spa" tvg-quality="720p",Enlace Juvenil
 https://livecdnusa.enlace.plus/ejtv/smil:ejtv-hd.smil/playlist.m3u8
 
+#EXTINF:-1 tvg-id="EnlaceTBN.us" tvg-name="Enlace TBN" group-title="Religious" tvg-language="spa" tvg-quality="480i",Enlace TBN
+http://45.130.161.15:8000/play/a02c/index.m3u8
+
 #EXTINF:-1 tvg-id="EscuchameRadioTV.ni" tvg-name="Escuchame Radio TV" group-title="Religious" tvg-language="spa" tvg-quality="720p",Escuchame Radio TV
 https://stmv1.transmissaodigital.com/pedro9800/pedro9800/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ESNETV.us" tvg-name="ESNE TV" group-title="Religious" tvg-language="spa" tvg-quality="480i",ESNE TV
+http://45.130.161.15:8000/play/a01n/index.m3u8
 
 #EXTINF:-1 tvg-id="EspirituSantoYFuegoTV.gt" tvg-name="Espiritu Santo Y Fuego TV" group-title="Religious" tvg-language="spa" tvg-quality="480p",Espiritu Santo Y Fuego TV
 https://inliveserver.com:1936/8392/8392/playlist.m3u8

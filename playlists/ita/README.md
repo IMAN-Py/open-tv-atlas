@@ -4,7 +4,7 @@
 
 Find free Italian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**343 channels · 436 stream entries**
+**344 channels · 438 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/ita/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 436 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/all.m3u` |
-| HD | 299 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/hd.m3u` |
+| All channels | 438 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/all.m3u` |
+| HD | 301 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/hd.m3u` |
 | SD / unknown | 137 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/sd.m3u` |
 
 <a id="categories"></a>
@@ -28,7 +28,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Sports | 21 | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/sports.m3u` |
 | Movies | 24 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/movies.m3u` |
 | News | 18 | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/news.m3u` |
-| Music | 26 | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/music.m3u` |
+| Music | 27 | 33 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/music.m3u` |
 | Kids | 17 | 20 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/kids.m3u` |
 | Documentary | 7 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/documentary.m3u` |
 | Series | 9 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/series.m3u` |
@@ -176,6 +176,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Love The Planet | LoveThePlanet.es | 1080p | 1 |
 | m2o TV | m2oTV.it | 1080p | 1 |
 | MadeinBO TV | MadeinBOTV.it | 1080p | 1 |
+| Match Music | MatchMusic.it | 1080p | 1 |
 | Mediaset Extra | MediasetExtra.it | 540p, 576i | 2 |
 | Mediaset Italia | MediasetItalia.it | 1080p, 576i | 4 |
 | MediterraniaTV | MediterraniaTV.it | 1080p | 1 |
@@ -255,7 +256,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Radio TV Serie A | RadioTVSerieA.it | 576i | 1 |
 | Radio Zeta | RadioZeta.it | 1080p | 2 |
 | Radiofreccia | Radiofreccia.it | 1080p | 2 |
-| Rai 1 | Rai1.it | 1080p, 576p, 720p | 5 |
+| Rai 1 | Rai1.it | 1080p, 576p, 720p | 6 |
 | Rai 2 | Rai2.it | 1080p, 720p | 3 |
 | Rai 3 | Rai3.it | 1080p, 408p, 576p, 720p | 9 |
 | Rai 4 | Rai4.it | 576p, 720p | 2 |

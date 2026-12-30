@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="BoomTV.ro" tvg-name="Boom TV" group-title="Music" tvg-language="ron" tvg-quality="1080p",Boom TV
-#EXTVLCOPT:http-referrer=https://tvboom.ro/
-https://tvboom.ro/live-tv/live.m3u8
-
 #EXTINF:-1 tvg-id="BusuiocTV.md" tvg-name="Busuioc TV" group-title="Music" tvg-language="ron" tvg-quality="1080p",Busuioc TV
 https://live.busuioctv.md/hls/busuioctv/index.m3u8
 
@@ -30,6 +26,9 @@ https://tv.broadcasting.ro/kisstv/a629c031-2170-4ee9-a36d-87a891aa3131.m3u8
 
 #EXTINF:-1 tvg-id="LiraTV.es" tvg-name="LiraTV" group-title="Music" tvg-language="ron" tvg-quality="720p",LiraTV
 https://cloud2.streaminglivehd.com:1936/liratv/liratv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MagicTV.ro" tvg-name="Magic TV" group-title="Music" tvg-language="ron" tvg-quality="1080i",Magic TV
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444200
 
 #EXTINF:-1 tvg-id="MagicTV.ro" tvg-name="Magic TV" group-title="Music" tvg-language="ron" tvg-quality="720p",Magic TV
 https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8

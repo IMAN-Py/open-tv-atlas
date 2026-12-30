@@ -488,12 +488,9 @@ https://media.streambrothers.com:1936/8400/8400/playlist.m3u8
 #EXTINF:-1 tvg-id="SirisTV.nl" tvg-name="Siris TV" group-title="Uncategorized" tvg-language="nld" tvg-quality="720p",Siris TV
 https://cdn.streammy.events/siris/playout/playlist.m3u8
 
-#EXTINF:-1 tvg-id="SleutelstadTV.nl" tvg-name="Sleutelstad TV" group-title="General" tvg-language="nld" tvg-quality="720p",Sleutelstad TV
+#EXTINF:-1 tvg-id="SleutelstadTV.nl" tvg-name="Sleutelstad TV" group-title="Music;News" tvg-language="nld" tvg-quality="720p",Sleutelstad TV
 #EXTVLCOPT:http-referrer=https://sleutelstad.nl
 https://tv.sleutelstad.nl/hls/stream.m3u8
-
-#EXTINF:-1 tvg-id="SleutelstadTV.nl" tvg-name="Sleutelstad TV" group-title="General" tvg-language="nld" tvg-quality="720p",Sleutelstad TV
-https://video-eu1.streamerr.co/hls/s7fdeb27a49/live.m3u8
 
 #EXTINF:-1 tvg-id="SOL2.nl" tvg-name="SOL2" group-title="General" tvg-language="nld" tvg-quality="1080p",SOL2
 https://live.streamteam.eu:8443/sol2playout/sol2/live/playlist.m3u8

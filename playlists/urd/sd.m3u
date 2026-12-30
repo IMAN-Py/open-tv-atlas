@@ -8,6 +8,9 @@ https://cdn.pishow.tv/ott/live/1007/master.m3u8
 #EXTINF:-1 tvg-id="APlusTV.pk" tvg-name="A-Plus TV" group-title="Entertainment" tvg-language="urd" tvg-quality="576i",A-Plus TV
 https://cdn4.mjunoon.tv:8087/streamtest/118M/chunks.m3u8
 
+#EXTINF:-1 tvg-id="AajNews.pk" tvg-name="Aaj News" group-title="News" tvg-language="urd" tvg-quality="480p",Aaj News
+https://live.msnetworks.net/aaj-news/master.m3u8
+
 #EXTINF:-1 tvg-id="ABNNews.pk" tvg-name="ABN News" group-title="News" tvg-language="urd" tvg-quality="360p",ABN News
 https://vodzong.mjunoon.tv:8087/streamtest/ABN-161/playlist.m3u8
 
@@ -25,9 +28,6 @@ https://cdn07lhr.tamashaweb.com:8087/jazzauth/vsat-arynews-abr/live/vsat-arynews
 
 #EXTINF:-1 tvg-id="ARYNews.pk" tvg-name="ARY News" group-title="News" tvg-language="urd" tvg-quality="480p",ARY News
 https://live.msnetworks.net/ary-news/master.m3u8
-
-#EXTINF:-1 tvg-id="aurLifeHD.pk" tvg-name="aurLife HD" group-title="General" tvg-language="eng;urd" tvg-quality="614p",aurLife HD
-http://124.109.47.101/hls/stream1.m3u8
 
 #EXTINF:-1 tvg-id="BharatExpress.in" tvg-name="Bharat Express" group-title="News" tvg-language="eng;urd" tvg-quality="576p",Bharat Express
 https://cdn.pishow.tv/ott/live/1139/master.m3u8
@@ -73,6 +73,9 @@ https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/9b91e9007e754db39a8b32c6bfc5b24a/in
 #EXTINF:-1 tvg-id="DDUrdu.in" tvg-name="DD Urdu" group-title="General" tvg-language="eng;hin;urd" tvg-quality="576p",DD Urdu
 https://mumbai-edge.smartplaytv.in/DDUrdu/index.m3u8
 
+#EXTINF:-1 tvg-id="ExpressNews.pk" tvg-name="Express News" group-title="News" tvg-language="urd" tvg-quality="480p",Express News
+https://live.msnetworks.net/express-news/master.m3u8
+
 #EXTINF:-1 tvg-id="FalakTV.pk" tvg-name="Falak TV" group-title="Entertainment" tvg-language="pan;urd" tvg-quality="480p",Falak TV
 https://falak.rst.ae/index.m3u8
 
@@ -87,9 +90,6 @@ https://online.godstands.tv:5443/WebRTCApp/streams/UrduStreaming.m3u8
 
 #EXTINF:-1 tvg-id="GodStandsTV.pk" tvg-name="God Stands TV" group-title="Religious" tvg-language="eng;urd" tvg-quality="480i",God Stands TV
 https://online.godstands.tv:5443/WebRTCApp/streams/mainlive.m3u8
-
-#EXTINF:-1 tvg-id="HarPalGeo.pk" tvg-name="HarPal Geo" group-title="Culture" tvg-language="urd" tvg-quality="360p",HarPal Geo
-https://jk3lz82elw79-hls-live.5centscdn.com/harPalGeo/955ad3298db330b5ee880c2c9e6f23a0.sdp/playlist.m3u8
 
 #EXTINF:-1 tvg-id="HumSitaray.pk" tvg-name="Hum Sitaray" group-title="Entertainment" tvg-language="urd" tvg-quality="480p",Hum Sitaray
 https://live.msnetworks.net/hum-sitaray/master.m3u8

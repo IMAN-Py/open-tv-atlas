@@ -2,12 +2,6 @@
 #EXTINF:-1 tvg-id="365News.pk" tvg-name="365 News" group-title="News" tvg-language="urd" tvg-quality="720p",365 News
 https://cdn4.mjunoon.tv:8087/streamtest/140M/chunks.m3u8
 
-#EXTINF:-1 tvg-id="7News.pk" tvg-name="7 News" group-title="News" tvg-language="urd" tvg-quality="720p",7 News
-https://sscsott.com/7news/live/index.m3u8
-
-#EXTINF:-1 tvg-id="8XM.pk" tvg-name="8XM" group-title="Music" tvg-language="urd" tvg-quality="1080p",8XM
-https://cdn4.mjunoon.tv:8087/streamtest/131M/chunks.m3u8
-
 #EXTINF:-1 tvg-id="92NewsHD.pk" tvg-name="92 News HD" group-title="News" tvg-language="urd" tvg-quality="720p",92 News HD
 http://92news.vdn.dstreamone.net/92newshd/92hd/playlist.m3u8
 
@@ -17,9 +11,15 @@ https://live.msnetworks.net/a-sports/master.m3u8
 #EXTINF:-1 tvg-id="AajEntertainment.pk" tvg-name="Aaj Entertainment" group-title="Entertainment" tvg-language="urd" tvg-quality="1080p",Aaj Entertainment
 https://ml-pull-dvc-myco.io:2096/AAJ_ENTERTAINMENT/index.m3u8
 
+#EXTINF:-1 tvg-id="ARYDigital.pk" tvg-name="ARY Digital" group-title="General" tvg-language="urd" tvg-quality="720p",ARY Digital
+https://live.msnetworks.net/ary-digital/master.m3u8
+
 #EXTINF:-1 tvg-id="ARYMusik.pk" tvg-name="ARY Musik" group-title="Music" tvg-language="urd" tvg-quality="1080p",ARY Musik
 #EXTVLCOPT:http-referrer=https://live.arydigital.tv/
 https://arymusik.aryzap.com/3fd38b2c62d0c3bbd74aedabb533c03a/6459fa78/v1/01847ac7a4930b8ed5aa6ed04aba/01847ac8f5f70b8ed5aa6ed04abd/main.m3u8
+
+#EXTINF:-1 tvg-id="aurLifeHD.pk" tvg-name="aurLife HD" group-title="General" tvg-language="eng;urd" tvg-quality="720p",aurLife HD
+https://live.msnetworks.net/aur-life/master.m3u8
 
 #EXTINF:-1 tvg-id="BharatExpress.in" tvg-name="Bharat Express" group-title="News" tvg-language="eng;urd" tvg-quality="1080p",Bharat Express
 https://stream.ottlive.co.in/bharatexpress/index.m3u8
@@ -38,6 +38,9 @@ https://cdn.pishow.tv/ott/live/229/master.m3u8
 
 #EXTINF:-1 tvg-id="ChannelWIN.in" tvg-name="Channel WIN" group-title="Religious" tvg-language="urd" tvg-quality="720p",Channel WIN
 https://cdn.smartstream.video/smartstream-us/channelwinlive/channelwinlive/playlist.m3u8
+
+#EXTINF:-1 tvg-id="City42.pk" tvg-name="City 42" group-title="News" tvg-language="urd" tvg-quality="720p",City 42
+https://live.msnetworks.net/city-42/master.m3u8
 
 #EXTINF:-1 tvg-id="DDUrdu.in" tvg-name="DD Urdu" group-title="General" tvg-language="eng;hin;urd" tvg-quality="720p",DD Urdu
 https://cdn.pishow.tv/ott/live/8/master.m3u8
@@ -75,6 +78,9 @@ https://live.msnetworks.net/geo-news/master.m3u8
 #EXTINF:-1 tvg-id="GraceNetwork.pk" tvg-name="Grace Network" group-title="Religious" tvg-language="eng;urd" tvg-quality="720p",Grace Network
 https://livecdn.live247stream.com/grace/tv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="HumNews.pk" tvg-name="Hum News" group-title="News" tvg-language="urd" tvg-quality="720p",Hum News
+https://live.msnetworks.net/hum-news/master.m3u8
+
 #EXTINF:-1 tvg-id="HumTV.pk" tvg-name="Hum TV" group-title="Entertainment" tvg-language="urd" tvg-quality="720p",Hum TV
 https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/playlist_dvr.m3u8
 
@@ -83,6 +89,9 @@ http://ur.imamhossaintv.com/live/ih4.m3u8
 
 #EXTINF:-1 tvg-id="ImamHusseinTV4Urdu.iq" tvg-name="Imam Hussein TV4 Urdu" group-title="Religious" tvg-language="urd" tvg-quality="1080p",Imam Hussein TV4 Urdu
 https://live.imamhossaintv.com/live/ih4.m3u8
+
+#EXTINF:-1 tvg-id="InPlusPakistan.pk" tvg-name="InPlus Pakistan" group-title="Movies" tvg-language="eng;urd" tvg-quality="720p",InPlus Pakistan
+https://live.msnetworks.net/in-plus/master.m3u8
 
 #EXTINF:-1 tvg-id="JeremiahTV.pk" tvg-name="Jeremiah TV" group-title="General" tvg-language="urd" tvg-quality="720p",Jeremiah TV
 https://x.streamablecloud.com/stream/hls/jeremiahtv/index.m3u8
@@ -185,4 +194,7 @@ https://lbgo.bozztv.com/ssh101/ssh101/skynews/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SuchTV.pk" tvg-name="Such TV" group-title="News" tvg-language="urd" tvg-quality="1080p",Such TV
 https://video.primexsports.com/suchnews/live/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SunoNewsHD.pk" tvg-name="Suno News HD" group-title="News" tvg-language="urd" tvg-quality="720p",Suno News HD
+https://live.msnetworks.net/suno-news/master.m3u8
 

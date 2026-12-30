@@ -4,7 +4,7 @@
 
 Find free German live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**286 channels · 397 stream entries**
+**287 channels · 398 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/deu/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 397 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/all.m3u` |
-| HD | 294 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/hd.m3u` |
+| All channels | 398 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/all.m3u` |
+| HD | 295 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/hd.m3u` |
 | SD / unknown | 103 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/sd.m3u` |
 
 <a id="categories"></a>
@@ -43,7 +43,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Legislative | 5 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/legislative.m3u` |
 | Lifestyle | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/lifestyle.m3u` |
 | Outdoor | 3 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/outdoor.m3u` |
-| Religious | 11 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/religious.m3u` |
+| Religious | 12 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/religious.m3u` |
 | Shop | 10 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/shop.m3u` |
 | Travel | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/travel.m3u` |
 | Weather | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/weather.m3u` |
@@ -135,6 +135,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Juwelo | Juwelo.de | 720p | 1 |
 | Juwelo | Juwelo.it | 480p | 1 |
 | K-TV | KTV.at | 720p | 1 |
+| K-TV | KTV.de | 1080p | 1 |
 | K19 | K19.at | 576i | 1 |
 | kabel eins | kabeleins.de | 576i | 1 |
 | KaufBei TV | KaufBeiTV.de | 576p, 720p | 2 |

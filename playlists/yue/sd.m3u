@@ -11,6 +11,9 @@ http://70.39.201.210/gatt?id=gat%3A%3Ahoy77
 #EXTINF:-1 tvg-id="HOY78.hk" tvg-name="HOY 78" group-title="News" tvg-language="yue" tvg-quality="576i",HOY 78
 http://70.39.201.210/gatt?id=gat%3A%3Ahoy78
 
+#EXTINF:-1 tvg-id="Jade.hk" tvg-name="Jade" group-title="Entertainment" tvg-language="yue;zho" tvg-quality="576i",Jade
+http://27.41.251.17:1080/hls/541/index.m3u8
+
 #EXTINF:-1 tvg-id="LotusTV.mo" tvg-name="Lotus TV" group-title="General" tvg-language="eng;yue;zho" tvg-quality="576i",Lotus TV
 https://play-sh.quklive.com/live/1780907795235397.m3u8
 

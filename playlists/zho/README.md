@@ -4,7 +4,7 @@
 
 Find free Chinese live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**237 channels · 404 stream entries**
+**239 channels · 410 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/zho/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 404 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/all.m3u` |
-| HD | 204 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/hd.m3u` |
-| SD / unknown | 200 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/sd.m3u` |
+| All channels | 410 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/all.m3u` |
+| HD | 205 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/hd.m3u` |
+| SD / unknown | 205 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -26,27 +26,27 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 9 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/sports.m3u` |
-| Movies | 18 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/movies.m3u` |
+| Movies | 18 | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/movies.m3u` |
 | News | 29 | 52 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/news.m3u` |
 | Music | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/music.m3u` |
 | Kids | 10 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/kids.m3u` |
 | Documentary | 10 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/documentary.m3u` |
 | Series | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/series.m3u` |
-| Entertainment | 13 | 18 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/entertainment.m3u` |
+| Entertainment | 13 | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/entertainment.m3u` |
 | Animation | 3 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/animation.m3u` |
 | Business | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/business.m3u` |
 | Classic | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/classic.m3u` |
 | Culture | 10 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/culture.m3u` |
 | Education | 10 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/education.m3u` |
 | Family | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/family.m3u` |
-| General | 56 | 101 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/general.m3u` |
+| General | 56 | 102 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/general.m3u` |
 | Legislative | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/legislative.m3u` |
 | Lifestyle | 11 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/lifestyle.m3u` |
 | Outdoor | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/outdoor.m3u` |
 | Religious | 13 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/religious.m3u` |
 | Science | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/science.m3u` |
 | Shop | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/shop.m3u` |
-| Travel | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/travel.m3u` |
+| Travel | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/travel.m3u` |
 | Weather | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/weather.m3u` |
 
 ## Included channels
@@ -64,7 +64,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | BabyFirst | BabyFirst.us | 720p | 1 |
 | Baicheng TV | BaichengTV.cn | 576i | 1 |
 | Beautiful Life TV | BeautifulLifeTV.tw | 720p | 1 |
-| Beijing Satellite TV | BeijingSatelliteTV.cn | 1080p, 576i | 3 |
+| Beijing Satellite TV | BeijingSatelliteTV.cn | 1080p, 2160p, 576i | 4 |
 | Berita RTM | BeritaRTM.my | 1080p | 1 |
 | Bingtuan Satellite TV | BingtuanSatelliteTV.cn | 540p | 1 |
 | BRTV Kaku Childrens Channel | BRTVKakuChildrensChannel.cn | 1080p, 576i | 2 |
@@ -115,9 +115,10 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Changsha News Channel | ChangshaNewsChannel.cn | 576i | 1 |
 | Channel 8 | Channel8.sg | 720p | 1 |
 | Channel U | ChannelU.sg | 720p | 1 |
+| Chaozhou Comprehensive Channel | ChaozhouComprehensiveChannel.cn | 576i | 1 |
 | Chaozhou Public Channel | ChaozhouPublicChannel.cn | 576i | 1 |
-| CHC Action | CHCAction.cn | 1080p | 1 |
-| CHC Home Theater | CHCHomeTheater.cn | 1080p | 1 |
+| CHC Action | CHCAction.cn | 1080p, 576i | 2 |
+| CHC Home Theater | CHCHomeTheater.cn | 1080p, 576i | 2 |
 | China en Vivo | ChinaenVivo.cn | 1080p | 1 |
 | China Travel | ChinaTravel.cn | 1080p | 1 |
 | China Weather Channel | ChinaWeatherChannel.cn | 576p | 1 |
@@ -155,6 +156,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Fujian Children&#x27;s Channel | FujianChildrensChannel.cn | 576i | 1 |
 | Fujian Comprehensive Channel | FujianComprehensiveChannel.cn | 576i | 1 |
 | Fujian Straits TV | FujianStraitsTV.cn | 576i | 1 |
+| Global Travel Channel | GlobalTravelChannel.cn | 576i | 1 |
 | God Stands Kids Club TV | GodStandsKidsClubTV.pk | 480i | 1 |
 | God Stands TV | GodStandsTV.pk | 480i | 1 |
 | Golden Eagle Cartoon | GoldenEagleCartoon.cn | 540p, 576i, 576p | 4 |
@@ -182,7 +184,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Hunan TV | HunanTV.cn | 2160p | 1 |
 | Hunan Womens Channel | HunanWomensChannel.cn | 576i | 1 |
 | Indigenous TV | IndigenousTV.tw | 720p | 1 |
-| Jade | Jade.hk | 1080p | 1 |
+| Jade | Jade.hk | 1080p, 576i | 2 |
 | Jiangsu City Channel | JiangsuCityChannel.cn | 576p | 2 |
 | Jiangsu Educational Channel | JiangsuEducationalChannel.cn | 576p | 2 |
 | Jiangsu Movie Channel | JiangsuMovieChannel.cn | 576p | 2 |

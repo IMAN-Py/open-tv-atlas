@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="GlobalTravelChannel.cn" tvg-name="Global Travel Channel" group-title="Travel" tvg-language="zho" tvg-quality="576i",Global Travel Channel
+http://120.76.248.139/live/bfgd/4200000147.m3u8
+
 #EXTINF:-1 tvg-id="GuangxiVarietyTravelChannel.cn" tvg-name="Guangxi Variety & Travel Channel" group-title="General;Travel" tvg-language="zho" tvg-quality="576i",Guangxi Variety & Travel Channel
 http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1
 

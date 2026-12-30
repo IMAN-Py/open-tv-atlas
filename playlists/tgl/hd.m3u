@@ -23,6 +23,9 @@ https://cdn.vegasplus.us/vegas/mmn01/playlist.m3u8
 #EXTINF:-1 tvg-id="SMNI.ph" tvg-name="SMNI" group-title="Uncategorized" tvg-language="tgl" tvg-quality="720p",SMNI
 https://stream.kdlc.click/hls/0/stream.m3u8
 
+#EXTINF:-1 tvg-id="TV5.ph" tvg-name="TV5" group-title="Uncategorized" tvg-language="tgl" tvg-quality="1080p",TV5
+http://136.239.158.30:6610/001/2/ch00000090990000001088/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2Boh0xOsaoSFLqA0PEh9gVjiytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001213&contentid=ch00000000000000001213&videoid=ch00000090990000001088&recommendtype=0&userid=1150006064464&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=J62NMXIGLTMXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
+
 #EXTINF:-1 tvg-id="VegasLifeTV.us" tvg-name="Vegas Life TV" group-title="General" tvg-language="eng;tgl" tvg-quality="1080p",Vegas Life TV
 https://cdn.vegasplus.us/vegas/vltv/playlist.m3u8
 

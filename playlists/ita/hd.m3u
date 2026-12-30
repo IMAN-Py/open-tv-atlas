@@ -323,6 +323,9 @@ https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/p
 #EXTINF:-1 tvg-id="MadeinBOTV.it" tvg-name="MadeinBO TV" group-title="Sports" tvg-language="ita" tvg-quality="1080p",MadeinBO TV
 https://srvx1.selftv.video/dmchannel/live/playlist.m3u8
 
+#EXTINF:-1 tvg-id="MatchMusic.it" tvg-name="Match Music" group-title="Music" tvg-language="ita" tvg-quality="1080p",Match Music
+https://5a1178b42cc03.streamlock.net/MATCHMUSIC/MATCHMUSIC/playlist.m3u8
+
 #EXTINF:-1 tvg-id="MediasetItalia.it" tvg-name="Mediaset Italia" group-title="General" tvg-language="ita" tvg-quality="1080p",Mediaset Italia
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://d3k8wzt41aflvx.cloudfront.net/MediasetEU/Live.m3u8
@@ -526,6 +529,9 @@ https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/pl
 
 #EXTINF:-1 tvg-id="Radiofreccia.it" tvg-name="Radiofreccia" group-title="Music" tvg-language="ita" tvg-quality="1080p",Radiofreccia
 https://streamcdnb1-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/playlist_video.m3u8
+
+#EXTINF:-1 tvg-id="Rai1.it" tvg-name="Rai 1" group-title="Uncategorized" tvg-language="ita" tvg-quality="1080p",Rai 1
+http://stream.smashmalta.com:25461/smash/public/50
 
 #EXTINF:-1 tvg-id="Rai1.it" tvg-name="Rai 1" group-title="Uncategorized" tvg-language="ita" tvg-quality="1080p",Rai 1
 http://team-tv.co:81/rai1/index.m3u8

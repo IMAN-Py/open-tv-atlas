@@ -34,6 +34,9 @@ https://servilive.com:3508/stream/play.m3u8
 #EXTINF:-1 tvg-id="Canal26.ar" tvg-name="Canal 26" group-title="News" tvg-language="spa" tvg-quality="576i",Canal 26
 https://stream-gtlc.telecentro.net.ar/hls/canal26hls/0/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Canal4.ni" tvg-name="Canal 4" group-title="News" tvg-language="spa" tvg-quality="480i",Canal 4
+http://45.130.161.15:8000/play/a041/index.m3u8
+
 #EXTINF:-1 tvg-id="CanalN.pe" tvg-name="Canal N" group-title="News" tvg-language="spa" tvg-quality="576p",Canal N
 http://190.108.91.206:9050/play/a0bd/index.m3u8
 

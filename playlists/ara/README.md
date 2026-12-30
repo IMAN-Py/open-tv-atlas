@@ -4,7 +4,7 @@
 
 Find free Arabic live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**365 channels · 510 stream entries**
+**366 channels · 512 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 510 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u` |
-| HD | 410 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/hd.m3u` |
-| SD / unknown | 100 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/sd.m3u` |
+| All channels | 512 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u` |
+| HD | 411 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/hd.m3u` |
+| SD / unknown | 101 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -41,7 +41,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/culture.m3u` |
 | Education | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/education.m3u` |
 | Family | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/family.m3u` |
-| General | 82 | 132 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/general.m3u` |
+| General | 82 | 133 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/general.m3u` |
 | Religious | 78 | 97 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/religious.m3u` |
 
 ## Included channels
@@ -250,7 +250,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Kurdistan TV | KurdistanTV.iq | 720p | 1 |
 | Kurdsat | Kurdsat.iq | 1080p, 576p | 2 |
 | Kurdsat News | KurdsatNews.iq | 1080p | 1 |
-| Lana TV | LanaTV.lb | 576p | 1 |
+| Lana TV | LanaTV.lb | 1080p, 576p | 2 |
 | LBC | LBC.sa | 1080p, 540p, 576p | 3 |
 | LBC International | LBCInternational.lb | 1080p | 1 |
 | Libya Al Ahrar TV | LibyaAlAhrarTV.qa | 1080p | 1 |
@@ -312,6 +312,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Muslim Network TV | MuslimNetworkTV.us | 480i | 1 |
 | Nabaa TV | NabaaTV.lb | 720p | 3 |
 | Nablus TV | NablusTV.ps | 720p | 1 |
+| NBN | NBN.lb | 480p | 1 |
 | News of the World | NewsoftheWorld.us | 720p | 1 |
 | Nick Jr. Arabia | NickJrArabia.ae | 1080p | 1 |
 | Nickelodeon Arabia | NickelodeonArabia.ae | 1080i | 1 |

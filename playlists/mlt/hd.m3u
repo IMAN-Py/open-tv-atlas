@@ -11,15 +11,21 @@ https://2-fss-1.streamhoster.com/pl_148/201830-1293592-1/playlist.m3u8
 #EXTINF:-1 tvg-id="SmashTV.mt" tvg-name="Smash TV" group-title="General" tvg-language="eng;mlt" tvg-quality="1080p",Smash TV
 http://stream.smashmalta.com:25461/smash/public/1
 
-#EXTINF:-1 tvg-id="SmashTV.mt" tvg-name="Smash TV" group-title="General" tvg-language="eng;mlt" tvg-quality="720p",Smash TV
-https://stream.smashmalta.com:25463/live/webplayer/livestream/47.m3u8
-
 #EXTINF:-1 tvg-id="TVM.mt" tvg-name="TVM" group-title="General" tvg-language="eng;mlt" tvg-quality="720p",TVM
 http://stream.smashmalta.com:25461/smash/public/19
+
+#EXTINF:-1 tvg-id="TVM.mt" tvg-name="TVM" group-title="General" tvg-language="eng;mlt" tvg-quality="720p",TVM
+https://dist11.tvmi.mt/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjU3MjU4MzY2LCJhdWQiOiI3Ny43MS4xNzYuNzYiLCJleHAiOjE3OTg3MzA5Nzd9.cmO51SOsE-VqVUnNjJ0ZlwkcawzvIwi4GsjCcYJRJHY/live/2/0/index.m3u8
 
 #EXTINF:-1 tvg-id="TVMnewsPlus.mt" tvg-name="TVMnews+" group-title="News" tvg-language="mlt" tvg-quality="720p",TVMnews+
 http://stream.smashmalta.com:25461/smash/public/20
 
+#EXTINF:-1 tvg-id="TVMnewsPlus.mt" tvg-name="TVMnews+" group-title="News" tvg-language="mlt" tvg-quality="720p",TVMnews+
+https://dist7.tvmi.mt/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjU3MjU4MzY2LCJhdWQiOiI3Ny43MS4xNzYuNzYiLCJleHAiOjE3OTg3MzA5Nzd9.cmO51SOsE-VqVUnNjJ0ZlwkcawzvIwi4GsjCcYJRJHY/live/3/0/index.m3u8
+
 #EXTINF:-1 tvg-id="TVMsportPlus.mt" tvg-name="TVMsport+" group-title="Sports" tvg-language="eng;mlt" tvg-quality="720p",TVMsport+
 http://stream.smashmalta.com:25461/smash/public/29
+
+#EXTINF:-1 tvg-id="TVMsportPlus.mt" tvg-name="TVMsport+" group-title="Sports" tvg-language="eng;mlt" tvg-quality="720p",TVMsport+
+https://dist7.tvmi.mt/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjU3MjU4MzY2LCJhdWQiOiI3Ny43MS4xNzYuNzYiLCJleHAiOjE3OTg3MzA5Nzd9.cmO51SOsE-VqVUnNjJ0ZlwkcawzvIwi4GsjCcYJRJHY/live/4/0/index.m3u8
 

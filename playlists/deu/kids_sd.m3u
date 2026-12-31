@@ -4,6 +4,9 @@
 #EXTVLCOPT:http-referrer=kika-live.ard-mcdn.de
 https://kika-live.ard-mcdn.de/kika/live/hls/de/master540p1600.m3u8
 
+#EXTINF:-1 tvg-id="LooLooKidsTV.ro" tvg-name="LooLoo Kids TV" group-title="Kids" tvg-language="deu;ron" tvg-quality="576i",LooLoo Kids TV
+http://91.235.165.117:8001/play/a08v/index.m3u8
+
 #EXTINF:-1 tvg-id="NickSchweiz.ch" tvg-name="Nick Schweiz" group-title="Kids" tvg-language="deu" tvg-quality="576i",Nick Schweiz
 https://hostemea1236.s.gy/hostemea/nickschweiz/28/25/65/74/gg/locos.m3u8
 

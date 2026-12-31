@@ -91,6 +91,9 @@ https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/xmas1/usergendx27y4
 #EXTINF:-1 tvg-id="Cinemax2.cz" tvg-name="Cinemax 2" group-title="Movies" tvg-language="ron" tvg-quality="576i",Cinemax 2
 https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/xmas2/usergendxt1v8klq6rnd.m3u8
 
+#EXTINF:-1 tvg-id="Cinethronix.ro" tvg-name="Cinethronix" group-title="Movies" tvg-language="ron" tvg-quality="576i",Cinethronix
+http://91.235.165.117:8001/play/a00o/index.m3u8
+
 #EXTINF:-1 tvg-id="CineWow.ro" tvg-name="CineWow" group-title="Movies" tvg-language="ron" tvg-quality="576i",CineWow
 https://hls01ns.antenaplay.ro/hls/cinewow-sd/index.m3u8
 
@@ -149,9 +152,6 @@ http://89.38.8.130:39419
 
 #EXTINF:-1 tvg-id="FavoritTV.ro" tvg-name="Favorit TV" group-title="General" tvg-language="ron" tvg-quality="576p",Favorit TV
 https://hls02ns.antenaplay.ro/hls/favorit-sd/index.m3u8
-
-#EXTINF:-1 tvg-id="FilmMania.hu" tvg-name="Film Mania" group-title="Movies" tvg-language="ron" tvg-quality="480p",Film Mania
-https://live.colatvromania.com/filmmania/manifest
 
 #EXTINF:-1 tvg-id="FilmNow.ro" tvg-name="Film Now" group-title="Movies" tvg-language="ron" tvg-quality="576i",Film Now
 https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/df/usergendlg1ks0t2n.m3u8
@@ -225,6 +225,9 @@ http://streamer1.streamhost.org:1935/salive/GMIlcbgM/playlist.m3u8
 
 #EXTINF:-1 tvg-id="LLBNTVRomanian.us" tvg-name="LLBN TV Romanian" group-title="Religious" tvg-language="ron" tvg-quality="480p",LLBN TV Romanian
 https://brightstar-romanian-pull-secure.akamaized.net/brightstarromanian/stream.m3u8
+
+#EXTINF:-1 tvg-id="LooLooKidsTV.ro" tvg-name="LooLoo Kids TV" group-title="Kids" tvg-language="deu;ron" tvg-quality="576i",LooLoo Kids TV
+http://91.235.165.117:8001/play/a08v/index.m3u8
 
 #EXTINF:-1 tvg-id="M9TVRomania.ro" tvg-name="M9TV Romania" group-title="General" tvg-language="ron" tvg-quality="576i",M9TV Romania
 https://netstreaming.eu/m9tv.m3u8
@@ -414,6 +417,9 @@ https://stream.tequilamusic.net/hls/tequila_tv.m3u8
 
 #EXTINF:-1 tvg-id="TezaurTV.md" tvg-name="Tezaur TV" group-title="Music" tvg-language="ron" tvg-quality="576i",Tezaur TV
 https://tezaurtv.md/stream/index.m3u8
+
+#EXTINF:-1 tvg-id="TezaurTV.ro" tvg-name="Tezaur TV" group-title="Music" tvg-language="ron" tvg-quality="576i",Tezaur TV
+http://91.235.165.117:8001/play/a091/index.m3u8
 
 #EXTINF:-1 tvg-id="TheFishingHuntingChannel.hu" tvg-name="The Fishing & Hunting Channel" group-title="Outdoor" tvg-language="bul;ces;hun;ron" tvg-quality="576i",The Fishing & Hunting Channel
 http://88.212.7.14/live/test_fishing_hunting/playlist.m3u8

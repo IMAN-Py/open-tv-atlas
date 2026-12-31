@@ -479,9 +479,6 @@ https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
 #EXTINF:-1 tvg-id="DW.de" tvg-name="DW" group-title="News" tvg-language="eng" tvg-quality="720p",DW
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream02/streamPlaylist.m3u8
 
-#EXTINF:-1 tvg-id="DW.de" tvg-name="DW" group-title="News" tvg-language="eng" tvg-quality="1080p",DW
-https://freem3u.xyz/api/live/play.m3u8?vid=109
-
 #EXTINF:-1 tvg-id="EntertainmentTonight.us" tvg-name="Entertainment Tonight" group-title="Entertainment;News" tvg-language="eng" tvg-quality="1080p",Entertainment Tonight
 https://enterbcef94b.airspace-cdn.cbsivideo.com/master.m3u8
 
@@ -509,6 +506,9 @@ https://jmp2.uk/plu-61de96114757070008d33cae.m3u8
 #EXTINF:-1 tvg-id="EuronewsEnglish.fr" tvg-name="Euronews English" group-title="News" tvg-language="eng" tvg-quality="720p",Euronews English
 https://streams.sofast.tv/euronewsen/live/eds/euronews-en/25017/euronews-en.m3u8
 
+#EXTINF:-1 tvg-id="FOX11LocalLosAngeles.us" tvg-name="FOX 11 Local Los Angeles" group-title="News" tvg-language="eng" tvg-quality="1080p",FOX 11 Local Los Angeles
+https://jmp2.uk/plu-667f2c7b22acab0008b7072b.m3u8
+
 #EXTINF:-1 tvg-id="FoxNewsInternational.us" tvg-name="Fox News International" group-title="News" tvg-language="eng" tvg-quality="1080p",Fox News International
 http://138.59.177.78:9999/play/a0fx/index.m3u8
 
@@ -532,9 +532,6 @@ https://amg00106-france24-france24-samsunguk-qvpp8.amagi.tv/playlist/amg00106-fr
 
 #EXTINF:-1 tvg-id="France24.fr" tvg-name="France 24" group-title="News" tvg-language="eng" tvg-quality="1080p",France 24
 https://france24.lls.pbs.org/index.m3u8
-
-#EXTINF:-1 tvg-id="France24.fr" tvg-name="France 24" group-title="News" tvg-language="eng" tvg-quality="1080p",France 24
-https://freem3u.xyz/api/live/play.m3u8?vid=96
 
 #EXTINF:-1 tvg-id="France24.fr" tvg-name="France 24" group-title="News" tvg-language="eng" tvg-quality="720p",France 24
 https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_2300.m3u8
@@ -683,6 +680,12 @@ https://pubads.g.doubleclick.net/ssai/event/DXkHhH2QSnma-HnE3QJqlA/master.m3u8
 
 #EXTINF:-1 tvg-id="MirrorNow.in" tvg-name="Mirror Now" group-title="News" tvg-language="eng" tvg-quality="720p",Mirror Now
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/MirrorNow.m3u8
+
+#EXTINF:-1 tvg-id="NBC4LosAngelesNews.us" tvg-name="NBC 4 Los Angeles News" group-title="News" tvg-language="eng" tvg-quality="720p",NBC 4 Los Angeles News
+https://jmp2.uk/plu-65790cda6e4f6a0008768764.m3u8
+
+#EXTINF:-1 tvg-id="NBC5ChicagoNews.us" tvg-name="NBC 5 Chicago News" group-title="News" tvg-language="eng" tvg-quality="1080p",NBC 5 Chicago News
+https://nbcu-nbcchicagonews-firetv.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="NBCNewsNOW.us" tvg-name="NBC News NOW" group-title="News" tvg-language="eng" tvg-quality="1080p",NBC News NOW
 https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99984003
@@ -836,9 +839,6 @@ http://170.83.16.50/NHK_WORLD/index.m3u8
 
 #EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-name="NHK World-Japan" group-title="Culture;News" tvg-language="eng;jpn" tvg-quality="1080p",NHK World-Japan
 https://cdn.pishow.tv/ott/live/455/master.m3u8
-
-#EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-name="NHK World-Japan" group-title="Culture;News" tvg-language="eng;jpn" tvg-quality="1080p",NHK World-Japan
-https://freem3u.xyz/api/live/play.m3u8?vid=106
 
 #EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-name="NHK World-Japan" group-title="Culture;News" tvg-language="eng;jpn" tvg-quality="1080p",NHK World-Japan
 https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
@@ -1108,9 +1108,6 @@ https://2-fss-2.streamhoster.com/pl_118/204972-1954106-1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="WANF461.us" tvg-name="WANF 46.1" group-title="General;News" tvg-language="eng" tvg-quality="1080p",WANF 46.1
 https://amg00312-amg00312c28-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c28-amgplt0022/playlist.m3u8
-
-#EXTINF:-1 tvg-id="WFTSTV321.us" tvg-name="WFTS-TV 32.1" group-title="News" tvg-language="eng" tvg-quality="1080p",WFTS-TV 32.1
-https://amg01438-amg01438c12-vizio-us-10904.playouts.now.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="WION.in" tvg-name="WION" group-title="News" tvg-language="eng" tvg-quality="1080p",WION
 http://vg-zeefta.akamaized.net/ptnr-yupptv/title-wion/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/20c3c0d9-0256-43fe-bca6-70fdd490b957/main.m3u8

@@ -858,6 +858,9 @@ https://live.msnetworks.net/ary-news/master.m3u8
 https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AsharqNews.sa" tvg-name="Asharq News" group-title="Business;News" tvg-language="ara" tvg-quality="1080p",Asharq News
+https://live-news-v2.asharq.com/asharq.m3u8
+
+#EXTINF:-1 tvg-id="AsharqNews.sa" tvg-name="Asharq News" group-title="Business;News" tvg-language="ara" tvg-quality="1080p",Asharq News
 https://live-news.asharq.com/asharq.m3u8
 
 #EXTINF:-1 tvg-id="AsharqNews.sa" tvg-name="Asharq News" group-title="Business;News" tvg-language="ara" tvg-quality="1080p",Asharq News
@@ -870,7 +873,7 @@ https://svs.itworkscdn.net/bloomberarlive/bloomberg.smil/manifest.mpd
 https://svs.itworkscdn.net/bloomberarlive/bloomberg.smil/playlist_dvr.m3u8
 
 #EXTINF:-1 tvg-id="AsharqRadio.sa" tvg-name="Asharq Radio" group-title="Business;News" tvg-language="ara" tvg-quality="1080p",Asharq Radio
-https://svs.itworkscdn.net/asharqradiovlive/asharqradiov/playlist.m3u8
+https://live-radio.asharq.com/asharq.m3u8
 
 #EXTINF:-1 tvg-id="AsianNews.in" tvg-name="Asian News" group-title="News" tvg-language="hin" tvg-quality="576p",Asian News
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
@@ -966,9 +969,6 @@ http://170.83.16.50/BAND_NEWS/index.m3u8
 
 #EXTINF:-1 tvg-id="BandNews.br" tvg-name="BandNews" group-title="News" tvg-language="por" tvg-quality="720p",BandNews
 http://45.177.114.115/BAND_NEWS/index.m3u8
-
-#EXTINF:-1 tvg-id="BandNews.br" tvg-name="BandNews" group-title="News" tvg-language="por" tvg-quality="1080p",BandNews
-https://cdn-5.nxplay.com.br/BAND_NEWS/index.m3u8
 
 #EXTINF:-1 tvg-id="BanglaJago.in" tvg-name="Bangla Jago" group-title="News" tvg-language="ben" tvg-quality="720p",Bangla Jago
 https://banglajagotv.livebox.co.in/banglajagohls/24x7.m3u8
@@ -1883,9 +1883,6 @@ https://canaletaplus.com:3922/live/cosmoslive.m3u8
 #EXTINF:-1 tvg-id="CosmosTv.ar" tvg-name="Cosmos Tv" group-title="Movies;News" tvg-language="spa" tvg-quality="1080p",Cosmos Tv
 https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8
 
-#EXTINF:-1 tvg-id="CP24.ca" tvg-name="CP24" group-title="News" tvg-language="eng" tvg-quality="576p",CP24
-https://tvsen6.aynaott.com/cp24/index.m3u8
-
 #EXTINF:-1 tvg-id="Crimea24.ru" tvg-name="Crimea 24" group-title="News" tvg-language="rus" tvg-quality="576i",Crimea 24
 https://cdn.1tvcrimea.ru/24tvcrimea.m3u8
 
@@ -2084,9 +2081,6 @@ https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
 
 #EXTINF:-1 tvg-id="DW.de" tvg-name="DW" group-title="News" tvg-language="rus" tvg-quality="1080p",DW
 https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8
-
-#EXTINF:-1 tvg-id="DW.de" tvg-name="DW" group-title="News" tvg-language="eng" tvg-quality="1080p",DW
-https://freem3u.xyz/api/live/play.m3u8?vid=109
 
 #EXTINF:-1 tvg-id="DW.de" tvg-name="DW" group-title="News" tvg-language="eng" tvg-quality="576p",DW
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
@@ -2421,6 +2415,9 @@ https://c4635.cdn.xsg.ge/c4635/TVFormula/index.m3u8
 #EXTINF:-1 tvg-id="Formula.ge" tvg-name="Formula" group-title="News" tvg-language="kat" tvg-quality="1080p",Formula
 https://tv.cdn.xsg.ge/c4635/TVFormula/playlist.m3u8
 
+#EXTINF:-1 tvg-id="FOX11LocalLosAngeles.us" tvg-name="FOX 11 Local Los Angeles" group-title="News" tvg-language="eng" tvg-quality="1080p",FOX 11 Local Los Angeles
+https://jmp2.uk/plu-667f2c7b22acab0008b7072b.m3u8
+
 #EXTINF:-1 tvg-id="FoxNewsChannel.us" tvg-name="Fox News Channel" group-title="News" tvg-language="eng" tvg-quality="480i",Fox News Channel
 #EXTVLCOPT:http-referrer=https://usnewson.com
 https://p14.usnlive.com/stream/foxnews.m3u8
@@ -2460,12 +2457,6 @@ https://dash4.antik.sk/live/test_france24_france/playlist.m3u8
 
 #EXTINF:-1 tvg-id="France24.fr" tvg-name="France 24" group-title="News" tvg-language="eng" tvg-quality="1080p",France 24
 https://france24.lls.pbs.org/index.m3u8
-
-#EXTINF:-1 tvg-id="France24.fr" tvg-name="France 24" group-title="News" tvg-language="fra" tvg-quality="1080p",France 24
-https://freem3u.xyz/api/live/play.m3u8?vid=10007
-
-#EXTINF:-1 tvg-id="France24.fr" tvg-name="France 24" group-title="News" tvg-language="eng" tvg-quality="1080p",France 24
-https://freem3u.xyz/api/live/play.m3u8?vid=96
 
 #EXTINF:-1 tvg-id="France24.fr" tvg-name="France 24" group-title="News" tvg-language="spa" tvg-quality="720p",France 24
 https://live-evg8.tv360.bitel.com.pe/bitel/france24SRT/playlist.m3u8
@@ -2896,9 +2887,6 @@ https://hoytv-live-stream.hoy.tv/ch78/index.m3u8
 
 #EXTINF:-1 tvg-id="HRT4.hr" tvg-name="HRT 4" group-title="News" tvg-language="hrv" tvg-quality="720p",HRT 4
 https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/HRT4/default/index.mpd
-
-#EXTINF:-1 tvg-id="HTV9.vn" tvg-name="HTV9" group-title="General;News" tvg-language="vie" tvg-quality="720p",HTV9
-https://dethich.pw/htv9/index.m3u8
 
 #EXTINF:-1 tvg-id="HumNews.pk" tvg-name="Hum News" group-title="News" tvg-language="urd" tvg-quality="720p",Hum News
 https://live.msnetworks.net/hum-news/master.m3u8
@@ -3867,6 +3855,12 @@ https://tv.iraniancongress.com/stream/tv.m3u8
 #EXTINF:-1 tvg-id="NaxatraNewsHindi.in" tvg-name="Naxatra News Hindi" group-title="News" tvg-language="hin" tvg-quality="576p",Naxatra News Hindi
 https://d2gvyg6lvauoko.cloudfront.net/230226/naxatranewshindi/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 
+#EXTINF:-1 tvg-id="NBC4LosAngelesNews.us" tvg-name="NBC 4 Los Angeles News" group-title="News" tvg-language="eng" tvg-quality="720p",NBC 4 Los Angeles News
+https://jmp2.uk/plu-65790cda6e4f6a0008768764.m3u8
+
+#EXTINF:-1 tvg-id="NBC5ChicagoNews.us" tvg-name="NBC 5 Chicago News" group-title="News" tvg-language="eng" tvg-quality="1080p",NBC 5 Chicago News
+https://nbcu-nbcchicagonews-firetv.amagi.tv/playlist.m3u8
+
 #EXTINF:-1 tvg-id="NBCNewsNOW.us" tvg-name="NBC News NOW" group-title="News" tvg-language="eng" tvg-quality="1080p",NBC News NOW
 https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99984003
 
@@ -4474,9 +4468,6 @@ http://170.83.16.50/NHK_WORLD/index.m3u8
 
 #EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-name="NHK World-Japan" group-title="Culture;News" tvg-language="eng;jpn" tvg-quality="1080p",NHK World-Japan
 https://cdn.pishow.tv/ott/live/455/master.m3u8
-
-#EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-name="NHK World-Japan" group-title="Culture;News" tvg-language="eng;jpn" tvg-quality="1080p",NHK World-Japan
-https://freem3u.xyz/api/live/play.m3u8?vid=106
 
 #EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-name="NHK World-Japan" group-title="Culture;News" tvg-language="eng;jpn" tvg-quality="576p",NHK World-Japan
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
@@ -5325,11 +5316,6 @@ https://mumbai-edge.smartplaytv.in/RTIndia/index.m3u8
 #EXTINF:-1 tvg-id="RTIndia.in" tvg-name="RT India" group-title="News" tvg-language="eng" tvg-quality="1080p",RT India
 https://rt-india.rttv.com/dvr/rtindia/playlist.m3u8
 
-#EXTINF:-1 tvg-id="RTENews.ie" tvg-name="RTE News" group-title="News" tvg-language="eng" tvg-quality="576p",RTE News
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=live.rte.ie
-https://live.rte.ie/live/a/channel3/channel3.isml/.mpd?dvr_window_length=30&available=1798552500&expiry=1798585200&ip=80.233.72.155&filter=systemBitrate%3C%3D7000000&token1=2e5ffcc7082a02540d291ae6521ee9ef6850ba7630272fc8741c99a74c948e54
-
 #EXTINF:-1 tvg-id="RTHKTV35.hk" tvg-name="RTHK TV 35" group-title="News" tvg-language="eng" tvg-quality="1080p",RTHK TV 35
 https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8
 
@@ -6085,6 +6071,9 @@ https://streams.tangotv.in/TIMESNOWNAVBHARAT/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="TimesNowNavbharat.in" tvg-name="Times Now Navbharat" group-title="News" tvg-language="hin" tvg-quality="1080p",Times Now Navbharat
 https://yupprestreamliveus.akamaized.net/v1/vglive-sk-717514/main.m3u8
 
+#EXTINF:-1 tvg-id="TN.ar" tvg-name="TN" group-title="News" tvg-language="spa" tvg-quality="1080p",TN
+https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8
+
 #EXTINF:-1 tvg-id="TNPNews.in" tvg-name="TNP News" group-title="News" tvg-language="hin" tvg-quality="1080p",TNP News
 https://server.thelegitpro.in/tnpnews/tnpnews/index.m3u8
 
@@ -6387,6 +6376,9 @@ http://80.79.6.221:25461/smash/public/20
 #EXTINF:-1 tvg-id="TVMnewsPlus.mt" tvg-name="TVMnews+" group-title="News" tvg-language="mlt" tvg-quality="720p",TVMnews+
 http://stream.smashmalta.com:25461/smash/public/20
 
+#EXTINF:-1 tvg-id="TVMnewsPlus.mt" tvg-name="TVMnews+" group-title="News" tvg-language="mlt" tvg-quality="720p",TVMnews+
+https://dist7.tvmi.mt/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjU3MjU4MzY2LCJhdWQiOiI3Ny43MS4xNzYuNzYiLCJleHAiOjE3OTg3MzA5Nzd9.cmO51SOsE-VqVUnNjJ0ZlwkcawzvIwi4GsjCcYJRJHY/live/3/0/index.m3u8
+
 #EXTINF:-1 tvg-id="TVNNews.in" tvg-name="TVN News" group-title="News" tvg-language="hin" tvg-quality="576p",TVN News
 https://cdn.pishow.tv/ott/live/10010/master.m3u8
 
@@ -6513,12 +6505,6 @@ https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8
 #EXTINF:-1 tvg-id="VinhLongTV1.vn" tvg-name="Vinh Long TV 1" group-title="General;News" tvg-language="vie" tvg-quality="576p",Vinh Long TV 1
 http://125hvt.ddns.net:21585/thvl1/playlist.m3u8
 
-#EXTINF:-1 tvg-id="VinhLongTV1.vn" tvg-name="Vinh Long TV 1" group-title="General;News" tvg-language="vie" tvg-quality="720p",Vinh Long TV 1
-https://dethich.pw/thvl1/index.m3u8
-
-#EXTINF:-1 tvg-id="VinhLongTV5.vn" tvg-name="Vinh Long TV 5" group-title="Culture;Entertainment;Music;News" tvg-language="vie" tvg-quality="720p",Vinh Long TV 5
-https://dethich.pw/thvl5/index.m3u8
-
 #EXTINF:-1 tvg-id="Visir.is" tvg-name="Visir" group-title="News" tvg-language="isl" tvg-quality="1080p",Visir
 https://live.visir.is/hls-live/visir.smil/playlist.m3u8
 
@@ -6584,9 +6570,6 @@ https://dash4.antik.sk/live/test_welt_tizen/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://s5.hopslan.com
 https://s5.hopslan.com/N240/tracks-v1a1/rewind-150.m3u8
-
-#EXTINF:-1 tvg-id="WFTSTV321.us" tvg-name="WFTS-TV 32.1" group-title="News" tvg-language="eng" tvg-quality="1080p",WFTS-TV 32.1
-https://amg01438-amg01438c12-vizio-us-10904.playouts.now.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="WION.in" tvg-name="WION" group-title="News" tvg-language="eng" tvg-quality="1080p",WION
 http://vg-zeefta.akamaized.net/ptnr-yupptv/title-wion/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/20c3c0d9-0256-43fe-bca6-70fdd490b957/main.m3u8

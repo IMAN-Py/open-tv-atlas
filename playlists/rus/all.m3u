@@ -1324,6 +1324,9 @@ http://31.148.48.15/Nostalgiya/index.m3u8
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-nw-novg-htlive.cdn.ngenix.net/hls/CH_R02_NOVGORODTV/variant.m3u8
 
+#EXTINF:-1 tvg-id="Novogodni.ru" tvg-name="Novogodni" group-title="Uncategorized" tvg-language="rus" tvg-quality="1080p",Novogodni
+http://200.234.100.204:8791/channel.m3u
+
 #EXTINF:-1 tvg-id="NovorossiyaTV.ru" tvg-name="Novorossiya TV" group-title="News" tvg-language="rus" tvg-quality="1080p",Novorossiya TV
 http://31.131.139.253:9002/novoros/index.m3u8
 

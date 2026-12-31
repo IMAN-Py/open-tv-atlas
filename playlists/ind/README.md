@@ -4,7 +4,7 @@
 
 Find free Indonesian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**132 channels · 209 stream entries**
+**131 channels · 208 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/ind/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 209 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/all.m3u` |
-| HD | 139 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/hd.m3u` |
+| All channels | 208 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/all.m3u` |
+| HD | 138 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/hd.m3u` |
 | SD / unknown | 70 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/sd.m3u` |
 
 <a id="categories"></a>
@@ -30,7 +30,7 @@ Each list combines this language with a source category. Counts are stream entri
 | News | 11 | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/news.m3u` |
 | Music | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/music.m3u` |
 | Kids | 5 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/kids.m3u` |
-| Entertainment | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/entertainment.m3u` |
+| Entertainment | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/entertainment.m3u` |
 | Business | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/business.m3u` |
 | Cooking | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/cooking.m3u` |
 | Culture | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ind/culture.m3u` |
@@ -111,7 +111,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Kawanua TV | KawanuaTV.id | 720p | 1 |
 | Kids TV | KidsTV.id | 576i | 1 |
 | Kilisuci TV | KilisuciTV.id | 360p | 1 |
-| KIX | KIX.hk | 1080p | 1 |
 | Kompas TV | KompasTV.id | 576i | 2 |
 | KTV | KTV.id | 720p | 1 |
 | Lingkar TV | LingkarTV.id | 576i | 1 |

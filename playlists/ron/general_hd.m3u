@@ -1,7 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="A7TV.ro" tvg-name="A7TV" group-title="General" tvg-language="ron" tvg-quality="1080p",A7TV
-https://a7tvlive.ro/A7TV/A7TV/playlist.m3u8
-
 #EXTINF:-1 tvg-id="AlbaCarolinaTV.ro" tvg-name="Alba Carolina TV" group-title="General" tvg-language="ron" tvg-quality="1080p",Alba Carolina TV
 https://twitch.n4ri.xyz/albacarolinatv/index.m3u8
 
@@ -64,6 +61,9 @@ https://twitch.n4ri.xyz/romantv__/index.m3u8
 
 #EXTINF:-1 tvg-id="SalajeanulINFO.ro" tvg-name="Salajeanul INFO" group-title="General" tvg-language="ron" tvg-quality="720p",Salajeanul INFO
 https://twitch.n4ri.xyz/salajeanulnfo1/index.m3u8
+
+#EXTINF:-1 tvg-id="SapteTV.ro" tvg-name="Sapte TV" group-title="General" tvg-language="ron" tvg-quality="1080p",Sapte TV
+https://a7tvlive.ro/A7TV/A7TV/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SorTV.md" tvg-name="Sor TV" group-title="General" tvg-language="ron" tvg-quality="720p",Sor TV
 http://188.237.212.16:8888/live/cameraFeed.m3u8

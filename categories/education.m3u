@@ -41,7 +41,7 @@ https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
 https://mcdn.br.de/br/fs/ard_alpha/hls/de/master540p1600.m3u8
 
 #EXTINF:-1 tvg-id="AsharqDiscovery.sa" tvg-name="Asharq Discovery" group-title="Documentary;Education" tvg-language="ara" tvg-quality="1080p",Asharq Discovery
-https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8
+https://live-discovery.asharq.com/asharq.m3u8
 
 #EXTINF:-1 tvg-id="BATVEducationalChannel.us" tvg-name="BATV Educational Channel" group-title="Education" tvg-language="eng" tvg-quality="1080p",BATV Educational Channel
 https://livestream.telvue.com/billerica2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
@@ -153,8 +153,8 @@ https://jmp2.uk/plu-6576c20fb3801200084786c9.m3u8
 #EXTINF:-1 tvg-id="CVCEducation.us" tvg-name="CVC Education" group-title="Education" tvg-language="eng" tvg-quality="480p",CVC Education
 https://dlttx48mxf9m3.cloudfront.net/vod_clients/bolton/live/ch2/video.m3u8
 
-#EXTINF:-1 tvg-id="DaVinciAsia.de" tvg-name="Da Vinci Asia" group-title="Education" tvg-language="eng;vie" tvg-quality="1080p",Da Vinci Asia
-https://freem3u.xyz/api/live/play.m3u8?vid=214
+#EXTINF:-1 tvg-id="DaVinci.de" tvg-name="Da Vinci" group-title="Education" tvg-language="eng" tvg-quality="576i",Da Vinci
+http://212.70.131.37:8000/play/a03c
 
 #EXTINF:-1 tvg-id="DaVinciAsia.de" tvg-name="Da Vinci Asia" group-title="Education" tvg-language="eng;vie" tvg-quality="1080p",Da Vinci Asia
 https://vmttv.dpdns.org/tv360?id=davinci-hd
@@ -310,9 +310,6 @@ https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-1/live.m3u8
 
 #EXTINF:-1 tvg-id="HKTV.us" tvg-name="HKTV" group-title="Education" tvg-language="eng" tvg-quality="1080p",HKTV
 https://reflect-hktv.cablecast.tv/live-3/live/live.m3u8
-
-#EXTINF:-1 tvg-id="HTV4.vn" tvg-name="HTV4" group-title="Education" tvg-language="vie" tvg-quality="720p",HTV4
-https://dethich.pw/htv4/index.m3u8
 
 #EXTINF:-1 tvg-id="iHypnosisTV.uk" tvg-name="iHypnosis TV" group-title="Education;Lifestyle;Music;Relax" tvg-language="ces;eng" tvg-quality="360p",iHypnosis TV
 https://tv.ihypnosis.org.uk/live/index.m3u8

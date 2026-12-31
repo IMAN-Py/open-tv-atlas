@@ -196,6 +196,9 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-usa/cd8d40acdab28aac
 https://mojhls.wns.live/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="MTVLebanon.lb" tvg-name="MTV Lebanon" group-title="General" tvg-language="ara" tvg-quality="1080p",MTV Lebanon
+https://hms-cdn-mtv-datacamp.pfsdns.com/live/mtv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MTVLebanon.lb" tvg-name="MTV Lebanon" group-title="General" tvg-language="ara" tvg-quality="1080p",MTV Lebanon
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mtv-lebanon/b8ebb2a5affb812f1541712adde10e26/index.m3u8
 
 #EXTINF:-1 tvg-id="MusawaChannel.ps" tvg-name="Musawa Channel" group-title="General" tvg-language="ara" tvg-quality="1080p",Musawa Channel

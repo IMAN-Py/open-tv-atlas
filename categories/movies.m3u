@@ -442,6 +442,18 @@ https://canal.mediaserver.com.co/live/cinedios.m3u8
 #EXTINF:-1 tvg-id="CanalPlusActionEurope.nl" tvg-name="Canal+ Action Europe" group-title="Movies" tvg-language="slk" tvg-quality="720p",Canal+ Action Europe
 http://151.80.18.177:86/Canal+_Family_HD/index.m3u8
 
+#EXTINF:-1 tvg-id="CanalPlusActionEurope.nl" tvg-name="Canal+ Action Europe" group-title="Movies" tvg-language="cze" tvg-quality="576i",Canal+ Action Europe
+http://176.65.153.99:3001/play/a017/index.m3u8
+
+#EXTINF:-1 tvg-id="CanalPlusCesko.cz" tvg-name="Canal+ Cesko" group-title="Movies" tvg-language="ces" tvg-quality="576i",Canal+ Cesko
+http://176.65.153.99:3001/play/a01p/index.m3u8
+
+#EXTINF:-1 tvg-id="CanalPlusClassics.cz" tvg-name="Canal+ Classics" group-title="Movies" tvg-language="ces" tvg-quality="576i",Canal+ Classics
+http://176.65.153.99:3002/play/a01u/index.m3u8
+
+#EXTINF:-1 tvg-id="CanalPlusDramaCzechia.cz" tvg-name="Canal+ Drama Czechia" group-title="Movies" tvg-language="ces" tvg-quality="576i",Canal+ Drama Czechia
+http://176.65.153.99:3002/play/a00v/index.m3u8
+
 #EXTINF:-1 tvg-id="CCTV6.cn" tvg-name="CCTV-6" group-title="Movies" tvg-language="zho" tvg-quality="1080p",CCTV-6
 http://198.204.240.250:82/live/cctv6.m3u8
 
@@ -516,6 +528,9 @@ https://jmp2.uk/plu-66e1978babec540008ce41ac.m3u8
 
 #EXTINF:-1 tvg-id="CineMexicano.mx" tvg-name="Cine Mexicano" group-title="Movies" tvg-language="eng;spa" tvg-quality="720p",Cine Mexicano
 https://streaming.onnethn.com/CINE_MEXICANO/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CineMo.ph" tvg-name="Cine Mo!" group-title="Movies" tvg-language="tgl" tvg-quality="576p",Cine Mo!
+http://136.239.158.30:6610/001/2/ch00000090990000001254/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BpP1%2FTBq4G4yW%2Bysf7XC2GUytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001547&contentid=ch00000000000000001547&videoid=ch00000090990000001254&recommendtype=0&userid=1828619826254&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=RW7BWNI1AISXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
 
 #EXTINF:-1 tvg-id="CineNanar.fr" tvg-name="Cine Nanar" group-title="Movies" tvg-language="fra" tvg-quality="1080p",Cine Nanar
 https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8
@@ -680,6 +695,9 @@ http://213.91.179.28:8000/play/a05h
 
 #EXTINF:-1 tvg-id="CineStarActionBulgaria.bg" tvg-name="CineStar Action Bulgaria" group-title="Movies" tvg-language="bul" tvg-quality="576i",CineStar Action Bulgaria
 http://213.91.179.28:8000/play/a06b
+
+#EXTINF:-1 tvg-id="Cinethronix.ro" tvg-name="Cinethronix" group-title="Movies" tvg-language="ron" tvg-quality="576i",Cinethronix
+http://91.235.165.117:8001/play/a00o/index.m3u8
 
 #EXTINF:-1 tvg-id="Cinevault80s.us" tvg-name="Cinevault 80s" group-title="Movies" tvg-language="eng" tvg-quality="540p",Cinevault 80s
 https://gsn-cinevault-80s-2-us.roku.wurl.tv/playlist.m3u8
@@ -877,9 +895,6 @@ https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444127
 
 #EXTINF:-1 tvg-id="FilmCafe.hu" tvg-name="Film Cafe" group-title="Movies" tvg-language="rom" tvg-quality="576i",Film Cafe
 https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/cofyfilm/usergendxn8lzrnd.m3u8
-
-#EXTINF:-1 tvg-id="FilmMania.hu" tvg-name="Film Mania" group-title="Movies" tvg-language="ron" tvg-quality="480p",Film Mania
-https://live.colatvromania.com/filmmania/manifest
 
 #EXTINF:-1 tvg-id="FilmNow.ro" tvg-name="Film Now" group-title="Movies" tvg-language="ron" tvg-quality="1080i",Film Now
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444125
@@ -1306,9 +1321,6 @@ https://homeplushls.wns.live/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="HorosheeKino.ru" tvg-name="Horoshee Kino" group-title="Movies" tvg-language="rus" tvg-quality="720p",Horoshee Kino
 https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8
-
-#EXTINF:-1 tvg-id="HTVCMovies.vn" tvg-name="HTVC Movies" group-title="Movies;Series" tvg-language="vie" tvg-quality="720p",HTVC Movies
-https://dethich.pw/htvcphim/index.m3u8
 
 #EXTINF:-1 tvg-id="IBMSoulTV.gn" tvg-name="IBM Soul TV" group-title="Movies" tvg-language="fra" tvg-quality="1080p",IBM Soul TV
 https://playtv4k.live/live/ibmsoultv/index.m3u8
@@ -2393,6 +2405,9 @@ https://fta.ektv.in/live/21/master.m3u8
 #EXTINF:-1 tvg-id="ShemarooJosh.in" tvg-name="Shemaroo Josh" group-title="Movies" tvg-language="hin" tvg-quality="576p",Shemaroo Josh
 https://mumt04.tangotv.in/m18aqlK4SHEMAROOJOSH/index.m3u8
 
+#EXTINF:-1 tvg-id="ShowtimeExtreme.us" tvg-name="Showtime Extreme" group-title="Movies" tvg-language="eng" tvg-quality="720p",Showtime Extreme
+http://4.30.180.36:8420/showtimeextreme/index.m3u8?token=test
+
 #EXTINF:-1 tvg-id="ShubhCinemaTV.in" tvg-name="Shubh Cinema TV" group-title="Movies" tvg-language="hin" tvg-quality="720p",Shubh Cinema TV
 https://d393sxaxig6bax.cloudfront.net/out/v1/589cf2cf44bf42bb941e817a2240d62e/index.m3u8
 
@@ -2486,9 +2501,6 @@ https://a-cdn.klowdtv.com/live1/smc_720p/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us" tvg-name="Sony Movies Latin America" group-title="Movies" tvg-language="spa" tvg-quality="720p",Sony Movies Latin America
 http://15.204.246.24:8080/SonyMoviesHD/index.m3u8
-
-#EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us" tvg-name="Sony Movies Latin America" group-title="Movies" tvg-language="spa" tvg-quality="720p",Sony Movies Latin America
-https://cdn-5.nxplay.com.br/SONY_MOVIES/index.m3u8
 
 #EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us" tvg-name="Sony Movies Latin America" group-title="Movies" tvg-language="spa" tvg-quality="720p",Sony Movies Latin America
 https://cdn-6.nxplay.com.br/SONY_MOVIES/index.m3u8
@@ -2812,9 +2824,6 @@ http://185.121.1.163:8083/TV1000RusskoeKino/index.m3u8
 
 #EXTINF:-1 tvg-id="vijuTV1000russkoe.ru" tvg-name="viju TV1000 russkoe" group-title="Movies" tvg-language="rus" tvg-quality="576p",viju TV1000 russkoe
 http://31.148.48.15/TV1000_Russkoe_kino/index.m3u8
-
-#EXTINF:-1 tvg-id="VinhLongTV3.vn" tvg-name="Vinh Long TV 3" group-title="Entertainment;Movies" tvg-language="vie" tvg-quality="720p",Vinh Long TV 3
-https://dethich.pw/thvl3/index.m3u8
 
 #EXTINF:-1 tvg-id="WarnerChannel.us" tvg-name="Warner Channel" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Warner Channel
 http://15.204.246.24:8080/WarnerChannelHD/index.m3u8

@@ -4,7 +4,7 @@
 
 Find free Spanish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**2339 channels · 3226 stream entries**
+**2340 channels · 3227 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/spa/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 3226 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/all.m3u` |
+| All channels | 3227 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/all.m3u` |
 | HD | 2542 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/hd.m3u` |
-| SD / unknown | 684 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/sd.m3u` |
+| SD / unknown | 685 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -26,8 +26,8 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 70 | 111 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/sports.m3u` |
-| Movies | 101 | 150 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/movies.m3u` |
-| News | 135 | 231 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/news.m3u` |
+| Movies | 101 | 149 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/movies.m3u` |
+| News | 136 | 232 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/news.m3u` |
 | Music | 200 | 228 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/music.m3u` |
 | Kids | 52 | 90 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/kids.m3u` |
 | Documentary | 23 | 47 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/documentary.m3u` |
@@ -42,11 +42,11 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 42 | 48 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/culture.m3u` |
 | Education | 39 | 44 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/education.m3u` |
 | Family | 12 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/family.m3u` |
-| General | 939 | 1312 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/general.m3u` |
+| General | 939 | 1313 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/general.m3u` |
 | Legislative | 33 | 37 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/legislative.m3u` |
 | Lifestyle | 16 | 20 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/lifestyle.m3u` |
 | Outdoor | 12 | 18 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/outdoor.m3u` |
-| Public | 25 | 46 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/public.m3u` |
+| Public | 25 | 47 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/public.m3u` |
 | Relax | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/relax.m3u` |
 | Religious | 192 | 228 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/religious.m3u` |
 | Science | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/science.m3u` |
@@ -1797,7 +1797,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Sony Channel | SonyChannel.ar | 1080p | 1 |
 | Sony Channel | SonyChannel.mx | 720p | 1 |
 | Sony Channel Andes | SonyChannelAndes.us | 1080p | 3 |
-| Sony Movies Latin America | SonyMoviesLatinAmerica.us | 720p | 3 |
+| Sony Movies Latin America | SonyMoviesLatinAmerica.us | 720p | 2 |
 | Soona TV | SoonaTV.co | 480i | 1 |
 | Sophia TV Espanol | SophiaTVEspanol.de | 720p | 1 |
 | South Park Version Original | SouthParkVersionOriginal.de | 720p | 1 |
@@ -2037,6 +2037,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Tlaxcala TV | TlaxcalaTV.mx | 360p | 1 |
 | TLC Latin America | TLCLatinAmerica.us | 1080p, 720p | 3 |
 | Tlnovelas Latin America | TlnovelasLatinAmerica.mx | 1080p, 720p | 3 |
+| TN | TN.ar | 1080p | 1 |
 | TN8 | TN8.ni | 1080p, 576p | 2 |
 | TNE | TNE.cl | 720p | 1 |
 | TNI Canal51 | TNICanal51.do | 1080p | 1 |
@@ -2180,7 +2181,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TVCa | TVCa.sv | 720p | 1 |
 | TVCARiB Latino | TVCARiBLatino.sx | 720p | 1 |
 | TVE Internacional America | TVEInternacionalAmerica.es | 1080p, 576i, 576p | 3 |
-| TVE Internacional Asia-Oceania | TVEInternacionalAsiaOceania.es | 1080p, 576p | 2 |
+| TVE Internacional Asia-Oceania | TVEInternacionalAsiaOceania.es | 1080p, 576p | 3 |
 | TVE Internacional Europe | TVEInternacionalEurope.es | 1080p, 576p | 3 |
 | TVE Star | TVEStar.es | 1080p, 576p | 3 |
 | TVenLinea | TVenLinea.pe | 1080p | 1 |

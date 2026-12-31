@@ -592,9 +592,6 @@ https://amg01918-cnnus-amg01918c2-vizio-us-9192.playouts.now.amagi.tv/playlist/a
 #EXTINF:-1 tvg-id="CNNj.jp" tvg-name="CNNj" group-title="News" tvg-language="eng" tvg-quality="1080p",CNNj
 http://103.255.250.188:5002/cs16.m3u8?channel=zhongying&gid=cs16&token=guoziyun
 
-#EXTINF:-1 tvg-id="CP24.ca" tvg-name="CP24" group-title="News" tvg-language="eng" tvg-quality="576p",CP24
-https://tvsen6.aynaott.com/cp24/index.m3u8
-
 #EXTINF:-1 tvg-id="CVREnglish.in" tvg-name="CVR English" group-title="News" tvg-language="eng" tvg-quality="720p",CVR English
 https://cdn.pishow.tv/ott/live/425/master.m3u8
 
@@ -642,9 +639,6 @@ https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
 #EXTINF:-1 tvg-id="DW.de" tvg-name="DW" group-title="News" tvg-language="eng" tvg-quality="720p",DW
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream02/streamPlaylist.m3u8
 
-#EXTINF:-1 tvg-id="DW.de" tvg-name="DW" group-title="News" tvg-language="eng" tvg-quality="1080p",DW
-https://freem3u.xyz/api/live/play.m3u8?vid=109
-
 #EXTINF:-1 tvg-id="DW.de" tvg-name="DW" group-title="News" tvg-language="eng" tvg-quality="576p",DW
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/116/116_0.m3u8
@@ -688,6 +682,9 @@ https://streams.sofast.tv/euronewsen/live/eds/euronews-en/25017/euronews-en.m3u8
 #EXTINF:-1 tvg-id="ForYouTV.cm" tvg-name="For You TV" group-title="News" tvg-language="eng;fra" tvg-quality="576i",For You TV
 https://stream.az-multimedia.com:3325/live/foryoutvlive.m3u8
 
+#EXTINF:-1 tvg-id="FOX11LocalLosAngeles.us" tvg-name="FOX 11 Local Los Angeles" group-title="News" tvg-language="eng" tvg-quality="1080p",FOX 11 Local Los Angeles
+https://jmp2.uk/plu-667f2c7b22acab0008b7072b.m3u8
+
 #EXTINF:-1 tvg-id="FoxNewsChannel.us" tvg-name="Fox News Channel" group-title="News" tvg-language="eng" tvg-quality="480i",Fox News Channel
 #EXTVLCOPT:http-referrer=https://usnewson.com
 https://p14.usnlive.com/stream/foxnews.m3u8
@@ -718,9 +715,6 @@ https://dash3.antik.sk/live/test_france24_eng/playlist.m3u8
 
 #EXTINF:-1 tvg-id="France24.fr" tvg-name="France 24" group-title="News" tvg-language="eng" tvg-quality="1080p",France 24
 https://france24.lls.pbs.org/index.m3u8
-
-#EXTINF:-1 tvg-id="France24.fr" tvg-name="France 24" group-title="News" tvg-language="eng" tvg-quality="1080p",France 24
-https://freem3u.xyz/api/live/play.m3u8?vid=96
 
 #EXTINF:-1 tvg-id="France24.fr" tvg-name="France 24" group-title="News" tvg-language="eng" tvg-quality="720p",France 24
 https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_2300.m3u8
@@ -926,6 +920,12 @@ https://p13.usnlive.com/stream/msnbc.m3u8
 
 #EXTINF:-1 tvg-id="MSNOW.us" tvg-name="MS NOW" group-title="News" tvg-language="eng" tvg-quality="432p",MS NOW
 https://tvsen6.aynaott.com/msnbc/index.m3u8
+
+#EXTINF:-1 tvg-id="NBC4LosAngelesNews.us" tvg-name="NBC 4 Los Angeles News" group-title="News" tvg-language="eng" tvg-quality="720p",NBC 4 Los Angeles News
+https://jmp2.uk/plu-65790cda6e4f6a0008768764.m3u8
+
+#EXTINF:-1 tvg-id="NBC5ChicagoNews.us" tvg-name="NBC 5 Chicago News" group-title="News" tvg-language="eng" tvg-quality="1080p",NBC 5 Chicago News
+https://nbcu-nbcchicagonews-firetv.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="NBCNewsNOW.us" tvg-name="NBC News NOW" group-title="News" tvg-language="eng" tvg-quality="1080p",NBC News NOW
 https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99984003
@@ -1134,9 +1134,6 @@ http://170.83.16.50/NHK_WORLD/index.m3u8
 #EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-name="NHK World-Japan" group-title="Culture;News" tvg-language="eng;jpn" tvg-quality="1080p",NHK World-Japan
 https://cdn.pishow.tv/ott/live/455/master.m3u8
 
-#EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-name="NHK World-Japan" group-title="Culture;News" tvg-language="eng;jpn" tvg-quality="1080p",NHK World-Japan
-https://freem3u.xyz/api/live/play.m3u8?vid=106
-
 #EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-name="NHK World-Japan" group-title="Culture;News" tvg-language="eng;jpn" tvg-quality="576p",NHK World-Japan
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 https://fta.ektv.in/live/417/master.m3u8
@@ -1331,11 +1328,6 @@ https://mumbai-edge.smartplaytv.in/RTIndia/index.m3u8
 #EXTINF:-1 tvg-id="RTIndia.in" tvg-name="RT India" group-title="News" tvg-language="eng" tvg-quality="1080p",RT India
 https://rt-india.rttv.com/dvr/rtindia/playlist.m3u8
 
-#EXTINF:-1 tvg-id="RTENews.ie" tvg-name="RTE News" group-title="News" tvg-language="eng" tvg-quality="576p",RTE News
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=live.rte.ie
-https://live.rte.ie/live/a/channel3/channel3.isml/.mpd?dvr_window_length=30&available=1798552500&expiry=1798585200&ip=80.233.72.155&filter=systemBitrate%3C%3D7000000&token1=2e5ffcc7082a02540d291ae6521ee9ef6850ba7630272fc8741c99a74c948e54
-
 #EXTINF:-1 tvg-id="RTHKTV35.hk" tvg-name="RTHK TV 35" group-title="News" tvg-language="eng" tvg-quality="1080p",RTHK TV 35
 https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8
 
@@ -1487,9 +1479,6 @@ https://2-fss-2.streamhoster.com/pl_118/204972-1954106-1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="WANF461.us" tvg-name="WANF 46.1" group-title="General;News" tvg-language="eng" tvg-quality="1080p",WANF 46.1
 https://amg00312-amg00312c28-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c28-amgplt0022/playlist.m3u8
-
-#EXTINF:-1 tvg-id="WFTSTV321.us" tvg-name="WFTS-TV 32.1" group-title="News" tvg-language="eng" tvg-quality="1080p",WFTS-TV 32.1
-https://amg01438-amg01438c12-vizio-us-10904.playouts.now.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="WION.in" tvg-name="WION" group-title="News" tvg-language="eng" tvg-quality="1080p",WION
 http://vg-zeefta.akamaized.net/ptnr-yupptv/title-wion/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/20c3c0d9-0256-43fe-bca6-70fdd490b957/main.m3u8

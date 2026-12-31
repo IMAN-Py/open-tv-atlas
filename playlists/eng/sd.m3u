@@ -774,9 +774,6 @@ https://jmp2.uk/plu-661cf62d24e1d000087dae0d.m3u8
 #EXTINF:-1 tvg-id="CozaTV.ng" tvg-name="Coza TV" group-title="Religious" tvg-language="eng" tvg-quality="576p",Coza TV
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_019/Stream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="CP24.ca" tvg-name="CP24" group-title="News" tvg-language="eng" tvg-quality="576p",CP24
-https://tvsen6.aynaott.com/cp24/index.m3u8
-
 #EXTINF:-1 tvg-id="CrimePlusInvestigation.ro" tvg-name="Crime + Investigation" group-title="Documentary" tvg-language="eng;ron" tvg-quality="576i",Crime + Investigation
 https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/crymeinv2/usergen9o4n2srnd.m3u8
 
@@ -822,6 +819,9 @@ https://yuppnimrestreammum.akamaized.net/181224/smil:cvrnewseng.smil/playlist.m3
 
 #EXTINF:-1 tvg-id="CypressChannel36.us" tvg-name="Cypress Channel 36" group-title="Legislative" tvg-language="eng" tvg-quality="360p",Cypress Channel 36
 https://livestream-us-east-edge-2.granicusops.com/live/cypressca/live-1-a/playlist.m3u8
+
+#EXTINF:-1 tvg-id="DaVinci.de" tvg-name="Da Vinci" group-title="Education" tvg-language="eng" tvg-quality="576i",Da Vinci
+http://212.70.131.37:8000/play/a03c
 
 #EXTINF:-1 tvg-id="DanceHits80.ru" tvg-name="DanceHits80" group-title="Music" tvg-language="eng;rus" tvg-quality="480i",DanceHits80
 http://dancehits80.denvs.ru:8080/index.m3u8
@@ -1721,6 +1721,9 @@ https://yupp-music.keralive.workers.dev/out/v1/a797c00cba954265ba781f92a57e2cf5/
 #EXTINF:-1 tvg-id="MTV.jp" tvg-name="MTV" group-title="Entertainment" tvg-language="eng;jpn" tvg-quality="480i",MTV
 http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun
 
+#EXTINF:-1 tvg-id="MTV.tw" tvg-name="MTV" group-title="Entertainment" tvg-language="eng" tvg-quality="480i",MTV
+http://213.145.82.64/s?u=aHR0cHM6Ly90Z2JvdC1zdWIuc2hhcmV3aXRoeW91LmRwZG5zLm9yZy9saXZlL1N0bjc1bVRkTDVkY2pMTjZsRVEwXzVUVDFfbThrdmtmV09OYmxYZ3ppaXhrcVlJVlMzdmRTOV82eGF4TDJxOVVQQ2UtS3p2TXFjMXVYazlxY1VZUWpYUFc5bjZ4S0I3NHZIY0RoYzNKXzZMb3cyN2lVdmgxVmgzR19wcEFlbkVvakdBa3dhbWJKSnM0Z2E2T1VUVDZMN1BIQ1pnU1lReVhhbGdPbTdySmVHM1h3M2o4SHItMUwycHpyMnUwcEZtamEzRUxTT0xnTFRFMzR2T1kwT2Y0VE9DQ0dfVG5heWd5VEd0d2dYSkFOM3cwSnpzRkJad2cxM1hRRGFHdGVXbUk0VE9uREIzdlV3LXRta2lGd09wQ3lpU1BqbWN0WXd2NW9zeUp2Q1lpN1FLZUpRLm0zdTg_dT01NTQ5MzQ5OTYw
+
 #EXTINF:-1 tvg-id="MTVenEspanol.us" tvg-name="MTV en Espanol" group-title="Entertainment" tvg-language="eng;spa" tvg-quality="480i",MTV en Espanol
 https://jmp2.uk/plu-5cf96d351652631e36d4331f.m3u8
 
@@ -1896,6 +1899,9 @@ https://mumt07.tangotv.in/zHjX9OFlNHKWORLD/index.m3u8
 
 #EXTINF:-1 tvg-id="NHLAntenaPlay.ro" tvg-name="NHL AntenaPlay" group-title="Sports" tvg-language="eng" tvg-quality="576p",NHL AntenaPlay
 https://stream1.antenaplay.ro/promo/nhl-02-0301/chunklist.m3u8
+
+#EXTINF:-1 tvg-id="NickJr.bg" tvg-name="Nick Jr." group-title="Kids" tvg-language="eng" tvg-quality="576i",Nick Jr.
+http://212.70.131.37:8000/play/a01t
 
 #EXTINF:-1 tvg-id="NickJr.cz" tvg-name="Nick Jr." group-title="Kids" tvg-language="eng" tvg-quality="576i",Nick Jr.
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
@@ -2272,20 +2278,10 @@ http://136.158.97.2:6610/001/2/ch00000090990000001094/manifest.mpd?AuthInfo=v87H
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 https://op-group1-swiftservehd-1.dens.tv/h/h226/index.m3u8
 
-#EXTINF:-1 tvg-id="RTENews.ie" tvg-name="RTE News" group-title="News" tvg-language="eng" tvg-quality="576p",RTE News
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=live.rte.ie
-https://live.rte.ie/live/a/channel3/channel3.isml/.mpd?dvr_window_length=30&available=1798552500&expiry=1798585200&ip=80.233.72.155&filter=systemBitrate%3C%3D7000000&token1=2e5ffcc7082a02540d291ae6521ee9ef6850ba7630272fc8741c99a74c948e54
-
 #EXTINF:-1 tvg-id="RTEjr.ie" tvg-name="RTEjr" group-title="Uncategorized" tvg-language="eng" tvg-quality="576i",RTEjr
 #EXTVLCOPT:http-user-agent=Win64
 #EXTVLCOPT:http-referrer=https://www.rte.ie/
 http://41.180.140.146:4200/bysid/2117
-
-#EXTINF:-1 tvg-id="RTEjr.ie" tvg-name="RTEjr" group-title="Uncategorized" tvg-language="eng" tvg-quality="576p",RTEjr
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.3
-#EXTVLCOPT:http-referrer=live.rte.ie
-https://live.rte.ie/live/a/channel4/channel4.isml/.mpd?dvr_window_length=90&available=1798555500&expiry=1798585108&ip=80.233.73.27&filter=systemBitrate%3C%3D7000000&token1=66225f04d5c0bbe1f755ab001664d649c53c593a795b4a25d516e7284d8bbefa
 
 #EXTINF:-1 tvg-id="RTGint.ru" tvg-name="RTG int." group-title="Travel" tvg-language="eng" tvg-quality="576i",RTG int.
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3

@@ -118,9 +118,6 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/nouve
 #EXTINF:-1 tvg-id="NOVO19.fr" tvg-name="NOVO19" group-title="General" tvg-language="fra" tvg-quality="720p",NOVO19
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/novo_19/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-id="NTV.ci" tvg-name="NTV" group-title="General" tvg-language="fra" tvg-quality="1080p",NTV
-https://strhlslb01.streamakaci.tv/str_ntv_ntv/str_ntv_ntv_multi/playlist.m3u8
-
 #EXTINF:-1 tvg-id="ORTBTV.bj" tvg-name="ORTB TV" group-title="General" tvg-language="bba;fon;fra;ful;gej;guw" tvg-quality="1080i",ORTB TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36
 https://strhls.streamakaci.tv/ortb/ortb1-multi/playlist.m3u8
@@ -260,9 +257,6 @@ https://streamer01.myvideoplace.tv/streamer02/hls/ATV_DIRECT_EV_111018.m3u8
 #EXTINF:-1 tvg-id="viaTelePaese.fr" tvg-name="viaTelePaese" group-title="General" tvg-language="fra" tvg-quality="720p",viaTelePaese
 https://srv.webtvmanager.fr:3970/live/viatelepaeselive.m3u8
 
-#EXTINF:-1 tvg-id="zenith.fr" tvg-name="zenith" group-title="Culture;General" tvg-language="eng;fra" tvg-quality="1080p",zenith
-https://live.azenagroup.com/zenith/index.ll.m3u8
-
-#EXTINF:-1 tvg-id="zenith.fr" tvg-name="zenith" group-title="Culture;General" tvg-language="eng;fra" tvg-quality="1080p",zenith
-https://live.azenagroup.com/zenith/index.m3u8
+#EXTINF:-1 tvg-id="ZikaTV.fr" tvg-name="ZikaTV" group-title="Entertainment;General;Music" tvg-language="fra" tvg-quality="720p",ZikaTV
+https://tv.zikamansle.fr/flux-direct/live.m3u8
 

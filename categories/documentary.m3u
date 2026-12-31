@@ -63,10 +63,10 @@ https://streaming.onnethn.com/ANIMAL_PLANET_HD/playlist.m3u8
 https://jmp2.uk/plu-5f984f4a09e92d0007d74647.m3u8
 
 #EXTINF:-1 tvg-id="AsharqDiscovery.sa" tvg-name="Asharq Discovery" group-title="Documentary;Education" tvg-language="ara" tvg-quality="1080p",Asharq Discovery
-https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8
+https://live-discovery.asharq.com/asharq.m3u8
 
 #EXTINF:-1 tvg-id="AsharqDocumentary.sa" tvg-name="Asharq Documentary" group-title="Documentary" tvg-language="ara" tvg-quality="1080p",Asharq Documentary
-https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8
+https://live-documentary.asharq.com/asharq.m3u8
 
 #EXTINF:-1 tvg-id="Atlas.us" tvg-name="Atlas" group-title="Documentary" tvg-language="eng" tvg-quality="480p",Atlas
 https://cdn.whiplash.cc/whiplash-atlas/index.m3u8
@@ -438,9 +438,6 @@ http://45.177.114.114/HISTORY_2/index.m3u8
 
 #EXTINF:-1 tvg-id="History2LatinAmerica.us" tvg-name="History 2 Latin America" group-title="Documentary" tvg-language="por" tvg-quality="720p",History 2 Latin America
 https://cdn-6.nxplay.com.br/HISTORY_2/index.m3u8
-
-#EXTINF:-1 tvg-id="HistoryAsia.us" tvg-name="History Asia" group-title="Documentary" tvg-language="eng" tvg-quality="720p",History Asia
-https://freem3u.xyz/api/live/play.m3u8?vid=9856
 
 #EXTINF:-1 tvg-id="HistoryHit.uk" tvg-name="History Hit" group-title="Documentary" tvg-language="eng" tvg-quality="720p",History Hit
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-timelinenz-samsungnz/playlist.m3u8

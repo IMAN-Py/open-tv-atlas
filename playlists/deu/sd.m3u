@@ -121,6 +121,9 @@ https://kika-live.ard-mcdn.de/kika/live/hls/de/master540p1600.m3u8
 #EXTINF:-1 tvg-id="LightChannel.de" tvg-name="Light Channel" group-title="Religious" tvg-language="deu" tvg-quality="576p",Light Channel
 http://streamer1.streamhost.org:1935/salive/lctvde/playlist.m3u8
 
+#EXTINF:-1 tvg-id="LooLooKidsTV.ro" tvg-name="LooLoo Kids TV" group-title="Kids" tvg-language="deu;ron" tvg-quality="576i",LooLoo Kids TV
+http://91.235.165.117:8001/play/a08v/index.m3u8
+
 #EXTINF:-1 tvg-id="MDRFernsehen.de" tvg-name="MDR Fernsehen" group-title="General" tvg-language="deu" tvg-quality="576i",MDR Fernsehen
 https://dash4.antik.sk/live/test_mdr_tizen/playlist.m3u8
 

@@ -4,7 +4,7 @@
 
 Browse live music channels from the iptv-org collection. Use the worldwide M3U playlist or choose a language below. English appears first, followed by Farsi, then the other available languages.
 
-**754 channels · 1029 stream entries**
+**755 channels · 1032 stream entries**
 
 ## All languages
 
@@ -23,7 +23,7 @@ https://iman-py.github.io/open-tv-atlas/categories/music.m3u
 | [Afrikaans](../playlists/afr/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/afr/music.m3u` |
 | [Albanian](../playlists/sqi/README.md) | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/sqi/music.m3u` |
 | [Amharic](../playlists/amh/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/amh/music.m3u` |
-| [Arabic](../playlists/ara/README.md) | 28 | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/music.m3u` |
+| [Arabic](../playlists/ara/README.md) | 28 | 34 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/music.m3u` |
 | [Azerbaijani](../playlists/aze/README.md) | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/aze/music.m3u` |
 | [Bengali](../playlists/ben/README.md) | 5 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/ben/music.m3u` |
 | [Bhojpuri](../playlists/bho/README.md) | 1 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/bho/music.m3u` |
@@ -35,7 +35,7 @@ https://iman-py.github.io/open-tv-atlas/categories/music.m3u
 | [Czech](../playlists/ces/README.md) | 9 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/music.m3u` |
 | [Dutch](../playlists/nld/README.md) | 27 | 38 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/music.m3u` |
 | [Finnish](../playlists/fin/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/fin/music.m3u` |
-| [French](../playlists/fra/README.md) | 43 | 63 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/music.m3u` |
+| [French](../playlists/fra/README.md) | 44 | 64 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/music.m3u` |
 | [German](../playlists/deu/README.md) | 25 | 30 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/music.m3u` |
 | [Greek](../playlists/ell/README.md) | 9 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/music.m3u` |
 | [Haitian](../playlists/hat/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/hat/music.m3u` |
@@ -68,7 +68,7 @@ https://iman-py.github.io/open-tv-atlas/categories/music.m3u
 | [Pashto](../playlists/pus/README.md) | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/pus/music.m3u` |
 | [Polish](../playlists/pol/README.md) | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/music.m3u` |
 | [Portuguese](../playlists/por/README.md) | 17 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/por/music.m3u` |
-| [Romanian](../playlists/ron/README.md) | 41 | 45 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/music.m3u` |
+| [Romanian](../playlists/ron/README.md) | 42 | 46 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/music.m3u` |
 | [Russian](../playlists/rus/README.md) | 43 | 66 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/music.m3u` |
 | [Serbian](../playlists/srp/README.md) | 7 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/srp/music.m3u` |
 | [Spanish](../playlists/spa/README.md) | 200 | 228 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/music.m3u` |
@@ -80,7 +80,7 @@ https://iman-py.github.io/open-tv-atlas/categories/music.m3u
 | [Ukrainian](../playlists/ukr/README.md) | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/ukr/music.m3u` |
 | [Urdu](../playlists/urd/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/urd/music.m3u` |
 | [Uzbek](../playlists/uzb/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/uzb/music.m3u` |
-| [Vietnamese](../playlists/vie/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/music.m3u` |
+| [Vietnamese](../playlists/vie/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/music.m3u` |
 | [Wolof](../playlists/wol/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/wol/music.m3u` |
 
 ## How to use this playlist

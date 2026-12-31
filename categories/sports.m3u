@@ -139,9 +139,6 @@ https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u
 #EXTINF:-1 tvg-id="BandSports.br" tvg-name="Band Sports" group-title="Sports" tvg-language="por" tvg-quality="720p",Band Sports
 http://170.83.16.50/BAND_SPORTS/index.m3u8
 
-#EXTINF:-1 tvg-id="BandSports.br" tvg-name="Band Sports" group-title="Sports" tvg-language="por" tvg-quality="1080p",Band Sports
-https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8
-
 #EXTINF:-1 tvg-id="beINSports2.qa" tvg-name="beIN Sports 2" group-title="Sports" tvg-language="fra" tvg-quality="576i",beIN Sports 2
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422
 
@@ -213,6 +210,12 @@ https://jmp2.uk/plu-685029cda1e091e16ff57fc8.m3u8
 
 #EXTINF:-1 tvg-id="CanalShowsport.ar" tvg-name="Canal Showsport" group-title="Sports" tvg-language="spa" tvg-quality="720p",Canal Showsport
 https://livestream.lumpentv.com.ar/hls/lumpen.m3u8
+
+#EXTINF:-1 tvg-id="CanalPlusSport1.cz" tvg-name="Canal+ Sport 1" group-title="Sports" tvg-language="ces" tvg-quality="576i",Canal+ Sport 1
+http://176.65.153.99:3001/play/a015/index.m3u8
+
+#EXTINF:-1 tvg-id="CanalPlusSport2.cz" tvg-name="Canal+ Sport 2" group-title="Sports" tvg-language="ces" tvg-quality="1080i",Canal+ Sport 2
+http://176.65.153.99:3002/play/a01q/index.m3u8
 
 #EXTINF:-1 tvg-id="CanalPlusSport2SK.sk" tvg-name="Canal+ Sport 2 SK" group-title="Sports" tvg-language="slk" tvg-quality="576i",Canal+ Sport 2 SK
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-canal-plus-sport2/live_fullhd?offsetSeconds=0
@@ -823,9 +826,6 @@ https://streams2.sofast.tv/vglive-sk-469239/index.m3u8
 #EXTINF:-1 tvg-id="HTSporTV.tr" tvg-name="HTSpor TV" group-title="Sports" tvg-language="tur" tvg-quality="1080p",HTSpor TV
 https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
 
-#EXTINF:-1 tvg-id="HTVSports.vn" tvg-name="HTV Sports" group-title="Sports" tvg-language="vie" tvg-quality="1080p",HTV Sports
-https://dethich.pw/htvthethao/index.m3u8
-
 #EXTINF:-1 tvg-id="InterTV.it" tvg-name="Inter TV" group-title="Sports" tvg-language="ita" tvg-quality="1080p",Inter TV
 https://d3k8wzt41aflvx.cloudfront.net/INTERTV/Live.m3u8
 
@@ -986,9 +986,6 @@ http://45.132.87.69:8080/match/index.m3u8
 
 #EXTINF:-1 tvg-id="MatchUltra.ru" tvg-name="Match! Ultra" group-title="Sports" tvg-language="rus" tvg-quality="576p",Match! Ultra
 http://tv.tuva.ru/machtv/index.m3u8
-
-#EXTINF:-1 tvg-id="Match4.hu" tvg-name="Match4" group-title="Sports" tvg-language="hun" tvg-quality="1080p",Match4
-http://141.94.193.53/Match4_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="MaxSport1.bg" tvg-name="Max Sport 1" group-title="Sports" tvg-language="bul" tvg-quality="720p",Max Sport 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36x
@@ -1939,6 +1936,9 @@ http://cdn.tvmatic.net/fight.m3u8
 #EXTINF:-1 tvg-id="TVMsportPlus.mt" tvg-name="TVMsport+" group-title="Sports" tvg-language="eng;mlt" tvg-quality="720p",TVMsport+
 http://stream.smashmalta.com:25461/smash/public/29
 
+#EXTINF:-1 tvg-id="TVMsportPlus.mt" tvg-name="TVMsport+" group-title="Sports" tvg-language="eng;mlt" tvg-quality="720p",TVMsport+
+https://dist7.tvmi.mt/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjU3MjU4MzY2LCJhdWQiOiI3Ny43MS4xNzYuNzYiLCJleHAiOjE3OTg3MzA5Nzd9.cmO51SOsE-VqVUnNjJ0ZlwkcawzvIwi4GsjCcYJRJHY/live/4/0/index.m3u8
+
 #EXTINF:-1 tvg-id="TVPSport.pl" tvg-name="TVP Sport" group-title="Sports" tvg-language="pol" tvg-quality="720p",TVP Sport
 http://91.226.96.110:5555/tvpsport/index.m3u8
 
@@ -2011,9 +2011,6 @@ https://ncdn.telewebion.ir/varzesh/live/playlist.m3u8
 #EXTINF:-1 tvg-id="VideolandSports.tw" tvg-name="Videoland Sports" group-title="Sports" tvg-language="eng;zho" tvg-quality="480i",Videoland Sports
 http://70.39.201.210/gatt?id=gat%3A%3Avideoland-sport
 
-#EXTINF:-1 tvg-id="VinhLongTV4.vn" tvg-name="Vinh Long TV 4" group-title="Culture;Entertainment;Sports;Travel" tvg-language="vie" tvg-quality="720p",Vinh Long TV 4
-https://dethich.pw/thvl4/index.m3u8
-
 #EXTINF:-1 tvg-id="VinxTV.es" tvg-name="Vinx TV" group-title="Sports" tvg-language="spa" tvg-quality="1080p",Vinx TV
 https://live.enfoque.media:5443/live/streams/vinxtv.m3u8
 
@@ -2028,9 +2025,6 @@ https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8
 
 #EXTINF:-1 tvg-id="VTVPlus.uy" tvg-name="VTV Plus" group-title="Sports" tvg-language="spa" tvg-quality="1080p",VTV Plus
 http://186.33.57.100:8000/play/a1st/index.m3u8
-
-#EXTINF:-1 tvg-id="VTV6.vn" tvg-name="VTV6" group-title="Sports" tvg-language="vie" tvg-quality="720p",VTV6
-https://dethich.pw/vtv6/index.m3u8
 
 #EXTINF:-1 tvg-id="WSport.za" tvg-name="W-Sport" group-title="Sports" tvg-language="eng" tvg-quality="576i",W-Sport
 http://88.212.7.14/live/wsport_atk/index.m3u8

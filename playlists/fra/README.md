@@ -4,7 +4,7 @@
 
 Find free French live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**466 channels · 622 stream entries**
+**466 channels · 619 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 622 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u` |
-| HD | 431 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/hd.m3u` |
+| All channels | 619 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u` |
+| HD | 428 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/hd.m3u` |
 | SD / unknown | 191 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sd.m3u` |
 
 <a id="categories"></a>
@@ -27,21 +27,21 @@ Each list combines this language with a source category. Counts are stream entri
 | --- | ---: | ---: | --- |
 | Sports | 12 | 22 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sports.m3u` |
 | Movies | 27 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/movies.m3u` |
-| News | 55 | 87 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/news.m3u` |
-| Music | 43 | 63 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/music.m3u` |
+| News | 55 | 86 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/news.m3u` |
+| Music | 44 | 64 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/music.m3u` |
 | Kids | 22 | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/kids.m3u` |
 | Documentary | 11 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/documentary.m3u` |
 | Series | 24 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/series.m3u` |
-| Entertainment | 41 | 51 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/entertainment.m3u` |
+| Entertainment | 43 | 53 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/entertainment.m3u` |
 | Animation | 9 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/animation.m3u` |
 | Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/auto.m3u` |
 | Business | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/business.m3u` |
 | Comedy | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/comedy.m3u` |
 | Cooking | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/cooking.m3u` |
-| Culture | 16 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/culture.m3u` |
+| Culture | 15 | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/culture.m3u` |
 | Education | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/education.m3u` |
 | Family | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/family.m3u` |
-| General | 113 | 149 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/general.m3u` |
+| General | 112 | 147 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/general.m3u` |
 | Interactive | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/interactive.m3u` |
 | Legislative | 4 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/legislative.m3u` |
 | Lifestyle | 11 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/lifestyle.m3u` |
@@ -127,6 +127,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | BPX TV Radio | BPXTVRadio.us | 720p | 1 |
 | Brionnais TV | BrionnaisTV.fr | 720p | 1 |
 | Bruzz | Bruzz.be | 720p | 1 |
+| BS TV | BSTV.ci | 1080p | 1 |
 | BX1 | BX1.be | 504p, 720p | 2 |
 | C Star | CStar.fr | 477p, 720p | 2 |
 | Caillou | Caillou.fr | 576i | 1 |
@@ -216,7 +217,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Filinfo TV | FilinfoTV.bf | 720p | 1 |
 | For You TV | ForYouTV.cm | 576i | 1 |
 | France 2 | France2.fr | 1080p | 1 |
-| France 24 | France24.fr | 1080p, 360p, 576i, 576p, 720p | 10 |
+| France 24 | France24.fr | 1080p, 360p, 576i, 576p, 720p | 9 |
 | France 3 | France3.fr | 1080p, 576i, 720p | 4 |
 | France 4 | France4.fr | 1080p | 1 |
 | France 5 | France5.fr | 1080p | 1 |
@@ -327,7 +328,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Novela Channel | NovelaChannel.ci | 720p | 1 |
 | NOVO19 | NOVO19.fr | 720p | 1 |
 | NRJ Hits | NRJHits.fr | 576i | 1 |
-| NTV | NTV.ci | 1080p | 1 |
 | NW Economie | NWEconomie.tg | 576p | 1 |
 | NW Info | NWInfo.tg | 576p | 1 |
 | NW Magazine | NWMagazine.tg | 576p | 1 |
@@ -490,7 +490,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TV5 Quebec Canada | TV5QuebecCanada.ca | 1080p, 480i | 2 |
 | TV5 Unis | TV5Unis.ca | 1080p | 1 |
 | TV5Monde Africa | TV5MondeAfrica.fr | 720p | 1 |
-| TV5Monde Asia | TV5MondeAsia.fr | 1080p, 576i, 576p | 10 |
+| TV5Monde Asia | TV5MondeAsia.fr | 1080p, 576i, 576p | 9 |
 | TV5MONDE Chefs | TV5MONDEChefs.fr | 1080p | 1 |
 | TV5Monde Europe | TV5MondeEurope.fr | 1080p, 576i | 5 |
 | TV5Monde France Belgium Switzerland Monaco | TV5MondeFranceBelgiumSwitzerlandMonaco.fr | 1080p, 720p | 2 |
@@ -521,5 +521,5 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Walker Texas Ranger | WalkerTexasRanger.us | 576i | 5 |
 | Y&#x27;a que la verite qui compte | Yaquelaveritequicompte.us | 576i | 1 |
 | Zee One | ZeeOne.uk | 720p | 1 |
-| zenith | zenith.fr | 1080p | 2 |
+| ZikaTV | ZikaTV.fr | 720p | 1 |
 | Zitata TV | ZitataTV.mq | 480i | 1 |

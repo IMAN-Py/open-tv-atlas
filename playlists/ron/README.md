@@ -4,7 +4,7 @@
 
 Find free Romanian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**249 channels · 306 stream entries**
+**251 channels · 308 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/ron/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 306 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/all.m3u` |
+| All channels | 308 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/all.m3u` |
 | HD | 136 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/hd.m3u` |
-| SD / unknown | 170 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/sd.m3u` |
+| SD / unknown | 172 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -28,8 +28,8 @@ Each list combines this language with a source category. Counts are stream entri
 | Sports | 16 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/sports.m3u` |
 | Movies | 22 | 30 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/movies.m3u` |
 | News | 19 | 22 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/news.m3u` |
-| Music | 41 | 45 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/music.m3u` |
-| Kids | 10 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/kids.m3u` |
+| Music | 42 | 46 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/music.m3u` |
+| Kids | 11 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/kids.m3u` |
 | Documentary | 10 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/documentary.m3u` |
 | Series | 4 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/series.m3u` |
 | Entertainment | 12 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/entertainment.m3u` |
@@ -53,7 +53,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 
 | Channel | Channel ID | Reported quality | Streams |
 | --- | --- | --- | ---: |
-| A7TV | A7TV.ro | 1080p | 1 |
 | Acasa | Acasa.ro | 576p | 1 |
 | Acasa Gold | AcasaGold.ro | 576p | 1 |
 | Acces Direct | AccesDirect.ro | 576p | 1 |
@@ -98,6 +97,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Cinemaraton Plus | CinemaratonPlus.ro | 1080i | 1 |
 | Cinemax | Cinemax.cz | 576i | 1 |
 | Cinemax 2 | Cinemax2.cz | 576i | 1 |
+| Cinethronix | Cinethronix.ro | 576i | 1 |
 | CineWow | CineWow.ro | 576i | 1 |
 | Columna TV | ColumnaTV.ro | 720p | 1 |
 | Comedy Play | ComedyPlay.ro | 576i | 1 |
@@ -128,7 +128,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Exploris | Exploris.ro | 576i | 1 |
 | Favorit TV | FavoritTV.ro | 576p | 1 |
 | Favorit TV2 | FavoritTV2.ro | 1080i | 1 |
-| Film Mania | FilmMania.hu | 480p | 1 |
 | Film Now | FilmNow.ro | 1080i, 576i | 2 |
 | FILMBOX+ Hits | FILMBOXPlusHits.pl | 576p | 1 |
 | FILMBOX+ One | FILMBOXPlusOne.pl | 576p | 1 |
@@ -165,6 +164,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Light Channel | LightChannel.ro | 480p | 1 |
 | LiraTV | LiraTV.es | 720p | 1 |
 | LLBN TV Romanian | LLBNTVRomanian.us | 480p | 1 |
+| LooLoo Kids TV | LooLooKidsTV.ro | 576i | 1 |
 | Love Nature | LoveNature.ca | 2160p | 1 |
 | M9TV Romania | M9TVRomania.ro | 576i | 1 |
 | Magic TV | MagicTV.ro | 1080i, 720p | 2 |
@@ -241,6 +241,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | RTN Chicago | RTNChicago.us | 480p | 1 |
 | Salajeanul INFO | SalajeanulINFO.ro | 720p | 1 |
 | Sangeorz TV | SangeorzTV.ro | 576p | 1 |
+| Sapte TV | SapteTV.ro | 1080p | 1 |
 | Sens TV | SensTV.ro | 576i | 1 |
 | SkyShowtime 1 | SkyShowtime1.ro | 1080i | 2 |
 | SkyShowtime 2 | SkyShowtime2.ro | 1080i | 2 |
@@ -259,6 +260,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Telestar1 | Telestar1.ro | 576i | 1 |
 | Tequila Music TV | TequilaMusicTV.ro | 576i | 1 |
 | Tezaur TV | TezaurTV.md | 576i | 1 |
+| Tezaur TV | TezaurTV.ro | 576i | 1 |
 | The Fishing &amp; Hunting Channel | TheFishingHuntingChannel.hu | 1080i, 576i | 2 |
 | Timeless Dizi Channel | TimelessDiziChannel.ro | 576i | 2 |
 | TLC | TLC.ro | 576i | 1 |

@@ -96,9 +96,6 @@ http://170.83.16.50/NHK_WORLD/index.m3u8
 https://cdn.pishow.tv/ott/live/455/master.m3u8
 
 #EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-name="NHK World-Japan" group-title="Culture;News" tvg-language="eng;jpn" tvg-quality="1080p",NHK World-Japan
-https://freem3u.xyz/api/live/play.m3u8?vid=106
-
-#EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-name="NHK World-Japan" group-title="Culture;News" tvg-language="eng;jpn" tvg-quality="1080p",NHK World-Japan
 https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
 
 #EXTINF:-1 tvg-id="NHKWorldJapan.jp" tvg-name="NHK World-Japan" group-title="Culture;News" tvg-language="eng;jpn" tvg-quality="720p",NHK World-Japan
@@ -138,6 +135,9 @@ https://acasmedia3.acangroup.org/qausaintv/qausaintv_output/playlist.m3u8
 http://190.60.41.52:25000/play/a03f/index.m3u8
 
 #EXTINF:-1 tvg-id="SaudiThaqafiyaTV.sa" tvg-name="Saudi Thaqafiya TV" group-title="Culture" tvg-language="ara;eng" tvg-quality="1080p",Saudi Thaqafiya TV
+https://live-thaqafeyah.asharq.com/asharq.m3u8
+
+#EXTINF:-1 tvg-id="SaudiThaqafiyaTV.sa" tvg-name="Saudi Thaqafiya TV" group-title="Culture" tvg-language="ara;eng" tvg-quality="1080p",Saudi Thaqafiya TV
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thaqafeyyah/28c0d2a20dbf1dc049ce15d3973f494b/index.m3u8
 
 #EXTINF:-1 tvg-id="StoryChannelTV.ma" tvg-name="StoryChannel TV" group-title="Culture" tvg-language="ara;asp;eng;fra;kab;rif;shi;shy;taq;tzm;xms" tvg-quality="720p",StoryChannel TV
@@ -151,10 +151,4 @@ https://restreamer.indonusa.id:8443/d5f4ad43-1b5a-4b0f-8bef-5b37224ed221.m3u8
 
 #EXTINF:-1 tvg-id="TrishulBroadcastingNetwork.sr" tvg-name="Trishul Broadcasting Network" group-title="Culture" tvg-language="eng;hin;nld" tvg-quality="720p",Trishul Broadcasting Network
 https://live.suricloud.com/hls/tbntv/index.m3u8
-
-#EXTINF:-1 tvg-id="zenith.fr" tvg-name="zenith" group-title="Culture;General" tvg-language="eng;fra" tvg-quality="1080p",zenith
-https://live.azenagroup.com/zenith/index.ll.m3u8
-
-#EXTINF:-1 tvg-id="zenith.fr" tvg-name="zenith" group-title="Culture;General" tvg-language="eng;fra" tvg-quality="1080p",zenith
-https://live.azenagroup.com/zenith/index.m3u8
 

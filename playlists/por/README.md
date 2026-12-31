@@ -4,7 +4,7 @@
 
 Find free Portuguese live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**424 channels · 563 stream entries**
+**426 channels · 558 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 563 | `https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u` |
-| HD | 450 | `https://iman-py.github.io/open-tv-atlas/playlists/por/hd.m3u` |
-| SD / unknown | 113 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sd.m3u` |
+| All channels | 558 | `https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u` |
+| HD | 447 | `https://iman-py.github.io/open-tv-atlas/playlists/por/hd.m3u` |
+| SD / unknown | 111 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,16 +25,16 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 16 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sports.m3u` |
+| Sports | 16 | 20 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sports.m3u` |
 | Movies | 36 | 37 | `https://iman-py.github.io/open-tv-atlas/playlists/por/movies.m3u` |
-| News | 28 | 42 | `https://iman-py.github.io/open-tv-atlas/playlists/por/news.m3u` |
+| News | 28 | 41 | `https://iman-py.github.io/open-tv-atlas/playlists/por/news.m3u` |
 | Music | 17 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/por/music.m3u` |
 | Kids | 29 | 42 | `https://iman-py.github.io/open-tv-atlas/playlists/por/kids.m3u` |
 | Documentary | 11 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/por/documentary.m3u` |
 | Series | 26 | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/por/series.m3u` |
-| Entertainment | 41 | 46 | `https://iman-py.github.io/open-tv-atlas/playlists/por/entertainment.m3u` |
+| Entertainment | 41 | 45 | `https://iman-py.github.io/open-tv-atlas/playlists/por/entertainment.m3u` |
 | Animation | 19 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/por/animation.m3u` |
-| Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/por/auto.m3u` |
+| Auto | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/por/auto.m3u` |
 | Business | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/por/business.m3u` |
 | Classic | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/por/classic.m3u` |
 | Comedy | 11 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/por/comedy.m3u` |
@@ -47,7 +47,8 @@ Each list combines this language with a source category. Counts are stream entri
 | Lifestyle | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/por/lifestyle.m3u` |
 | Outdoor | 7 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/por/outdoor.m3u` |
 | Public | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/por/public.m3u` |
-| Religious | 32 | 46 | `https://iman-py.github.io/open-tv-atlas/playlists/por/religious.m3u` |
+| Religious | 32 | 44 | `https://iman-py.github.io/open-tv-atlas/playlists/por/religious.m3u` |
+| Science | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/por/science.m3u` |
 | Shop | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/por/shop.m3u` |
 | Travel | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/por/travel.m3u` |
 
@@ -81,8 +82,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | AXN White | AXNWhite.us | 576i | 1 |
 | BabyFirst | BabyFirst.us | 720p | 1 |
 | Band | Band.br | 576p, 720p | 2 |
-| Band Sports | BandSports.br | 1080p, 720p | 2 |
-| BandNews | BandNews.br | 1080p, 720p | 3 |
+| Band Sports | BandSports.br | 720p | 1 |
+| BandNews | BandNews.br | 720p | 2 |
 | Bem Mais TV | BemMaisTV.br | 1080p | 1 |
 | BET Pluto TV | BETPlutoTV.us | 720p | 1 |
 | Blitstv | Blitstv.br | 480i | 1 |
@@ -135,6 +136,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Detetives Medicos | DetetivesMedicos.us | 720p | 1 |
 | Diff&#x27;rent Strokes Arnold | DiffrentStrokesArnold.us | 480i | 1 |
 | Discovery Kids Latin America | DiscoveryKidsLatinAmerica.us | 720p | 2 |
+| Discovery Science Latin America | DiscoveryScienceLatinAmerica.us | 720p | 1 |
+| Discovery Turbo Latin America | DiscoveryTurboLatinAmerica.us | 720p | 1 |
 | Discovery World | DiscoveryWorld.us | 720p | 1 |
 | Disney Channel | DisneyChannel.pt | 1080p, 576i | 2 |
 | Disney Channel Latin America | DisneyChannelLatinAmerica.ar | 1080p, 720p | 4 |
@@ -312,11 +315,11 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Rede SPTV | RedeSPTV.br | 360p | 1 |
 | Rede TV! | RedeTV.br | 720p | 3 |
 | Rede TV! Mais | RedeTVMais.br | 720p | 1 |
-| Rede Vida | RedeVida.br | 576p, 720p | 4 |
+| Rede Vida | RedeVida.br | 720p | 3 |
 | RedeTV! Parana | RedeTVParana.br | 1080p | 1 |
 | Reino Infantil | ReinoInfantil.mz | 1080p | 1 |
 | RFPtv | RFPtv.pt | 360p | 1 |
-| RIT TV | RITTV.br | 1080p, 720p | 4 |
+| RIT TV | RITTV.br | 1080p, 720p | 3 |
 | RTP 1 | RTP1.pt | 720p | 1 |
 | RTP 2 | RTP2.pt | 720p | 1 |
 | RTP Acores | RTPAcores.pt | 504p, 720p | 2 |
@@ -341,7 +344,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | SIC Noticias | SICNoticias.pt | 1080p | 1 |
 | SIC TV | SICTV.br | 720p | 1 |
 | Smithsonian Channel Pluto TV | SmithsonianChannelPlutoTV.us | 720p | 1 |
-| Sony Channel | SonyChannel.br | 720p | 3 |
+| Sony Channel | SonyChannel.br | 720p | 2 |
 | Sony Movies | SonyMovies.br | 720p | 2 |
 | SOU TV | SOUTV.br | 720p | 1 |
 | South Park: Colecao Cartman | SouthParkColecaoCartman.us | 720p | 1 |
@@ -402,7 +405,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TV Cidade Verde Cuiaba | TVCidadeVerdeCuiaba.br | 480i | 1 |
 | TV Clube | TVClube.br | 720p | 1 |
 | TV Comunitaria | TVComunitaria.br | 360p | 1 |
-| TV Cultura | TVCultura.br | 480i, 480p, 720p | 8 |
+| TV Cultura | TVCultura.br | 480i, 720p | 7 |
 | TV Curuca | TVCuruca.br | 360p | 1 |
 | TV das Artes | TVdasArtes.br | 360p | 1 |
 | TV Destak | TVDestak.br | 320p, 360p | 3 |
@@ -415,7 +418,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TV Gazeta | TVGazeta.br | 720p | 2 |
 | TV Gideoes | TVGideoes.br | 1080p | 1 |
 | TV Globo Brasilia | TVGloboBrasilia.br | 1080p | 1 |
-| TV Globo Sao Paulo | TVGloboSaoPaulo.br | 720p | 3 |
+| TV Globo Sao Paulo | TVGloboSaoPaulo.br | 720p | 2 |
 | TV GRANDE NATAL HDTV BRASIL | TVGRANDENATALHDTVBRASIL.br | 1080p | 1 |
 | TV Guara | TVGuara.br | 720p | 1 |
 | TV Guarapari | TVGuarapari.br | 720p | 1 |

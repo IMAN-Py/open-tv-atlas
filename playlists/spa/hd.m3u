@@ -5742,9 +5742,6 @@ http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/sonychannel.stream/playlist.m3u8
 http://15.204.246.24:8080/SonyMoviesHD/index.m3u8
 
 #EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us" tvg-name="Sony Movies Latin America" group-title="Movies" tvg-language="spa" tvg-quality="720p",Sony Movies Latin America
-https://cdn-5.nxplay.com.br/SONY_MOVIES/index.m3u8
-
-#EXTINF:-1 tvg-id="SonyMoviesLatinAmerica.us" tvg-name="Sony Movies Latin America" group-title="Movies" tvg-language="spa" tvg-quality="720p",Sony Movies Latin America
 https://cdn-6.nxplay.com.br/SONY_MOVIES/index.m3u8
 
 #EXTINF:-1 tvg-id="SophiaTVEspanol.de" tvg-name="Sophia TV Espanol" group-title="Uncategorized" tvg-language="spa" tvg-quality="720p",Sophia TV Espanol
@@ -6603,6 +6600,9 @@ http://181.78.211.244:8005/play/a09n
 
 #EXTINF:-1 tvg-id="TlnovelasLatinAmerica.mx" tvg-name="Tlnovelas Latin America" group-title="Series" tvg-language="spa" tvg-quality="720p",Tlnovelas Latin America
 https://streaming.onnethn.com/TELENOVELAS/index.m3u8
+
+#EXTINF:-1 tvg-id="TN.ar" tvg-name="TN" group-title="News" tvg-language="spa" tvg-quality="1080p",TN
+https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8
 
 #EXTINF:-1 tvg-id="TN8.ni" tvg-name="TN8" group-title="General" tvg-language="spa" tvg-quality="1080p",TN8
 https://streamingcws30.com/tn8/videotn8/playlist.m3u8

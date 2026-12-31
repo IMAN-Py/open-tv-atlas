@@ -4,7 +4,7 @@
 
 Browse live religious channels from the iptv-org collection. Use the worldwide M3U playlist or choose a language below. English appears first, followed by Farsi, then the other available languages.
 
-**796 channels · 1116 stream entries**
+**796 channels · 1114 stream entries**
 
 ## All languages
 
@@ -68,7 +68,7 @@ https://iman-py.github.io/open-tv-atlas/categories/religious.m3u
 | [Panjabi](../playlists/pan/README.md) | 14 | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/pan/religious.m3u` |
 | [Pashto](../playlists/pus/README.md) | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/pus/religious.m3u` |
 | [Polish](../playlists/pol/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/religious.m3u` |
-| [Portuguese](../playlists/por/README.md) | 32 | 46 | `https://iman-py.github.io/open-tv-atlas/playlists/por/religious.m3u` |
+| [Portuguese](../playlists/por/README.md) | 32 | 44 | `https://iman-py.github.io/open-tv-atlas/playlists/por/religious.m3u` |
 | [Romanian](../playlists/ron/README.md) | 8 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/religious.m3u` |
 | [Russian](../playlists/rus/README.md) | 14 | 18 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/religious.m3u` |
 | [Serbian](../playlists/srp/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/srp/religious.m3u` |

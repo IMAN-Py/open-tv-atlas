@@ -4,7 +4,7 @@
 
 Find free Hungarian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**164 channels · 183 stream entries**
+**163 channels · 182 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/hun/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 183 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/all.m3u` |
-| HD | 60 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/hd.m3u` |
+| All channels | 182 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/all.m3u` |
+| HD | 59 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/hd.m3u` |
 | SD / unknown | 123 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/sd.m3u` |
 
 <a id="categories"></a>
@@ -25,7 +25,7 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 10 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/sports.m3u` |
+| Sports | 9 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/sports.m3u` |
 | Movies | 13 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/movies.m3u` |
 | News | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/news.m3u` |
 | Music | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/music.m3u` |
@@ -135,7 +135,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Magyar Mozi TV | MagyarMoziTV.hu | 576i | 1 |
 | Makoi Varosi Televizio | MakoiVarosiTelevizio.hu | 576p | 1 |
 | Marosvasarhelyi Radio Romania | MarosvasarhelyiRadioRomania.ro | 576p | 1 |
-| Match4 | Match4.hu | 1080p | 1 |
 | MAX4 | MAX4.hu | 1080p | 1 |
 | Mezokovesdi Televizio | MezokovesdiTelevizio.hu | 360p | 1 |
 | Minimax | Minimax.hu | 576i | 1 |

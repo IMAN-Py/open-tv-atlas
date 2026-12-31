@@ -260,6 +260,9 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-usa/cd8d40acdab28aac
 #EXTINF:-1 tvg-id="MojTV.tr" tvg-name="Moj TV" group-title="General" tvg-language="ara" tvg-quality="1080p",Moj TV
 https://mojhls.wns.live/hls/stream.m3u8
 
+#EXTINF:-1 tvg-id="MTVLebanon.lb" tvg-name="MTV Lebanon" group-title="General" tvg-language="ara" tvg-quality="1080p",MTV Lebanon
+https://hms-cdn-mtv-datacamp.pfsdns.com/live/mtv/playlist.m3u8
+
 #EXTINF:-1 tvg-id="MTVLebanon.lb" tvg-name="MTV Lebanon" group-title="General" tvg-language="ara" tvg-quality="540p",MTV Lebanon
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv_lebanon/live.livx/playlist.m3u8
 

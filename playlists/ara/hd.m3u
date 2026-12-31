@@ -407,10 +407,13 @@ https://amdlive-ch03-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/pl
 http://149.100.11.252:8000/play/a065/index.m3u8
 
 #EXTINF:-1 tvg-id="AsharqDiscovery.sa" tvg-name="Asharq Discovery" group-title="Documentary;Education" tvg-language="ara" tvg-quality="1080p",Asharq Discovery
-https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8
+https://live-discovery.asharq.com/asharq.m3u8
 
 #EXTINF:-1 tvg-id="AsharqDocumentary.sa" tvg-name="Asharq Documentary" group-title="Documentary" tvg-language="ara" tvg-quality="1080p",Asharq Documentary
-https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8
+https://live-documentary.asharq.com/asharq.m3u8
+
+#EXTINF:-1 tvg-id="AsharqNews.sa" tvg-name="Asharq News" group-title="Business;News" tvg-language="ara" tvg-quality="1080p",Asharq News
+https://live-news-v2.asharq.com/asharq.m3u8
 
 #EXTINF:-1 tvg-id="AsharqNews.sa" tvg-name="Asharq News" group-title="Business;News" tvg-language="ara" tvg-quality="1080p",Asharq News
 https://live-news.asharq.com/asharq.m3u8
@@ -425,7 +428,7 @@ https://svs.itworkscdn.net/bloomberarlive/bloomberg.smil/manifest.mpd
 https://svs.itworkscdn.net/bloomberarlive/bloomberg.smil/playlist_dvr.m3u8
 
 #EXTINF:-1 tvg-id="AsharqRadio.sa" tvg-name="Asharq Radio" group-title="Business;News" tvg-language="ara" tvg-quality="1080p",Asharq Radio
-https://svs.itworkscdn.net/asharqradiovlive/asharqradiov/playlist.m3u8
+https://live-radio.asharq.com/asharq.m3u8
 
 #EXTINF:-1 tvg-id="AtfalMawahebTV.sa" tvg-name="Atfal & Mawaheb TV" group-title="Kids" tvg-language="ara" tvg-quality="1080p",Atfal & Mawaheb TV
 https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8
@@ -573,9 +576,6 @@ https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_2300.m3u8
 
 #EXTINF:-1 tvg-id="France24.fr" tvg-name="France 24" group-title="News" tvg-language="ara" tvg-quality="1080p",France 24
 https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_5000.m3u8
-
-#EXTINF:-1 tvg-id="FujairahTV.ae" tvg-name="Fujairah TV" group-title="Entertainment" tvg-language="ara" tvg-quality="720p",Fujairah TV
-https://live.kwikmotion.com/fujairahlive/fujairah.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="FutureTV.lb" tvg-name="Future TV" group-title="General" tvg-language="ara" tvg-quality="1080p",Future TV
 https://live.kwikmotion.com/futurelive/ftv.smil/playlist.m3u8
@@ -835,6 +835,9 @@ https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
 https://cdn3.wowza.com/1/OVRrOWxXUEswS2Yv/eGVxSWZy/hls/live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="mfm.lb" tvg-name="mfm" group-title="Music" tvg-language="ara" tvg-quality="1080p",mfm
+https://hms-cdn-mtv-datacamp.pfsdns.com/live/mfm/playlist.m3u8
+
+#EXTINF:-1 tvg-id="mfm.lb" tvg-name="mfm" group-title="Music" tvg-language="ara" tvg-quality="1080p",mfm
 https://hms.pfs.gdn/hms/v1/broadcast/hlmvmp2hfriode891/playlist.m3u8
 
 #EXTINF:-1 tvg-id="MiracleChannel.se" tvg-name="Miracle Channel" group-title="News" tvg-language="ara" tvg-quality="1080p",Miracle Channel
@@ -889,6 +892,9 @@ https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta6_asia
 https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta7_asia/prod_mta7_asia-origin-v1/index-hls.m3u8
 
 #EXTINF:-1 tvg-id="MTVLebanon.lb" tvg-name="MTV Lebanon" group-title="General" tvg-language="ara" tvg-quality="1080p",MTV Lebanon
+https://hms-cdn-mtv-datacamp.pfsdns.com/live/mtv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MTVLebanon.lb" tvg-name="MTV Lebanon" group-title="General" tvg-language="ara" tvg-quality="1080p",MTV Lebanon
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mtv-lebanon/b8ebb2a5affb812f1541712adde10e26/index.m3u8
 
 #EXTINF:-1 tvg-id="MusawaChannel.ps" tvg-name="Musawa Channel" group-title="General" tvg-language="ara" tvg-quality="1080p",Musawa Channel
@@ -939,6 +945,9 @@ https://partwota.cdn.mgmlcdn.com/omcultural/smil:omcultural.stream.smil/chunklis
 
 #EXTINF:-1 tvg-id="OmanTVMubashir.om" tvg-name="Oman TV Mubashir" group-title="News" tvg-language="ara" tvg-quality="1080p",Oman TV Mubashir
 https://partwota.cdn.mgmlcdn.com/omlive/smil:omlive.stream.smil/chunklist.m3u8
+
+#EXTINF:-1 tvg-id="OneTV.lb" tvg-name="One TV" group-title="Music" tvg-language="ara" tvg-quality="1080p",One TV
+https://hms-cdn-mtv-datacamp.pfsdns.com/live/one/playlist.m3u8
 
 #EXTINF:-1 tvg-id="OneTV.lb" tvg-name="One TV" group-title="Music" tvg-language="ara" tvg-quality="720p",One TV
 https://hms.pfs.gdn/v1/broadcast/one/playlist.m3u8
@@ -1096,6 +1105,9 @@ https://live.samarra.tv/samarra/ngrp:live_abr/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Sat7Kids.cy" tvg-name="Sat 7 Kids" group-title="Kids;Religious" tvg-language="ara" tvg-quality="1080p",Sat 7 Kids
 https://svs.itworkscdn.net/sat7kidslive/sat7kids.smil/playlist_dvr.m3u8
+
+#EXTINF:-1 tvg-id="SaudiThaqafiyaTV.sa" tvg-name="Saudi Thaqafiya TV" group-title="Culture" tvg-language="ara;eng" tvg-quality="1080p",Saudi Thaqafiya TV
+https://live-thaqafeyah.asharq.com/asharq.m3u8
 
 #EXTINF:-1 tvg-id="SaudiThaqafiyaTV.sa" tvg-name="Saudi Thaqafiya TV" group-title="Culture" tvg-language="ara;eng" tvg-quality="1080p",Saudi Thaqafiya TV
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thaqafeyyah/28c0d2a20dbf1dc049ce15d3973f494b/index.m3u8

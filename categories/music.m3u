@@ -1285,6 +1285,9 @@ https://eu1.servers10.com:8081/8214/index.m3u8
 https://video1.earthcam.com/myearthcam/075ff02f78c35af55564cf3af3b3f750.flv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="mfm.lb" tvg-name="mfm" group-title="Music" tvg-language="ara" tvg-quality="1080p",mfm
+https://hms-cdn-mtv-datacamp.pfsdns.com/live/mfm/playlist.m3u8
+
+#EXTINF:-1 tvg-id="mfm.lb" tvg-name="mfm" group-title="Music" tvg-language="ara" tvg-quality="1080p",mfm
 https://hms.pfs.gdn/hms/v1/broadcast/hlmvmp2hfriode891/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Mh1Music.in" tvg-name="Mh 1 Music" group-title="Music" tvg-language="pan" tvg-quality="720p",Mh 1 Music
@@ -1649,6 +1652,9 @@ https://oneadriaapp.b-cdn.net/1080p/index.m3u8
 
 #EXTINF:-1 tvg-id="OneMusicTelevision.de" tvg-name="One Music Television" group-title="Music" tvg-language="deu" tvg-quality="576i",One Music Television
 https://oneapp.b-cdn.net/1080p/index.m3u8
+
+#EXTINF:-1 tvg-id="OneTV.lb" tvg-name="One TV" group-title="Music" tvg-language="ara" tvg-quality="1080p",One TV
+https://hms-cdn-mtv-datacamp.pfsdns.com/live/one/playlist.m3u8
 
 #EXTINF:-1 tvg-id="OneTV.lb" tvg-name="One TV" group-title="Music" tvg-language="ara" tvg-quality="720p",One TV
 https://hms.pfs.gdn/v1/broadcast/one/playlist.m3u8
@@ -2577,6 +2583,9 @@ https://stream.tequilamusic.net/hls/tequila_tv.m3u8
 #EXTINF:-1 tvg-id="TezaurTV.md" tvg-name="Tezaur TV" group-title="Music" tvg-language="ron" tvg-quality="576i",Tezaur TV
 https://tezaurtv.md/stream/index.m3u8
 
+#EXTINF:-1 tvg-id="TezaurTV.ro" tvg-name="Tezaur TV" group-title="Music" tvg-language="ron" tvg-quality="576i",Tezaur TV
+http://91.235.165.117:8001/play/a091/index.m3u8
+
 #EXTINF:-1 tvg-id="Thats70s.uk" tvg-name="That's 70s" group-title="Music" tvg-language="eng" tvg-quality="720p",That's 70s
 https://jmp2.uk/plu-69ef53e12f4d2b4f9c582e76.m3u8
 
@@ -3094,9 +3103,6 @@ https://59ef525c24caa.streamlock.net/videotour/videotour/playlist.m3u8
 #EXTINF:-1 tvg-id="VijayTakkar.in" tvg-name="Vijay Takkar" group-title="Music" tvg-language="tam" tvg-quality="1080p",Vijay Takkar
 https://tglmp01.akamaized.net/out/v1/c1071012b73f4f189b202e1529e8f802/manifest.mpd
 
-#EXTINF:-1 tvg-id="VinhLongTV5.vn" tvg-name="Vinh Long TV 5" group-title="Culture;Entertainment;Music;News" tvg-language="vie" tvg-quality="720p",Vinh Long TV 5
-https://dethich.pw/thvl5/index.m3u8
-
 #EXTINF:-1 tvg-id="VintageMusic.cr" tvg-name="Vintage Music" group-title="Music" tvg-language="spa" tvg-quality="720p",Vintage Music
 https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8
 
@@ -3178,6 +3184,9 @@ https://zfmzoetermeer.nl/live/master.m3u8
 
 #EXTINF:-1 tvg-id="ZICOTV.rs" tvg-name="ZICO TV" group-title="Music" tvg-language="sqi" tvg-quality="720p",ZICO TV
 https://gjirafa-video-live.gjirafa.net/gjvideo-live/j3a-n14-2pf-g3s/index.m3u8
+
+#EXTINF:-1 tvg-id="ZikaTV.fr" tvg-name="ZikaTV" group-title="Entertainment;General;Music" tvg-language="fra" tvg-quality="720p",ZikaTV
+https://tv.zikamansle.fr/flux-direct/live.m3u8
 
 #EXTINF:-1 tvg-id="ZonaMusicTV.cr" tvg-name="Zona Music TV" group-title="Music" tvg-language="spa" tvg-quality="1080p",Zona Music TV
 https://acceso.radiosportstv.online:3022/stream/play.m3u8

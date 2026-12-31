@@ -79,17 +79,11 @@ http://170.84.165.204/BAND_HD/index.m3u8
 #EXTINF:-1 tvg-id="BandSports.br" tvg-name="Band Sports" group-title="Sports" tvg-language="por" tvg-quality="720p",Band Sports
 http://170.83.16.50/BAND_SPORTS/index.m3u8
 
-#EXTINF:-1 tvg-id="BandSports.br" tvg-name="Band Sports" group-title="Sports" tvg-language="por" tvg-quality="1080p",Band Sports
-https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8
-
 #EXTINF:-1 tvg-id="BandNews.br" tvg-name="BandNews" group-title="News" tvg-language="por" tvg-quality="720p",BandNews
 http://170.83.16.50/BAND_NEWS/index.m3u8
 
 #EXTINF:-1 tvg-id="BandNews.br" tvg-name="BandNews" group-title="News" tvg-language="por" tvg-quality="720p",BandNews
 http://45.177.114.115/BAND_NEWS/index.m3u8
-
-#EXTINF:-1 tvg-id="BandNews.br" tvg-name="BandNews" group-title="News" tvg-language="por" tvg-quality="1080p",BandNews
-https://cdn-5.nxplay.com.br/BAND_NEWS/index.m3u8
 
 #EXTINF:-1 tvg-id="BemMaisTV.br" tvg-name="Bem Mais TV" group-title="Culture;Education" tvg-language="por" tvg-quality="1080p",Bem Mais TV
 #EXTVLCOPT:http-referrer=https://bemmaistv.com.br/
@@ -253,6 +247,12 @@ http://15.204.246.24:8080/DiscoveryKidsHD/index.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us" tvg-name="Discovery Kids Latin America" group-title="Kids" tvg-language="por" tvg-quality="720p",Discovery Kids Latin America
 https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8
+
+#EXTINF:-1 tvg-id="DiscoveryScienceLatinAmerica.us" tvg-name="Discovery Science Latin America" group-title="Science" tvg-language="por" tvg-quality="720p",Discovery Science Latin America
+https://cdn-6.nxplay.com.br/DISCOVERY_SCIENCE/index.m3u8
+
+#EXTINF:-1 tvg-id="DiscoveryTurboLatinAmerica.us" tvg-name="Discovery Turbo Latin America" group-title="Auto" tvg-language="por" tvg-quality="720p",Discovery Turbo Latin America
+https://cdn-6.nxplay.com.br/DISCOVERY_TURBO/index.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryWorld.us" tvg-name="Discovery World" group-title="Entertainment" tvg-language="por" tvg-quality="720p",Discovery World
 http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8
@@ -824,9 +824,6 @@ http://45.177.114.115/RIT_TV/index.m3u8
 #EXTINF:-1 tvg-id="RITTV.br" tvg-name="RIT TV" group-title="Religious" tvg-language="por" tvg-quality="1080p",RIT TV
 https://acesso.ecast.site:3648/live/ritlive.m3u8
 
-#EXTINF:-1 tvg-id="RITTV.br" tvg-name="RIT TV" group-title="Religious" tvg-language="por" tvg-quality="720p",RIT TV
-https://cdn-5.nxplay.com.br/RIT_TV/index.m3u8
-
 #EXTINF:-1 tvg-id="RTP1.pt" tvg-name="RTP 1" group-title="General" tvg-language="por" tvg-quality="720p",RTP 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0
 https://streaming-live.rtp.pt/liverepeater/rtp1HD.smil/playlist.m3u8
@@ -904,9 +901,6 @@ https://jmp2.uk/plu-6298bd10d88ef000073f16b7.m3u8
 
 #EXTINF:-1 tvg-id="SonyChannel.br" tvg-name="Sony Channel" group-title="Entertainment" tvg-language="por" tvg-quality="720p",Sony Channel
 http://170.83.16.50/SONY_CHANNEL/index.m3u8
-
-#EXTINF:-1 tvg-id="SonyChannel.br" tvg-name="Sony Channel" group-title="Entertainment" tvg-language="por" tvg-quality="720p",Sony Channel
-https://cdn-5.nxplay.com.br/SONY_CHANNEL/index.m3u8
 
 #EXTINF:-1 tvg-id="SonyChannel.br" tvg-name="Sony Channel" group-title="Entertainment" tvg-language="por" tvg-quality="720p",Sony Channel
 https://cdn-6.nxplay.com.br/SONY_CHANNEL/index.m3u8
@@ -1180,9 +1174,6 @@ http://79.127.238.228:14173
 
 #EXTINF:-1 tvg-id="TVGloboSaoPaulo.br" tvg-name="TV Globo Sao Paulo" group-title="Uncategorized" tvg-language="por" tvg-quality="720p",TV Globo Sao Paulo
 http://170.84.165.204/Globo_HD/index.m3u8
-
-#EXTINF:-1 tvg-id="TVGloboSaoPaulo.br" tvg-name="TV Globo Sao Paulo" group-title="Uncategorized" tvg-language="por" tvg-quality="720p",TV Globo Sao Paulo
-https://cdn-5.nxplay.com.br/GLOBO_SP_TK/index.m3u8
 
 #EXTINF:-1 tvg-id="TVGloboSaoPaulo.br" tvg-name="TV Globo Sao Paulo" group-title="Uncategorized" tvg-language="por" tvg-quality="720p",TV Globo Sao Paulo
 https://cdn-6.nxplay.com.br/GLOBO_SP_TK/index.m3u8

@@ -48,6 +48,9 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d
 https://cdn3.wowza.com/1/OVRrOWxXUEswS2Yv/eGVxSWZy/hls/live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="mfm.lb" tvg-name="mfm" group-title="Music" tvg-language="ara" tvg-quality="1080p",mfm
+https://hms-cdn-mtv-datacamp.pfsdns.com/live/mfm/playlist.m3u8
+
+#EXTINF:-1 tvg-id="mfm.lb" tvg-name="mfm" group-title="Music" tvg-language="ara" tvg-quality="1080p",mfm
 https://hms.pfs.gdn/hms/v1/broadcast/hlmvmp2hfriode891/playlist.m3u8
 
 #EXTINF:-1 tvg-id="MohammedAbdo.sa" tvg-name="Mohammed Abdo" group-title="Music" tvg-language="ara" tvg-quality="1080p",Mohammed Abdo
@@ -64,6 +67,9 @@ https://m3u8-byte.alwaysdata.net/live/14.m3u8
 
 #EXTINF:-1 tvg-id="NogoumFMTV.eg" tvg-name="NogoumFMTV" group-title="Music" tvg-language="ara" tvg-quality="672p",NogoumFMTV
 https://nogoumtv.nrpstream.com/hls/stream.m3u8
+
+#EXTINF:-1 tvg-id="OneTV.lb" tvg-name="One TV" group-title="Music" tvg-language="ara" tvg-quality="1080p",One TV
+https://hms-cdn-mtv-datacamp.pfsdns.com/live/one/playlist.m3u8
 
 #EXTINF:-1 tvg-id="OneTV.lb" tvg-name="One TV" group-title="Music" tvg-language="ara" tvg-quality="720p",One TV
 https://hms.pfs.gdn/v1/broadcast/one/playlist.m3u8

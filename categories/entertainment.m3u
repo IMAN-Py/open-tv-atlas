@@ -568,6 +568,9 @@ https://pb-xp0ozx9lyqeiv.akamaized.net/BounceXL_US.m3u8
 #EXTINF:-1 tvg-id="Bravo.us" tvg-name="Bravo" group-title="Entertainment;Lifestyle" tvg-language="eng" tvg-quality="720p",Bravo
 http://41.205.93.154/BRAVO/index.m3u8
 
+#EXTINF:-1 tvg-id="BSTV.ci" tvg-name="BS TV" group-title="Entertainment" tvg-language="fra" tvg-quality="1080p",BS TV
+https://strhlslb01.streamakaci.tv/str_ntv_ntv/str_ntv_ntv_multi/playlist.m3u8
+
 #EXTINF:-1 tvg-id="BTV.ug" tvg-name="BTV" group-title="Entertainment" tvg-language="eng" tvg-quality="480p",BTV
 https://streamfi-alphadgtl1.zettawiseroutes.com:8181/hls/stream.m3u8
 
@@ -1346,9 +1349,6 @@ https://server.playontv.in/friendstv/index.m3u8
 #EXTINF:-1 tvg-id="FrusnaVagar.se" tvg-name="Frusna Vagar" group-title="Entertainment" tvg-language="eng;swe" tvg-quality="720p",Frusna Vagar
 https://jmp2.uk/plu-61c19099bf8c520007a93cff.m3u8
 
-#EXTINF:-1 tvg-id="FujairahTV.ae" tvg-name="Fujairah TV" group-title="Entertainment" tvg-language="ara" tvg-quality="720p",Fujairah TV
-https://live.kwikmotion.com/fujairahlive/fujairah.smil/playlist.m3u8
-
 #EXTINF:-1 tvg-id="Fuse.us" tvg-name="Fuse" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Fuse
 http://23.237.104.106:8080/USA_FUSE/index.m3u8
 
@@ -1600,12 +1600,6 @@ https://jmp2.uk/plu-6036e6e7ac69c400072afca2.m3u8
 #EXTINF:-1 tvg-id="HTVLive.do" tvg-name="HTV Live" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",HTV Live
 https://stream1.28tv.online/HTVLiveCanal52/index.m3u8
 
-#EXTINF:-1 tvg-id="HTV2.vn" tvg-name="HTV2" group-title="Entertainment;General" tvg-language="vie" tvg-quality="720p",HTV2
-https://dethich.pw/htv2/index.m3u8
-
-#EXTINF:-1 tvg-id="HTV3.vn" tvg-name="HTV3" group-title="Entertainment;General;Series" tvg-language="vie" tvg-quality="720p",HTV3
-https://dethich.pw/htv3/index.m3u8
-
 #EXTINF:-1 tvg-id="HumSitaray.pk" tvg-name="Hum Sitaray" group-title="Entertainment" tvg-language="urd" tvg-quality="480p",Hum Sitaray
 https://live.msnetworks.net/hum-sitaray/master.m3u8
 
@@ -1841,9 +1835,6 @@ https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8
 
 #EXTINF:-1 tvg-id="KingsviewTV.ng" tvg-name="Kingsview TV" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Kingsview TV
 https://j78dp6reyq5r-hls-live.5centscdn.com/4896_push_1963_001/00cb1f2e4ff89048f2e77e26940c00e6.sdp/playlist.m3u8
-
-#EXTINF:-1 tvg-id="KIX.hk" tvg-name="KIX" group-title="Entertainment" tvg-language="eng;ind;msa;zho" tvg-quality="1080p",KIX
-https://freem3u.xyz/api/live/play.m3u8?vid=9901
 
 #EXTINF:-1 tvg-id="KlukvaTV.ru" tvg-name="Klukva TV" group-title="Entertainment" tvg-language="rus" tvg-quality="1080p",Klukva TV
 https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8
@@ -2084,6 +2075,9 @@ https://streams.tangotv.in/MANORANJANTV/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="ManoranjanTV.in" tvg-name="Manoranjan TV" group-title="Entertainment" tvg-language="hin" tvg-quality="576p",Manoranjan TV
 https://tvsen6.aynaott.com/vhu6qz5Nsd/index.m3u8
 
+#EXTINF:-1 tvg-id="MansudaeTelevision.kp" tvg-name="Mansudae Television" group-title="Entertainment" tvg-language="kor" tvg-quality="1080i",Mansudae Television
+https://live.koryocdn.org/mansudae/89132171/video.m3u8
+
 #EXTINF:-1 tvg-id="MarutamTV.in" tvg-name="Marutam TV" group-title="Entertainment" tvg-language="tam" tvg-quality="1080p",Marutam TV
 https://mntv.livebox.co.in/mntvhls/live.m3u8
 
@@ -2291,6 +2285,9 @@ https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=177622
 
 #EXTINF:-1 tvg-id="MTV.jp" tvg-name="MTV" group-title="Entertainment" tvg-language="eng;jpn" tvg-quality="480i",MTV
 http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun
+
+#EXTINF:-1 tvg-id="MTV.tw" tvg-name="MTV" group-title="Entertainment" tvg-language="eng" tvg-quality="480i",MTV
+http://213.145.82.64/s?u=aHR0cHM6Ly90Z2JvdC1zdWIuc2hhcmV3aXRoeW91LmRwZG5zLm9yZy9saXZlL1N0bjc1bVRkTDVkY2pMTjZsRVEwXzVUVDFfbThrdmtmV09OYmxYZ3ppaXhrcVlJVlMzdmRTOV82eGF4TDJxOVVQQ2UtS3p2TXFjMXVYazlxY1VZUWpYUFc5bjZ4S0I3NHZIY0RoYzNKXzZMb3cyN2lVdmgxVmgzR19wcEFlbkVvakdBa3dhbWJKSnM0Z2E2T1VUVDZMN1BIQ1pnU1lReVhhbGdPbTdySmVHM1h3M2o4SHItMUwycHpyMnUwcEZtamEzRUxTT0xnTFRFMzR2T1kwT2Y0VE9DQ0dfVG5heWd5VEd0d2dYSkFOM3cwSnpzRkJad2cxM1hRRGFHdGVXbUk0VE9uREIzdlV3LXRta2lGd09wQ3lpU1BqbWN0WXd2NW9zeUp2Q1lpN1FLZUpRLm0zdTg_dT01NTQ5MzQ5OTYw
 
 #EXTINF:-1 tvg-id="MTV.uk" tvg-name="MTV" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",MTV
 http://85.237.89.70:9590/uk-s/MTV-Music/index.m3u8
@@ -3041,9 +3038,6 @@ https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/cherie_25/live.livx/playlis
 http://65.36.6.216:1935/live/kcwx.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Roar.us" tvg-name="Roar" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Roar
-https://amg01438-amg01438c25-vizio-us-10911.playouts.now.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Roar.us" tvg-name="Roar" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Roar
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02104-imagicommcommun-kokibreaking-ono/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Roar.us" tvg-name="Roar" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Roar
@@ -3110,6 +3104,9 @@ https://sbs6classic.prd1.talpatvcdn.nl/v1/master/8ada1ed2ae3b9c3db6fc5e604cfa78f
 
 #EXTINF:-1 tvg-id="SciFi.fr" tvg-name="SciFi" group-title="Entertainment" tvg-language="fra" tvg-quality="720p",SciFi
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/syfy/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ScreamboxTV.us" tvg-name="Screambox TV" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Screambox TV
+https://wurlcineverse.global.transmit.live/hls/678864b20b2848c81efe74be/v1/cinedigm_entertainment_corp_screamboxtv_1/vizio_us/latest/main/hls/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Shabakeh7.us" tvg-name="Shabakeh 7" group-title="Entertainment" tvg-language="fas" tvg-quality="480i",Shabakeh 7
 https://sh7hls.wns.live/hls/stream.m3u8
@@ -3209,9 +3206,6 @@ http://138.121.15.230:9002/SONY/index.m3u8
 
 #EXTINF:-1 tvg-id="SonyChannel.br" tvg-name="Sony Channel" group-title="Entertainment" tvg-language="por" tvg-quality="720p",Sony Channel
 http://170.83.16.50/SONY_CHANNEL/index.m3u8
-
-#EXTINF:-1 tvg-id="SonyChannel.br" tvg-name="Sony Channel" group-title="Entertainment" tvg-language="por" tvg-quality="720p",Sony Channel
-https://cdn-5.nxplay.com.br/SONY_CHANNEL/index.m3u8
 
 #EXTINF:-1 tvg-id="SonyChannel.br" tvg-name="Sony Channel" group-title="Entertainment" tvg-language="por" tvg-quality="720p",Sony Channel
 https://cdn-6.nxplay.com.br/SONY_CHANNEL/index.m3u8
@@ -3832,18 +3826,6 @@ https://jmp2.uk/plu-66abefe5d2d50d00082c7d12.m3u8
 #EXTINF:-1 tvg-id="VinhLongTV2.vn" tvg-name="Vinh Long TV 2" group-title="Culture;Entertainment" tvg-language="vie" tvg-quality="1080p",Vinh Long TV 2
 https://1011154949.vnns.net/CDN-FPT02/THVL2-HD-1080p/playlist.m3u8
 
-#EXTINF:-1 tvg-id="VinhLongTV2.vn" tvg-name="Vinh Long TV 2" group-title="Culture;Entertainment" tvg-language="vie" tvg-quality="720p",Vinh Long TV 2
-https://dethich.pw/thvl2/index.m3u8
-
-#EXTINF:-1 tvg-id="VinhLongTV3.vn" tvg-name="Vinh Long TV 3" group-title="Entertainment;Movies" tvg-language="vie" tvg-quality="720p",Vinh Long TV 3
-https://dethich.pw/thvl3/index.m3u8
-
-#EXTINF:-1 tvg-id="VinhLongTV4.vn" tvg-name="Vinh Long TV 4" group-title="Culture;Entertainment;Sports;Travel" tvg-language="vie" tvg-quality="720p",Vinh Long TV 4
-https://dethich.pw/thvl4/index.m3u8
-
-#EXTINF:-1 tvg-id="VinhLongTV5.vn" tvg-name="Vinh Long TV 5" group-title="Culture;Entertainment;Music;News" tvg-language="vie" tvg-quality="720p",Vinh Long TV 5
-https://dethich.pw/thvl5/index.m3u8
-
 #EXTINF:-1 tvg-id="VisionNDV.do" tvg-name="Vision NDV" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",Vision NDV
 https://soportedvb.click:3891/live/visionndvlive.m3u8
 
@@ -3946,9 +3928,6 @@ https://live.yourtime.tv/hls/stream.m3u8
 #EXTINF:-1 tvg-id="YoutooAmerica.us" tvg-name="Youtoo America" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Youtoo America
 https://2-fss-2.streamhoster.com/pl_138/amlst:201950-1309230/playlist.m3u8
 
-#EXTINF:-1 tvg-id="YouTV.vn" tvg-name="YouTV" group-title="Entertainment;Family" tvg-language="vie" tvg-quality="576i",YouTV
-https://freem3u.xyz/api/live/play.m3u8?vid=31
-
 #EXTINF:-1 tvg-id="YTATV.us" tvg-name="YTA TV" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",YTA TV
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=16767
 
@@ -3993,6 +3972,9 @@ https://e4955b54.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3
 
 #EXTINF:-1 tvg-id="ZeeTelugu.in" tvg-name="Zee Telugu" group-title="Entertainment" tvg-language="tel" tvg-quality="576p",Zee Telugu
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeTeluguHD.m3u8
+
+#EXTINF:-1 tvg-id="ZikaTV.fr" tvg-name="ZikaTV" group-title="Entertainment;General;Music" tvg-language="fra" tvg-quality="720p",ZikaTV
+https://tv.zikamansle.fr/flux-direct/live.m3u8
 
 #EXTINF:-1 tvg-id="Zingabad.in" tvg-name="Zingabad" group-title="Entertainment" tvg-language="hin" tvg-quality="1080p",Zingabad
 https://stream.ottlive.co.in/zingabad/index.m3u8

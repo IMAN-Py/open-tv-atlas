@@ -13,6 +13,21 @@ http://88.212.15.50/live/test_axn/playlist.m3u8
 #EXTINF:-1 tvg-id="BarrandovKrimi.cz" tvg-name="Barrandov Krimi" group-title="General" tvg-language="ces" tvg-quality="1080p",Barrandov Krimi
 https://dash4.antik.sk/live/test_barrandov_plus_atk_1200/playlist.m3u8
 
+#EXTINF:-1 tvg-id="CanalPlusCesko.cz" tvg-name="Canal+ Cesko" group-title="Movies" tvg-language="ces" tvg-quality="576i",Canal+ Cesko
+http://176.65.153.99:3001/play/a01p/index.m3u8
+
+#EXTINF:-1 tvg-id="CanalPlusClassics.cz" tvg-name="Canal+ Classics" group-title="Movies" tvg-language="ces" tvg-quality="576i",Canal+ Classics
+http://176.65.153.99:3002/play/a01u/index.m3u8
+
+#EXTINF:-1 tvg-id="CanalPlusDramaCzechia.cz" tvg-name="Canal+ Drama Czechia" group-title="Movies" tvg-language="ces" tvg-quality="576i",Canal+ Drama Czechia
+http://176.65.153.99:3002/play/a00v/index.m3u8
+
+#EXTINF:-1 tvg-id="CanalPlusSport1.cz" tvg-name="Canal+ Sport 1" group-title="Sports" tvg-language="ces" tvg-quality="576i",Canal+ Sport 1
+http://176.65.153.99:3001/play/a015/index.m3u8
+
+#EXTINF:-1 tvg-id="CanalPlusSport2.cz" tvg-name="Canal+ Sport 2" group-title="Sports" tvg-language="ces" tvg-quality="1080i",Canal+ Sport 2
+http://176.65.153.99:3002/play/a01q/index.m3u8
+
 #EXTINF:-1 tvg-id="CartoonNetworkCEE.uk" tvg-name="Cartoon Network CEE" group-title="Animation;Kids" tvg-language="ces" tvg-quality="576i",Cartoon Network CEE
 http://88.212.7.14/live/test_cartoon_network_tizen/playlist.m3u8
 

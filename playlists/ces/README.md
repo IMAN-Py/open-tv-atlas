@@ -4,7 +4,7 @@
 
 Find free Czech live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**87 channels · 103 stream entries**
+**92 channels · 108 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/ces/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 103 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/all.m3u` |
-| HD | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/hd.m3u` |
-| SD / unknown | 71 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/sd.m3u` |
+| All channels | 108 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/all.m3u` |
+| HD | 33 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/hd.m3u` |
+| SD / unknown | 75 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,8 +25,8 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 8 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/sports.m3u` |
-| Movies | 9 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/movies.m3u` |
+| Sports | 10 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/sports.m3u` |
+| Movies | 12 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/movies.m3u` |
 | News | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/news.m3u` |
 | Music | 9 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/music.m3u` |
 | Kids | 10 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/kids.m3u` |
@@ -52,6 +52,11 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Arena Sport 1 | ArenaSport1.sk | 576i | 1 |
 | AXN CEE | AXNCEE.es | 576i | 1 |
 | Barrandov Krimi | BarrandovKrimi.cz | 1080p | 1 |
+| Canal+ Cesko | CanalPlusCesko.cz | 576i | 1 |
+| Canal+ Classics | CanalPlusClassics.cz | 576i | 1 |
+| Canal+ Drama Czechia | CanalPlusDramaCzechia.cz | 576i | 1 |
+| Canal+ Sport 1 | CanalPlusSport1.cz | 576i | 1 |
+| Canal+ Sport 2 | CanalPlusSport2.cz | 1080i | 1 |
 | Cartoon Network CEE | CartoonNetworkCEE.uk | 576i | 1 |
 | Cartoonito CEE | CartoonitoCEE.uk | 576i | 1 |
 | Cinemax | Cinemax.cz | 576i | 1 |

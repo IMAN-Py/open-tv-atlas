@@ -4,7 +4,7 @@
 
 Find free Arabic live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**366 channels · 512 stream entries**
+**365 channels · 516 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 512 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u` |
-| HD | 411 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/hd.m3u` |
+| All channels | 516 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u` |
+| HD | 415 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/hd.m3u` |
 | SD / unknown | 101 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/sd.m3u` |
 
 <a id="categories"></a>
@@ -27,21 +27,21 @@ Each list combines this language with a source category. Counts are stream entri
 | --- | ---: | ---: | --- |
 | Sports | 15 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/sports.m3u` |
 | Movies | 12 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/movies.m3u` |
-| News | 78 | 145 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/news.m3u` |
-| Music | 28 | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/music.m3u` |
+| News | 78 | 146 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/news.m3u` |
+| Music | 28 | 34 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/music.m3u` |
 | Kids | 15 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/kids.m3u` |
 | Documentary | 6 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/documentary.m3u` |
 | Series | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/series.m3u` |
-| Entertainment | 7 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/entertainment.m3u` |
+| Entertainment | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/entertainment.m3u` |
 | Animation | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/animation.m3u` |
-| Business | 5 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/business.m3u` |
+| Business | 5 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/business.m3u` |
 | Classic | 2 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/classic.m3u` |
 | Comedy | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/comedy.m3u` |
 | Cooking | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/cooking.m3u` |
-| Culture | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/culture.m3u` |
+| Culture | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/culture.m3u` |
 | Education | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/education.m3u` |
 | Family | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/family.m3u` |
-| General | 82 | 133 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/general.m3u` |
+| General | 82 | 134 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/general.m3u` |
 | Religious | 78 | 97 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/religious.m3u` |
 
 ## Included channels
@@ -159,7 +159,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Arryadia | Arryadia.ma | 720p | 1 |
 | Asharq Discovery | AsharqDiscovery.sa | 1080p | 1 |
 | Asharq Documentary | AsharqDocumentary.sa | 1080p | 1 |
-| Asharq News | AsharqNews.sa | 1080p | 4 |
+| Asharq News | AsharqNews.sa | 1080p | 5 |
 | Asharq Radio | AsharqRadio.sa | 1080p | 1 |
 | Asil TV | AsilTV.ir | 576p | 1 |
 | Assirat TV | AssiratTV.ir | 576p | 1 |
@@ -204,7 +204,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Fajer TV 1 | FajerTV1.ps | 1080p | 1 |
 | Falastini TV | FalastiniTV.ps | 1080p | 1 |
 | France 24 | France24.fr | 1080p, 360p, 576p, 720p | 8 |
-| Fujairah TV | FujairahTV.ae | 720p | 1 |
 | Future TV | FutureTV.lb | 1080p | 1 |
 | God Stands Kids Club TV | GodStandsKidsClubTV.pk | 480i | 1 |
 | God Stands TV | GodStandsTV.pk | 480i | 1 |
@@ -293,7 +292,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Medi1TV Maghreb | Medi1TVMaghreb.ma | 1080p | 2 |
 | Mekameleen TV | MekameleenTV.tr | 1080p | 1 |
 | Melody FM | MelodyFM.jo | 720p | 1 |
-| mfm | mfm.lb | 1080p | 1 |
+| mfm | mfm.lb | 1080p | 2 |
 | Miracle Channel | MiracleChannel.se | 1080p | 1 |
 | Mission Asia | MissionAsia.au | 1080p | 1 |
 | Mix Hollywood | MixHollywood.eg | 1080p | 1 |
@@ -307,7 +306,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | MTA3 Al-Arabia | MTA3AlArabia.uk | 1080p | 1 |
 | MTA6 Asia | MTA6Asia.uk | 1080p | 1 |
 | MTA7 Asia | MTA7Asia.uk | 1080p | 1 |
-| MTV Lebanon | MTVLebanon.lb | 1080p, 540p | 2 |
+| MTV Lebanon | MTVLebanon.lb | 1080p, 540p | 3 |
 | Musawa Channel | MusawaChannel.ps | 1080p | 1 |
 | Muslim Network TV | MuslimNetworkTV.us | 480i | 1 |
 | Nabaa TV | NabaaTV.lb | 720p | 3 |
@@ -329,7 +328,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Oman TV | OmanTV.om | 1080p, 360p, 576i | 3 |
 | Oman TV Cultural | OmanTVCultural.om | 1080p | 1 |
 | Oman TV Mubashir | OmanTVMubashir.om | 1080p | 1 |
-| One TV | OneTV.lb | 720p | 1 |
+| One TV | OneTV.lb | 1080p, 720p | 2 |
 | OneFM | OneFM.lb | 720p | 1 |
 | OTV | OTV.lb | 1080p | 1 |
 | Palestine Al Yawm | PalestineAlYawm.lb | 720p | 1 |
@@ -372,7 +371,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Samarra TV | SamarraTV.iq | 576i, 720p | 3 |
 | Sat 7 Arabic | Sat7Arabic.cy | 240p | 1 |
 | Sat 7 Kids | Sat7Kids.cy | 1080p | 1 |
-| Saudi Thaqafiya TV | SaudiThaqafiyaTV.sa | 1080p | 1 |
+| Saudi Thaqafiya TV | SaudiThaqafiyaTV.sa | 1080p | 2 |
 | Saudia Radio | SaudiaRadio.sa | 1080p | 2 |
 | SBC | SBC.sa | 1080p | 2 |
 | Senses TV | SensesTV.lb | 1080p | 1 |

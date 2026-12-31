@@ -76,6 +76,9 @@ https://augsburgtv.iptv-playoutcenter.de/augsburgtv/augsburgtv.stream_1/playlist
 #EXTINF:-1 tvg-id="AugsburgTV.de" tvg-name="Augsburg TV" group-title="General" tvg-language="deu" tvg-quality="1080p",Augsburg TV
 https://stream02.welocal.stream/stream/fhd-augsburgtv_104951/ngrp:stream_all/playlist.m3u8
 
+#EXTINF:-1 tvg-id="automotorundsportchannel.de" tvg-name="auto motor und sport channel" group-title="Auto" tvg-language="deu" tvg-quality="1080i",auto motor und sport channel
+http://176.65.153.99:3001/play/a005/index.m3u8
+
 #EXTINF:-1 tvg-id="Awkward.de" tvg-name="Awkward" group-title="Series" tvg-language="deu" tvg-quality="720p",Awkward
 https://jmp2.uk/plu-62bc1784120ba80007935aaa.m3u8
 
@@ -406,6 +409,9 @@ https://h056.video-stream-hosting.de/easycast11-live/_definst_/mp4:livestreamhd2
 
 #EXTINF:-1 tvg-id="LightChannel.de" tvg-name="Light Channel" group-title="Religious" tvg-language="deu" tvg-quality="576p",Light Channel
 http://streamer1.streamhost.org:1935/salive/lctvde/playlist.m3u8
+
+#EXTINF:-1 tvg-id="LooLooKidsTV.ro" tvg-name="LooLoo Kids TV" group-title="Kids" tvg-language="deu;ron" tvg-quality="576i",LooLoo Kids TV
+http://91.235.165.117:8001/play/a08v/index.m3u8
 
 #EXTINF:-1 tvg-id="LoveThePlanet.es" tvg-name="Love The Planet" group-title="Documentary" tvg-language="deu" tvg-quality="1080p",Love The Planet
 https://amg01821-amg01821c12-rlaxx-gb-10461.playouts.now.amagi.tv/playlist.m3u8

@@ -3,6 +3,15 @@
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://88.212.15.50/live/test_axn/playlist.m3u8
 
+#EXTINF:-1 tvg-id="CanalPlusCesko.cz" tvg-name="Canal+ Cesko" group-title="Movies" tvg-language="ces" tvg-quality="576i",Canal+ Cesko
+http://176.65.153.99:3001/play/a01p/index.m3u8
+
+#EXTINF:-1 tvg-id="CanalPlusClassics.cz" tvg-name="Canal+ Classics" group-title="Movies" tvg-language="ces" tvg-quality="576i",Canal+ Classics
+http://176.65.153.99:3002/play/a01u/index.m3u8
+
+#EXTINF:-1 tvg-id="CanalPlusDramaCzechia.cz" tvg-name="Canal+ Drama Czechia" group-title="Movies" tvg-language="ces" tvg-quality="576i",Canal+ Drama Czechia
+http://176.65.153.99:3002/play/a00v/index.m3u8
+
 #EXTINF:-1 tvg-id="Cinemax.cz" tvg-name="Cinemax" group-title="Movies" tvg-language="ces" tvg-quality="576i",Cinemax
 http://88.212.15.50/live/test_cinemax_hd_hevc/playlist.m3u8
 

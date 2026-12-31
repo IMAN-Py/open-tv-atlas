@@ -4,7 +4,7 @@
 
 Find free German live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**287 channels · 398 stream entries**
+**289 channels · 400 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/deu/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 398 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/all.m3u` |
-| HD | 295 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/hd.m3u` |
-| SD / unknown | 103 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/sd.m3u` |
+| All channels | 400 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/all.m3u` |
+| HD | 296 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/hd.m3u` |
+| SD / unknown | 104 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -29,11 +29,12 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 12 | 18 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/movies.m3u` |
 | News | 5 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/news.m3u` |
 | Music | 25 | 30 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/music.m3u` |
-| Kids | 12 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/kids.m3u` |
+| Kids | 13 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/kids.m3u` |
 | Documentary | 11 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/documentary.m3u` |
 | Series | 17 | 22 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/series.m3u` |
 | Entertainment | 12 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/entertainment.m3u` |
 | Animation | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/animation.m3u` |
+| Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/auto.m3u` |
 | Comedy | 13 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/comedy.m3u` |
 | Cooking | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/cooking.m3u` |
 | Culture | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/deu/culture.m3u` |
@@ -72,6 +73,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | arte | arte.de | 1080i, 720p | 2 |
 | Auction Hunters | AuctionHunters.de | 720p | 1 |
 | Augsburg TV | AugsburgTV.de | 1080p | 2 |
+| auto motor und sport channel | automotorundsportchannel.de | 1080i | 1 |
 | Awkward | Awkward.de | 720p | 1 |
 | AXN Black | AXNBlack.de | 576i | 1 |
 | AXN White | AXNWhite.de | 1080i | 1 |
@@ -147,6 +149,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Landle TV | LandleTV.at | 1080p | 1 |
 | Lausitzwelle | Lausitzwelle.de | 1080p | 1 |
 | Light Channel | LightChannel.de | 576p | 1 |
+| LooLoo Kids TV | LooLooKidsTV.ro | 576i | 1 |
 | Love The Planet | LoveThePlanet.es | 1080p | 1 |
 | MagentaMusik 360 | MagentaMusik360.de | 1080p | 1 |
 | MC TV | MCTV.de | 720p | 1 |

@@ -68,3 +68,6 @@ https://tv-trthaber.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TurkHaberTV.tr" tvg-name="TurkHaber TV" group-title="News" tvg-language="tur" tvg-quality="1080p",TurkHaber TV
 https://edge.taksimbilisim.com/turkhaber/bant1/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Zagros24.iq" tvg-name="Zagros 24" group-title="News" tvg-language="ara;kur;tur" tvg-quality="1080p",Zagros 24
+https://hlspackager.akamaized.net/live/DB/ZAGROS_24/HLS/ZAGROS_24.m3u8
+

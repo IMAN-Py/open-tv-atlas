@@ -4,7 +4,7 @@
 
 Find free French live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**466 channels · 619 stream entries**
+**465 channels · 618 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 619 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u` |
-| HD | 428 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/hd.m3u` |
+| All channels | 618 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/all.m3u` |
+| HD | 427 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/hd.m3u` |
 | SD / unknown | 191 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sd.m3u` |
 
 <a id="categories"></a>
@@ -26,13 +26,13 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 12 | 22 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/sports.m3u` |
-| Movies | 27 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/movies.m3u` |
+| Movies | 27 | 30 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/movies.m3u` |
 | News | 55 | 86 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/news.m3u` |
 | Music | 44 | 64 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/music.m3u` |
-| Kids | 22 | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/kids.m3u` |
+| Kids | 21 | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/kids.m3u` |
 | Documentary | 11 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/documentary.m3u` |
 | Series | 24 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/series.m3u` |
-| Entertainment | 43 | 53 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/entertainment.m3u` |
+| Entertainment | 43 | 54 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/entertainment.m3u` |
 | Animation | 9 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/animation.m3u` |
 | Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/auto.m3u` |
 | Business | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/business.m3u` |
@@ -41,7 +41,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 15 | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/culture.m3u` |
 | Education | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/education.m3u` |
 | Family | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/family.m3u` |
-| General | 112 | 147 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/general.m3u` |
+| General | 113 | 149 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/general.m3u` |
 | Interactive | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/interactive.m3u` |
 | Legislative | 4 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/legislative.m3u` |
 | Lifestyle | 11 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/fra/lifestyle.m3u` |
@@ -127,7 +127,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | BPX TV Radio | BPXTVRadio.us | 720p | 1 |
 | Brionnais TV | BrionnaisTV.fr | 720p | 1 |
 | Bruzz | Bruzz.be | 720p | 1 |
-| BS TV | BSTV.ci | 1080p | 1 |
 | BX1 | BX1.be | 504p, 720p | 2 |
 | C Star | CStar.fr | 477p, 720p | 2 |
 | Caillou | Caillou.fr | 576i | 1 |
@@ -136,7 +135,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Canal 3 | Canal3.bf | 576i | 1 |
 | Canal 32 | Canal32.fr | 1080p | 1 |
 | Canal 9 | Canal9.ch | 1080p | 1 |
-| Canal J | CanalJ.fr | 1080p | 1 |
 | Canal Z | CanalZ.be | 1080p | 1 |
 | Canal Zoom | CanalZoom.be | 576i | 1 |
 | Cannes Lerins TV | CannesLerinsTV.fr | 1080p | 1 |
@@ -165,7 +163,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Cine Thrillers by Pluto TV | CineThrillersbyPlutoTV.de | 720p | 1 |
 | Cine Western | CineWestern.fr | 1080p | 1 |
 | Cine Western by Pluto TV | CineWesternbyPlutoTV.de | 720p | 1 |
-| Cine+ Classic | CinePlusClassic.fr | 1080p, 576i | 2 |
+| Cine+ Classic | CinePlusClassic.fr | 576i | 1 |
 | CNA | CNA.dz | 360p | 2 |
 | CNews | CNews.fr | 1080p, 720p | 3 |
 | CNEWS PRIME | CNEWSPRIME.fr | 1080p | 1 |
@@ -521,5 +519,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Walker Texas Ranger | WalkerTexasRanger.us | 576i | 5 |
 | Y&#x27;a que la verite qui compte | Yaquelaveritequicompte.us | 576i | 1 |
 | Zee One | ZeeOne.uk | 720p | 1 |
+| Zenith | Zenith.fr | 1080p | 2 |
 | ZikaTV | ZikaTV.fr | 720p | 1 |
 | Zitata TV | ZitataTV.mq | 480i | 1 |

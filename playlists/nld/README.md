@@ -4,7 +4,7 @@
 
 Find free Dutch live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**177 channels · 215 stream entries**
+**175 channels · 213 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/nld/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 215 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/all.m3u` |
-| HD | 173 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/hd.m3u` |
-| SD / unknown | 42 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/sd.m3u` |
+| All channels | 213 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/all.m3u` |
+| HD | 172 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/hd.m3u` |
+| SD / unknown | 41 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,10 +25,10 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Movies | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/movies.m3u` |
+| Movies | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/movies.m3u` |
 | News | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/news.m3u` |
 | Music | 27 | 38 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/music.m3u` |
-| Kids | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/kids.m3u` |
+| Kids | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/kids.m3u` |
 | Documentary | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/documentary.m3u` |
 | Series | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/series.m3u` |
 | Entertainment | 10 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/nld/entertainment.m3u` |
@@ -70,7 +70,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | EbS+ | EbSPlus.be | 1080p | 1 |
 | Energia TV | EnergiaTV.bq | 720p | 1 |
 | Feel Good TV | FeelGoodTV.nl | 720p | 1 |
-| FILMBOX+ One | FILMBOXPlusOne.pl | 576i | 1 |
 | FomixTV | FomixTV.nl | 1080p | 1 |
 | Gigant FM | GigantFM.nl | 720p | 1 |
 | Haarlem105 TV | Haarlem105TV.nl | 720p | 1 |
@@ -100,7 +99,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | MNM | MNM.be | 720p | 4 |
 | National Geographic | NationalGeographic.nl | 1080p | 1 |
 | NH | NH.nl | 1080p | 1 |
-| Nickelodeon | Nickelodeon.nl | 1080i | 1 |
 | NOOS TV | NOOSTV.nl | 720p | 1 |
 | Nos Isla TV | NosIslaTV.aw | 1080p | 2 |
 | Nos Pais | NosPais.cw | 720p | 1 |

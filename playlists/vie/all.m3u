@@ -14,9 +14,6 @@ http://antm.dynu.net:14285/rtp/232.84.1.14:8058
 #EXTINF:-1 tvg-id="BinhThuanTV.vn" tvg-name="Binh Thuan TV" group-title="Uncategorized" tvg-language="vie" tvg-quality="1080p",Binh Thuan TV
 https://1011154949.vnns.net/CDN-FPT02/BINHTHUAN-SD-720p/playlist.m3u8
 
-#EXTINF:-1 tvg-id="BoxHits.vn" tvg-name="Box Hits" group-title="Movies" tvg-language="eng;vie" tvg-quality="720p",Box Hits
-http://antm.dynu.net:14285/rtp/232.84.1.10:8034
-
 #EXTINF:-1 tvg-id="BrianTV.la" tvg-name="Brian TV" group-title="News" tvg-language="vie" tvg-quality="720p",Brian TV
 https://livefta.malimarcdn.com/ftaedge00/briantv.sdp/playlist.m3u8
 
@@ -136,9 +133,6 @@ https://livefta.malimarcdn.com/ftaedge00/laosvtv.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="LaoThaiTV.us" tvg-name="Lao-Thai TV" group-title="Shop" tvg-language="vie" tvg-quality="720p",Lao-Thai TV
 https://livefta.malimarcdn.com/ftaedge00/laothaius.sdp/playlist.m3u8
-
-#EXTINF:-1 tvg-id="MusicBox.vn" tvg-name="Music Box" group-title="Music" tvg-language="eng;vie" tvg-quality="720p",Music Box
-http://antm.dynu.net:14285/rtp/232.84.3.144:9588
 
 #EXTINF:-1 tvg-id="NgheAnTV.vn" tvg-name="Nghe An TV" group-title="General" tvg-language="vie" tvg-quality="720p",Nghe An TV
 https://67tz1gnwrvxic.cmccdn.net/hls/NGHEANTV/03.m3u8

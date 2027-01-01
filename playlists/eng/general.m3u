@@ -17,9 +17,6 @@ https://live-us1.thaimomo.com/live-as/ch3hd-3/playlist.m3u8
 #EXTINF:-1 tvg-id="A2iTV.it" tvg-name="A2i TV" group-title="General" tvg-language="eng;fra" tvg-quality="1080p",A2i TV
 https://stream.sen-gt.com/A2itv/myStream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ABC.us" tvg-name="ABC" group-title="General" tvg-language="eng" tvg-quality="720p",ABC
-http://23.237.104.27:8080/USA_ABC/index.m3u8
-
 #EXTINF:-1 tvg-id="ABC.us" tvg-name="ABC" group-title="General" tvg-language="eng" tvg-quality="1080p",ABC
 https://amg00312-amg00312c30-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c30-amgplt0022/playlist.m3u8
 
@@ -1704,7 +1701,7 @@ https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_0_356
 #EXTINF:-1 tvg-id="TNT.us" tvg-name="TNT" group-title="General" tvg-language="eng;spa" tvg-quality="480p",TNT
 https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_2_1964000.m3u8
 
-#EXTINF:-1 tvg-id="TNT.us" tvg-name="TNT" group-title="General" tvg-language="eng;spa" tvg-quality="360p",TNT
+#EXTINF:-1 tvg-id="TNT.us" tvg-name="TNT" group-title="General" tvg-language="eng;spa" tvg-quality="480i",TNT
 https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_3_1464000.m3u8
 
 #EXTINF:-1 tvg-id="TNT.us" tvg-name="TNT" group-title="General" tvg-language="eng;spa" tvg-quality="360p",TNT
@@ -1826,9 +1823,6 @@ http://80.79.6.221:25461/smash/public/19
 #EXTINF:-1 tvg-id="TVM.mt" tvg-name="TVM" group-title="General" tvg-language="eng;mlt" tvg-quality="720p",TVM
 http://stream.smashmalta.com:25461/smash/public/19
 
-#EXTINF:-1 tvg-id="TVM.mt" tvg-name="TVM" group-title="General" tvg-language="eng;mlt" tvg-quality="720p",TVM
-https://dist11.tvmi.mt/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjU3MjU4MzY2LCJhdWQiOiI3Ny43MS4xNzYuNzYiLCJleHAiOjE3OTg3MzA5Nzd9.cmO51SOsE-VqVUnNjJ0ZlwkcawzvIwi4GsjCcYJRJHY/live/2/0/index.m3u8
-
 #EXTINF:-1 tvg-id="TVNZ1.nz" tvg-name="TVNZ 1" group-title="General" tvg-language="eng" tvg-quality="576i",TVNZ 1
 https://d2ce82tpc3p734.cloudfront.net/v1/master/b1f4432f8f95be9e629d97baabfed15b8cacd1f8/TVNZ_1/master.m3u8
 
@@ -1901,6 +1895,12 @@ https://witn.cablecast.tv/live-4/live/live.m3u8
 
 #EXTINF:-1 tvg-id="YobeTV.ng" tvg-name="Yobe TV" group-title="General" tvg-language="eng" tvg-quality="720p",Yobe TV
 https://oqgdro3xd4rm-hls-live.5centscdn.com/tfmediacastlivestream24/60414fd886a863e5851f4559fb86e7f6.sdp/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Zenith.fr" tvg-name="Zenith" group-title="Entertainment;General" tvg-language="eng;fra" tvg-quality="1080p",Zenith
+https://live.azenagroup.com/zenith/index.ll.m3u8
+
+#EXTINF:-1 tvg-id="Zenith.fr" tvg-name="Zenith" group-title="Entertainment;General" tvg-language="eng;fra" tvg-quality="1080p",Zenith
+https://live.azenagroup.com/zenith/index.m3u8
 
 #EXTINF:-1 tvg-id="ZIZTV.kn" tvg-name="ZIZ TV" group-title="General" tvg-language="eng" tvg-quality="720p",ZIZ TV
 https://media.slactech.com:1936/ZIZDirect/ZIZDirect/playlist.m3u8

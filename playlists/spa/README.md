@@ -4,7 +4,7 @@
 
 Find free Spanish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**2340 channels · 3227 stream entries**
+**2350 channels · 3236 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/spa/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 3227 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/all.m3u` |
-| HD | 2542 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/hd.m3u` |
+| All channels | 3236 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/all.m3u` |
+| HD | 2551 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/hd.m3u` |
 | SD / unknown | 685 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/sd.m3u` |
 
 <a id="categories"></a>
@@ -25,24 +25,24 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 70 | 111 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/sports.m3u` |
-| Movies | 101 | 149 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/movies.m3u` |
-| News | 136 | 232 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/news.m3u` |
+| Sports | 71 | 116 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/sports.m3u` |
+| Movies | 103 | 151 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/movies.m3u` |
+| News | 136 | 230 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/news.m3u` |
 | Music | 200 | 228 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/music.m3u` |
 | Kids | 52 | 90 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/kids.m3u` |
 | Documentary | 23 | 47 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/documentary.m3u` |
-| Series | 69 | 99 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/series.m3u` |
-| Entertainment | 189 | 275 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/entertainment.m3u` |
+| Series | 70 | 100 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/series.m3u` |
+| Entertainment | 192 | 278 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/entertainment.m3u` |
 | Animation | 37 | 61 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/animation.m3u` |
 | Auto | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/auto.m3u` |
 | Business | 5 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/business.m3u` |
 | Classic | 8 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/classic.m3u` |
 | Comedy | 18 | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/comedy.m3u` |
-| Cooking | 2 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/cooking.m3u` |
+| Cooking | 3 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/cooking.m3u` |
 | Culture | 42 | 48 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/culture.m3u` |
 | Education | 39 | 44 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/education.m3u` |
 | Family | 12 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/family.m3u` |
-| General | 939 | 1313 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/general.m3u` |
+| General | 942 | 1313 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/general.m3u` |
 | Legislative | 33 | 37 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/legislative.m3u` |
 | Lifestyle | 16 | 20 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/lifestyle.m3u` |
 | Outdoor | 12 | 18 | `https://iman-py.github.io/open-tv-atlas/playlists/spa/outdoor.m3u` |
@@ -156,7 +156,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Ame 47 | Ame47.do | 576p | 1 |
 | America Internacional | AmericaInternacional.pe | 720p | 1 |
 | America Paraguay | AmericaParaguay.py | 1080p, 576i | 3 |
-| America Television | AmericaTelevision.pe | 1080p | 4 |
+| America Television | AmericaTelevision.pe | 1080p | 3 |
 | America TeVe | AmericaTeVe.us | 1080p | 1 |
 | America TV | AmericaTV.ar | 720p | 1 |
 | Amigos TV Chiquimula | AmigosTVChiquimula.gt | 1080p, 480p | 2 |
@@ -208,8 +208,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Atreseries Internacional | AtreseriesInternacional.es | 1080i, 1080p, 576i | 5 |
 | ATV | ATV.pe | 1080p, 480i, 720p | 4 |
 | ATV Colombia | ATVColombia.co | 480i | 1 |
-| ATV Sur | ATVSur.pe | 1080p, 720p | 3 |
-| ATV+ | ATVPlus.pe | 1080p, 480i | 3 |
+| ATV Sur | ATVSur.pe | 1080p | 1 |
+| ATV+ | ATVPlus.pe | 1080p, 480i | 2 |
 | Audaz TV | AudazTV.ve | 432p | 1 |
 | Audiokiss | Audiokiss.bo | 1080p | 1 |
 | Aupur Television | AupurTelevision.co | 1080p | 1 |
@@ -837,6 +837,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | ESPN 4 Latin America | ESPN4LatinAmerica.us | 1080p | 1 |
 | ESPN 5 Latin America | ESPN5LatinAmerica.us | 720p | 1 |
 | ESPN 6 Latin America | ESPN6LatinAmerica.us | 1080p | 1 |
+| ESPN 7 Latin America | ESPN7LatinAmerica.us | 1080p | 5 |
 | ESPN Deportes | ESPNDeportes.us | 1080p | 1 |
 | ESPN Latin America | ESPNLatinAmerica.us | 1080p, 480i, 576i | 3 |
 | ESPN Premium | ESPNPremium.ar | 1080i | 1 |
@@ -953,6 +954,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Haina Vision | HainaVision.do | 720p | 1 |
 | Hamaika Telebista | HamaikaTelebista.es | 1080p | 1 |
 | Hato Del Yaque TV | HatoDelYaqueTV.do | 720p | 1 |
+| HBO | HBO.us | 720p | 1 |
 | HBO 2 Latin America | HBO2LatinAmerica.us | 1080i, 1080p, 720p | 4 |
 | HBO Family Latin America | HBOFamilyLatinAmerica.us | 1080p, 480i, 720p | 3 |
 | HBO Latin America | HBOLatinAmerica.us | 1080p, 720p | 3 |
@@ -1173,6 +1175,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Maria+Vision Medjugorje | MariaPlusVisionMedjugorje.ba | 720p | 1 |
 | Mario Pinto TV | MarioPintoTV.ec | 720p | 1 |
 | Marka TV | MarkaTV.do | 720p | 1 |
+| Marla Vision | MarlaVision.do | 576p | 1 |
 | Marsella TV | MarsellaTV.co | 576i | 1 |
 | Mas FM | MasFM.ar | 720p | 1 |
 | Mas Network Television | MasNetworkTelevision.ve | 720p | 1 |
@@ -1670,6 +1673,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Red Digital | RedDigital.py | 1080p | 1 |
 | Red Interior TV | RedInteriorTV.py | 576i | 1 |
 | Red Rubi | RedRubi.bo | 720p | 1 |
+| Red Social Codi TV | RedSocialCodiTV.do | 720p | 1 |
 | Red TV Shop | RedTVShop.bo | 720p | 1 |
 | Red TVE Ventanas | RedTVEVentanas.ec | 432p | 1 |
 | Red Uno | RedUno.bo | 1080p | 3 |
@@ -1717,6 +1721,11 @@ Availability is not verified. Use your browser’s Find command to search this t
 | RTV Manilva | RTVManilva.es | 1080p | 1 |
 | RTV Nuble | RTVNuble.cl | 1080p | 1 |
 | RTV Vida | RTVVida.es | 1080p | 1 |
+| RTVE Cocina | RTVECocina.es | 1080p | 1 |
+| RTVE La Moderna | RTVELaModerna.es | 1080p | 1 |
+| RTVE La Promesa | RTVELaPromesa.es | 1080p | 1 |
+| RTVE Saber y Ganar | RTVESaberyGanar.es | 1080p | 1 |
+| RTVE Somos Cine | RTVESomosCine.es | 1080p | 1 |
 | Rugrats | Rugrats.us | 720p | 1 |
 | Rumba TV | RumbaTV.co | 1080p, 720p | 4 |
 | RumbaMix TV | RumbaMixTV.pe | 720p | 1 |
@@ -2042,7 +2051,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TNE | TNE.cl | 720p | 1 |
 | TNI Canal51 | TNICanal51.do | 1080p | 1 |
 | TNO Radio | TNORadio.ve | 720p | 1 |
-| TNT | TNT.us | 360p, 480p, 720p | 9 |
+| TNT | TNT.us | 360p, 480i, 480p, 720p | 9 |
 | TNT Latin America | TNTLatinAmerica.us | 1080p, 480i | 4 |
 | TNT Series Latin America | TNTSeriesLatinAmerica.us | 480i, 720p | 2 |
 | TNT Sports | TNTSports.cl | 480p | 2 |
@@ -2114,6 +2123,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TV Cuatro 4.2 | TVCuatro42.mx | 1080p | 1 |
 | TV Cuatro 4.3 | TVCuatro43.mx | 1080p | 1 |
 | TV Cuatro 4.4 | TVCuatro44.mx | 1080p | 1 |
+| TV Daja | TVDaja.do | 1080p | 1 |
 | TV Estrella | TVEstrella.hn | 720p | 1 |
 | TV Exitos | TVExitos.do | 720p | 1 |
 | TV Familia | TVFamilia.ve | 576p, 720p | 2 |
@@ -2147,7 +2157,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TV Oasis Monay | TVOasisMonay.ve | 1080i, 720p | 2 |
 | TV OFF | TVOFF.bo | 1080p | 1 |
 | TV Peru | TVPeru.pe | 1080p, 480i, 576p, 720p | 9 |
-| TV Peru Noticias | TVPeruNoticias.pe | 1080p, 576p | 2 |
+| TV Peru Noticias | TVPeruNoticias.pe | 1080p | 1 |
 | TV Peruanisima | TVPeruanisima.pe | 720p | 1 |
 | TV Plata | TVPlata.do | 720p | 1 |
 | TV Publica Fueguina | TVPublicaFueguina.ar | 1080p | 1 |

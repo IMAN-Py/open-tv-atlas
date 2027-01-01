@@ -4,7 +4,7 @@
 
 Find free Vietnamese live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**81 channels · 91 stream entries**
+**79 channels · 89 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/vie/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 91 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/all.m3u` |
-| HD | 81 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/hd.m3u` |
+| All channels | 89 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/all.m3u` |
+| HD | 79 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/hd.m3u` |
 | SD / unknown | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/sd.m3u` |
 
 <a id="categories"></a>
@@ -26,9 +26,8 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/sports.m3u` |
-| Movies | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/movies.m3u` |
+| Movies | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/movies.m3u` |
 | News | 3 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/news.m3u` |
-| Music | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/music.m3u` |
 | Kids | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/kids.m3u` |
 | Series | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/series.m3u` |
 | Entertainment | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/vie/entertainment.m3u` |
@@ -51,7 +50,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | An Ninh TV | AnNinhTV.vn | 1080p | 1 |
 | AXN Asia | AXNAsia.sg | 720p | 1 |
 | Binh Thuan TV | BinhThuanTV.vn | 1080p | 1 |
-| Box Hits | BoxHits.vn | 720p | 1 |
 | Brian TV | BrianTV.la | 720p | 1 |
 | Ca Mau TV | CaMauTV.vn | 720p | 1 |
 | Can Tho TV | CanThoTV.vn | 1080p | 2 |
@@ -86,7 +84,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Lao Cai TV | LaoCaiTV.vn | 1080p | 1 |
 | Lao SV TV | LaoSVTV.vn | 480p | 1 |
 | Lao-Thai TV | LaoThaiTV.us | 720p | 1 |
-| Music Box | MusicBox.vn | 720p | 1 |
 | Nghe An TV | NgheAnTV.vn | 1080p, 720p | 2 |
 | Oh Muang Lao TV | OhMuangLaoTV.la | 720p | 1 |
 | ON BiBi | ONBiBi.vn | 1080p | 1 |

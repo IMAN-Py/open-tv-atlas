@@ -4,7 +4,7 @@
 
 Find free English live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**2481 channels · 4436 stream entries**
+**2485 channels · 4439 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/eng/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 4436 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/all.m3u` |
-| HD | 3445 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/hd.m3u` |
-| SD / unknown | 991 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/sd.m3u` |
+| All channels | 4439 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/all.m3u` |
+| HD | 3444 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/hd.m3u` |
+| SD / unknown | 995 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,14 +25,14 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 140 | 309 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/sports.m3u` |
-| Movies | 176 | 271 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/movies.m3u` |
-| News | 196 | 492 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/news.m3u` |
-| Music | 173 | 248 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/music.m3u` |
-| Kids | 136 | 214 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/kids.m3u` |
-| Documentary | 84 | 182 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/documentary.m3u` |
-| Series | 194 | 443 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/series.m3u` |
-| Entertainment | 238 | 376 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/entertainment.m3u` |
+| Sports | 139 | 307 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/sports.m3u` |
+| Movies | 177 | 272 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/movies.m3u` |
+| News | 195 | 490 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/news.m3u` |
+| Music | 172 | 248 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/music.m3u` |
+| Kids | 139 | 217 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/kids.m3u` |
+| Documentary | 84 | 183 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/documentary.m3u` |
+| Series | 196 | 445 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/series.m3u` |
+| Entertainment | 240 | 379 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/entertainment.m3u` |
 | Animation | 56 | 88 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/animation.m3u` |
 | Auto | 19 | 46 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/auto.m3u` |
 | Business | 25 | 66 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/business.m3u` |
@@ -42,12 +42,12 @@ Each list combines this language with a source category. Counts are stream entri
 | Culture | 43 | 63 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/culture.m3u` |
 | Education | 72 | 91 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/education.m3u` |
 | Family | 16 | 38 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/family.m3u` |
-| General | 307 | 629 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/general.m3u` |
+| General | 308 | 629 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/general.m3u` |
 | Legislative | 111 | 127 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/legislative.m3u` |
 | Lifestyle | 56 | 90 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/lifestyle.m3u` |
 | Outdoor | 28 | 67 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/outdoor.m3u` |
 | Public | 1 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/public.m3u` |
-| Relax | 11 | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/relax.m3u` |
+| Relax | 12 | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/relax.m3u` |
 | Religious | 224 | 297 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/religious.m3u` |
 | Science | 9 | 18 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/science.m3u` |
 | Shop | 26 | 44 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/shop.m3u` |
@@ -116,7 +116,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | A1 | A1.ru | 576p | 2 |
 | A2i TV | A2iTV.it | 1080p | 1 |
 | Abante News TV | AbanteNewsTV.ph | 1080p | 1 |
-| ABC | ABC.us | 1080p, 480p, 720p | 34 |
+| ABC | ABC.us | 1080p, 480p, 720p | 33 |
 | ABC Australia | ABCAustralia.au | 576i | 1 |
 | ABC Entertains | ABCEntertains.au | 720p | 1 |
 | ABC Kids | ABCKids.au | 576i | 1 |
@@ -198,7 +198,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | AKC TV Puppies | AKCTVPuppies.us | 1080p | 1 |
 | Akili Kids! | AkiliKids.ke | 720p | 1 |
 | Al Arabiya English | AlArabiyaEnglish.sa | 1080p | 2 |
-| Al Jazeera | AlJazeera.qa | 1080p, 576i, 576p, 720p | 10 |
+| Al Jazeera | AlJazeera.qa | 1080p, 576i, 576p, 720p | 9 |
 | AL24 News | AL24News.dz | 576i | 1 |
 | Alb UK TV | AlbUKTV.uk | 1080p | 1 |
 | All Reality by WE tv | AllRealitybyWEtv.us | 1080p, 720p | 3 |
@@ -305,7 +305,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Baywatch | Baywatch.us | 1080p, 480i, 720p | 5 |
 | BBC America | BBCAmerica.us | 1080p | 1 |
 | BBC Drama | BBCDrama.uk | 1080p | 1 |
-| BBC Earth | BBCEarth.uk | 1080i, 1080p, 576i, 720p | 7 |
+| BBC Earth | BBCEarth.uk | 1080i, 1080p, 576i, 720p | 8 |
 | BBC First | BBCFirst.uk | 1080i, 576i | 3 |
 | BBC Food | BBCFood.us | 1080p | 1 |
 | BBC Four | BBCFour.uk | 1080p, 576i, 720p | 7 |
@@ -415,7 +415,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Botflix TV | BotflixTV.us | 1080p | 1 |
 | Bounce | Bounce.us | 720p | 1 |
 | Bounce XL | BounceXL.us | 1080p, 480i | 4 |
-| Box Hits | BoxHits.vn | 720p | 1 |
 | BPTV | BPTV.us | 360p | 1 |
 | Brat TV | BratTV.us | 1080p | 2 |
 | Bravo | Bravo.nz | 576p | 1 |
@@ -621,7 +620,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | CNN International | CNNInternational.us | 1080p, 576i, 576p | 5 |
 | CNN News 18 | CNNNews18.in | 1080p | 1 |
 | CNN Originals | CNNOriginals.us | 1080p | 1 |
-| CNNj | CNNj.jp | 1080p | 1 |
 | Cold Case Files | ColdCaseFiles.us | 1080p | 2 |
 | Collier TV | CollierTV.us | 720p | 1 |
 | Comedy Central | ComedyCentral.ro | 576i | 1 |
@@ -752,10 +750,12 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Discovery Turbo | DiscoveryTurbo.in | 576p | 1 |
 | Discovery Turbo | DiscoveryTurbo.us | 1080p, 720p | 2 |
 | Disney Channel | DisneyChannel.bg | 576i | 2 |
+| Disney Channel | DisneyChannel.il | 576i | 1 |
 | Disney Channel | DisneyChannel.jp | 480i | 1 |
 | Disney Channel | DisneyChannel.us | 720p | 1 |
 | Disney Channel EMEA | DisneyChannelEMEA.uk | 576p | 1 |
 | Disney International HD | DisneyInternationalHD.in | 1080p | 1 |
+| Disney Junior | DisneyJunior.il | 576i | 1 |
 | Disney Junior | DisneyJunior.ro | 576i | 2 |
 | Disney Junior | DisneyJunior.us | 576p, 720p | 2 |
 | Disney XD | DisneyXD.us | 720p | 1 |
@@ -1025,7 +1025,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Hallmark Movies &amp; More | HallmarkMoviesMore.us | 1080p, 720p | 3 |
 | Hallmark Mystery | HallmarkMystery.us | 720p | 1 |
 | Happy Days | HappyDays.us | 480i, 720p | 2 |
-| Happy Radio TV | HappyRadioTV.ua | 1080p | 1 |
+| Happy Radio TV | HappyRadioTV.ua | 1080p | 2 |
 | HappyKids | HappyKids.us | 1080p, 576p | 2 |
 | Hard Knocks | HardKnocks.ca | 1080p | 2 |
 | Hard Knocks Fighting Championship | HardKnocksFightingChampionship.pl | 720p | 1 |
@@ -1034,6 +1034,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Hasbro Legends | HasbroLegends.us | 1080p | 1 |
 | HauntTV | HauntTV.ca | 1080p, 480i, 720p | 8 |
 | HBCU-GO Sports | HBCUGOSports.us | 720p | 1 |
+| HBO | HBO.us | 720p | 1 |
 | HBO 2 Central Europe | HBO2CentralEurope.hu | 1080p | 1 |
 | HBO Asia | HBOAsia.sg | 1080p, 576i, 720p | 4 |
 | HBO Central Europe | HBOCentralEurope.hu | 1080p | 1 |
@@ -1211,6 +1212,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | KIIO-LD 10.4 | KIIOLD104.us | 480p | 1 |
 | King TV | KingTV.pk | 720p | 1 |
 | Kingsview TV | KingsviewTV.ng | 1080p | 1 |
+| KIX | KIX.hk | 1080p | 1 |
 | Klovn | Klovn.se | 720p | 1 |
 | KMCT-TV 39.1 | KMCTTV391.us | 1080i | 1 |
 | KMTV | KMTV.uk | 720p | 1 |
@@ -1428,7 +1430,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | MTA8 America | MTA8America.uk | 1080p | 1 |
 | MTV | MTV.de | 576i | 1 |
 | MTV | MTV.in | 576p | 1 |
-| MTV | MTV.jp | 480i | 1 |
 | MTV | MTV.tw | 480i | 1 |
 | MTV | MTV.uk | 720p | 1 |
 | MTV | MTV.us | 1080p | 1 |
@@ -1448,7 +1449,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | MTV Spankin&#x27; New | MTVSpankinNew.us | 1080p | 2 |
 | MTV The Hills | MTVTheHills.se | 720p | 3 |
 | Munnaaru | Munnaaru.mv | 576i | 1 |
-| Music Box | MusicBox.vn | 720p | 1 |
 | Music Box Classic | MusicBoxClassic.cz | 576i | 1 |
 | Music Box Dance | MusicBoxDance.cz | 576i | 1 |
 | Music Box Hits | MusicBoxHits.cz | 576i | 1 |
@@ -1554,6 +1554,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Nick Jr. | NickJr.bg | 576i | 1 |
 | Nick Jr. | NickJr.cz | 576i | 1 |
 | Nick Jr. | NickJr.de | 576i | 1 |
+| Nick Jr. | NickJr.il | 576i | 1 |
 | Nick Jr. | NickJr.it | 576i, 720p | 2 |
 | Nick Jr. | NickJr.ro | 576i | 1 |
 | Nick Jr. | NickJr.us | 720p | 1 |
@@ -1562,7 +1563,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Nick/Comedy Central +1 | NickComedyCentralPlus1.de | 576i | 1 |
 | Nickelodeon | Nickelodeon.au | 576i | 1 |
 | Nickelodeon | Nickelodeon.de | 576i | 1 |
-| Nickelodeon | Nickelodeon.nl | 1080i | 1 |
 | Nickelodeon | Nickelodeon.uk | 1080p | 1 |
 | Nickelodeon | Nickelodeon.us | 1080p | 1 |
 | Nickelodeon Arabia | NickelodeonArabia.ae | 1080i | 1 |
@@ -1652,6 +1652,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Paramount Movie Channel | ParamountMovieChannel.us | 480i | 1 |
 | Paramount Network | ParamountNetwork.us | 1080p | 1 |
 | Paramount+ Picks | ParamountPlusPicks.us | 480i | 1 |
+| Paramount+ with Showtime | ParamountPluswithShowtime.us | 720p | 1 |
 | Paranormal State | ParanormalState.us | 576i | 1 |
 | Pardesi TV | PardesiTV.ca | 720p | 2 |
 | Parliament TV | ParliamentTV.nz | 1080p | 1 |
@@ -1661,6 +1662,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Payvand TV | PayvandTV.us | 720p | 2 |
 | PBC | PBC.uk | 720p | 1 |
 | PBC TV Channel 20 | PBCTVChannel20.us | 720p | 1 |
+| PBO | PBO.ph | 576p | 1 |
 | PBR RidePass | PBRRidePass.us | 1080p, 720p | 2 |
 | PBS | PBS.us | 1080p, 720p | 12 |
 | PBS America | PBSAmerica.uk | 576p | 1 |
@@ -1810,7 +1812,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | PowerNation TV | PowerNationTV.us | 1080p, 480i | 5 |
 | PPP TV | PPPTV.ke | 1080p | 1 |
 | Praise TV | PraiseTV.pk | 720p | 2 |
-| Premier Sports | PremierSports.ph | 1080p | 1 |
+| Premier Sports | PremierSports.ph | 1080p | 2 |
 | Premier Sports 1 | PremierSports1.ie | 1080p | 1 |
 | Premier Sports 2 | PremierSports2.ph | 1080p | 1 |
 | Press TV | PressTV.ir | 576i, 720p | 2 |
@@ -1855,6 +1857,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Rai Italia | RaiItalia.it | 1080p | 1 |
 | Raia TV | RaiaTV.ke | 720p | 1 |
 | Rainbow Ruby | RainbowRuby.us | 720p | 1 |
+| RAINPORT | RAINPORT.us | 720p | 1 |
 | Raizal TV | RaizalTV.co | 1080p | 1 |
 | Rakuten Viki | RakutenViki.us | 720p | 1 |
 | Rally TV | RallyTV.us | 1080p, 480i, 720p | 4 |
@@ -2148,6 +2151,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TechStorm | TechStorm.sg | 720p | 1 |
 | TED | TED.us | 1080p | 1 |
 | Teen Mom | TeenMom.us | 480i | 1 |
+| TeenNick | TeenNick.il | 576i | 1 |
 | TELE 5 | TELE5.de | 576p | 1 |
 | Tele Boston | TeleBoston.us | 480p | 1 |
 | Tele Haiti | TeleHaiti.ht | 1088p | 1 |
@@ -2250,7 +2254,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TNA Wrestling Channel | TNAWrestlingChannel.pl | 720p | 2 |
 | TNL TV | TNLTV.lk | 576p | 1 |
 | TNN16 | TNN16.th | 576p, 720p | 2 |
-| TNT | TNT.us | 360p, 480p, 720p | 9 |
+| TNT | TNT.us | 360p, 480i, 480p, 720p | 9 |
 | TNT Latin America | TNTLatinAmerica.us | 1080p | 1 |
 | TNT Series Latin America | TNTSeriesLatinAmerica.us | 720p | 1 |
 | TODAY All Day | TODAYAllDay.us | 1080p, 480i | 2 |
@@ -2332,8 +2336,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TVCARiB Kids &amp; Teens | TVCARiBKidsTeens.sx | 720p | 1 |
 | TVE Internacional Europe | TVEInternacionalEurope.es | 1080p, 576p | 3 |
 | TVJ | TVJ.jm | 720p | 1 |
-| TVM | TVM.mt | 576i, 720p | 3 |
-| TVMsport+ | TVMsportPlus.mt | 720p | 2 |
+| TVM | TVM.mt | 576i, 720p | 2 |
+| TVMsport+ | TVMsportPlus.mt | 720p | 1 |
 | TVNZ 1 | TVNZ1.nz | 576i | 1 |
 | TVNZ 2 | TVNZ2.nz | 576i | 1 |
 | TVNZ DUKE | TVNZDUKE.nz | 576i | 1 |
@@ -2489,7 +2493,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | WildEarth | WildEarth.za | 1080p | 6 |
 | Wildfire | Wildfire.se | 720p | 3 |
 | Willamette Falls Media Center | WillametteFallsMediaCenter.us | 1080p | 1 |
-| Willow | Willow.us | 720p | 2 |
 | Willow Sports | WillowSports.us | 1080p, 720p | 6 |
 | WIMN-TV | WIMNTV.pr | 1080p | 1 |
 | Window TV | WindowTV.us | 720p | 1 |
@@ -2537,6 +2540,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Zainabia Channel | ZainabiaChannel.in | 576i | 1 |
 | Zee One | ZeeOne.uk | 1080p, 720p | 2 |
 | Zee TV Asia Pacific | ZeeTVAsiaPacific.sg | 720p | 1 |
+| Zenith | Zenith.fr | 1080p | 2 |
 | ZenLIFE by Stingray | ZenLIFEbyStingray.ca | 1080p | 2 |
 | ZIZ TV | ZIZTV.kn | 720p | 1 |
 | ZNS-TV | ZNSTV.bs | 1080p | 1 |

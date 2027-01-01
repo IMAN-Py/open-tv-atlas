@@ -533,6 +533,9 @@ https://hls02ns.antenaplay.ro/hls/nostalgia-hd/index.m3u8
 #EXTINF:-1 tvg-id="NovaTVBrasov.ro" tvg-name="Nova TV Brasov" group-title="General" tvg-language="ron" tvg-quality="576p",Nova TV Brasov
 http://novapress.ro:2022/live/nova/playlist.m3u8
 
+#EXTINF:-1 tvg-id="NovaTVBrasov.ro" tvg-name="Nova TV Brasov" group-title="General" tvg-language="ron" tvg-quality="576p",Nova TV Brasov
+https://xpander.ro:2026/live/nova/playlist.m3u8
+
 #EXTINF:-1 tvg-id="ObservatorNews.ro" tvg-name="Observator News" group-title="News" tvg-language="ron" tvg-quality="360p",Observator News
 https://live77cdn2.antenaplay.ro/live_ObservatorNews/live_ObservatorNews.m3u8
 

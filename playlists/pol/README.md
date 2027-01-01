@@ -4,7 +4,7 @@
 
 Find free Polish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**97 channels · 115 stream entries**
+**96 channels · 114 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/pol/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 115 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/all.m3u` |
-| HD | 89 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/hd.m3u` |
+| All channels | 114 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/all.m3u` |
+| HD | 88 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/hd.m3u` |
 | SD / unknown | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/sd.m3u` |
 
 <a id="categories"></a>
@@ -83,7 +83,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | NewTV | NewTV.pl | 1080p | 2 |
 | PanerexTV | PanerexTV.pl | 720p | 1 |
 | Polsat | Polsat.pl | 1080p | 1 |
-| Polsat Games | PolsatGames.pl | 1080p | 1 |
 | Polsat JimJam | PolsatJimJam.pl | 576p | 1 |
 | Polsat News | PolsatNews.pl | 1080p | 2 |
 | Polsat News 2 | PolsatNews2.pl | 1080p | 1 |

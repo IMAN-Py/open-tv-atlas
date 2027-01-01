@@ -415,9 +415,6 @@ https://jmp2.uk/plu-696e647b07ea70192d49f6a5.m3u8
 #EXTINF:-1 tvg-id="Boreal.do" tvg-name="Boreal" group-title="Movies" tvg-language="spa" tvg-quality="720p",Boreal
 https://edge.essastream.com/borealtelevision/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-id="BoxHits.vn" tvg-name="Box Hits" group-title="Movies" tvg-language="eng;vie" tvg-quality="720p",Box Hits
-http://antm.dynu.net:14285/rtp/232.84.1.10:8034
-
 #EXTINF:-1 tvg-id="BravoFarsiTV.ir" tvg-name="Bravo Farsi TV" group-title="Movies" tvg-language="fas" tvg-quality="360p",Bravo Farsi TV
 https://bravoohls.wns.live/hls/stream.m3u8
 
@@ -592,9 +589,6 @@ https://jmp2.uk/plu-65cca3e2ec452d0008af3a65.m3u8
 #EXTINF:-1 tvg-id="CinePlusClassic.fr" tvg-name="Cine+ Classic" group-title="Movies" tvg-language="fra" tvg-quality="576i",Cine+ Classic
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://99.27.51.147/CineClassic/index.m3u8
-
-#EXTINF:-1 tvg-id="CinePlusClassic.fr" tvg-name="Cine+ Classic" group-title="Movies" tvg-language="fra" tvg-quality="1080p",Cine+ Classic
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027
 
 #EXTINF:-1 tvg-id="CineAr.ar" tvg-name="Cine.Ar" group-title="Movies" tvg-language="spa" tvg-quality="1080p",Cine.Ar
 http://200.50.155.180:8010/play/a0h12/index.m3u8
@@ -997,9 +991,6 @@ https://webtvstream.bhtelecom.ba/filmbox_stars.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a06i
 
-#EXTINF:-1 tvg-id="FILMBOXPlusOne.pl" tvg-name="FILMBOX+ One" group-title="Movies" tvg-language="nld" tvg-quality="576i",FILMBOX+ One
-http://46.149.191.219:9100/play/a015
-
 #EXTINF:-1 tvg-id="FILMBOXPlusOne.pl" tvg-name="FILMBOX+ One" group-title="Movies" tvg-language="cze" tvg-quality="576i",FILMBOX+ One
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://88.212.15.50/live/test_filmbox/playlist.m3u8
@@ -1214,6 +1205,9 @@ https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444133
 
 #EXTINF:-1 tvg-id="HBO.ro" tvg-name="HBO" group-title="Movies;Series" tvg-language="ron" tvg-quality="576i",HBO
 https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/h1/usergendx172s9rnd.m3u8
+
+#EXTINF:-1 tvg-id="HBO.us" tvg-name="HBO" group-title="Movies;Series" tvg-language="eng;spa" tvg-quality="720p",HBO
+http://tvsen7.aynascope.net/hbo/index.m3u8
 
 #EXTINF:-1 tvg-id="HBO2.cz" tvg-name="HBO 2" group-title="Movies" tvg-language="ces" tvg-quality="576i",HBO 2
 http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8
@@ -1853,6 +1847,9 @@ http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
 #EXTINF:-1 tvg-id="ParamountPlusPicks.us" tvg-name="Paramount+ Picks" group-title="Movies" tvg-language="eng" tvg-quality="480i",Paramount+ Picks
 https://jmp2.uk/plu-5ff8c708653d080007361b14.m3u8
 
+#EXTINF:-1 tvg-id="ParamountPluswithShowtime.us" tvg-name="Paramount+ with Showtime" group-title="Movies;Series" tvg-language="eng" tvg-quality="720p",Paramount+ with Showtime
+http://4.30.180.36:8420/showtime/index.m3u8?token=test
+
 #EXTINF:-1 tvg-id="Patriot.ru" tvg-name="Patriot" group-title="Movies" tvg-language="rus" tvg-quality="720p",Patriot
 https://stream.smotrim.ru/hls2/static/playlist_4.m3u8
 
@@ -2336,6 +2333,9 @@ https://rotana.hibridcdn.net/rotananet/cinema_net-7Y83PP5adWixDF93/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RTSHShqip.al" tvg-name="RTSH Shqip" group-title="Movies" tvg-language="sqi" tvg-quality="1080p",RTSH Shqip
 http://178.33.11.6:8696/live/rtshshqip/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RTVESomosCine.es" tvg-name="RTVE Somos Cine" group-title="Movies" tvg-language="spa" tvg-quality="1080p",RTVE Somos Cine
+https://amg02282-rtve-amg02282c5-samsung-es-5842.playouts.now.amagi.tv/playlist/amg02282-rtve-playsomoscine-samsunges/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Runtime.us" tvg-name="Runtime" group-title="Movies" tvg-language="eng" tvg-quality="720p",Runtime
 https://jmp2.uk/plu-6086d3f420fc8500075f8dbf.m3u8

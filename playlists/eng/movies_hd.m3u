@@ -64,9 +64,6 @@ https://jmp2.uk/plu-68e9913c4a666b9054849832.m3u8
 #EXTINF:-1 tvg-id="Bonanza.us" tvg-name="Bonanza" group-title="Movies;Series" tvg-language="eng" tvg-quality="720p",Bonanza
 https://jmp2.uk/plu-696e647b07ea70192d49f6a5.m3u8
 
-#EXTINF:-1 tvg-id="BoxHits.vn" tvg-name="Box Hits" group-title="Movies" tvg-language="eng;vie" tvg-quality="720p",Box Hits
-http://antm.dynu.net:14285/rtp/232.84.1.10:8034
-
 #EXTINF:-1 tvg-id="Charge.us" tvg-name="Charge!" group-title="Movies" tvg-language="eng" tvg-quality="1080p",Charge!
 https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8
 
@@ -203,6 +200,9 @@ https://pb-clwlfvkqpn19r.akamaized.net/Hallmark_Movies_&_More.m3u8
 
 #EXTINF:-1 tvg-id="HallmarkMystery.us" tvg-name="Hallmark Mystery" group-title="Movies;Series" tvg-language="eng" tvg-quality="720p",Hallmark Mystery
 http://41.205.93.154/HALLMARK/index.m3u8
+
+#EXTINF:-1 tvg-id="HBO.us" tvg-name="HBO" group-title="Movies;Series" tvg-language="eng;spa" tvg-quality="720p",HBO
+http://tvsen7.aynascope.net/hbo/index.m3u8
 
 #EXTINF:-1 tvg-id="HBO2CentralEurope.hu" tvg-name="HBO 2 Central Europe" group-title="Movies;Series" tvg-language="eng" tvg-quality="1080p",HBO 2 Central Europe
 http://141.94.193.53/HBO2_HD/index.m3u8
@@ -367,6 +367,9 @@ https://jmp2.uk/plu-66c638726838ee00085ac20d.m3u8
 
 #EXTINF:-1 tvg-id="ParamountNetwork.us" tvg-name="Paramount Network" group-title="Movies;Series" tvg-language="eng" tvg-quality="1080p",Paramount Network
 http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
+
+#EXTINF:-1 tvg-id="ParamountPluswithShowtime.us" tvg-name="Paramount+ with Showtime" group-title="Movies;Series" tvg-language="eng" tvg-quality="720p",Paramount+ with Showtime
+http://4.30.180.36:8420/showtime/index.m3u8?token=test
 
 #EXTINF:-1 tvg-id="PlutoClassicMovieWesterns.us" tvg-name="Pluto Classic Movie Westerns" group-title="Movies;Series" tvg-language="eng" tvg-quality="720p",Pluto Classic Movie Westerns
 https://jmp2.uk/plu-66dad50215d2c60008d7afbd.m3u8

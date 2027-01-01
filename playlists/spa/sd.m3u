@@ -1072,6 +1072,9 @@ https://play.once.net.ec/play/Ily2oYdd3E1fi9wK2zORoRovFU9P5xM0g3CNVK2MT0M/.m3u8
 #EXTINF:-1 tvg-id="MariaVision.mx" tvg-name="Maria Vision" group-title="Religious" tvg-language="spa" tvg-quality="360p",Maria Vision
 https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:Mariavision/master.m3u8
 
+#EXTINF:-1 tvg-id="MarlaVision.do" tvg-name="Marla Vision" group-title="General" tvg-language="spa" tvg-quality="576p",Marla Vision
+https://soportedvb.click:3877/live/merlavisionlive.m3u8
+
 #EXTINF:-1 tvg-id="MarsellaTV.co" tvg-name="Marsella TV" group-title="General" tvg-language="spa" tvg-quality="576i",Marsella TV
 https://stmv2.voxtvhd.com.br/marsella/marsella/playlist.m3u8
 
@@ -1751,7 +1754,7 @@ http://190.61.101.11:7050/play/a07j/index.m3u8
 #EXTINF:-1 tvg-id="TNT.us" tvg-name="TNT" group-title="General" tvg-language="eng;spa" tvg-quality="480p",TNT
 https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_2_1964000.m3u8
 
-#EXTINF:-1 tvg-id="TNT.us" tvg-name="TNT" group-title="General" tvg-language="eng;spa" tvg-quality="360p",TNT
+#EXTINF:-1 tvg-id="TNT.us" tvg-name="TNT" group-title="General" tvg-language="eng;spa" tvg-quality="480i",TNT
 https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_3_1464000.m3u8
 
 #EXTINF:-1 tvg-id="TNT.us" tvg-name="TNT" group-title="General" tvg-language="eng;spa" tvg-quality="360p",TNT
@@ -1869,9 +1872,6 @@ https://cablered.iptvperu.tv:1936/cablered/tvperu_new/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TVPeru.pe" tvg-name="TV Peru" group-title="General" tvg-language="aym;que;spa" tvg-quality="576p",TV Peru
 https://cdnhd3.iblups.net/hls/2ee85c7a0aff45d4b0f05552d81cadb07.m3u8
-
-#EXTINF:-1 tvg-id="TVPeruNoticias.pe" tvg-name="TV Peru Noticias" group-title="News" tvg-language="spa" tvg-quality="576p",TV Peru Noticias
-http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/tvperunoticias.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TVRivera.co" tvg-name="TV Rivera" group-title="General" tvg-language="spa" tvg-quality="576i",TV Rivera
 https://movil.ejeserver.com/live/tvrivera.m3u8

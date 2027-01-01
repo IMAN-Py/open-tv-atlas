@@ -4,7 +4,7 @@
 
 Find free Russian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**510 channels · 1047 stream entries**
+**511 channels · 1048 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 1047 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u` |
+| All channels | 1048 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u` |
 | HD | 516 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/hd.m3u` |
-| SD / unknown | 531 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/sd.m3u` |
+| SD / unknown | 532 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,7 +25,7 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 22 | 33 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/sports.m3u` |
+| Sports | 23 | 34 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/sports.m3u` |
 | Movies | 90 | 111 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/movies.m3u` |
 | News | 30 | 150 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/news.m3u` |
 | Music | 43 | 66 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/music.m3u` |
@@ -429,6 +429,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Sankt-Peterburg | SanktPeterburg.ru | 576i, 576p, 720p | 4 |
 | Saphire | Saphire.ru | 1080p, 576p, 720p | 3 |
 | Sarafan | Sarafan.ru | 576p | 1 |
+| Setanta Sports 1 | SetantaSports1.ru | 576i | 1 |
 | Seven | Seven.ru | 576p | 1 |
 | Sever | Sever.ru | 1080p | 1 |
 | Shanson TV | ShansonTV.ru | 512p, 576p | 5 |

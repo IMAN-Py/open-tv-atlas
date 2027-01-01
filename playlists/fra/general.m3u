@@ -442,6 +442,12 @@ https://streamer01.myvideoplace.tv/streamer02/hls/MDS_VIA_PAD_301117.m3u8
 #EXTINF:-1 tvg-id="viaTelePaese.fr" tvg-name="viaTelePaese" group-title="General" tvg-language="fra" tvg-quality="720p",viaTelePaese
 https://srv.webtvmanager.fr:3970/live/viatelepaeselive.m3u8
 
+#EXTINF:-1 tvg-id="Zenith.fr" tvg-name="Zenith" group-title="Entertainment;General" tvg-language="eng;fra" tvg-quality="1080p",Zenith
+https://live.azenagroup.com/zenith/index.ll.m3u8
+
+#EXTINF:-1 tvg-id="Zenith.fr" tvg-name="Zenith" group-title="Entertainment;General" tvg-language="eng;fra" tvg-quality="1080p",Zenith
+https://live.azenagroup.com/zenith/index.m3u8
+
 #EXTINF:-1 tvg-id="ZikaTV.fr" tvg-name="ZikaTV" group-title="Entertainment;General;Music" tvg-language="fra" tvg-quality="720p",ZikaTV
 https://tv.zikamansle.fr/flux-direct/live.m3u8
 

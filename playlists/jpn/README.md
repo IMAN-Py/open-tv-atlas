@@ -4,7 +4,7 @@
 
 Find free Japanese live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**21 channels · 28 stream entries**
+**20 channels · 27 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/jpn/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 28 | `https://iman-py.github.io/open-tv-atlas/playlists/jpn/all.m3u` |
+| All channels | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/jpn/all.m3u` |
 | HD | 21 | `https://iman-py.github.io/open-tv-atlas/playlists/jpn/hd.m3u` |
-| SD / unknown | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/jpn/sd.m3u` |
+| SD / unknown | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/jpn/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -27,7 +27,7 @@ Each list combines this language with a source category. Counts are stream entri
 | --- | ---: | ---: | --- |
 | News | 1 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/jpn/news.m3u` |
 | Kids | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/jpn/kids.m3u` |
-| Entertainment | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/jpn/entertainment.m3u` |
+| Entertainment | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/jpn/entertainment.m3u` |
 | Animation | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/jpn/animation.m3u` |
 | Culture | 1 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/jpn/culture.m3u` |
 | General | 10 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/jpn/general.m3u` |
@@ -49,7 +49,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Disney Channel | DisneyChannel.jp | 480i | 1 |
 | Fuji TV | FujiTV.jp | 480i | 1 |
 | GSTV | GSTV.jp | 720p | 1 |
-| MTV | MTV.jp | 480i | 1 |
 | NHK BS | NHKBS.jp | 1080p | 1 |
 | NHK General TV | NHKGeneralTV.jp | 1080i | 1 |
 | NHK World Premium | NHKWorldPremium.jp | 720p | 1 |

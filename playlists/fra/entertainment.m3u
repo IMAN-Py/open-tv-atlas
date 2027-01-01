@@ -20,9 +20,6 @@ https://artesimulcast.akamaized.net/hls/live/2031003/artelive_fr/index.m3u8
 #EXTINF:-1 tvg-id="arte.fr" tvg-name="arte" group-title="Entertainment" tvg-language="fra" tvg-quality="1080p",arte
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/arte_fr/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-id="BSTV.ci" tvg-name="BS TV" group-title="Entertainment" tvg-language="fra" tvg-quality="1080p",BS TV
-https://strhlslb01.streamakaci.tv/str_ntv_ntv/str_ntv_ntv_multi/playlist.m3u8
-
 #EXTINF:-1 tvg-id="CStar.fr" tvg-name="C Star" group-title="Entertainment" tvg-language="fra" tvg-quality="720p",C Star
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8
 
@@ -155,6 +152,12 @@ https://jmp2.uk/plu-612e044c970e6f00083bcf3b.m3u8
 
 #EXTINF:-1 tvg-id="ZeeOne.uk" tvg-name="Zee One" group-title="Entertainment" tvg-language="fra" tvg-quality="720p",Zee One
 https://7689426c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1mcl9aZWVNYWdpY19ITFM/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Zenith.fr" tvg-name="Zenith" group-title="Entertainment;General" tvg-language="eng;fra" tvg-quality="1080p",Zenith
+https://live.azenagroup.com/zenith/index.ll.m3u8
+
+#EXTINF:-1 tvg-id="Zenith.fr" tvg-name="Zenith" group-title="Entertainment;General" tvg-language="eng;fra" tvg-quality="1080p",Zenith
+https://live.azenagroup.com/zenith/index.m3u8
 
 #EXTINF:-1 tvg-id="ZikaTV.fr" tvg-name="ZikaTV" group-title="Entertainment;General;Music" tvg-language="fra" tvg-quality="720p",ZikaTV
 https://tv.zikamansle.fr/flux-direct/live.m3u8

@@ -330,6 +330,9 @@ http://39.134.115.163:8080/PLTV/88888910/224/3221225705/index.m3u8
 #EXTINF:-1 tvg-id="JiangxiTV.cn" tvg-name="Jiangxi TV" group-title="Uncategorized" tvg-language="zho" tvg-quality="1080p",Jiangxi TV
 http://39.134.115.163:8080/PLTV/88888910/224/3221225746/index.m3u8
 
+#EXTINF:-1 tvg-id="KIX.hk" tvg-name="KIX" group-title="Entertainment" tvg-language="eng;ind;msa;zho" tvg-quality="1080p",KIX
+http://136.239.159.20:6610/001/2/ch00000090990000001263/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BqszdaNqmegxz2VkIuTd%2B31ytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001583&contentid=ch00000000000000001583&videoid=ch00000090990000001263&recommendtype=0&userid=1319115127597&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=D4NMMH3RZQXXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO
+
 #EXTINF:-1 tvg-id="LiaoningTV.cn" tvg-name="Liaoning TV" group-title="General" tvg-language="zho" tvg-quality="1080p",Liaoning TV
 http://112.25.48.68/live/program/live/lnwshd/4000000/mnf.m3u8
 

@@ -4,7 +4,7 @@
 
 Find free Turkish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**174 channels · 198 stream entries**
+**175 channels · 200 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 198 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u` |
-| HD | 174 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/hd.m3u` |
+| All channels | 200 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u` |
+| HD | 176 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/hd.m3u` |
 | SD / unknown | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/sd.m3u` |
 
 <a id="categories"></a>
@@ -27,13 +27,13 @@ Each list combines this language with a source category. Counts are stream entri
 | --- | ---: | ---: | --- |
 | Sports | 10 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/sports.m3u` |
 | Movies | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/movies.m3u` |
-| News | 21 | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/news.m3u` |
+| News | 22 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/news.m3u` |
 | Music | 15 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/music.m3u` |
-| Kids | 9 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/kids.m3u` |
+| Kids | 9 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/kids.m3u` |
 | Documentary | 2 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/documentary.m3u` |
 | Series | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/series.m3u` |
 | Entertainment | 9 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/entertainment.m3u` |
-| Animation | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/animation.m3u` |
+| Animation | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/animation.m3u` |
 | Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/auto.m3u` |
 | Business | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/business.m3u` |
 | Culture | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/culture.m3u` |
@@ -79,7 +79,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Bric ve Satranc TV | BricveSatrancTV.tr | 480p | 1 |
 | BRT 1 | BRT1.cy | 1080p | 1 |
 | BRTV | BRTV.tr | 720p | 1 |
-| Cartoon Network | CartoonNetwork.tr | 576i | 1 |
+| Cartoon Network | CartoonNetwork.tr | 1080p, 576i | 2 |
 | Cay TV | CayTV.tr | 720p | 1 |
 | Chasse &amp; Peche | ChassePeche.fr | 540p | 1 |
 | Ciftci TV | CiftciTV.tr | 720p | 1 |
@@ -141,7 +141,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Koza TV | KozaTV.tr | 576i | 1 |
 | Kral Pop TV | KralPopTV.tr | 720p | 1 |
 | KRT | KRT.tr | 1080p | 1 |
-| Kurdistan TV | KurdistanTV.iq | 720p | 1 |
+| Kurdistan TV | KurdistanTV.iq | 1080p | 1 |
 | Lalegul TV | LalegulTV.tr | 1080p | 1 |
 | Life TV | LifeTV.tr | 720p | 1 |
 | Line TV | LineTV.tr | 720p | 1 |
@@ -226,3 +226,4 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Vav TV | VavTV.tr | 1080p | 1 |
 | West Azerbaijan TV | WestAzerbaijanTV.ir | 576p | 1 |
 | YOL TV | YOLTV.de | 720p | 1 |
+| Zagros 24 | Zagros24.iq | 1080p | 1 |

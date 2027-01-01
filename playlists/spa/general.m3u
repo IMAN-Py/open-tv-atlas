@@ -193,10 +193,6 @@ http://200.50.155.180:8010/play/PERU01/index.m3u8
 #EXTINF:-1 tvg-id="AmericaTelevision.pe" tvg-name="America Television" group-title="General" tvg-language="spa" tvg-quality="1080p",America Television
 http://38.250.174.39:8199/play/a017/index.m3u8
 
-#EXTINF:-1 tvg-id="AmericaTelevision.pe" tvg-name="America Television" group-title="General" tvg-language="spa" tvg-quality="1080p",America Television
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/america.stream/playlist.m3u8
-
 #EXTINF:-1 tvg-id="AmericaTV.ar" tvg-name="America TV" group-title="General" tvg-language="spa" tvg-quality="720p",America TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
@@ -334,12 +330,6 @@ https://movil.ejeserver.com/live/atvcol.m3u8
 
 #EXTINF:-1 tvg-id="ATVSur.pe" tvg-name="ATV Sur" group-title="General" tvg-language="spa" tvg-quality="1080p",ATV Sur
 http://190.93.224.42/ATV-SUR/index.m3u8
-
-#EXTINF:-1 tvg-id="ATVSur.pe" tvg-name="ATV Sur" group-title="General" tvg-language="spa" tvg-quality="1080p",ATV Sur
-http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/atvsur.stream/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ATVSur.pe" tvg-name="ATV Sur" group-title="General" tvg-language="spa" tvg-quality="720p",ATV Sur
-https://alba-pe-atv-atvsur.stream.mediatiquestream.com/index.m3u8
 
 #EXTINF:-1 tvg-id="AupurTelevision.co" tvg-name="Aupur Television" group-title="General" tvg-language="spa" tvg-quality="1080p",Aupur Television
 https://canal.aupurtv.co/live/stream/index.m3u8
@@ -2034,6 +2024,9 @@ https://v1.tustreaming.cl/margamargatv/index.m3u8
 #EXTINF:-1 tvg-id="MarkaTV.do" tvg-name="Marka TV" group-title="General" tvg-language="spa" tvg-quality="720p",Marka TV
 https://5790d294af2dc.streamlock.net/markatv/markatv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="MarlaVision.do" tvg-name="Marla Vision" group-title="General" tvg-language="spa" tvg-quality="576p",Marla Vision
+https://soportedvb.click:3877/live/merlavisionlive.m3u8
+
 #EXTINF:-1 tvg-id="MarsellaTV.co" tvg-name="Marsella TV" group-title="General" tvg-language="spa" tvg-quality="576i",Marsella TV
 https://stmv2.voxtvhd.com.br/marsella/marsella/playlist.m3u8
 
@@ -2630,6 +2623,9 @@ https://video.wilohosting.com:19360/redinteriortv/redinteriortv.m3u8
 
 #EXTINF:-1 tvg-id="RedRubi.bo" tvg-name="Red Rubi" group-title="General" tvg-language="spa" tvg-quality="720p",Red Rubi
 https://59d39900ebfb8.streamlock.net/asiesmipueblo/asiesmipueblo/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RedSocialCodiTV.do" tvg-name="Red Social Codi TV" group-title="General" tvg-language="spa" tvg-quality="720p",Red Social Codi TV
+https://stream.procalive.com/red-social-codi/index.m3u8
 
 #EXTINF:-1 tvg-id="RedTVEVentanas.ec" tvg-name="Red TVE Ventanas" group-title="General" tvg-language="spa" tvg-quality="432p",Red TVE Ventanas
 https://s2.tvdatta.com:3825/live/redtvelive.m3u8
@@ -3392,7 +3388,7 @@ https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_0_356
 #EXTINF:-1 tvg-id="TNT.us" tvg-name="TNT" group-title="General" tvg-language="eng;spa" tvg-quality="480p",TNT
 https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_2_1964000.m3u8
 
-#EXTINF:-1 tvg-id="TNT.us" tvg-name="TNT" group-title="General" tvg-language="eng;spa" tvg-quality="360p",TNT
+#EXTINF:-1 tvg-id="TNT.us" tvg-name="TNT" group-title="General" tvg-language="eng;spa" tvg-quality="480i",TNT
 https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_3_1464000.m3u8
 
 #EXTINF:-1 tvg-id="TNT.us" tvg-name="TNT" group-title="General" tvg-language="eng;spa" tvg-quality="360p",TNT
@@ -3511,6 +3507,9 @@ https://5ca3e84a76d30.streamlock.net/tv4gto/tv4gto.smil/.m3u8
 
 #EXTINF:-1 tvg-id="TVCuatro41.mx" tvg-name="TV Cuatro 4.1" group-title="General" tvg-language="spa" tvg-quality="1080p",TV Cuatro 4.1
 https://5f1af61612fb5.streamlock.net/tv4/tv4.smil/.m3u8
+
+#EXTINF:-1 tvg-id="TVDaja.do" tvg-name="TV Daja" group-title="General" tvg-language="spa" tvg-quality="1080p",TV Daja
+https://stream1.28tv.online/DajaTVCanal48/index.m3u8
 
 #EXTINF:-1 tvg-id="TVFANB.ve" tvg-name="TV FANB" group-title="General" tvg-language="spa" tvg-quality="576p",TV FANB
 http://200.59.191.177:8000/play/a0le/index.m3u8

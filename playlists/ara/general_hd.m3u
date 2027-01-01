@@ -32,20 +32,11 @@ https://media1.livaat.com/static/AL-RASHEED-HD/playlist.m3u8
 #EXTINF:-1 tvg-id="AlRayyanOldTV.qa" tvg-name="Al Rayyan Old TV" group-title="General" tvg-language="ara" tvg-quality="1080p",Al Rayyan Old TV
 https://alrayyancdn.vidgyor.com/pub-nooldraybinbdh/liveabr/playlist_dvr.m3u8
 
-#EXTINF:-1 tvg-id="AlRayyanOldTV.qa" tvg-name="Al Rayyan Old TV" group-title="General" tvg-language="ara" tvg-quality="720p",Al Rayyan Old TV
-https://streamer7.qna.org.qa/148136781_live/148136781_63.sdp/playlist.m3u8
-
 #EXTINF:-1 tvg-id="AlRayyanTV.qa" tvg-name="Al Rayyan TV" group-title="General" tvg-language="ara" tvg-quality="1080p",Al Rayyan TV
 https://alrayyancdn.vidgyor.com/pub-noalrayy3pwz0l/liveabr/playlist_dvr.m3u8
 
-#EXTINF:-1 tvg-id="AlRayyanTV.qa" tvg-name="Al Rayyan TV" group-title="General" tvg-language="ara" tvg-quality="720p",Al Rayyan TV
-https://streamer7.qna.org.qa/148136749_live/148136749_296.sdp/playlist.m3u8
-
 #EXTINF:-1 tvg-id="AlSaudiya.sa" tvg-name="Al Saudiya" group-title="General" tvg-language="ara" tvg-quality="720p",Al Saudiya
 https://live.msnetworks.net/saudi-tv/master.m3u8
-
-#EXTINF:-1 tvg-id="AlSaudiya.sa" tvg-name="Al Saudiya" group-title="General" tvg-language="ara" tvg-quality="1080p",Al Saudiya
-https://m3u8-byte.alwaysdata.net/live/2.m3u8
 
 #EXTINF:-1 tvg-id="AlSaudiya.sa" tvg-name="Al Saudiya" group-title="General" tvg-language="ara" tvg-quality="1080p",Al Saudiya
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8
@@ -149,17 +140,14 @@ https://stream.panet.com/edge/halaTV/playlist.m3u8
 #EXTINF:-1 tvg-id="HolyQuranRadio.sa" tvg-name="Holy Quran Radio" group-title="General;Religious" tvg-language="ara" tvg-quality="1080p",Holy Quran Radio
 https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8
 
-#EXTINF:-1 tvg-id="HolyQuranRadio.sa" tvg-name="Holy Quran Radio" group-title="General;Religious" tvg-language="ara" tvg-quality="1080p",Holy Quran Radio
-https://m3u8-byte.alwaysdata.net/live/13.m3u8
-
 #EXTINF:-1 tvg-id="JordanTV.jo" tvg-name="Jordan TV" group-title="General" tvg-language="ara" tvg-quality="1080p",Jordan TV
 https://jrtv-live.ercdn.net/jordanhd/jordanhd.m3u8
 
 #EXTINF:-1 tvg-id="KTV1.kw" tvg-name="KTV 1" group-title="General" tvg-language="ara" tvg-quality="1080p",KTV 1
 https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist_b8000000_t64MTA4MHA=.m3u8
 
-#EXTINF:-1 tvg-id="KurdistanTV.iq" tvg-name="Kurdistan TV" group-title="General" tvg-language="ara;kur;tur" tvg-quality="720p",Kurdistan TV
-https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="KurdistanTV.iq" tvg-name="Kurdistan TV" group-title="General" tvg-language="ara;kur;tur" tvg-quality="1080p",Kurdistan TV
+https://5a3ed7a72ed4b.streamlock.net/live/_definst_/myStream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="LanaTV.lb" tvg-name="Lana TV" group-title="General" tvg-language="ara" tvg-quality="1080p",Lana TV
 https://cdn.bestream.io/ltv1/ltv1.m3u8
@@ -226,13 +214,7 @@ https://ncdn.telewebion.ir/palestine/live/playlist.m3u8
 https://cdn.bestream.io/prime/prime.m3u8
 
 #EXTINF:-1 tvg-id="QatarTelevision.qa" tvg-name="Qatar Television" group-title="General" tvg-language="ara" tvg-quality="1080p",Qatar Television
-https://live.kwikmotion.com/qtv1live/qtv1.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="QatarTelevision.qa" tvg-name="Qatar Television" group-title="General" tvg-language="ara" tvg-quality="1080p",Qatar Television
 https://qatartv.akamaized.net/hls/live/20000609/qtv1/master.m3u8
-
-#EXTINF:-1 tvg-id="QatarTelevision.qa" tvg-name="Qatar Television" group-title="General" tvg-language="ara" tvg-quality="720p",Qatar Television
-https://streamer1.qna.org.qa/148133273_live/148133273_63.sdp/playlist.m3u8
 
 #EXTINF:-1 tvg-id="QatarTelevision2.qa" tvg-name="Qatar Television 2" group-title="General" tvg-language="ara" tvg-quality="1080p",Qatar Television 2
 https://live.kwikmotion.com/qtv2live/qtv2.smil/playlist.m3u8
@@ -242,9 +224,6 @@ https://qatartv.akamaized.net/hls/live/20000611/qtv2/master.m3u8
 
 #EXTINF:-1 tvg-id="QatarTelevision2.qa" tvg-name="Qatar Television 2" group-title="General" tvg-language="ara" tvg-quality="720p",Qatar Television 2
 https://qatartv.akamaized.net/hls/live/2026574/qtv2/master.m3u8
-
-#EXTINF:-1 tvg-id="QatarTelevision2.qa" tvg-name="Qatar Television 2" group-title="General" tvg-language="ara" tvg-quality="720p",Qatar Television 2
-https://streamer1.qna.org.qa/148133344_live/148133344_63.sdp/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RadioAlbaladTV.ps" tvg-name="Radio Albalad TV" group-title="General" tvg-language="ara" tvg-quality="720p",Radio Albalad TV
 http://streaming.zaytonatube.com:8080/radioalbalad/radioalbalad/playlist.m3u8
@@ -257,9 +236,6 @@ https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=12830
 
 #EXTINF:-1 tvg-id="RojavaTV.sy" tvg-name="Rojava TV" group-title="General" tvg-language="ara;kur" tvg-quality="1080p",Rojava TV
 https://hlspackager.akamaized.net/live/DB/ROJAVA_HD/HLS/ROJAVA_HD.m3u8
-
-#EXTINF:-1 tvg-id="SBC.sa" tvg-name="SBC" group-title="General" tvg-language="ara" tvg-quality="1080p",SBC
-https://m3u8-byte.alwaysdata.net/live/1.m3u8
 
 #EXTINF:-1 tvg-id="SBC.sa" tvg-name="SBC" group-title="General" tvg-language="ara" tvg-quality="1080p",SBC
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-sbc/90e09c0c28db26435799b4a14892a167/index.m3u8

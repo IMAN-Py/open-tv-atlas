@@ -4,7 +4,7 @@
 
 Find free Hebrew live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**73 channels · 77 stream entries**
+**74 channels · 78 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/heb/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 77 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/all.m3u` |
+| All channels | 78 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/all.m3u` |
 | HD | 51 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/hd.m3u` |
-| SD / unknown | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/sd.m3u` |
+| SD / unknown | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -29,7 +29,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 10 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/movies.m3u` |
 | News | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/news.m3u` |
 | Music | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/music.m3u` |
-| Kids | 12 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/kids.m3u` |
+| Kids | 13 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/kids.m3u` |
 | Series | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/series.m3u` |
 | Entertainment | 7 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/entertainment.m3u` |
 | Cooking | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/cooking.m3u` |
@@ -101,6 +101,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Logi | Logi.il | 720p | 1 |
 | Ma&#x27;an TV | MaanTV.ps | 720p | 1 |
 | Music IL | MusicIL.il | 720p | 1 |
+| Nickelodeon | Nickelodeon.il | 576i | 1 |
 | Now 14 | Now14.il | 1080p | 1 |
 | One | One.il | 1080p | 1 |
 | One 2 | One2.il | 1080p | 1 |

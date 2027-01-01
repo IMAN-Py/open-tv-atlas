@@ -683,6 +683,15 @@ https://live20.bozztv.com/dvrfl03/hondu/hondu-rsvhonduras/index.m3u8
 #EXTINF:-1 tvg-id="RSVHonduras.hn" tvg-name="RSV Honduras" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",RSV Honduras
 https://stmv2.srvif.com/rsvhonduras/rsvhonduras/playlist.m3u8
 
+#EXTINF:-1 tvg-id="RTVELaModerna.es" tvg-name="RTVE La Moderna" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",RTVE La Moderna
+https://amg02282-rtve-amg02282c2-samsung-es-5839.playouts.now.amagi.tv/playlist/amg02282-rtve-playdocs-samsunges/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RTVELaPromesa.es" tvg-name="RTVE La Promesa" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",RTVE La Promesa
+https://amg02282-rtve-amg02282c6-samsung-es-5843.playouts.now.amagi.tv/playlist/amg02282-rtve-playepoca-samsunges/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RTVESaberyGanar.es" tvg-name="RTVE Saber y Ganar" group-title="Entertainment" tvg-language="spa" tvg-quality="1080p",RTVE Saber y Ganar
+https://amg02282-rtve-amg02282c4-samsung-es-5841.playouts.now.amagi.tv/playlist/amg02282-rtve-playsaberyganar-samsunges/playlist.m3u8
+
 #EXTINF:-1 tvg-id="SASTV.gt" tvg-name="SAS TV" group-title="Entertainment" tvg-language="spa" tvg-quality="720p",SAS TV
 https://cdn.streamhispanatv.net:3390/live/sastvgtlive.m3u8
 

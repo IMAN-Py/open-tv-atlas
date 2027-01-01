@@ -823,6 +823,9 @@ https://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8
 http://91.235.165.117:8001/play/a01e/index.m3u8
 
 #EXTINF:-1 tvg-id="HappyRadioTV.ua" tvg-name="Happy Radio TV" group-title="Music" tvg-language="eng" tvg-quality="1080p",Happy Radio TV
+https://tv.happyradio.fm/live/index.m3u8
+
+#EXTINF:-1 tvg-id="HappyRadioTV.ua" tvg-name="Happy Radio TV" group-title="Music" tvg-language="eng" tvg-quality="1080p",Happy Radio TV
 https://tv.mediacp.eu:8081/happyradio/index.m3u8
 
 #EXTINF:-1 tvg-id="HareKrsnaMusic.in" tvg-name="Hare Krsna Music" group-title="Music;Religious" tvg-language="hin" tvg-quality="1080p",Hare Krsna Music
@@ -960,9 +963,6 @@ https://stream.nasatv.com.mk/jazztv/hls/jazztv_live.m3u8
 
 #EXTINF:-1 tvg-id="JeddahRadio.sa" tvg-name="Jeddah Radio" group-title="Music" tvg-language="ara" tvg-quality="1080p",Jeddah Radio
 https://live.kwikmotion.com/sbrksajeddahradiolive/srpksajeddahradio/chunks.m3u8
-
-#EXTINF:-1 tvg-id="JeddahRadio.sa" tvg-name="Jeddah Radio" group-title="Music" tvg-language="ara" tvg-quality="1080p",Jeddah Radio
-https://m3u8-byte.alwaysdata.net/live/15.m3u8
 
 #EXTINF:-1 tvg-id="JooMusic.pk" tvg-name="JooMusic" group-title="Music" tvg-language="eng;urd" tvg-quality="720p",JooMusic
 https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8
@@ -1392,9 +1392,6 @@ https://jmp2.uk/plu-6541010f770cf1000866be98.m3u8
 #EXTINF:-1 tvg-id="Music.kg" tvg-name="Music" group-title="Music" tvg-language="kir;rus" tvg-quality="480p",Music
 https://st2.mediabay.tv/KG_KTRK-Muzika/index.m3u8
 
-#EXTINF:-1 tvg-id="MusicBox.vn" tvg-name="Music Box" group-title="Music" tvg-language="eng;vie" tvg-quality="720p",Music Box
-http://antm.dynu.net:14285/rtp/232.84.3.144:9588
-
 #EXTINF:-1 tvg-id="MusicBoxClassic.cz" tvg-name="Music Box Classic" group-title="Music" tvg-language="eng" tvg-quality="576i",Music Box Classic
 http://88.212.15.50/live/mb_classic/index.m3u8
 
@@ -1520,9 +1517,6 @@ https://jmp2.uk/stvp-IN460001373
 
 #EXTINF:-1 tvg-id="NidaeAlIslamRadio.sa" tvg-name="Nidae AlIslam Radio" group-title="Music" tvg-language="ara" tvg-quality="1080p",Nidae AlIslam Radio
 https://live.kwikmotion.com/sbrksanedaradiolive/srpksanedaradio/playlist.m3u8
-
-#EXTINF:-1 tvg-id="NidaeAlIslamRadio.sa" tvg-name="Nidae AlIslam Radio" group-title="Music" tvg-language="ara" tvg-quality="1080p",Nidae AlIslam Radio
-https://m3u8-byte.alwaysdata.net/live/14.m3u8
 
 #EXTINF:-1 tvg-id="NogoumFMTV.eg" tvg-name="NogoumFMTV" group-title="Music" tvg-language="ara" tvg-quality="672p",NogoumFMTV
 https://nogoumtv.nrpstream.com/hls/stream.m3u8

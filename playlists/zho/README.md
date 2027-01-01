@@ -4,7 +4,7 @@
 
 Find free Chinese live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**238 channels · 409 stream entries**
+**239 channels · 410 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/zho/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 409 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/all.m3u` |
-| HD | 204 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/hd.m3u` |
+| All channels | 410 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/all.m3u` |
+| HD | 205 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/hd.m3u` |
 | SD / unknown | 205 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/sd.m3u` |
 
 <a id="categories"></a>
@@ -32,7 +32,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Kids | 10 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/kids.m3u` |
 | Documentary | 10 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/documentary.m3u` |
 | Series | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/series.m3u` |
-| Entertainment | 12 | 18 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/entertainment.m3u` |
+| Entertainment | 13 | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/entertainment.m3u` |
 | Animation | 3 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/animation.m3u` |
 | Business | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/business.m3u` |
 | Classic | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/classic.m3u` |
@@ -205,6 +205,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Jingmen Comprehensive News Channel | JingmenComprehensiveNewsChannel.cn | 576i | 1 |
 | Jiuquan TV News Comprehensive Channel | JiuquanTVNewsComprehensiveChannel.cn | 576p | 1 |
 | Kangba TV | KangbaTV.cn | 576i | 1 |
+| KIX | KIX.hk | 1080p | 1 |
 | Lanzhou Comprehensive News Channel | LanzhouComprehensiveNewsChannel.cn | 576i | 1 |
 | Lanzhou Culture &amp; Tourism Channel | LanzhouCultureTourismChannel.cn | 576i | 1 |
 | Liangshan TV | LiangshanTV.cn | 576i | 1 |

@@ -4,7 +4,7 @@
 
 Find free Portuguese live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**426 channels · 558 stream entries**
+**425 channels · 557 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 558 | `https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u` |
+| All channels | 557 | `https://iman-py.github.io/open-tv-atlas/playlists/por/all.m3u` |
 | HD | 447 | `https://iman-py.github.io/open-tv-atlas/playlists/por/hd.m3u` |
-| SD / unknown | 111 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sd.m3u` |
+| SD / unknown | 110 | `https://iman-py.github.io/open-tv-atlas/playlists/por/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -32,7 +32,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Kids | 29 | 42 | `https://iman-py.github.io/open-tv-atlas/playlists/por/kids.m3u` |
 | Documentary | 11 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/por/documentary.m3u` |
 | Series | 26 | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/por/series.m3u` |
-| Entertainment | 41 | 45 | `https://iman-py.github.io/open-tv-atlas/playlists/por/entertainment.m3u` |
+| Entertainment | 40 | 44 | `https://iman-py.github.io/open-tv-atlas/playlists/por/entertainment.m3u` |
 | Animation | 19 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/por/animation.m3u` |
 | Auto | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/por/auto.m3u` |
 | Business | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/por/business.m3u` |
@@ -79,7 +79,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | AXN | AXN.br | 720p | 1 |
 | AXN | AXN.pt | 1080p | 1 |
 | AXN Movies | AXNMovies.pt | 720p | 1 |
-| AXN White | AXNWhite.us | 576i | 1 |
 | BabyFirst | BabyFirst.us | 720p | 1 |
 | Band | Band.br | 576p, 720p | 2 |
 | Band Sports | BandSports.br | 720p | 1 |

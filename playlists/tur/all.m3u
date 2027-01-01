@@ -92,6 +92,9 @@ https://live.artidijitalmedya.com/artidijital_brtv/brtv/playlist.m3u8
 #EXTINF:-1 tvg-id="CartoonNetwork.tr" tvg-name="Cartoon Network" group-title="Animation;Kids" tvg-language="tur" tvg-quality="576i",Cartoon Network
 http://176.65.153.40:6002/play/a013/index.m3u8
 
+#EXTINF:-1 tvg-id="CartoonNetwork.tr" tvg-name="Cartoon Network" group-title="Animation;Kids" tvg-language="tur" tvg-quality="1080p",Cartoon Network
+https://tv-m3u8.onrender.com/rec/CARTON_NETWORK.m3u8
+
 #EXTINF:-1 tvg-id="CayTV.tr" tvg-name="Cay TV" group-title="General" tvg-language="tur" tvg-quality="720p",Cay TV
 https://edge.taksimbilisim.com/caytv/bant1/playlist.m3u8
 
@@ -290,8 +293,8 @@ https://dogus.daioncdn.net/kralpoptv/kralpoptv.m3u8?app=kralpoptv_web
 #EXTINF:-1 tvg-id="KRT.tr" tvg-name="KRT" group-title="Culture" tvg-language="tur" tvg-quality="1080p",KRT
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8
 
-#EXTINF:-1 tvg-id="KurdistanTV.iq" tvg-name="Kurdistan TV" group-title="General" tvg-language="ara;kur;tur" tvg-quality="720p",Kurdistan TV
-https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="KurdistanTV.iq" tvg-name="Kurdistan TV" group-title="General" tvg-language="ara;kur;tur" tvg-quality="1080p",Kurdistan TV
+https://5a3ed7a72ed4b.streamlock.net/live/_definst_/myStream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="LalegulTV.tr" tvg-name="Lalegul TV" group-title="Religious" tvg-language="tur" tvg-quality="1080p",Lalegul TV
 https://lbl.netmedya.net/hls/lalegultv.m3u8
@@ -594,4 +597,7 @@ https://ncdn.telewebion.ir/azarbayjangharbi/live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="YOLTV.de" tvg-name="YOL TV" group-title="General" tvg-language="tur" tvg-quality="720p",YOL TV
 https://live.yoltv.com/hls/stream.m3u8
+
+#EXTINF:-1 tvg-id="Zagros24.iq" tvg-name="Zagros 24" group-title="News" tvg-language="ara;kur;tur" tvg-quality="1080p",Zagros 24
+https://hlspackager.akamaized.net/live/DB/ZAGROS_24/HLS/ZAGROS_24.m3u8
 

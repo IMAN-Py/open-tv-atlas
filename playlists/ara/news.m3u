@@ -27,9 +27,6 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=5617
 https://cdn-globecast.akamaized.net/live/eds/al_ekhbariya/hls_roku/index.m3u8
 
 #EXTINF:-1 tvg-id="AlEkhbariya.sa" tvg-name="Al Ekhbariya" group-title="News" tvg-language="ara" tvg-quality="1080p",Al Ekhbariya
-https://m3u8-byte.alwaysdata.net/live/4.m3u8
-
-#EXTINF:-1 tvg-id="AlEkhbariya.sa" tvg-name="Al Ekhbariya" group-title="News" tvg-language="ara" tvg-quality="1080p",Al Ekhbariya
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8
 
 #EXTINF:-1 tvg-id="AlGhadTV.eg" tvg-name="Al Ghad TV" group-title="News" tvg-language="ara" tvg-quality="1080p",Al Ghad TV
@@ -379,9 +376,6 @@ https://live.paltodaytv.com/paltv/live/playlist_sfm4s.m3u8
 https://live.paltodaytv.com/paltv/live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="QBC.qa" tvg-name="QBC" group-title="Business;News" tvg-language="ara" tvg-quality="1080p",QBC
-https://googlecdn1.alkassdigital.net/livestream/qbc4/main.m3u8
-
-#EXTINF:-1 tvg-id="QBC.qa" tvg-name="QBC" group-title="Business;News" tvg-language="ara" tvg-quality="1080p",QBC
 https://live.kwikmotion.com/qbusinesslive/qbusiness.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RedTVLebanon.lb" tvg-name="Red TV Lebanon" group-title="News" tvg-language="ara" tvg-quality="1080p",Red TV Lebanon
@@ -441,4 +435,7 @@ https://svs.itworkscdn.net/vdltvlive/vdltv.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="WelatTV.sy" tvg-name="Welat TV" group-title="News" tvg-language="ara" tvg-quality="1080i",Welat TV
 https://stream.badinan.xyz/welat/tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Zagros24.iq" tvg-name="Zagros 24" group-title="News" tvg-language="ara;kur;tur" tvg-quality="1080p",Zagros 24
+https://hlspackager.akamaized.net/live/DB/ZAGROS_24/HLS/ZAGROS_24.m3u8
 

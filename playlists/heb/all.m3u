@@ -179,6 +179,9 @@ https://htvmada.mada.ps:4443/maannews/index.m3u8
 #EXTINF:-1 tvg-id="MusicIL.il" tvg-name="Music IL" group-title="Music" tvg-language="heb" tvg-quality="720p",Music IL
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/music_il/live.livx/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Nickelodeon.il" tvg-name="Nickelodeon" group-title="Kids" tvg-language="heb" tvg-quality="576i",Nickelodeon
+http://bethoven.af-stream.com:8080/s/jus4m2r6/yes-nickelodeon-il/video.m3u8
+
 #EXTINF:-1 tvg-id="Now14.il" tvg-name="Now 14" group-title="General" tvg-language="heb" tvg-quality="1080p",Now 14
 https://r.il.cdn-redge.media/livehls/oil/ch14/live/ch14/live.livx/playlist.m3u8
 

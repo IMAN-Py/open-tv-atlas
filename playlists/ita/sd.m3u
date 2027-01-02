@@ -127,6 +127,9 @@ http://151.0.207.99:1935/italia7/italia7/playlist.m3u8
 #EXTINF:-1 tvg-id="Italia2TV.it" tvg-name="Italia2TV" group-title="Uncategorized" tvg-language="ita" tvg-quality="480p",Italia2TV
 http://wms.shared.streamshow.it/italia2/mp4:italia2/playlist.m3u8
 
+#EXTINF:-1 tvg-id="Italiana.it" tvg-name="Italiana" group-title="Documentary" tvg-language="ita" tvg-quality="540p",Italiana
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/rai_scuola/live.livx/playlist.m3u8
+
 #EXTINF:-1 tvg-id="LazioTV.it" tvg-name="Lazio TV" group-title="General" tvg-language="ita" tvg-quality="576p",Lazio TV
 http://151.0.207.99:1935/live/LAZIOTV12/playlist.m3u8
 
@@ -256,6 +259,9 @@ https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=747011
 
 #EXTINF:-1 tvg-id="RaiStoria.it" tvg-name="Rai Storia" group-title="Uncategorized" tvg-language="ita" tvg-quality="576p",Rai Storia
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746990
+
+#EXTINF:-1 tvg-id="RaiStoria.it" tvg-name="Rai Storia" group-title="Uncategorized" tvg-language="ita" tvg-quality="540p",Rai Storia
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/rai_storia/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RaiYoyo.it" tvg-name="Rai Yoyo" group-title="Kids" tvg-language="ita" tvg-quality="576i",Rai Yoyo
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36

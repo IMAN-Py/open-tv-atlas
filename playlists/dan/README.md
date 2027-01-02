@@ -4,7 +4,7 @@
 
 Find free Danish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**110 channels · 111 stream entries**
+**111 channels · 112 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/dan/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 111 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/all.m3u` |
+| All channels | 112 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/all.m3u` |
 | HD | 111 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/hd.m3u` |
-| SD / unknown | 0 | No matching streams |
+| SD / unknown | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,7 +25,7 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 7 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/sports.m3u` |
+| Sports | 8 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/sports.m3u` |
 | Movies | 15 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/movies.m3u` |
 | Kids | 7 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/kids.m3u` |
 | Documentary | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/dan/documentary.m3u` |
@@ -153,6 +153,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Til julefrokost hos r8Dio | Tiljulefrokosthosr8Dio.se | 720p | 1 |
 | Til Middag Hos | TilMiddagHos.se | 720p | 1 |
 | TV 2 Fyn | TV2Fyn.dk | 1080p | 1 |
+| TV 2 Sport | TV2Sport.dk | 576i | 1 |
 | TV 2/Bornholm | TV2Bornholm.dk | 1080p | 1 |
 | TV from the Danish Parliament | TVfromtheDanishParliament.dk | 1080p | 1 |
 | TV Storbyen | TVStorbyen.dk | 720p | 1 |

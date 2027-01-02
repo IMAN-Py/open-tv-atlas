@@ -4,7 +4,7 @@
 
 Browse live culture channels from the iptv-org collection. Use the worldwide M3U playlist or choose a language below. English appears first, followed by Farsi, then the other available languages.
 
-**182 channels · 244 stream entries**
+**180 channels · 241 stream entries**
 
 ## All languages
 
@@ -61,7 +61,6 @@ https://iman-py.github.io/open-tv-atlas/categories/culture.m3u
 | [Korean](../playlists/kor/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/culture.m3u` |
 | [Kurdish](../playlists/kur/README.md) | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/kur/culture.m3u` |
 | [Letzeburgesch](../playlists/ltz/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ltz/culture.m3u` |
-| [Lithuanian](../playlists/lit/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/lit/culture.m3u` |
 | [Lobi](../playlists/lob/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/lob/culture.m3u` |
 | [Lushai](../playlists/lus/README.md) | 1 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/lus/culture.m3u` |
 | [Lyélé](../playlists/lee/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/lee/culture.m3u` |
@@ -77,7 +76,7 @@ https://iman-py.github.io/open-tv-atlas/categories/culture.m3u
 | [Panjabi](../playlists/pan/README.md) | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/pan/culture.m3u` |
 | [Papiamento](../playlists/pap/README.md) | 2 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/pap/culture.m3u` |
 | [Pashto](../playlists/pus/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pus/culture.m3u` |
-| [Portuguese](../playlists/por/README.md) | 8 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/por/culture.m3u` |
+| [Portuguese](../playlists/por/README.md) | 7 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/por/culture.m3u` |
 | [Romanian](../playlists/ron/README.md) | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/culture.m3u` |
 | [Russian](../playlists/rus/README.md) | 8 | 20 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/culture.m3u` |
 | [Serbian](../playlists/srp/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/srp/culture.m3u` |

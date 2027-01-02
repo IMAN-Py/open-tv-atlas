@@ -35,6 +35,9 @@ https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="BabyFirst.us" tvg-name="BabyFirst" group-title="Kids" tvg-language="ara;deu;eng;fra;heb;hun;jpn;kor;pol;por;ron;rus;spa;tur;zho" tvg-quality="720p",BabyFirst
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
 
+#EXTINF:-1 tvg-id="BabyFirst.us" tvg-name="BabyFirst" group-title="Kids" tvg-language="ara;deu;eng;fra;heb;hun;jpn;kor;pol;por;ron;rus;spa;tur;zho" tvg-quality="1080p",BabyFirst
+https://sxcce.dpdns.org/live/31952.m3u8
+
 #EXTINF:-1 tvg-id="Boomerang.uk" tvg-name="Boomerang" group-title="Kids" tvg-language="eng" tvg-quality="1080p",Boomerang
 http://85.237.89.70:9590/uk-s/Boomerang/index.m3u8
 
@@ -43,6 +46,9 @@ http://212.5.144.156:8080/boomerang/index.m3u8
 
 #EXTINF:-1 tvg-id="Boomerang.us" tvg-name="Boomerang" group-title="Kids" tvg-language="eng;spa" tvg-quality="720p",Boomerang
 http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
+
+#EXTINF:-1 tvg-id="Boomerang.us" tvg-name="Boomerang" group-title="Kids" tvg-language="eng;spa" tvg-quality="1080p",Boomerang
+https://sxcce.dpdns.org/live/31958.m3u8
 
 #EXTINF:-1 tvg-id="BotflixKids.us" tvg-name="Botflix Kids" group-title="Animation;Kids" tvg-language="eng" tvg-quality="1080p",Botflix Kids
 https://hls.botflix.tv/kids/index.m3u8
@@ -115,6 +121,12 @@ https://m1.livecdn.io/redirect/cycnow.com/cyc.smil?type=m3u8
 #EXTINF:-1 tvg-id="DisneyChannel.us" tvg-name="Disney Channel" group-title="Kids" tvg-language="eng;spa" tvg-quality="720p",Disney Channel
 http://212.5.144.156:8080/disney/index.m3u8
 
+#EXTINF:-1 tvg-id="DisneyChannel.us" tvg-name="Disney Channel" group-title="Kids" tvg-language="eng;spa" tvg-quality="1080p",Disney Channel
+https://sxcce.dpdns.org/live/31955.m3u8
+
+#EXTINF:-1 tvg-id="DisneyChannel.us" tvg-name="Disney Channel" group-title="Kids" tvg-language="eng;spa" tvg-quality="720p",Disney Channel
+https://sxcce.dpdns.org/live/31962.m3u8
+
 #EXTINF:-1 tvg-id="DisneyInternationalHD.in" tvg-name="Disney International HD" group-title="Kids" tvg-language="eng" tvg-quality="1080p",Disney International HD
 http://58.147.140.106:8000/play/a0bi/index.m3u8
 
@@ -123,6 +135,9 @@ http://85.237.89.70:9590/uk-s/Disney-Junior-HD/index.m3u8
 
 #EXTINF:-1 tvg-id="DisneyXD.us" tvg-name="Disney XD" group-title="Kids" tvg-language="eng;spa" tvg-quality="720p",Disney XD
 http://85.237.89.70:9590/uk-s/Disney-XD/index.m3u8
+
+#EXTINF:-1 tvg-id="DisneyXD.us" tvg-name="Disney XD" group-title="Kids" tvg-language="eng;spa" tvg-quality="1080p",Disney XD
+https://sxcce.dpdns.org/live/31960.m3u8
 
 #EXTINF:-1 tvg-id="DoraTV.us" tvg-name="Dora TV" group-title="Kids" tvg-language="eng" tvg-quality="720p",Dora TV
 https://jmp2.uk/plu-62e951258a26d40007b3034c.m3u8
@@ -240,6 +255,9 @@ http://102.129.186.182:81/nick/index.m3u8
 #EXTINF:-1 tvg-id="NickJr.us" tvg-name="Nick Jr." group-title="Kids" tvg-language="eng" tvg-quality="720p",Nick Jr.
 http://212.5.144.156:8080/nickjr/index.m3u8
 
+#EXTINF:-1 tvg-id="NickJr.us" tvg-name="Nick Jr." group-title="Kids" tvg-language="eng" tvg-quality="1080p",Nick Jr.
+https://sxcce.dpdns.org/live/31950.m3u8
+
 #EXTINF:-1 tvg-id="NickJrArabia.ae" tvg-name="Nick Jr. Arabia" group-title="Kids" tvg-language="ara;eng" tvg-quality="1080p",Nick Jr. Arabia
 http://85.237.89.159:3342/ar-s/Nick-jr/index.m3u8
 
@@ -254,6 +272,9 @@ http://85.237.89.70:9590/uk-s/Nickelodeon/index.m3u8
 
 #EXTINF:-1 tvg-id="Nickelodeon.us" tvg-name="Nickelodeon" group-title="Kids" tvg-language="eng" tvg-quality="1080p",Nickelodeon
 http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8
+
+#EXTINF:-1 tvg-id="Nickelodeon.us" tvg-name="Nickelodeon" group-title="Kids" tvg-language="eng" tvg-quality="1080p",Nickelodeon
+https://sxcce.dpdns.org/live/31954.m3u8
 
 #EXTINF:-1 tvg-id="NickelodeonArabia.ae" tvg-name="Nickelodeon Arabia" group-title="Kids" tvg-language="ara;eng" tvg-quality="1080i",Nickelodeon Arabia
 http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8
@@ -373,9 +394,6 @@ https://live20.bozztv.com/giatvplayout7/giatv-210780/index.m3u8
 
 #EXTINF:-1 tvg-id="SkwadPlay.us" tvg-name="Skwad Play" group-title="Kids" tvg-language="eng" tvg-quality="1080p",Skwad Play
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=71
-
-#EXTINF:-1 tvg-id="SkyKids.uk" tvg-name="Sky Kids" group-title="Kids" tvg-language="eng" tvg-quality="720p",Sky Kids
-http://85.237.89.70:9590/uk-s/Sky-Kids-HD/index.m3u8
 
 #EXTINF:-1 tvg-id="SmurfTV.us" tvg-name="Smurf TV" group-title="Kids" tvg-language="eng" tvg-quality="1080p",Smurf TV
 https://ta-sg1.vidinfra.com/ta-sg1/97bf70b4-9756-4e85-9012-11a984082df0/master.m3u8

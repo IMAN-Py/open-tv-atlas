@@ -11,9 +11,6 @@ https://agro.fatihdemirsoy.com:8181/memfs/master.m3u8
 #EXTINF:-1 tvg-id="AgroCanal.br" tvg-name="AgroCanal" group-title="Education;Outdoor" tvg-language="por" tvg-quality="720p",AgroCanal
 http://186.219.52.187/agro_canal/index.m3u8
 
-#EXTINF:-1 tvg-id="AgroCanal.br" tvg-name="AgroCanal" group-title="Education;Outdoor" tvg-language="por" tvg-quality="480i",AgroCanal
-https://aovivo.equipea.com.br:5443/aovivort/streams/pshRLrnv6isXq7RG4747567774043229.m3u8
-
 #EXTINF:-1 tvg-id="AlAlamiya2.sd" tvg-name="Al Alamiya 2" group-title="Education" tvg-language="ara" tvg-quality="576i",Al Alamiya 2
 http://82.212.74.98:8000/live/7815.m3u8
 
@@ -31,14 +28,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ARDalpha.de" tvg-name="ARD-alpha" group-title="Education" tvg-language="deu" tvg-quality="720p",ARD-alpha
 https://brlive-lh.akamaihd.net/i/bralpha_germany@119899/master.m3u8
-
-#EXTINF:-1 tvg-id="ARDalpha.de" tvg-name="ARD-alpha" group-title="Education" tvg-language="deu" tvg-quality="720p",ARD-alpha
-https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
-
-#EXTINF:-1 tvg-id="ARDalpha.de" tvg-name="ARD-alpha" group-title="Education" tvg-language="deu" tvg-quality="576p",ARD-alpha
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 17:; SM-S936B Build/CP2A.260605.016; wv) AppleWebKit/537.36 (KHTML,like Gecko) Verslon/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=mcdr.br.de
-https://mcdn.br.de/br/fs/ard_alpha/hls/de/master540p1600.m3u8
 
 #EXTINF:-1 tvg-id="AsharqDiscovery.sa" tvg-name="Asharq Discovery" group-title="Documentary;Education" tvg-language="ara" tvg-quality="1080p",Asharq Discovery
 https://live-discovery.asharq.com/asharq.m3u8
@@ -69,9 +58,6 @@ https://tldigital-lemonplay01-mrvibes-tl2848277.duckdns.org:8443/abr/ct2/v0/play
 https://cootv.cootel.com.ni:8095/Canal15_CooTel/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CanalEducacao.br" tvg-name="Canal Educacao" group-title="Education" tvg-language="por" tvg-quality="720p",Canal Educacao
-http://45.177.114.115/CANAL_EDUCACAO/index.m3u8
-
-#EXTINF:-1 tvg-id="CanalEducacao.br" tvg-name="Canal Educacao" group-title="Education" tvg-language="por" tvg-quality="720p",Canal Educacao
 https://canaleducacao-stream.ebc.com.br/index.m3u8
 
 #EXTINF:-1 tvg-id="CanalFDR.br" tvg-name="Canal FDR" group-title="Education;General" tvg-language="por" tvg-quality="1080p",Canal FDR
@@ -85,12 +71,6 @@ http://186.219.52.187/futura/index.m3u8
 
 #EXTINF:-1 tvg-id="CanalOnce.mx" tvg-name="Canal Once" group-title="Culture;Education" tvg-language="spa" tvg-quality="1080p",Canal Once
 https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
-
-#EXTINF:-1 tvg-id="CanalSaude.br" tvg-name="Canal Saude" group-title="Education;Lifestyle" tvg-language="por" tvg-quality="720p",Canal Saude
-https://arkyvbre1g.zoeweb.tv/fiocruz/fiocruz.stream/playlist.m3u8
-
-#EXTINF:-1 tvg-id="CanalSaude.br" tvg-name="Canal Saude" group-title="Education;Lifestyle" tvg-language="por" tvg-quality="480i",Canal Saude
-https://eitv7.cdn.broadpeak.io/account351-i1495/event/canalsaude/format720p.m3u8
 
 #EXTINF:-1 tvg-id="CanalUniversidad.ar" tvg-name="Canal Universidad" group-title="Education" tvg-language="spa" tvg-quality="576i",Canal Universidad
 https://videostream.shockmedia.com.ar/hls/canaluniversidadmdp/canaluniversidadmdp.m3u8
@@ -548,12 +528,6 @@ https://rinjanitv.cloud/hls/tvkabel.m3u8
 #EXTINF:-1 tvg-id="RyongnamsanTelevision.kp" tvg-name="Ryongnamsan Television" group-title="Education" tvg-language="kor" tvg-quality="1080i",Ryongnamsan Television
 https://live.koryocdn.org/ryongnamsan/index.m3u8
 
-#EXTINF:-1 tvg-id="SantaCeciliaTV.br" tvg-name="Santa Cecilia TV" group-title="Education" tvg-language="por" tvg-quality="1080p",Santa Cecilia TV
-http://flash1.crossdigital.com.br/2063/2063/playlist.m3u8
-
-#EXTINF:-1 tvg-id="SantaCeciliaTV.br" tvg-name="Santa Cecilia TV" group-title="Education" tvg-language="por" tvg-quality="1080p",Santa Cecilia TV
-https://5fb29de4928ea.streamlock.net/2063/2063/playlist.m3u8
-
 #EXTINF:-1 tvg-id="Savoirmedia.ca" tvg-name="Savoir media" group-title="Education" tvg-language="fra" tvg-quality="360p",Savoir media
 https://hls.savoir.media/live/stream.m3u8
 
@@ -592,9 +566,6 @@ https://tvenvivo.buap.mx/livestream/stream/index.m3u8
 
 #EXTINF:-1 tvg-id="TVCuatro44.mx" tvg-name="TV Cuatro 4.4" group-title="Education" tvg-language="spa" tvg-quality="1080p",TV Cuatro 4.4
 https://5ca3e84a76d30.streamlock.net/tv44gto/tv44gto.smil/.m3u8
-
-#EXTINF:-1 tvg-id="TVMackenzie.br" tvg-name="TV Mackenzie" group-title="Education" tvg-language="por" tvg-quality="480p",TV Mackenzie
-https://player.internetaovivo.com:8443/live_tvmackenzieabr/tvmackenzieabr/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TVMaya.gt" tvg-name="TV Maya" group-title="Education" tvg-language="yua" tvg-quality="480p",TV Maya
 https://5ca9af4645e15.streamlock.net/mayas/videomayas/playlist.m3u8
@@ -669,9 +640,6 @@ https://stream.unison.mx/hls/unisontvatem.m3u8
 
 #EXTINF:-1 tvg-id="UnisulTV.br" tvg-name="Unisul TV" group-title="Culture;Education" tvg-language="por" tvg-quality="720p",Unisul TV
 https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?token=
-
-#EXTINF:-1 tvg-id="UniTVPortoAlegre.br" tvg-name="UniTV Porto Alegre" group-title="Education" tvg-language="por" tvg-quality="480p",UniTV Porto Alegre
-http://unitvaovivo.ufrgs.br:8080/live.ogg
 
 #EXTINF:-1 tvg-id="UTalcaTV.cl" tvg-name="UTalca TV" group-title="Education" tvg-language="spa" tvg-quality="1080p",UTalca TV
 https://unlimited1-us.dps.live/campustv/campustv.smil/campustv/livestream1/chunks.m3u8

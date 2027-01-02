@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="DiscoveryChannel.tr" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="tur" tvg-quality="576i",Discovery Channel
+https://one.st23.lol/hls/discovery/index.m3u8
+
 #EXTINF:-1 tvg-id="EdessaTV.tr" tvg-name="Edessa TV" group-title="Entertainment" tvg-language="tur" tvg-quality="1080p",Edessa TV
 https://canli.edessatv.com/hls/stream.m3u8
 

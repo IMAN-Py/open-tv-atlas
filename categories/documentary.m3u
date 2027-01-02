@@ -47,7 +47,7 @@ http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanet.us" tvg-name="Animal Planet" group-title="Documentary" tvg-language="eng" tvg-quality="720p",Animal Planet
 http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
 
-#EXTINF:-1 tvg-id="AnimalPlanetEurope.uk" tvg-name="Animal Planet Europe" group-title="Documentary" tvg-language="ron" tvg-quality="1080i",Animal Planet Europe
+#EXTINF:-1 tvg-id="AnimalPlanetEurope.uk" tvg-name="Animal Planet Europe" group-title="Documentary" tvg-language="ron" tvg-quality="576i",Animal Planet Europe
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444152
 
 #EXTINF:-1 tvg-id="AnimalPlanetLatinAmerica.us" tvg-name="Animal Planet Latin America" group-title="Documentary" tvg-language="spa" tvg-quality="720p",Animal Planet Latin America
@@ -308,9 +308,6 @@ https://cc-mgr91yrk4pehy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da6
 #EXTINF:-1 tvg-id="DocuBox.nl" tvg-name="DocuBox" group-title="Documentary" tvg-language="rus" tvg-quality="576i",DocuBox
 http://194.213.121.1:4321/udp/228.0.0.226:1234
 
-#EXTINF:-1 tvg-id="DocuBox.nl" tvg-name="DocuBox" group-title="Documentary" tvg-language="rus" tvg-quality="576i",DocuBox
-http://dtv.vol.net.ua/DOCUBOX-HD/index.m3u8
-
 #EXTINF:-1 tvg-id="DocuBox.nl" tvg-name="DocuBox" group-title="Documentary" tvg-language="eng" tvg-quality="576i",DocuBox
 https://dash3.antik.sk/live/test_docubox_medium_atk/playlist.m3u8
 
@@ -399,9 +396,6 @@ http://213.91.179.28:8000/play/a0c1
 http://170.83.16.50/HISTORY/index.m3u8
 
 #EXTINF:-1 tvg-id="History.br" tvg-name="History" group-title="Documentary" tvg-language="por" tvg-quality="720p",History
-http://45.177.114.114/HISTORY/index.m3u8
-
-#EXTINF:-1 tvg-id="History.br" tvg-name="History" group-title="Documentary" tvg-language="por" tvg-quality="720p",History
 https://cdn-6.nxplay.com.br/HISTORY/index.m3u8
 
 #EXTINF:-1 tvg-id="History.cz" tvg-name="History" group-title="Documentary" tvg-language="ces" tvg-quality="576i",History
@@ -417,9 +411,6 @@ https://streaming.onnethn.com/HISTORY_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-id="History.ro" tvg-name="History" group-title="Documentary" tvg-language="ron" tvg-quality="576i",History
 http://91.235.165.117:8001/play/a08t/index.m3u8
-
-#EXTINF:-1 tvg-id="History.ro" tvg-name="History" group-title="Documentary" tvg-language="ron" tvg-quality="1080i",History
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444167
 
 #EXTINF:-1 tvg-id="History.si" tvg-name="History" group-title="Documentary" tvg-language="slv" tvg-quality="1080p",History
 https://streamer12.xploretv.si/__cl/cg:prod/__c/A1_SI_HISTORYHD_ott/__op/dash-default/__dci/__f/index.m3u8?admin=xploreTv_test_user&redirect=true
@@ -477,12 +468,6 @@ https://amg01448-amg01448c16-samsung-in-3495.playouts.now.amagi.tv/playlist/amg0
 
 #EXTINF:-1 tvg-id="HistoryTV18.in" tvg-name="History TV18" group-title="Documentary" tvg-language="eng;hin;tam;tel" tvg-quality="1080p",History TV18
 https://amg01448-amg01448c16-samsung-in-3495.playouts.now.amagi.tv/ts-ap-s1-n1/playlist/amg01448-samsungindia-historychannelhindi-samsungin/playlist.m3u8
-
-#EXTINF:-1 tvg-id="HistoryUkraine.ua" tvg-name="History Ukraine" group-title="Documentary" tvg-language="ukr" tvg-quality="576i",History Ukraine
-http://dtv.vol.net.ua/History_HD/index.m3u8
-
-#EXTINF:-1 tvg-id="History2Ukraine.ua" tvg-name="History2 Ukraine" group-title="Documentary" tvg-language="ukr" tvg-quality="360p",History2 Ukraine
-http://dtv.vol.net.ua/H2-HD/index.m3u8
 
 #EXTINF:-1 tvg-id="HorizonsWild.us" tvg-name="Horizons Wild" group-title="Documentary" tvg-language="spa" tvg-quality="1080p",Horizons Wild
 http://190.60.41.52:25000/play/a05m/index.m3u8
@@ -549,6 +534,9 @@ http://31.148.48.15/Istoriya/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://d3k8wzt41aflvx.cloudfront.net/RAIScuola/Live.m3u8
 
+#EXTINF:-1 tvg-id="Italiana.it" tvg-name="Italiana" group-title="Documentary" tvg-language="ita" tvg-quality="540p",Italiana
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/rai_scuola/live.livx/playlist.m3u8
+
 #EXTINF:-1 tvg-id="KarbalaDocumentary.iq" tvg-name="Karbala Documentary" group-title="Documentary;Religious" tvg-language="ara" tvg-quality="1080p",Karbala Documentary
 https://ktvlive.online/stream/hls/ch3.m3u8
 
@@ -578,6 +566,9 @@ https://jmp2.uk/plu-66df8a29b25d2b0008fc5fe0.m3u8
 
 #EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" group-title="Documentary" tvg-language="bul;ces;eng;hun;rus;spa;tur;zho" tvg-quality="1080p",Love Nature
 https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
+
+#EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" group-title="Documentary" tvg-language="bul;ces;eng;hun;rus;spa;tur;zho" tvg-quality="480i",Love Nature
+https://one.st23.lol/hls/lovenature/index.m3u8
 
 #EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" group-title="Documentary" tvg-language="eng;ron" tvg-quality="2160p",Love Nature
 https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
@@ -681,8 +672,8 @@ https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444159
 #EXTINF:-1 tvg-id="NationalGeographic.ro" tvg-name="National Geographic" group-title="Documentary" tvg-language="eng;ron" tvg-quality="576i",National Geographic
 https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8
 
-#EXTINF:-1 tvg-id="NationalGeographic.ru" tvg-name="National Geographic" group-title="Documentary" tvg-language="rus" tvg-quality="1080p",National Geographic
-http://dtv.vol.net.ua/National_Geographic-HD/index.m3u8
+#EXTINF:-1 tvg-id="NationalGeographic.tr" tvg-name="National Geographic" group-title="Documentary" tvg-language="tur" tvg-quality="576i",National Geographic
+https://one.st23.lol/hls/natgeo/index.m3u8
 
 #EXTINF:-1 tvg-id="NationalGeographic.us" tvg-name="National Geographic" group-title="Documentary" tvg-language="eng" tvg-quality="720p",National Geographic
 http://212.5.144.156:8080/natgeo/index.m3u8
@@ -725,12 +716,15 @@ https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5g
 #EXTINF:-1 tvg-id="NationalGeographicWild.ru" tvg-name="National Geographic Wild" group-title="Documentary" tvg-language="rus" tvg-quality="1080i",National Geographic Wild
 http://178.76.68.60:7442/50/mpegts
 
+#EXTINF:-1 tvg-id="NationalGeographicWild.tr" tvg-name="National Geographic Wild" group-title="Documentary" tvg-language="tur" tvg-quality="576i",National Geographic Wild
+https://one.st23.lol/hls/natgeowild/index.m3u8
+
 #EXTINF:-1 tvg-id="NationalGeographicWild.ua" tvg-name="National Geographic Wild" group-title="Documentary" tvg-language="ukr" tvg-quality="720p",National Geographic Wild
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://46.32.176.50/natgeowild/index.m3u8
 
-#EXTINF:-1 tvg-id="NationalGeographicWild.ua" tvg-name="National Geographic Wild" group-title="Documentary" tvg-language="ukr" tvg-quality="1080p",National Geographic Wild
-http://dtv.vol.net.ua/Nat-Geo-Wild_HD/index.m3u8
+#EXTINF:-1 tvg-id="NationalGeographicWild.uk" tvg-name="National Geographic Wild" group-title="Documentary" tvg-language="eng" tvg-quality="720p",National Geographic Wild
+http://85.237.89.70:9590/uk-s/Nat-Geo-Wild-HD/index.m3u8
 
 #EXTINF:-1 tvg-id="NationalGeographicWild.us" tvg-name="National Geographic Wild" group-title="Documentary" tvg-language="eng" tvg-quality="1080p",National Geographic Wild
 http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8
@@ -791,9 +785,6 @@ https://mardomhls.wns.live/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="PersianaTravel.fr" tvg-name="Persiana Travel" group-title="Documentary" tvg-language="fas" tvg-quality="720p",Persiana Travel
 https://ptravelhls.persiana.live/hls/stream.m3u8
-
-#EXTINF:-1 tvg-id="PlanetePlusCanada.ca" tvg-name="Planete+ Canada" group-title="Documentary" tvg-language="fra" tvg-quality="480i",Planete+ Canada
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=902110
 
 #EXTINF:-1 tvg-id="PlutoTVAlienInvasion.de" tvg-name="Pluto TV Alien Invasion" group-title="Documentary" tvg-language="eng" tvg-quality="720p",Pluto TV Alien Invasion
 https://jmp2.uk/plu-6462190b7cb4b1000862dd60.m3u8
@@ -966,6 +957,12 @@ https://mumt04.tangotv.in/m18aqlK4SAFARITV/index.m3u8
 
 #EXTINF:-1 tvg-id="SensingMurder.us" tvg-name="Sensing Murder" group-title="Documentary" tvg-language="eng" tvg-quality="576i",Sensing Murder
 https://jmp2.uk/plu-5e9ed47c26ebb000074af566.m3u8
+
+#EXTINF:-1 tvg-id="SkyHistory.uk" tvg-name="Sky History" group-title="Documentary" tvg-language="eng" tvg-quality="720p",Sky History
+http://85.237.89.70:9590/uk-s/Sky-History-HD/index.m3u8
+
+#EXTINF:-1 tvg-id="SkyNature.uk" tvg-name="Sky Nature" group-title="Documentary" tvg-language="eng" tvg-quality="1080p",Sky Nature
+http://85.237.89.70:9590/uk-s/Sky-Nature-HD/index.m3u8
 
 #EXTINF:-1 tvg-id="SmithsonianChannelPlutoTV.us" tvg-name="Smithsonian Channel Pluto TV" group-title="Documentary" tvg-language="por" tvg-quality="720p",Smithsonian Channel Pluto TV
 https://jmp2.uk/plu-6298bd10d88ef000073f16b7.m3u8

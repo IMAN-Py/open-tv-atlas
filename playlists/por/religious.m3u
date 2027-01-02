@@ -42,9 +42,6 @@ http://186.219.52.187/novo_tempo/index.m3u8
 #EXTINF:-1 tvg-id="PlenitudeTV.br" tvg-name="Plenitude TV" group-title="Religious" tvg-language="por" tvg-quality="1080p",Plenitude TV
 https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8
 
-#EXTINF:-1 tvg-id="RedeGospel.br" tvg-name="Rede Gospel" group-title="Religious" tvg-language="por" tvg-quality="720p",Rede Gospel
-http://45.177.114.115/REDE_GOSPEL/index.m3u8
-
 #EXTINF:-1 tvg-id="RedeGospel.br" tvg-name="Rede Gospel" group-title="Religious" tvg-language="por" tvg-quality="1080p",Rede Gospel
 https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8
 
@@ -58,19 +55,10 @@ https://radiosnet.site/hls/redeimpactogospeltv/redeimpactogospeltv.m3u8
 http://186.219.52.187/seculo21/index.m3u8
 
 #EXTINF:-1 tvg-id="RedeVida.br" tvg-name="Rede Vida" group-title="Religious" tvg-language="por" tvg-quality="720p",Rede Vida
-http://170.84.165.204/REDEVIDA_HD/index.m3u8
-
-#EXTINF:-1 tvg-id="RedeVida.br" tvg-name="Rede Vida" group-title="Religious" tvg-language="por" tvg-quality="720p",Rede Vida
 http://186.219.52.187/rede_vida/index.m3u8
 
 #EXTINF:-1 tvg-id="RedeVida.br" tvg-name="Rede Vida" group-title="Religious" tvg-language="por" tvg-quality="720p",Rede Vida
 http://46.151.196.223:14244
-
-#EXTINF:-1 tvg-id="RITTV.br" tvg-name="RIT TV" group-title="Religious" tvg-language="por" tvg-quality="720p",RIT TV
-http://170.84.165.204/RIT_TV/index.m3u8
-
-#EXTINF:-1 tvg-id="RITTV.br" tvg-name="RIT TV" group-title="Religious" tvg-language="por" tvg-quality="720p",RIT TV
-http://45.177.114.115/RIT_TV/index.m3u8
 
 #EXTINF:-1 tvg-id="RITTV.br" tvg-name="RIT TV" group-title="Religious" tvg-language="por" tvg-quality="1080p",RIT TV
 https://acesso.ecast.site:3648/live/ritlive.m3u8
@@ -81,9 +69,6 @@ https://watch.sardius.media/channels/Ea867F3e1F56B06/site_8D363D13Eb/live.m3u8
 #EXTINF:-1 tvg-id="TVAparecida.br" tvg-name="TV Aparecida" group-title="Religious" tvg-language="por" tvg-quality="720p",TV Aparecida
 http://170.83.16.50/TV_APARECIDA/index.m3u8
 
-#EXTINF:-1 tvg-id="TVAparecida.br" tvg-name="TV Aparecida" group-title="Religious" tvg-language="por" tvg-quality="720p",TV Aparecida
-http://45.177.114.115/TV_APARECIDA_HD/index.m3u8
-
 #EXTINF:-1 tvg-id="TVAparecida.br" tvg-name="TV Aparecida" group-title="Religious" tvg-language="por" tvg-quality="1080p",TV Aparecida
 https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8
 
@@ -92,12 +77,6 @@ http://170.83.16.50/TV_EVANGELIZAR/index.m3u8
 
 #EXTINF:-1 tvg-id="TVEvangelizar.br" tvg-name="TV Evangelizar" group-title="Religious" tvg-language="por" tvg-quality="720p",TV Evangelizar
 http://186.219.52.187/tv_evangelizar/index.m3u8
-
-#EXTINF:-1 tvg-id="TVEvangelizar.br" tvg-name="TV Evangelizar" group-title="Religious" tvg-language="por" tvg-quality="480p",TV Evangelizar
-https://5f593df7851db.streamlock.net/evangelizar/tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TVGideoes.br" tvg-name="TV Gideoes" group-title="Religious" tvg-language="por" tvg-quality="1080p",TV Gideoes
-https://streaming01.zas.media/gideoes/programacao/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TVMaanaim.br" tvg-name="TV Maanaim" group-title="Religious" tvg-language="por" tvg-quality="720p",TV Maanaim
 https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8

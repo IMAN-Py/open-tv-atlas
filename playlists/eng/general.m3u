@@ -17,6 +17,9 @@ https://live-us1.thaimomo.com/live-as/ch3hd-3/playlist.m3u8
 #EXTINF:-1 tvg-id="A2iTV.it" tvg-name="A2i TV" group-title="General" tvg-language="eng;fra" tvg-quality="1080p",A2i TV
 https://stream.sen-gt.com/A2itv/myStream/playlist.m3u8
 
+#EXTINF:-1 tvg-id="ABC.us" tvg-name="ABC" group-title="General" tvg-language="eng" tvg-quality="720p",ABC
+http://23.237.104.27:8080/USA_ABC/index.m3u8
+
 #EXTINF:-1 tvg-id="ABC.us" tvg-name="ABC" group-title="General" tvg-language="eng" tvg-quality="1080p",ABC
 https://amg00312-amg00312c30-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c30-amgplt0022/playlist.m3u8
 
@@ -170,9 +173,6 @@ https://acheloostv.streamings.gr/live/stream/index.m3u8
 #EXTINF:-1 tvg-id="ACWUGTV.ug" tvg-name="ACW UG TV" group-title="General;Music" tvg-language="eng" tvg-quality="480p",ACW UG TV
 https://live.acwugtv.com/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="AfaqTV.iq" tvg-name="Afaq TV" group-title="General" tvg-language="ara;eng" tvg-quality="576i",Afaq TV
-https://stream.afaq.iq/live/channel/afaqtv/playlist.m3u8
-
 #EXTINF:-1 tvg-id="AfroturkTV.tr" tvg-name="Afroturk TV" group-title="General" tvg-language="eng;fra" tvg-quality="1080p",Afroturk TV
 https://edge.taksimbilisim.com/naturaltv/bant1/playlist.m3u8
 
@@ -305,6 +305,9 @@ https://reflect-batv.cablecast.tv/live-5/live/live.m3u8
 
 #EXTINF:-1 tvg-id="BATVPublicChannel.us" tvg-name="BATV Public Channel" group-title="General" tvg-language="eng" tvg-quality="1080p",BATV Public Channel
 https://livestream.telvue.com/billerica1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BBCOne.uk" tvg-name="BBC One" group-title="General" tvg-language="eng" tvg-quality="720p",BBC One
+http://85.237.89.70:9590/uk-s/BBC-One-HD/index.m3u8
 
 #EXTINF:-1 tvg-id="BBCOne.uk" tvg-name="BBC One" group-title="General" tvg-language="eng" tvg-quality="1080p",BBC One
 http://94.130.33.171:8089/1/index.m3u8
@@ -945,9 +948,6 @@ https://sky-eden-lsai-prod.fullscreen.nz/v1/manifest/db5eac5fd0a381d9ac535832f89
 #EXTINF:-1 tvg-id="EnergiaTV.bq" tvg-name="Energia TV" group-title="General" tvg-language="eng;nld;pap" tvg-quality="720p",Energia TV
 https://sincerecloud.stream/loadbalancer/public/actMdyoE.m3u8
 
-#EXTINF:-1 tvg-id="ERiTV1.er" tvg-name="ERi-TV 1" group-title="General" tvg-language="ara;eng;tig;tir" tvg-quality="576p",ERi-TV 1
-https://jmc-live.ercdn.net/eritreatv/eritreatv.m3u8
-
 #EXTINF:-1 tvg-id="Eurochannel.uk" tvg-name="Eurochannel" group-title="General" tvg-language="eng;por;spa" tvg-quality="576i",Eurochannel
 http://45.130.161.15:8000/play/a019/index.m3u8
 
@@ -1158,9 +1158,6 @@ http://94.130.33.171:8089/23/index.m3u8
 
 #EXTINF:-1 tvg-id="ITV4.uk" tvg-name="ITV4" group-title="General" tvg-language="eng" tvg-quality="720p",ITV4
 http://85.237.89.70:9590/uk-s/ITV-4/index.m3u8
-
-#EXTINF:-1 tvg-id="ITV4.uk" tvg-name="ITV4" group-title="General" tvg-language="eng" tvg-quality="1080p",ITV4
-http://94.130.33.171:8089/25/index.m3u8
 
 #EXTINF:-1 tvg-id="JamaicaOnlineTV.jm" tvg-name="Jamaica Online TV" group-title="General" tvg-language="eng" tvg-quality="1080p",Jamaica Online TV
 https://tvsw7-hls.secdn.net/tvsw7-chorigin/play/prod-bb11dd0e11ca45229a3f58aeff5213d8/playlist.m3u8

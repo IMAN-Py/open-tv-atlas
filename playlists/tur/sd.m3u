@@ -20,6 +20,9 @@ http://176.65.153.40:6002/play/a013/index.m3u8
 #EXTINF:-1 tvg-id="ChassePeche.fr" tvg-name="Chasse & Peche" group-title="Outdoor" tvg-language="bul;fra;rus;tur" tvg-quality="540p",Chasse & Peche
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/chasse_et_peche/live.livx/playlist.m3u8
 
+#EXTINF:-1 tvg-id="DiscoveryChannel.tr" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="tur" tvg-quality="576i",Discovery Channel
+https://one.st23.lol/hls/discovery/index.m3u8
+
 #EXTINF:-1 tvg-id="DostTV.tr" tvg-name="Dost TV" group-title="Religious" tvg-language="tur" tvg-quality="576p",Dost TV
 https://dost.stream.emsal.im/tv/live.m3u8
 
@@ -38,6 +41,9 @@ https://live.artidijitalmedya.com/artidijital_kaytv/kaytv/playlist.m3u8
 #EXTINF:-1 tvg-id="KozaTV.tr" tvg-name="Koza TV" group-title="Uncategorized" tvg-language="tur" tvg-quality="576i",Koza TV
 https://live.artidijitalmedya.com/artidijital_kozatv/kozatv/chunks.m3u8
 
+#EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" group-title="Documentary" tvg-language="bul;ces;eng;hun;rus;spa;tur;zho" tvg-quality="480i",Love Nature
+https://one.st23.lol/hls/lovenature/index.m3u8
+
 #EXTINF:-1 tvg-id="ManasTV.kg" tvg-name="Manas TV" group-title="Culture;Education;Entertainment" tvg-language="kir;tur" tvg-quality="576i",Manas TV
 http://120.70.60.179:9901/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=0
 
@@ -49,6 +55,12 @@ http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u
 
 #EXTINF:-1 tvg-id="MinikaGo.tr" tvg-name="Minika Go" group-title="Kids" tvg-language="eng;tur" tvg-quality="576p",Minika Go
 http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
+
+#EXTINF:-1 tvg-id="NationalGeographic.tr" tvg-name="National Geographic" group-title="Documentary" tvg-language="tur" tvg-quality="576i",National Geographic
+https://one.st23.lol/hls/natgeo/index.m3u8
+
+#EXTINF:-1 tvg-id="NationalGeographicWild.tr" tvg-name="National Geographic Wild" group-title="Documentary" tvg-language="tur" tvg-quality="576i",National Geographic Wild
+https://one.st23.lol/hls/natgeowild/index.m3u8
 
 #EXTINF:-1 tvg-id="OBBTV.tr" tvg-name="OBB TV" group-title="Uncategorized" tvg-language="tur" tvg-quality="480p",OBB TV
 https://api-tv33.yayin.com.tr/ordubeltv/video.m3u8

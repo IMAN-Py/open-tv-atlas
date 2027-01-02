@@ -50,6 +50,9 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u
 #EXTINF:-1 tvg-id="BabyFirst.us" tvg-name="BabyFirst" group-title="Kids" tvg-language="ara;deu;eng;fra;heb;hun;jpn;kor;pol;por;ron;rus;spa;tur;zho" tvg-quality="720p",BabyFirst
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
 
+#EXTINF:-1 tvg-id="BabyFirst.us" tvg-name="BabyFirst" group-title="Kids" tvg-language="ara;deu;eng;fra;heb;hun;jpn;kor;pol;por;ron;rus;spa;tur;zho" tvg-quality="1080p",BabyFirst
+https://sxcce.dpdns.org/live/31952.m3u8
+
 #EXTINF:-1 tvg-id="BenguturkTV.tr" tvg-name="Benguturk TV" group-title="General" tvg-language="tur" tvg-quality="720p",Benguturk TV
 https://tv.ensonhaber.com/benguturk/benguturk.m3u8
 
@@ -238,6 +241,9 @@ https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="KayiTV.tr" tvg-name="Kayi TV" group-title="General" tvg-language="tur" tvg-quality="1080p",Kayi TV
 https://mediaserver1.castpin.com/hls/kayitv/index.m3u8
+
+#EXTINF:-1 tvg-id="KayiTV.tr" tvg-name="Kayi TV" group-title="General" tvg-language="tur" tvg-quality="1080p",Kayi TV
+https://www.kayitv.tv/live-abr/index.m3u8
 
 #EXTINF:-1 tvg-id="KentTurk.tr" tvg-name="Kent Turk" group-title="General" tvg-language="tur" tvg-quality="1080p",Kent Turk
 https://live.artidijitalmedya.com/artidijital_kentturktv/kentturktv/playlist.m3u8

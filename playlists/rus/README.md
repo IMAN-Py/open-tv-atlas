@@ -4,7 +4,7 @@
 
 Find free Russian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**511 channels · 1048 stream entries**
+**510 channels · 1049 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 1048 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u` |
+| All channels | 1049 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/all.m3u` |
 | HD | 516 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/hd.m3u` |
-| SD / unknown | 532 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/sd.m3u` |
+| SD / unknown | 533 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -28,9 +28,9 @@ Each list combines this language with a source category. Counts are stream entri
 | Sports | 23 | 34 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/sports.m3u` |
 | Movies | 90 | 111 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/movies.m3u` |
 | News | 30 | 150 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/news.m3u` |
-| Music | 43 | 66 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/music.m3u` |
-| Kids | 29 | 50 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/kids.m3u` |
-| Documentary | 13 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/documentary.m3u` |
+| Music | 43 | 67 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/music.m3u` |
+| Kids | 29 | 51 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/kids.m3u` |
+| Documentary | 12 | 23 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/documentary.m3u` |
 | Series | 26 | 36 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/series.m3u` |
 | Entertainment | 24 | 57 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/entertainment.m3u` |
 | Animation | 7 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/animation.m3u` |
@@ -130,7 +130,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Auto Plus | AutoPlus.ru | 576p | 1 |
 | Avto24 | Avto24.ru | 576p | 1 |
 | Baby Time | BabyTime.ru | 576p | 2 |
-| BabyFirst | BabyFirst.us | 720p | 1 |
+| BabyFirst | BabyFirst.us | 1080p, 720p | 2 |
 | Balabol | Balabol.ru | 1080p | 1 |
 | Balastan | Balastan.kg | 576i | 1 |
 | Bashkortostan 24 | Bashkortostan24.ru | 1080p | 1 |
@@ -208,7 +208,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Detvora+ | DetvoraPlus.ru | 1080p | 1 |
 | Discovery Channel | DiscoveryChannel.ru | 1080p | 1 |
 | Doctor | Doctor.ru | 1080p, 576p | 2 |
-| DocuBox | DocuBox.nl | 576i | 2 |
+| DocuBox | DocuBox.nl | 576i | 1 |
 | Dom kino | Domkino.ru | 576p | 3 |
 | Dom kino Premium | DomkinoPremium.ru | 1080p, 576p | 2 |
 | Domashniy | Domashniy.ru | 540p, 576p | 2 |
@@ -288,7 +288,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | LenTV24 | LenTV24.ru | 540p, 576i | 2 |
 | Leomax 24 | Leomax24.ru | 1080p | 1 |
 | Life TV | LifeTV.ee | 432p | 2 |
-| Love Nature | LoveNature.ca | 1080p, 720p | 5 |
+| Love Nature | LoveNature.ca | 1080p, 480i, 720p | 6 |
 | Lugansk 24 | Lugansk24.ua | 576p | 1 |
 | Luxe TV | LuxeTV.lu | 1080p | 1 |
 | Madaniyat | Madaniyat.kg | 576i | 1 |
@@ -336,7 +336,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Nano | Nano.ru | 1080p, 576p | 2 |
 | Nasha Tema | NashaTema.ru | 1080p | 1 |
 | Nashe Novoe Kino | NasheNovoeKino.ru | 576p | 1 |
-| National Geographic | NationalGeographic.ru | 1080p | 1 |
 | National Geographic Wild | NationalGeographicWild.ru | 1080i | 1 |
 | Nauka | Nauka.ru | 1080p, 576p | 2 |
 | Nevskiy | Nevskiy.ru | 1080p | 1 |
@@ -432,7 +431,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Setanta Sports 1 | SetantaSports1.ru | 576i | 1 |
 | Seven | Seven.ru | 576p | 1 |
 | Sever | Sever.ru | 1080p | 1 |
-| Shanson TV | ShansonTV.ru | 512p, 576p | 5 |
+| Shanson TV | ShansonTV.ru | 512p, 576p | 6 |
 | Shchyolkovskoe TV | ShchyolkovskoeTV.ru | 576p | 1 |
 | Shef | Shef.ru | 1080p | 1 |
 | Shopping Live | ShoppingLive.ru | 576p, 720p | 2 |

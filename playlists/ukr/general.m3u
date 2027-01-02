@@ -83,9 +83,6 @@ https://stream.ntktv.ua/s/ntk/ntk.m3u8
 #EXTINF:-1 tvg-id="NTN.ua" tvg-name="NTN" group-title="General" tvg-language="ukr" tvg-quality="1080i",NTN
 https://cdn15.live-tv.cloud/ua_infinitas_tv/ntn-abr/playlist.m3u8
 
-#EXTINF:-1 tvg-id="OnePlanet.ua" tvg-name="One Planet" group-title="General" tvg-language="ukr" tvg-quality="1080p",One Planet
-http://dtv.vol.net.ua/OnePlanet/index.m3u8
-
 #EXTINF:-1 tvg-id="OrbitaTV.ua" tvg-name="Orbita TV" group-title="General" tvg-language="ukr" tvg-quality="360p",Orbita TV
 http://ftp.orbita.dn.ua/hls/orbita.m3u8
 
@@ -113,9 +110,6 @@ https://cdn10.live-tv.cloud/sferarv/sferarv-abr/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Simon.ua" tvg-name="Simon" group-title="General" tvg-language="rus;ukr" tvg-quality="720p",Simon
 https://hls.simon.ua/live-HD/live/playlist.m3u8
-
-#EXTINF:-1 tvg-id="SuperPlus.ua" tvg-name="Super+" group-title="Entertainment;General" tvg-language="ukr" tvg-quality="360p",Super+
-http://dtv.vol.net.ua/super_plus/index.m3u8
 
 #EXTINF:-1 tvg-id="SuspilneCherkasy.ua" tvg-name="Suspilne. Cherkasy" group-title="General" tvg-language="ukr" tvg-quality="576i",Suspilne. Cherkasy
 https://cdn15.live-tv.cloud/suspilne/suspcherkasi-abr/playlist.m3u8

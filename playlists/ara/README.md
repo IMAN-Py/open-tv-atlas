@@ -4,7 +4,7 @@
 
 Find free Arabic live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**362 channels · 495 stream entries**
+**356 channels · 488 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 495 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u` |
-| HD | 394 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/hd.m3u` |
-| SD / unknown | 101 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/sd.m3u` |
+| All channels | 488 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/all.m3u` |
+| HD | 393 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/hd.m3u` |
+| SD / unknown | 95 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,24 +25,24 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 11 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/sports.m3u` |
-| Movies | 12 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/movies.m3u` |
-| News | 79 | 145 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/news.m3u` |
-| Music | 28 | 32 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/music.m3u` |
-| Kids | 15 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/kids.m3u` |
+| Sports | 12 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/sports.m3u` |
+| Movies | 13 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/movies.m3u` |
+| News | 79 | 144 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/news.m3u` |
+| Music | 27 | 31 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/music.m3u` |
+| Kids | 13 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/kids.m3u` |
 | Documentary | 6 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/documentary.m3u` |
 | Series | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/series.m3u` |
-| Entertainment | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/entertainment.m3u` |
+| Entertainment | 5 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/entertainment.m3u` |
 | Animation | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/animation.m3u` |
 | Business | 5 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/business.m3u` |
 | Classic | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/classic.m3u` |
 | Comedy | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/comedy.m3u` |
-| Cooking | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/cooking.m3u` |
+| Cooking | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/cooking.m3u` |
 | Culture | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/culture.m3u` |
 | Education | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/education.m3u` |
 | Family | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/family.m3u` |
-| General | 82 | 126 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/general.m3u` |
-| Religious | 78 | 94 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/religious.m3u` |
+| General | 79 | 123 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/general.m3u` |
+| Religious | 75 | 90 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/religious.m3u` |
 
 ## Included channels
 
@@ -55,7 +55,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | 3.16 Channel | 316Channel.sa | 1080p | 1 |
 | Abdulmajeed Abdullah | AbdulmajeedAbdullah.sa | 1080p | 1 |
 | ABNsat | ABNsat.iq | 720p | 1 |
-| Afaq TV | AfaqTV.iq | 576i | 1 |
 | Afghanistan International | AfghanistanInternational.uk | 720p | 1 |
 | Aflam | Aflam.sa | 1080p | 1 |
 | Aghani Aghani TV | AghaniAghaniTV.lb | 1080p | 1 |
@@ -67,7 +66,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Al Arabiya Business | AlArabiyaBusiness.ae | 1080p | 1 |
 | Al Arabiya Programs | AlArabiyaPrograms.ae | 1280p | 1 |
 | Al Araby TV | AlArabyTV.qa | 1080p | 2 |
-| Al Araby TV 2 | AlArabyTV2.qa | 1080p | 3 |
+| Al Araby TV 2 | AlArabyTV2.qa | 1080p | 2 |
 | Al Ekhbariya | AlEkhbariya.sa | 1080p, 360p | 2 |
 | Al Ghad TV | AlGhadTV.eg | 1080p | 1 |
 | Al Hadath | AlHadath.sa | 1080p | 3 |
@@ -166,13 +165,14 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Atfal &amp; Mawaheb TV | AtfalMawahebTV.sa | 1080p | 2 |
 | ATVSat | ATVSat.us | 1080p | 1 |
 | Bab Al Hara | BabAlHara.sa | 1080p | 1 |
-| BabyFirst | BabyFirst.us | 720p | 1 |
+| BabyFirst | BabyFirst.us | 1080p, 720p | 2 |
 | Bahrain International | BahrainInternational.bh | 720p | 1 |
 | Bahrain Quran | BahrainQuran.bh | 720p | 1 |
 | Bahrain Sports 1 | BahrainSports1.bh | 720p | 1 |
 | Bahrain Sports 2 | BahrainSports2.bh | 720p | 1 |
 | Bahrain TV | BahrainTV.bh | 720p | 1 |
 | BBC Arabic | BBCArabic.uk | 540p, 720p | 7 |
+| beIN Sports | beINSports.qa | 1080p | 1 |
 | BeitolAbbas TV Channel | BeitolAbbasTVChannel.iq | 720p | 1 |
 | Big Time Plus | BigTimePlus.sa | 1080p | 1 |
 | Cartoon Network Arabic | CartoonNetworkArabic.ae | 576i | 1 |
@@ -182,12 +182,11 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Channel8 | Channel8.iq | 720p | 1 |
 | Charity TV | CharityTV.lb | 1080p | 2 |
 | Close-Up China | CloseUpChina.cn | 1080p | 1 |
-| CNA | CNA.dz | 360p | 2 |
+| CNA | CNA.dz | 360p | 1 |
 | CNBC Arabiya | CNBCArabiya.ae | 1080p | 1 |
 | Coptic TV | CopticTV.eg | 720p | 1 |
 | Dabanga TV | DabangaTV.sd | 1080p | 1 |
 | Dijlah TV | DijlahTV.iq | 1080p | 1 |
-| Disney Channel EMEA | DisneyChannelEMEA.uk | 576p | 1 |
 | Dr Pal TV | DrPalTV.sa | 720p | 1 |
 | Dubai TV International | DubaiTVInternational.ae | 1080p | 1 |
 | DW | DW.de | 1080p | 1 |
@@ -197,16 +196,12 @@ Availability is not verified. Use your browser’s Find command to search this t
 | El-Heddaf TV | ElHeddafTV.dz | 1080p | 1 |
 | Elbeshara GTV | ElbesharaGTV.us | 1080p | 1 |
 | Elsharq TV | ElsharqTV.tr | 1080p | 1 |
-| Elwatania TV | ElwataniaTV.dz | 1080i | 1 |
 | Elyssa TV | ElyssaTV.tn | 1080p | 1 |
-| ERi-TV 1 | ERiTV1.er | 576p | 1 |
 | Fairuz | Fairuz.sa | 1080p | 1 |
 | Fajer TV 1 | FajerTV1.ps | 1080p | 1 |
 | Falastini TV | FalastiniTV.ps | 1080p | 1 |
 | France 24 | France24.fr | 1080p, 360p, 576p, 720p | 8 |
 | Future TV | FutureTV.lb | 1080p | 1 |
-| God Stands Kids Club TV | GodStandsKidsClubTV.pk | 480i | 1 |
-| God Stands TV | GodStandsTV.pk | 480i | 1 |
 | Habib TV | HabibTV.ir | 720p | 1 |
 | Hala London | HalaLondon.uk | 1080p | 1 |
 | Hala TV | HalaTV.il | 1080p | 1 |
@@ -250,7 +245,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | LBC International | LBCInternational.lb | 1080p | 1 |
 | Libya Al Ahrar TV | LibyaAlAhrarTV.qa | 1080p | 1 |
 | Libya Al Wataniya | LibyaAlWataniya.ly | 360p | 1 |
-| LLBN TV Arabic | LLBNTVArabic.us | 480p | 1 |
 | Logos TV | LogosTV.us | 1080p, 720p | 2 |
 | LoveWorld Arabic | LoveWorldArabic.ng | 360p | 1 |
 | M+ | MPlus.sa | 1080p | 1 |
@@ -261,7 +255,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Makkah TV | MakkahTV.sa | 576i, 576p | 2 |
 | Manu Chat | ManuChat.iq | 576i | 1 |
 | Maraya | Maraya.sa | 1080p | 1 |
-| Marina TV | MarinaTV.kw | 1080p | 1 |
 | Marjaeyat TV Arabic | MarjaeyatTVArabic.iq | 1080p | 1 |
 | Master Chefs Academy TV | MasterChefsAcademyTV.uk | 720p | 1 |
 | Mazzika | Mazzika.eg | 576p | 1 |
@@ -313,6 +306,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Nickelodeon Arabia | NickelodeonArabia.ae | 1080i | 1 |
 | Nicktoons Arabia | NicktoonsArabia.ae | 1080i | 1 |
 | Nidae AlIslam Radio | NidaeAlIslamRadio.sa | 1080p | 1 |
+| Nile Cinema | NileCinema.eg | 576p | 1 |
 | Nile Drama | NileDrama.eg | 576p | 1 |
 | NogoumFMTV | NogoumFMTV.eg | 672p | 1 |
 | Nour Al Koddass | NourAlKoddass.lb | 406p | 1 |
@@ -334,6 +328,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Palestine Today | PalestineToday.ps | 480p | 1 |
 | Palestinetv | Palestinetv.ir | 720p | 1 |
 | Panorama FM | PanoramaFM.sa | 1080p | 2 |
+| PNC Food | PNCFood.eg | 576p | 1 |
 | Prime | Prime.sy | 1080p | 1 |
 | Pulse95 Radio | Pulse95Radio.ae | 1080p | 1 |
 | Qatar Television | QatarTelevision.qa | 1080p | 1 |
@@ -348,7 +343,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | RASD TV | RASDTV.eh | 1080i, 404p, 720p | 3 |
 | Rashid AlMajed | RashidAlMajed.sa | 1080p | 1 |
 | Red TV Lebanon | RedTVLebanon.lb | 1080p | 1 |
-| Ritmu TV | RitmuTV.kw | 576i | 1 |
 | Rojava TV | RojavaTV.sy | 1080p | 1 |
 | Ronahi TV | RonahiTV.sy | 1080p | 1 |
 | Rotana Cinema Egypt | RotanaCinemaEgypt.eg | 1080p | 1 |

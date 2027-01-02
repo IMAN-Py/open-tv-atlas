@@ -29,7 +29,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 10 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/movies.m3u` |
 | News | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/news.m3u` |
 | Music | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/music.m3u` |
-| Kids | 13 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/kids.m3u` |
+| Kids | 13 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/kids.m3u` |
 | Series | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/series.m3u` |
 | Entertainment | 7 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/entertainment.m3u` |
 | Cooking | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/heb/cooking.m3u` |
@@ -57,8 +57,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Arutz HaKochavim | ArutzHaKochavim.il | 576i | 1 |
 | Arutz HaTeva | ArutzHaTeva.il | 576i | 1 |
 | Arutz HaYeladim | ArutzHaYeladim.il | 720p | 1 |
-| Baby | Baby.il | 1080p | 2 |
-| BabyFirst | BabyFirst.us | 720p | 1 |
+| Baby | Baby.il | 1080p | 1 |
+| BabyFirst | BabyFirst.us | 1080p, 720p | 2 |
 | Beautyz | Beautyz.il | 1080p | 1 |
 | Channel 13 | Channel13.il | 576i, 720p | 2 |
 | Channel 16 | Channel16.il | 1080p | 3 |

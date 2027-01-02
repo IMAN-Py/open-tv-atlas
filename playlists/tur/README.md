@@ -4,7 +4,7 @@
 
 Find free Turkish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**175 channels · 200 stream entries**
+**178 channels · 206 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 200 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u` |
-| HD | 176 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/hd.m3u` |
-| SD / unknown | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/sd.m3u` |
+| All channels | 206 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/all.m3u` |
+| HD | 178 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/hd.m3u` |
+| SD / unknown | 28 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -29,16 +29,16 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/movies.m3u` |
 | News | 22 | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/news.m3u` |
 | Music | 15 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/music.m3u` |
-| Kids | 9 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/kids.m3u` |
-| Documentary | 2 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/documentary.m3u` |
+| Kids | 9 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/kids.m3u` |
+| Documentary | 4 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/documentary.m3u` |
 | Series | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/series.m3u` |
-| Entertainment | 9 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/entertainment.m3u` |
+| Entertainment | 10 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/entertainment.m3u` |
 | Animation | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/animation.m3u` |
 | Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/auto.m3u` |
 | Business | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/business.m3u` |
 | Culture | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/culture.m3u` |
 | Education | 4 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/education.m3u` |
-| General | 48 | 50 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/general.m3u` |
+| General | 48 | 51 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/general.m3u` |
 | Lifestyle | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/lifestyle.m3u` |
 | Outdoor | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/outdoor.m3u` |
 | Relax | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/tur/relax.m3u` |
@@ -69,7 +69,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | ATV | ATV.tr | 1080p, 360p | 2 |
 | ATV Alanya | ATVAlanya.tr | 1080p | 1 |
 | Automoto la chaine | Automotolachaine.fr | 720p | 1 |
-| BabyFirst | BabyFirst.us | 720p | 1 |
+| BabyFirst | BabyFirst.us | 1080p, 720p | 2 |
 | BabyTV | BabyTV.uk | 576i | 1 |
 | Benguturk TV | BenguturkTV.tr | 720p | 1 |
 | Beyaz TV | BeyazTV.tr | 1080p | 1 |
@@ -89,6 +89,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | CNN Turk | CNNTurk.tr | 1080p | 1 |
 | Deniz Postasi TV | DenizPostasiTV.tr | 720p | 1 |
 | DHA | DHA.tr | 720p | 1 |
+| Discovery Channel | DiscoveryChannel.tr | 576i | 1 |
 | Disney Jr. | DisneyJr.tr | 1080p | 1 |
 | Diyanet TV | DiyanetTV.tr | 1080p | 1 |
 | Diyar TV | DiyarTV.tr | 720p | 1 |
@@ -134,7 +135,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Kanal Firat | KanalFirat.tr | 720p | 1 |
 | Kanal V | KanalV.tr | 720p | 1 |
 | Kay TV | KayTV.tr | 576p | 1 |
-| Kayi TV | KayiTV.tr | 1080p | 1 |
+| Kayi TV | KayiTV.tr | 1080p | 2 |
 | Kent Turk | KentTurk.tr | 1080p | 1 |
 | Kocaeli TV | KocaeliTV.tr | 1080p | 1 |
 | Konya Olay TV | KonyaOlayTV.tr | 720p | 1 |
@@ -145,7 +146,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Lalegul TV | LalegulTV.tr | 1080p | 1 |
 | Life TV | LifeTV.tr | 720p | 1 |
 | Line TV | LineTV.tr | 720p | 1 |
-| Love Nature | LoveNature.ca | 1080p, 720p | 5 |
+| Love Nature | LoveNature.ca | 1080p, 480i, 720p | 6 |
 | Luys TV | LuysTV.tr | 1080p | 1 |
 | Manas TV | ManasTV.kg | 1080p, 576i | 2 |
 | MaviKaradeniz TV | MaviKaradenizTV.tr | 1080p | 1 |
@@ -156,6 +157,8 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Minika Go | MinikaGo.tr | 576p, 720p | 2 |
 | MTurk TV | MTurkTV.tr | 720p | 1 |
 | MyZen TV | MyZenTV.fr | 720p | 1 |
+| National Geographic | NationalGeographic.tr | 576i | 1 |
+| National Geographic Wild | NationalGeographicWild.tr | 576i | 1 |
 | NOW | NOW.tr | 720p | 3 |
 | NTV | NTV.tr | 1080p | 1 |
 | Number 1 Ask | Number1Ask.tr | 720p | 1 |

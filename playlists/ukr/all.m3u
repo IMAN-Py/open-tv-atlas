@@ -75,9 +75,6 @@ https://ext.cdn.nashnet.tv/228.0.0.138/index.m3u8
 #EXTINF:-1 tvg-id="Cherniveckiypromin.ua" tvg-name="Cherniveckiy promin" group-title="News" tvg-language="ukr" tvg-quality="720p",Cherniveckiy promin
 https://langate.tv/promin/live_720/index.m3u8
 
-#EXTINF:-1 tvg-id="ChPinfo.ua" tvg-name="ChP info" group-title="News" tvg-language="ukr" tvg-quality="576p",ChP info
-http://edge3.iptv.macc.com.ua/life/magnolia_3/index.m3u8
-
 #EXTINF:-1 tvg-id="CTVDlaCiebieTV.ee" tvg-name="CTV Dla Ciebie TV" group-title="Series" tvg-language="pol;ukr" tvg-quality="576i",CTV Dla Ciebie TV
 http://90.183.52.46:4000/play/a065/index.m3u8
 
@@ -126,15 +123,6 @@ http://85.238.112.69:8811/hls_sec/239.0.4.18-.m3u8
 
 #EXTINF:-1 tvg-id="HersonPlyus.ua" tvg-name="Herson Plyus" group-title="General" tvg-language="ukr" tvg-quality="576p",Herson Plyus
 http://46.175.163.130/ks_plus/index.m3u8
-
-#EXTINF:-1 tvg-id="HistoryUkraine.ua" tvg-name="History Ukraine" group-title="Documentary" tvg-language="ukr" tvg-quality="576i",History Ukraine
-http://dtv.vol.net.ua/History_HD/index.m3u8
-
-#EXTINF:-1 tvg-id="History2Ukraine.ua" tvg-name="History2 Ukraine" group-title="Documentary" tvg-language="ukr" tvg-quality="360p",History2 Ukraine
-http://dtv.vol.net.ua/H2-HD/index.m3u8
-
-#EXTINF:-1 tvg-id="HollywoodUkraine.ua" tvg-name="Hollywood Ukraine" group-title="Movies" tvg-language="ukr" tvg-quality="576p",Hollywood Ukraine
-http://dtv.vol.net.ua/Hollywood-HD/index.m3u8
 
 #EXTINF:-1 tvg-id="HopeChannelUkraine.ua" tvg-name="Hope Channel Ukraine" group-title="Religious" tvg-language="ukr" tvg-quality="576p",Hope Channel Ukraine
 http://nadiya.home-net.com.ua/mob/mystream.m3u8
@@ -191,12 +179,6 @@ https://ext.cdn.nashnet.tv/228.0.0.50/index.m3u8
 #EXTVLCOPT:http-referrer=http://live.tvstitch.com/
 http://777905.live.tvstitch.com/stream.m3u8?channel=431&m=aHR0cHM6Ly9obHMtY2RuMS5keXZ5YXBwLmNvbS9sdXgtdHYvdmlkZW8ubTN1OD90b2tlbj1leUpoYkdjaU9pSklVekkxTmlJc0luUjVjQ0k2SWtwWFZDSjkuZXlKamFHRnVibVZzWDJsa0lqbzBNekVzSW1Ob1lXNXVaV3hmYm1GdFpTSTZJa3hWV0NCVVZpSXNJbWx3SWpvaU1UYzRMakV6Tmk0ME1pNHlNakFpTENKamIzVnVkSEo1SWpvaVZXdHlZV2x1WlNJc0luVnpaWEpmYVdRaU9tNTFiR3dzSW5WelpYSmZjR2h2Ym1VaU9tNTFiR3dzSW5WelpYSmZjbTlzWlhNaU9sdGRMQ0p3Y205bWFXeGxYMmxrSWpwdWRXeHNMQ0p6WlhOemFXOXVYMmxrSWpvaU56ZGpabVUzTkdJdE1USmtaQzAwTTJSbExXSmtNVGt0WVRKaFptUmtabUUwT0RWaElpd2laVzUyYVhKdmJtMWxiblFpT2lKd2NtOWtkV04wYVc5dUlpd2ljR3hoZEdadmNtMGlPaUpFWlhOcmRHOXdJaXdpZFhObGNsOWhaMlZ1ZENJNklrMXZlbWxzYkdGY0x6VXVNQ0FvVjJsdVpHOTNjeUJPVkNBeE1DNHdPeUJYYVc0Mk5Ec2dlRFkwS1NCQmNIQnNaVmRsWWt0cGRGd3ZOVE0zTGpNMklDaExTRlJOVEN3Z2JHbHJaU0JIWldOcmJ5a2dRMmh5YjIxbFhDOHhOVEl1TUM0d0xqQWdVMkZtWVhKcFhDODFNemN1TXpZaUxDSmxlSEFpT2pFM09EZ3hOekk0TnpOOS5GV2NmZDBhOV93dEVONmozWS1GaFNFYzFjbV9uamh1VVZmWjhiZzVLcG84
 
-#EXTINF:-1 tvg-id="M1.ua" tvg-name="M1" group-title="Music" tvg-language="ukr" tvg-quality="1080p",M1
-http://dtv.vol.net.ua/M1-HD/index.m3u8
-
-#EXTINF:-1 tvg-id="Mega.ua" tvg-name="Mega" group-title="Uncategorized" tvg-language="ukr" tvg-quality="1080p",Mega
-http://dtv.vol.net.ua/MEGA_HD/index.m3u8
-
 #EXTINF:-1 tvg-id="Mega.ua" tvg-name="Mega" group-title="Uncategorized" tvg-language="ukr" tvg-quality="720p",Mega
 https://cdn15.live-tv.cloud/ua_infinitas_tv/mega-abr/playlist.m3u8
 
@@ -227,9 +209,6 @@ https://cdn15.live-tv.cloud/ua_infinitas_tv/nashemus-abr/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://46.32.176.50/natgeowild/index.m3u8
 
-#EXTINF:-1 tvg-id="NationalGeographicWild.ua" tvg-name="National Geographic Wild" group-title="Documentary" tvg-language="ukr" tvg-quality="1080p",National Geographic Wild
-http://dtv.vol.net.ua/Nat-Geo-Wild_HD/index.m3u8
-
 #EXTINF:-1 tvg-id="NTKTV.ua" tvg-name="NTK TV" group-title="General" tvg-language="ukr" tvg-quality="1080p",NTK TV
 https://stream.ntktv.ua/s/ntk/ntk.m3u8
 
@@ -239,9 +218,6 @@ https://cdn15.live-tv.cloud/ua_infinitas_tv/ntn-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="ObozrevatelTV.ua" tvg-name="Obozrevatel TV" group-title="News" tvg-language="ukr" tvg-quality="576i",Obozrevatel TV
 #EXTVLCOPT:http-user-agent=curl/8.16.0
 https://ext.cdn.nashnet.tv/228.0.0.148/index.m3u8
-
-#EXTINF:-1 tvg-id="OnePlanet.ua" tvg-name="One Planet" group-title="General" tvg-language="ukr" tvg-quality="1080p",One Planet
-http://dtv.vol.net.ua/OnePlanet/index.m3u8
 
 #EXTINF:-1 tvg-id="OrbitaTV.ua" tvg-name="Orbita TV" group-title="General" tvg-language="ukr" tvg-quality="360p",Orbita TV
 http://ftp.orbita.dn.ua/hls/orbita.m3u8
@@ -277,9 +253,6 @@ https://pravdatytkievshina.cdn-02.cosmonova.net.ua/hls/pravdatytkievshina_ua.m3u
 #EXTINF:-1 tvg-id="PravdaTUTLviv.ua" tvg-name="PravdaTUT Lviv" group-title="Uncategorized" tvg-language="ukr" tvg-quality="576i",PravdaTUT Lviv
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://138.201.201.47/playlist.php?id=pravda_lviv
-
-#EXTINF:-1 tvg-id="Prokino.ua" tvg-name="Prokino" group-title="Movies" tvg-language="ukr" tvg-quality="360p",Prokino
-http://dtv.vol.net.ua/ProKino/index.m3u8
 
 #EXTINF:-1 tvg-id="PTV.ua" tvg-name="PTV" group-title="News" tvg-language="ukr" tvg-quality="720p",PTV
 https://cdn15.live-tv.cloud/ua_infinitas_tv/hrpl-abr/playlist.m3u8
@@ -321,9 +294,6 @@ http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt720p/playlist.m3u8
 #EXTINF:-1 tvg-id="Sonce.ua" tvg-name="Sonce" group-title="Entertainment" tvg-language="ukr" tvg-quality="576i",Sonce
 #EXTVLCOPT:http-user-agent=curl/8.16.0
 https://ext.cdn.nashnet.tv/228.0.0.165/index.m3u8
-
-#EXTINF:-1 tvg-id="SuperPlus.ua" tvg-name="Super+" group-title="Entertainment;General" tvg-language="ukr" tvg-quality="360p",Super+
-http://dtv.vol.net.ua/super_plus/index.m3u8
 
 #EXTINF:-1 tvg-id="SuspilneCherkasy.ua" tvg-name="Suspilne. Cherkasy" group-title="General" tvg-language="ukr" tvg-quality="576i",Suspilne. Cherkasy
 https://cdn15.live-tv.cloud/suspilne/suspcherkasi-abr/playlist.m3u8
@@ -456,12 +426,6 @@ http://194.213.121.1:4321/udp/228.0.3.175:1234
 
 #EXTINF:-1 tvg-id="UTravel.ua" tvg-name="U Travel" group-title="Travel" tvg-language="ukr" tvg-quality="576i",U Travel
 http://194.213.121.1:4321/udp/228.0.0.42:1234
-
-#EXTINF:-1 tvg-id="UPLTV.ua" tvg-name="UPL.TV" group-title="Sports" tvg-language="ukr" tvg-quality="576i",UPL.TV
-http://dtv.vol.net.ua/UPL-TV/index.m3u8
-
-#EXTINF:-1 tvg-id="ViasatExplore.ua" tvg-name="Viasat Explore" group-title="Uncategorized" tvg-language="ukr" tvg-quality="576p",Viasat Explore
-http://dtv.vol.net.ua/Viasat-Explore/index.m3u8
 
 #EXTINF:-1 tvg-id="Z.ua" tvg-name="Z" group-title="Uncategorized" tvg-language="ukr" tvg-quality="1080p",Z
 https://stream.ztv.zp.ua/hls/live.m3u8

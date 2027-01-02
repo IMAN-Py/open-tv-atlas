@@ -132,20 +132,11 @@ https://652930de05533.streamlock.net/live/ngrp:livestream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="CNA.dz" tvg-name="CNA" group-title="Religious" tvg-language="ara;fra" tvg-quality="360p",CNA
 https://live.creacast.com/cna/smil:cna.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="CNA.dz" tvg-name="CNA" group-title="Religious" tvg-language="ara;fra" tvg-quality="360p",CNA
-https://live.creacast.com/cna/stream/playlist.m3u8
-
 #EXTINF:-1 tvg-id="CopticTV.eg" tvg-name="Coptic TV" group-title="Religious" tvg-language="ara" tvg-quality="720p",Coptic TV
 https://ctv.icopts.app/CTV/index.fmp4.m3u8
 
 #EXTINF:-1 tvg-id="ElbesharaGTV.us" tvg-name="Elbeshara GTV" group-title="Religious" tvg-language="ara" tvg-quality="1080p",Elbeshara GTV
 http://media3.smc-host.com:1935/elbesharagtv.com/gtv.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="GodStandsKidsClubTV.pk" tvg-name="God Stands Kids Club TV" group-title="Kids;Religious" tvg-language="ara" tvg-quality="480i",God Stands Kids Club TV
-https://online.godstands.tv:5443/WebRTCApp/streams/KidsArabic.m3u8
-
-#EXTINF:-1 tvg-id="GodStandsTV.pk" tvg-name="God Stands TV" group-title="Religious" tvg-language="ara" tvg-quality="480i",God Stands TV
-https://online.godstands.tv:5443/WebRTCApp/streams/Arabic.m3u8
 
 #EXTINF:-1 tvg-id="HabibTV.ir" tvg-name="Habib TV" group-title="Religious" tvg-language="ara;fas" tvg-quality="720p",Habib TV
 https://ncdn.telewebion.ir/habib/live/playlist.m3u8
@@ -185,9 +176,6 @@ https://kwtktvaqta.cdn.mangomolo.com/ktvaq/smil:tktvaq.stream.smil/chunklist_b40
 
 #EXTINF:-1 tvg-id="KTVEthraa.kw" tvg-name="KTV Ethraa" group-title="Religious" tvg-language="ara" tvg-quality="1080p",KTV Ethraa
 https://kwtethta.cdn.mangomolo.com/eth/smil:eth.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8
-
-#EXTINF:-1 tvg-id="LLBNTVArabic.us" tvg-name="LLBN TV Arabic" group-title="Religious" tvg-language="ara" tvg-quality="480p",LLBN TV Arabic
-https://brightstar-arabic-pull-secure.akamaized.net/brightstararabic/stream.m3u8
 
 #EXTINF:-1 tvg-id="LogosTV.us" tvg-name="Logos TV" group-title="Religious" tvg-language="ara" tvg-quality="720p",Logos TV
 https://597f64b67707a.streamlock.net/logoschannel.com/logostv.smil/playlist.m3u8

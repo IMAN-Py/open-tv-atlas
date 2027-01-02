@@ -4,7 +4,7 @@
 
 Find free Czech live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**92 channels · 108 stream entries**
+**91 channels · 108 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -26,11 +26,11 @@ Each list combines this language with a source category. Counts are stream entri
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
 | Sports | 10 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/sports.m3u` |
-| Movies | 12 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/movies.m3u` |
+| Movies | 11 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/movies.m3u` |
 | News | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/news.m3u` |
 | Music | 9 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/music.m3u` |
 | Kids | 10 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/kids.m3u` |
-| Documentary | 10 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/documentary.m3u` |
+| Documentary | 10 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/documentary.m3u` |
 | Entertainment | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/entertainment.m3u` |
 | Animation | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/animation.m3u` |
 | Education | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ces/education.m3u` |
@@ -93,7 +93,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | JimJam | JimJam.hu | 576i | 1 |
 | JimJam Europe | JimJamEurope.uk | 720p | 1 |
 | Kino Barrandov | KinoBarrandov.cz | 576i | 1 |
-| Love Nature | LoveNature.ca | 1080p, 576i, 720p | 7 |
+| Love Nature | LoveNature.ca | 1080p, 480i, 576i, 720p | 8 |
 | MISA TV | MISATV.ro | 576i | 1 |
 | Mnau TV | MnauTV.cz | 1080p | 1 |
 | National Geographic | NationalGeographic.cz | 576i | 1 |
@@ -139,4 +139,3 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Viasat History | ViasatHistory.cz | 576i | 1 |
 | Viasat Nature | ViasatNature.cz | 576i | 1 |
 | Vychodoceska TV | VychodoceskaTV.cz | 1080p | 1 |
-| Warner TV | WarnerTV.cz | 576i | 1 |

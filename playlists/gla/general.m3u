@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="BBCAlba.uk" tvg-name="BBC Alba" group-title="General" tvg-language="gla" tvg-quality="1080p",BBC Alba
+http://85.237.89.70:9590/uk-s/BBC-ALBA-HD/index.m3u8
+
 #EXTINF:-1 tvg-id="BBCAlba.uk" tvg-name="BBC Alba" group-title="General" tvg-language="gla" tvg-quality="576i",BBC Alba
 https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_alba/hevc_iptv_mse_v0.mpd
 

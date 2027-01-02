@@ -5,6 +5,9 @@ https://183.giatvcdn.com/giatvplayout7/giatv-211353/playlist.m3u8
 #EXTINF:-1 tvg-id="BabyFirst.us" tvg-name="BabyFirst" group-title="Kids" tvg-language="ara;deu;eng;fra;heb;hun;jpn;kor;pol;por;ron;rus;spa;tur;zho" tvg-quality="720p",BabyFirst
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
 
+#EXTINF:-1 tvg-id="BabyFirst.us" tvg-name="BabyFirst" group-title="Kids" tvg-language="ara;deu;eng;fra;heb;hun;jpn;kor;pol;por;ron;rus;spa;tur;zho" tvg-quality="1080p",BabyFirst
+https://sxcce.dpdns.org/live/31952.m3u8
+
 #EXTINF:-1 tvg-id="BialogardzkaTelewizjaKablowa.pl" tvg-name="Bialogardzka Telewizja Kablowa" group-title="Entertainment" tvg-language="pol" tvg-quality="1080p",Bialogardzka Telewizja Kablowa
 https://bsmbialogard.pl/live/index.m3u8
 
@@ -105,31 +108,13 @@ https://cdn-s-lb2.pluscdn.pl/lv/1511888/322/hls/bd3b0bfe/masterlist.m3u8
 https://lb2-e3-20.pluscdn.pl/lv/1511888/322/dash/52a9b70b/live.mpd
 
 #EXTINF:-1 tvg-id="PolsatRodzina.pl" tvg-name="Polsat Rodzina" group-title="Uncategorized" tvg-language="pol" tvg-quality="1080p",Polsat Rodzina
-http://57.128.210.196:8080/197/index.m3u8
-
-#EXTINF:-1 tvg-id="PolsatRodzina.pl" tvg-name="Polsat Rodzina" group-title="Uncategorized" tvg-language="pol" tvg-quality="1080p",Polsat Rodzina
 http://92.5.166.217:3000/direct/4044346484
-
-#EXTINF:-1 tvg-id="PolsatSeriale.pl" tvg-name="Polsat Seriale" group-title="Series" tvg-language="pol" tvg-quality="1080p",Polsat Seriale
-http://57.128.210.196:8080/196/index.m3u8
-
-#EXTINF:-1 tvg-id="PolsatSport1.pl" tvg-name="Polsat Sport 1" group-title="Uncategorized" tvg-language="pol" tvg-quality="1080p",Polsat Sport 1
-http://57.128.210.196:8080/193/index.m3u8
 
 #EXTINF:-1 tvg-id="PolsatSport1.pl" tvg-name="Polsat Sport 1" group-title="Uncategorized" tvg-language="pol" tvg-quality="1080p",Polsat Sport 1
 http://cdn-s-lb2.pluscdn.pl/lv/1544303/939/dash/7f74b079/live.mpd
 
-#EXTINF:-1 tvg-id="PolsatSport2.pl" tvg-name="Polsat Sport 2" group-title="Uncategorized" tvg-language="pol" tvg-quality="1080p",Polsat Sport 2
-http://57.128.210.196:8080/195/index.m3u8
-
-#EXTINF:-1 tvg-id="PolsatSport3.pl" tvg-name="Polsat Sport 3" group-title="Uncategorized" tvg-language="pol" tvg-quality="1080p",Polsat Sport 3
-http://57.128.210.196:8080/192/index.m3u8
-
 #EXTINF:-1 tvg-id="PolsatViasatHistory.pl" tvg-name="Polsat Viasat History" group-title="Documentary" tvg-language="pol" tvg-quality="1080p",Polsat Viasat History
 http://185.227.34.179:8080/polsat-viasat-history-hd/index.m3u8
-
-#EXTINF:-1 tvg-id="Puls2.pl" tvg-name="Puls 2" group-title="Uncategorized" tvg-language="pol" tvg-quality="1080p",Puls 2
-http://193.24.244.60:1001/udp/239.254.4.122:6060
 
 #EXTINF:-1 tvg-id="Puls2.pl" tvg-name="Puls 2" group-title="Uncategorized" tvg-language="pol" tvg-quality="1080p",Puls 2
 https://edge01.cdn.emitel.pl/bpk-tv/Puls2_HD/hbbtv-hls/index.m3u8
@@ -200,9 +185,6 @@ https://live-ch1.trwam.cf.insyscd.net/out/v1/b99041a282774d4a8fe84a54243af5de/tr
 #EXTINF:-1 tvg-id="TV4.pl" tvg-name="TV4" group-title="Uncategorized" tvg-language="pol" tvg-quality="1080p",TV4
 https://cdn-s-playnow-live.pluscdn.pl/ch/1502601/309/dash/e25c2c93/live.mpd
 
-#EXTINF:-1 tvg-id="TV6.pl" tvg-name="TV6" group-title="Uncategorized" tvg-language="pol" tvg-quality="1080p",TV6
-http://57.128.210.196:8080/160/index.m3u8
-
 #EXTINF:-1 tvg-id="TVKSMNT.pl" tvg-name="TVK SMNT" group-title="Entertainment" tvg-language="pol" tvg-quality="1080p",TVK SMNT
 https://tvk.smnt.pl/memfs/cf3a66ef-133a-4579-86da-5995ab23ae2a.m3u8
 
@@ -224,23 +206,8 @@ http://91.226.96.110:5555/tvnturbo/index.m3u8
 #EXTINF:-1 tvg-id="TVN24.pl" tvg-name="TVN24" group-title="Uncategorized" tvg-language="pol" tvg-quality="720p",TVN24
 http://91.226.96.110:5555/tvn24/index.m3u8
 
-#EXTINF:-1 tvg-id="TVPHistoria.pl" tvg-name="TVP Historia" group-title="Uncategorized" tvg-language="pol" tvg-quality="1080p",TVP Historia
-https://tvpi.bartek.lol/tvphistoria.m3u8
-
-#EXTINF:-1 tvg-id="TVPInfo.pl" tvg-name="TVP Info" group-title="Uncategorized" tvg-language="pol" tvg-quality="1080p",TVP Info
-https://tvpi.bartek.lol/tvpinfo.m3u8
-
-#EXTINF:-1 tvg-id="TVPNauka.pl" tvg-name="TVP Nauka" group-title="Uncategorized" tvg-language="pol" tvg-quality="1080p",TVP Nauka
-https://tvpi.bartek.lol/tvpnauka.m3u8
-
-#EXTINF:-1 tvg-id="TVPRozrywka.pl" tvg-name="TVP Rozrywka" group-title="Uncategorized" tvg-language="pol" tvg-quality="1080p",TVP Rozrywka
-https://tvpi.bartek.lol/tvprozrywka.m3u8
-
 #EXTINF:-1 tvg-id="TVPSport.pl" tvg-name="TVP Sport" group-title="Sports" tvg-language="pol" tvg-quality="720p",TVP Sport
 http://91.226.96.110:5555/tvpsport/index.m3u8
-
-#EXTINF:-1 tvg-id="TVPSport.pl" tvg-name="TVP Sport" group-title="Sports" tvg-language="pol" tvg-quality="1080p",TVP Sport
-https://tvpi.bartek.lol/tvpsport.m3u8
 
 #EXTINF:-1 tvg-id="TVP1.pl" tvg-name="TVP1" group-title="Uncategorized" tvg-language="pol" tvg-quality="1080p",TVP1
 http://91.226.96.110:5555/tvp1/index.m3u8

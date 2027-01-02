@@ -59,6 +59,9 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u
 #EXTINF:-1 tvg-id="BabyFirst.us" tvg-name="BabyFirst" group-title="Kids" tvg-language="ara;deu;eng;fra;heb;hun;jpn;kor;pol;por;ron;rus;spa;tur;zho" tvg-quality="720p",BabyFirst
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
 
+#EXTINF:-1 tvg-id="BabyFirst.us" tvg-name="BabyFirst" group-title="Kids" tvg-language="ara;deu;eng;fra;heb;hun;jpn;kor;pol;por;ron;rus;spa;tur;zho" tvg-quality="1080p",BabyFirst
+https://sxcce.dpdns.org/live/31952.m3u8
+
 #EXTINF:-1 tvg-id="BabyTV.uk" tvg-name="BabyTV" group-title="Kids" tvg-language="tur" tvg-quality="576i",BabyTV
 https://saran-live.ercdn.net/babytv/index.m3u8
 
@@ -121,6 +124,9 @@ https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist
 
 #EXTINF:-1 tvg-id="DHA.tr" tvg-name="DHA" group-title="News" tvg-language="deu;eng;tur;zho" tvg-quality="720p",DHA
 https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8
+
+#EXTINF:-1 tvg-id="DiscoveryChannel.tr" tvg-name="Discovery Channel" group-title="Entertainment" tvg-language="tur" tvg-quality="576i",Discovery Channel
+https://one.st23.lol/hls/discovery/index.m3u8
 
 #EXTINF:-1 tvg-id="DisneyJr.tr" tvg-name="Disney Jr." group-title="Animation;Kids" tvg-language="tur" tvg-quality="1080p",Disney Jr.
 https://saran-live.ercdn.net/disneyjunior/index.m3u8
@@ -275,6 +281,9 @@ https://live.artidijitalmedya.com/artidijital_kaytv/kaytv/playlist.m3u8
 #EXTINF:-1 tvg-id="KayiTV.tr" tvg-name="Kayi TV" group-title="General" tvg-language="tur" tvg-quality="1080p",Kayi TV
 https://mediaserver1.castpin.com/hls/kayitv/index.m3u8
 
+#EXTINF:-1 tvg-id="KayiTV.tr" tvg-name="Kayi TV" group-title="General" tvg-language="tur" tvg-quality="1080p",Kayi TV
+https://www.kayitv.tv/live-abr/index.m3u8
+
 #EXTINF:-1 tvg-id="KentTurk.tr" tvg-name="Kent Turk" group-title="General" tvg-language="tur" tvg-quality="1080p",Kent Turk
 https://live.artidijitalmedya.com/artidijital_kentturktv/kentturktv/playlist.m3u8
 
@@ -317,6 +326,9 @@ https://jmp2.uk/plu-66df8a29b25d2b0008fc5fe0.m3u8
 #EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" group-title="Documentary" tvg-language="bul;ces;eng;hun;rus;spa;tur;zho" tvg-quality="1080p",Love Nature
 https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
 
+#EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" group-title="Documentary" tvg-language="bul;ces;eng;hun;rus;spa;tur;zho" tvg-quality="480i",Love Nature
+https://one.st23.lol/hls/lovenature/index.m3u8
+
 #EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" group-title="Documentary" tvg-language="bul;ces;eng;hun;rus;spa;tur;zho" tvg-quality="1080p",Love Nature
 https://vizioaaaa-blueantmedia-usa-vizio-pghll.amagi.tv/playlist/vizioAAAA-blueantmedia-usa-vizio/playlist.m3u8
 
@@ -358,6 +370,12 @@ https://edge.taksimbilisim.com/muglaturk/bant1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="MyZenTV.fr" tvg-name="MyZen TV" group-title="Relax" tvg-language="bul;eng;fra;rus;spa;tur" tvg-quality="720p",MyZen TV
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/myzen_tv/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="NationalGeographic.tr" tvg-name="National Geographic" group-title="Documentary" tvg-language="tur" tvg-quality="576i",National Geographic
+https://one.st23.lol/hls/natgeo/index.m3u8
+
+#EXTINF:-1 tvg-id="NationalGeographicWild.tr" tvg-name="National Geographic Wild" group-title="Documentary" tvg-language="tur" tvg-quality="576i",National Geographic Wild
+https://one.st23.lol/hls/natgeowild/index.m3u8
 
 #EXTINF:-1 tvg-id="NOW.tr" tvg-name="NOW" group-title="Entertainment" tvg-language="tur" tvg-quality="720p",NOW
 https://now-tv-m3u8.onrender.com/stream/nowtv.m3u8

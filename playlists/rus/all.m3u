@@ -292,6 +292,9 @@ https://fs.uplink.kz/baby_time/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="BabyFirst.us" tvg-name="BabyFirst" group-title="Kids" tvg-language="ara;deu;eng;fra;heb;hun;jpn;kor;pol;por;ron;rus;spa;tur;zho" tvg-quality="720p",BabyFirst
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
 
+#EXTINF:-1 tvg-id="BabyFirst.us" tvg-name="BabyFirst" group-title="Kids" tvg-language="ara;deu;eng;fra;heb;hun;jpn;kor;pol;por;ron;rus;spa;tur;zho" tvg-quality="1080p",BabyFirst
+https://sxcce.dpdns.org/live/31952.m3u8
+
 #EXTINF:-1 tvg-id="Balabol.ru" tvg-name="Balabol" group-title="Series" tvg-language="rus" tvg-quality="1080p",Balabol
 https://cdn-dvr.ntv.ru/Balabol/index.m3u8
 
@@ -661,9 +664,6 @@ http://31.148.48.15/Doktor/index.m3u8
 
 #EXTINF:-1 tvg-id="DocuBox.nl" tvg-name="DocuBox" group-title="Documentary" tvg-language="rus" tvg-quality="576i",DocuBox
 http://194.213.121.1:4321/udp/228.0.0.226:1234
-
-#EXTINF:-1 tvg-id="DocuBox.nl" tvg-name="DocuBox" group-title="Documentary" tvg-language="rus" tvg-quality="576i",DocuBox
-http://dtv.vol.net.ua/DOCUBOX-HD/index.m3u8
 
 #EXTINF:-1 tvg-id="Domkino.ru" tvg-name="Dom kino" group-title="Movies" tvg-language="rus" tvg-quality="576p",Dom kino
 http://185.121.1.163:8083/DomKino/index.m3u8
@@ -1040,6 +1040,9 @@ https://jmp2.uk/plu-66df8a29b25d2b0008fc5fe0.m3u8
 #EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" group-title="Documentary" tvg-language="bul;ces;eng;hun;rus;spa;tur;zho" tvg-quality="1080p",Love Nature
 https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
 
+#EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" group-title="Documentary" tvg-language="bul;ces;eng;hun;rus;spa;tur;zho" tvg-quality="480i",Love Nature
+https://one.st23.lol/hls/lovenature/index.m3u8
+
 #EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" group-title="Documentary" tvg-language="bul;ces;eng;hun;rus;spa;tur;zho" tvg-quality="1080p",Love Nature
 https://vizioaaaa-blueantmedia-usa-vizio-pghll.amagi.tv/playlist/vizioAAAA-blueantmedia-usa-vizio/playlist.m3u8
 
@@ -1286,9 +1289,6 @@ https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8
 
 #EXTINF:-1 tvg-id="NasheNovoeKino.ru" tvg-name="Nashe Novoe Kino" group-title="Movies" tvg-language="rus" tvg-quality="576p",Nashe Novoe Kino
 http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
-
-#EXTINF:-1 tvg-id="NationalGeographic.ru" tvg-name="National Geographic" group-title="Documentary" tvg-language="rus" tvg-quality="1080p",National Geographic
-http://dtv.vol.net.ua/National_Geographic-HD/index.m3u8
 
 #EXTINF:-1 tvg-id="NationalGeographicWild.ru" tvg-name="National Geographic Wild" group-title="Documentary" tvg-language="rus" tvg-quality="1080i",National Geographic Wild
 http://178.76.68.60:7442/50/mpegts
@@ -2527,6 +2527,9 @@ http://31.148.48.15/7TV/index.m3u8
 
 #EXTINF:-1 tvg-id="Sever.ru" tvg-name="Sever" group-title="Uncategorized" tvg-language="rus" tvg-quality="1080p",Sever
 https://2vko9pchwon.a.trbcdn.net/livemaster/8ilgc_cw63ucn03p.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ShansonTV.ru" tvg-name="Shanson TV" group-title="Music" tvg-language="rus" tvg-quality="576p",Shanson TV
+http://85.237.89.70:9590/uk-s/MTV-Club/index.m3u8
 
 #EXTINF:-1 tvg-id="ShansonTV.ru" tvg-name="Shanson TV" group-title="Music" tvg-language="rus" tvg-quality="576p",Shanson TV
 http://catchup.videoline.ru/shanson/index.m3u8

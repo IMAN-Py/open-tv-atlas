@@ -57,9 +57,6 @@ http://181.78.82.130:8000/play/a0s1/index.m3u8
 https://ccstreaming.packet.mx/WebRTCAppEE/streams/45.1_kd5oiNTTWO0gEOFc431277834.m3u8
 
 #EXTINF:-1 tvg-id="CanalGov.br" tvg-name="Canal Gov" group-title="Legislative" tvg-language="por" tvg-quality="720p",Canal Gov
-http://45.177.114.115/TV_BRASIL_2/index.m3u8
-
-#EXTINF:-1 tvg-id="CanalGov.br" tvg-name="Canal Gov" group-title="Legislative" tvg-language="por" tvg-quality="720p",Canal Gov
 https://canalgov-stream.ebc.com.br/index.m3u8
 
 #EXTINF:-1 tvg-id="CanalParlamento.es" tvg-name="Canal Parlamento" group-title="Legislative" tvg-language="spa" tvg-quality="360p",Canal Parlamento
@@ -533,12 +530,6 @@ https://dlttx48mxf9m3.cloudfront.net/vod_clients/amp/live/ch5/video.m3u8
 #EXTINF:-1 tvg-id="Thornton8.us" tvg-name="Thornton 8" group-title="Legislative" tvg-language="eng" tvg-quality="1080p",Thornton 8
 https://reflect-thornton.cablecast.tv/live-4/live/live.m3u8
 
-#EXTINF:-1 tvg-id="TVAssembleiaCeara.br" tvg-name="TV Assembleia Ceara" group-title="Legislative" tvg-language="por" tvg-quality="720p",TV Assembleia Ceara
-https://jjn5dkk9bd.zoeweb.tv/z404-live/stream/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TVAssembleiaPiaui.br" tvg-name="TV Assembleia Piaui" group-title="Legislative" tvg-language="por" tvg-quality="480i",TV Assembleia Piaui
-https://stmv1.srvstm.com/piaui8071/piaui8071/playlist.m3u8
-
 #EXTINF:-1 tvg-id="TVCamara.br" tvg-name="TV Camara" group-title="Legislative" tvg-language="por" tvg-quality="720p",TV Camara
 http://186.219.52.187/tv_camara/index.m3u8
 
@@ -553,9 +544,6 @@ http://45.170.130.224:8000/play/a03x/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="TVCamara.py" tvg-name="TV Camara" group-title="Legislative" tvg-language="spa" tvg-quality="576i",TV Camara
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/119.m3u8
-
-#EXTINF:-1 tvg-id="TVCamaraSalvador.br" tvg-name="TV Camara Salvador" group-title="Legislative" tvg-language="por" tvg-quality="288p",TV Camara Salvador
-https://596639ebdd89b.streamlock.net/8114/8114/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TVfromtheDanishParliament.dk" tvg-name="TV from the Danish Parliament" group-title="Legislative" tvg-language="dan;eng" tvg-quality="1080p",TV from the Danish Parliament
 https://cdnapi.kaltura.com/p/2158211/sp/327418300/playManifest/entryId/1_24gfa7qq/protocol/https/format/applehttp/a.m3u8

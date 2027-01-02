@@ -4,7 +4,7 @@
 
 Find free Latvian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**13 channels · 17 stream entries**
+**12 channels · 16 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/lav/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/lav/all.m3u` |
+| All channels | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/lav/all.m3u` |
 | HD | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/lav/hd.m3u` |
-| SD / unknown | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/lav/sd.m3u` |
+| SD / unknown | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/lav/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -49,7 +49,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Pingviins | Pingviins.lv | 576p, 720p | 2 |
 | Radio SWH TV | RadioSWHTV.lv | 1080p | 1 |
 | Re TV | ReTV.lv | 1080p | 1 |
-| Sea TV | SeaTV.lv | 360p | 1 |
 | TV Jurmala | TVJurmala.lv | 1080p | 1 |
 | TVNET | TVNET.lv | 360p | 1 |
 | Vidusdaugavas Televizija | VidusdaugavasTelevizija.lv | 576p | 1 |

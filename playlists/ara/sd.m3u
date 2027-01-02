@@ -10,9 +10,6 @@ https://cdn-globecast.akamaized.net/live/eds/2m_monde/hls_video_ts_tuhawxpiemz25
 #EXTINF:-1 tvg-id="2MMonde.ma" tvg-name="2M Monde" group-title="General" tvg-language="ara;fra" tvg-quality="540p",2M Monde
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/2m_monde/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-id="AfaqTV.iq" tvg-name="Afaq TV" group-title="General" tvg-language="ara;eng" tvg-quality="576i",Afaq TV
-https://stream.afaq.iq/live/channel/afaqtv/playlist.m3u8
-
 #EXTINF:-1 tvg-id="AlAlamAlYawm.sa" tvg-name="Al Alam Al Yawm" group-title="News" tvg-language="ara" tvg-quality="576i",Al Alam Al Yawm
 https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/chunklist_b928000.m3u8
 
@@ -120,17 +117,8 @@ https://dash3.antik.sk/live/test_cgtn_arb_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="CNA.dz" tvg-name="CNA" group-title="Religious" tvg-language="ara;fra" tvg-quality="360p",CNA
 https://live.creacast.com/cna/smil:cna.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="CNA.dz" tvg-name="CNA" group-title="Religious" tvg-language="ara;fra" tvg-quality="360p",CNA
-https://live.creacast.com/cna/stream/playlist.m3u8
-
-#EXTINF:-1 tvg-id="DisneyChannelEMEA.uk" tvg-name="Disney Channel EMEA" group-title="Kids" tvg-language="ara;ell;eng" tvg-quality="576p",Disney Channel EMEA
-http://5.57.74.130/Disney/index.m3u8
-
 #EXTINF:-1 tvg-id="ElRadio9090FM.eg" tvg-name="El Radio 9090 FM" group-title="Music" tvg-language="ara" tvg-quality="480p",El Radio 9090 FM
 https://9090video.mobtada.com/hls/stream.m3u8
-
-#EXTINF:-1 tvg-id="ERiTV1.er" tvg-name="ERi-TV 1" group-title="General" tvg-language="ara;eng;tig;tir" tvg-quality="576p",ERi-TV 1
-https://jmc-live.ercdn.net/eritreatv/eritreatv.m3u8
 
 #EXTINF:-1 tvg-id="France24.fr" tvg-name="France 24" group-title="News" tvg-language="ara" tvg-quality="360p",France 24
 https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_500.m3u8
@@ -143,12 +131,6 @@ https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_500.m3u8
 
 #EXTINF:-1 tvg-id="France24.fr" tvg-name="France 24" group-title="News" tvg-language="ara" tvg-quality="576p",France 24
 https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_900.m3u8
-
-#EXTINF:-1 tvg-id="GodStandsKidsClubTV.pk" tvg-name="God Stands Kids Club TV" group-title="Kids;Religious" tvg-language="ara" tvg-quality="480i",God Stands Kids Club TV
-https://online.godstands.tv:5443/WebRTCApp/streams/KidsArabic.m3u8
-
-#EXTINF:-1 tvg-id="GodStandsTV.pk" tvg-name="God Stands TV" group-title="Religious" tvg-language="ara" tvg-quality="480i",God Stands TV
-https://online.godstands.tv:5443/WebRTCApp/streams/Arabic.m3u8
 
 #EXTINF:-1 tvg-id="iFilmArabic.ir" tvg-name="iFilm Arabic" group-title="Movies" tvg-language="ara" tvg-quality="576i",iFilm Arabic
 https://live.presstv.co.uk/hls/ifilmar.m3u8
@@ -183,9 +165,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/lbc_sat/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="LibyaAlWataniya.ly" tvg-name="Libya Al Wataniya" group-title="General" tvg-language="ara" tvg-quality="360p",Libya Al Wataniya
 https://cdn-globecast.akamaized.net/live/eds/libya_al_watanya/hls_roku/index.m3u8
 
-#EXTINF:-1 tvg-id="LLBNTVArabic.us" tvg-name="LLBN TV Arabic" group-title="Religious" tvg-language="ara" tvg-quality="480p",LLBN TV Arabic
-https://brightstar-arabic-pull-secure.akamaized.net/brightstararabic/stream.m3u8
-
 #EXTINF:-1 tvg-id="LoveWorldArabic.ng" tvg-name="LoveWorld Arabic" group-title="Religious" tvg-language="ara" tvg-quality="360p",LoveWorld Arabic
 https://go5lm6a6dawb-hls-live.5centscdn.com/lwarabic/53132d996b4263ec0d7b602292c46eaf.sdp/playlist.m3u8
 
@@ -214,6 +193,9 @@ https://afghantv.app/hls2/muslimnetwork/index.m3u8
 
 #EXTINF:-1 tvg-id="NBN.lb" tvg-name="NBN" group-title="Uncategorized" tvg-language="ara" tvg-quality="480p",NBN
 https://93-115-18-51.nip.io/playback/live.m3u8
+
+#EXTINF:-1 tvg-id="NileCinema.eg" tvg-name="Nile Cinema" group-title="Movies" tvg-language="ara" tvg-quality="576p",Nile Cinema
+http://185.9.2.18/chid_706/index.m3u8
 
 #EXTINF:-1 tvg-id="NileDrama.eg" tvg-name="Nile Drama" group-title="Movies" tvg-language="ara" tvg-quality="576p",Nile Drama
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/109.0.0.0 Safari/537.36
@@ -247,14 +229,14 @@ https://cdn-globecast.akamaized.net/live/eds/palestinian_satellite_channel/hls_r
 #EXTINF:-1 tvg-id="PalestineToday.ps" tvg-name="Palestine Today" group-title="News" tvg-language="ara" tvg-quality="480p",Palestine Today
 https://live.paltodaytv.com/paltv/live/playlist.m3u8
 
+#EXTINF:-1 tvg-id="PNCFood.eg" tvg-name="PNC Food" group-title="Cooking" tvg-language="ara" tvg-quality="576p",PNC Food
+http://185.9.2.18/chid_367/index.m3u8
+
 #EXTINF:-1 tvg-id="RadioAlbaladTV.ps" tvg-name="Radio Albalad TV" group-title="General" tvg-language="ara" tvg-quality="576p",Radio Albalad TV
 https://streaming.zaytonatube.com:8081/radioalbalad/radioalbalad/index.m3u8
 
 #EXTINF:-1 tvg-id="RASDTV.eh" tvg-name="RASD TV" group-title="General" tvg-language="ara;spa" tvg-quality="404p",RASD TV
 https://cloud.streamingconnect.tv/hls/rasdtv/rasdtv.m3u8
-
-#EXTINF:-1 tvg-id="RitmuTV.kw" tvg-name="Ritmu TV" group-title="Entertainment" tvg-language="ara" tvg-quality="576i",Ritmu TV
-https://659605a54e9a6.streamlock.net:8443/live/livestream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RotanaCinemaKSA.sa" tvg-name="Rotana Cinema KSA" group-title="Movies" tvg-language="ara" tvg-quality="540p",Rotana Cinema KSA
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8

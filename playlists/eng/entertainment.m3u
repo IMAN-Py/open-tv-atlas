@@ -19,15 +19,6 @@ http://94.130.33.171:8089/29/index.m3u8
 #EXTVLCOPT:http-referrer=https://olsp.live.dash.c4assets.com
 https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(4s)/manifest_sd.mpd
 
-#EXTINF:-1 tvg-id="5Action.uk" tvg-name="5Action" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",5Action
-http://94.130.33.171:8089/54/index.m3u8
-
-#EXTINF:-1 tvg-id="5STAR.uk" tvg-name="5STAR" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",5STAR
-http://94.130.33.171:8089/31/index.m3u8
-
-#EXTINF:-1 tvg-id="5USA.uk" tvg-name="5USA" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",5USA
-http://94.130.33.171:8089/32/index.m3u8
-
 #EXTINF:-1 tvg-id="60DaysInbyAE.us" tvg-name="60 Days In by A&E" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",60 Days In by A&E
 https://jmp2.uk/stvp-USBD42000073E
 
@@ -256,6 +247,9 @@ https://jmp2.uk/plu-65244c403fd33c0008ffff31.m3u8
 
 #EXTINF:-1 tvg-id="CelebTVUK.uk" tvg-name="Celeb TV UK" group-title="Entertainment;Music" tvg-language="eng" tvg-quality="1080p",Celeb TV UK
 https://tv.phil.rocks/live/stream.m3u8
+
+#EXTINF:-1 tvg-id="Challenge.uk" tvg-name="Challenge" group-title="Entertainment" tvg-language="eng" tvg-quality="576p",Challenge
+http://85.237.89.70:9590/uk-s/Challenge-HD/index.m3u8
 
 #EXTINF:-1 tvg-id="Challenge.uk" tvg-name="Challenge" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",Challenge
 http://94.130.33.171:8089/56/index.m3u8
@@ -552,6 +546,9 @@ https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(ki)/
 #EXTINF:-1 tvg-id="IslandLuckTV.bs" tvg-name="Island Luck TV" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",Island Luck TV
 https://cdn3.wowza.com/5/dFA0TmRpeFdNVXhT/NetUp/ILTV.stream/playlist.m3u8
 
+#EXTINF:-1 tvg-id="ITVQuiz.uk" tvg-name="ITV Quiz" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",ITV Quiz
+http://85.237.89.70:9590/uk-s/ITV-Be/index.m3u8
+
 #EXTINF:-1 tvg-id="ITV3.uk" tvg-name="ITV3" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",ITV3
 http://85.237.89.70:9590/uk-s/ITV-3/index.m3u8
 
@@ -672,8 +669,8 @@ https://jmp2.uk/plu-643814ef479f6400086ff043.m3u8
 #EXTINF:-1 tvg-id="MoreTVDrama.us" tvg-name="More TV Drama" group-title="Entertainment" tvg-language="eng" tvg-quality="480i",More TV Drama
 https://jmp2.uk/plu-613260e4bdb71c00070d63fa.m3u8
 
-#EXTINF:-1 tvg-id="More4.uk" tvg-name="More4" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",More4
-http://94.130.33.171:8089/28/index.m3u8
+#EXTINF:-1 tvg-id="More4.uk" tvg-name="More4" group-title="Entertainment" tvg-language="eng" tvg-quality="576p",More4
+http://85.237.89.70:9590/uk-s/More-4-HD/index.m3u8
 
 #EXTINF:-1 tvg-id="More4.uk" tvg-name="More4" group-title="Entertainment" tvg-language="eng" tvg-quality="576p",More4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
@@ -690,6 +687,9 @@ https://yupp-music.keralive.workers.dev/out/v1/a797c00cba954265ba781f92a57e2cf5/
 
 #EXTINF:-1 tvg-id="MTV.tw" tvg-name="MTV" group-title="Entertainment" tvg-language="eng" tvg-quality="480i",MTV
 http://213.145.82.64/s?u=aHR0cHM6Ly90Z2JvdC1zdWIuc2hhcmV3aXRoeW91LmRwZG5zLm9yZy9saXZlL1N0bjc1bVRkTDVkY2pMTjZsRVEwXzVUVDFfbThrdmtmV09OYmxYZ3ppaXhrcVlJVlMzdmRTOV82eGF4TDJxOVVQQ2UtS3p2TXFjMXVYazlxY1VZUWpYUFc5bjZ4S0I3NHZIY0RoYzNKXzZMb3cyN2lVdmgxVmgzR19wcEFlbkVvakdBa3dhbWJKSnM0Z2E2T1VUVDZMN1BIQ1pnU1lReVhhbGdPbTdySmVHM1h3M2o4SHItMUwycHpyMnUwcEZtamEzRUxTT0xnTFRFMzR2T1kwT2Y0VE9DQ0dfVG5heWd5VEd0d2dYSkFOM3cwSnpzRkJad2cxM1hRRGFHdGVXbUk0VE9uREIzdlV3LXRta2lGd09wQ3lpU1BqbWN0WXd2NW9zeUp2Q1lpN1FLZUpRLm0zdTg_dT01NTQ5MzQ5OTYw
+
+#EXTINF:-1 tvg-id="MTV.uk" tvg-name="MTV" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",MTV
+http://85.237.89.70:9590/uk-s/MTV-Hits/index.m3u8
 
 #EXTINF:-1 tvg-id="MTV.uk" tvg-name="MTV" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",MTV
 http://85.237.89.70:9590/uk-s/MTV-Music/index.m3u8
@@ -864,6 +864,9 @@ https://jmp2.uk/plu-67922858b83355184c699699.m3u8
 
 #EXTINF:-1 tvg-id="PlutoTVReality.us" tvg-name="Pluto TV Reality" group-title="Entertainment" tvg-language="eng" tvg-quality="480i",Pluto TV Reality
 https://jmp2.uk/plu-69fa3faab9c0f0d444e64de3.m3u8
+
+#EXTINF:-1 tvg-id="Pop.us" tvg-name="Pop" group-title="Entertainment" tvg-language="eng" tvg-quality="480i",Pop
+http://85.237.89.70:9590/uk-s/POP/index.m3u8
 
 #EXTINF:-1 tvg-id="Public4KTV.np" tvg-name="Public 4K TV" group-title="Entertainment" tvg-language="eng;mai;nep" tvg-quality="1080p",Public 4K TV
 http://103.180.240.141:8080/hls/main1/playlist.m3u8
@@ -1069,8 +1072,8 @@ https://rpn.bozztv.com/gusa/gusa-TVSFlashback/index.m3u8
 #EXTINF:-1 tvg-id="TVSVintageNetwork.us" tvg-name="TVS Vintage Network" group-title="Entertainment" tvg-language="eng" tvg-quality="360p",TVS Vintage Network
 https://rpn.bozztv.com/gusa/gusa-tvsvintage/index.m3u8
 
-#EXTINF:-1 tvg-id="UDrama.uk" tvg-name="U&Drama" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",U&Drama
-http://94.130.33.171:8089/61/index.m3u8
+#EXTINF:-1 tvg-id="UGold.uk" tvg-name="U&Gold" group-title="Entertainment" tvg-language="eng" tvg-quality="576p",U&Gold
+http://85.237.89.70:9590/uk-s/Gold/index.m3u8
 
 #EXTINF:-1 tvg-id="UndercoverBossGlobal.us" tvg-name="Undercover Boss Global" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",Undercover Boss Global
 https://all3media-international-undercoverboss-1-au.samsung.wurl.tv/playlist.m3u8

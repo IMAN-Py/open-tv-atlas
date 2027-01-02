@@ -5,6 +5,9 @@ http://100automoto.tv:1935/bgtv1/autotv/playlist.m3u8
 #EXTINF:-1 tvg-id="DiscoveryTurbo.in" tvg-name="Discovery Turbo" group-title="Auto" tvg-language="eng" tvg-quality="576p",Discovery Turbo
 http://45.251.32.131:8096/DISCOVERY_TURBO/index.m3u8
 
+#EXTINF:-1 tvg-id="DiscoveryTurbo.uk" tvg-name="Discovery Turbo" group-title="Auto" tvg-language="eng" tvg-quality="576p",Discovery Turbo
+http://85.237.89.70:9590/uk-s/Discovery-Turbo/index.m3u8
+
 #EXTINF:-1 tvg-id="FunRoads.us" tvg-name="Fun Roads" group-title="Auto;Travel" tvg-language="eng" tvg-quality="404p",Fun Roads
 http://104.143.4.5:2080/funroads.m3u8
 

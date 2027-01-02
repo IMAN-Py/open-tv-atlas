@@ -30,17 +30,8 @@ http://185.227.34.179:8080/disney-xd/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://205.237.104.26:8080/stream/356/index.m3u8
 
-#EXTINF:-1 tvg-id="ITVNEurope.pl" tvg-name="ITVN Europe" group-title="General" tvg-language="pol" tvg-quality="576i",ITVN Europe
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1724362
-
-#EXTINF:-1 tvg-id="ITVNExtra.pl" tvg-name="ITVN Extra" group-title="General" tvg-language="pol" tvg-quality="576i",ITVN Extra
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1724363
-
 #EXTINF:-1 tvg-id="PolsatJimJam.pl" tvg-name="Polsat JimJam" group-title="Kids" tvg-language="eng;pol" tvg-quality="576p",Polsat JimJam
 http://185.227.34.179:8080/jimjam/index.m3u8
-
-#EXTINF:-1 tvg-id="PolsatX.pl" tvg-name="Polsat X" group-title="Uncategorized" tvg-language="pol" tvg-quality="576i",Polsat X
-https://bingbang.kotmiuaczek.workers.dev/?id=1594464
 
 #EXTINF:-1 tvg-id="SferaTV.pl" tvg-name="Sfera TV" group-title="Uncategorized" tvg-language="pol" tvg-quality="480p",Sfera TV
 https://stream.sferatv.pl/sferatvlive/live.m3u8
@@ -54,12 +45,6 @@ http://stream.tvkujawy.pl:8080/live/broadcast.m3u8
 #EXTINF:-1 tvg-id="TVKStella.pl" tvg-name="TVK Stella" group-title="General;News" tvg-language="pol" tvg-quality="576p",TVK Stella
 https://stream.tvkstella.pl/stella/stella.m3u8
 
-#EXTINF:-1 tvg-id="TVN.pl" tvg-name="TVN" group-title="Uncategorized" tvg-language="pol" tvg-quality="576i",TVN
-https://bingbang.kotmiuaczek.workers.dev/?id=3342
-
-#EXTINF:-1 tvg-id="TVPDokument.pl" tvg-name="TVP Dokument" group-title="Uncategorized" tvg-language="pol" tvg-quality="576i",TVP Dokument
-https://tvpi.bartek.lol/tvpdokument.m3u8
-
 #EXTINF:-1 tvg-id="TVPInfo.pl" tvg-name="TVP Info" group-title="Uncategorized" tvg-language="pol" tvg-quality="576i",TVP Info
 https://dash4.antik.sk/live/test_tvp_info/playlist.m3u8
 
@@ -71,9 +56,6 @@ https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/tvp_polonia/live.livx/playl
 
 #EXTINF:-1 tvg-id="TVPRozrywka.pl" tvg-name="TVP Rozrywka" group-title="Uncategorized" tvg-language="pol" tvg-quality="576p",TVP Rozrywka
 http://185.227.34.179:8080/tvp-rozrywka/index.m3u8
-
-#EXTINF:-1 tvg-id="TVP2.pl" tvg-name="TVP2" group-title="Uncategorized" tvg-language="pol" tvg-quality="576i",TVP2
-https://tvpi.bartek.lol/tvp2.m3u8
 
 #EXTINF:-1 tvg-id="TVTZgorzelec.pl" tvg-name="TVT Zgorzelec" group-title="Uncategorized" tvg-language="pol" tvg-quality="576p",TVT Zgorzelec
 http://gargoyle.tomkow.pl/hls/tvt.m3u8

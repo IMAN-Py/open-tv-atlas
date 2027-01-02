@@ -2,20 +2,11 @@
 #EXTINF:-1 tvg-id="AgroMais.br" tvg-name="AgroMais" group-title="News" tvg-language="por" tvg-quality="720p",AgroMais
 http://170.83.16.50/AGRO_MAIS/index.m3u8
 
-#EXTINF:-1 tvg-id="AgroMais.br" tvg-name="AgroMais" group-title="News" tvg-language="por" tvg-quality="720p",AgroMais
-http://45.177.114.115/AGROMAIS_HD/index.m3u8
-
-#EXTINF:-1 tvg-id="AgroMais.br" tvg-name="AgroMais" group-title="News" tvg-language="por" tvg-quality="720p",AgroMais
-http://45.177.114.115/agromais/index.m3u8
-
 #EXTINF:-1 tvg-id="AratuOn.br" tvg-name="Aratu On" group-title="News" tvg-language="por" tvg-quality="1080p",Aratu On
 https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8
 
 #EXTINF:-1 tvg-id="BandNews.br" tvg-name="BandNews" group-title="News" tvg-language="por" tvg-quality="720p",BandNews
 http://170.83.16.50/BAND_NEWS/index.m3u8
-
-#EXTINF:-1 tvg-id="BandNews.br" tvg-name="BandNews" group-title="News" tvg-language="por" tvg-quality="720p",BandNews
-http://45.177.114.115/BAND_NEWS/index.m3u8
 
 #EXTINF:-1 tvg-id="BMCNews.br" tvg-name="BM&C News" group-title="News" tvg-language="por" tvg-quality="720p",BM&C News
 https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8
@@ -25,9 +16,6 @@ https://cdn.jmvstream.com/w/LVW-8503/LVW8503_d0V5oduFlK/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CNNBrasil.br" tvg-name="CNN Brasil" group-title="News" tvg-language="por" tvg-quality="720p",CNN Brasil
 https://cdn-6.nxplay.com.br/CNN_BRASIL/index.m3u8
-
-#EXTINF:-1 tvg-id="CNNBrasil.br" tvg-name="CNN Brasil" group-title="News" tvg-language="por" tvg-quality="1080p",CNN Brasil
-https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8
 
 #EXTINF:-1 tvg-id="CNNPortugal.pt" tvg-name="CNN Portugal" group-title="News" tvg-language="por" tvg-quality="720p",CNN Portugal
 https://github.com/thomraider12/canaistvpt/raw/main/m3u8s/cnnpt.m3u8
@@ -43,9 +31,6 @@ https://jmp2.uk/plu-619e6614c9d9650007a2b171.m3u8
 
 #EXTINF:-1 tvg-id="GloboNews.br" tvg-name="GloboNews" group-title="News" tvg-language="por" tvg-quality="1080p",GloboNews
 http://79.127.238.228:14093
-
-#EXTINF:-1 tvg-id="GNT.br" tvg-name="GNT" group-title="News" tvg-language="por" tvg-quality="1080p",GNT
-http://170.82.202.31/GNT/index.m3u8
 
 #EXTINF:-1 tvg-id="JovemPanNews.br" tvg-name="Jovem Pan News" group-title="News" tvg-language="por" tvg-quality="720p",Jovem Pan News
 http://186.219.52.187/jp_news/index.m3u8
@@ -63,13 +48,7 @@ https://jmp2.uk/plu-6102e04e9ab1db0007a980a1.m3u8
 http://170.83.16.50/RECORD_NEWS/index.m3u8
 
 #EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News" group-title="News" tvg-language="por" tvg-quality="720p",Record News
-http://170.84.165.204/Record_news/index.m3u8
-
-#EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News" group-title="News" tvg-language="por" tvg-quality="720p",Record News
 http://186.219.52.187/record_news/index.m3u8
-
-#EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News" group-title="News" tvg-language="por" tvg-quality="720p",Record News
-http://45.177.114.115/RECORD_NEWS/index.m3u8
 
 #EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News" group-title="News" tvg-language="por" tvg-quality="720p",Record News
 https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8
@@ -94,12 +73,6 @@ https://live.tcm10.com.br/tcm10hd/stream.m3u8
 
 #EXTINF:-1 tvg-id="TimesBrasil.br" tvg-name="Times Brasil" group-title="News" tvg-language="por" tvg-quality="720p",Times Brasil
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TVBrusque.br" tvg-name="TV Brusque" group-title="News" tvg-language="por" tvg-quality="720p",TV Brusque
-https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TVNatal.br" tvg-name="TV Natal" group-title="Entertainment;General;News" tvg-language="por" tvg-quality="1080p",TV Natal
-http://185.228.163.146:8000/play/a01y/index.m3u8
 
 #EXTINF:-1 tvg-id="TVZoom.br" tvg-name="TV Zoom" group-title="Entertainment;News" tvg-language="por" tvg-quality="720p",TV Zoom
 https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8

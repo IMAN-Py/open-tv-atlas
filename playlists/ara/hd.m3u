@@ -48,9 +48,6 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=5616
 https://live.kwikmotion.com/alaraby2live/alaraby2.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AlArabyTV2.qa" tvg-name="Al Araby TV 2" group-title="News" tvg-language="ara" tvg-quality="1080p",Al Araby TV 2
-https://origin-cae-t482536.cdn.nextologies.com/63d8c759c5db83b4/25c4f89d27a79014ALA2306/playlist.m3u8
-
-#EXTINF:-1 tvg-id="AlArabyTV2.qa" tvg-name="Al Araby TV 2" group-title="News" tvg-language="ara" tvg-quality="1080p",Al Araby TV 2
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=5617
 
 #EXTINF:-1 tvg-id="AlEkhbariya.sa" tvg-name="Al Ekhbariya" group-title="News" tvg-language="ara" tvg-quality="1080p",Al Ekhbariya
@@ -421,6 +418,9 @@ https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8
 #EXTINF:-1 tvg-id="BabyFirst.us" tvg-name="BabyFirst" group-title="Kids" tvg-language="ara;deu;eng;fra;heb;hun;jpn;kor;pol;por;ron;rus;spa;tur;zho" tvg-quality="720p",BabyFirst
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
 
+#EXTINF:-1 tvg-id="BabyFirst.us" tvg-name="BabyFirst" group-title="Kids" tvg-language="ara;deu;eng;fra;heb;hun;jpn;kor;pol;por;ron;rus;spa;tur;zho" tvg-quality="1080p",BabyFirst
+https://sxcce.dpdns.org/live/31952.m3u8
+
 #EXTINF:-1 tvg-id="BahrainInternational.bh" tvg-name="Bahrain International" group-title="General" tvg-language="ara;eng" tvg-quality="720p",Bahrain International
 https://5c7b683162943.streamlock.net/live/ngrp:bahraininternational_all/playlist.m3u8
 
@@ -453,6 +453,9 @@ https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic
 
 #EXTINF:-1 tvg-id="BBCArabic.uk" tvg-name="BBC Arabic" group-title="News" tvg-language="ara" tvg-quality="720p",BBC Arabic
 https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/pc_hd_abr_v2.m3u8
+
+#EXTINF:-1 tvg-id="beINSports.qa" tvg-name="beIN Sports" group-title="Sports" tvg-language="ara" tvg-quality="1080p",beIN Sports
+http://tamymo.info/live/tamymobd13qq/passbd13qq/6515348.m3u8
 
 #EXTINF:-1 tvg-id="BeitolAbbasTVChannel.iq" tvg-name="BeitolAbbas TV Channel" group-title="Religious" tvg-language="ara" tvg-quality="720p",BeitolAbbas TV Channel
 https://live.beitolabbas.tv/live/beitolabbastv.m3u8
@@ -518,16 +521,13 @@ https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/chunklist.m3u8
 https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/playlist.m3u8?DVR
 
 #EXTINF:-1 tvg-id="ElHeddafTV.dz" tvg-name="El-Heddaf TV" group-title="Sports" tvg-language="ara" tvg-quality="1080p",El-Heddaf TV
-https://live.elheddaftv.com:8081/elheddaftv/index.m3u8
+https://live.elheddaftv.com:8081/elheddaftvlv/index.fmp4.m3u8
 
 #EXTINF:-1 tvg-id="ElbesharaGTV.us" tvg-name="Elbeshara GTV" group-title="Religious" tvg-language="ara" tvg-quality="1080p",Elbeshara GTV
 http://media3.smc-host.com:1935/elbesharagtv.com/gtv.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ElsharqTV.tr" tvg-name="Elsharq TV" group-title="General" tvg-language="ara" tvg-quality="1080p",Elsharq TV
 https://mn-nl.mncdn.com/elsharq_live/live/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ElwataniaTV.dz" tvg-name="Elwatania TV" group-title="General" tvg-language="ara" tvg-quality="1080i",Elwatania TV
-https://livesstream.work.gd:5443/WebRTCApp/streams/stream.m3u8
 
 #EXTINF:-1 tvg-id="ElyssaTV.tn" tvg-name="Elyssa TV" group-title="News" tvg-language="ara" tvg-quality="1080p",Elyssa TV
 https://tv.elyssatv.com/live/master.m3u8
@@ -707,9 +707,6 @@ https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/makan/live.livx/playli
 
 #EXTINF:-1 tvg-id="Maraya.sa" tvg-name="Maraya" group-title="Series" tvg-language="ara" tvg-quality="1080p",Maraya
 https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8
-
-#EXTINF:-1 tvg-id="MarinaTV.kw" tvg-name="Marina TV" group-title="Music" tvg-language="ara" tvg-quality="1080p",Marina TV
-https://ffs.gulfsat.com/Marina-TV-HD/index.m3u8
 
 #EXTINF:-1 tvg-id="MarjaeyatTVArabic.iq" tvg-name="Marjaeyat TV Arabic" group-title="Religious" tvg-language="ara" tvg-quality="1080p",Marjaeyat TV Arabic
 https://livefa.marjaeyattv.com/mtv_ar/playlist.m3u8
@@ -985,7 +982,7 @@ https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=12830
 https://dphwv2ufgnfsq.cloudfront.net/out/v1/59cd80dfe93a479eb8b4d79bc6f225ca/index.m3u8
 
 #EXTINF:-1 tvg-id="RedTVLebanon.lb" tvg-name="Red TV Lebanon" group-title="News" tvg-language="ara" tvg-quality="1080p",Red TV Lebanon
-https://live.kwikmotion.com/redtvlive/redtv.smil/playlist.m3u8
+https://cdn.maythamserver.com/live/index.m3u8
 
 #EXTINF:-1 tvg-id="RojavaTV.sy" tvg-name="Rojava TV" group-title="General" tvg-language="ara;kur" tvg-quality="1080p",Rojava TV
 https://hlspackager.akamaized.net/live/DB/ROJAVA_HD/HLS/ROJAVA_HD.m3u8

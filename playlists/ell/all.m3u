@@ -73,9 +73,6 @@ https://itv.streams.ovh:1936/corfuchannel/corfuchannel/playlist.m3u8
 #EXTINF:-1 tvg-id="DELTATV.gr" tvg-name="DELTA TV" group-title="General" tvg-language="ell" tvg-quality="720p",DELTA TV
 http://81.171.10.42:554/liveD/DStream.sdp/playlist.m3u8
 
-#EXTINF:-1 tvg-id="DisneyChannelEMEA.uk" tvg-name="Disney Channel EMEA" group-title="Kids" tvg-language="ara;ell;eng" tvg-quality="576p",Disney Channel EMEA
-http://5.57.74.130/Disney/index.m3u8
-
 #EXTINF:-1 tvg-id="EbS.be" tvg-name="EbS" group-title="Legislative" tvg-language="bul;ces;dan;deu;ell;eng;est;fin;fra;gle;hrv;hun;ita;lav;lit;mlt;nld;pol;por;ron;slk;slv;spa;swe;ukr" tvg-quality="1080p",EbS
 https://streams.prd.commavservices.eu/live/ebs/index.m3u8
 
@@ -256,7 +253,7 @@ https://l3.cloudskep.com/cybcsat/abr/playlist.m3u8
 #EXTINF:-1 tvg-id="SamiakiTV.gr" tvg-name="Samiaki TV" group-title="Uncategorized" tvg-language="ell" tvg-quality="540p",Samiaki TV
 http://live.cast-control.eu:1935/samiaki/samiaki/playlist.m3u8
 
-#EXTINF:-1 tvg-id="SigmaTV.cy" tvg-name="Sigma TV" group-title="Uncategorized" tvg-language="ell" tvg-quality="576p",Sigma TV
+#EXTINF:-1 tvg-id="SigmaTV.cy" tvg-name="Sigma TV" group-title="Uncategorized" tvg-language="ell" tvg-quality="480p",Sigma TV
 https://sl2.sigmatv.com/hls/live.m3u8
 
 #EXTINF:-1 tvg-id="SkaiTV.gr" tvg-name="Skai TV" group-title="General" tvg-language="ell" tvg-quality="720p",Skai TV

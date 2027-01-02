@@ -41,9 +41,6 @@ http://89.104.114.24:8080/art/index.m3u8
 #EXTINF:-1 tvg-id="Arte1.br" tvg-name="Arte 1" group-title="Culture" tvg-language="por" tvg-quality="720p",Arte 1
 http://170.83.16.50/ARTE_1/index.m3u8
 
-#EXTINF:-1 tvg-id="Arte1.br" tvg-name="Arte 1" group-title="Culture" tvg-language="por" tvg-quality="720p",Arte 1
-http://45.177.114.115/ARTE1/index.m3u8
-
 #EXTINF:-1 tvg-id="AsiriTV.pe" tvg-name="AsiriTV" group-title="Culture" tvg-language="spa" tvg-quality="720p",AsiriTV
 https://video2.lhdserver.es/asiritv/live.m3u8
 
@@ -369,9 +366,6 @@ http://193.225.32.62:8890/live.m3u8
 #EXTINF:-1 tvg-id="Live7TV.bg" tvg-name="Live 7 TV" group-title="Culture" tvg-language="bul" tvg-quality="720p",Live 7 TV
 https://cdn-eu-west-prod-ingest-infra-dacast-com.akamaized.net/df7ffb5d-c132-47c2-9bf4-3adaa96fdf5a/index.m3u8
 
-#EXTINF:-1 tvg-id="LRTPlius.lt" tvg-name="LRT Plius" group-title="Culture;Sports" tvg-language="lit" tvg-quality="1080p",LRT Plius
-https://stream-live.lrt.lt/plius/master.m3u8
-
 #EXTINF:-1 tvg-id="LuysTV.tr" tvg-name="Luys TV" group-title="Culture" tvg-language="hye;tur" tvg-quality="1080p",Luys TV
 https://b01c02nl.mediatriple.net/videoonlylive/mtpayqrfkgirxelive/broadcast_5e91c5ac96898.smil/playlist.m3u8
 
@@ -677,9 +671,6 @@ https://tv-trtgenc.medya.trt.com.tr/master.m3u8
 
 #EXTINF:-1 tvg-id="TVCuatro42.mx" tvg-name="TV Cuatro 4.2" group-title="Culture" tvg-language="spa" tvg-quality="1080p",TV Cuatro 4.2
 https://5f2c1b0d880e5.streamlock.net/tv42/tv42.smil/.m3u8
-
-#EXTINF:-1 tvg-id="TVdasArtes.br" tvg-name="TV das Artes" group-title="Culture" tvg-language="por" tvg-quality="360p",TV das Artes
-http://tv02.logicahost.com.br:1935/tvdasartes/tvdasartes/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TVLifeAmerica.br" tvg-name="TV Life America" group-title="Culture" tvg-language="por" tvg-quality="720p",TV Life America
 https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8

@@ -93,9 +93,6 @@ https://streamer.nknews.org/tvdash/stream.mpd
 #EXTVLCOPT:http-referrer=https://kcnawatch.org/
 https://streamer.nknews.org/tvhls/stream.m3u8
 
-#EXTINF:-1 tvg-id="KpopTVPlay.br" tvg-name="KpopTV Play" group-title="Music" tvg-language="kor;por" tvg-quality="576p",KpopTV Play
-https://giatv.bozztv.com/giatv/giatv-kpoptvplay/kpoptvplay/playlist.m3u8
-
 #EXTINF:-1 tvg-id="LLBNTVKorean.us" tvg-name="LLBN TV Korean" group-title="Religious" tvg-language="kor" tvg-quality="480p",LLBN TV Korean
 https://brightstar-korean-pull-secure.akamaized.net/brightstarkorean/stream.m3u8
 

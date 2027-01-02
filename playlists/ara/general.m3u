@@ -16,9 +16,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/2m_monde/live.livx/playlist.m3u
 #EXTINF:-1 tvg-id="316Channel.sa" tvg-name="3.16 Channel" group-title="General" tvg-language="ara;eng" tvg-quality="1080p",3.16 Channel
 https://316hls.wns.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="AfaqTV.iq" tvg-name="Afaq TV" group-title="General" tvg-language="ara;eng" tvg-quality="576i",Afaq TV
-https://stream.afaq.iq/live/channel/afaqtv/playlist.m3u8
-
 #EXTINF:-1 tvg-id="AjmanTV.ae" tvg-name="Ajman TV" group-title="General" tvg-language="ara;eng" tvg-quality="1080p",Ajman TV
 https://cdn1.logichost.in/ajmantv/live/playlist.m3u8
 
@@ -159,12 +156,6 @@ https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/playlist.m3u8?DVR
 
 #EXTINF:-1 tvg-id="ElsharqTV.tr" tvg-name="Elsharq TV" group-title="General" tvg-language="ara" tvg-quality="1080p",Elsharq TV
 https://mn-nl.mncdn.com/elsharq_live/live/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ElwataniaTV.dz" tvg-name="Elwatania TV" group-title="General" tvg-language="ara" tvg-quality="1080i",Elwatania TV
-https://livesstream.work.gd:5443/WebRTCApp/streams/stream.m3u8
-
-#EXTINF:-1 tvg-id="ERiTV1.er" tvg-name="ERi-TV 1" group-title="General" tvg-language="ara;eng;tig;tir" tvg-quality="576p",ERi-TV 1
-https://jmc-live.ercdn.net/eritreatv/eritreatv.m3u8
 
 #EXTINF:-1 tvg-id="FajerTV1.ps" tvg-name="Fajer TV 1" group-title="General" tvg-language="ara" tvg-quality="1080p",Fajer TV 1
 https://balance.footballii.ir/hls2/ozfest.m3u8

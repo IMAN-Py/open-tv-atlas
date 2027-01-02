@@ -4,7 +4,7 @@
 
 Find free Italian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**344 channels · 438 stream entries**
+**344 channels · 440 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/ita/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 438 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/all.m3u` |
+| All channels | 440 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/all.m3u` |
 | HD | 301 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/hd.m3u` |
-| SD / unknown | 137 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/sd.m3u` |
+| SD / unknown | 139 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -30,7 +30,7 @@ Each list combines this language with a source category. Counts are stream entri
 | News | 18 | 27 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/news.m3u` |
 | Music | 27 | 33 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/music.m3u` |
 | Kids | 17 | 20 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/kids.m3u` |
-| Documentary | 7 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/documentary.m3u` |
+| Documentary | 7 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/documentary.m3u` |
 | Series | 9 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/series.m3u` |
 | Entertainment | 19 | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/entertainment.m3u` |
 | Animation | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/ita/animation.m3u` |
@@ -154,7 +154,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Italia 7 | Italia7.it | 576p | 1 |
 | Italia2TV | Italia2TV.it | 480p | 1 |
 | Italian Fishing TV | ItalianFishingTV.it | 1080p | 1 |
-| Italiana | Italiana.it | 1080p | 1 |
+| Italiana | Italiana.it | 1080p, 540p | 2 |
 | Iunior TV | IuniorTV.it | 1080p, 720p | 2 |
 | Kiss Kiss Napoli TV | KissKissNapoliTV.it | 720p | 1 |
 | Kiss Kiss TV | KissKissTV.it | 1080p, 720p | 3 |
@@ -267,7 +267,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Rai News 24 | RaiNews24.it | 1080p, 540p, 720p | 3 |
 | Rai Premium | RaiPremium.it | 576i | 1 |
 | Rai Scuola | RaiScuola.it | 576p | 1 |
-| Rai Storia | RaiStoria.it | 1080p, 576p | 3 |
+| Rai Storia | RaiStoria.it | 1080p, 540p, 576p | 4 |
 | Rai World Premium | RaiWorldPremium.it | 1080p | 1 |
 | Rai Yoyo | RaiYoyo.it | 576i, 720p | 2 |
 | RDS Social TV | RDSSocialTV.it | 720p | 1 |

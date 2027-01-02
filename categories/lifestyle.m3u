@@ -107,12 +107,6 @@ https://jmp2.uk/plu-63c6a7544faf1c0007b496d7.m3u8
 #EXTINF:-1 tvg-id="CanalGuapa.py" tvg-name="Canal Guapa" group-title="Lifestyle" tvg-language="spa" tvg-quality="1080p",Canal Guapa
 https://guapa-live.argosworkspace.com/guapa/index.m3u8
 
-#EXTINF:-1 tvg-id="CanalSaude.br" tvg-name="Canal Saude" group-title="Education;Lifestyle" tvg-language="por" tvg-quality="720p",Canal Saude
-https://arkyvbre1g.zoeweb.tv/fiocruz/fiocruz.stream/playlist.m3u8
-
-#EXTINF:-1 tvg-id="CanalSaude.br" tvg-name="Canal Saude" group-title="Education;Lifestyle" tvg-language="por" tvg-quality="480i",Canal Saude
-https://eitv7.cdn.broadpeak.io/account351-i1495/event/canalsaude/format720p.m3u8
-
 #EXTINF:-1 tvg-id="CCTV12.cn" tvg-name="CCTV-12" group-title="Lifestyle" tvg-language="zho" tvg-quality="720p",CCTV-12
 http://74.91.26.218:82/live/cctv12hd.m3u8
 
@@ -582,7 +576,7 @@ http://91.235.165.117:8001/play/a08f/index.m3u8
 http://217.113.17.129/Tlc/index.m3u8
 
 #EXTINF:-1 tvg-id="TLC.uk" tvg-name="TLC" group-title="Lifestyle" tvg-language="eng" tvg-quality="720p",TLC
-http://94.130.33.171:8089/37/index.m3u8
+http://85.237.89.70:9590/uk-s/TLC/index.m3u8
 
 #EXTINF:-1 tvg-id="TLCLatinAmerica.us" tvg-name="TLC Latin America" group-title="Lifestyle" tvg-language="spa" tvg-quality="1080p",TLC Latin America
 http://38.134.250.110:8000/play/a00n/index.m3u8
@@ -608,9 +602,6 @@ http://88.212.7.14/live/parpika_hun/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
 #EXTVLCOPT:http-referrer=https://cool-tv.net/
 https://galandriel1.thobias11.cfd/papi/usergendxs3jk0s9nd.m3u8
-
-#EXTINF:-1 tvg-id="TVPaprika.ro" tvg-name="TV Paprika" group-title="Lifestyle;Travel" tvg-language="ron" tvg-quality="576i",TV Paprika
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444172
 
 #EXTINF:-1 tvg-id="TVPaprika.ro" tvg-name="TV Paprika" group-title="Lifestyle;Travel" tvg-language="ron" tvg-quality="576i",TV Paprika
 https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/papi/usergendxs3jk0s9nd.m3u8

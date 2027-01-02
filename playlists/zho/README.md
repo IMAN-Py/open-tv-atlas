@@ -4,7 +4,7 @@
 
 Find free Chinese live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**239 channels · 410 stream entries**
+**239 channels · 412 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/zho/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 410 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/all.m3u` |
-| HD | 205 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/hd.m3u` |
-| SD / unknown | 205 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/sd.m3u` |
+| All channels | 412 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/all.m3u` |
+| HD | 206 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/hd.m3u` |
+| SD / unknown | 206 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -29,8 +29,8 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 18 | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/movies.m3u` |
 | News | 29 | 52 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/news.m3u` |
 | Music | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/music.m3u` |
-| Kids | 10 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/kids.m3u` |
-| Documentary | 10 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/documentary.m3u` |
+| Kids | 10 | 17 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/kids.m3u` |
+| Documentary | 10 | 16 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/documentary.m3u` |
 | Series | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/series.m3u` |
 | Entertainment | 13 | 19 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/entertainment.m3u` |
 | Animation | 3 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/zho/animation.m3u` |
@@ -61,7 +61,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Anhui TV | AnhuiTV.cn | 1080p | 1 |
 | Anshun Comprehensive News Channel | AnshunComprehensiveNewsChannel.cn | 576i | 1 |
 | Arirang TV | ArirangTV.kr | 1080p, 480i, 576p, 720p | 9 |
-| BabyFirst | BabyFirst.us | 720p | 1 |
+| BabyFirst | BabyFirst.us | 1080p, 720p | 2 |
 | Baicheng TV | BaichengTV.cn | 576i | 1 |
 | Beautiful Life TV | BeautifulLifeTV.tw | 720p | 1 |
 | Beijing Satellite TV | BeijingSatelliteTV.cn | 1080p, 2160p, 576i | 4 |
@@ -212,7 +212,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Liaoning TV | LiaoningTV.cn | 1080p, 576p, 720p | 9 |
 | LLBN TV Chinese | LLBNTVChinese.us | 480p | 1 |
 | Lotus TV | LotusTV.mo | 576i, 720p | 2 |
-| Love Nature | LoveNature.ca | 1080p, 720p | 5 |
+| Love Nature | LoveNature.ca | 1080p, 480i, 720p | 6 |
 | Luxe TV | LuxeTV.lu | 1080p | 1 |
 | Mei Ah Movie Channel | MeiAhMovieChannel.hk | 1080p | 3 |
 | meWATCH LIVE 1 | meWATCHLIVE1.sg | 1080p | 1 |

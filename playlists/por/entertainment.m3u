@@ -14,23 +14,14 @@ https://jmp2.uk/plu-5ff768b6a4c8b80008498610.m3u8
 #EXTINF:-1 tvg-id="Blitstv.br" tvg-name="Blitstv" group-title="Entertainment" tvg-language="por" tvg-quality="480i",Blitstv
 https://stmv1.transmissaodigital.com/blitstv/blitstv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="CaboFrioTV.br" tvg-name="Cabo Frio TV" group-title="Entertainment" tvg-language="por" tvg-quality="720p",Cabo Frio TV
-https://59f2354c05961.streamlock.net:1443/ararutv/_definst_/ararutv/playlist.m3u8
-
 #EXTINF:-1 tvg-id="ChromaTV.br" tvg-name="Chroma TV" group-title="Entertainment" tvg-language="por" tvg-quality="480p",Chroma TV
 https://5c483b9d1019c.streamlock.net/8054/8054/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ConectaMaisTV.br" tvg-name="Conecta Mais TV" group-title="Entertainment" tvg-language="por" tvg-quality="720p",Conecta Mais TV
-http://189.14.239.62:1935/webtv/livestream1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ConectaMaisTV.br" tvg-name="Conecta Mais TV" group-title="Entertainment" tvg-language="por" tvg-quality="720p",Conecta Mais TV
 https://adylnet.streampool.net/10324/live/hls/Conecta/index.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryWorld.us" tvg-name="Discovery World" group-title="Entertainment" tvg-language="por" tvg-quality="720p",Discovery World
 http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8
-
-#EXTINF:-1 tvg-id="ElementalChannel.br" tvg-name="Elemental Channel" group-title="Entertainment" tvg-language="por" tvg-quality="1080p",Elemental Channel
-https://5d82644094cc0.streamlock.net/8116/8116/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ElementalChannel.br" tvg-name="Elemental Channel" group-title="Entertainment" tvg-language="por" tvg-quality="480i",Elemental Channel
 https://stmv1.samcast.com.br/ricardo2194/ricardo2194/playlist.m3u8
@@ -95,20 +86,11 @@ http://15.204.246.24:8080/TNTHD/index.m3u8
 #EXTINF:-1 tvg-id="TVCuruca.br" tvg-name="TV Curuca" group-title="Entertainment" tvg-language="por" tvg-quality="360p",TV Curuca
 https://stmv1.srvif.com/tvcurucasp/tvcurucasp/playlist.m3u8
 
-#EXTINF:-1 tvg-id="TVDigitalBirigui.br" tvg-name="TV Digital Birigui" group-title="Entertainment" tvg-language="por" tvg-quality="640p",TV Digital Birigui
-http://wse01.logicahost.com.br:1935/tvdigitalbirigui/_definst_/tvdigitalbirigui/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TVEmpire.br" tvg-name="TV Empire" group-title="Entertainment" tvg-language="por" tvg-quality="720p",TV Empire
-https://5d82644094cc0.streamlock.net/empiremagazinetv/empiremagazinetv/playlist.m3u8
-
 #EXTINF:-1 tvg-id="TVGRANDENATALHDTVBRASIL.br" tvg-name="TV GRANDE NATAL HDTV BRASIL" group-title="Entertainment" tvg-language="por" tvg-quality="1080p",TV GRANDE NATAL HDTV BRASIL
 http://tvgrandenatalhd.duckdns.org:8080/hls/live.m3u8
 
 #EXTINF:-1 tvg-id="TVMegaBrejo.br" tvg-name="TV Mega Brejo" group-title="Entertainment" tvg-language="por" tvg-quality="1080i",TV Mega Brejo
 https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TVNatal.br" tvg-name="TV Natal" group-title="Entertainment;General;News" tvg-language="por" tvg-quality="1080p",TV Natal
-http://185.228.163.146:8000/play/a01y/index.m3u8
 
 #EXTINF:-1 tvg-id="TVVicosa.br" tvg-name="TV Vicosa" group-title="Entertainment" tvg-language="por" tvg-quality="480p",TV Vicosa
 http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8
@@ -127,7 +109,4 @@ https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvireality.
 
 #EXTINF:-1 tvg-id="UMATV.br" tvg-name="UMA TV" group-title="Entertainment" tvg-language="por" tvg-quality="1080p",UMA TV
 https://umatv.nuvemplay.live/hls/stream.m3u8
-
-#EXTINF:-1 tvg-id="VRTChannel.br" tvg-name="VRT Channel" group-title="Entertainment" tvg-language="por" tvg-quality="720p",VRT Channel
-https://sistemavrt.vrtchannel.tv.br:3473/stream/play.m3u8
 

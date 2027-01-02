@@ -4,7 +4,7 @@
 
 Find free Polish live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**96 channels · 114 stream entries**
+**85 channels · 97 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/pol/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 114 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/all.m3u` |
-| HD | 88 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/hd.m3u` |
-| SD / unknown | 26 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/sd.m3u` |
+| All channels | 97 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/all.m3u` |
+| HD | 77 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/hd.m3u` |
+| SD / unknown | 20 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -25,17 +25,17 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/sports.m3u` |
+| Sports | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/sports.m3u` |
 | Movies | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/movies.m3u` |
 | News | 7 | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/news.m3u` |
 | Music | 4 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/music.m3u` |
-| Kids | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/kids.m3u` |
+| Kids | 6 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/kids.m3u` |
 | Documentary | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/documentary.m3u` |
-| Series | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/series.m3u` |
+| Series | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/series.m3u` |
 | Entertainment | 8 | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/entertainment.m3u` |
 | Auto | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/auto.m3u` |
 | Business | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/business.m3u` |
-| General | 17 | 20 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/general.m3u` |
+| General | 15 | 18 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/general.m3u` |
 | Legislative | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/legislative.m3u` |
 | Religious | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/religious.m3u` |
 | Shop | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/pol/shop.m3u` |
@@ -52,7 +52,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | AXN Black | AXNBlack.us | 576p | 1 |
 | AXN Spin | AXNSpin.hu | 576i | 1 |
 | AXN White | AXNWhite.us | 576p | 1 |
-| BabyFirst | BabyFirst.us | 720p | 1 |
+| BabyFirst | BabyFirst.us | 1080p, 720p | 2 |
 | Bialogardzka Telewizja Kablowa | BialogardzkaTelewizjaKablowa.pl | 1080p | 1 |
 | Bigtime | Bigtime.pl | 720p | 1 |
 | BTB | BTB.pl | 1080p, 720p | 2 |
@@ -76,8 +76,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Grjngo | Grjngo.pl | 720p | 1 |
 | HBO 2 | HBO2.pl | 1080p | 1 |
 | HBO 3 | HBO3.pl | 1080p | 1 |
-| ITVN Europe | ITVNEurope.pl | 576i | 1 |
-| ITVN Extra | ITVNExtra.pl | 576i | 1 |
 | Mango | Mango.pl | 1080p | 1 |
 | Moconomy | Moconomy.pl | 720p | 1 |
 | NewTV | NewTV.pl | 1080p | 2 |
@@ -87,14 +85,10 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Polsat News | PolsatNews.pl | 1080p | 2 |
 | Polsat News 2 | PolsatNews2.pl | 1080p | 1 |
 | Polsat News Polityka | PolsatNewsPolityka.pl | 1080p | 2 |
-| Polsat Rodzina | PolsatRodzina.pl | 1080p | 2 |
-| Polsat Seriale | PolsatSeriale.pl | 1080p | 1 |
-| Polsat Sport 1 | PolsatSport1.pl | 1080p | 2 |
-| Polsat Sport 2 | PolsatSport2.pl | 1080p | 1 |
-| Polsat Sport 3 | PolsatSport3.pl | 1080p | 1 |
+| Polsat Rodzina | PolsatRodzina.pl | 1080p | 1 |
+| Polsat Sport 1 | PolsatSport1.pl | 1080p | 1 |
 | Polsat Viasat History | PolsatViasatHistory.pl | 1080p | 1 |
-| Polsat X | PolsatX.pl | 576i | 1 |
-| Puls 2 | Puls2.pl | 1080p | 3 |
+| Puls 2 | Puls2.pl | 1080p | 2 |
 | RADIO CLUB DJ TV | RADIOCLUBDJTV.pl | 1080p | 1 |
 | Radio RAM | RadioRAM.pl | 1080p | 1 |
 | Radiowa Czworka | RadiowaCzworka.pl | 1080p | 1 |
@@ -119,24 +113,19 @@ Availability is not verified. Use your browser’s Find command to search this t
 | TV Torun | TVTorun.pl | 1080p | 1 |
 | TV Trwam | TVTrwam.pl | 1080p | 1 |
 | TV4 | TV4.pl | 1080p | 1 |
-| TV6 | TV6.pl | 1080p | 1 |
 | TVK SMNT | TVKSMNT.pl | 1080p | 1 |
 | TVK Stella | TVKStella.pl | 576p | 1 |
-| TVN | TVN.pl | 576i, 720p | 2 |
+| TVN | TVN.pl | 720p | 1 |
 | TVN 7 | TVN7.pl | 720p | 1 |
 | TVN Fabula | TVNFabula.pl | 720p | 1 |
 | TVN Style | TVNStyle.pl | 720p | 1 |
 | TVN Turbo | TVNTurbo.pl | 720p | 1 |
 | TVN24 | TVN24.pl | 720p | 1 |
-| TVP Dokument | TVPDokument.pl | 576i | 1 |
-| TVP Historia | TVPHistoria.pl | 1080p | 1 |
-| TVP Info | TVPInfo.pl | 1080p, 576i | 2 |
-| TVP Nauka | TVPNauka.pl | 1080p | 1 |
+| TVP Info | TVPInfo.pl | 576i | 1 |
 | TVP Polonia | TVPPolonia.pl | 576i, 576p | 2 |
-| TVP Rozrywka | TVPRozrywka.pl | 1080p, 576p | 2 |
-| TVP Sport | TVPSport.pl | 1080p, 720p | 2 |
+| TVP Rozrywka | TVPRozrywka.pl | 576p | 1 |
+| TVP Sport | TVPSport.pl | 720p | 1 |
 | TVP1 | TVP1.pl | 1080p | 2 |
-| TVP2 | TVP2.pl | 576i | 1 |
 | TVT | TVT.pl | 720p | 1 |
 | TVT Zgorzelec | TVTZgorzelec.pl | 576p | 1 |
 | Twoja.TV | TwojaTV.pl | 1080p | 2 |

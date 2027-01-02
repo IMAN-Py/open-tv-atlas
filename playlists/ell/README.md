@@ -4,7 +4,7 @@
 
 Find free Greek live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**91 channels · 102 stream entries**
+**90 channels · 101 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/ell/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 102 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/all.m3u` |
+| All channels | 101 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/all.m3u` |
 | HD | 77 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/hd.m3u` |
-| SD / unknown | 25 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/sd.m3u` |
+| SD / unknown | 24 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -29,7 +29,7 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/movies.m3u` |
 | News | 15 | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/news.m3u` |
 | Music | 9 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/music.m3u` |
-| Kids | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/kids.m3u` |
+| Kids | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/kids.m3u` |
 | Entertainment | 6 | 7 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/entertainment.m3u` |
 | Animation | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/animation.m3u` |
 | Culture | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/ell/culture.m3u` |
@@ -67,7 +67,6 @@ Availability is not verified. Use your browser’s Find command to search this t
 | City Channel | CityChannel.cy | 720p | 1 |
 | Corfu Channel | CorfuChannel.gr | 720p | 1 |
 | DELTA TV | DELTATV.gr | 720p | 1 |
-| Disney Channel EMEA | DisneyChannelEMEA.uk | 576p | 1 |
 | EbS | EbS.be | 1080p | 1 |
 | EbS+ | EbSPlus.be | 1080p | 1 |
 | Ecclesia TV | EcclesiaTV.gr | 1080p | 1 |
@@ -118,7 +117,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | RIK HD | RIKHD.cy | 576i | 2 |
 | RIK Sat | RIKSat.cy | 720p | 2 |
 | Samiaki TV | SamiakiTV.gr | 540p | 1 |
-| Sigma TV | SigmaTV.cy | 576p | 1 |
+| Sigma TV | SigmaTV.cy | 480p | 1 |
 | Skai TV | SkaiTV.gr | 720p | 1 |
 | Star Channel | StarChannel.gr | 1080p | 1 |
 | Star Channel International | StarChannelInternational.gr | 1080i, 720p | 2 |

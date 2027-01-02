@@ -454,6 +454,9 @@ https://tv.phil.rocks/live/stream.m3u8
 #EXTINF:-1 tvg-id="ChamameTV.ar" tvg-name="Chamame TV" group-title="Music" tvg-language="spa" tvg-quality="576i",Chamame TV
 https://srv4.zcast.com.br/chamametv/chamametv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="ChamameTV.ar" tvg-name="Chamame TV" group-title="Music" tvg-language="spa" tvg-quality="576i",Chamame TV
+https://vtm1.msinteractiva.com/chamametv/chamametv/playlist.m3u8
+
 #EXTINF:-1 tvg-id="ChocolateFM.cl" tvg-name="Chocolate FM" group-title="Music" tvg-language="spa" tvg-quality="720p",Chocolate FM
 https://5eaccbab48461.streamlock.net:1936/8180/8180/playlist.m3u8
 
@@ -825,9 +828,6 @@ http://91.235.165.117:8001/play/a01e/index.m3u8
 #EXTINF:-1 tvg-id="HappyRadioTV.ua" tvg-name="Happy Radio TV" group-title="Music" tvg-language="eng" tvg-quality="1080p",Happy Radio TV
 https://tv.happyradio.fm/live/index.m3u8
 
-#EXTINF:-1 tvg-id="HappyRadioTV.ua" tvg-name="Happy Radio TV" group-title="Music" tvg-language="eng" tvg-quality="1080p",Happy Radio TV
-https://tv.mediacp.eu:8081/happyradio/index.m3u8
-
 #EXTINF:-1 tvg-id="HareKrsnaMusic.in" tvg-name="Hare Krsna Music" group-title="Music;Religious" tvg-language="hin" tvg-quality="1080p",Hare Krsna Music
 https://d1y1fq5zo7b6pt.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/hkmusic/HKTV/HKMusic/playlist.m3u8
 
@@ -1037,9 +1037,6 @@ https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="KNMusicTV.az" tvg-name="KN Music TV" group-title="Music" tvg-language="aze" tvg-quality="576i",KN Music TV
 https://cdn4.yayin.com.tr/kntv/video.m3u8
 
-#EXTINF:-1 tvg-id="KpopTVPlay.br" tvg-name="KpopTV Play" group-title="Music" tvg-language="kor;por" tvg-quality="576p",KpopTV Play
-https://giatv.bozztv.com/giatv/giatv-kpoptvplay/kpoptvplay/playlist.m3u8
-
 #EXTINF:-1 tvg-id="KpopTVPlay.br" tvg-name="KpopTV Play" group-title="Music" tvg-language="kor;por" tvg-quality="720p",KpopTV Play
 https://live.kpoptv.top/cdn/index.m3u8
 
@@ -1133,20 +1130,11 @@ https://stmv6.voxtvhd.com.br/losangeles/losangeles/playlist.m3u8
 #EXTINF:-1 tvg-id="LoveTV.mk" tvg-name="Love TV" group-title="Music" tvg-language="mkd" tvg-quality="1080p",Love TV
 https://stream.nasatv.com.mk/lovetv/hls/lovetv_live.m3u8
 
-#EXTINF:-1 tvg-id="LRTKlasika.lt" tvg-name="LRT Klasika" group-title="Music" tvg-language="lit" tvg-quality="1080p",LRT Klasika
-https://stream-live.lrt.lt/klasika/master.m3u8
-
-#EXTINF:-1 tvg-id="LRTOpus.lt" tvg-name="LRT Opus" group-title="Music" tvg-language="lit" tvg-quality="1080p",LRT Opus
-https://stream-live.lrt.lt/opus/master.m3u8
-
 #EXTINF:-1 tvg-id="MPlus.sa" tvg-name="M+" group-title="Music" tvg-language="ara" tvg-quality="1080p",M+
 https://orkatv.iptvcdn.tv/mcnc_5s_cdn/ROTANA_MPLUS_30FPS_ABR/playlist.m3u8
 
 #EXTINF:-1 tvg-id="M1.lt" tvg-name="M-1" group-title="Music" tvg-language="lit" tvg-quality="480p",M-1
 https://m-1.data.lt/m-1/smil:m-1.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="M1.ua" tvg-name="M1" group-title="Music" tvg-language="ukr" tvg-quality="1080p",M1
-http://dtv.vol.net.ua/M1-HD/index.m3u8
 
 #EXTINF:-1 tvg-id="m2oTV.it" tvg-name="m2o TV" group-title="Music" tvg-language="ita" tvg-quality="1080p",m2o TV
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/playlist.m3u8
@@ -1186,9 +1174,6 @@ https://live.obslivestream.com/makaomux/index.m3u8
 
 #EXTINF:-1 tvg-id="MakaoTV.do" tvg-name="Makao TV" group-title="Music" tvg-language="spa" tvg-quality="360p",Makao TV
 https://live.obslivestream.com/makaomux/tracks-v2a1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="MarinaTV.kw" tvg-name="Marina TV" group-title="Music" tvg-language="ara" tvg-quality="1080p",Marina TV
-https://ffs.gulfsat.com/Marina-TV-HD/index.m3u8
 
 #EXTINF:-1 tvg-id="MarosvasarhelyiRadioRomania.ro" tvg-name="Marosvasarhelyi Radio Romania" group-title="Music" tvg-language="eng;hun" tvg-quality="576p",Marosvasarhelyi Radio Romania
 https://stream3.srr.ro/live/radio-muresm/playlist.m3u8
@@ -1365,6 +1350,9 @@ https://jmp2.uk/plu-6047fbdbbb776a0007e7f2ff.m3u8
 #EXTINF:-1 tvg-id="MTVBiggestPop.us" tvg-name="MTV Biggest Pop" group-title="Music" tvg-language="eng" tvg-quality="1080p",MTV Biggest Pop
 https://jmp2.uk/plu-65410176770cf1000866bf31.m3u8
 
+#EXTINF:-1 tvg-id="MTVClassic.us" tvg-name="MTV Classic" group-title="Music" tvg-language="eng" tvg-quality="480p",MTV Classic
+http://85.237.89.70:9590/uk-s/MTV-Classic/index.m3u8
+
 #EXTINF:-1 tvg-id="MTVClassic.us" tvg-name="MTV Classic" group-title="Music" tvg-language="eng" tvg-quality="720p",MTV Classic
 https://jmp2.uk/plu-654100b4bdf3cf0008aa49c7.m3u8
 
@@ -1382,6 +1370,9 @@ https://jmp2.uk/plu-62b218fc511d4b00070ddc0c.m3u8
 
 #EXTINF:-1 tvg-id="MTVLive.us" tvg-name="MTV Live" group-title="Music" tvg-language="eng" tvg-quality="1080p",MTV Live
 http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
+
+#EXTINF:-1 tvg-id="MTVLive.us" tvg-name="MTV Live" group-title="Music" tvg-language="eng" tvg-quality="720p",MTV Live
+http://85.237.89.70:9590/uk-s/MTV-Live-HD/index.m3u8
 
 #EXTINF:-1 tvg-id="MTVSpankinNew.us" tvg-name="MTV Spankin' New" group-title="Music" tvg-language="eng" tvg-quality="1080p",MTV Spankin' New
 https://jmp2.uk/plu-5d14fdb8ca91eedee1633117.m3u8
@@ -2287,6 +2278,9 @@ https://w6oy7x7jlxrg-hls-live.5centscdn.com/MandETV/955ad3298db330b5ee880c2c9e6f
 https://tvcosta.gleeze.com/memfs/4d48db09-0b1e-4803-8da7-22be388bdd7e.m3u8
 
 #EXTINF:-1 tvg-id="ShansonTV.ru" tvg-name="Shanson TV" group-title="Music" tvg-language="rus" tvg-quality="576p",Shanson TV
+http://85.237.89.70:9590/uk-s/MTV-Club/index.m3u8
+
+#EXTINF:-1 tvg-id="ShansonTV.ru" tvg-name="Shanson TV" group-title="Music" tvg-language="rus" tvg-quality="576p",Shanson TV
 http://catchup.videoline.ru/shanson/index.m3u8
 
 #EXTINF:-1 tvg-id="ShansonTV.ru" tvg-name="Shanson TV" group-title="Music" tvg-language="rus" tvg-quality="512p",Shanson TV
@@ -2609,9 +2603,6 @@ https://streamer103.neterra.tv/tiankov-folk/live.m3u8
 
 #EXTINF:-1 tvg-id="TiankovOrientFolk.bg" tvg-name="Tiankov Orient Folk" group-title="Music" tvg-language="bul" tvg-quality="576p",Tiankov Orient Folk
 https://streamer103.neterra.tv/tiankov-orient/live.m3u8
-
-#EXTINF:-1 tvg-id="TikTokRadioBrasil.br" tvg-name="TikTok Radio Brasil" group-title="Music" tvg-language="por" tvg-quality="1080p",TikTok Radio Brasil
-https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992529
 
 #EXTINF:-1 tvg-id="TikTokRadioBrasil.br" tvg-name="TikTok Radio Brasil" group-title="Music" tvg-language="por" tvg-quality="720p",TikTok Radio Brasil
 https://jmp2.uk/plu-63dac32bda711800088a2ba3.m3u8
@@ -3081,6 +3072,9 @@ https://hls.botflix.tv/vh010/index.m3u8
 
 #EXTINF:-1 tvg-id="VH1.us" tvg-name="VH1" group-title="Music" tvg-language="eng" tvg-quality="1080p",VH1
 http://23.237.104.106:8080/USA_VH1/index.m3u8
+
+#EXTINF:-1 tvg-id="VH1.us" tvg-name="VH1" group-title="Music" tvg-language="eng" tvg-quality="1080p",VH1
+http://85.237.89.70:9590/uk-s/VH1/index.m3u8
 
 #EXTINF:-1 tvg-id="VideoMixTV.us" tvg-name="Video Mix TV" group-title="Music" tvg-language="eng" tvg-quality="1080p",Video Mix TV
 https://2-fss-2.streamhoster.com/pl_118/206436-3189488-1/playlist.m3u8

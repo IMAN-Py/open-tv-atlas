@@ -4,7 +4,7 @@
 
 Browse live comedy channels from the iptv-org collection. Use the worldwide M3U playlist or choose a language below. English appears first, followed by Farsi, then the other available languages.
 
-**146 channels · 247 stream entries**
+**145 channels · 246 stream entries**
 
 ## All languages
 
@@ -18,7 +18,7 @@ https://iman-py.github.io/open-tv-atlas/categories/comedy.m3u
 
 | Language | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| [English](../playlists/eng/README.md) | 80 | 167 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/comedy.m3u` |
+| [English](../playlists/eng/README.md) | 81 | 168 | `https://iman-py.github.io/open-tv-atlas/playlists/eng/comedy.m3u` |
 | [فارسی · Farsi / Persian](../playlists/fas/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/fas/comedy.m3u` |
 | [Arabic](../playlists/ara/README.md) | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/ara/comedy.m3u` |
 | [Bulgarian](../playlists/bul/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/bul/comedy.m3u` |
@@ -32,7 +32,7 @@ https://iman-py.github.io/open-tv-atlas/categories/comedy.m3u
 | [Latin](../playlists/lat/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/lat/comedy.m3u` |
 | [Norwegian](../playlists/nor/README.md) | 14 | 14 | `https://iman-py.github.io/open-tv-atlas/playlists/nor/comedy.m3u` |
 | [Panjabi](../playlists/pan/README.md) | 1 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/pan/comedy.m3u` |
-| [Portuguese](../playlists/por/README.md) | 11 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/por/comedy.m3u` |
+| [Portuguese](../playlists/por/README.md) | 9 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/por/comedy.m3u` |
 | [Romanian](../playlists/ron/README.md) | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/ron/comedy.m3u` |
 | [Russian](../playlists/rus/README.md) | 10 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/rus/comedy.m3u` |
 | [Slovak](../playlists/slk/README.md) | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/slk/comedy.m3u` |

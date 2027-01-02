@@ -4,7 +4,7 @@
 
 Find free Hungarian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**163 channels · 182 stream entries**
+**163 channels · 184 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,9 +14,9 @@ https://iman-py.github.io/open-tv-atlas/playlists/hun/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 182 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/all.m3u` |
-| HD | 59 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/hd.m3u` |
-| SD / unknown | 123 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/sd.m3u` |
+| All channels | 184 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/all.m3u` |
+| HD | 60 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/hd.m3u` |
+| SD / unknown | 124 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -29,8 +29,8 @@ Each list combines this language with a source category. Counts are stream entri
 | Movies | 13 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/movies.m3u` |
 | News | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/news.m3u` |
 | Music | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/music.m3u` |
-| Kids | 11 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/kids.m3u` |
-| Documentary | 7 | 11 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/documentary.m3u` |
+| Kids | 11 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/kids.m3u` |
+| Documentary | 7 | 12 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/documentary.m3u` |
 | Series | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/series.m3u` |
 | Entertainment | 13 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/entertainment.m3u` |
 | Animation | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/hun/animation.m3u` |
@@ -61,7 +61,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | ATV | ATV.hu | 160p, 360p, 576i | 3 |
 | ATV Spirit | ATVSpirit.hu | 360p, 576i | 2 |
 | AXN CEE | AXNCEE.es | 576i | 1 |
-| BabyFirst | BabyFirst.us | 720p | 1 |
+| BabyFirst | BabyFirst.us | 1080p, 720p | 2 |
 | Bajai TV | BajaiTV.hu | 720p | 1 |
 | Balaton TV | BalatonTV.hu | 432p | 1 |
 | BBC Earth | BBCEarth.uk | 576i | 1 |
@@ -126,7 +126,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Komlos TV | KomlosTV.hu | 1080p | 1 |
 | Liceum TV | LiceumTV.hu | 576p | 1 |
 | Life TV | LifeTV.hu | 576i | 1 |
-| Love Nature | LoveNature.ca | 1080p, 720p | 5 |
+| Love Nature | LoveNature.ca | 1080p, 480i, 720p | 6 |
 | Loverseny kozvetites | Loversenykozvetites.hu | 420p | 1 |
 | M1 | M1.hu | 1080i | 1 |
 | M2 | M2.hu | 1080p | 1 |

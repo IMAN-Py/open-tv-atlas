@@ -5,9 +5,6 @@ https://acheloostv.streamings.gr/live/stream/index.m3u8
 #EXTINF:-1 tvg-id="AlertTV.gr" tvg-name="Alert TV" group-title="News" tvg-language="ell" tvg-quality="576p",Alert TV
 https://itv.streams.ovh/ALEERT/ALEERT/playlist.m3u8
 
-#EXTINF:-1 tvg-id="DisneyChannelEMEA.uk" tvg-name="Disney Channel EMEA" group-title="Kids" tvg-language="ara;ell;eng" tvg-quality="576p",Disney Channel EMEA
-http://5.57.74.130/Disney/index.m3u8
-
 #EXTINF:-1 tvg-id="EgnatiaTV.gr" tvg-name="Egnatia TV" group-title="News" tvg-language="ell" tvg-quality="576p",Egnatia TV
 https://video.streams.ovh:1936/egnatiatv/egnatiatv/index.m3u8
 
@@ -62,7 +59,7 @@ https://l6.cloudskep.com/rikct/rikhd/playlist.m3u8
 #EXTINF:-1 tvg-id="SamiakiTV.gr" tvg-name="Samiaki TV" group-title="Uncategorized" tvg-language="ell" tvg-quality="540p",Samiaki TV
 http://live.cast-control.eu:1935/samiaki/samiaki/playlist.m3u8
 
-#EXTINF:-1 tvg-id="SigmaTV.cy" tvg-name="Sigma TV" group-title="Uncategorized" tvg-language="ell" tvg-quality="576p",Sigma TV
+#EXTINF:-1 tvg-id="SigmaTV.cy" tvg-name="Sigma TV" group-title="Uncategorized" tvg-language="ell" tvg-quality="480p",Sigma TV
 https://sl2.sigmatv.com/hls/live.m3u8
 
 #EXTINF:-1 tvg-id="TVCreta.gr" tvg-name="TV Creta" group-title="Uncategorized" tvg-language="ell" tvg-quality="540p",TV Creta

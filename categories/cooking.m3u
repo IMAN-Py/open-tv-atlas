@@ -104,6 +104,9 @@ https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out
 #EXTINF:-1 tvg-id="FoodNetwork.ro" tvg-name="Food Network" group-title="Cooking" tvg-language="eng" tvg-quality="576i",Food Network
 https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/travil/usergenjc20r4rnd.m3u8
 
+#EXTINF:-1 tvg-id="FoodNetwork.uk" tvg-name="Food Network" group-title="Cooking" tvg-language="eng" tvg-quality="576p",Food Network
+http://85.237.89.70:9590/uk-s/Food-Network/index.m3u8
+
 #EXTINF:-1 tvg-id="FoodNetwork.us" tvg-name="Food Network" group-title="Cooking" tvg-language="eng" tvg-quality="720p",Food Network
 http://212.5.144.156:8080/foodnetwork/index.m3u8
 
@@ -199,6 +202,9 @@ https://jmp2.uk/plu-5ddf930548ff9b00090d5686.m3u8
 
 #EXTINF:-1 tvg-id="PlutoTVKFOOD.us" tvg-name="Pluto TV KFOOD" group-title="Cooking;Lifestyle" tvg-language="por" tvg-quality="720p",Pluto TV KFOOD
 https://jmp2.uk/plu-633ee9ba83c08f00076b60a6.m3u8
+
+#EXTINF:-1 tvg-id="PNCFood.eg" tvg-name="PNC Food" group-title="Cooking" tvg-language="ara" tvg-quality="576p",PNC Food
+http://185.9.2.18/chid_367/index.m3u8
 
 #EXTINF:-1 tvg-id="RecipeTV.us" tvg-name="Recipe.TV" group-title="Cooking" tvg-language="eng" tvg-quality="720p",Recipe.TV
 https://a-cdn.klowdtv.com/live2/recipetv_720p/playlist.m3u8

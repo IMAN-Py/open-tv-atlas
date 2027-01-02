@@ -59,6 +59,9 @@ https://jmp2.uk/plu-6176fd25e83a5f0007a464c9.m3u8
 #EXTINF:-1 tvg-id="BTV.ug" tvg-name="BTV" group-title="Entertainment" tvg-language="eng" tvg-quality="480p",BTV
 https://streamfi-alphadgtl1.zettawiseroutes.com:8181/hls/stream.m3u8
 
+#EXTINF:-1 tvg-id="Challenge.uk" tvg-name="Challenge" group-title="Entertainment" tvg-language="eng" tvg-quality="576p",Challenge
+http://85.237.89.70:9590/uk-s/Challenge-HD/index.m3u8
+
 #EXTINF:-1 tvg-id="Channel200.nz" tvg-name="Channel 200" group-title="Entertainment" tvg-language="eng" tvg-quality="540p",Channel 200
 https://d1jlnqid3sfc6m.cloudfront.net/out/v1/3fc2254c865a457c8d7fbbce227a2aae/index.m3u8
 
@@ -108,6 +111,9 @@ https://sr-live-weigel1.akamaized.net/out/v1/ec1a82ca1e6b438daf35445bfbec9ad8/in
 https://jmp2.uk/plu-613260e4bdb71c00070d63fa.m3u8
 
 #EXTINF:-1 tvg-id="More4.uk" tvg-name="More4" group-title="Entertainment" tvg-language="eng" tvg-quality="576p",More4
+http://85.237.89.70:9590/uk-s/More-4-HD/index.m3u8
+
+#EXTINF:-1 tvg-id="More4.uk" tvg-name="More4" group-title="Entertainment" tvg-language="eng" tvg-quality="576p",More4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://olsp.live.dash.c4assets.com
 https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(m4)/manifest_sd.mpd
@@ -152,6 +158,9 @@ https://jmp2.uk/plu-5d8bf0b06d2d855ee15115e3.m3u8
 
 #EXTINF:-1 tvg-id="PlutoTVReality.us" tvg-name="Pluto TV Reality" group-title="Entertainment" tvg-language="eng" tvg-quality="480i",Pluto TV Reality
 https://jmp2.uk/plu-69fa3faab9c0f0d444e64de3.m3u8
+
+#EXTINF:-1 tvg-id="Pop.us" tvg-name="Pop" group-title="Entertainment" tvg-language="eng" tvg-quality="480i",Pop
+http://85.237.89.70:9590/uk-s/POP/index.m3u8
 
 #EXTINF:-1 tvg-id="RTNBDivertissement.bi" tvg-name="RTNB Divertissement" group-title="Entertainment" tvg-language="eng;fra;run;swa" tvg-quality="576i",RTNB Divertissement
 https://tv2-stream.rtnb.bi/hls/master.m3u8
@@ -203,6 +212,9 @@ https://rpn.bozztv.com/gusa/gusa-TVSFlashback/index.m3u8
 
 #EXTINF:-1 tvg-id="TVSVintageNetwork.us" tvg-name="TVS Vintage Network" group-title="Entertainment" tvg-language="eng" tvg-quality="360p",TVS Vintage Network
 https://rpn.bozztv.com/gusa/gusa-tvsvintage/index.m3u8
+
+#EXTINF:-1 tvg-id="UGold.uk" tvg-name="U&Gold" group-title="Entertainment" tvg-language="eng" tvg-quality="576p",U&Gold
+http://85.237.89.70:9590/uk-s/Gold/index.m3u8
 
 #EXTINF:-1 tvg-id="WWONTVChannel48.us" tvg-name="WWON-TV Channel 48" group-title="Entertainment" tvg-language="eng" tvg-quality="480i",WWON-TV Channel 48
 https://tv2.fastcast4u.com:3943/stream/play.m3u8

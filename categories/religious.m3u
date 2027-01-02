@@ -828,9 +828,6 @@ https://hls-m9hrfayq-livepush.akamaized.net/live_cdn/nsxlDfnVmUyEy/eme2QCj5oX02c
 #EXTINF:-1 tvg-id="CNA.dz" tvg-name="CNA" group-title="Religious" tvg-language="ara;fra" tvg-quality="360p",CNA
 https://live.creacast.com/cna/smil:cna.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="CNA.dz" tvg-name="CNA" group-title="Religious" tvg-language="ara;fra" tvg-quality="360p",CNA
-https://live.creacast.com/cna/stream/playlist.m3u8
-
 #EXTINF:-1 tvg-id="ConectadosconDios.gt" tvg-name="Conectados con Dios" group-title="Religious" tvg-language="spa" tvg-quality="480i",Conectados con Dios
 https://cdn.oktvus.com/ConectadoConDios/tracks-v2a1/mono.ts.m3u8
 
@@ -1297,9 +1294,6 @@ https://oqgdrb8my4rm-hls-live.5centscdn.com/GNF02/bcea197d8b00f79cb716c6288a8610
 #EXTINF:-1 tvg-id="GNNTV.jm" tvg-name="GNN TV" group-title="Religious" tvg-language="eng" tvg-quality="1080p",GNN TV
 https://na.linear.zype.com/bf94f9f4-383c-40e0-9d49-279a4f33ab8d/f29b8836-d990-4c8d-b421-192a8f43edc4-zype/live.m3u8
 
-#EXTINF:-1 tvg-id="GodStandsKidsClubTV.pk" tvg-name="God Stands Kids Club TV" group-title="Kids;Religious" tvg-language="ara" tvg-quality="480i",God Stands Kids Club TV
-https://online.godstands.tv:5443/WebRTCApp/streams/KidsArabic.m3u8
-
 #EXTINF:-1 tvg-id="GodStandsKidsClubTV.pk" tvg-name="God Stands Kids Club TV" group-title="Kids;Religious" tvg-language="zho" tvg-quality="480i",God Stands Kids Club TV
 https://online.godstands.tv:5443/WebRTCApp/streams/KidsChinese.m3u8
 
@@ -1308,9 +1302,6 @@ https://online.godstands.tv:5443/WebRTCApp/streams/KidsUrdu.m3u8
 
 #EXTINF:-1 tvg-id="GodStandsKidsClubTV.pk" tvg-name="God Stands Kids Club TV" group-title="Kids;Religious" tvg-language="eng" tvg-quality="480i",God Stands Kids Club TV
 https://online.godstands.tv:5443/WebRTCApp/streams/kidsenglish.m3u8
-
-#EXTINF:-1 tvg-id="GodStandsTV.pk" tvg-name="God Stands TV" group-title="Religious" tvg-language="ara" tvg-quality="480i",God Stands TV
-https://online.godstands.tv:5443/WebRTCApp/streams/Arabic.m3u8
 
 #EXTINF:-1 tvg-id="GodStandsTV.pk" tvg-name="God Stands TV" group-title="Religious" tvg-language="eng" tvg-quality="480i",God Stands TV
 https://online.godstands.tv:5443/WebRTCApp/streams/EnglishStreaming.m3u8
@@ -1953,9 +1944,6 @@ https://brightstar-hislight-pull-secure.akamaized.net/brightstarhislight/stream.
 #EXTINF:-1 tvg-id="LLBNHisWord.us" tvg-name="LLBN His Word" group-title="Religious" tvg-language="eng" tvg-quality="720p",LLBN His Word
 https://brightstar-hisword-pull-secure.akamaized.net/brightstarhisword/stream.m3u8
 
-#EXTINF:-1 tvg-id="LLBNTVArabic.us" tvg-name="LLBN TV Arabic" group-title="Religious" tvg-language="ara" tvg-quality="480p",LLBN TV Arabic
-https://brightstar-arabic-pull-secure.akamaized.net/brightstararabic/stream.m3u8
-
 #EXTINF:-1 tvg-id="LLBNTVChinese.us" tvg-name="LLBN TV Chinese" group-title="Religious" tvg-language="zho" tvg-quality="480p",LLBN TV Chinese
 https://brightstar-chinese-pull-secure.akamaized.net/brightstarchinese/stream.m3u8
 
@@ -2389,9 +2377,6 @@ https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=15811
 #EXTINF:-1 tvg-id="NRBTV.us" tvg-name="NRBTV" group-title="Religious" tvg-language="eng" tvg-quality="480p",NRBTV
 https://uni6rtmp.tulix.tv/nrbnetwork/myStream.sdp/playlist.m3u8
 
-#EXTINF:-1 tvg-id="NuevoTiempo.br" tvg-name="Nuevo Tiempo" group-title="Religious" tvg-language="spa" tvg-quality="720p",Nuevo Tiempo
-https://stream.live.novotempo.com/tv/smil:tvnuevotiempo.smil/playlist.m3u8
-
 #EXTINF:-1 tvg-id="NuevoTiempoTV.cl" tvg-name="Nuevo Tiempo TV" group-title="Religious" tvg-language="spa" tvg-quality="1080p",Nuevo Tiempo TV
 http://190.181.61.93:8000/play/a00o/index.m3u8
 
@@ -2638,9 +2623,6 @@ https://copacoradios.desdeparaguay.net/rcctv/rcctv/playlist.m3u8?admin=nacion
 #EXTINF:-1 tvg-id="RealLifeNetwork.us" tvg-name="Real Life Network" group-title="Religious" tvg-language="eng" tvg-quality="1080p",Real Life Network
 https://300abc84139140e9b7942f8bfa6edc1a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1170-REALLIFENETWORK-FREECAST/mt/freecast/1170/hls/master/playlist.m3u8
 
-#EXTINF:-1 tvg-id="RedeGospel.br" tvg-name="Rede Gospel" group-title="Religious" tvg-language="por" tvg-quality="720p",Rede Gospel
-http://45.177.114.115/REDE_GOSPEL/index.m3u8
-
 #EXTINF:-1 tvg-id="RedeGospel.br" tvg-name="Rede Gospel" group-title="Religious" tvg-language="por" tvg-quality="1080p",Rede Gospel
 https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8
 
@@ -2652,9 +2634,6 @@ https://radiosnet.site/hls/redeimpactogospeltv/redeimpactogospeltv.m3u8
 
 #EXTINF:-1 tvg-id="RedeSeculo21.br" tvg-name="Rede Seculo 21" group-title="Religious" tvg-language="por" tvg-quality="720p",Rede Seculo 21
 http://186.219.52.187/seculo21/index.m3u8
-
-#EXTINF:-1 tvg-id="RedeVida.br" tvg-name="Rede Vida" group-title="Religious" tvg-language="por" tvg-quality="720p",Rede Vida
-http://170.84.165.204/REDEVIDA_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="RedeVida.br" tvg-name="Rede Vida" group-title="Religious" tvg-language="por" tvg-quality="720p",Rede Vida
 http://186.219.52.187/rede_vida/index.m3u8
@@ -2679,12 +2658,6 @@ https://5e85d90130e77.streamlock.net/6006/6006/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RiddimHopeTV.tt" tvg-name="Riddim & Hope TV" group-title="Religious" tvg-language="eng" tvg-quality="720p",Riddim & Hope TV
 https://6zklxwavdw9b-hls-live.5centscdn.com/RIDDIMNHOPE/0954119dc19d9003dd5f4bb37b3f559e.sdp/playlist.m3u8
-
-#EXTINF:-1 tvg-id="RITTV.br" tvg-name="RIT TV" group-title="Religious" tvg-language="por" tvg-quality="720p",RIT TV
-http://170.84.165.204/RIT_TV/index.m3u8
-
-#EXTINF:-1 tvg-id="RITTV.br" tvg-name="RIT TV" group-title="Religious" tvg-language="por" tvg-quality="720p",RIT TV
-http://45.177.114.115/RIT_TV/index.m3u8
 
 #EXTINF:-1 tvg-id="RITTV.br" tvg-name="RIT TV" group-title="Religious" tvg-language="por" tvg-quality="1080p",RIT TV
 https://acesso.ecast.site:3648/live/ritlive.m3u8
@@ -3160,9 +3133,6 @@ https://api.albayane.ci/streams/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TVAparecida.br" tvg-name="TV Aparecida" group-title="Religious" tvg-language="por" tvg-quality="720p",TV Aparecida
 http://170.83.16.50/TV_APARECIDA/index.m3u8
 
-#EXTINF:-1 tvg-id="TVAparecida.br" tvg-name="TV Aparecida" group-title="Religious" tvg-language="por" tvg-quality="720p",TV Aparecida
-http://45.177.114.115/TV_APARECIDA_HD/index.m3u8
-
 #EXTINF:-1 tvg-id="TVAparecida.br" tvg-name="TV Aparecida" group-title="Religious" tvg-language="por" tvg-quality="1080p",TV Aparecida
 https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8
 
@@ -3178,17 +3148,11 @@ http://170.83.16.50/TV_EVANGELIZAR/index.m3u8
 #EXTINF:-1 tvg-id="TVEvangelizar.br" tvg-name="TV Evangelizar" group-title="Religious" tvg-language="por" tvg-quality="720p",TV Evangelizar
 http://186.219.52.187/tv_evangelizar/index.m3u8
 
-#EXTINF:-1 tvg-id="TVEvangelizar.br" tvg-name="TV Evangelizar" group-title="Religious" tvg-language="por" tvg-quality="480p",TV Evangelizar
-https://5f593df7851db.streamlock.net/evangelizar/tv/playlist.m3u8
-
 #EXTINF:-1 tvg-id="TVFamille.mq" tvg-name="TV Famille" group-title="Family;Religious" tvg-language="fra" tvg-quality="720p",TV Famille
 https://streamer1.streamhost.org/salive/GMItvfh/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TVGetsemani.sv" tvg-name="TV Getsemani" group-title="Religious" tvg-language="spa" tvg-quality="720p",TV Getsemani
 https://serversv.com:8080/hls/tvgetsemani.m3u8
-
-#EXTINF:-1 tvg-id="TVGideoes.br" tvg-name="TV Gideoes" group-title="Religious" tvg-language="por" tvg-quality="1080p",TV Gideoes
-https://streaming01.zas.media/gideoes/programacao/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TVHram.rs" tvg-name="TV Hram" group-title="Religious" tvg-language="srp" tvg-quality="576p",TV Hram
 https://vod1.laki.eu/live/hram/index.m3u8

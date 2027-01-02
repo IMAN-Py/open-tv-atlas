@@ -50,14 +50,6 @@ https://5857db5306b83.streamlock.net/antennevorarlberg-live/mp4:livestream/playl
 #EXTINF:-1 tvg-id="ARDalpha.de" tvg-name="ARD-alpha" group-title="Education" tvg-language="deu" tvg-quality="720p",ARD-alpha
 https://brlive-lh.akamaihd.net/i/bralpha_germany@119899/master.m3u8
 
-#EXTINF:-1 tvg-id="ARDalpha.de" tvg-name="ARD-alpha" group-title="Education" tvg-language="deu" tvg-quality="720p",ARD-alpha
-https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
-
-#EXTINF:-1 tvg-id="ARDalpha.de" tvg-name="ARD-alpha" group-title="Education" tvg-language="deu" tvg-quality="576p",ARD-alpha
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 17:; SM-S936B Build/CP2A.260605.016; wv) AppleWebKit/537.36 (KHTML,like Gecko) Verslon/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=mcdr.br.de
-https://mcdn.br.de/br/fs/ard_alpha/hls/de/master540p1600.m3u8
-
 #EXTINF:-1 tvg-id="AristoTV.de" tvg-name="Aristo TV" group-title="Uncategorized" tvg-language="deu" tvg-quality="360p",Aristo TV
 https://ma.anixa.tv/clips/stream/aristo/index.m3u8
 
@@ -92,6 +84,9 @@ http://46.244.99.71:8181/stream/50/index.m3u8
 
 #EXTINF:-1 tvg-id="BabyFirst.us" tvg-name="BabyFirst" group-title="Kids" tvg-language="ara;deu;eng;fra;heb;hun;jpn;kor;pol;por;ron;rus;spa;tur;zho" tvg-quality="720p",BabyFirst
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
+
+#EXTINF:-1 tvg-id="BabyFirst.us" tvg-name="BabyFirst" group-title="Kids" tvg-language="ara;deu;eng;fra;heb;hun;jpn;kor;pol;por;ron;rus;spa;tur;zho" tvg-quality="1080p",BabyFirst
+https://sxcce.dpdns.org/live/31952.m3u8
 
 #EXTINF:-1 tvg-id="BadenTV.de" tvg-name="Baden TV" group-title="General" tvg-language="deu" tvg-quality="1080p",Baden TV
 http://badentv-stream2.siebnich.info/rtplive/btv.stream/live.m3u8
@@ -312,6 +307,11 @@ https://dash4.antik.sk/live/test_hr_tizen/playlist.m3u8
 
 #EXTINF:-1 tvg-id="hrfernsehen.de" tvg-name="hr-fernsehen" group-title="General" tvg-language="deu" tvg-quality="576p",hr-fernsehen
 #EXTVLCOPT:http-user-agent=Mozlla/5.0 (Linux, Android 17; SM-S9368 Build/CP2A.260605.016; wv) AppleWebKit/537.36 (KHTML, lke Gecko) Version/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://hr-live.ard-mcdn.de
+https://hr-live.ard-mcdn.de/hr/live/hls/de/master.m3u8
+
+#EXTINF:-1 tvg-id="hrfernsehen.de" tvg-name="hr-fernsehen" group-title="General" tvg-language="deu" tvg-quality="576p",hr-fernsehen
+#EXTVLCOPT:http-user-agent=Mozlla/5.0 (Linux, Android 17; SM-S9368 Build/CP2A.260605.016; wv) AppleWebKit/537.36 (KHTML, lke Gecko) Version/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=hr-live.ard-mcdn.de
 https://hr-live.ard-mcdn.de/hr/live/hls/de/master540p1600.m3u8
 
@@ -380,6 +380,11 @@ https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8
 
 #EXTINF:-1 tvg-id="KiKA.de" tvg-name="KiKA" group-title="Kids" tvg-language="deu" tvg-quality="576p",KiKA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 17; SM-S936B Build/CP2A.260605.016; ww) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://kika-live.ard-mcdn.de
+https://kika-live.ard-mcdn.de/kika/live/hls/de/master.m3u8
+
+#EXTINF:-1 tvg-id="KiKA.de" tvg-name="KiKA" group-title="Kids" tvg-language="deu" tvg-quality="576p",KiKA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 17; SM-S936B Build/CP2A.260605.016; ww) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=kika-live.ard-mcdn.de
 https://kika-live.ard-mcdn.de/kika/live/hls/de/master540p1600.m3u8
 
@@ -440,6 +445,11 @@ https://mdr-live.ard-mcdn.de/mdr/live/hls/de/master360p1200.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=mdr-live.ard-mcdn.de
 https://mdr-live.ard-mcdn.de/mdr/sa/hls/de/master360p1200.m3u8
+
+#EXTINF:-1 tvg-id="MDRFernsehen.de" tvg-name="MDR Fernsehen" group-title="General" tvg-language="deu" tvg-quality="576p",MDR Fernsehen
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://mdr-live.ard-mcdn.de
+https://mdr-live.ard-mcdn.de/mdr/th/hls/de/master.m3u8
 
 #EXTINF:-1 tvg-id="MDRFernsehen.de" tvg-name="MDR Fernsehen" group-title="General" tvg-language="deu" tvg-quality="360p",MDR Fernsehen
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
@@ -656,10 +666,10 @@ https://s.ok54.de/ott/webstream/tv/webstream_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="Okto.at" tvg-name="Okto" group-title="General" tvg-language="deu" tvg-quality="1080p",Okto
 https://cdn3.wowza.com/1/MHFtazJReW5rOFhP/N2NWNDZ2/hls/live/playlist.m3u8
 
-#EXTINF:-1 tvg-id="One.de" tvg-name="One" group-title="Entertainment" tvg-language="deu" tvg-quality="360p",One
+#EXTINF:-1 tvg-id="One.de" tvg-name="One" group-title="Entertainment" tvg-language="deu" tvg-quality="576p",One
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=mcdn-one.ard.de
-https://mcdn-one.ard.de/ardone/hls/master-360p-1200.m3u8
+#EXTVLCOPT:http-referrer=https://mcdn-one.ard.de
+https://mcdn-one.ard.de/ardone/hls/master.m3u8
 
 #EXTINF:-1 tvg-id="OneAdria.de" tvg-name="One Adria" group-title="Music" tvg-language="deu" tvg-quality="576i",One Adria
 https://oneadriaapp.b-cdn.net/1080p/index.m3u8
@@ -1077,9 +1087,6 @@ https://mcdn.swr.de/swr/swrrpd/master540p-1600.m3u8
 
 #EXTINF:-1 tvg-id="SWRFernsehenRheinlandPfalz.de" tvg-name="SWR Fernsehen Rheinland-Pfalz" group-title="Uncategorized" tvg-language="deu" tvg-quality="720p",SWR Fernsehen Rheinland-Pfalz
 https://swrrpd-hls.akamaized.net/hls/live/2018676/swrrpd/master.m3u8
-
-#EXTINF:-1 tvg-id="tagesschau24.de" tvg-name="tagesschau24" group-title="Uncategorized" tvg-language="deu" tvg-quality="720p",tagesschau24
-https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
 
 #EXTINF:-1 tvg-id="TakeshisCastle.de" tvg-name="Takeshi's Castle" group-title="Comedy" tvg-language="deu" tvg-quality="720p",Takeshi's Castle
 https://jmp2.uk/plu-6054a9f4bc8a5f000771504c.m3u8

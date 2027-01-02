@@ -277,9 +277,6 @@ http://178.134.1.158:8081/doktor/index.m3u8
 #EXTINF:-1 tvg-id="DocuBox.nl" tvg-name="DocuBox" group-title="Documentary" tvg-language="rus" tvg-quality="576i",DocuBox
 http://194.213.121.1:4321/udp/228.0.0.226:1234
 
-#EXTINF:-1 tvg-id="DocuBox.nl" tvg-name="DocuBox" group-title="Documentary" tvg-language="rus" tvg-quality="576i",DocuBox
-http://dtv.vol.net.ua/DOCUBOX-HD/index.m3u8
-
 #EXTINF:-1 tvg-id="Domkino.ru" tvg-name="Dom kino" group-title="Movies" tvg-language="rus" tvg-quality="576p",Dom kino
 http://185.121.1.163:8083/DomKino/index.m3u8
 
@@ -493,6 +490,9 @@ http://lifetv.bitflip.ee/live/stream1_1/index.m3u8
 
 #EXTINF:-1 tvg-id="LifeTV.ee" tvg-name="Life TV" group-title="Religious" tvg-language="rus" tvg-quality="432p",Life TV
 https://lifetv.bitflip.ee/live/stream1.m3u8
+
+#EXTINF:-1 tvg-id="LoveNature.ca" tvg-name="Love Nature" group-title="Documentary" tvg-language="bul;ces;eng;hun;rus;spa;tur;zho" tvg-quality="480i",Love Nature
+https://one.st23.lol/hls/lovenature/index.m3u8
 
 #EXTINF:-1 tvg-id="Lugansk24.ua" tvg-name="Lugansk 24" group-title="General" tvg-language="rus" tvg-quality="576p",Lugansk 24
 https://streaming.televizor-24-tochka.ru/live/29.m3u8
@@ -1290,6 +1290,9 @@ http://45.195.139.56:8000/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Seven.ru" tvg-name="Seven" group-title="Uncategorized" tvg-language="rus" tvg-quality="576p",Seven
 http://31.148.48.15/7TV/index.m3u8
+
+#EXTINF:-1 tvg-id="ShansonTV.ru" tvg-name="Shanson TV" group-title="Music" tvg-language="rus" tvg-quality="576p",Shanson TV
+http://85.237.89.70:9590/uk-s/MTV-Club/index.m3u8
 
 #EXTINF:-1 tvg-id="ShansonTV.ru" tvg-name="Shanson TV" group-title="Music" tvg-language="rus" tvg-quality="576p",Shanson TV
 http://catchup.videoline.ru/shanson/index.m3u8

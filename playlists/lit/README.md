@@ -4,7 +4,7 @@
 
 Find free Lithuanian live TV playlist URLs for M3U-compatible players such as VLC and TiviMate. Choose all channels, HD, SD, or a category below. Playlist links are refreshed daily from iptv-org; individual streams may be unavailable or region restricted.
 
-**15 channels · 15 stream entries**
+**10 channels · 10 stream entries**
 
 Copy this URL into the M3U URL field of your player:
 
@@ -14,8 +14,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/lit/all.m3u
 
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
-| All channels | 15 | `https://iman-py.github.io/open-tv-atlas/playlists/lit/all.m3u` |
-| HD | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/lit/hd.m3u` |
+| All channels | 10 | `https://iman-py.github.io/open-tv-atlas/playlists/lit/all.m3u` |
+| HD | 8 | `https://iman-py.github.io/open-tv-atlas/playlists/lit/hd.m3u` |
 | SD / unknown | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/lit/sd.m3u` |
 
 <a id="categories"></a>
@@ -25,13 +25,11 @@ Each list combines this language with a source category. Counts are stream entri
 
 | Category | Channels | Entries | Copy this URL |
 | --- | ---: | ---: | --- |
-| Sports | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/lit/sports.m3u` |
-| News | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/lit/news.m3u` |
-| Music | 5 | 5 | `https://iman-py.github.io/open-tv-atlas/playlists/lit/music.m3u` |
+| News | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/lit/news.m3u` |
+| Music | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/lit/music.m3u` |
 | Kids | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/lit/kids.m3u` |
 | Entertainment | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/lit/entertainment.m3u` |
-| Culture | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/lit/culture.m3u` |
-| General | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/lit/general.m3u` |
+| General | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/lit/general.m3u` |
 | Legislative | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/lit/legislative.m3u` |
 
 ## Included channels
@@ -46,12 +44,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | Info TV | InfoTV.lt | 1080p | 1 |
 | KidZone Max | KidZoneMax.ee | 1080p | 1 |
 | Lietuvos Rytas TV | LietuvosRytasTV.lt | 1080p | 1 |
-| LRT Klasika | LRTKlasika.lt | 1080p | 1 |
 | LRT Lituanica | LRTLituanica.lt | 1080p | 1 |
-| LRT Opus | LRTOpus.lt | 1080p | 1 |
-| LRT Plius | LRTPlius.lt | 1080p | 1 |
-| LRT Radijas | LRTRadijas.lt | 1080p | 1 |
-| LRT TV | LRTTV.lt | 1080p | 1 |
 | M-1 | M1.lt | 480p | 1 |
 | Power Hit Radio | PowerHitRadio.lt | 576p | 1 |
 | TV1 | TV1.lt | 1080p | 1 |

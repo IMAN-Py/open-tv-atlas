@@ -162,6 +162,9 @@ https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8
 #EXTINF:-1 tvg-id="ComedyCentralenEspanol.us" tvg-name="Comedy Central en Espanol" group-title="Comedy" tvg-language="spa" tvg-quality="480i",Comedy Central en Espanol
 https://jmp2.uk/plu-5cf96dad1652631e36d43320.m3u8
 
+#EXTINF:-1 tvg-id="ComedyCentralExtra.uk" tvg-name="Comedy Central Extra" group-title="Comedy" tvg-language="eng" tvg-quality="576p",Comedy Central Extra
+http://85.237.89.70:9590/uk-s/Comedy-Central-Extra-HD/index.m3u8
+
 #EXTINF:-1 tvg-id="ComedyCentralLatinAmerica.us" tvg-name="Comedy Central Latin America" group-title="Comedy" tvg-language="spa" tvg-quality="1080p",Comedy Central Latin America
 http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
 
@@ -314,10 +317,6 @@ https://jmp2.uk/plu-62bdb5500c21270007218ce1.m3u8
 
 #EXTINF:-1 tvg-id="FailArmy.us" tvg-name="FailArmy" group-title="Comedy" tvg-language="eng" tvg-quality="720p",FailArmy
 https://pb-w5ixcojas1swl.akamaized.net/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ForaTedioTV.br" tvg-name="Fora Tedio TV" group-title="Comedy" tvg-language="por" tvg-quality="720p",Fora Tedio TV
-#EXTVLCOPT:http-referrer=https://www.foratedio.com
-https://stmv2.srvif.com/foratedio/foratedio/playlist.m3u8
 
 #EXTINF:-1 tvg-id="FunnyAF.us" tvg-name="Funny AF" group-title="Comedy" tvg-language="eng" tvg-quality="480i",Funny AF
 https://jmp2.uk/plu-580e87ff497c73ba2f321dd3.m3u8
@@ -710,9 +709,6 @@ https://jmp2.uk/plu-5c2d64ffbdf11b71587184b8.m3u8
 #EXTINF:-1 tvg-id="TV2Comedy.hu" tvg-name="TV2 Comedy" group-title="Comedy" tvg-language="hun" tvg-quality="576i",TV2 Comedy
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/tv2_comedy/index.m3u8
-
-#EXTINF:-1 tvg-id="TVMaticComedy.br" tvg-name="TVMatic Comedy" group-title="Comedy" tvg-language="por" tvg-quality="720p",TVMatic Comedy
-http://cdn.tvmatic.net/comedy.m3u8
 
 #EXTINF:-1 tvg-id="TvoyeTVYumor.ru" tvg-name="Tvoye TV Yumor" group-title="Comedy" tvg-language="rus" tvg-quality="1080p",Tvoye TV Yumor
 http://tvoetv.space:8080/tvoetv_humor/index.m3u8

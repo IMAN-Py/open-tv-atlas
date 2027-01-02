@@ -15,8 +15,8 @@ https://iman-py.github.io/open-tv-atlas/playlists/kor/all.m3u
 | Version | Entries | Copy this URL |
 | --- | ---: | --- |
 | All channels | 106 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/all.m3u` |
-| HD | 71 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/hd.m3u` |
-| SD / unknown | 35 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/sd.m3u` |
+| HD | 72 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/hd.m3u` |
+| SD / unknown | 34 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/sd.m3u` |
 
 <a id="categories"></a>
 ## Categories
@@ -28,8 +28,8 @@ Each list combines this language with a source category. Counts are stream entri
 | Sports | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/sports.m3u` |
 | Movies | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/movies.m3u` |
 | News | 3 | 13 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/news.m3u` |
-| Music | 3 | 4 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/music.m3u` |
-| Kids | 2 | 2 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/kids.m3u` |
+| Music | 3 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/music.m3u` |
+| Kids | 2 | 3 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/kids.m3u` |
 | Entertainment | 6 | 6 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/entertainment.m3u` |
 | Culture | 1 | 1 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/culture.m3u` |
 | Education | 8 | 9 | `https://iman-py.github.io/open-tv-atlas/playlists/kor/education.m3u` |
@@ -47,7 +47,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | ABN | ABN.kr | 720p | 1 |
 | Arirang Radio | ArirangRadio.kr | 720p | 5 |
 | Arirang TV | ArirangTV.kr | 1080p, 480i, 576p, 720p | 11 |
-| BabyFirst | BabyFirst.us | 720p | 1 |
+| BabyFirst | BabyFirst.us | 1080p, 720p | 2 |
 | BBS TV | BBSTV.kr | 1080p | 1 |
 | BTN TV | BTNTV.kr | 1080p | 1 |
 | Channel A | ChannelA.kr | 480i | 1 |
@@ -96,7 +96,7 @@ Availability is not verified. Use your browser’s Find command to search this t
 | KBS World | KBSWorld.kr | 576p | 1 |
 | KCTV | KCTV.kr | 720p | 1 |
 | Korean Central Television | KoreanCentralTelevision.kp | 1080p, 576p | 5 |
-| KpopTV Play | KpopTVPlay.br | 576p, 720p | 2 |
+| KpopTV Play | KpopTVPlay.br | 720p | 1 |
 | KTV | KTV.kr | 1080p | 1 |
 | LLBN TV Korean | LLBNTVKorean.us | 480p | 1 |
 | Lotte Home Shopping | LotteHomeShopping.kr | 720p | 1 |

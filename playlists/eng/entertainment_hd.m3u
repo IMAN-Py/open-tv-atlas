@@ -11,15 +11,6 @@ https://30a-tv.com/feeds/masters/30atv.m3u8
 #EXTINF:-1 tvg-id="4seven.uk" tvg-name="4seven" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",4seven
 http://94.130.33.171:8089/29/index.m3u8
 
-#EXTINF:-1 tvg-id="5Action.uk" tvg-name="5Action" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",5Action
-http://94.130.33.171:8089/54/index.m3u8
-
-#EXTINF:-1 tvg-id="5STAR.uk" tvg-name="5STAR" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",5STAR
-http://94.130.33.171:8089/31/index.m3u8
-
-#EXTINF:-1 tvg-id="5USA.uk" tvg-name="5USA" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",5USA
-http://94.130.33.171:8089/32/index.m3u8
-
 #EXTINF:-1 tvg-id="60DaysInbyAE.us" tvg-name="60 Days In by A&E" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",60 Days In by A&E
 https://jmp2.uk/stvp-USBD42000073E
 
@@ -453,6 +444,9 @@ https://live02-seg.msf.cdn.mediaset.net/live/ch-ki/ki-clr.isml/index.m3u8
 #EXTINF:-1 tvg-id="IslandLuckTV.bs" tvg-name="Island Luck TV" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",Island Luck TV
 https://cdn3.wowza.com/5/dFA0TmRpeFdNVXhT/NetUp/ILTV.stream/playlist.m3u8
 
+#EXTINF:-1 tvg-id="ITVQuiz.uk" tvg-name="ITV Quiz" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",ITV Quiz
+http://85.237.89.70:9590/uk-s/ITV-Be/index.m3u8
+
 #EXTINF:-1 tvg-id="ITV3.uk" tvg-name="ITV3" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",ITV3
 http://85.237.89.70:9590/uk-s/ITV-3/index.m3u8
 
@@ -564,8 +558,8 @@ https://linear-897.frequency.stream/dist/cineverse/897/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="Mitplastikmareridt.se" tvg-name="Mit plastikmareridt" group-title="Entertainment" tvg-language="dan;eng" tvg-quality="720p",Mit plastikmareridt
 https://jmp2.uk/plu-643814ef479f6400086ff043.m3u8
 
-#EXTINF:-1 tvg-id="More4.uk" tvg-name="More4" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",More4
-http://94.130.33.171:8089/28/index.m3u8
+#EXTINF:-1 tvg-id="MTV.uk" tvg-name="MTV" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",MTV
+http://85.237.89.70:9590/uk-s/MTV-Hits/index.m3u8
 
 #EXTINF:-1 tvg-id="MTV.uk" tvg-name="MTV" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",MTV
 http://85.237.89.70:9590/uk-s/MTV-Music/index.m3u8
@@ -863,9 +857,6 @@ https://183.giatvcdn.com/giatvplayout7/giatv-208343/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TVCARiB.sx" tvg-name="TVCARiB" group-title="Entertainment" tvg-language="eng;fra" tvg-quality="720p",TVCARiB
 https://cdn.mycloudstream.io/hls/live/broadcast/s6nitpvn/index.m3u8
-
-#EXTINF:-1 tvg-id="UDrama.uk" tvg-name="U&Drama" group-title="Entertainment" tvg-language="eng" tvg-quality="1080p",U&Drama
-http://94.130.33.171:8089/61/index.m3u8
 
 #EXTINF:-1 tvg-id="UndercoverBossGlobal.us" tvg-name="Undercover Boss Global" group-title="Entertainment" tvg-language="eng" tvg-quality="720p",Undercover Boss Global
 https://all3media-international-undercoverboss-1-au.samsung.wurl.tv/playlist.m3u8
